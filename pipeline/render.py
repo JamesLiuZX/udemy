@@ -33,8 +33,10 @@ def find_chrome() -> str:
     # Late glob: browser revision numbers change between Playwright versions.
     for root in (Path("/opt/pw-browsers"), Path.home() / ".cache/ms-playwright"):
         if root.exists():
-            for p in root.glob("chromium-*/chrome-linux/chrome"):
-                return str(p)
+            for pat in ("chromium-*/chrome-linux/chrome",
+                        "chromium-*/chrome-linux64/chrome"):
+                for p in root.glob(pat):
+                    return str(p)
     raise RuntimeError(
         "No Chromium found. Set CHROME_BIN to a Chrome/Chromium binary."
     )

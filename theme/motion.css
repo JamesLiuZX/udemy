@@ -1,0 +1,26 @@
+/* Motion build only (build.py --motion). Loaded by pipeline/motion.py into a
+ * copy of each slide page; the default still build never links this file.
+ *
+ * Every animated element carries --at (the second it starts, on the slide's
+ * own clock) and the page carries --now. The animation is paused and its delay
+ * is (at - now), so a frame's state is a pure function of --now: no JS, no
+ * timers, and the same pixels on every render.
+ */
+.rv {
+  animation: rv-in .3s cubic-bezier(.2, .7, .2, 1) both paused;
+  animation-delay: calc((var(--at) - var(--now)) * 1s);
+}
+svg .rv { transform-box: fill-box; transform-origin: center; }
+
+@keyframes rv-in   { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes rv-pop  { from { opacity: 0; transform: scale(.4); }       to { opacity: 1; transform: none; } }
+@keyframes rv-bar  { from { transform: scaleY(0); }                   to { transform: none; } }
+@keyframes rv-drop { from { opacity: 0; transform: translateY(-28px); } to { opacity: 1; transform: none; } }
+@keyframes rv-ring { from { opacity: .7; transform: scale(1); }       to { opacity: 0; transform: scale(2.4); } }
+@keyframes rv-fade { from { opacity: 0; }                              to { opacity: 1; } }
+
+.rv-pop  { animation-name: rv-pop; }
+.rv-bar  { animation-name: rv-bar; transform-origin: 50% 100%; }
+.rv-drop { animation-name: rv-drop; }
+.rv-ring { animation-name: rv-ring; }
+.rv-fade { animation-name: rv-fade; }

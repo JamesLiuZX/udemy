@@ -30,7 +30,7 @@ from slides import write_slides
 
 def build_lecture(lec: Lecture, course: dict, out_root: Path, *,
                   provider: str, slides_only: bool = False,
-                  force_audio: bool = False) -> dict:
+                  force_audio: bool = False, motion: bool = False) -> dict:
     prod = course.get("production", {})
     width, height = prod.get("resolution", [1920, 1080])
     fps = prod.get("fps", 30)
@@ -70,6 +70,18 @@ def build_lecture(lec: Lecture, course: dict, out_root: Path, *,
     vid.build_video(segments, narration, mp4, work / "tmp",
                     fps=fps, width=width, height=height)
 
+    motion_info = None
+    if motion and any(s.cues for s in lec.slides):
+        import motion as mot
+        mmp4 = dist / f"{lec.slug}-motion.mp4"
+        t1 = time.time()
+        motion_info = mot.build_motion_video(
+            lec, segments, narration, mmp4, work, work / "html", pngs,
+            fps=fps, width=width, height=height)
+        motion_info["seconds"] = round(time.time() - t1, 1)
+        motion_info["video"] = str(mmp4.relative_to(out_root))
+        print(f"\n    motion: {motion_info}")
+
     cues = cap.cues_for_segments(
         [(seg.narration, s, e) for seg, (s, e) in zip(segments, spans)]
     )
@@ -95,6 +107,7 @@ def build_lecture(lec: Lecture, course: dict, out_root: Path, *,
         "voice": lec.voice,
         "verified": lec.verified,
         "words": lec.word_count,
+        **({"motion": motion_info} if motion_info else {}),
     }
 
 
@@ -106,6 +119,9 @@ def main() -> int:
     ap.add_argument("--provider", default=None,
                     help="override TTS provider (offline|elevenlabs|openai)")
     ap.add_argument("--slides-only", action="store_true")
+    ap.add_argument("--motion", action="store_true",
+                    help="also build <slug>-motion.mp4 with cue-timed reveals "
+                         "(docs/10 section 8); the still build is unchanged")
     ap.add_argument("--force-audio", action="store_true",
                     help="ignore the narration cache and re-synthesise")
     args = ap.parse_args()
@@ -138,7 +154,8 @@ def main() -> int:
         try:
             results.append(build_lecture(
                 lec, course, out_root, provider=provider,
-                slides_only=args.slides_only, force_audio=args.force_audio))
+                slides_only=args.slides_only, force_audio=args.force_audio,
+                motion=args.motion))
         except Exception as e:                      # keep going; report at the end
             print(f"  FAILED: {e}")
             results.append({"id": lec.id, "error": str(e)})

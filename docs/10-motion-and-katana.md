@@ -154,7 +154,7 @@ These are consistent with CLAUDE.md §1 and docs/08:
 
 ## 8. Pilot: ai-for-pms 0.3 (approved by James, 2026-11-06)
 
-**Queued.** This pilot is build queue item 1 in `JamesLiuZX/command`
+**Done 2026-11-08 (see Pilot result below).** This pilot was build queue item 1 in `JamesLiuZX/command`
 `prompts/commander.md`. It runs once, on the Night shift, ahead of B10. It
 does not block v1 submission.
 
@@ -252,6 +252,58 @@ costs, so that decisions 1 and 2 in §7 rest on evidence.
 - Land whatever passes the gate. Half-done is fine on `main`.
 - Keep resumable state.
 - Log the exact next step in the command repo.
+
+### Pilot result (2026-11-08, Night run)
+
+Option A works. Opt-in `--motion` flag, no new dependencies, still build
+untouched.
+
+- **Built.** `pipeline/motion.py`, `theme/motion.css`, a `--motion` flag in
+  `build.py`, `@cue` parsing in `lecture.py` (cue lines never reach TTS,
+  captions or QC), and 20 cue lines in 0.3's narration. Cue lines were placed
+  at existing line breaks, plus four mid-paragraph line breaks that only move
+  whitespace. The spoken text is unchanged.
+- **Animated.** 7 of 10 slides (2, 3, 4, 5, 7, 9, 10), 39 reveal elements.
+  Slides 1, 6 and 8 stay still. Slide 2: the 10 draws land one at a time while
+  a ring pulses on the function side's single dot. Slide 9: bars grow in bin
+  order with their value, then "Pass mark" drops in, then the note. Lists,
+  cards and the definition and example boxes appear in step with the voice.
+- **Frames rendered:** 363 transition frames (plus the 10 still slide PNGs).
+  Transitions are 300 ms; holds reuse the last frame.
+- **Wall clock:** 294 s for the motion frames (4 parallel Chromium workers,
+  about 0.8 s per frame), 373 s for the whole lecture build with the narration
+  already cached. A cold build with Kokoro synthesis on CPU took 459 s.
+  Extrapolation: a fully animated lecture renders in roughly 5 minutes and a
+  course of 100 lectures in roughly 8 hours, so this is a Night-shift job.
+- **Size:** motion MP4 24.5 MB against 25.9 MB for the still build of the same
+  lecture. Motion adds no size.
+- **Checks.** Both MP4s are 1920x1080, 30 fps, H.264, AAC stereo 48 kHz and
+  450.767 s (same video duration to the frame). `qc.py --release` does not
+  target a motion file, so this was an ffprobe comparison. The still PNGs for
+  0.3 hash identically before and after the change (10 of 10). The repo gate
+  prints nothing.
+- **Voice.** Kokoro `af_heart`, installed in the container.
+- **Frames viewed.** Mid-transition frames of slides 2, 5, 9 and 10, and the
+  final hold of slides 2 and 9, from the proof clip.
+- **Defects found and fixed.** (1) The value label above the tallest bar sat on
+  top of the "Pass mark" label, so value labels now sit inside tall bars.
+  (2) Cue times from word counts ran up to 2 s early against measured audio;
+  character weighting brought the error to a mean of 0.4 s and a worst case
+  near 0.9 s. (3) The pipeline's Chromium lookup missed this container's
+  `chrome-linux64` path; fixed in `render.py`.
+- **Open.** Drift is still about half a second in places. If James wants it
+  tighter, synthesise each cue segment separately (the cache is keyed by spoken
+  text); that changes the audio, so it needs his call. `qc.py` does not read
+  `@cue` lines yet.
+- **Recommendation.** Decision 3 passes. For decision 1 (v1 first), ship v1 as
+  stills and add motion as v2 on the same cue files. For decision 2 (tooling
+  for every lecture), cue authoring is the real cost, not rendering: about 20
+  cue lines for one 10-slide lecture, so 100 lectures would need roughly a
+  day of authoring, and a short rule set per layout could generate most of
+  them.
+
+Proof clip: `proofs/video/ai-for-pms-0.3-motion-pilot.mp4` (47 s, 1.5 MB,
+slides 2 and 9).
 
 ## Sources
 

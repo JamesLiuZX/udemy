@@ -54,6 +54,9 @@ class Slide:
     body: str = ""                      # raw markup, rendered later
     meta: dict = field(default_factory=dict)
     narration: str = ""
+    # `@cue name` lines inside @narrate: (name, character offset into
+    # `narration`). Only the motion build reads them (docs/10 section 8).
+    cues: list = field(default_factory=list)
 
     @property
     def word_count(self) -> int:
@@ -130,9 +133,20 @@ def parse_lecture(path: str | Path) -> Lecture:
             # A second @narrate under the same slide used to silently
             # overwrite the first, which lost narration without any
             # warning anywhere. Concatenate instead.
-            current.narration = (
-                f"{current.narration}\n\n{chunk}" if current.narration else chunk
-            )
+            prefix = f"{current.narration}\n\n" if current.narration else ""
+            # `@cue` lines are timing marks for the motion build. Lift them
+            # out so TTS, captions and QC never see them; the remaining text
+            # is byte-identical to the same narration written without cues.
+            kept: list[str] = []
+            for ln in chunk.split("\n"):
+                cm = re.match(r"^@cue\s+(\S+)\s*$", ln.strip())
+                if cm:
+                    here = len(prefix) + len("\n".join(kept)) + (1 if kept else 0)
+                    current.cues.append((cm.group(1), here))
+                else:
+                    kept.append(ln)
+            chunk = "\n".join(kept)
+            current.narration = f"{prefix}{chunk}" if prefix else chunk
 
     for raw in body.splitlines():
         stripped = raw.strip()
