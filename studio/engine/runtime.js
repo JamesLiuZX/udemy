@@ -39,7 +39,7 @@ export class Scene {
     Object.assign(this, { ep, fn, index, id: spec.id, start: spec.start, end: spec.end, dur: spec.end - spec.start,
       words: spec.words || [], cues: spec.cues || {}, meta: spec.meta || {} });
     this.W = ep.W; this.H = ep.H; this.theme = ep.theme;
-    this.sfxEvents = []; this.musicEvents = []; this.frameFns = []; this.loads = []; this.afterFns = []; this.errors = [];
+    this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.frameFns = []; this.loads = []; this.afterFns = []; this.errors = [];
     this.rand = mulberry(hash(ep.slug + ':' + spec.id));
     this.mounted = false;
   }
@@ -99,6 +99,22 @@ export class Scene {
   drift({ from = 1, to = 1.035, x = 0, y = 0 } = {}) {
     this.tl.fromTo(this.driftV, { z: from, x: 0, y: 0 }, { z: to, x, y, duration: this.dur + 1, ease: 'none' }, 0); return this;
   }
+  /** Ask for motion blur while something other than the camera moves fast. Camera moves and moving transitions get it by themselves. */
+  blur(at, dur = 0.5) { const t = this.start + this.at(at); this.blurs.push([t, t + dur]); return this; }
+  /** Stretches where the camera travels more than `limit` px per frame, found by running the timeline alone. */
+  fastMoves(fps = 30, limit = 12) {
+    const out = [], W = this.W, H = this.H, pts = [[0, 0], [W, 0], [0, H], [W, H], [W / 2, H / 2]];
+    const M = () => { const c = this.cam, z = c.zoom * this.driftV.z, a = c.rot * Math.PI / 180, C = Math.cos(a) * z, S = Math.sin(a) * z, X = c.x + this.driftV.x, Y = c.y + this.driftV.y; return [C, S, X, Y]; };
+    // Where does the world point that sits at each frame corner now go one frame later?
+    let m = null;
+    for (let t = 0; t < this.dur; t += 1 / fps) {
+      this.tl.time(t, false); const n = M(); let v = 0;
+      if (m) for (const [px, py] of pts) { const dx = px - W / 2, dy = py - H / 2, d = m[0] ** 2 + m[1] ** 2, wx = (dx * m[0] + dy * m[1]) / d + m[2], wy = (-dx * m[1] + dy * m[0]) / d + m[3], qx = (wx - n[2]) * n[0] - (wy - n[3]) * n[1], qy = (wx - n[2]) * n[1] + (wy - n[3]) * n[0]; v = Math.max(v, Math.hypot(qx - dx, qy - dy)); }
+      if (v > limit && v < W * 0.9) { const a = this.start + t - 1.5 / fps, b = this.start + t + 1.5 / fps, l = out.at(-1); if (l && a <= l[1] + 2 / fps) l[1] = b; else out.push([a, b]); }      // a jump of a whole frame is a cut, not a move
+      m = n;
+    }
+    return out;
+  }
   /** Register a sound. name is a file in audio/sfx or a synth preset; t is scene-local. */
   sfx(name, t, { gain = 0, pan = 0, rate = 1 } = {}) { this.sfxEvents.push({ name, t: +(this.start + this.at(t)).toFixed(3), gain, pan, rate, scene: this.id }); return this; }
 
@@ -145,7 +161,7 @@ export class Scene {
     for (const f of this.afterFns) try { await f(); } catch (e) { this.fail(`scene "${this.id}" after(): ${e.stack || e}`); }
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
   }
-  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_norm']) delete this[k]; }
+  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);

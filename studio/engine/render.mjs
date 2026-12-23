@@ -7,6 +7,7 @@
 //   node studio/engine/render.mjs episodes/<slug> --frames 4.2,18      full-size stills
 //   options: --fps 60  --scale 2 (4K)  --format 9:16  --theme name  --scenes file.js  --timing file.json
 //            --out file  --workers 4  --crf 17  --audio build/mix.wav | none  --draft (15 fps, fast encode)
+//            --blur 8 (samples per frame in fast moves; --blur 0 turns motion blur off)
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os';
 import { createRequire } from 'node:module';
@@ -59,7 +60,8 @@ async function main() {
   const scale = +(o.scale || 1), workers = +(o.workers || Math.min(4, os.cpus().length));
   const probe = await chromium.launch({ args: CHROME });
   const pg = await openPage(probe, url, 1920, 1080, scale);
-  const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, duration: ep.duration, fps: ep.fps, scenes: ep.scenes.map(s => ({ id: s.id, start: s.start, end: s.end })) }));
+  const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, duration: ep.duration, fps: ep.fps, scenes: ep.scenes.map(s => ({ id: s.id, start: s.start, end: s.end, tr: s.trans.dur })) }));
+  const soft = info.scenes.filter(x => x.tr > 0).map(x => [x.start - x.tr / 2, x.start + x.tr / 2]);      // moving transitions; everywhere else a blurred frame stays inside its own scene
   const { W, H } = info, fps = +(o.fps || (o.draft ? 15 : info.fps));
   let t0 = +(o.from || 0), t1 = +(o.to || info.duration);
   if (o.scene) { const pick = String(o.scene).split(','), s = info.scenes.filter(x => pick.includes(x.id)); if (!s.length) throw new Error('no such scene: ' + o.scene); t0 = s[0].start; t1 = s.at(-1).end; }
@@ -92,7 +94,7 @@ async function main() {
   }
 
   // ---- sound events for the mixer
-  const ev = await pg.evaluate(() => __events());
+  const N = o.draft || o.events ? 0 : +(o.blur ?? 8), ev = await pg.evaluate(m => __events(m), N > 1);
   fs.writeFileSync(path.join(build, 'events.json'), JSON.stringify({ sfx: ev.sfx, music: ev.music }, null, 1));
   if (ev.errors.length) { console.log('PROBLEMS\n  ' + ev.errors.join('\n  ')); if (!o.force) { console.log('fix these or pass --force'); await probe.close(); server.close(); process.exit(2); } }
   await probe.close();
@@ -102,7 +104,11 @@ async function main() {
   const f0 = Math.round(t0 * fps), f1 = Math.round(t1 * fps), cuts = [f0], max = Math.max(60, Math.min(+(o.chunk || 150), Math.ceil((f1 - f0) / workers)));
   for (const s of info.scenes) { const e = Math.round(s.end * fps); if (e > cuts.at(-1) && e < f1) { while (e - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(e); } }
   while (f1 - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(f1);
-  const jobs = cuts.slice(0, -1).map((a, i) => ({ i, a, b: cuts[i + 1] })).filter(j => j.b > j.a), parts = [];
+  // Stretches with motion blur become chunks of their own: N pictures per frame, spread over half the frame time (a 180 degree shutter), averaged by ffmpeg.
+  const fast = []; if (N > 1) for (const [a, b] of ev.blur.map(([a, b]) => [Math.max(f0, Math.floor(a * fps)), Math.min(f1, Math.ceil(b * fps))]).filter(([a, b]) => b > a).sort((p, q) => p[0] - q[0])) { const l = fast.at(-1); if (l && a <= l[1] + 3) l[1] = Math.max(l[1], b); else fast.push([a, b]); }
+  const edges = [...new Set([...cuts, ...fast.flat()])].sort((p, q) => p - q);
+  const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? N : 1 })).filter(j => j.b > j.a), parts = [];
+  const clampTo = (t, f) => { const s = info.scenes.find(x => f / fps >= x.start && f / fps < x.end); if (!s || soft.some(([a, b]) => f / fps >= a - 0.02 && f / fps <= b + 0.02)) return Math.max(0, t); return Math.min(s.end - 1e-4, Math.max(s.start, t)); };
   const tag = o.out && o.out !== true ? path.basename(o.out, '.mp4') : slug + (o.draft ? '-draft' : '');
   const tmp = path.join(build, `chunks-${tag}`); fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
   let done = 0; const total = f1 - f0, began = Date.now(), problems = new Set();
@@ -115,14 +121,16 @@ async function main() {
       await page.evaluate(([a, b]) => __prepare(a, b), [job.a / fps, job.b / fps]);
       const first = await shot(page, job.a / fps, { format: 'png', optimizeForSpeed: true });
       const jpg = first.length > 2.2e6 * scale * scale, fmt = jpg ? { format: 'jpeg', quality: 96 } : { format: 'png', optimizeForSpeed: true };
-      const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', jpg ? 'mjpeg' : 'png', '-framerate', String(fps), '-i', '-', '-an',
-        '-vf', jpg ? 'scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p' : 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p',
+      const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', jpg ? 'mjpeg' : 'png', '-framerate', String(fps * job.n), '-i', '-', '-an',
+        '-vf', (job.n > 1 ? `format=gbrp,tmix=frames=${job.n},select='eq(mod(n\\,${job.n})\\,${job.n - 1})',setpts=N/(${fps}*TB),` : '') + (jpg && job.n === 1 ? 'scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p' : 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p'), '-r', String(fps),
         '-c:v', 'libx264', '-preset', o.draft ? 'veryfast' : (o.preset || 'medium'), '-crf', String(o.crf || (o.draft ? 24 : 17)), '-tune', 'animation', '-threads', '2',
         '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-g', String(fps * 2), '-video_track_timescale', '90000', file], { stdio: ['pipe', 'inherit', 'inherit'] });
       const closed = new Promise((ok, no) => ff.on('close', c => c ? no(new Error('ffmpeg exit ' + c)) : ok()));
       for (let f = job.a; f < job.b; f++) {
-        const buf = f === job.a && !jpg ? first : await shot(page, f / fps, fmt);
-        if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+        for (let k = 0; k < job.n; k++) {
+          const t = job.n === 1 ? f / fps : clampTo((f + ((k + 0.5) / job.n - 0.5) * 0.5) / fps, f), buf = job.n === 1 && f === job.a && !jpg ? first : await shot(page, t, fmt);
+          if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+        }
         if (++done % 300 === 0) console.log(`  ${done}/${total} frames  ${(done / ((Date.now() - began) / 1000)).toFixed(1)} fps`);
       }
       ff.stdin.end(); await closed;
@@ -141,6 +149,6 @@ async function main() {
   execFileSync('ffmpeg', cmd, { stdio: 'inherit' });
   if (!o.keep) fs.rmSync(tmp, { recursive: true, force: true });
   if (problems.size) console.log('PROBLEMS\n  ' + [...problems].join('\n  '));
-  console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s`);
+  console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s${fast.length ? `, motion blur on ${fast.reduce((a, [p, q]) => a + q - p, 0)} frames` : ''}`);
 }
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname)) main().catch(e => { console.error(e.stack || e); process.exit(1); });

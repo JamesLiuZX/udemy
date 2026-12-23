@@ -33,7 +33,14 @@ try {
   await document.fonts.ready;
   window.__prepare = (a, b) => ep.prepare(a, b);
   window.__seek = async t => { await ep.seek(t); return 1; };
-  window.__events = async () => { const sfx = [], music = []; for (const s of ep.scenes) { await s.mount(); sfx.push(...s.sfxEvents); music.push(...s.musicEvents); errs.push(...s.errors); s.unmount(); } return { sfx, music, errors: [...new Set(errs)] }; };
+  window.__events = async (moves = false) => {
+    const sfx = [], music = [], blur = [];
+    for (const s of ep.scenes) {
+      if (['push', 'zoom'].includes(s.trans.type)) blur.push([s.start - s.trans.dur / 2, s.start + s.trans.dur / 2]);
+      await s.mount(); sfx.push(...s.sfxEvents); music.push(...s.musicEvents); blur.push(...s.blurs); if (moves) blur.push(...s.fastMoves(ep.fps)); errs.push(...s.errors); s.unmount();
+    }
+    return { sfx, music, blur, errors: [...new Set(errs)] };
+  };
   window.__sceneErrors = () => ep.scenes.flatMap(s => s.errors);
   window.__ready = true;
   if (!navigator.webdriver && !q.has('bare')) (await import('/studio/engine/preview.js')).start(ep, dir);
