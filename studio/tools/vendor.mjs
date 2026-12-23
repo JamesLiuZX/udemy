@@ -6,6 +6,7 @@ const V={
  'rough.mjs':`import r from 'roughjs';export default r;`,
  'topojson.mjs':`export * from 'topojson-client';`,
  'freehand.mjs':`export * from 'perfect-freehand';`,
+ 'sankey.mjs':`export * from 'd3-sankey';`,
  'three.mjs':`export * from 'three';
 export {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 export {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';

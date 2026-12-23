@@ -7,3 +7,7 @@ export * from './icons.js';
 export * from './media.js';
 export * from './ui.js';
 export * from './captions.js';
+export * from './numbers.js';
+export * from './explain.js';
+export * from './places.js';
+export * from './apps.js';
