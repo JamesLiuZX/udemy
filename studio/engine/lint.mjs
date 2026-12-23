@@ -24,7 +24,7 @@ const PROBE = `(() => {
       let bg = null; for (let q = e; q; q = q.parentElement) { const v = rgba(getComputedStyle(q).backgroundColor); if (v[3] > .9) { bg = v; break; } if (getComputedStyle(q).backgroundImage !== 'none') break; }
       const fg = rgba(e instanceof SVGElement ? cs.fill : cs.color); let ct = null; if (bg) { const a = lum(fg) + .05, z = lum(bg) + .05; ct = a > z ? a / z : z / a; }
       const key = block || e, id = seen.get(key) ?? (seen.set(key, seen.size), seen.size - 1);
-      out.push({ t: tx.slice(0, 60), x: (V.l - S.left) / k, y: (V.t - S.top) / k, w: (V.r - V.l) / k, h: (V.b - V.t) / k, fx: (b.left - S.left) / k, fw: b.width / k, px: parseFloat(cs.fontSize) * m / k, o, ct, g: (root.dataset.scene || 'over') + ':' + id, svg: e instanceof SVGElement, ui: !!e.closest('.win,.phone,.toast,.evidence,.docpage,.grid,.ui'), clip: clip && { l: (clip.l - S.left) / k, t: (clip.t - S.top) / k, r: (clip.r - S.left) / k, b: (clip.b - S.top) / k, ui: clip.ui }, hud: !!e.closest('.hud'), cls: (e.className.baseVal ?? e.className) + '' }); } }
+      out.push({ t: tx.slice(0, 90), x: (V.l - S.left) / k, y: (V.t - S.top) / k, w: (V.r - V.l) / k, h: (V.b - V.t) / k, fx: (b.left - S.left) / k, fw: b.width / k, px: parseFloat(cs.fontSize) * m / k, o, ct, g: (root.dataset.scene || 'over') + ':' + id, svg: e instanceof SVGElement, ui: !!e.closest('.win,.phone,.toast,.evidence,.docpage,.grid,.ui'), clip: clip && { l: (clip.l - S.left) / k, t: (clip.t - S.top) / k, r: (clip.r - S.left) / k, b: (clip.b - S.top) / k, ui: clip.ui }, hud: !!e.closest('.hud'), cls: (e.className.baseVal ?? e.className) + '' }); } }
   return out; })()`;
 
 async function main() {
@@ -33,7 +33,7 @@ async function main() {
   const pg = await openPage(b, episodeUrl(url, dir, o), 1920, 1080), info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, D: ep.duration, s: ep.scenes.map(s => ({ id: s.id, a: s.start, b: s.end })) })); await pg.setViewportSize({ width: info.W, height: info.H });
   const ev = await pg.evaluate(() => __events()); for (const e of ev.errors) add('ERROR', '', 0, e);
   const sfxDir = path.join(ROOT, 'studio/audio/sfx'), idx = fs.existsSync(path.join(sfxDir, 'index.json')) ? JSON.parse(fs.readFileSync(path.join(sfxDir, 'index.json'))) : null; if (idx) for (const n of new Set(ev.sfx.map(e => e.name))) if (!idx[n]) add('ERROR', '', 0, `sound "${n}" does not exist`); if (fs.existsSync(path.join(ROOT, 'studio/audio/music'))) for (const m of new Set(ev.music.filter(e => e.op === 'play').map(e => e.bed))) if (!fs.existsSync(path.join(ROOT, 'studio/audio/music', m))) add('ERROR', '', 0, `music bed "${m}" does not exist`);
-  const pick = o.scene ? String(o.scene).split(',') : null, step = +(o.step || 0.5); let prev = null, still = 0, stillFrom = 0;
+  const pick = o.scene ? String(o.scene).split(',') : null, step = +(o.step || 0.5); let prev = null, still = 0, stillFrom = 0; const shown = {};
   for (const s of info.s) { if (pick && !pick.includes(s.id)) continue; let blank = 0; still = 0; prev = null; const life = new Map();
     for (let t = s.a + 0.25; t < s.b - 0.05; t += step) {
       await pg.evaluate(async x => { await __prepare(x, x); await __seek(x); }, t); const T = await pg.evaluate(PROBE), at = +(t - s.a).toFixed(2);
@@ -47,9 +47,11 @@ async function main() {
       const shot = Buffer.from((await pg.cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 60, captureBeyondViewport: false, clip: { x: 0, y: 0, width: info.W, height: info.H, scale: 160 / info.W } })).data, 'base64'), raw = execFileSync('convert', ['jpg:-', '-colorspace', 'gray', '-depth', '8', 'gray:-'], { input: shot }); const mean = raw.reduce((a, v) => a + v, 0) / raw.length, sd = Math.sqrt(raw.reduce((a, v) => a + (v - mean) ** 2, 0) / raw.length); if (sd < 3.2) blank += step; else blank = 0; if (blank > 0.9) add('WARN', s.id, at, 'frame is almost empty');
       if (prev) { let d = 0; for (let i = 0; i < raw.length; i++) d += Math.abs(raw[i] - prev[i]) > 9 ? 1 : 0; if (d / raw.length < 0.0012) { if (!still) stillFrom = at - step; still += step; if (still > 4) add('WARN', s.id, +stillFrom.toFixed(1), `nothing changes for more than 4 s (from ${stillFrom.toFixed(1)} s)`); } else still = 0; } prev = raw;
     }
+    shown[s.id] = [...life.keys()].filter(x => x.length > 1);
     for (const [tx, l] of life) { const words = tx.split(/\s+/).length; if (words > 5 && l.b - l.a + step < words * 0.16 && l.b < s.b - 0.3) add('WARN', s.id, +(l.a - s.a).toFixed(1), `${words} words on screen for only ${(l.b - l.a + step).toFixed(1)} s: "${tx}"`); }
   }
   for (const e of await pg.evaluate(() => [...new Set([...__errors, ...__sceneErrors()])])) add('ERROR', '', 0, e); for (const n of pg.noise) if (!n.startsWith('[studio]')) add('ERROR', '', 0, 'console: ' + n.slice(0, 200));
+  if (!pick && !o.scenes) { const f = path.join(ROOT, dir, 'build/screen.json'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(shown, null, 1)); }      // read by tools/qc.py: spelling, dashes, narration on screen
   await b.close(); server.close(); const list = [...issues.values()].filter(v => (v.lvl === 'EDGE' ? v.n * step >= 1.4 : v.lvl === 'OVER' ? v.n * step >= 0.9 : true)).map(v => ({ ...v, lvl: v.lvl === 'EDGE' || v.lvl === 'OVER' ? 'ERROR' : v.lvl })); const order = { ERROR: 0, WARN: 1 }; list.sort((p, q) => order[p.lvl] - order[q.lvl]);
   if (o.json) console.log(JSON.stringify(list, null, 1)); else { for (const v of list) console.log(`${v.lvl.padEnd(5)} ${v.sc ? `${v.sc} @${v.t}s` : ''}  ${v.msg}${v.n > 1 && v.sc ? `  (x${v.n})` : ''}`); const e = list.filter(v => v.lvl === 'ERROR').length; console.log(`${dir}: ${e} errors, ${list.length - e} warnings, ${ev.sfx.length} sounds, ${ev.music.length} music cues`); } process.exit(list.some(v => v.lvl === 'ERROR') ? 1 : 0);
 }

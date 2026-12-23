@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Editorial and release gate for studio films and studio courses.
+
+    python3 studio/tools/qc.py episodes/<slug>                 # one film
+    python3 studio/tools/qc.py --course courses/<slug>         # a course whose lectures are studio folders
+    ... --release                                              # also check the finished mp4, sound and captions
+
+Same promise as pipeline/qc.py, which hands studio courses to this file. FAIL blocks publishing; WARN is craft.
+`verified: false` always fails: only the instructor signs a script off. Front matter it reads:
+
+    id, title, verified, duration_target (minutes), allow: [words the dictionary does not know],
+    sources: {S1: {what, url, accessed}}      and in a scene:  > source: S1, S4     or  > made-up data
+
+A scene that says a number must name its source, or say that the data is made up.
+"""
+from __future__ import annotations
+
+import argparse, json, re, statistics, subprocess, sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path[:0] = [str(ROOT / "pipeline"), str(ROOT / "studio/audio")]
+import qc as old                                                     # noqa: E402  shared rules live in the original gate
+import captions as cap                                               # noqa: E402
+
+TELLS = re.compile(r"\b(here'?s the (thing|kicker|twist|catch|part)|let that sink in|buckle up|dive (in|into|deeper)|deep dive|let'?s unpack|in a world where|at the end of the day|"
+                   r"the bottom line|seamless(ly)?|supercharge\w*|skyrocket\w*|mind-?blowing|leverage[sd]?|harness(ing)?|robust|elevate|landscape|realm|navigat(e|ing) the|"
+                   r"cutting-edge|next level|secret sauce|quietly (chang|revolution|replac)\w*|the (future|truth) is|spoiler alert|stay tuned|without further ado|smash that)\b", re.I)
+NOT_BUT = re.compile(r"\b(?:is|are|was|were|it's|that's|this is)(?:n't| not) (?:just |only |merely |simply |about )?[^.?!]{2,60}[.;,] (?:it's|it is|they're|that's|this is|it was) ", re.I)
+NO_NO_JUST = re.compile(r"\bNo [^.?!]{2,30}\. No [^.?!]{2,30}\. (?:Just|Only) ")
+NUMBER = re.compile(r"(?<![A-Za-z0-9])(?:[$£€]\s?)?\d[\d,.]*\s?(?:%|percent|per cent|million|billion|trillion|thousand|years?|people|jobs|hours?|dollars|times)?|\b(?:half|third|quarter|double|triple)\s+(?:of|the)\b", re.I)
+DASH = re.compile("[\u2013\u2014]")
+
+
+def parse(f: Path):
+    raw = f.read_text(encoding="utf-8"); m = re.match(r"^---\s*\n(.*?)\n---\s*\n", raw, re.S); meta = yaml.safe_load(m.group(1)) if m else {}; scenes, cur = [], None
+    for line in (raw[m.end():] if m else raw).splitlines():
+        h = re.match(r"^##\s+([\w-]+)", line)
+        if h: cur = dict(id=h.group(1), text=[], notes=[]); scenes.append(cur)
+        elif cur is not None and line.startswith(">"): cur["notes"].append(line[1:].strip())
+        elif cur is not None: cur["text"].append(line)
+    for s in scenes:
+        t = "\n".join(s["text"]); t = re.sub(r"\[\[[\w-]+\]\]|\[pause [\d.]+\]|\[beat\]", " ", t); s["say"] = " ".join(re.sub(r"\{([^|{}]*)\|[^{}]*\}", r"\1", t).split())
+    return raw, meta or {}, scenes
+
+
+def check_script(folder: Path, rep, course=None):
+    f = folder / "script.md"
+    if not f.exists(): rep.fail(f"[{folder.name}] no script.md"); return None
+    raw, meta, scenes = parse(f); tag = f"[{meta.get('id', folder.name)}]"; say = " ".join(s["say"] for s in scenes); words = say.split(); build = folder / "build"
+    if not meta.get("verified"): rep.fail(f"{tag} verified: false. The instructor has not signed off this script.")
+    for k in ("INSTRUCTOR-INPUT", "SCREENSHOT-NEEDED"):
+        if f"[{k}" in raw: rep.fail(f"{tag} has {raw.count('[' + k)} open [{k}] marker(s).")
+    if DASH.search(say) or DASH.search(str(meta.get("title", ""))): rep.fail(f"{tag} long dash in narration or title. Use a full stop, a colon or brackets.")
+    for rx, what in ((old.FILLER, "filler"), (TELLS, "stock phrase")):
+        hit = sorted({m.group(0).lower() for m in rx.finditer(say)})
+        if hit: rep.warn(f"{tag} {what}: {', '.join(hit)}")
+    n = len(NOT_BUT.findall(say))
+    if n > 1: rep.warn(f"{tag} the 'it is not X, it is Y' turn appears {n} times. Once is a point, twice is a tic.")
+    if NO_NO_JUST.search(say): rep.warn(f"{tag} 'No X. No Y. Just Z.' reads as generated.")
+    sent = [len(q.split()) for q in cap.split_sentences(say) if q.split()]
+    if len(sent) > 4:
+        if statistics.stdev(sent) < old.MIN_SENTENCE_STDEV: rep.warn(f"{tag} sentence lengths hardly vary (stdev {statistics.stdev(sent):.1f}).")
+        if statistics.mean(sent) > 15: rep.warn(f"{tag} average sentence is {statistics.mean(sent):.0f} words. Spoken English sits near 10 to 13.")
+        long = [q for q in cap.split_sentences(say) if len(q.split()) > 34]
+        if long: rep.warn(f"{tag} {len(long)} sentence(s) too long to say in one breath, first: \"{long[0][:90]}...\"")
+    if words:
+        rate = len(old._YOU.findall(say)) / len(words) * 100
+        if rate < old.MIN_YOU_PER_100_WORDS: rep.warn(f"{tag} {rate:.1f} 'you' per 100 words. Talk to the viewer.")
+        if len(words) > 500 and "?" not in say: rep.warn(f"{tag} no question anywhere in the narration.")
+    src = meta.get("sources") or {}
+    for s in scenes:
+        note = " ".join(s["notes"]).lower(); nums = [m.group(0).strip() for m in NUMBER.finditer(s["say"]) if re.search(r"\d{2,}|%|percent|million|billion|half|third|quarter", m.group(0))]
+        if nums and not re.search(r"\bsource\b|\bS\d+\b|made-up|demo", note, re.I): rep.warn(f"{tag} scene '{s['id']}' says {', '.join(nums[:4])} without a '> source:' note.")
+        for ref in re.findall(r"\bS\d+\b", " ".join(s["notes"])):
+            if ref not in src: rep.fail(f"{tag} scene '{s['id']}' cites {ref}, which is not in the front matter.")
+    for k, v in src.items():
+        if not (isinstance(v, dict) and v.get("what") and (v.get("url") or v.get("where"))): rep.fail(f"{tag} source {k} needs `what` and `url`.")
+    allow = {str(w).lower() for w in (meta.get("allow") or []) + ((course or {}).get("allow") or [])}
+    timing = json.loads((build / "timing.json").read_text()) if (build / "timing.json").exists() else None
+    mins = timing["duration"] / 60 if timing else len(words) / 158
+    if meta.get("duration_target") and abs(mins - float(meta["duration_target"])) > 2: rep.warn(f"{tag} runs {mins:.1f} min against a target of {meta['duration_target']}.")
+    if course and mins > old.MAX_LECTURE_MINUTES: rep.warn(f"{tag} {mins:.1f} min. Split anything over {old.MAX_LECTURE_MINUTES}.")
+    if timing and timing.get("voice", {}).get("engine") in ("silent", None): rep.warn(f"{tag} timing is estimated, not spoken yet.")
+    screen = json.loads((build / "screen.json").read_text()) if (build / "screen.json").exists() else {}
+    texts = [t for v in screen.values() for t in v]
+    # pieces of one line are separate strings on screen, so join each scene before comparing it with the voice
+    for s in scenes:
+        shown = " ".join(screen.get(s["id"], []))
+        if len(shown.split()) > 14 and old._overlap(s["say"], shown) > old.MAX_NARRATION_SLIDE_OVERLAP: rep.warn(f"{tag} scene '{s['id']}' puts its narration on screen ({old._overlap(s['say'], shown):.0%} of the phrases).")
+    if any(DASH.search(t) for t in texts): rep.fail(f"{tag} long dash in on-screen text: {next(t for t in texts if DASH.search(t))!r}")
+    bad = {w for w in old._spellcheck([say] + texts, "en_GB") if w.lower() not in allow and not w[:1].isupper()}
+    if bad: rep.fail(f"{tag} spelling [en_GB] (fix, or list under allow:): {', '.join(sorted(bad)[:20])}")
+    return dict(id=str(meta.get("id", folder.name)), tag=tag, minutes=mins, words=len(words), folder=folder, voiced=bool(timing))
+
+
+def check_film(e, rep, lo=-17.0, hi=-13.0):
+    """The finished file, against what Udemy and YouTube need."""
+    b, tag = e["folder"] / "build", e["tag"]; mp4 = next((p for p in (b / f"{e['folder'].name}.mp4", *sorted(b.glob("*.mp4"))) if p.exists() and "draft" not in p.name), None)
+    if not mp4: rep.fail(f"{tag} no finished mp4 in build/."); return 0
+    i = old.probe(mp4)
+    if (i.get("height") or 0) < 1080: rep.fail(f"{tag} {i.get('width')}x{i.get('height')}: below 1080p.")
+    if abs((i.get("width") or 16) / (i.get("height") or 9) - 16 / 9) > 0.02: rep.fail(f"{tag} not 16:9.")
+    if (i.get("channels") or 0) < 2: rep.fail(f"{tag} sound is not stereo.")
+    m = old.measure_loudness(mp4) or {}
+    if m and not lo <= m.get("input_i", -14) <= hi: rep.warn(f"{tag} loudness {m['input_i']:.1f} LUFS, wanted {lo} to {hi}.")
+    if m and m.get("input_tp", -9) > -0.7: rep.fail(f"{tag} true peak {m['input_tp']:.1f} dB will clip.")
+    if not (b / "captions.srt").exists(): rep.fail(f"{tag} no captions.srt.")
+    if not (b / "mix.wav").exists(): rep.warn(f"{tag} rendered without a mixed soundtrack.")
+    return float(i.get("duration") or 0)
+
+
+def report(rep):
+    print()
+    for w in rep.warns: print("  WARN ", w)
+    for f in rep.fails: print("  FAIL ", f)
+    print(f"\n  {len(rep.fails)} fail · {len(rep.warns)} warn\n" + ("  NOT ready to publish.\n" if rep.fails else "  Passes the gate.\n")); return 1 if rep.fails else 0
+
+
+def run_course(path: Path, release=False):
+    rep = old.Report(); course = yaml.safe_load((path / "course.yaml").read_text(encoding="utf-8")); old.check_policy(course, rep); done = []
+    if len(str(course.get("title", ""))) > 60: rep.fail(f"title is {len(course['title'])} characters; Udemy allows 60.")
+    if len(str(course.get("subtitle", ""))) > 120: rep.fail(f"subtitle is {len(course['subtitle'])} characters; Udemy allows 120.")
+    folders = {p.name.split("-")[0]: p for p in sorted((path / "lectures").iterdir()) if p.is_dir()} if (path / "lectures").exists() else {}
+    plan = [(str(l["id"]), l) for s in course.get("sections", []) for l in s.get("lectures", [])]
+    for lid, l in plan:
+        if lid in folders:
+            e = check_script(folders[lid], rep, course)
+            if e: done.append(e)
+        elif l.get("status") != "planned": rep.fail(f"[{lid}] is in course.yaml but has no folder in lectures/.")
+    for a in course.get("artifacts", []):
+        f = a.get("file") if isinstance(a, dict) else None
+        if f and not (path / f).exists(): rep.fail(f"artifact missing: {f}")
+    if release:
+        total = sum(check_film(e, rep, -18.0, -14.0) for e in done)
+        if len(done) < old.MIN_LECTURES or total / 60 < old.MIN_TOTAL_MINUTES: rep.fail(f"{len(done)} lectures, {total / 60:.0f} min built. Udemy needs {old.MIN_LECTURES} and {old.MIN_TOTAL_MINUTES}.")
+    print(f"\n  {course['slug']}: {len(done)} of {len(plan)} lectures written, {sum(e['minutes'] for e in done):.0f} minutes"); return report(rep)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("folders", nargs="*"); ap.add_argument("--course"); ap.add_argument("--release", action="store_true"); a = ap.parse_args()
+    if a.course: return run_course(Path(a.course), a.release)
+    rep = old.Report()
+    for f in a.folders:
+        e = check_script(Path(f), rep)
+        if e:
+            print(f"  {e['tag']} {e['words']} words, {e['minutes']:.1f} min")
+            if a.release: check_film(e, rep)
+    return report(rep)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

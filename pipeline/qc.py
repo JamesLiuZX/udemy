@@ -80,6 +80,12 @@ ALLOW = {
     "overcorrecting", "walkthrough", "walkthroughs", "offboarding",
     "handoff", "handoffs", "checkpointed", "inspectable", "overpromises",
     "screenshotted", "underpowering",
+    # Names from the running stories, and words newer than the dictionary. Found on 2026-12-24, when this gate first
+    # ran with hunspell-en-gb installed (without hunspell the spelling check silently passes).
+    "alexes", "chandra", "malhotra", "oakfield", "priya", "priya's", "ravi", "ravi's", "harlan", "meta's",
+    "dropdown", "followup", "imap", "png", "textarea", "layaway", "mockup", "playbook", "tagline", "taglines",
+    "voiceover", "tiktok", "packshot", "packshots", "packshot's", "instream", "mmhg", "overclaiming", "relitigated", "rescore",
+    "skippability", "unshippable", "sequencediagram", "houreleven",
     # Python identifiers, shown verbatim in the 4.7 code listing
     "defaultdict", "int", "len",
 }
@@ -512,6 +518,11 @@ def main() -> int:
     ap.add_argument("--release", action="store_true",
                     help="also check built MP4s/SRTs against Udemy standards")
     args = ap.parse_args()
+
+    raw = yaml.safe_load((Path(args.course) / "course.yaml").read_text(encoding="utf-8"))
+    if raw.get("production", {}).get("engine") == "studio":     # lectures are studio folders, checked by the studio gate
+        return subprocess.run([sys.executable, str(Path(__file__).resolve().parents[1] / "studio/tools/qc.py"), "--course", args.course]
+                              + (["--release"] if args.release else [])).returncode
 
     course, lectures = load_course(Path(args.course))
     rep = Report()
