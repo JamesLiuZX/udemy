@@ -7,7 +7,8 @@
 //   node studio/engine/render.mjs episodes/<slug> --frames 4.2,18      full-size stills
 //   options: --fps 60  --scale 2 (4K)  --format 9:16  --theme name  --scenes file.js  --timing file.json
 //            --out file  --workers 4  --crf 17  --audio build/mix.wav | none  --draft (15 fps, fast encode)
-//            --blur 8 (samples per frame in fast moves; --blur 0 turns motion blur off)   --every (photograph every frame, even when nothing moved)
+//            --blur 16 (moments per frame in fast moves; --blur 0 turns motion blur off)   --every (photograph every frame, even when nothing moved)
+//            --nocanvas (average photographs in ffmpeg instead of moments in a canvas: slower, for an old browser)
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os';
 import { createRequire } from 'node:module';
@@ -28,6 +29,9 @@ export function args(argv) {
 export const CHROME = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--font-render-hinting=none', '--disable-lcd-text',
   '--force-color-profile=srgb', '--hide-scrollbars', '--disable-frame-rate-limit', '--disable-gpu-vsync', '--disable-background-timer-throttling', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'];
 
+/** Start Chromium at a picture density. The density has to be a launch flag: pictures are taken through our own connection, which does not know the page's setting. */
+export const launch = (scale = 1) => chromium.launch({ args: scale === 1 ? CHROME : [...CHROME, `--force-device-scale-factor=${scale}`] });
+
 export async function openPage(browser, url, W, H, scale = 1) {
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: scale });
   const noise = [];
@@ -40,6 +44,25 @@ export async function openPage(browser, url, W, H, scale = 1) {
   page.noise = noise; page.cdp = await page.context().newCDPSession(page);
   return page;
 }
+
+/** Put the stage inside a canvas (HTML in canvas, Chrome 157 and later) and add __blur(times): one finished picture, the average of many moments.
+ *  That is a real camera shutter for the price of one photograph. Returns false in an older browser; the renderer then averages photographs in ffmpeg. */
+const intoCanvas = (page, density) => page.evaluate(k => {
+  const stage = document.getElementById('stage'), cv = document.createElement('canvas'); cv.setAttribute('content', 'drawable');
+  const cx = cv.getContext('2d'); if (!cx.drawElementImage || !cv.requestPaint) return false;
+  cv.width = Math.round(ep.W * k); cv.height = Math.round(ep.H * k); cv.style.cssText = `display:block;width:${ep.W}px;height:${ep.H}px`; stage.replaceWith(cv); stage.setAttribute('drawable', ''); cv.append(stage);
+  const painted = () => new Promise(ok => { cv.addEventListener('paint', ok, { once: true }); cv.requestPaint(); });
+  window.__blur = async times => {
+    let moved = false;
+    for (let i = 0; i < times.length; i++) {
+      moved = await window.__seek(times[i]) || moved; if (!moved && times.length === 1) return false;
+      for (const c of stage.querySelectorAll('canvas:not([content])')) c.setAttribute('content', 'drawable');     // a canvas on the page stays empty without it
+      await painted(); cx.globalAlpha = 1 / (i + 1); cx.drawElementImage(stage, 0, 0);                              // running average
+    }
+    cx.globalAlpha = 1; return moved;
+  };
+  return true;
+}, density);
 
 export function episodeUrl(base, dir, o) {
   const q = new URLSearchParams({ ep: dir });
@@ -56,7 +79,7 @@ async function main() {
   const { server, url: base } = await serve();
   const url = episodeUrl(base, dir, o);
   const scale = +(o.scale || 1), workers = +(o.workers || Math.min(4, os.cpus().length));
-  const probe = await chromium.launch({ args: CHROME });
+  const probe = await launch(scale);
   const pg = await openPage(probe, url, 1920, 1080, scale);
   const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, duration: ep.duration, fps: ep.fps, scenes: ep.scenes.map(s => ({ id: s.id, start: s.start, end: s.end, tr: s.trans.dur })) }));
   const soft = info.scenes.filter(x => x.tr > 0).map(x => [x.start - x.tr / 2, x.start + x.tr / 2]);      // moving transitions; everywhere else a blurred frame stays inside its own scene
@@ -98,7 +121,7 @@ async function main() {
   }
 
   // ---- sound events for the mixer
-  const N = o.draft || o.events ? 0 : +(o.blur ?? 8), ev = await pg.evaluate(m => __events(m), N > 1);
+  const N = o.draft || o.events ? 0 : +(o.blur ?? 16), ev = await pg.evaluate(m => __events(m), N > 1);
   fs.writeFileSync(path.join(build, 'events.json'), JSON.stringify({ sfx: ev.sfx, music: ev.music }, null, 1));
   if (ev.errors.length) { console.log('PROBLEMS\n  ' + ev.errors.join('\n  ')); if (!o.force) { console.log('fix these or pass --force'); await probe.close(); server.close(); process.exit(2); } }
   await probe.close();
@@ -108,33 +131,35 @@ async function main() {
   const f0 = Math.round(t0 * fps), f1 = Math.round(t1 * fps), cuts = [f0], max = Math.max(60, Math.min(+(o.chunk || 150), Math.ceil((f1 - f0) / workers)));
   for (const s of info.scenes) { const e = Math.round(s.end * fps); if (e > cuts.at(-1) && e < f1) { while (e - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(e); } }
   while (f1 - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(f1);
-  // Stretches with motion blur become chunks of their own: N pictures per frame, spread over half the frame time (a 180 degree shutter), averaged by ffmpeg.
+  // Stretches with motion blur become chunks of their own: N moments per frame, spread over half the frame time (a 180 degree shutter).
+  // A canvas on the page averages them and is photographed once. Moments inside a live 3D scene cost a whole 3D frame each, so there N is 6 at most.
   const fast = []; if (N > 1) for (const [a, b] of ev.blur.map(([a, b]) => [Math.max(f0, Math.floor(a * fps)), Math.min(f1, Math.ceil(b * fps))]).filter(([a, b]) => b > a).sort((p, q) => p[0] - q[0])) { const l = fast.at(-1); if (l && a <= l[1] + 3) l[1] = Math.max(l[1], b); else fast.push([a, b]); }
   const edges = [...new Set([...cuts, ...fast.flat()])].sort((p, q) => p - q);
-  const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? N : 1 })).filter(j => j.b > j.a), parts = [];
+  const heavy = f => { const s = info.scenes.find(x => f / fps < x.end); return !!s && ev.live3d.includes(s.id); };
+  const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? (heavy(a) ? Math.min(N, 6) : N) : 1 })).filter(j => j.b > j.a), parts = [];
   const clampTo = (t, f) => { const s = info.scenes.find(x => f / fps >= x.start && f / fps < x.end); if (!s || soft.some(([a, b]) => f / fps >= a - 0.02 && f / fps <= b + 0.02)) return Math.max(0, t); return Math.min(s.end - 1e-4, Math.max(s.start, t)); };
   const tag = o.out && o.out !== true ? path.basename(o.out, '.mp4') : slug + (o.draft ? '-draft' : '');
   const tmp = path.join(build, `chunks-${tag}`); fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
   let done = 0; const total = f1 - f0, began = Date.now(), problems = new Set();
   const next = [...jobs];
   await Promise.all(Array.from({ length: Math.min(workers, jobs.length) }, async () => {
-    const browser = await chromium.launch({ args: CHROME });
-    const page = await openPage(browser, url, W, H, scale);
+    const browser = await launch(scale);
+    const page = await openPage(browser, url, W, H, scale), canvas = !o.nocanvas && await intoCanvas(page, scale), fmt = { format: 'png', optimizeForSpeed: true };
+    const picture = async times => {                                            // one finished frame through the canvas
+      if (!await page.evaluate(x => __blur(x), times) && page.last?.key === 'cv' && !o.every) { reused++; return page.last.buf; }
+      const buf = Buffer.from((await page.cdp.send('Page.captureScreenshot', { captureBeyondViewport: false, ...fmt })).data, 'base64'); page.last = { key: 'cv', buf }; return buf;
+    };
     for (let job; (job = next.shift());) {
-      const file = path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`); parts[job.i] = file;
+      const file = path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`), many = canvas ? 1 : job.n; parts[job.i] = file;
       await page.evaluate(([a, b]) => __prepare(a, b), [job.a / fps, job.b / fps]);
-      const first = await shot(page, job.a / fps, { format: 'png', optimizeForSpeed: true });
-      const jpg = first.length > 2.2e6 * scale * scale, fmt = jpg ? { format: 'jpeg', quality: 96 } : { format: 'png', optimizeForSpeed: true };
-      const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', jpg ? 'mjpeg' : 'png', '-framerate', String(fps * job.n), '-i', '-', '-an',
-        '-vf', (job.n > 1 ? `format=gbrp,tmix=frames=${job.n},select='eq(mod(n\\,${job.n})\\,${job.n - 1})',setpts=N/(${fps}*TB),` : '') + (jpg && job.n === 1 ? 'scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p' : 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p'), '-r', String(fps),
+      const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'png', '-framerate', String(fps * many), '-i', '-', '-an',
+        '-vf', (many > 1 ? `format=gbrp,tmix=frames=${many},select='eq(mod(n\\,${many})\\,${many - 1})',setpts=N/(${fps}*TB),` : '') + 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p', '-r', String(fps),
         '-c:v', 'libx264', '-preset', o.draft ? 'veryfast' : (o.preset || 'medium'), '-crf', String(o.crf || (o.draft ? 24 : 17)), '-tune', 'animation', '-threads', '2',
         '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-g', String(fps * 2), '-video_track_timescale', '90000', file], { stdio: ['pipe', 'inherit', 'inherit'] });
       const closed = new Promise((ok, no) => ff.on('close', c => c ? no(new Error('ffmpeg exit ' + c)) : ok()));
       for (let f = job.a; f < job.b; f++) {
-        for (let k = 0; k < job.n; k++) {
-          const t = job.n === 1 ? f / fps : clampTo((f + ((k + 0.5) / job.n - 0.5) * 0.5) / fps, f), buf = job.n === 1 && f === job.a && !jpg ? first : await shot(page, t, fmt);
-          if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-        }
+        const times = job.n === 1 ? [f / fps] : Array.from({ length: job.n }, (_, k) => clampTo((f + ((k + 0.5) / job.n - 0.5) * 0.5) / fps, f));
+        for (const one of canvas ? [times] : times.map(x => [x])) { const buf = canvas ? await picture(one) : await shot(page, one[0], fmt); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); }
         if (++done % 300 === 0) console.log(`  ${done}/${total} frames  ${(done / ((Date.now() - began) / 1000)).toFixed(1)} fps`);
       }
       ff.stdin.end(); await closed;
@@ -148,7 +173,7 @@ async function main() {
   const wav = ['mix.wav', 'narration.wav'].map(f => path.join(build, f)).find(f => fs.existsSync(f));
   const audio = o.audio === 'none' ? null : o.audio && o.audio !== true ? path.resolve(abs, o.audio) : wav;
   const cmd = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
-  if (audio) cmd.push('-ss', String(t0), '-t', String((f1 - f0) / fps), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2');
+  if (audio) cmd.push('-ss', String(t0), '-t', String((f1 - f0) / fps), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-ac', '2');
   cmd.push('-c:v', 'copy', '-movflags', '+faststart', out);
   execFileSync('ffmpeg', cmd, { stdio: 'inherit' });
   if (!o.keep) fs.rmSync(tmp, { recursive: true, force: true });

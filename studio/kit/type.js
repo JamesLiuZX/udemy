@@ -105,8 +105,10 @@ export function swap(s, target, html, at, { dur = 0.5, sfx = 'swipe' } = {}) {
 }
 
 /** Small credit line for a number or a picture: every claim on screen says where it came from. */
-export function source(s, html, at = 0.4, { until, x = 64, y, r } = {}) {
+/** plate: a colour behind the line, for when a drawing or a 3D object passes under it (true: the colour of the scene). */
+export function source(s, html, at = 0.4, { until, x = 64, y, r, plate } = {}) {
   const el = document.createElement('div'); el.className = 'src'; el.innerHTML = html; if (r !== undefined) { el.style.left = 'auto'; el.style.right = px2(r); } else el.style.left = px2(x); if (y !== undefined) { el.style.top = px2(y); el.style.bottom = 'auto'; }
+  if (plate) { el.style.background = plate === true ? 'var(--bg)' : plate; el.style.padding = '7px 16px 8px'; el.style.marginLeft = el.style.marginRight = '-16px'; }
   s.hud.appendChild(el); s.tl.from(el, { opacity: 0, x: -14, duration: 0.5 }, s.at(at)); if (until !== undefined) s.tl.to(el, { opacity: 0, duration: 0.25 }, s.at(until)); return el;
 }
 const px2 = v => (typeof v === 'number' ? v + 'px' : v);

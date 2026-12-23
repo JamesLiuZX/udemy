@@ -37,5 +37,13 @@ f5 = np.random.default_rng(SHOWN).integers(0, 2, size=(500, 2 * DAYS))[:, :DAYS]
 (HERE / "assets/five-hundred.json").write_text(json.dumps({"days": DAYS, "coins": 500, "best": round(float(b1.max()), 4), "winner": int(np.argmax(b1)), "bits": base64.b64encode(np.packbits(f5, axis=1).tobytes()).decode()}))
 print({k: v for k, v in out.items() if k not in ("flips", "bet")}); print("500 coins, same seed: best", round(float(b1.max()), 4), "over 20%:", int((b1 > .2).sum()))
 print("year one:", sorted(np.round(y1 * 100, 1))[::-1][:6], "...", sorted(np.round(y1 * 100, 1))[:4])
+# The 2,000 repeats behind the averages: the best coin of each run, its first year and its second, in tenths of a percent.
+from run import RUNS  # noqa: E402
+one, two = [], []
+for seed in range(RUNS):
+    r = paths(np.random.default_rng(10_000 + seed), 50); g1, g2 = r[:, DAYS] - 1, r[:, -1] / r[:, DAYS] - 1; w = int(np.argsort(-g1)[0]); one.append(int(round(float(g1[w]) * 1000))); two.append(int(round(float(g2[w]) * 1000)))
+i = next(i for i in range(RUNS) if (one[i], two[i]) == (round(float(y1[win]) * 1000), round(float(y2[win]) * 1000))); one.insert(0, one.pop(i)); two.insert(0, two.pop(i))       # the first dot looks like the run that the film shows
+assert abs(np.median(one) / 1000 - lab["summary"]["50"]["best_year_one"]) < 0.002 and abs(np.median(two) / 1000 - lab["summary"]["50"]["same_one_year_two"]) < 0.002
+(HERE / "assets/two-thousand.json").write_text(json.dumps({"y1": one, "y2": two}).replace(" ", ""))
 for c in (30,):
     s = out["flips"][c]; print("coin 30 first days:", s[:24], "first heads then tails at day", s.index("10") + 1)

@@ -4,15 +4,14 @@
 //   node studio/tools/stills.mjs episodes/<slug> --scenes thumbs.js                    -> build/thumbs/<scene>.jpg (1280x720, under 2 MB)
 //   node studio/tools/stills.mjs articles/<slug> --scenes figures.js --scale 1.5 --png -> build/figures/<scene>.png
 //   options: --format 5:2 | 16:9 | 9:16 | 4:5 | 1:1 | 3:2 | og   --only a,b   --width 1280 (final width)   --out dir   --sheet (all in one jpg, plus phone size)
-import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { execFileSync } from 'node:child_process';
-import { serve, ROOT } from '../engine/server.mjs'; import { args, openPage, episodeUrl, CHROME } from '../engine/render.mjs';
-const require = createRequire(import.meta.url), { chromium } = require(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright'));
+import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
+import { serve, ROOT } from '../engine/server.mjs'; import { args, openPage, episodeUrl, launch } from '../engine/render.mjs';
 
 const o = args(process.argv.slice(2)), dir = path.relative(ROOT, path.resolve(o._[0])).split(path.sep).join('/'), file = o.scenes || 'thumbs.js', name = path.basename(file, '.js');
-const { server, url } = await serve(), b = await chromium.launch({ args: CHROME });
+const { server, url } = await serve(); let b = await launch(1);
 let pg = await openPage(b, episodeUrl(url, dir, { ...o, scenes: file, still: '1' }), 1920, 1080, 1);
 const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, s: ep.scenes.map(s => ({ id: s.id, end: s.end })) })), thumbs = name.startsWith('thumb'), width = +(o.width || (thumbs ? 1280 : info.W * +(o.scale || 1))), k = Math.max(1, Math.ceil(width / info.W));
-if (k > 1) { await pg.close(); pg = await openPage(b, episodeUrl(url, dir, { ...o, scenes: file, still: '1' }), info.W, info.H, k); } else await pg.setViewportSize({ width: info.W, height: info.H });
+if (k > 1) { await b.close(); b = await launch(k); pg = await openPage(b, episodeUrl(url, dir, { ...o, scenes: file, still: '1' }), info.W, info.H, k); } else await pg.setViewportSize({ width: info.W, height: info.H });
 const out = path.resolve(o.out && o.out !== true ? o.out : path.join(ROOT, dir, 'build', name)); fs.mkdirSync(out, { recursive: true }); const pick = o.only ? String(o.only).split(',') : null, made = [];
 for (const s of info.s) { if (pick && !pick.includes(s.id)) continue; const t = s.end - 0.04; await pg.evaluate(async x => { await __prepare(x, x); await __seek(x); }, t); const tmp = path.join(out, `.${s.id}.png`), f = path.join(out, `${s.id}.${o.png ? 'png' : 'jpg'}`);
   fs.writeFileSync(tmp, Buffer.from((await pg.cdp.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false })).data, 'base64')); execFileSync('convert', [tmp, '-resize', `${width}x`, ...(o.png ? ['-define', 'png:compression-level=9'] : ['-sampling-factor', '4:4:4', '-quality', '90']), f]); fs.unlinkSync(tmp); made.push(f); }

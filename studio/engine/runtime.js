@@ -174,13 +174,16 @@ export class Scene {
     await Promise.all(this.loads);
     for (const f of this.afterFns) try { await f(); } catch (e) { this.fail(`scene "${this.id}" after(): ${e.stack || e}`); }
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
+    this.camMoves = gsap.getTweensOf([this.cam, this.driftV]).map(w => [w.startTime(), w.startTime() + w.duration()]).filter(([p, q]) => q > p);
   }
   unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);
     const c = this.cam, d = this.driftV, z = c.zoom * d.z;
-    put(this.world, 'transform', `translate(${this.W / 2}px,${this.H / 2}px) rotate(${c.rot}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`);
+    // While the camera moves, three hundredths of a degree more: Chromium then stops snapping lines of text to whole pixels, and a slow push no longer makes them hop.
+    const steady = this.camMoves?.some(([p, q]) => t > p && t < q) ? 0.03 : 0;
+    put(this.world, 'transform', `translate(${this.W / 2}px,${this.H / 2}px) rotate(${c.rot + steady}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`);
     this.t = t;
     for (const f of this.frameFns) f(t, tAbs - this.start);
   }

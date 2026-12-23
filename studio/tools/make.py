@@ -102,7 +102,7 @@ def make(ep: Path, a, lufs):
         save("film", film); save("film_sound", snd)
     elif done.get("film_sound") != snd:                                          # only the sound changed: put the new mix on the same picture
         tmp = out.with_suffix(".tmp.mp4")
-        if run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", b / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", tmp]): return "remux failed"
+        if run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", b / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "384k", "-ar", "48000", "-movflags", "+faststart", tmp]): return "remux failed"
         tmp.replace(out); save("film_sound", snd)
     print(f"  {out.relative_to(ROOT)}  {out.stat().st_size / 1e6:.1f} MB  {time.time() - began:.0f}s in all"); return "ok"
 
