@@ -1,0 +1,6 @@
+// node pdf.mjs in.html out.pdf   One page of paper for each .page in the file. Says so when something does not fit.
+import path from 'node:path'; import { createRequire } from 'node:module'; const { chromium } = createRequire('/opt/node22/lib/node_modules/')('playwright');
+const [src, out] = process.argv.slice(2), b = await chromium.launch(), p = await b.newPage({ viewport: { width: 794, height: 1123 } }); await p.goto('file://' + path.resolve(src)); await p.evaluate(() => document.fonts.ready);
+const bad = await p.evaluate(() => [...document.querySelectorAll('.page')].map((e, i) => { const f = e.querySelector('.foot').getBoundingClientRect(), r = e.getBoundingClientRect(), pad = parseFloat(getComputedStyle(e).paddingBottom); return { page: i + 1, spare: Math.round(r.bottom - pad - f.bottom), over: e.scrollHeight - e.clientHeight, gap: Math.round(f.top - (e.querySelector('.foot').previousElementSibling?.getBoundingClientRect().bottom ?? 0)) }; }));
+for (const q of bad) console.log(path.basename(out), `page ${q.page}: ${q.over > 0 || q.spare < 0 ? 'TOO LONG by ' + Math.max(q.over, -q.spare) + ' px' : 'fits, ' + q.gap + ' px to spare'}`);
+await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true }); await b.close(); process.exit(bad.some(q => q.over > 0 || q.spare < 0) ? 1 : 0);

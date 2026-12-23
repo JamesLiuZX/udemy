@@ -1,0 +1,21 @@
+MESSAGES FROM A PROJECT CHAT. A clinic that is changing its software. Written for practice, all invented.
+The reader is Dana, head of operations. She was not in this chat.
+
+Monday 11 January
+Tom (IT): Test import finished. 18,200 patient records, 312 failed. Mostly old phone numbers.
+Wei Ling (clinic manager): The front desk at Harbour Road has had no training yet. Go-live is still Monday 25 January, right?
+Marcus (supplier): For 25 January I need your final price list by Friday.
+Priya (project lead): Budget check: we have spent 42,000 of the 50,000.
+
+Tuesday 12 January
+Tom: Re-ran the import with a fix for the phone numbers. Only 41 failed. I can do those by hand.
+Wei Ling: Can we train the desk on Thursday 21 January? I need two agency people to cover. About 1,800.
+Marcus: Heads-up, text reminders are not in your package. They are 6,000 a year extra. Without them, patients only get email.
+Tom: Email only would hurt. Missed appointments fell from 11% to 7% last year when we moved reminders to text.
+
+Wednesday 13 January
+Priya: Correction on the budget. I had missed the licence invoice. We have spent 44,500.
+Wei Ling: Between us, Sam on the Harbour Road desk is off with stress again, please don't pass that on. That's why I'm so short.
+Marcus: I can hold your 25 January slot until noon on Thursday 14 January. After that the next one is 22 February.
+Tom: The old system's contract ends on 31 January. Extending it costs 3,900 a month.
+Priya: Dana has to approve the text reminders and the cover before I can confirm the slot. Marcus is still checking whether reminders could be added after go-live.

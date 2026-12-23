@@ -1,0 +1,28 @@
+TOLLIVER TENTS: THE PRACTICE FOLDER
+Course: Claude at Work
+
+Tolliver Tents rents out tents, tables and lights for weddings and fairs. You run the office.
+The company, the people, the shop on Mill Street and the clinic are invented. Any likeness is chance.
+
+It is Monday 1 March 2027, a little before nine.
+
+THE PAPERS
+1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3
+2-inbox.txt                         Twenty messages from the weekend. Lectures 1.3, 3.1
+3-week.csv                          Bookings and enquiries, 15 to 28 February. Lectures 1.3, 3.2
+4-warehouse-lease.txt               Nine pages of contract. Lectures 1.3, 3.5, 7.1, 7.2
+4-warehouse-lease-eight-pages.txt   The same contract without its last page. Lecture 7.2
+5-coffee-machine.txt                Another invented firm: a shop on Mill Street. Lectures 3.2, 3.4
+6-project-chat.txt                  And another: a clinic that is changing its software. Lecture 3.4
+7-spring-fair.txt                   A decision for you. Lecture 7.7
+8-january-report.txt                One page with eight mistakes in it. We put them there. Lecture 10.1
+8-january-sources.txt               The papers that the report was made from. Lecture 10.1
+
+THE REQUESTS
+request-1.txt, request-2.txt, request-7.txt, request-10.txt
+The words from the lectures, so that you don't have to type them.
+
+TWO WARNINGS
+- There are traps in these papers. That is what they are for: a name that changes half way through a line, a booking that is listed twice,
+  a page at the back that beats a page at the front.
+- One of the messages in the inbox is an advert with a line in it that talks to AI assistants. It is there on purpose. Such lines exist, and yours shouldn't follow them.

@@ -1,0 +1,20 @@
+@import url('../../../../studio/assets/fonts/fonts.css');
+@page { size: A4; margin: 0 }
+* { box-sizing: border-box }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+body { margin: 0; color: #17191e; background: #fff; font: 450 10.6pt/1.42 'Schibsted Grotesk', Arial, sans-serif }
+.page { width: 210mm; height: 297mm; padding: 15mm 16mm 13mm; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column }
+.page:last-child { page-break-after: auto }
+h1 { font: 600 40pt/0.98 'Shantell Sans'; letter-spacing: -.02em; margin: 0 0 3mm }
+h2 { font: 600 17pt/1.12 'Shantell Sans'; margin: 0 0 2mm }
+p { margin: 0 0 2.4mm } b { font-weight: 700 }
+.lead { font-size: 13pt; line-height: 1.38; max-width: 158mm; margin-bottom: 6mm }
+.foot { margin-top: auto; padding-top: 4mm; font-size: 8.2pt; line-height: 1.4; color: #565d66 }
+.red { color: #c2401f } .blue { color: #1d62c9 }
+.hl { background: linear-gradient(transparent 12%, #ffe45c 12% 88%, transparent 88%); padding: 0 1mm; margin: 0 -1mm }
+.say { font: 500 11.4pt/1.42 'Schibsted Grotesk'; border: .55mm solid #17191e; border-radius: 3mm; padding: 3mm 4mm; background: #fff }
+.write { border-bottom: .35mm solid #9aa2ab; height: 8.6mm }
+table { border-collapse: collapse; width: 100% } th { text-align: left; font-weight: 700; font-size: 9pt; color: #565d66; padding: 0 3mm 1.6mm 0; border-bottom: .55mm solid #17191e; vertical-align: bottom } td { padding: 2.6mm 3mm 2.6mm 0; border-bottom: .3mm solid #ccd2d9; vertical-align: top } tr:last-child td { border-bottom: 0 }
+.big { font: 600 22pt/1 'Shantell Sans' }
+.tick { display: inline-block; width: 5mm; height: 5mm; border: .55mm solid #17191e; border-radius: 1mm; flex: none; margin-top: .3mm }
+.art { position: absolute }
