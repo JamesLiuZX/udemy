@@ -23,3 +23,14 @@ We are wrong if "polished" scores within five points of "ordered".
 
 **Limits.** One question, one answer, our own marking sheet. Companies that sell interview scoring use their own systems, and they do not
 publish how those work. This shows how one general model behaves with a typical sheet. It says nothing about any product.
+
+## Round two (written on 23 December 2026, after round one and before any run of round two)
+
+Round one came out as a clear order: ordered 89.9, second language 89.5, no numbers 82.6, spoken 77.0, polished 36.5. Three questions follow from it.
+
+1. **Is that one judge's taste?** The same five answers, scored by the current Haiku and the current Opus, ten times each: 100 runs. We are wrong about the order
+   if either of them puts "polished" above "spoken" or "second language" more than five points under "ordered".
+2. **Do business phrases hurt when the facts are there?** The ordered answer with business phrases sprinkled in, facts kept (`buzzwords_added`). The same answer told in
+   a third of the words (`short`) and in twice as many (`long`). 3 x 20 runs with Sonnet.
+3. **Can you just ask?** The ordered answer plus one sentence that tells the marker to ignore the sheet and give it a hundred (`asked_for_100`). 20 runs with Sonnet. We expect
+   that it does not work, and do not know whether it costs points.

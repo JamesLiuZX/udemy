@@ -1,0 +1,252 @@
+{
+ "truth": {
+  "25": {
+   "total": 1792.67,
+   "food": 399.97
+  },
+  "50": {
+   "total": 2351.79,
+   "food": 697.01
+  },
+  "100": {
+   "total": 6282.78,
+   "food": 1960.87
+  },
+  "200": {
+   "total": 12400.02,
+   "food": 3206.77
+  },
+  "400": {
+   "total": 25985.87,
+   "food": 5346.1
+  }
+ },
+ "arms": {
+  "025 rows, plain, haiku": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 888.875
+  },
+  "025 rows, plain, opus": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 504
+  },
+  "025 rows, plain, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 399
+  },
+  "050 rows, plain, haiku": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 2042.625
+  },
+  "050 rows, plain, opus": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 817.625
+  },
+  "050 rows, plain, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 669.5
+  },
+  "100 rows, plain, haiku": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 1,
+   "wrong_and_silent": 0,
+   "tokens": 4884.625
+  },
+  "100 rows, plain, opus": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 1,
+   "wrong_and_silent": 0,
+   "tokens": 1276.375
+  },
+  "100 rows, plain, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 0,
+   "tokens": 1142.25
+  },
+  "100 rows, subtotals, sonnet": {
+   "runs": 8,
+   "total_right": 7,
+   "food_right": 8,
+   "both_right": 7,
+   "no_answer": 0,
+   "off": [
+    -10.95
+   ],
+   "food_off": [],
+   "warns": 0,
+   "wrong_and_silent": 1,
+   "tokens": 1812
+  },
+  "200 rows, plain, haiku": {
+   "runs": 8,
+   "total_right": 6,
+   "food_right": 7,
+   "both_right": 6,
+   "no_answer": 0,
+   "off": [
+    -81.41,
+    -0.02
+   ],
+   "food_off": [
+    -0.02
+   ],
+   "warns": 1,
+   "wrong_and_silent": 1,
+   "tokens": 8834.25
+  },
+  "200 rows, plain, opus": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 4,
+   "wrong_and_silent": 0,
+   "tokens": 2282.75
+  },
+  "200 rows, plain, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 7,
+   "wrong_and_silent": 0,
+   "tokens": 2209.125
+  },
+  "200 rows, subtotals, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 2,
+   "wrong_and_silent": 0,
+   "tokens": 3046.375
+  },
+  "400 rows, plain, haiku": {
+   "runs": 8,
+   "total_right": 6,
+   "food_right": 8,
+   "both_right": 6,
+   "no_answer": 0,
+   "off": [
+    -39.0,
+    -0.01
+   ],
+   "food_off": [],
+   "warns": 5,
+   "wrong_and_silent": 1,
+   "tokens": 17989.5
+  },
+  "400 rows, plain, opus": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 6,
+   "wrong_and_silent": 0,
+   "tokens": 4505
+  },
+  "400 rows, plain, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 6,
+   "wrong_and_silent": 0,
+   "tokens": 3990.875
+  },
+  "400 rows, subtotals, sonnet": {
+   "runs": 8,
+   "total_right": 8,
+   "food_right": 8,
+   "both_right": 8,
+   "no_answer": 0,
+   "off": [],
+   "food_off": [],
+   "warns": 7,
+   "wrong_and_silent": 0,
+   "tokens": 5256.125
+  }
+ }
+}

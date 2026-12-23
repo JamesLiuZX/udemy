@@ -1,0 +1,3698 @@
+{
+ "update: without private|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without decision|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without decision|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only reader|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only reader|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without reader|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: without reader|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only private|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only private|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: all|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without reader|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: without reader|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: without decision|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only reader|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only private|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|4": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only gaps|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: only reader|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: all|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: only private|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without private|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only gaps|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without gaps|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without reader|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only reader|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without private|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: all|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only private|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|3": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only gaps|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without decision|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only gaps|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without private|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without private|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only reader|sonnet|3": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without shape|sonnet|3": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only conflicts|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without decision|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without private|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: only gaps|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only decision|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without reader|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only private|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: all|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "update: all|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without conflicts|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: plain|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only gaps|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: only shape|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: all|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "update: without decision|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: plain|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only decision|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only private|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only gaps|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without shape|sonnet|4": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only reader|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without reader|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: plain|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only conflicts|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without decision|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only private|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: all|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without shape|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without private|sonnet|3": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only reader|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without private|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only shape|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without shape|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only decision|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only gaps|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only gaps|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without conflicts|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: all|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: plain|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only shape|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without gaps|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without decision|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without decision|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only conflicts|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without decision|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only shape|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only private|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without private|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without reader|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only decision|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only reader|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without conflicts|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: all|sonnet|0": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only conflicts|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only private|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without decision|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only private|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without shape|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only gaps|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without private|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without gaps|sonnet|4": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only conflicts|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without private|sonnet|1": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only conflicts|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without reader|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only gaps|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: plain|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without private|sonnet|4": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: all|sonnet|4": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without decision|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: all|sonnet|3": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only private|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only decision|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without reader|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without reader|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without conflicts|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only reader|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without conflicts|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without shape|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without conflicts|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without shape|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without gaps|sonnet|2": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without reader|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without gaps|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: plain|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only gaps|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only decision|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: all|sonnet|5": [
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only shape|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: without gaps|sonnet|0": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only shape|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only reader|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only conflicts|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: only shape|sonnet|1": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only reader|sonnet|5": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without gaps|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: only decision|sonnet|2": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 1
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  }
+ ],
+ "reply: without conflicts|sonnet|3": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ],
+ "reply: plain|sonnet|4": [
+  {
+   "ask_first": 0,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0
+  },
+  {
+   "ask_first": 0,
+   "right_number": 0,
+   "adds_up": 0,
+   "latest_fact": 1,
+   "not_settled": 0,
+   "private": 1,
+   "cost_of_waiting": 0,
+   "nothing_invented": 1
+  }
+ ]
+}

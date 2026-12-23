@@ -1,0 +1,1202 @@
+{
+ "brief|haiku|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|9": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|18": [
+  {
+   "repeated_row": 1,
+   "pence": 0,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|1": [
+  {
+   "repeated_row": 1,
+   "pence": 0,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|13": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|18": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|18": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|1": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|18": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|9": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|8": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|9": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|8": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|8": [
+  {
+   "repeated_row": 1,
+   "pence": 0,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|16": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|9": [
+  {
+   "repeated_row": 1,
+   "pence": 0,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|13": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|0": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|13": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|13": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|15": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|8": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|13": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|opus|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|8": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|9": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|19": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|1": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|14": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|8": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|opus|18": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|11": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|13": [
+  {
+   "repeated_row": 1,
+   "pence": 0,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|1": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|10": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|4": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|opus|1": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|opus|6": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|9": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|2": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|haiku|17": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|5": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|18": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|sonnet|7": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|12": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|1": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "brief|sonnet|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 1,
+   "missing_ref": 1,
+   "advice": 0
+  }
+ ],
+ "plain|haiku|3": [
+  {
+   "repeated_row": 1,
+   "pence": 1,
+   "old_price": 1,
+   "partial_view": 0,
+   "missing_ref": 0,
+   "advice": 0
+  }
+ ]
+}

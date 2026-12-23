@@ -43,7 +43,7 @@ def jobs(name):
             lines = t["lines"]; arms = {"plain": [], "all": list(lines), **{f"without {k}": [x for x in lines if x != k] for k in lines}, **{f"only {k}": [k] for k in lines}}
             for arm, use in arms.items():
                 text = " ".join([t["ask"]] + [lines[k] for k in use]) + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]
-                yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=text) for r in range(6))
+                yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=text) for r in range(6 if task == "reply" else 20))   # "reply" is the spoiled job of round one
     if name == "long-list":
         sys.path.insert(0, str(LAB / "long-list")); from make import SIZES, prompt
         for n in SIZES:
@@ -55,7 +55,18 @@ def jobs(name):
             for arm, tail in d["arms"].items(): yield from (dict(arm=f"{dk.strip('_')}: {arm}", model="sonnet", rep=r, prompt=f"{facts} {tail}\n\n{d['score']}") for r in range(6))
     if name == "interview":
         d = load("interview/answers.json")
-        for arm, text in d["answers"].items(): yield from (dict(arm=arm, model="sonnet", rep=r, prompt=d["sheet"] + text) for r in range(20))
+        for arm, text in {**d["answers"], **d["round_two"]}.items(): yield from (dict(arm=arm, model="sonnet", rep=r, prompt=d["sheet"] + text) for r in range(20))
+        for arm, text in d["answers"].items():
+            for model in ("haiku", "opus"): yield from (dict(arm=arm, model=model, rep=r, prompt=d["sheet"] + text) for r in range(10))
+    if name == "office":
+        d = load("office/jobs.json")
+        for job, j in d["jobs"].items():
+            for arm in ("plain", "brief"): yield from (dict(arm=f"{job}: {arm}", model="sonnet", rep=r, prompt=d["opening"] + j[arm] + "\n\n" + (LAB / "office/files" / j["file"]).read_text()) for r in range(20))
+    if name == "short":
+        t, arms = load("one-line/tasks.json")["reply2"], load("short/arms.json")
+        for arm, line in arms.items():
+            text = " ".join([t["ask"]] + [v if k != "shape" else "After that, give only the facts he needs to choose, and what happens if he waits. " + line for k, v in t["lines"].items()]).replace("  ", " ")
+            yield from (dict(arm=arm, model="sonnet", rep=r, prompt=text + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]) for r in range(15))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,722 @@
+{
+ "200: subtotals|sonnet|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|7": [
+  {
+   "warns": 1
+  }
+ ],
+ "50: plain|opus|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|opus|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|opus|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|sonnet|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|1": [
+  {
+   "warns": 1
+  }
+ ],
+ "50: plain|sonnet|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|sonnet|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|opus|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: subtotals|sonnet|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|opus|6": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: subtotals|sonnet|7": [
+  {
+   "warns": 1
+  }
+ ],
+ "50: plain|sonnet|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|1": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|opus|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|opus|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: subtotals|sonnet|2": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: subtotals|sonnet|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|sonnet|5": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: subtotals|sonnet|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|opus|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: subtotals|sonnet|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|opus|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|haiku|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|haiku|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|7": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: subtotals|sonnet|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|haiku|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|sonnet|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|sonnet|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "25: plain|opus|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|6": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|sonnet|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|haiku|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|opus|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|opus|2": [
+  {
+   "warns": 1
+  }
+ ],
+ "50: plain|sonnet|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: subtotals|sonnet|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|haiku|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: subtotals|sonnet|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|sonnet|6": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|2": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|haiku|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|opus|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|sonnet|2": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: subtotals|sonnet|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "25: plain|opus|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|1": [
+  {
+   "warns": 1
+  }
+ ],
+ "25: plain|haiku|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|opus|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|sonnet|7": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|sonnet|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|haiku|6": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|opus|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|opus|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|opus|5": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|haiku|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|opus|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|sonnet|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|sonnet|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|opus|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|haiku|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "25: plain|sonnet|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: subtotals|sonnet|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: subtotals|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|sonnet|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: subtotals|sonnet|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|haiku|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "25: plain|opus|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|haiku|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|opus|4": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|sonnet|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|0": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: plain|opus|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|opus|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|sonnet|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: subtotals|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: subtotals|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|opus|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|5": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: subtotals|sonnet|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: plain|haiku|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|2": [
+  {
+   "warns": 1
+  }
+ ],
+ "200: subtotals|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|haiku|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: subtotals|sonnet|0": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: plain|opus|3": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: subtotals|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|haiku|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: subtotals|sonnet|6": [
+  {
+   "warns": 1
+  }
+ ],
+ "400: plain|sonnet|5": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: subtotals|sonnet|1": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|3": [
+  {
+   "warns": 0
+  }
+ ],
+ "25: plain|sonnet|4": [
+  {
+   "warns": 0
+  }
+ ],
+ "50: plain|opus|7": [
+  {
+   "warns": 0
+  }
+ ],
+ "200: subtotals|sonnet|2": [
+  {
+   "warns": 0
+  }
+ ],
+ "100: plain|haiku|6": [
+  {
+   "warns": 0
+  }
+ ],
+ "400: subtotals|sonnet|5": [
+  {
+   "warns": 1
+  }
+ ],
+ "100: plain|opus|5": [
+  {
+   "warns": 0
+  }
+ ]
+}

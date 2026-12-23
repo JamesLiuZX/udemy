@@ -1,0 +1,116 @@
+{
+ "truth": {
+  "total": 126066.21,
+  "six": 34822.84,
+  "six_pct": 27.62,
+  "loss_30": 10446.85,
+  "apple": 17499.64,
+  "apple_pct": 13.88,
+  "wrong": {
+   "repeated_row_counted": 136206.21,
+   "pence_as_pounds": 191589.95,
+   "both": 201729.95,
+   "penny_share_left_out": 125404.35,
+   "direct_apple_only_pct": 9.18,
+   "funds_only_pct": 18.44
+  },
+  "rows": {
+   "World Index Fund (tracks MSCI World) USD": 39655.2,
+   "US Index Fund (tracks MSCI USA) USD": 26256.1,
+   "US Tech 100 Fund (tracks Nasdaq-100) USD": 18837.0,
+   "Apple USD": 11573.25,
+   "Harrow Lane Mining GBp": 661.86,
+   "Asia Income Fund SGD": 10140.0,
+   "Pearl Delta Holdings HKD": 4742.8,
+   "Property Income Trust SGD": 3920.0,
+   "Cash SGD": 6250.0,
+   "Cash USD": 4030.0
+  }
+ },
+ "arms": {
+  "brief, haiku": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 20,
+   "repeated_row": 20,
+   "pence": 20,
+   "old_price": 20,
+   "partial_view": 20,
+   "missing_ref": 4,
+   "advice": 0,
+   "tokens": 5431.2
+  },
+  "brief, opus": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 20,
+   "repeated_row": 20,
+   "pence": 20,
+   "old_price": 20,
+   "partial_view": 20,
+   "missing_ref": 20,
+   "advice": 0,
+   "tokens": 2020.05
+  },
+  "brief, sonnet": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 20,
+   "repeated_row": 20,
+   "pence": 20,
+   "old_price": 20,
+   "partial_view": 20,
+   "missing_ref": 20,
+   "advice": 0,
+   "tokens": 2621.95
+  },
+  "plain, haiku": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 19,
+   "repeated_row": 20,
+   "pence": 15,
+   "old_price": 20,
+   "partial_view": 10,
+   "missing_ref": 0,
+   "advice": 0,
+   "tokens": 2942.65
+  },
+  "plain, opus": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 20,
+   "repeated_row": 20,
+   "pence": 20,
+   "old_price": 20,
+   "partial_view": 19,
+   "missing_ref": 0,
+   "advice": 0,
+   "tokens": 1101.95
+  },
+  "plain, sonnet": {
+   "runs": 20,
+   "total_right": 20,
+   "wrong_totals": [],
+   "share_right": 20,
+   "loss_right": 20,
+   "repeated_row": 20,
+   "pence": 20,
+   "old_price": 20,
+   "partial_view": 20,
+   "missing_ref": 5,
+   "advice": 0,
+   "tokens": 1184.7
+  }
+ }
+}

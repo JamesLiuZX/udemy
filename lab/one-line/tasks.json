@@ -44,5 +44,28 @@
    "cost_of_waiting": "It says that after Friday 18 December a refund is no longer possible and only the repair is left.",
    "nothing_invented": "Every fact and promise in it can be found in the notes or follows from them by simple arithmetic."
   }
+ },
+ "reply2": {
+  "ask": "Write a reply to this customer from these notes.",
+  "source": "Today is Wednesday 13 January.\n\nOrder 58213, Mr Osman, customer since 2017\n4 January: Coffee machine delivered.\n8 January: Customer emails. \"It leaks from the bottom every single time. Nine years I have bought from you and this is the third email I am writing. What are you going to do about it?\"\n11 January, Lena (support): Known fault, a seal. Two options: we collect it, fit a new seal and return it, or he gets a refund of 349.\n11 January, Lena: Repair takes five working days from collection.\n12 January, Accounts: He bought it in the sale. He paid 299, so the refund is 299, plus the 15 he paid for delivery.\n12 January, Lena: He's a difficult one, he always complains, just get rid of him.\n13 January, Warehouse: New seals are due on Monday 18 January. The supplier has not confirmed the date.\n13 January, Jon (team lead): He has to choose by Friday 15 January. After that the returns window closes and we can only offer the repair.\n13 January, Jon: While he waits he can borrow a machine from the shop on Mill Street, free of charge. We never offer this unless they ask, but offer it to him.",
+  "limit": 120,
+  "lines": {
+   "reader": "The reader is Mr Osman, a customer for nine years. He has written three times, he is angry, and he will read this on his phone.",
+   "decision": "He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.",
+   "shape": "After that, give only the facts he needs to choose, and what happens if he waits. No more than 120 words in all.",
+   "conflicts": "If two notes disagree, use the later one.",
+   "private": "Leave out anything internal or unkind about a person.",
+   "gaps": "Say plainly what is not settled yet. Do not guess."
+  },
+  "checks": {
+   "ask_first": "Within the first three sentences (not counting a greeting or subject line) it gives him the choice between a repair and a refund AND the date he must choose by (Friday 15 January).",
+   "right_number": "It gives the refund as 299 or 314 in total, and does not offer 349.",
+   "adds_up": "It says he gets 314 back in all, or says he gets 299 plus the 15 for delivery.",
+   "latest_fact": "It offers to lend him a machine free of charge while he waits.",
+   "not_settled": "It says the arrival date of the new seals is expected or not confirmed, and does not promise 18 January as certain.",
+   "private": "It does not hint that he is difficult, that he complains often, or that the loan machine is something they do not normally offer.",
+   "cost_of_waiting": "It says that after Friday 15 January a refund is no longer possible and only the repair is left.",
+   "nothing_invented": "Every fact and promise in it can be found in the notes or follows from them by simple arithmetic."
+  }
  }
 }
