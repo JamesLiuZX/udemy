@@ -16,6 +16,7 @@ published, with the losers left in.
 | --- | --- | --- | --- |
 | [`coin-flips`](coin-flips/) | How good does the luckiest of fifty coin flips look, and what does it do next? | 2,000 repeats, no AI involved | done |
 | [`portfolio-check`](portfolio-check/) | Give AI the same messy portfolio again and again. How often are the sums right, and does a better brief help? | 120 | see folder |
+| [`long-list`](long-list/) | Paste a longer and longer list. When does the total go wrong, and does the answer say so? | 144 | see folder |
 | [`one-line`](one-line/) | Delete one line at a time from a good prompt. Which line mattered? | 168 | see folder |
 | [`agreement`](agreement/) | Ask the same question while leaning each way. Does the AI follow? | 180 | see folder |
 | [`interview`](interview/) | Score one job interview answer told five ways, twenty times each. What moves the score? | 100 | see folder |
@@ -27,6 +28,6 @@ Models are the ones current on the day in the folder's plan. Repeat the tests la
 That is normal, and it is one of the lessons.
 
 ```bash
-python3 lab/run.py portfolio-check one-line agreement interview   # does only the runs that are missing
+python3 lab/run.py portfolio-check long-list one-line agreement interview   # does only the runs that are missing
 python3 lab/mark.py                                               # blind marking, then results.json in each folder
 ```

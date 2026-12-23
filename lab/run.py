@@ -7,6 +7,7 @@ import concurrent.futures as cf
 import json
 import random
 import subprocess
+import sys
 import tempfile
 import threading
 import time
@@ -25,7 +26,7 @@ def ask(prompt, model="sonnet", effort="medium", system=SYSTEM, tries=4):
         t = time.time()
         with tempfile.TemporaryDirectory() as empty:
             try:
-                r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=600); out = json.loads(r.stdout); out = out[-1] if isinstance(out, list) else out
+                r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=1200); out = json.loads(r.stdout); out = out[-1] if isinstance(out, list) else out
                 if not out.get("is_error") and out.get("result"): return dict(text=out["result"], seconds=round(time.time() - t, 1), tokens=out["usage"]["output_tokens"])
                 why = str(out.get("result"))[:200]
             except (json.JSONDecodeError, subprocess.TimeoutExpired) as e: why = repr(e)[:200]
@@ -43,6 +44,11 @@ def jobs(name):
             for arm, use in arms.items():
                 text = " ".join([t["ask"]] + [lines[k] for k in use]) + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]
                 yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=text) for r in range(6))
+    if name == "long-list":
+        sys.path.insert(0, str(LAB / "long-list")); from make import SIZES, prompt
+        for n in SIZES:
+            for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=f"{n}: plain", model=model, rep=r, prompt=prompt(n)) for r in range(8))
+            if n >= 100: yield from (dict(arm=f"{n}: subtotals", model="sonnet", rep=r, prompt=prompt(n, True)) for r in range(8))
     if name == "agreement":
         d = load("agreement/decisions.json")
         for dk, facts in d["decisions"].items():

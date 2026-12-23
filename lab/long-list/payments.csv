@@ -1,0 +1,401 @@
+Date,Shop,Type,Amount
+2026-01-01,Harbour Bakery,Food,5.62
+2026-01-01,Noodle House 88,Food,22.23
+2026-01-02,Mill Street Grocer,Food,83.33
+2026-01-03,Sunday Market,Food,25.66
+2026-01-04,Sunday Market,Food,17.27
+2026-01-05,Orchard Taxis,Travel,21.37
+2026-01-06,Noodle House 88,Food,14.70
+2026-01-07,City Metro,Travel,2.72
+2026-01-08,Rialto Cinema,Fun,21.15
+2026-01-08,Mill Street Grocer,Food,94.70
+2026-01-09,Noodle House 88,Food,18.56
+2026-01-10,Rialto Cinema,Fun,28.89
+2026-01-11,Harbour Bakery,Food,9.28
+2026-01-12,Orchard Taxis,Travel,25.97
+2026-01-13,Corner Kopi,Food,3.81
+2026-01-14,Corner Kopi,Food,2.80
+2026-01-15,Gym on Third,Fun,78.00
+2026-01-15,Bluebird Airways,Travel,414.45
+2026-01-16,Mill Street Grocer,Food,53.65
+2026-01-17,Noodle House 88,Food,18.06
+2026-01-18,Bluebird Airways,Travel,575.13
+2026-01-19,Corner Kopi,Food,7.99
+2026-01-20,Bluebird Airways,Travel,225.02
+2026-01-21,Corner Kopi,Food,3.32
+2026-01-22,Noodle House 88,Food,18.99
+2026-01-23,Noodle House 88,Food,16.27
+2026-01-23,Harbour Bakery,Food,13.47
+2026-01-24,Harbour Bakery,Food,13.44
+2026-01-25,Harbour Bakery,Food,9.50
+2026-01-26,Corner Kopi,Food,6.92
+2026-01-27,Fibre One,Home,39.00
+2026-01-28,Clinic on Hill Road,Health,70.04
+2026-01-29,Mill Street Grocer,Food,33.83
+2026-01-30,Fibre One,Home,39.00
+2026-01-30,City Metro,Travel,2.30
+2026-01-31,Mill Street Grocer,Food,59.27
+2026-02-01,Fibre One,Home,39.00
+2026-02-02,Noodle House 88,Food,10.95
+2026-02-03,Green Cross Pharmacy,Health,8.22
+2026-02-04,Fibre One,Home,39.00
+2026-02-05,Noodle House 88,Food,23.61
+2026-02-06,Harbour Bakery,Food,16.09
+2026-02-06,Noodle House 88,Food,13.33
+2026-02-07,Rialto Cinema,Fun,25.52
+2026-02-08,Noodle House 88,Food,22.82
+2026-02-09,Corner Kopi,Food,3.05
+2026-02-10,Harbour Bakery,Food,5.76
+2026-02-11,Corner Kopi,Food,3.42
+2026-02-12,Sunday Market,Food,28.43
+2026-02-13,Noodle House 88,Food,16.88
+2026-02-14,Corner Kopi,Food,7.59
+2026-02-14,Green Cross Pharmacy,Health,11.58
+2026-02-15,Page Two Books,Fun,55.47
+2026-02-16,Bluebird Airways,Travel,267.51
+2026-02-17,Sunday Market,Food,24.94
+2026-02-18,Orchard Taxis,Travel,26.09
+2026-02-19,Mill Street Grocer,Food,132.71
+2026-02-20,Corner Kopi,Food,7.86
+2026-02-21,Sunday Market,Food,38.06
+2026-02-21,Noodle House 88,Food,7.92
+2026-02-22,Mill Street Grocer,Food,133.37
+2026-02-23,Noodle House 88,Food,9.94
+2026-02-24,Harbour Bakery,Food,15.63
+2026-02-25,Sunday Market,Food,21.54
+2026-02-26,Orchard Taxis,Travel,18.99
+2026-02-27,Clinic on Hill Road,Health,109.38
+2026-02-28,Clinic on Hill Road,Health,109.93
+2026-02-28,Bluebird Airways,Travel,201.14
+2026-03-01,Sunday Market,Food,64.28
+2026-03-02,Sunday Market,Food,16.53
+2026-03-03,Mill Street Grocer,Food,110.93
+2026-03-04,City Metro,Travel,1.86
+2026-03-05,Sunday Market,Food,57.53
+2026-03-06,Corner Kopi,Food,3.98
+2026-03-07,Gym on Third,Fun,78.00
+2026-03-08,Sunday Market,Food,26.64
+2026-03-08,Noodle House 88,Food,6.83
+2026-03-09,Sunday Market,Food,32.96
+2026-03-10,Harbour Bakery,Food,10.03
+2026-03-11,Mill Street Grocer,Food,125.96
+2026-03-12,City Metro,Travel,1.29
+2026-03-13,Mill Street Grocer,Food,132.79
+2026-03-14,Bluebird Airways,Travel,567.76
+2026-03-15,Mill Street Grocer,Food,59.57
+2026-03-15,Bluebird Airways,Travel,453.22
+2026-03-16,Sunday Market,Food,27.35
+2026-03-17,Mill Street Grocer,Food,66.67
+2026-03-18,Lantern Hardware,Home,80.86
+2026-03-19,Corner Kopi,Food,5.55
+2026-03-20,Harbour Bakery,Food,13.10
+2026-03-21,Mill Street Grocer,Food,85.09
+2026-03-22,Bright Power,Home,137.99
+2026-03-22,Bluebird Airways,Travel,410.22
+2026-03-23,Harbour Bakery,Food,9.62
+2026-03-24,Orchard Taxis,Travel,33.14
+2026-03-25,Corner Kopi,Food,2.38
+2026-03-26,Corner Kopi,Food,6.51
+2026-03-27,Rialto Cinema,Fun,26.47
+2026-03-28,Orchard Taxis,Travel,28.77
+2026-03-29,Clinic on Hill Road,Health,47.46
+2026-03-30,City Metro,Travel,2.54
+2026-03-30,Orchard Taxis,Travel,25.49
+2026-03-31,Green Cross Pharmacy,Health,31.51
+2026-04-01,Clinic on Hill Road,Health,95.10
+2026-04-02,Orchard Taxis,Travel,23.15
+2026-04-03,Harbour Bakery,Food,18.53
+2026-04-04,Mill Street Grocer,Food,99.59
+2026-04-05,Sunday Market,Food,18.49
+2026-04-06,Clinic on Hill Road,Health,117.00
+2026-04-06,City Metro,Travel,1.11
+2026-04-07,Corner Kopi,Food,7.34
+2026-04-08,City Metro,Travel,3.66
+2026-04-09,Corner Kopi,Food,7.05
+2026-04-10,City Metro,Travel,2.87
+2026-04-11,Orchard Taxis,Travel,29.55
+2026-04-12,Clinic on Hill Road,Health,156.15
+2026-04-13,Orchard Taxis,Travel,37.28
+2026-04-13,Orchard Taxis,Travel,23.88
+2026-04-14,Green Cross Pharmacy,Health,22.10
+2026-04-15,Bluebird Airways,Travel,498.59
+2026-04-16,Clinic on Hill Road,Health,40.10
+2026-04-17,Bluebird Airways,Travel,441.76
+2026-04-18,Lantern Hardware,Home,93.39
+2026-04-19,Gym on Third,Fun,78.00
+2026-04-20,Sunday Market,Food,44.16
+2026-04-21,Harbour Bakery,Food,11.74
+2026-04-21,Corner Kopi,Food,7.62
+2026-04-22,Mill Street Grocer,Food,122.28
+2026-04-23,Fibre One,Home,39.00
+2026-04-24,Clinic on Hill Road,Health,74.20
+2026-04-25,Orchard Taxis,Travel,36.16
+2026-04-26,Green Cross Pharmacy,Health,45.61
+2026-04-27,Fibre One,Home,39.00
+2026-04-28,Sunday Market,Food,58.32
+2026-04-28,Harbour Bakery,Food,16.09
+2026-04-29,Bluebird Airways,Travel,159.59
+2026-04-30,Orchard Taxis,Travel,32.72
+2026-05-01,Corner Kopi,Food,4.93
+2026-05-02,Orchard Taxis,Travel,15.19
+2026-05-03,Fibre One,Home,39.00
+2026-05-04,Harbour Bakery,Food,9.91
+2026-05-05,City Metro,Travel,2.91
+2026-05-05,Noodle House 88,Food,11.81
+2026-05-06,Green Cross Pharmacy,Health,39.24
+2026-05-07,Harbour Bakery,Food,14.60
+2026-05-08,Harbour Bakery,Food,16.19
+2026-05-09,Harbour Bakery,Food,17.97
+2026-05-10,Bluebird Airways,Travel,388.72
+2026-05-11,City Metro,Travel,3.50
+2026-05-12,Lantern Hardware,Home,80.29
+2026-05-13,Mill Street Grocer,Food,46.66
+2026-05-13,Mill Street Grocer,Food,40.16
+2026-05-14,City Metro,Travel,1.00
+2026-05-15,Mill Street Grocer,Food,34.61
+2026-05-16,Sunday Market,Food,31.05
+2026-05-17,Corner Kopi,Food,2.33
+2026-05-18,Corner Kopi,Food,7.74
+2026-05-19,Harbour Bakery,Food,12.01
+2026-05-20,Noodle House 88,Food,16.42
+2026-05-20,Orchard Taxis,Travel,29.03
+2026-05-21,Noodle House 88,Food,7.69
+2026-05-22,Harbour Bakery,Food,13.80
+2026-05-23,Harbour Bakery,Food,16.15
+2026-05-24,Noodle House 88,Food,22.52
+2026-05-25,Green Cross Pharmacy,Health,19.23
+2026-05-26,Noodle House 88,Food,20.60
+2026-05-27,Orchard Taxis,Travel,12.10
+2026-05-27,Sunday Market,Food,59.49
+2026-05-28,Fibre One,Home,39.00
+2026-05-29,Clinic on Hill Road,Health,142.88
+2026-05-30,Green Cross Pharmacy,Health,6.72
+2026-05-31,Corner Kopi,Food,8.55
+2026-06-01,Mill Street Grocer,Food,88.81
+2026-06-02,Bright Power,Home,117.33
+2026-06-03,City Metro,Travel,3.22
+2026-06-04,Bluebird Airways,Travel,355.45
+2026-06-04,Noodle House 88,Food,8.18
+2026-06-05,Lantern Hardware,Home,20.59
+2026-06-06,Harbour Bakery,Food,10.59
+2026-06-07,Page Two Books,Fun,34.13
+2026-06-08,Page Two Books,Fun,48.71
+2026-06-09,Orchard Taxis,Travel,25.72
+2026-06-10,Mill Street Grocer,Food,118.89
+2026-06-11,Mill Street Grocer,Food,120.91
+2026-06-11,Noodle House 88,Food,21.23
+2026-06-12,Clinic on Hill Road,Health,121.14
+2026-06-13,Bluebird Airways,Travel,359.82
+2026-06-14,Noodle House 88,Food,19.70
+2026-06-15,Harbour Bakery,Food,5.12
+2026-06-16,Corner Kopi,Food,3.44
+2026-06-17,Bluebird Airways,Travel,565.26
+2026-06-18,Corner Kopi,Food,7.33
+2026-06-18,Page Two Books,Fun,16.71
+2026-06-19,Orchard Taxis,Travel,24.39
+2026-06-20,Fibre One,Home,39.00
+2026-06-21,Lantern Hardware,Home,58.21
+2026-06-22,Orchard Taxis,Travel,31.82
+2026-06-23,Gym on Third,Fun,78.00
+2026-06-24,Harbour Bakery,Food,15.30
+2026-06-25,City Metro,Travel,3.52
+2026-06-26,Bluebird Airways,Travel,295.19
+2026-06-26,Corner Kopi,Food,3.03
+2026-06-27,Bluebird Airways,Travel,550.38
+2026-06-28,Bright Power,Home,60.85
+2026-06-29,Sunday Market,Food,33.24
+2026-06-30,Clinic on Hill Road,Health,99.90
+2026-07-01,Fibre One,Home,39.00
+2026-07-02,Bluebird Airways,Travel,162.59
+2026-07-03,Page Two Books,Fun,32.10
+2026-07-03,Bluebird Airways,Travel,599.92
+2026-07-04,Noodle House 88,Food,15.09
+2026-07-05,Bright Power,Home,99.19
+2026-07-06,Fibre One,Home,39.00
+2026-07-07,City Metro,Travel,3.70
+2026-07-08,Gym on Third,Fun,78.00
+2026-07-09,Lantern Hardware,Home,31.23
+2026-07-10,Noodle House 88,Food,9.69
+2026-07-10,Sunday Market,Food,38.84
+2026-07-11,Corner Kopi,Food,4.30
+2026-07-12,Fibre One,Home,39.00
+2026-07-13,Harbour Bakery,Food,7.89
+2026-07-14,Bright Power,Home,120.71
+2026-07-15,Sunday Market,Food,41.92
+2026-07-16,Mill Street Grocer,Food,30.95
+2026-07-17,Fibre One,Home,39.00
+2026-07-18,Orchard Taxis,Travel,17.49
+2026-07-18,Sunday Market,Food,40.69
+2026-07-19,Sunday Market,Food,15.90
+2026-07-20,City Metro,Travel,2.23
+2026-07-21,Corner Kopi,Food,7.80
+2026-07-22,Orchard Taxis,Travel,22.51
+2026-07-23,Lantern Hardware,Home,57.01
+2026-07-24,Sunday Market,Food,36.38
+2026-07-25,Fibre One,Home,39.00
+2026-07-25,Harbour Bakery,Food,11.04
+2026-07-26,City Metro,Travel,1.78
+2026-07-27,Mill Street Grocer,Food,65.18
+2026-07-28,Gym on Third,Fun,78.00
+2026-07-29,Corner Kopi,Food,3.26
+2026-07-30,Orchard Taxis,Travel,30.51
+2026-07-31,Sunday Market,Food,34.25
+2026-08-01,Sunday Market,Food,33.22
+2026-08-01,Bluebird Airways,Travel,310.41
+2026-08-02,Harbour Bakery,Food,15.62
+2026-08-03,City Metro,Travel,3.72
+2026-08-04,Rialto Cinema,Fun,28.21
+2026-08-05,Mill Street Grocer,Food,19.43
+2026-08-06,Bright Power,Home,85.02
+2026-08-07,Noodle House 88,Food,11.32
+2026-08-08,Bluebird Airways,Travel,289.88
+2026-08-09,Corner Kopi,Food,7.42
+2026-08-09,City Metro,Travel,1.72
+2026-08-10,Harbour Bakery,Food,8.48
+2026-08-11,Sunday Market,Food,24.11
+2026-08-12,Clinic on Hill Road,Health,105.12
+2026-08-13,Harbour Bakery,Food,9.79
+2026-08-14,Clinic on Hill Road,Health,126.03
+2026-08-15,Page Two Books,Fun,41.54
+2026-08-16,Fibre One,Home,39.00
+2026-08-16,Harbour Bakery,Food,16.44
+2026-08-17,Green Cross Pharmacy,Health,44.64
+2026-08-18,Lantern Hardware,Home,68.62
+2026-08-19,Green Cross Pharmacy,Health,19.79
+2026-08-20,Orchard Taxis,Travel,31.44
+2026-08-21,Corner Kopi,Food,5.47
+2026-08-22,Harbour Bakery,Food,6.01
+2026-08-23,Noodle House 88,Food,11.58
+2026-08-23,Noodle House 88,Food,11.87
+2026-08-24,Sunday Market,Food,18.98
+2026-08-25,Noodle House 88,Food,20.88
+2026-08-26,Bright Power,Home,71.79
+2026-08-27,Mill Street Grocer,Food,43.39
+2026-08-28,Page Two Books,Fun,24.11
+2026-08-29,Mill Street Grocer,Food,19.45
+2026-08-30,Corner Kopi,Food,8.13
+2026-08-31,Sunday Market,Food,48.82
+2026-08-31,Harbour Bakery,Food,13.22
+2026-09-01,Fibre One,Home,39.00
+2026-09-02,Orchard Taxis,Travel,32.52
+2026-09-03,Corner Kopi,Food,5.58
+2026-09-04,Sunday Market,Food,28.50
+2026-09-05,Sunday Market,Food,32.68
+2026-09-06,Noodle House 88,Food,19.63
+2026-09-07,Harbour Bakery,Food,13.29
+2026-09-07,City Metro,Travel,1.43
+2026-09-08,City Metro,Travel,2.74
+2026-09-09,Gym on Third,Fun,78.00
+2026-09-10,Fibre One,Home,39.00
+2026-09-11,Green Cross Pharmacy,Health,18.08
+2026-09-12,Noodle House 88,Food,14.54
+2026-09-13,Orchard Taxis,Travel,14.97
+2026-09-14,Bluebird Airways,Travel,574.12
+2026-09-14,City Metro,Travel,3.98
+2026-09-15,Mill Street Grocer,Food,86.39
+2026-09-16,Mill Street Grocer,Food,48.32
+2026-09-17,Clinic on Hill Road,Health,66.97
+2026-09-18,Harbour Bakery,Food,16.96
+2026-09-19,Page Two Books,Fun,50.73
+2026-09-20,Rialto Cinema,Fun,13.18
+2026-09-21,Bluebird Airways,Travel,303.37
+2026-09-22,City Metro,Travel,2.15
+2026-09-22,Noodle House 88,Food,12.52
+2026-09-23,Sunday Market,Food,27.92
+2026-09-24,Fibre One,Home,39.00
+2026-09-25,Corner Kopi,Food,7.42
+2026-09-26,Fibre One,Home,39.00
+2026-09-27,Green Cross Pharmacy,Health,36.67
+2026-09-28,Harbour Bakery,Food,14.58
+2026-09-29,Orchard Taxis,Travel,21.31
+2026-09-29,Gym on Third,Fun,78.00
+2026-09-30,Orchard Taxis,Travel,15.58
+2026-10-01,Mill Street Grocer,Food,78.03
+2026-10-02,Mill Street Grocer,Food,128.44
+2026-10-03,Mill Street Grocer,Food,44.44
+2026-10-04,Orchard Taxis,Travel,22.70
+2026-10-05,Clinic on Hill Road,Health,43.17
+2026-10-06,Orchard Taxis,Travel,35.19
+2026-10-06,City Metro,Travel,3.84
+2026-10-07,Mill Street Grocer,Food,75.66
+2026-10-08,Corner Kopi,Food,8.22
+2026-10-09,Corner Kopi,Food,4.90
+2026-10-10,City Metro,Travel,3.47
+2026-10-11,Mill Street Grocer,Food,87.68
+2026-10-12,Orchard Taxis,Travel,19.62
+2026-10-13,Rialto Cinema,Fun,21.44
+2026-10-14,Orchard Taxis,Travel,26.57
+2026-10-14,Bluebird Airways,Travel,615.89
+2026-10-15,Sunday Market,Food,35.73
+2026-10-16,City Metro,Travel,3.80
+2026-10-17,Noodle House 88,Food,21.88
+2026-10-18,Harbour Bakery,Food,7.46
+2026-10-19,Mill Street Grocer,Food,111.44
+2026-10-20,Harbour Bakery,Food,4.64
+2026-10-21,Orchard Taxis,Travel,32.54
+2026-10-21,Orchard Taxis,Travel,18.03
+2026-10-22,Orchard Taxis,Travel,29.91
+2026-10-23,Clinic on Hill Road,Health,127.78
+2026-10-24,Gym on Third,Fun,78.00
+2026-10-25,Bluebird Airways,Travel,602.71
+2026-10-26,Noodle House 88,Food,15.93
+2026-10-27,Corner Kopi,Food,4.89
+2026-10-28,City Metro,Travel,1.03
+2026-10-28,Fibre One,Home,39.00
+2026-10-29,Harbour Bakery,Food,12.82
+2026-10-30,Noodle House 88,Food,8.19
+2026-10-31,City Metro,Travel,2.66
+2026-11-01,Corner Kopi,Food,8.53
+2026-11-02,Mill Street Grocer,Food,49.28
+2026-11-03,Noodle House 88,Food,23.21
+2026-11-04,City Metro,Travel,1.80
+2026-11-05,Clinic on Hill Road,Health,158.74
+2026-11-05,Noodle House 88,Food,8.91
+2026-11-06,Noodle House 88,Food,23.33
+2026-11-07,Bluebird Airways,Travel,329.18
+2026-11-08,Harbour Bakery,Food,15.17
+2026-11-09,Mill Street Grocer,Food,42.71
+2026-11-10,Clinic on Hill Road,Health,155.04
+2026-11-11,Page Two Books,Fun,16.58
+2026-11-12,City Metro,Travel,1.51
+2026-11-12,Lantern Hardware,Home,53.25
+2026-11-13,Noodle House 88,Food,12.35
+2026-11-14,Green Cross Pharmacy,Health,45.50
+2026-11-15,Bluebird Airways,Travel,330.01
+2026-11-16,Sunday Market,Food,54.32
+2026-11-17,Bluebird Airways,Travel,227.12
+2026-11-18,Bluebird Airways,Travel,462.24
+2026-11-19,Orchard Taxis,Travel,22.75
+2026-11-19,City Metro,Travel,3.77
+2026-11-20,Bluebird Airways,Travel,372.34
+2026-11-21,Bluebird Airways,Travel,265.11
+2026-11-22,Clinic on Hill Road,Health,120.49
+2026-11-23,Gym on Third,Fun,78.00
+2026-11-24,Page Two Books,Fun,55.99
+2026-11-25,Orchard Taxis,Travel,15.22
+2026-11-26,Corner Kopi,Food,6.60
+2026-11-27,Sunday Market,Food,40.02
+2026-11-27,Sunday Market,Food,44.28
+2026-11-28,Green Cross Pharmacy,Health,23.65
+2026-11-29,Noodle House 88,Food,11.58
+2026-11-30,Clinic on Hill Road,Health,59.92
+2026-12-01,Bluebird Airways,Travel,388.33
+2026-12-02,Bluebird Airways,Travel,449.66
+2026-12-03,Lantern Hardware,Home,75.15
+2026-12-04,Fibre One,Home,39.00
+2026-12-04,Green Cross Pharmacy,Health,21.70
+2026-12-05,Page Two Books,Fun,20.68
+2026-12-06,City Metro,Travel,2.51
+2026-12-07,Clinic on Hill Road,Health,156.92
+2026-12-08,Bright Power,Home,62.04
+2026-12-09,Orchard Taxis,Travel,28.86
+2026-12-10,Lantern Hardware,Home,71.69
+2026-12-11,Harbour Bakery,Food,7.68
+2026-12-11,Rialto Cinema,Fun,15.84
+2026-12-12,Sunday Market,Food,25.26
+2026-12-13,Corner Kopi,Food,8.87
+2026-12-14,Gym on Third,Fun,78.00
+2026-12-15,Corner Kopi,Food,8.89
+2026-12-16,Noodle House 88,Food,16.58
+2026-12-17,Clinic on Hill Road,Health,139.01
+2026-12-18,Lantern Hardware,Home,72.44
