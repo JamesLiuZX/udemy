@@ -1,5 +1,5 @@
 ---
-title: "This coin made 44% in one year"
+title: "We flipped this coin for a year. It made 44%"
 titles:
   - "93% of professionals lost to a list. Here is why"
   - "Fifty coins explain index funds better than any chart"
@@ -29,7 +29,7 @@ sources:
   S8: {what: "Vanguard, 50 years, 50 facts: indexing since 1976", url: "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html", accessed: 2026-12-23}
 ---
 
-This coin made 44% in one year. It is a coin.
+Number 30 made 44% in one year. Number 30 is a coin.
 
 In our test, we gave fifty fair coins a trading account each. Every working day for a year, we flipped them all. Heads, the account went up 1%. Tails, it went down 1%. Then we lined them up and picked the best one. Number 30.
 

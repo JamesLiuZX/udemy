@@ -202,6 +202,17 @@ export function watchChanges(root) {
   return () => { const rec = seen.takeRecords(), yes = drew || !!root.querySelector('video') || rec.some(r => !same(r)); drew = false; return yes; };
 }
 
+/** A computer voice is named on screen in the first ten seconds, in every film and clip, without anybody having to remember it
+ *  (docs/research-2026-12/15, section 5.2). A person's own recording gets no label. def.voiceLabel can move it: {at, dur, x, y, text}. */
+function voiceLabel(ep) {
+  const v = ep.timing.voice; if (ep.timing.still || !v || !v.engine || ['recorded', 'silent', 'none'].includes(v.engine)) return;
+  const tall = ep.H > ep.W, o = { at: 1, dur: 7.5, y: tall ? 170 : 14, text: v.copy_of ? `Computer copy of ${v.copy_of}'s voice` : ep.timing.scenes.some(s => (s.words || []).some(w => w.who)) ? 'Computer voices' : 'Computer voice', ...ep.def.voiceLabel };
+  const el = document.createElement('div'); el.className = 'voice-label'; el.textContent = o.text;
+  el.style.cssText = `position:absolute;${o.x === undefined ? 'right:56px' : `left:${o.x}px`};top:${o.y}px;padding:0 16px;height:${tall ? 60 : 46}px;line-height:${tall ? 58 : 44}px;font:600 ${tall ? 36 : 28}px/${tall ? 58 : 44}px var(--f-body);background:#fff;color:#14161a;border:2px solid rgba(20,22,26,.16);border-radius:6px;opacity:0`;
+  ep.over.appendChild(el); const prev = ep.overlayFrame;
+  ep.overlayFrame = t => { if (prev) prev(t); const p = Math.min(1, Math.max(0, (t - o.at) / 0.3), Math.max(0, (o.at + o.dur - t) / 0.3)), q = String(+p.toFixed(3)); if (el._o !== q) { el._o = q; el.style.opacity = q; } };
+}
+
 export class Episode {
   constructor({ slug, def, timing, format }) {
     this.slug = slug; this.def = def; this.timing = timing;
@@ -238,7 +249,7 @@ export class Episode {
       if (b >= t0 - 0.05 && a <= t1 + 0.05) jobs.push(s.mount()); else if (s.mounted) s.unmount();
     }
     await Promise.all(jobs);
-    if (this.def.overlay && !this._ov) { this._ov = true; await this.def.overlay(this); }
+    if (!this._ov) { this._ov = true; if (this.def.overlay) await this.def.overlay(this); voiceLabel(this); }
   }
   async seek(t) {
     let pair = null;

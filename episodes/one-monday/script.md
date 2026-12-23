@@ -3,8 +3,8 @@ id: one-monday
 title: "Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests"
 titles:
   - "Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests"
-  - "I Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide"
-  - "Claude for Work: Full Beginner's Guide (4 Real Jobs, 200 Tests)"
+  - "We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide"
+  - "Claude at Work: 4 Office Jobs, 200 Tests, Every Miss Shown"
 promise: "After this you can hand Claude four ordinary office jobs, and you know the three places where the answer lets you down."
 verified: false
 duration_target: 13
@@ -199,8 +199,14 @@ So ask for them. "Give the clause and the page for every answer, and quote the w
 ## scanner {lead: 0.3, tail: 0.6}
 Then we had a nasty idea. What if page nine had never gone through the scanner? We cut it off, and asked again.
 
-MISSING_RESULT
-> see: nine pages go through a scanner, and the last one sticks to the glass. Eight come out. The answer builds itself from those eight.
+We thought it'd walk straight into the wall. [pause 0.3] [[saw]] It didn't. All twenty runs told us that a page was missing, and that it might change everything.
+
+But look where they told us. [[top]] First line, in bold: the thirtieth of September. That's the wrong date. The bit about the missing page came after it. [pause 0.3] Twenty times out of twenty.
+
+So if you're in a hurry, and you stop at the date, you've just missed the most useful sentence in the whole answer.
+
+[[ask]] You can turn it round. "First tell me if anything is missing from what I gave you." Twenty out of twenty, right at the top.
+> see: nine pages go through a scanner, and the last one sticks to the glass. Eight come out. The answer builds itself from those eight: the bold line first, big and calm, and the warning below it, off the bottom of the screen until the camera scrolls. Then the two blocks change places.
 > sound: a scanner, nine passes. The ninth is empty.
 > source: L4
 

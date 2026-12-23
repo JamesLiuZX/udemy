@@ -28,7 +28,7 @@ description: |
   - A one-page check that catches the mistakes AI makes, and a one-page rule sheet on what never to paste
   - Your own before-and-after time sheet, so you never have to take our word for it
 
-  **What makes it different.** We ran the first four jobs fifty times each before we filmed them, and you see the scores. A plain question already gets most of the work right. This course is about the rest: the private line that turned up in every answer, the page number that was missing, the sum that got cut to save space. You see each of them happen, and you learn the sentence that stops it.
+  **What makes it different.** We ran the first four jobs two hundred times before we filmed them, and you see the scores. A plain question already gets most of the work right. This course is about the rest: the private line that turned up in every answer, the page number that was missing, the sum that got cut to save space. You see each of them happen, and you learn the sentence that stops it.
 
   **One small company runs through the whole course.** Tolliver Tents rents out tents, tables and lights. It is invented, and so is its chaos. You get all of its files, so you can do every job yourself, with nothing private at risk.
 
@@ -178,7 +178,7 @@ sections:
     goal: "Workflow 7, a contract with page references. Workflow 8, a brief whose sources you opened."
     lectures:
       - {id: "7.1", title: "Workflow 7: nine pages, four answers, every page number", duration: 7}
-      - {id: "7.2", title: "Page 6 says three months. Page 9 says six", duration: 6}
+      - {id: "7.2", title: "Page 6 says three months. Page 9 says six", duration: 5}
       - {id: "7.3", title: "What to ask when you are not a lawyer", duration: 6, status: planned}
       - {id: "7.4", title: "Two versions, one changed line", duration: 5, status: planned}
       - {id: "7.5", title: "Workflow 8: a research brief with sources you opened", duration: 8, status: planned}

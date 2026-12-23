@@ -1,10 +1,10 @@
 ---
 id: ai-interview
-title: "The Only AI Interview Guide You Need in 2027 (We Scored 360 Answers)"
+title: "Same Person, Same Job, 90 or 36: AI Interviews Explained"
 titles:
-  - "The Only AI Interview Guide You Need in 2027 (We Scored 360 Answers)"
   - "Same Person, Same Job, 90 or 36: AI Interviews Explained"
-  - "HireVue and AI Interviews Explained: 360 Answers, Scored"
+  - "AI Interviews Explained: We Scored 360 Answers"
+  - "How to Answer an AI Interview in 2027: Full Guide (360 Answers Scored)"
 promise: "After this you will know what an AI interviewer can see, what moved the score in our 360 runs, and how to build one good answer tonight."
 verified: false
 duration_target: 11

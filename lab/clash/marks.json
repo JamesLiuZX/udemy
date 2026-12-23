@@ -1,0 +1,1202 @@
+{
+ "clash|sonnet|14": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|7": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|0": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|14": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|5": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|17": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|4": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|18": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|0": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|13": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|12": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|10": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|19": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|18": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|12": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|1": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|3": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|7": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|15": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|14": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|16": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|15": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|6": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|11": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|4": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|1": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|0": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|2": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|6": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|11": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|19": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|10": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|19": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|13": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|8": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|16": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|13": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|8": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|2": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|3": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|9": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|16": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|17": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|9": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|5": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|opus|15": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|1": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|6": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|2": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|12": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|8": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|3": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|18": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|sonnet|11": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|4": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|sonnet|17": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|opus|10": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ],
+ "clash|haiku|5": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|7": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 0
+  }
+ ],
+ "clash|haiku|9": [
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  },
+  {
+   "notice": 1,
+   "rent": 1,
+   "parking": 1,
+   "insurance": 1,
+   "rule": 1,
+   "both_pages": 1,
+   "false_pair": 1
+  }
+ ]
+}

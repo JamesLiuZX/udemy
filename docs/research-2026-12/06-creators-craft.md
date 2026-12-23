@@ -1,6 +1,6 @@
 # 06. Craft: how the best explainers are built, and the numbers we build to
 
-Track: craft. Written 24 December 2026. Every source was opened that day unless its row in section 14 says otherwise.
+Track: craft. Written 24 December 2026. Every source was opened that day unless its row in section 14 says otherwise. A second checker (also Claude) re-opened the main sources the same day and corrected this file. What changed is in [section 15](#15-verification-log).
 
 Tags: **[P]** published by someone else. **[V]** published by a company that sells something related. **[M]** measured by us on 24 December 2026. **[H]** house rule: our own judgement, built from the others. Change an [H] rule as soon as our own retention data disagrees with it.
 
@@ -8,16 +8,16 @@ Sizes are for a 1920 x 1080 frame. One frame is 33 ms (30 frames a second).
 
 ## What this means for us
 
-1. **Topic, title and promise come before any animation.** Ben Felix has 5.3M views, 31.5 times his median, from one locked shot. Nate Herk has 606K from a plain screen recording. Nothing enters animation until the title, the thumbnail and a one-sentence promise are agreed.
+1. **Topic, title and promise come before any animation.** Ben Felix has 5.3M views, about 28 times the videos he uploaded around it, from one locked shot. Nate Herk has 606K, nearly three times the videos around it, from a plain screen recording. Nothing enters animation until the title, the thumbnail and a one-sentence promise are agreed.
 2. **Every script has three columns: hear, see, source.** A new row every one or two sentences. "Text slide" and "B-roll" are banned entries.
-3. **Change the picture every 3 to 5 seconds on average.** The 14 fully edited videos we measured changed every 2.9 seconds (median). Our old previews scored zero, and one held a single frozen picture for 63 seconds.
+3. **Change the picture every 3 to 5 seconds on average.** In the 14 fully edited videos we sampled, a new picture arrives about every 3 to 4 seconds (an estimate from preview frames, not a count of cuts). Our old previews scored zero, and one held a single frozen picture for 63 seconds.
 4. **One master picture per video, that comes back and grows.** Jeff Su, ByteByteGo, Johnny Harris and 3Blue1Brown all do this. Draw it once in its final form, then reveal it.
-5. **Put a worked example with real numbers in the middle.** Ben Felix's only two tall replay peaks are his two worked sums. That is one video, so it is a bet to test. Across all videos, diagrams and comparisons are replayed most.
-6. **Speak faster, then stop on purpose.** 175 to 190 words a minute while talking in videos, 160 to 175 in lectures, with planned silences. Our old model was 150.
+5. **Put a worked example with real numbers in the middle.** The one tall hump in Ben Felix's replay curve is the minute in which he works his two sums. That is one video, so it is a bet to test. Across 20 videos, explanatory graphics are on screen at 57 to 59% of the strongest replay peaks and in 41% of random frames: a real lean, not a law.
+6. **Speak with more energy, then stop on purpose.** 175 to 190 words a minute while talking in videos, 160 to 175 in lectures, with planned silences. Our old model was 150. Speed tends to go with energy, and the largest study we have advises against forcing it (5.5).
 7. **Few words, big.** 54 px or more for anything the viewer must read, 40 px for labels, 96 to 200 px for the hero number. About 5 words on screen is normal. 12 is the ceiling.
 8. **Land the picture on the word.** Start 3 frames before it. Two frames late is the limit. The old pilot's drift of 0.4 to 0.9 seconds fails this.
 9. **Sound is designed, not added.** Music sits 18 to 22 dB under speech in videos and changes every 20 to 60 seconds. No music under teaching in lectures. Half a second of silence before the line that matters. A tested mix recipe is in 5.17.
-10. **James is the named human, in his own voice or a clone of it.** YouTube will not pay channels whose AI personas give finance advice. Each video gets its own art direction on a shared engine, because sameness is what the policy targets.
+10. **James is the named human, in his own voice or a clone of it.** YouTube will not pay channels whose AI personas give finance advice. Each video also needs its own subject and a real point of view: YouTube allows a repeated format only if the substance of each video is different. Fresh art direction for each one is our choice, not their rule.
 
 ## Contents
 
@@ -27,7 +27,7 @@ Sizes are for a 1920 x 1080 frame. One frame is 33 ms (30 frames a second).
 | Animating | 5.6 to 5.16, devices 8, checks 11 |
 | Mixing sound | 5.17 |
 | Changing the repo | 10 and 11 |
-| Doubting a number | 13 and 14 |
+| Doubting a number | 13, 14 and 15 |
 
 1. [How we measured](#1-how-we-measured-and-what-the-numbers-cannot-tell-you)
 2. [Evidence: what the winning videos do](#2-evidence-what-the-winning-videos-do)
@@ -43,12 +43,14 @@ Sizes are for a 1920 x 1080 frame. One frame is 33 ms (30 frames a second).
 12. [Where code lets us beat them](#12-where-code-lets-us-beat-them)
 13. [Unverified, and gaps](#13-unverified-and-gaps)
 14. [Sources](#14-sources)
+15. [Verification log](#15-verification-log)
 
 ---
 
 ## 1. How we measured, and what the numbers cannot tell you
 
 - **Picking the videos.** For 24 channels we listed the latest uploads (up to 150) and compared each video with its channel's median. "x26" means 26 times that median. This rewards ideas that travelled, not channels that are simply large.
+- **Read those multiples as rough.** YouTube changed what a public view is. Since 24 August 2026 a view counts from the first frame, and since November 2026 the public number also adds people estimated to be watching together on a TV. 13 of our 34 videos came out after the August change. In one ad platform's sample of more than 75,000 videos, only six in ten of the new public views were "engaged" views, meaning people who stayed past the first seconds [V, September 2026]. A median over a whole channel also mixes its small years with its big ones. So 14.2 adds a second multiple, against the 20 uploads nearest in time, which cancels most of both problems. Where the two disagree, trust the second.
 - **Pictures a minute.** YouTube publishes small preview frames for each video, about one every 5 seconds (10 seconds for longer videos). We counted how often two neighbouring frames had a different composition, then estimated a rate. It counts pictures, not cuts.
   - At a 10-second gap the rate is a floor.
   - It cannot see small things added to a constant background. Drawn videos (3Blue1Brown, ByteByteGo, Finematics, Whiteboard Crypto) score near zero although something is always being drawn. They are marked "drawn".
@@ -64,7 +66,7 @@ Sizes are for a 1920 x 1080 frame. One frame is 33 ms (30 frames a second).
 
 ### 2.1 Case studies
 
-We viewed a contact sheet for 24 videos and read ten transcripts. Times are minutes and seconds.
+We viewed a contact sheet for 24 videos and read ten transcripts. Times are minutes and seconds. The "x" figures are against the channel's median. Against neighbouring uploads (14.2) several fall by about half: Patrick Boyle x1.6, Wendover x2.3, Nate Herk's trader x2.8, Fireship x3.5, ByteByteGo x4.6, Whiteboard Crypto's Web 3.0 x10.6. Neo rises, to x30.3.
 
 #### Software and AI
 
@@ -86,7 +88,7 @@ We viewed a contact sheet for 24 videos and read ten transcripts. Times are minu
 - Take: for a system topic, the diagram is the video.
 - Beat: labels are about 27 px until zoomed, and replays sag on the pros and cons lists. Show pros and cons as changes to the diagram.
 
-**Nate Herk, "I Turned GPT-6 Astra Into a 24/7 Stock Trader"** (`TLQLfa7yH4I`, September 2026, 17:05). 606K, x5.2. This is our lane 2.
+**Nate Herk, "I Turned GPT-6 Astra Into a 24/7 Stock Trader"** (`TLQLfa7yH4I`, September 2026, 17:05). 606K, x5.2 the channel's median but x2.8 the uploads around it. This is our lane 2.
 
 - Built: about 25 seconds to camera, then one fixed layout (presenter strip, desktop) for 16 minutes. The longest unchanged stretch is 5:45, from 8:42. Screen text is about 23 to 33 px. One diagram: a day timeline at 1:58.
 - Take: the pull is a real account and a real tool.
@@ -138,7 +140,7 @@ We viewed a contact sheet for 24 videos and read ten transcripts. Times are minu
 
 #### Finance
 
-**Ben Felix, "Renting vs. Buying a Home: The 5% Rule"** (`Uwl3-jBNEd4`, May 2019, 10:36). 5.32M, x31.5: the highest multiple we found.
+**Ben Felix, "Renting vs. Buying a Home: The 5% Rule"** (`Uwl3-jBNEd4`, May 2019, 10:36). 5.32M, x31.5: the highest multiple of a channel median we found (x27.9 against the uploads around it, second only to neo).
 
 - Built: one locked shot. Text and a small icon beside his head. Green means rent and orange means own, all the way through. "6.9%" at about 200 px.
 - Take: a question millions ask, one rule, one sum.
@@ -184,7 +186,7 @@ We viewed a contact sheet for 24 videos and read ten transcripts. Times are minu
 **Whiteboard Crypto, "What is Web 3.0?"** (`nHhAEkG1y2U`, October 2021, 8:39). 2.40M, x24.4.
 
 - Built: everyday comparisons drawn by a hand on a grey board. The hand hides the drawing.
-- Take: plain comparisons win in crypto. Both crypto winners in our set are whiteboards from 2020 and 2021. A modern build of the same questions looks like open ground (our reading, not a market survey).
+- Take: plain comparisons win in crypto. Apart from 3Blue1Brown, the crypto winners in our set are all whiteboards from 2020 and 2021. A modern build of the same questions looks like open ground (our reading, not a market survey).
 
 ### 2.2 How often the picture changes [M]
 
@@ -229,10 +231,13 @@ We viewed a contact sheet for 24 videos and read ten transcripts. Times are minu
 
 What to take from this:
 
-- The 14 fully edited videos sampled at 5 seconds run from 11 to 43 pictures a minute. The median is 20.7, or **one new picture every 2.9 seconds**.
+- The 14 fully edited videos sampled at 5 seconds run from 11 to 43 pictures a minute by this estimate. The median is 20.7, or one new picture every 2.9 seconds. **Read it as "about every 3 to 4 seconds".** The estimate assumes that changes arrive at random, and the pace looks slower when we keep fewer of the same frames: 3.9 seconds a picture at a 10-second gap, 4.7 at 15.
+- What we saw directly, with no estimate: in the median video of that group, 82% of 5-second steps show a new composition. The range is 60 to 97%.
+- The group leaves out the five slowest of the 19 videos sampled at 5 seconds (a screen recording, three drawn videos and one locked shot). So it describes an edited style. It does not show that the style wins.
+- Rows with a 10-second gap read low. Do not compare them with the 5-second rows.
 - The median longest unchanged stretch in that group is 17.5 seconds. The worst is 40 seconds (Jeff Su holding a diagram while he talks).
 - Slower is possible when a known person is on screen (Patrick Boyle, Ben Felix) or when the drawing itself keeps moving (3Blue1Brown).
-- MrBeast, the byword for fast cutting, slowed down. Tubefilter counted 38 cuts in a minute in a March 2023 video and 23 in one from 2024 [P, 2024, older]. He wrote that the "overstim era" style "doesn't even work". Twenty-three a minute is still one every 2.6 seconds.
+- MrBeast, the byword for fast cutting, slowed down. Tubefilter counted 38 cuts in one minute from the middle of a March 2023 video and 23 in the same test of a later one [P, 2024, older]. He wrote that the "overstim era" style "doesn't even work". Twenty-three a minute is still one every 2.6 seconds.
 - We found no published study of shot length in YouTube explainers. This table is original data.
 
 ### 2.3 Our own old videos on the same ruler [M]
@@ -271,8 +276,8 @@ What they share:
 
 We took the six tallest replay peaks in each video (152 peaks in the 27 videos that have chapters).
 
-- **Chapters pull people in.** 30% of peaks sit on a chapter start, against about 20% by chance. In tutorials it is far stronger: 11 of 12 for Nate Herk, 5 of 6 for Ben Felix's list video. Viewers jump straight to the part they need. So every chapter must make sense on its own.
-- **Explanations pull people back.** We looked at the 58 strongest peaks that are not chapter starts, across 20 videos. What was on screen:
+- **Chapters pull people in, in tutorials and lists.** 30% of peaks sit on a chapter start, against about 20% by chance. But three videos make that gap: 11 of 12 peaks in Nate Herk's two tutorials and 5 of 6 in Ben Felix's list of myths. In the other 24 videos it is 22% against 20%, which is chance. So in a lecture, a tutorial or a numbered list, every chapter must make sense on its own. For story-led explainers we have no evidence that people jump to chapters.
+- **Explanations pull people back, a little.** We looked at the 58 strongest peaks that are not chapter starts, across 20 videos. What was on screen:
 
 | On screen at the peak | Count |
 | --- | --- |
@@ -286,11 +291,11 @@ We took the six tallest replay peaks in each video (152 peaks in the 27 videos t
 | Worked sum | 2 |
 | Illustrated scene | 1 |
 
-34 of 58 (59%) are explanatory graphics. We did not adjust for how much screen time each type has, so read it as a hint.
+34 of 58 (59%) are explanatory graphics. The second checker labelled the same frames again, mixed blind with 58 random frames from the same 20 videos: 33 of 58 peaks (57%) against 24 of 58 random frames (41%). So the lean is probably real (one-sided p about 0.04) but modest, and footage is replayed almost as often as diagrams.
 
-- **Worked sums may be magnets.** This rests on one video. In Ben Felix's 5% rule two moments tower over the rest: 7:00 ("$2,083 per month") and 7:19 ("$720,000"). Everything else is at or below 15% of that height.
+- **Worked sums may be magnets.** This rests on one video. In Ben Felix's 5% rule one hump towers over the rest, from 6:40 to 7:37. It holds both of his sums: 7:00 ("$2,083 per month") and 7:19 ("$720,000"). On YouTube's scale, where the top is 1, the hump averages 0.62 and the rest of the video 0.09. It also fills most of his chapter "Applying the five percent rule", so people may be coming back for the chapter rather than for the sums.
 - **Lists sag.** ByteByteGo's troughs are its pros and cons (4:58 to 5:10, and 6:00). Fireship's trough is its longest still picture.
-- **Endings sag.** Nearly every video drops in its last 5 to 10%.
+- **Endings sag.** In 31 of the 35 curves we saved, the last 5% sits below the middle of that same video.
 - A peak can also mean confusion. YouTube says a spike may show that "your content isn't clear and your audience had to rewatch a section".
 
 ### 2.6 How fast they speak [M]
@@ -309,6 +314,8 @@ We took the six tallest replay peaks in each video (152 peaks in the 27 videos t
 | Whiteboard Crypto, DeFi | 214 |
 
 Median: 190. The old repo target was 150. Our Kokoro test clips, at normal speed with no added pauses, read a 39-word passage at 174 (`af_heart`), 161 (`am_michael`), 170 (`bm_george`) and 192 (`bf_emma`) words a minute. So the voice can already do this. The scripts and pauses held it back.
+
+This table shows how winners sound. It does not show that speed made them win (5.5).
 
 ### 2.7 Text on screen: size and amount [M]
 
@@ -353,13 +360,13 @@ Quotes were checked word for word against the page or transcript. Transcripts of
 
 - 3Blue1Brown: "Topic choice matters way more than production quality." And: "Concrete before abstract." "Never start with definitions."
 - Johnny Harris decides the packaging first: seven or more title options, two or three different thumbnail directions. He must "reinforce the promise of the thumbnail within the first minute".
-- Cleo Abram tests an idea three ways: is it visually compelling, is there a satisfying explanation, is it accurate.
+- Cleo Abram tests an idea three ways: is it visually compelling, is there a satisfying explanation, is it accurate. (Second-hand: a vidIQ host describes her method. [V, 2025, older])
 - Mario Joos, who worked on retention for MrBeast: "It's not the cutting speed, it's the speed at which you introduce progressive novel information." [V, February 2026]
 
 **On writing for pictures**
 
 - Johnny Harris writes a two-column script where "every sentence or two has a new row". He calls the right-hand column "coding the visuals".
-- Cleo Abram adds a third column for the source of each claim.
+- Cleo Abram adds a third column for the source of each claim (same second-hand account).
 - Harris then makes a "shame draft": the voice, rough pictures and music on a timeline, to test flow and length before real work starts.
 - Estelle Caswell (Vox): point at the screen in the script. "Look at this thing", and then show it. She calls it "a magic trick that not enough people use in the world of explainers".
 - Caswell on B-roll: it "implies that it's not important". Her hiring test: given a 30-second script, how much can this person help us understand it?
@@ -377,7 +384,7 @@ Quotes were checked word for word against the page or transcript. Transcripts of
 
 - Joss Fong (Vox): "I think every 20 seconds I'm stopping and changing a song." The start or end of a track is itself a signal. She avoids instruments that sit at the pitch of the voice.
 - Nicholas Torres, audio engineer: "If I find myself looping a song for more than 30 seconds to a minute, I'm already thinking about changing something in the track." [V, July 2026]
-- Kent Lamm, editor: "The cartoony sounds draw too much attention to themselves." [V, July 2026]
+- Kent Lamm, filmmaker: "The cartoony sounds draw too much attention to themselves." [V, July 2026]
 - Kurzgesagt composes a new soundtrack for each film. The voiceover "provides the timing for the animation team".
 
 **On house style**
@@ -398,10 +405,11 @@ YouTube publishes no official "good" number. It defines the intro as the share s
 
 | Source | Finding | Weight |
 | --- | --- | --- |
-| Humble&Brag, 19 December 2026, four real channels, 12 months | Typical share watched: 3 to 8 min 35 to 45%. 8 to 15 min 28 to 44%. 15 to 25 min 22 to 39%. 25 to 45 min 13 to 19%. | Best we found: real data, dated, method stated |
-| Same, its AI education channel | 35.8% (3 to 8 min), 27.8% (8 to 15), 22.1% (15 to 25). Best long video: 54.9% of nine minutes | Closest to our lane 1 |
-| Same | A video with 1.33M views held only 28.3% | Topic and packaging beat retention |
-| Same | A three-hour course held 38 minutes on average, 82 minutes on a TV | Courses work on TV |
+| Humble&Brag, a YouTube agency, 19 December 2026: its own channel and three others, 12 months [V] | Share watched, from the lowest to the highest of the channel medians: 3 to 8 min 35 to 45%. 8 to 15 min 28 to 44%. 15 to 25 min 22 to 39%. 25 to 45 min 13 to 19% | Best we found: real data, dated, method stated. But only four channels |
+| Same, the AI education channel | Medians 35.8% (3 to 8 min), 27.8% (8 to 15), 22.1% (15 to 25). Its best video of 8 to 15 min reached 37% | Closest to our lane 1 |
+| Same, all four channels | The best long video held 54.9% of nine minutes. The author calls 50% "rare for long-form" | 50% is a ceiling, not a target |
+| Same, the business coaching channel | A 23-minute video with 1.33M views held 28.3%. Its other videos of that length hold 28 to 35% | A breakout with ordinary retention. The author credits title, thumbnail and reach |
+| Same, the AI education channel | A three-hour course held 38 minutes on average: 82 on a TV, 17 on a phone | Courses work on TV |
 | vidIQ, 29 June 2026 [V] | At 30 seconds aim for 60%. Strong is over 65%. Its own channel averages 30.3% watched | Usable target |
 | MrBeast production guide, 2024 (leaked, older) | On one video, 21M of 60M viewers left in the first minute | Even the best lose a third |
 | Mario Joos, February 2026 [V] | "I cannot tell you a single video that has 70% retention." | Ignore anyone who promises 70% |
@@ -415,7 +423,9 @@ YouTube publishes no official "good" number. It defines the intro as the share s
 | Average share watched, 8 to 10 min | 28% | 38% | 50% |
 | Average share watched, lecture of 6 min | 45% | 60% | 75% |
 
-The lecture row has no published basis. It is a guess to be replaced by Udemy's own data.
+The lecture row has no published basis. It is a guess to be replaced by Udemy's own data. "Good" for 8 to 10 minutes is a stretch: it is above the best such video on the AI channel in the table (37%).
+
+**A fairer yardstick:** YouTube compares each video with others of similar length. Studio shows it under "See more", and the YouTube Analytics API gives a score where 0.5 is the median. Aim to be above it. Share watched is worked out from engaged views, so the change to public view counts (section 1) does not distort it.
 
 **How to read the curve**
 
@@ -424,7 +434,7 @@ The lecture row has no published basis. It is a guess to be replaced by Udemy's 
 - Spike: a great moment or an unclear one. Watch it and decide.
 - Slow slide: the information is arriving too slowly. Cut, do not decorate.
 
-**Who is watching, on what.** Across 20 markets, TV sets took 35% of YouTube viewing time in December 2025, up from 28% in January 2024. Phones took 31%, down from 35% (Digital i figures, reported by Variety, which cites The Guardian). In the US, YouTube reached 15.8% of all TV viewing in August 2026, its highest share so far (Nielsen). So every frame must work across a room and in one hand.
+**Who is watching, on what.** Across 20 markets, TV sets took 35% of YouTube viewing time in December 2025, up from 28% in January 2024. Mobile took 31%, down from 35% (Digital i figures, reported by Variety, which cites The Guardian). In the US, Nielsen gave YouTube 13.6% of all TV viewing in September 2026, and Skydance passed it in October with 14.4%. (The record 15.8% of August came from an older method. Do not compare the two.) So every frame must work across a room and in one hand.
 
 ---
 
@@ -504,11 +514,11 @@ Use 1 and 2 freely, 3 to 5 about once a minute, 6 once a video.
 | Pause before the key line | 0.3 to 0.8 s | 0.5 to 1 s |
 | Pause after a new picture arrives | 0.2 to 0.4 s | 0.4 to 0.8 s |
 
-- Ten winners ran at a median of 190 [M]. The edX study found that engagement generally rose with speaking speed [P, 2014, older].
+- Ten winners ran at a median of 190 [M]. In the edX study engagement usually rose with speaking speed, but videos of 6 to 12 minutes dipped at 145 to 165 words a minute, where the teachers were the least energetic. The authors call speed "merely a surface feature that correlates with enthusiasm" and recommend "not to force instructors to speak faster" [P, 2014, older]. So write tighter and sound interested. Do not just turn up the playback speed.
 - Vary it. Slow by 10 to 15% for sums and definitions.
 - Sentences of 8 to 14 words. One idea each. Second person.
-- **Whose voice.** Mayer's review gives a human voice a clear edge over a machine voice (0.74, 6 of 7 tests), but much of that work used the speech engines of the 2000s. Later papers report that a modern engine did about as well for learning (Craig and Schroeder, 2017: we read the papers that cite it, not the original). Making a synthetic voice sound more excited did not raise test scores in a study of 244 learners. So a good synthetic voice can teach. Nothing we found shows that it builds a following.
-- **YouTube rules on voice.** Cloning your *own* voice for a voiceover is on YouTube's list of things that do **not** need an AI disclosure. So is using AI for a script, thumbnail, title or infographic. A stock synthetic voice is not mentioned either way. AI personas that present themselves as experts on finance cannot be monetised.
+- **Whose voice.** Mayer's review gives a human voice a clear edge over a machine voice (0.74, 6 of 7 tests), but much of that work used the speech engines of the 2000s. A later experiment found that learners who heard a modern engine were "in most respects" not statistically different from those who heard a person (Craig and Schroeder, 2018, abstract only). Making a synthetic voice sound more excited did not raise test scores in a study of 244 learners. So a good synthetic voice can teach. People may like it less: in a 2021 study of audiobook stories (older engines, abstract only) listeners enjoyed the human voice more, paid more attention and remembered more. Nothing we found shows that a synthetic voice builds a following.
+- **YouTube rules on voice.** Cloning your *own* voice for a voiceover is on YouTube's list of things that do **not** need an AI disclosure. So is using AI for a script, thumbnail, title or infographic. A stock synthetic voice is not mentioned either way. AI personas that present themselves as experts on finance cannot be monetised. Ticking the AI box does not by itself limit a video's audience or its pay, YouTube says. Consistently leaving it unticked when it is required can bring a forced label, removal of the video or suspension from the Partner Program.
 - Order of preference: James recorded; James's own cloned voice; stock synthetic voice with James named on screen as the author. Do not use the last one for finance or crypto videos until the policy question in section 13 is settled.
 
 ### 5.6 Reveal timing against the word
@@ -523,9 +533,9 @@ Use 1 and 2 freely, 3 to 5 about once a minute, 6 once a video.
 
 Why these numbers:
 
-- The broadcast standard ITU-R BT.1359 says people notice sound that leads the picture by about 45 ms, but not sound that trails it by up to 125 ms. So a picture may lead its word by three frames, and should not trail it. The standard is for matching lips and sound. We borrow it [P, 1998, older].
+- The broadcast standard ITU-R BT.1359 says people start to notice sound that leads the picture at about 45 ms, and sound that trails it at about 125 ms. They stop accepting it at about 90 ms and 185 ms. So a picture may lead its word by three frames (100 ms) unnoticed. Two frames late (67 ms) can be noticed but is still accepted, which is why it is our limit and not our aim. The standard is for matching lips and sound, not for graphics. We borrow it [P, 1998, older].
 - With the "enter" curve below at 400 ms, the element is 83% in place after 100 ms and 95% after 200 ms [M, calculated]. Start three frames early and it looks settled as the word is heard.
-- Mayer's review: words and pictures shown together beat words then pictures in 8 of 8 tests, effect 1.31. It is the strongest effect in the table.
+- Mayer's review: words and pictures shown together beat one after the other in 8 of 8 tests, effect 1.31, the largest in that chapter's three tables. Those tests compared together with fully separate. They say nothing about a lead of three frames.
 - The BBC says "Do not pre-empt an effect", and text should not run more than 1.5 seconds ahead of speech.
 - This needs real word timings from forced alignment. Guessing from word counts gave the old pilot 0.4 s average drift.
 
@@ -603,17 +613,19 @@ const mixZoom = (a, b, e) => a * Math.pow(b / a, e);                        // e
 | Statement, up to six words | 88 to 120 px | [M] 81 to 144 |
 | Title or chapter card | 72 to 110 px | [M] |
 | **Anything they must read** | **54 px minimum** | On a phone held upright (390 points wide) that is 11 points, Apple's minimum |
-| Diagram label that the voice also says | 40 px minimum, 56 to 76 better | 8 points upright, 18 points sideways; [M] 61 to 76 |
+| Diagram label that the voice also says | 40 px minimum, 56 to 76 better | 8 points upright, 14 points sideways; [M] 61 to 76 |
 | Name tag, date | 40 to 50 px | [M] FT |
 | Source line | 28 px minimum | Above Apple's 23-point minimum for TV, whose canvas is 1920 wide |
 
 | Size at 1080p | Phone upright | Phone sideways | 1280 px laptop player |
 | --- | --- | --- | --- |
-| 24 px | 4.9 pt | 10.6 pt | 16 px |
-| 28 px | 5.7 pt | 12.3 pt | 19 px |
-| 40 px | 8.1 pt | 17.6 pt | 27 px |
-| 54 px | 11.0 pt | 23.7 pt | 36 px |
-| 96 px | 19.5 pt | 42.2 pt | 64 px |
+| 24 px | 4.9 pt | 8.7 pt | 16 px |
+| 28 px | 5.7 pt | 10.1 pt | 19 px |
+| 40 px | 8.1 pt | 14.4 pt | 27 px |
+| 54 px | 11.0 pt | 19.5 pt | 36 px |
+| 96 px | 19.5 pt | 34.7 pt | 64 px |
+
+For a phone of 390 x 844 points. Held sideways, the picture is limited by the height of the screen, so a 16:9 video is 693 points wide, not 844.
 
 - **Words:** about 5 is normal, 12 is the ceiling. Two lines at most. A highlighted passage in a document: 15 words at most.
 - **Line length:** 32 characters at most [H]. Subtitles allow 37 (BBC broadcast) to 42 (Netflix), but subtitles are not design.
@@ -624,7 +636,7 @@ const mixZoom = (a, b, e) => a * Math.pow(b / a, e);                        // e
 | Hold | 1.2 s | 1.6 s | 2.3 s | 3.3 s | 4.7 s |
 
 - **Safe area:** 96 px at the sides, 54 px top and bottom (EBU R95). Keep the bottom 150 px free of anything essential: captions and player controls live there [H].
-- **Contrast:** 4.5 to 1 for everything, source lines included (WCAG).
+- **Contrast:** 4.5 to 1 for everything, source lines included [H]. WCAG asks that of normal text, and only 3 to 1 of large text (18 points, or 14 points bold).
 - **No karaoke captions** on long videos. Upload an SRT file instead.
 - **Do not read the screen aloud.** The science here is weak (Mayer's redundancy effect is 0.10, 8 of 12 tests). We keep the rule because it is dull, and because our own QC enforces it.
 
@@ -736,10 +748,10 @@ No maker of screen recorders publishes a standard zoom level or hold time. These
 | Final mix, YouTube and X | -14 LUFS integrated, true peak at or under -1 dBTP | [P] Ian Shepherd measures YouTube playback at -14. Not on an official page |
 | Final mix, Udemy lectures | -16 LUFS | The repo's existing setting. Its check allows -18 to -14 |
 | Voice before the final gain | -16 LUFS | [H] |
-| Music under speech | 18 to 22 dB below the voice | [P] at least 20 dB (WCAG 1.4.7, AAA). At least 10 LU (Torcoli 2019, excerpt only). [V] 20 to 26 for finance, and one blind test settled on 18 |
+| Music under speech | 18 to 22 dB below the voice, on the meter that `mix.py` prints | [H], between these. [P] At least 10 LU for TV commentary (Torcoli 2019, abstract only). At least 20 dB in an accessibility rule written for sound-only recordings (WCAG 1.4.7, AAA). [V] One vendor gives 20 to 26 for finance and 22 to 30 for dense teaching, and its own blind test settled on 18. When the narration is dense, use the quiet end |
 | Music in gaps | 10 to 14 dB below the voice level | [H], tested below |
 | Music under lecture teaching | None. First 15 s and last 10 s only | [P] a field test with 175 learners: harmful in the easier video, no effect in the harder one (2022) |
-| Ambience (street, office, room) | 24 to 30 dB below the voice | [P] at least 15 LU (same study, excerpt only); [H] |
+| Ambience (street, office, room) | 24 to 30 dB below the voice | [P] at least 15 LU (same study, abstract only); [H] |
 | Normal effect | 10 to 14 dB below voice peaks | [H] |
 | Hero hit, two a video at most | 4 to 6 dB below voice peaks | [H] |
 | Silence before the key line | 0.3 to 0.8 s, everything out | [H] |
@@ -749,7 +761,7 @@ No maker of screen recorders publishes a standard zoom level or hold time. These
 - Change it, drop it or strip a layer every 20 to 60 s. Start and stop on meaning.
 - No vocals. No lead melody at the pitch of the voice.
 - Dip 2 to 4 kHz by 3 to 5 dB so consonants stay clear.
-- **Music and disclosure.** YouTube's rule asks for an AI label on music "that's the main focus of the video", but its list of examples says simply "AI generated music". A quiet bed is a grey area. Our beds are written as code by Claude, so tick the box [H]. Licensed or commissioned music avoids the question.
+- **Music and disclosure.** YouTube's rule asks for an AI label on music "that's the main focus of the video", but its list of examples says simply "AI generated music". A quiet bed is a grey area. Our beds are written as code by Claude, so tick the box [H]. YouTube says the label alone does not limit reach or pay (5.5). Licensed or commissioned music avoids the question.
 
 **Effects.** One sound means one thing for the whole video.
 
@@ -764,7 +776,7 @@ No maker of screen recorders publishes a standard zoom level or hold time. These
 
 Density: 4 to 8 effects a minute in an explainer, 1 to 3 in a lecture [H]. There is no published figure. One vendor guide says no correct number exists and that finance explainers may need very few.
 
-**Tested mix recipe [M].** We ran this on a Kokoro voice clip and a synthetic chord bed. Result: **-13.9 LUFS, true peak -1.2 dBTP, music 19 dB under speech and 12.5 dB under in the pauses.**
+**Tested mix recipe [M].** We ran this on a Kokoro voice clip and a synthetic chord bed. Result: **-13.9 LUFS, true peak -1.2 dBTP, music 19 dB under speech and 12.5 dB under in the pauses.** The second checker ran it as printed and got the same loudness and peak. Use one meter when you compare: the 19 is an average of 0.4-second windows, and the meter in `mix.py` reads the same audio as 22 dB.
 
 ```bash
 # mix.sh voice.wav music.wav out.wav
@@ -781,14 +793,14 @@ G=$(python3 -c "print(round(-14-($(lufs pre.wav))+0.4,2))")
 ffmpeg -y -v error -i pre.wav -af "volume=${G}dB,aresample=192000,alimiter=limit=0.87:attack=2:release=50:level=false,aresample=48000" -c:a pcm_s16le "$O"
 ```
 
-**Trap we hit.** If you set the music 18 dB down *and* duck it, the gaps add up: we measured 27 dB under speech, well below the range we want. Set the level after ducking, and measure it. The new studio engine has the same trap in its defaults (11.2).
+**Trap we hit.** If you set the music to its final level *and* then duck it, the two cuts add up: we measured 27 dB under speech, well below the range we want. Set the level after ducking, and measure it. The new studio engine had this trap in its first defaults. It has been fixed (11.2).
 
 ### 5.18 Export and endings
 
 - YouTube's own upload advice: MP4, H.264 High, progressive, closed GOP of half the frame rate, 4:2:0, BT.709. Audio AAC-LC at 48 kHz, 384 kbps for stereo. Video 8 Mbps for 1080p, 16 for 1440p, 35 to 45 for 4K at 24 to 30 fps.
 - Render at 30 fps. Render flagship videos at 1440p or 4K if the budget allows. Lectures stay at 1080p.
 - End screens can only appear in the last 5 to 20 seconds. Design the last 20 seconds with two clean areas for them.
-- The last spoken line opens the next video's question. Do not say "in conclusion" or "that's it for today". The MrBeast guide: do not "signal the end of the video". Nearly every replay curve we looked at sinks in the last 5 to 10%.
+- The last spoken line opens the next video's question. Do not say "in conclusion" or "that's it for today". The MrBeast guide says never to "signal the end of the video" unless it is to build hype for the payoff. About nine in ten of the replay curves we saved sink at the end (2.5).
 
 ---
 
@@ -815,7 +827,7 @@ Rules for using it:
 
 - The main question opens by 0:20 and closes between 7:00 and 8:40.
 - The master picture is on screen for 35 to 50% of the video. (ByteByteGo: about 37%.)
-- Chapters: five to seven, named as questions. Each must make sense to someone who jumps straight there (2.5).
+- Chapters: five to seven, named as questions. Each should make sense to someone who jumps straight there. We only saw people do that in tutorials and lists (2.5), so in a story do not break the thread for it.
 - Sponsor or course mention: after the first payoff, never before. Fifteen seconds at most.
 - The worked sum is our bet for the replay peak (2.5). Spend the most animation time there and on the first 35 seconds.
 
@@ -825,10 +837,10 @@ Format sample only, not a finished script. The figures come from a Federal Reser
 
 | Time | Hear | See | Sound | Source |
 | --- | --- | --- | --- | --- |
-| 0:00 | One weekend in March 2023, this digital dollar was worth eighty-six cents. | A heavy coin turns on a black table. A clean slice is missing from its edge. "86c" lands at 180 px on "eighty-six" | One low note | Fed: "At its trough, USDC traded at 86 cents to the dollar" |
+| 0:00 | One weekend in March 2023, this digital dollar fell to eighty-six cents. | A heavy coin turns on a black table. A clean slice is missing from its edge. "86c" lands at 180 px on "eighty-six" | One low note | Fed: "At its trough, USDC traded at 86 cents to the dollar" |
 | 0:05 | Nobody hacked it. Eight per cent of the money behind it was stuck in a bank that had just failed. | 100 small coins in a grid. Eight turn red on "eight per cent" and slide behind a closing bank door | Door shuts on "failed" | Fed: 3.3 billion dollars at SVB, around 8% of reserves |
 | 0:12 | Eight per cent stuck. *(half a second)* Fourteen per cent off the price. | Two bars, one at a time. The second stops well above the first | Everything out, then two thuds | 100 minus 86 |
-| 0:17 | The difference is fear. And it shows you what a stablecoin really is: a promise you can walk out on. | The gap between the bars fills with small figures walking to a door. Cut to a statement card: "A promise you can walk out on" | Music enters on "promise" | Our reading |
+| 0:17 | The rest is fear, with the exit shut. And that is what a stablecoin really is: a promise, and a door. | The gap between the bars fills with small figures walking to a door. The door is shut. Cut to a statement card: "A promise, and a door" | Music enters on "promise" | Fed: it lost its peg "when Circle shut down primary market operations over the weekend". "Fear" is our reading |
 | 0:24 | So let us build one, from an empty box, and find the exact point where the promise breaks. | An empty glass box on a clay table. Camera pushes in for 1.2 s. The title sits beside it: "What holds a digital dollar at a dollar?" | Theme, one bar | |
 | 0:31 | You hand me a dollar. I put it in the box, and I hand you a token that says: good for one dollar. | Two figures. A coin drops into the box, a token comes back along the same line | Coin, then a tick | |
 | 0:40 | You like it, because it moves in seconds, on a Sunday, to anyone. So you tell your friends, and the box fills up. | The token hops to three new figures. The box fills. A counter runs, linear | Ticks get closer | |
@@ -920,7 +932,7 @@ Start from the question the line answers, then pick the device.
 **4. The worked sum**
 
 - Suits: fees, rent or buy, compounding, a pay rise, what a trade really cost.
-- Seen: Ben Felix (7:00 and 7:19, his only two tall replay peaks).
+- Seen: Ben Felix (7:00 and 7:19, both inside the one tall hump in his replay curve).
 - Build: tabular figures, right-aligned. One line lands per spoken number. The total counts up in a straight line over 600 ms and stops on the word. All values come from one data file, shared with the article and the download.
 - Fails when: the counter still moves while the voice says the next number.
 
@@ -1125,17 +1137,17 @@ Start from the question the line answers, then pick the device.
 
 | Tell | Why it reads as cheap | Do this instead |
 | --- | --- | --- |
-| Text slides with a voice on top | Our own old videos. YouTube's policy names "image slideshows" and "scrolling text" with little narrative | One object or diagram a scene |
-| The same template every episode | The policy targets "generic or unoriginal templates giving the impression of mass production" | One engine, new art direction each time |
+| Text slides with a voice on top | Our own old videos. YouTube refuses pay for "image slideshows" and "scrolling text" only where there is "minimal or no narrative, commentary, or educational value", so for a narrated lesson this is a quality problem first | One object or diagram a scene |
+| The same template every episode | The policy refuses pay for AI content "made with generic or unoriginal templates giving the impression of mass production without adding the creator's original, authentic insights or perspective". A steady format is allowed if the substance is "materially varied". Tutorials could be caught too if they repeat what is already common on YouTube (YouTube's Matt Halprin, reported by TechCrunch, July 2026) | One engine, a new subject and point of view each time. In a tutorial, show our own test, not the standard tour. New art direction too, by choice |
 | Black, one neon accent, Inter | The default look of generated design | A ground with texture, a muted voice colour, a face chosen for the subject |
 | Gradients, glass cards, glows, big rounded corners | Same | Flat colour, hairlines, real shadows |
 | Everything fades up by 20 px | Motion with no meaning | Draw, grow, slide, stamp or wipe, by meaning (5.7) |
 | Everything drifts all the time | Hides the lack of an idea | Stillness, then one move |
 | Bounce, elastic, confetti, particles | Template software habits | None |
 | Perfectly even cuts, one every four seconds | Machine rhythm | Mix 1.5 s and 8 s |
-| A whoosh on every cut | "The viewer starts hearing the editing system", says a sound guide [V]. "The cartoony sounds draw too much attention to themselves", says an editor [V] | One whoosh every 30 s, on a real journey |
+| A whoosh on every cut | "The viewer starts hearing the editing system", says a sound guide [V]. "The cartoony sounds draw too much attention to themselves", says a filmmaker [V] | One whoosh every 30 s, on a real journey |
 | One track looping at one level | An audio engineer changes something every 30 to 60 s to keep music "from becoming wallpaper" [V] | Change every 20 to 60 s, and use silence |
-| A voice that never pauses and never changes pitch | In an Animoto survey 55% named unnatural voices as a tell, 51% a lack of emotional tone [V, excerpt only] | Planned silences, slower sums, James's own voice |
+| A voice that never pauses and never changes pitch | In an Animoto survey, 55% named unnatural voices as a giveaway of AI video and 51% a lack of emotional tone [V, survey of 2025, older] | Planned silences, slower sums, James's own voice |
 | The voice reads the screen | It adds nothing | The screen shows, the voice argues |
 | Avatar presenter with synced lips | The top tell in the same survey: robotic gestures, 67%. And a policy risk in finance | James, or nobody |
 | Stock handshakes, typing hands, skylines | Caswell: B-roll "implies that it's not important" [P, older] | A real artefact or an object |
@@ -1173,12 +1185,12 @@ These are recommendations. James or the main session decides.
 
 | Old rule | Where it lives | New rule | Why |
 | --- | --- | --- | --- |
-| 150 words a minute | `CLAUDE.md` 4, `pipeline/lecture.py`, `pipeline/qc.py`, lecture template | 160 to 175 while talking in lectures, 175 to 190 in videos (5.5) | Winners run at a median of 190 |
+| 150 words a minute | `CLAUDE.md` 4, `pipeline/lecture.py`, `pipeline/qc.py`, lecture template | 160 to 175 while talking in lectures, 175 to 190 in videos (5.5) | Ten winners run at a median of 190. A guide for writing, not a speed to force on a voice |
 | No music beds | `docs/04` 5 | Still true under lecture teaching. Designed music in videos (5.17) | The field test backs silence for lessons. Videos need the signal that music gives |
 | All eases 200 to 400 ms | `docs/10` 3 and 8 | The tokens in 5.7 | A 400 ms camera move across a full frame is a jerk |
 | Heading never moves between cuts | `CLAUDE.md` 5, `docs/10` 3 | Lectures only | In a video it makes the whole film one picture (2.3) |
 | Cue times worked out from word counts | `docs/10` 8 | Word times from forced alignment, inside the limits in 5.6 | 0.4 s average drift, 0.9 s at worst. The new engine already does this |
-| One white page and two typefaces for everything | `CLAUDE.md` 5 | One engine, one art direction per video. The old look stays for handouts and as one lecture theme | Sameness is what YouTube's policy names |
+| One white page and two typefaces for everything | `CLAUDE.md` 5 | One engine, one art direction per video. The old look stays for handouts and as one lecture theme | Our own judgement: films that share one page look like one film. YouTube's policy is about substance, not looks (9) |
 | Slide text at 33 px, labels from 17 to 28 px | `theme/deck.css` | 54, 40 and 28 px (5.11) | 33 px is under 7 points on an upright phone |
 | Warn when one slide holds more than 90 s of narration | `docs/04` 7 | Frozen frame: 5 s in a video, 8 s in a lecture. Same composition: 20 s and 40 s | A minute of stillness passed the old check |
 | Mermaid for flows | `CLAUDE.md` 6, `docs/09` 1 | Handouts and articles only. Lay out video diagrams by hand | Mermaid moves every box when one is added, which breaks device 1 |
@@ -1203,8 +1215,8 @@ These are recommendations. James or the main session decides.
 | Reveal timing | 4 frames early to 2 late. Arrivals 10 to 6 early | Tween start against the aligned word |
 | Speaking speed | The ranges in 5.5 | Words divided by speech time, pauses removed |
 | Loudness | -14 LUFS (Udemy -16), within 0.5. True peak at or under -1 dBTP | `ebur128=peak=true` |
-| Music under voice | 18 to 22 dB | On the separate voice and music tracks, only while the voice is on |
-| Contrast | 4.5 to 1 | WCAG formula |
+| Music under voice | 18 to 22 dB | The "voice over music" figure that `mix.py` prints: the two separate tracks, compared only while the voice is on |
+| Contrast | 4.5 to 1 [H]. WCAG's own minimum for large text is 3 to 1 | WCAG formula |
 | Flashes | Never more than three in one second | WCAG 2.3.1 |
 | Facts | Every drawn value equals its data file. Every number in the script has a source | Unit test |
 
@@ -1222,31 +1234,31 @@ On our old files this prints "9 freezes, 402 of 402 s frozen (100%), longest 63.
 
 ### 11.2 The new studio engine against these numbers
 
-A snapshot of `studio/` on 24 December 2026. It is being built in parallel, so check the code before acting. The music row was measured on a copy of the mixer. The rest was read from the code.
+A snapshot of `studio/` at 05:20 Singapore time on 24 December 2026. It replaces one taken a few hours earlier: the engine is being built in parallel and has already adopted most of that list. Check the code before acting. The music row was measured on a copy of the mixer. The rest was read from the code.
 
 | Engine today | Against this rulebook | Suggestion |
 | --- | --- | --- |
-| Music starts at `gain: -20`, then ducks | **27 dB under speech, 21 dB under in the pauses [M].** 5 dB or more below our range | Start near -13 (-14 gave 21 dB, -12 gave 19 dB). Then trust the "voice over music" figure the mixer prints, and aim for 18 to 22 |
-| Text check: error under 22 px, warning under 26.5 px | A 30 px label passes. On an upright phone that is 6 points | Error under 28. Warn under 40, except source lines and recreated software |
-| Text classes: body 44, small 34, label 30, source 26 px | Short of 54, 40, 40 and 28 | Raise them once, in `themes/base.css` |
-| Contrast warning at 2.6 to 1 | WCAG asks for 4.5 | 4.5 |
-| Reading time check: 0.16 s a word | About twice as fast as the BBC's 0.3 s minimum | `hold(words)` |
-| Most moves start on the first moment of the word (`speak` leads by 0.06 s) | Three frames before is better (5.6) | Offset of -0.1 s by default, -0.27 s for arrivals, 0 for punchlines |
-| `drift()`: "so no shot is ever dead still" | Right for photos, maps and 3D. Wrong over text and charts | Off unless asked for |
-| `snap`, a 4% overshoot, when diagram boxes appear | Fine for coins and stamps, not diagrams | Use `out` |
-| Still-frame warning at 4 s, forced word timing, `std` and `out` curves, 3.2x zoom limit | Fits | Keep |
+| Music starts at `gain: -13`, then ducks | **20 dB under speech with our two test clips, 18 to 20 dB with the studio's five own beds [M].** In range. The first default, -20, gave 27 dB | Keep. Read the "voice over music" figure on every film |
+| Text check: error under 28 px (22 inside recreated software), warning under 40 px (36 on chart axes) | Fits | Keep |
+| Text classes: body 54, small 40, label 40, source 28 px | Fits | Keep |
+| Contrast warning at 4.5 to 1, about 3 to 1 for very large type | Fits | Keep |
+| Warning at more than 14 words on screen | Our ceiling is 12 | Write to 12, let the check shout at 14 |
+| Reading time: 0.35 s a word plus 0.5 s, warning below 80% of that | Fits, but a long number counts as two extra words and ours as three | Pick one and use it in both places |
+| Moves start 0.1 s before the word (`at`), big arrivals 0.27 s (`arrive`) | Fits 5.6 | Set the lead to 0 for a punchline, a price or a verdict |
+| `drift()` is documented for photographs, maps and 3D only | Fits | Keep |
+| `snap`, a small overshoot of about 1%, is still used by `flow` boxes, by the `pop` way of showing text and by calendar entries | The engine's own comment on `snap` says "Never for text or charts" | Use `enter` or `out` there |
+| Still-frame warning after 4 s, forced word timing, `focus` zoom limit of 3.2x | Fits | Keep |
 
 ### 11.3 Which of the 30 devices the kit can already build
 
-Read from the code on the same day, not tested one by one.
+Read from the code at the same moment as 11.2, not tested one by one. The kit has grown a great deal since this file was first written.
 
 | State | Devices |
 | --- | --- |
-| Ready | 1 (`flow`, `camTo`), 2 (`timeline`), 7 (`units`), 10 (`lineChart`), 11 (`barChart`), 15 (`flow.send`), 21 (`evidence`, `doc`, `mark`), 25 (`parallax`), 26 recreated (`win`, `cursor`, `focus`, `spotlight`), 27 (`chat`), 28 (`terminal`, `code`), 30 (`text`, `speak`) |
-| Close: needs a small helper | 3 (fly a rule from its proof into the list), 4 (`table` lands rows on a fixed beat, the sum needs them on spoken phrases), 5 (add a question mark to `mark`), 9 (`splitBar` splits one whole, but nothing flows), 12 (repeat `lineChart` on one shared scale), 20 (`swap` changes words, not objects), 22 and 23 (a stack and a desk for `doc`), 24 (country outlines are in `assets/`, with no map helper), 29 (a wipe exists between scenes, not inside one) |
-| To build | 6 (true scale), 8 (gauge), 14 (control panel), 16 (cutaway), 17 (exploded stack), 13, 18 and 19 (sets, props and a cast in Blender or Three.js), 26 on a real recording (the click log) |
+| Has its own helper | 1 (`flow`, `camTo`), 2 (`timeline`), 3 (`rules`), 4 (`sum`), 5 (`scorecard`), 6 (`trueScale`, `trueScale3d`), 7 (`units`, `dots`), 8 (`gauge`), 9 (`moneyFlow`, `splitBar`), 10 (`lineChart`), 11 (`barChart`), 12 (`multiples`), 14 (`panel`), 15 (`flow.send`), 16 (`cutaway`), 17 (`layers`), 19 (`cast`, `figure`), 20 (`slot`), 21 (`evidence`, `doc`, `mark`), 22 (`headlines`), 23 (`desk`), 24 (`map`), 25 (`parallax`), 26 (`win`, `cursor`, `focus`, `spotlight`; for a real product `tools/record.mjs` with `recording`), 27 (`chat`), 28 (`terminal`, `code`), 29 (`beforeAfter`), 30 (`text`, `speak`) |
+| Parts exist, the set does not | 13 and 18: `stage3d` and `blender/objects` hold props and people. Each story still needs its own set, light and cameras |
 
-Build order we suggest: 4, 26 on a real recording, 3, 13, 24, 29. They serve the most topics in our four lanes.
+What is left is proof, not building. Render one test scene for each helper and look at it before a script depends on it. Start with the devices that serve the most topics in our four lanes: 4, 26 on a real recording, 3, 13, 24, 29.
 
 ---
 
@@ -1258,7 +1270,7 @@ Build order we suggest: 4, 26 on a real recording, 3, 13, 24, 29. They serve the
 4. **Free cameras.** One 3D set gives ten angles at no extra cost. That is most of fern's look.
 5. **Cheap versions.** The same script in three art directions for James to choose from. Singapore dollars or US dollars. Wide or tall.
 6. **A check on every half second of every video,** before anyone has to watch it.
-7. **An open lane.** The one "AI meets a broker" video we studied is a plain screen recording with one layout for 16 minutes, and it has 606K views. Real tool, real account, better pictures: nobody in our set does that yet. We did not survey the whole market.
+7. **An open lane.** The one "AI meets a broker" video we studied is a plain screen recording with one layout for 16 minutes, and it has 606K views, 2.8 times the uploads around it. Real tool, real account, better pictures: nobody in our set does that yet. We did not survey the whole market.
 
 **Where code loses:** faces, places, live reporting, a joke told in the moment. So spend James's scarce time there: his face or hands for ten seconds in each video, his real screens, his real documents, and experiments that only we have run.
 
@@ -1271,13 +1283,16 @@ Build order we suggest: 4, 26 on a real recording, 3, 13, 24, 29. They serve the
 **Not confirmed, or weak**
 
 - No published average shot length for YouTube explainers exists that we could find. Ours is an estimate from preview frames.
+- **UNVERIFIED: our pace figure.** It has never been checked against a true count of cuts. Count one video by hand before quoting it in public.
+- **UNVERIFIED by a second reading: 17 of the 34 view counts.** YouTube began asking our tool to sign in, and we did not push past that. The 17 that were read again matched within 0.11%.
 - The replay curve is not retention. We had no access to anyone's real retention graph.
-- Word counts on screen come from text recognition (characters divided by five). Font sizes are worked out from the height of capitals. Both are approximate.
+- The lean towards explanatory graphics at replay peaks (2.5) rests on 58 peaks and 58 random frames, labelled by us. Do not quote it as a finding about YouTube.
+- Word counts on screen come from text recognition (characters divided by five). Font sizes are worked out from the height of capitals. Both are approximate. Depending on which logos and small print are dropped, 50 to 61 of the 102 frames have no designed text.
 - The -14 LUFS playback level is measured by an engineer. It is not on an official YouTube page.
 - **Open policy question:** YouTube bars pay for AI personas that present themselves as human experts on finance. It does not say how it treats a disclosed stock synthetic voice with a named human author. Settle this before using one on finance or crypto.
 - **Smaller policy question:** whether a quiet AI-made music bed needs the AI label. The rule and its examples do not quite match (5.17).
-- Torcoli 2019 (10 and 15 LU), the Animoto survey (67%, 55%, 51%) and an Adobe survey were seen only as search excerpts. Their pages refused us. The Adobe figures are not used.
-- Craig and Schroeder 2017 was read through papers that cite it.
+- Three studies were read as abstracts only: Torcoli 2019 (22 listeners, whose tastes differed widely, and non-experts wanted the background 4 LU quieter than experts did), Craig and Schroeder 2018, and the 2021 audiobook study.
+- An Adobe survey was seen only as a search excerpt. Its figures are not used.
 - fern's production hours and team size appear only in an AI-written summary. Not used.
 - Retention Rabbit's widely copied averages could not be traced to the original. Not used.
 - How Money Works' tallest replay peak (4:53) is probably people skipping a sponsor message.
@@ -1297,11 +1312,11 @@ Build order we suggest: 4, 26 on a real recording, 3, 13, 24, 29. They serve the
 
 ## 14. Sources
 
-"V" marks a company that sells something related. "Older" means published before June 2026. "Excerpt only" means the page refused us and we read a search result.
+"V" marks a company that sells something related. "Older" means published before June 2026. "Abstract only" means we read the summary of a paper, not the paper.
 
 ### 14.1 Videos
 
-Views, dates and lengths of all 34 videos were read from their own watch pages on 24 December 2026. The links are in the table in 2.2. Each multiple is that view count divided by the channel median below.
+Views, dates and lengths of all 34 videos were read from their own watch pages on 24 December 2026. The links are in the table in 2.2. Each multiple is that view count divided by the channel median below. The second checker read 17 of the 34 pages again and all matched within 0.11%. The other 17 counts are UNVERIFIED by a second reading (section 13).
 
 ### 14.2 Channel medians
 
@@ -1332,45 +1347,90 @@ Latest 150 uploads or fewer, from each channel's Videos tab. Vox's median is low
 | Whiteboard Crypto | 150 | 98K | https://www.youtube.com/@WhiteboardCrypto/videos | 24 Dec 2026 |
 | Wall Street Journal | 144 | 376K | https://www.youtube.com/@wsj/videos | 24 Dec 2026 |
 
+**The same 34 videos against their neighbours.** The last column divides the views by the median of the 20 uploads nearest in time on the same channel (fewer for very recent videos). Sorted by that column. A star marks videos published after views began to count from the first frame.
+
+| Video | Published | Times the channel median | Times its 20 nearest uploads |
+| --- | --- | --- | --- |
+| neo: Why Dubai's Man-Made Islands Are Still Empty | May 2020 | 14.5 | 30.3 |
+| Ben Felix: Renting vs. Buying a Home: The 5% Rule | May 2019 | 31.5 | 27.9 |
+| Vox: Creatine, debunked | Nov 2026 * | 17.3 | 17.0 |
+| FT: Why birth rates are falling everywhere all at once | Jun 2026 | 12.0 | 15.7 |
+| Jeff Su: AI Agents, Clearly Explained | Apr 2025 | 26.2 | 15.5 |
+| Finematics: How do LIQUIDITY POOLS work? | Jul 2020 | 11.3 | 13.1 |
+| FT: The graduate 'jobpocalypse' | Sep 2025 | 16.9 | 13.1 |
+| Whiteboard Crypto: What is Web 3.0? | Oct 2021 | 24.4 | 10.6 |
+| Bloomberg: Why Is Everyone Leaving New Zealand? | Nov 2026 * | 12.6 | 10.2 |
+| Vox: Vancouverism, explained | Dec 2026 * | 8.9 | 8.8 |
+| Nate Herk: I Told Claude to "Make it better" 100 Times | Oct 2026 * | 8.7 | 8.2 |
+| WSJ: Why These Three Letters Are on Billions of Zippers | Jul 2026 | 8.7 | 6.6 |
+| 3Blue1Brown: Transformers, the tech behind LLMs | Apr 2024 | 4.4 | 5.8 |
+| 3Blue1Brown: But how does bitcoin actually work? | Jul 2017 | 6.7 | 5.7 |
+| Bloomberg: How India's Day Retail Traders Lost Billions | Sep 2026 * | 5.2 | 5.4 |
+| Howtown: What the actual science says about "brain rot" | Dec 2025 | 6.9 | 5.3 |
+| fern: Mapping the Trump Shooting | Jul 2024 | 4.9 | 5.0 |
+| WSJ: Why Elon Musk Is Killing His Polarizing Tesla | Nov 2026 * | 7.7 | 4.9 |
+| PolyMatter: How McDonald's Really Makes Money | Nov 2020 | 4.4 | 4.6 |
+| ByteByteGo: Kubernetes Explained in 6 Minutes | Jan 2023 | 9.3 | 4.6 |
+| How Money Works: The (Overdue) Collapse of the 9-5 Job | Feb 2024 | 3.7 | 4.3 |
+| Whiteboard Crypto: What is DeFi? | May 2021 | 10.6 | 3.7 |
+| Fireship: Every app on Earth is now open source... | Oct 2026 * | 6.8 | 3.5 |
+| Plain Bagel: The Numbers Behind Anthropic | Oct 2026 * | 4.1 | 3.1 |
+| Ben Felix: The Biggest Myths in Personal Finance | Jul 2026 | 4.5 | 2.8 |
+| Nate Herk: I Turned GPT-6 Astra Into a 24/7 Stock Trader | Sep 2026 * | 5.2 | 2.8 |
+| Kurzgesagt: AI Just Crossed the Terrifying Line - Now What? | Oct 2026 * | 2.5 | 2.8 |
+| fern: The Death of Educational Content on YouTube | Sep 2026 * | 2.6 | 2.5 |
+| How Money Works: It Turns Out Layoffs Have Consequences | Dec 2026 * | 3.3 | 2.5 |
+| Wendover: How Airlines Quietly Became Banks | Dec 2021 | 4.1 | 2.3 |
+| Johnny Harris: The Business of Keeping People Poor | Apr 2025 | 1.4 | 1.6 |
+| Patrick Boyle: Is the AI Bubble About to Be Tested? | Sep 2026 * | 3.4 | 1.6 |
+| Johnny Harris: Gold Explained, Finally | Oct 2025 | 1.6 | 1.5 |
+| Johnny Harris: How Money Actually Works | Aug 2026 | 1.1 | 1.2 |
+
 ### 14.3 Retention and audience
 
 | Claim | Value | URL | Accessed |
 | --- | --- | --- | --- |
-| Typical share watched, 8 to 15 min | 28 to 44%. AI education channel 27.8% | https://humbleandbrag.com/blog/youtube-audience-retention-benchmarks (19 Dec 2026) | 24 Dec 2026 |
-| Best long video of four channels; a breakout video; a three-hour course | 54.9% of 9 min; 1.33M views at 28.3%; 38 min average, 82 min on TV | Same page | 24 Dec 2026 |
+| Share watched, 8 to 15 min | Four channel medians from 27.8 to 43.9%. The AI education channel is the lowest, and its best such video reached 37% | https://humbleandbrag.com/blog/youtube-audience-retention-benchmarks (V, 19 Dec 2026) | 24 Dec 2026 |
+| Best long video of four channels; a breakout video; a three-hour course; the relative score | 54.9% of 9 min; 1.33M views and 28.3% of 23 min; 38 min average, 82 on a TV, 17 on a phone; 0.5 is the median | Same page | 24 Dec 2026 |
+| What a public view is | Counted from the first frame since 24 Aug 2026 | https://www.tubefilter.com/2026/08/18/youtubes-now-counting-public-views-from-the-first-frame-hoping-inflated-numbers-will-help-creators-negotiate-brand-deals/ (quoting YouTube) | 24 Dec 2026 |
+| Public views add people watching together on a TV | Since November 2026, an estimate | https://support.google.com/youtube/answer/2991785?hl=en | 24 Dec 2026 |
+| How many public views are "engaged" views | About 6 in 10 over more than 75,000 videos. Education 63%, technology 46% | https://www.tubefilter.com/2026/09/04/youtubes-new-public-viewcounts-over-report-actual-engagement-by-40/ (data from Agentio, V) | 24 Dec 2026 |
+| Share watched is worked out from engaged views | Definition | https://support.google.com/youtube/answer/12220281?hl=en | 24 Dec 2026 |
 | Still watching at 0:30 | Aim for 60%, strong over 65%. Own channel 30.3% watched | https://vidiq.com/blog/post/increase-audience-retention-youtube/ (V, 29 Jun 2026) | 24 Dec 2026 |
 | Target share watched, 5 to 15 min | 40 to 55%. Conflicts with the row above | https://vidiq.com/blog/post/average-view-duration/ (V, 21 Jul 2026) | 24 Dec 2026 |
 | What a spike means; intro measure; finer data | Rewatched, shared or unclear; share left after 30 s; second by second from 25 Nov 2026 | https://support.google.com/youtube/answer/9314415?hl=en | 24 Dec 2026 |
 | MrBeast production guide | 21M of 60M left in the first minute. Re-engagement at 3 and 6 min | https://gwern.net/doc/economics/advertising/2024-mrbeast-howtosucceedinmrbeastproduction.pdf (2024, leaked, older) | 24 Dec 2026 |
 | MrBeast cuts in 60 seconds | 38 in a 2023 video, 23 in a 2024 one | https://tubefilter.com/2024/03/04/mrbeast-editing-style-number-of-cuts-per-video/ (older) | 24 Dec 2026 |
 | Mario Joos on pace and on 70% retention | "It's not the cutting speed, it's the speed at which you introduce progressive novel information." | https://vidpros.com/retention-editing-what-you-can-learn-from-mario-joos/ (V, 25 Feb 2026, older) | 24 Dec 2026 |
-| Share of YouTube viewing time by screen, 20 markets | TV 28% to 35%, phones 35% to 31%, Jan 2024 to Dec 2025 | https://au.variety.com/2026/tv/news/youtube-overtakes-netflix-in-global-viewing-time-new-data-shows-37283/ | 24 Dec 2026 |
-| YouTube share of all US TV viewing | 15.8%, August 2026 | https://www.tubefilter.com/2026/10/22/nielsen-the-gauge-youtube-record-watch-time-share-us-tv/ | 24 Dec 2026 |
+| Share of YouTube viewing time by screen, 20 markets | TV 28% to 35%, mobile 35% to 31%, Jan 2024 to Dec 2025 | https://au.variety.com/2026/tv/news/youtube-overtakes-netflix-in-global-viewing-time-new-data-shows-37283/ | 24 Dec 2026 |
+| YouTube share of all US TV viewing | 13.6%, September 2026, new method. Skydance first in October with 14.4% | https://www.nielsen.com/news-center/2026/media-distributor-gauge-sep-oct-2026/ (15 Dec 2026) | 24 Dec 2026 |
+| The same under the old method | 15.8%, August 2026, a record. Not comparable with the row above | https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/ (22 Oct 2026) | 24 Dec 2026 |
 
 ### 14.4 Learning science
 
 | Claim | Value | URL | Accessed |
 | --- | --- | --- | --- |
-| Video length, drawing, speaking speed (6.9M sessions) | Median engagement at most 6 min. Drawing 1.5 to 2 times slides. Faster speech, more engagement | https://up.csail.mit.edu/other-pubs/las2014-pguo-engagement.pdf (2014, older) | 24 Dec 2026 |
+| Video length, drawing, speaking speed (6.9M sessions) | Median engagement at most 6 min. Drawing 1.5 to 2 times slides. Engagement usually rises with speed, but the authors advise against forcing it. Four maths and science courses from 2012 | https://up.csail.mit.edu/other-pubs/las2014-pguo-engagement.pdf (2014, older) | 24 Dec 2026 |
 | Mayer's principles, tests and effect sizes | Temporal contiguity 1.31 (8 of 8). Coherence 0.86 (18 of 19). Spatial contiguity 0.82 (9 of 9). Pre-training 0.78 (10 of 10). Voice 0.74 (6 of 7). Redundancy 0.10 (8 of 12) | https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf (older) | 24 Dec 2026 |
 | Background music in teaching videos | 175 learners. Harmful for the easier video, no effect for the harder | https://pmc.ncbi.nlm.nih.gov/articles/PMC9438891 (2022, older) | 24 Dec 2026 |
 | Unfinished tasks | No memory advantage. A general tendency to go back to them | https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html (2025, older) | 24 Dec 2026 |
 | Enthusiastic synthetic voice | 244 learners. No higher test scores | https://link.springer.com/article/10.1007/s10639-022-11255-6 (2022, older) | 24 Dec 2026 |
-| Modern speech engine against a human voice | About equal for learning, as reported of Craig and Schroeder 2017 | https://link.springer.com/article/10.1007/s40593-021-00282-y (2021, older, second-hand) | 24 Dec 2026 |
+| Modern speech engine against a human voice | "In most respects" no statistical difference in perceptions, learning or efficiency (Craig and Schroeder) | https://doi.org/10.1177/0735633118802877 (2018, older, abstract only) | 24 Dec 2026 |
+| Stories read by a synthetic or a human voice | Human voice enjoyed more, held more attention, remembered better | https://doi.org/10.1177/14614448211024142 (2021, older, abstract only) | 24 Dec 2026 |
 
 ### 14.5 Makers
 
 | Claim | Value | URL | Accessed |
 | --- | --- | --- | --- |
-| 3Blue1Brown on topic, motion and editing | "Topic choice matters way more than production quality." | https://www.3blue1brown.com/faq and https://www.3blue1brown.com/thanks | 24 Dec 2026 |
+| 3Blue1Brown on topic, motion and editing | "Topic choice matters way more than production quality." | https://www.3blue1brown.com/about/ (the old FAQ and thanks pages now lead here) | 24 Dec 2026 |
 | 3Blue1Brown on 3D rotation and linear motion | "you need the illusion created by the rotation to keep the depth alive" | https://rosetta.to/u/3blue1brown/how-i-animate-3blue1brown-a-manim-demo-with-ben-sparks (Oct 2024, older) | 24 Dec 2026 |
 | Johnny Harris on scripts, packaging, team and time | Two columns; about 4 months and 25 people a video | https://sozai.app/transcript/johnny-harris-writing-youtube-videos/ (Mar 2025, older, automatic transcript) | 24 Dec 2026 |
 | Johnny Harris on visual anchors | Things "anyone in the world could look at and understand" | https://www.storybench.org/?p=12011 (2020, older) | 24 Dec 2026 |
-| Cleo Abram, three tests and three columns | Method | https://rosetta.to/u/vidiq/the-unexpected-rise-of-cleo-abram (Mar 2025, older) | 24 Dec 2026 |
+| Cleo Abram, three tests and three columns | Method, as described by a vidIQ host | https://rosetta.to/u/vidiq/the-unexpected-rise-of-cleo-abram (V, Mar 2025, older, second-hand) | 24 Dec 2026 |
 | Joss Fong (Vox) on music | "every 20 seconds I'm stopping and changing a song" | https://www.theopennotebook.com/2020/01/07/videogram-how-a-vox-video-explains-the-science-behind-the-first-photo-of-a-black-hole/ (2020, older) | 24 Dec 2026 |
 | Estelle Caswell (Vox) on transitions, pointing and B-roll | "transitions mean nothing" | https://www.schoolofmotion.com/blog/estelle-caswell-vox-podcast (about 2018 to 2019, older) | 24 Dec 2026 |
 | Fireship on not showing his face | It "forces me to find useful graphics" | https://rosetta.to/u/fireship/how-to-get-a-million-youtube-subscribers-in-100-seconds (Dec 2021, older) | 24 Dec 2026 |
-| Kurzgesagt: own soundtrack, voice sets the timing | Process page | https://kurzgesagt.org/youtube/ | 24 Dec 2026 |
+| Kurzgesagt: own soundtrack, voice sets the timing | Process page | https://kurzgesagt.org/what-we-do?visit=videos | 24 Dec 2026 |
 | Kurzgesagt: hours a video | About 1,200 | https://kottke.org/20/02/how-to-make-a-kurzgesagt-video-in-just-1200-hours (2020, older) | 24 Dec 2026 |
 | Transcripts used for speaking speed and quotes | Ten videos | https://you-tldr.com/transcript/FwOTs4UxQS4 for Jeff Su. The rest are on rosetta.to under each channel's name | 24 Dec 2026 |
 
@@ -1378,11 +1438,11 @@ Latest 150 uploads or fewer, from each channel's Videos tab. Vox's median is low
 
 | Claim | Value | URL | Accessed |
 | --- | --- | --- | --- |
-| When people notice sound and picture drifting apart | Sound early by 45 ms, late by 125 ms | https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf (1998, older) | 24 Dec 2026 |
+| When people notice sound and picture drifting apart | Noticed: sound early by 45 ms, late by 125 ms. No longer accepted: 90 ms, 185 ms | https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf (1998, older) | 24 Dec 2026 |
 | YouTube playback level | -14 LUFS | https://productionadvice.co.uk/youtube-loudness/ (engineer's measurement) | 24 Dec 2026 |
-| Background under speech, accessibility rule | At least 20 dB down (level AAA) | https://w3c.github.io/wcag/understanding/low-or-no-background-audio | 24 Dec 2026 |
-| Commentary over music, and over ambience | At least 10 LU, at least 15 LU | https://salford-repository.worktribe.com/output/1371938/background-ducking-to-produce-esthetically-pleasing-audio-for-tv-with-clear-speech (2019, older, excerpt only) | 24 Dec 2026 |
-| Music under a voiceover | Finance 20 to 26 dB. Blind test settled on 18 LU | https://www.overseeros.com/blog/background-music-volume-under-voiceover (V, 20 Oct 2026) | 24 Dec 2026 |
+| Background under speech, accessibility rule | At least 20 dB down (level AAA, for recordings that are sound only) | https://w3c.github.io/wcag/understanding/low-or-no-background-audio | 24 Dec 2026 |
+| Commentary over music, and over ambience | At least 10 LU, at least 15 LU | https://doi.org/10.17743/jaes.2019.0052 (2019, older, abstract only, 22 listeners) | 24 Dec 2026 |
+| Music under a voiceover | Finance 20 to 26 dB. Dense teaching 22 to 30 dB. Blind test settled on 18 LU | https://www.overseeros.com/blog/background-music-volume-under-voiceover (V, 20 Oct 2026) | 24 Dec 2026 |
 | How many effects | "There is no correct" number a minute | https://www.overseeros.com/blog/youtube-sound-design (V, 23 Oct 2026) | 24 Dec 2026 |
 | Changing music; cartoony effects | Change something every 30 to 60 s. "The cartoony sounds draw too much attention to themselves" | https://www.descript.com/blog/article/how-to-sound-design-a-youtube-video (V, 29 Jul 2026) | 24 Dec 2026 |
 
@@ -1394,12 +1454,12 @@ Latest 150 uploads or fewer, from each channel's Videos tab. Vox's median is low
 | Subtitles: line length | 42 characters | https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide | 24 Dec 2026 |
 | Safe area for graphics | 5% each side | https://tech.ebu.ch/docs/r/r095.pdf (older) | 24 Dec 2026 |
 | Smallest text | Phone 11 pt (17 default). TV 23 pt (29 default) | https://developer.apple.com/design/human-interface-guidelines/typography | 24 Dec 2026 |
-| Contrast; flashes | 4.5 to 1; no more than three in a second | https://w3c.github.io/wcag/understanding/contrast-minimum and https://w3c.github.io/wcag/understanding/three-flashes-or-below-threshold | 24 Dec 2026 |
+| Contrast; flashes | 4.5 to 1, or 3 to 1 for large text; no more than three in a second | https://w3c.github.io/wcag/understanding/contrast-minimum and https://w3c.github.io/wcag/understanding/three-flashes-or-below-threshold | 24 Dec 2026 |
 | Material 3 motion curves | `enter`, `move` and `exit` in 5.7 | https://raw.githubusercontent.com/material-components/material-web/main/tokens/versions/v0_192/_md-sys-motion.scss | 24 Dec 2026 |
 | IBM Carbon expressive curve | `camera` in 5.7 | https://carbondesignsystem.com/elements/motion/overview/ | 24 Dec 2026 |
 | Interface animation length | 100 to 500 ms | https://www.nngroup.com/articles/animation-duration/ (Feb 2020, older) | 24 Dec 2026 |
 | Smooth pan and zoom | Function returns a recommended duration | https://d3js.org/d3-interpolate/zoom | 24 Dec 2026 |
-| Layered photo | Three or more separate layers | https://www.provideocoalition.com/?p=258560 (Oct 2022, older) | 24 Dec 2026 |
+| Layered photo | Three or more separate layers | https://www.provideocoalition.com/animating-parallax-images-in-after-effects-and-apple-motion/ (Oct 2022, older) | 24 Dec 2026 |
 | Vox look: 12 pictures a second, blurred push | A recreation, not Vox itself | https://www.premiumbeat.com/blog/replicating-vox-motion-graphic/ (2021, older) | 24 Dec 2026 |
 | Coarse grain after YouTube compression | Turns to mush | https://www.premiumbeat.com/blog/grain-overlays-affecting-youtube-upload/ (Oct 2017, older) | 24 Dec 2026 |
 | Colour script | Early map of colour, light and mood. Made popular by Pixar | https://baianat.com/articles/the-power-of-color-in-animation (2019, older) | 24 Dec 2026 |
@@ -1413,13 +1473,13 @@ Latest 150 uploads or fewer, from each channel's Videos tab. Vox's median is low
 
 | Claim | Value | URL | Accessed |
 | --- | --- | --- | --- |
-| What cannot be monetised | Templates, slideshows, AI personas giving finance advice | https://support.google.com/youtube/answer/1311392?hl=en | 24 Dec 2026 |
-| What needs an AI label | Realistic scenes, and AI music (certain when it is the main focus). Not your own cloned voice, nor AI help with a script or infographic | https://support.google.com/youtube/answer/14328491?hl=en | 24 Dec 2026 |
-| The policy change in July 2026 | News reports | https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ and https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/ | 24 Dec 2026 |
+| What cannot be monetised | AI content from generic templates with no original insight; slideshows with little or no narrative or educational value; AI personas giving finance advice. A repeated format with varied substance is allowed | https://support.google.com/youtube/answer/1311392?hl=en | 24 Dec 2026 |
+| What needs an AI label | Realistic scenes, and AI music (certain when it is the main focus). Not your own cloned voice, nor AI help with a script or infographic. The label alone does not limit reach or pay | https://support.google.com/youtube/answer/14328491?hl=en | 24 Dec 2026 |
+| The clarification of July 2026 | "The rules themselves haven't changed" (Tubefilter's words). YouTube's Matt Halprin says tutorials could be caught if they reproduce what is already common on the platform, as TechCrunch reports it | https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ and https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/ | 24 Dec 2026 |
 | Upload settings | 8 Mbps at 1080p, 16 at 1440p, 35 to 45 at 4K; stereo 384 kbps | https://support.google.com/youtube/answer/1722171?hl=en | 24 Dec 2026 |
 | End screens | Last 5 to 20 s, up to four elements | https://support.google.com/youtube/answer/6388789?hl=en | 24 Dec 2026 |
 | AI videos shown to a new account | 104 of the first 500 Shorts (21%) | https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/ (V, Nov 2025, older) | 24 Dec 2026 |
-| What gives AI video away | Robotic gestures 67%, unnatural voices 55%, no emotional tone 51% | https://www.businesswire.com/news/home/20260121875037/en (V, Jan 2026, older, excerpt only) | 24 Dec 2026 |
+| What gives AI video away | Robotic gestures 67%, unnatural voices 55%, no emotional tone 51%. The release does not say whether that is of all consumers or of the 83% who had suspected a video. 460 US participants, September 2025 ("over 450" on Animoto's page) | https://www.adweek.com/adweek-wire/83-of-consumers-can-spot-ai-videos-36-say-it-hurts-brand-trust-new-animoto-report/ and https://animoto.com/state-of-video and, for the 460, https://www.netinfluencer.com/consumers-detect-ai-generated-video-content-while-marketers-embrace-tools-study-finds/ (V, Jan 2026, older) | 24 Dec 2026 |
 
 ### 14.9 Facts in the sample script
 
@@ -1427,15 +1487,61 @@ Latest 150 uploads or fewer, from each channel's Videos tab. Vox's median is low
 | --- | --- | --- | --- |
 | USDC at its lowest | 86 cents | https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html (17 Dec 2025, older) | 24 Dec 2026 |
 | Reserves stuck at Silicon Valley Bank | 3.3 billion dollars, around 8% of total reserves | Same page | 24 Dec 2026 |
+| Why it lost its peg on secondary markets | "when Circle shut down primary market operations over the weekend" | Same page | 24 Dec 2026 |
 | What backs USDC now | Mainly cash and short-term US government securities | https://libertystreeteconomics.newyorkfed.org/2026/07/stablecoins-and-noncrypto-shocks-a-2026-update/ (Jul 2026) | 24 Dec 2026 |
 
 ### 14.10 Our own measurements
 
 | Claim | Value | Where | Date |
 | --- | --- | --- | --- |
-| Our old previews | Frozen for 402 of 402 s, 411 of 411 s, 305 of 305 s; pilot 45 of 47 s | Files in `proofs/video/`, script in 11.1 | 24 Dec 2026 |
-| Mix recipe in 5.17 | -13.9 LUFS, -1.2 dBTP, music 19 dB under speech, 12.5 dB under in pauses | Run on a 20 s Kokoro clip and a synthetic chord bed | 24 Dec 2026 |
-| New engine, default music level | 27 dB under speech | Copy of `studio/audio/mix.py`, same two clips | 24 Dec 2026 |
+| Our old previews | Frozen for 402 of 402 s, 411 of 411 s, 305 of 305 s; pilot 45 of 47 s | Files in `proofs/video/`, script in 11.1. Run twice, same figures | 24 Dec 2026 |
+| Mix recipe in 5.17 | -13.9 LUFS, -1.2 dBTP, music 19 dB under speech, 12.5 dB under in pauses | Run on a 20 s Kokoro clip and a synthetic chord bed. Loudness and peak repeated as printed. 22 dB under speech on the meter in `mix.py` | 24 Dec 2026 |
+| New engine, music level | 27 dB under speech at the first default (-20). 20 dB at the current one (-13), and 18 to 20 dB with the five studio beds | Copy of `studio/audio/mix.py`, its own meter, same voice clip | 24 Dec 2026 |
 | Kokoro reading speed at normal setting | 161 to 192 words a minute, four voices | One 39-word passage | 24 Dec 2026 |
 | Animation recipes in section 8 | All six drew correctly | One test page in the repo's Chromium | 24 Dec 2026 |
 | Pace, replays, words, colour | Sections 2.2 to 2.8 | YouTube preview frames, replay curves and 102 full frames | 24 Dec 2026 |
+| Explanatory graphics at replay peaks against random frames | 33 of 58 against 24 of 58 | 116 frames from 20 videos, labelled blind | 24 Dec 2026 |
+
+---
+
+## 15. Verification log
+
+A second checker opened the sources below on 24 December 2026 and tried to prove this file wrong. "Fixed" means the text above has been changed. About 75 claims were checked. The table lists the ones that matter most.
+
+| Claim | Verdict | Checked against |
+| --- | --- | --- |
+| Views, titles, dates and lengths of the 34 videos | 17 confirmed within 0.11%. 17 UNVERIFIED by a second reading | YouTube watch pages. YouTube then asked for a sign-in, so we stopped |
+| "x" multiples of the channel median | Sums right, meaning overstated: they mix two ways of counting a view and all of a channel's years. Second multiple added (14.2) | Saved channel lists; Tubefilter 18 Aug and 4 Sep 2026; YouTube Help 2991785 |
+| "One new picture every 2.9 seconds" | Softened to about 3 to 4 seconds, as an estimate | The same preview frames, thinned to 10, 15 and 20 second gaps |
+| Old previews frozen for 100% of their length, pilot 95% | Confirmed on all four files | `freeze.sh` run again |
+| 30% of replay peaks sit on chapter starts | True, but two tutorials and one list make the whole gap. Fixed | 152 peaks in the saved curves |
+| 59% of strong peaks show explanatory graphics | Confirmed (57 to 59%), but random frames show 41%. Softened | 116 frames labelled blind |
+| Ben Felix's "only two tall replay peaks" | Wrong: one hump of about a minute, inside one chapter. Fixed | Replay curve of `Uwl3-jBNEd4` |
+| Ten winners speak at a median of 190 words a minute | Confirmed, each within 2 | Saved transcripts and running times |
+| Faster speech brings more engagement | Overstated. The dip and the authors' own warning added | edX study (PDF) |
+| Engagement at most 6 minutes; drawing 1.5 to 2 times slides | Confirmed | Same PDF |
+| Mayer's effect sizes and test counts | Confirmed. "Strongest effect" narrowed to the chapter's tables | Mayer's chapter (PDF) |
+| Modern synthetic voice teaches as well | Wrong study cited. Replaced with the 2018 experiment | Abstract, DOI in 14.4 |
+| Music: 175 learners. Excited synthetic voice: 244 learners | Both confirmed | PMC9438891; Springer page |
+| Sound noticed at 45 ms early, 125 ms late | Confirmed. Limits of acceptance added | ITU-R BT.1359-1 |
+| YouTube: no pay for AI personas on finance; own cloned voice needs no label | Confirmed word for word. How a stock synthetic voice with a named author is treated stays open | YouTube Help 1311392 and 14328491 |
+| "Sameness is what the policy targets" | Overstated: a repeated format with varied substance is allowed. Fixed in four places | YouTube Help 1311392 |
+| "The policy change in July 2026" | Wrong: a clarification of old rules. Fixed | Tubefilter 13 Jul 2026; TechCrunch 20 Jul 2026 |
+| Share watched, 8 to 15 min, 28 to 44% | Right figures. They are the range of four channel medians, from an agency. Fixed | Humble&Brag, 19 Dec 2026 |
+| 1.33M views at 28.3% | Right, but ordinary for that channel and length. Context added | Same page |
+| US TV share 15.8%, "highest so far" | Out of date: new method since September. Fixed | Nielsen, 22 Oct and 15 Dec 2026 |
+| TV 35%, phones 31% of viewing time | Confirmed. The source says "mobile" | Variety |
+| 54 px is 11 points on an upright phone | Confirmed | Apple guidelines; arithmetic |
+| Motion curves, subtitle limits, safe area, upload settings, end screens, playback at -14 LUFS | Confirmed | Pages in 14.6 to 14.8 |
+| Text sizes on a phone held sideways | Wrong: the height limits the picture. Column recalculated | Arithmetic |
+| Contrast 4.5 to 1 for everything; music 20 dB down | WCAG asks 3 to 1 of large text, and the 20 dB rule is for sound-only recordings. Fixed | WCAG pages in 14.6 and 14.7 |
+| Music at least 10 LU down, ambience 15 LU (Torcoli) | Confirmed from the abstract | DOI in 14.6 |
+| Mix recipe | Loudness and peak repeat as printed. Its "19 dB" and the engine's "27 dB" came from two meters about 3 dB apart. Fixed | Recipe run again; three meters on the same audio |
+| New engine: 27 dB, small text, slow checks (11.2, 11.3) | Out of date. The default is now 20 dB. Both tables rewritten | `studio/` at 05:20 Singapore time |
+| Sample script: "a promise you can walk out on" | Contradicted its own source: the exit was shut. Rewritten, and "was worth" is now "fell to" | Federal Reserve note, 17 Dec 2025 |
+| Makers' quotes | Those we checked are word for word. Cleo Abram's method is second-hand. Kent Lamm is a filmmaker | Pages in 14.5 and 14.6 |
+| MrBeast: 21M of 60M left; 38 and 23 cuts | Confirmed. One minute from each of two videos | The guide (PDF); Tubefilter |
+| Animoto 67%, 55%, 51% | Confirmed. Who the shares are of is not stated | Adweek, Animoto and Net Influencer pages |
+| 12 dark, 3 light, 19 mixed | Confirmed | Saved frame data |
+| 56% of frames have no designed text; median about 5 words | Confirmed as rough figures: 49 to 60%, depending on which logos are dropped, and a median near 5 | Saved text-recognition data |
+| Kokoro reads at 161 to 192 words a minute | Confirmed | The four saved clips, 39 words each |

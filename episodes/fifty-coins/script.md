@@ -1,10 +1,10 @@
 ---
 id: fifty-coins
-title: "Index Funds, Explained With 50 Coins"
+title: "Index Funds Explained in 10 Minutes (With 50 Coins)"
 titles:
-  - "Index Funds, Explained With 50 Coins"
-  - "Why 93% of Stock Pickers Lose to a List. Index Funds, Explained"
-  - "This Coin Made 44% in a Year. Index Funds, Explained"
+  - "Index Funds Explained in 10 Minutes (With 50 Coins)"
+  - "Why Index Funds Beat Most Professionals, Explained With 50 Coins"
+  - "This Flipped Coin Made 44% in a Year. Index Funds, Explained"
 promise: "After this you will know what an index fund is, why it beats most of the people paid to beat it, and the one question to ask before you trust any track record."
 verified: false
 duration_target: 9

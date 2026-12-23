@@ -4,7 +4,7 @@ title: "Your Name Isn't on Your Apple Shares. Here's Whose Is"
 titles:
   - "Your Name Isn't on Your Apple Shares. Here's Whose Is"
   - "Who Really Owns Your Apple Stock? Tokenized Shares, Explained"
-  - "Why Apple and Nvidia Said No to Their Own Stock Tokens, Explained"
+  - "Tokenized Stocks Explained: What You Really Own When You Buy Apple"
 promise: "After this you will know who is on the list of owners, when that matters, and how to tell the four things sold as a stock token apart."
 verified: false
 clearance: "James's employer should see this one before it is published: it mentions a new trading venue for tokenised shares and a failed crypto app."

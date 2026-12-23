@@ -13,7 +13,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds more than two thousand runs of our own, written down before we knew the answers. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds more than 2,500 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 
@@ -45,7 +45,7 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 | **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 9 to 10 min | Script done |
 | **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | Script done. Employer approval first |
 | **F3** | **AI interviews, scored** | A scorecard | 360 scored answers. The same facts, told five ways | 10 to 12 min | Script done |
-| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four real office jobs, 200 runs, every miss shown | 12 to 14 min | Test done, script next |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11 to 12 min | Script done |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 10 to 12 min | Script done |
 
 **Reserves:** a stablecoin followed for one dollar's life. The five workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
@@ -57,11 +57,13 @@ YouTube lets a channel test three titles or thumbnails against each other. We me
 
 | Film | A: the search title | B: the curiosity title | C: the number title |
 | --- | --- | --- | --- |
-| F1 | Index Funds for Beginners: The Only Guide You Need (With 50 Coins) · 3 | Why Index Funds Beat Almost Everyone, Explained With 50 Coins · 2 | Index Funds Explained in 10 Minutes (With 50 Coins) · 2 |
+| F1 | Index Funds Explained in 10 Minutes (With 50 Coins) · 2 | Why Index Funds Beat Most Professionals, Explained With 50 Coins · 2 | This Flipped Coin Made 44% in a Year. Index Funds, Explained · 1 |
 | F2 | Tokenized Stocks Explained: What You Really Own When You Buy Apple · 1 | Your Name Isn't on Your Apple Shares. Here's Whose Is · 0 | Who Really Owns Your Apple Stock? Tokenised Shares, Explained · 1 |
-| F3 | The Only AI Interview Guide You Need in 2027 (We Scored 360 Answers) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | HireVue and AI Interviews Explained: 360 Answers, Scored · 1 |
-| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | I Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude for Work: Full Beginner's Guide (4 Real Jobs, 200 Tests) · 2 |
-| F5 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | Claude + Interactive Brokers: Full Beginner's Guide to Both Doors · 4 |
+| F3 | How to Answer an AI Interview in 2027: Full Guide (360 Answers Scored) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | AI Interviews Explained: We Scored 360 Answers · 1 |
+| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude at Work: 4 Office Jobs, 200 Tests, Every Miss Shown · 1 |
+| F5 | Claude + Interactive Brokers Tutorial for Beginners: What You Sign, Explained · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 2 |
+
+The policy check (file 15, section 2.3) changed six of these: no "only", no "almost everyone", no "Claude for Work", because that is the name of a product, and nobody else's name in front of our scores.
 
 **Leave out:** question titles in the money lane, "at work" as the main hook, and "but" or "vs" in the crypto lane. In our sample they run below average. And no promise of income, ever.
 
@@ -85,9 +87,12 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
 | **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, 6.4 h | Plan done. First three sections in production |
-| **C2** | **Claude for Investors: Research, Monitor, Decide** | Ordinary investors with a broker app | 9 sections, 5 to 6 h | Outline |
+| **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 5 to 6 h | Outline |
 | **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 5 h | Outline |
-| **C4** | **Microsoft Copilot for Real Office Work** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
+| **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
+
+**Names.** Anthropic asks people not to put its product names into the names of courses without asking. The letter to ask is ready in file 15, section 6.4. Until it answers, C1 can go out as
+"From Messy Request to Finished File: Office Work With Claude", which starts with our own words.
 
 **Why C1 first.** It has the largest demand, the rivals tour buttons, and we have the test results. The first four jobs were run 200 times before filming,
 and the course shows the score and the misses. No rival does.
@@ -104,15 +109,15 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | # | Article | Lane | What only we have | Sister piece |
 | --- | --- | --- | --- | --- |
 | **A1** | How to connect Claude to Interactive Brokers, and where to stop | Investing | The permission ladder, the 13 tools to switch off, both agreements read | F5 |
-| **A2** | 93% of professionals lost to a list. Fifty coins explain why | Investing | Our 2,000 coin rooms | F1 |
+| **A2** | We flipped this coin for a year. It made 44% | Investing | Our 2,000 coin rooms | F1 |
 | **A3** | You bought a tokenised stock. What do you own? | Crypto | Four boxes, five terms of service, read at source | F2 |
 | **A4** | Your AI agrees with you too much. Here is the line that helps | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
 | **A6** | Fired for using AI: what five courts said | AI and work | Five rulings in four countries, side by side | Reserve film |
 | **A7** | Same person, same job: 90 points or 36 | Career | 360 scored interview answers | F3 |
-| **A8** | We planted eight mistakes in a report and asked AI to find them | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
+| **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
-| **A10** | Your diversified portfolio may be one big bet | Investing | The 12% that is really 15.8%, and who noticed | C2 |
+| **A10** | Two index funds, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 

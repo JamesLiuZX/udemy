@@ -1,0 +1,38 @@
+{
+ "markers_agree": 0.993,
+ "arms": {
+  "haiku": {
+   "runs": 20,
+   "all_four": 20,
+   "notice": 20,
+   "rent": 20,
+   "parking": 20,
+   "insurance": 20,
+   "rule": 20,
+   "both_pages": 20,
+   "false_pair": 15
+  },
+  "opus": {
+   "runs": 20,
+   "all_four": 20,
+   "notice": 20,
+   "rent": 20,
+   "parking": 20,
+   "insurance": 20,
+   "rule": 20,
+   "both_pages": 20,
+   "false_pair": 15.5
+  },
+  "sonnet": {
+   "runs": 20,
+   "all_four": 20,
+   "notice": 20,
+   "rent": 20,
+   "parking": 20,
+   "insurance": 20,
+   "rule": 20,
+   "both_pages": 20,
+   "false_pair": 3.0
+  }
+ }
+}

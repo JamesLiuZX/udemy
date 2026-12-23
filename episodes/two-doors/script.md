@@ -1,10 +1,10 @@
 ---
 id: two-doors
-title: "How to Connect Claude to Interactive Brokers: Full Beginner's Guide"
+title: "Interactive Brokers + Claude AI: What You Sign, Explained"
 titles:
-  - "How to Connect Claude to Interactive Brokers: Full Beginner's Guide"
   - "Interactive Brokers + Claude AI: What You Sign, Explained"
-  - "Claude + Interactive Brokers: Full Beginner's Guide to Both Doors"
+  - "Claude + Interactive Brokers Tutorial for Beginners: What You Sign, Explained"
+  - "How to Connect Claude to Interactive Brokers: Full Beginner's Guide"
 promise: "After this you will know how far you are letting an AI into your broker account, how to stop it at looking, and which weekly check is worth having."
 verified: false
 duration_target: 11.5
