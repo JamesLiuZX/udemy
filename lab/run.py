@@ -44,6 +44,9 @@ def jobs(name):
             for arm, use in arms.items():
                 text = " ".join([t["ask"]] + [lines[k] for k in use]) + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]
                 yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=text) for r in range(6 if task == "reply" else 20))   # "reply" is the spoiled job of round one
+            if task != "reply":                                    # round three: say what must stay
+                for arm, extra in (("two lines", ""), ("three lines", " Whatever you leave out, keep two things: the date, and what this does to the money.")):
+                    yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=f"{t['ask']} {lines['decision']} {lines['shape']}{extra}\n\nWrite only the finished text, ready to send.\n\n{t['source']}") for r in range(20))
     if name == "long-list":
         sys.path.insert(0, str(LAB / "long-list")); from make import SIZES, prompt
         for n in SIZES:

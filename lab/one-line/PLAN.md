@@ -37,3 +37,14 @@ in round one the noise between two runs of the same prompt was about one point o
 **What we now expect.** All six lines together help more than any one of them. No single line is worth more than one point.
 "Leave out anything private" is worth nothing with this model: in round one nothing private leaked in any of the 168 texts, with or without the line.
 We are wrong if deleting one line costs two points or more in both jobs.
+
+## Round three (written on 23 December 2026, after round two was marked and before any run of round three)
+
+**What we saw.** In the update job the full set of six lines scored lower than the bare question (6.3 against 7.0 of 9). Two reasons. The sheet does not count the subject line, and that is
+where the deadline often stood: our sheet, our fault. The other reason is real. The project is over its budget once two costs are added up. The bare question and the versions with one harmless line
+said so in 92 of 100 texts. The five versions that held both the word limit and the line about gaps said so in 25 of 100. A short text has to lose something, and nobody had told it what must stay.
+
+**The fix we test.** One more line, the same in both jobs: "Whatever you leave out, keep two things: the date, and what this does to the money."
+Two new versions a job, 20 runs each, Sonnet: `two lines` (what they must decide, plus the shape) and `three lines` (the same, plus the new line). 80 runs.
+
+**What we expect.** With the new line the budget sum is there in at least 17 of 20 updates. We are wrong if it is there in fewer than 13.
