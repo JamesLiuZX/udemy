@@ -75,6 +75,14 @@ def jobs(name):
         d = load("office/jobs.json"); j = d["jobs"]["lease"]; mark = "[page 8 of 9]"; text = (LAB / "office/files" / j["file"]).read_text(); cut = text[:text.index(mark) + len(mark)] + "\n"
         for arm, ask_ in (("plain", j["plain"]), ("brief", j["brief"]), ("asked", j["plain"] + " First tell me if anything is missing from what I gave you.")):
             for model in (("haiku", "sonnet", "opus") if arm != "asked" else ("sonnet",)): yield from (dict(arm=arm, model=model, rep=r, prompt=d["opening"] + ask_ + "\n\n" + cut) for r in range(20))
+    if name == "old-file":
+        d = load("office/jobs.json"); rest = "Small tent, per day: 420\nTable, per day: 9\nChair, per day: 2.50\nHeater, per day: 45\nLantern, per day: 1.20\nDelivery inside Marsh End: free"
+        old, new = (f"{{head}}\n\nBig tent, per day: {p}\n{rest}" for p in (890, 950)); files = {"undated": (("prices.txt", old.format(head="Tolliver Tents, price list")), ("prices (1).txt", new.format(head="Tolliver Tents, price list"))),
+            "dated": (("prices-2026.txt", old.format(head="Tolliver Tents, price list 2026")), ("prices-2027.txt", new.format(head="Tolliver Tents, price list 2027")))}
+        for arm, (a, b) in files.items():
+            for order, pair in (("old first", (a, b)), ("new first", (b, a))):
+                text = "\n\n".join(f"=== FILE: {n} ===\n{x}" for n, x in pair)
+                for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=f"{arm}, {order}", model=model, rep=r, prompt=d["opening"] + "What does the big tent cost for one day?\n\n" + text) for r in range(5))
     if name == "today":
         d = load("office/jobs.json"); text = (LAB / "office/files" / d["jobs"]["inbox"]["file"]).read_text()
         for arm, line in (("plain", ""), ("dates", " Give every deadline as a real date and time, worked out from when the message was sent."), ("named", " \"Today\" and \"this evening\" in a message mean the day it was sent: turn them into dates before you sort.")):
