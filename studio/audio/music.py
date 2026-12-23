@@ -251,6 +251,18 @@ def echo(x, seconds, feedback=0.4, tone=2600, db=-10.0):
     return (x + out).astype(np.float32)
 
 
+def thirds(x):
+    """Level per third of an octave, 31 Hz to 16 kHz."""
+    f, _, Z = stft(stereo(x).T, SR, nperseg=8192); P = (np.abs(Z) ** 2).mean((0, 2)); fc = 1000 * 2.0 ** (np.arange(-15, 13) / 3)
+    return fc, np.array([10 * math.log10(P[(f >= c * 2 ** (-1 / 6)) & (f < c * 2 ** (1 / 6))].sum() + 1e-14) for c in fc])
+
+
+def ideal(fc, slope=-1.5):
+    """Where a finished bed should sit per third of an octave: a pink-ish slope (-1.5 dB per octave here is -4.5 in density),
+    room for the voice around 2 kHz, rolled off at both ends."""
+    o = np.log2(fc / 1000); return slope * o - 3.0 * np.exp(-((o - 1) / 1.1) ** 2) - 9 * np.maximum(0, np.log2(50 / fc)) - 5 * np.maximum(0, np.log2(fc / 11000))
+
+
 def loudness(x):
     x = stereo(x); return METER.integrated_loudness(x.astype(np.float64)) if np.abs(x).max() > 1e-6 else -99.0
 
@@ -408,7 +420,8 @@ def soundfont(notes, bank, program, n, sustain=()):
 class Song:
     """One bed. `form` is 'intro:4 A:16 ...' in bars; the loop runs from A to out unless told otherwise."""
 
-    def __init__(self, name, bpm, form, key, mood, seed, swing=0.5, grid=0.5):
+    def __init__(self, name, bpm, form, key, mood, seed, swing=0.5, grid=0.5, slope=-1.5, reach=3.0):
+        self.slope, self.reach = slope, reach            # master tone: target tilt per octave, most it may correct in dB
         self.name, self.bpm, self.key, self.mood, self.beat = name, bpm, key, mood, 60 / bpm
         self.at, b = {}, 0
         for part in form.split(): k, bars = part.split(":"); self.at[k] = b; b += int(bars)
@@ -475,8 +488,13 @@ class Song:
             (f" CC0 one-shots from sonic-pi-samples: {', '.join(cc0)}." if cc0 else "")
 
     def finish(self, folder, wav=False, quality=None, mono=("bass",)):
-        """Glue, set the level, hold the peaks, write. One gain curve is shared by all stems, so they still add up to the mix."""
-        S = {k: cut(x, low=28) for k, x in self.stems.items()}; end = np.ones(self.n, np.float32); k = int(0.4 * SR); end[-k:] = np.cos(np.linspace(0, np.pi / 2, k)); end[:96] = np.linspace(0, 1, 96)
+        """Master and write. Tone, glue and peak control are worked out on the full mix and applied to every stem alike,
+        so the stems still add up to the mastered mix."""
+        S = {k: cut(x, low=28) for k, x in self.stems.items()}
+        fc, lev = thirds(sum(S.values())); e = ideal(fc, self.slope) - lev; mid = (fc > 60) & (fc < 9000); e = np.convolve(np.pad(e - np.median(e[mid]), 2, "edge"), np.array([1, 2, 3, 2, 1]) / 9, "valid")
+        f = np.fft.rfftfreq(8192, 1 / SR); fir = np.fft.irfft(amp(np.interp(np.log2(np.maximum(f, 20)), np.log2(fc), np.clip(e * 0.6, -self.reach, self.reach)))); fir = np.roll(fir, 4096) * np.hanning(8192)
+        S = {k: np.stack([oaconvolve(x[:, c], fir)[4096: 4096 + self.n] for c in (0, 1)], 1).astype(np.float32) for k, x in S.items()}
+        end = np.ones(self.n, np.float32); k = int(0.4 * SR); end[-k:] = np.cos(np.linspace(0, np.pi / 2, k)); end[:96] = np.linspace(0, 1, 96)
         for s in mono: S[s] = np.repeat(S[s].mean(1, keepdims=True), 2, 1)
         mix = sum(S.values()); g = float(amp(TARGET - loudness(mix))); glue = squash(mix * g, TARGET + 6, 1.6, 0.03, 0.30, gain_only=True); g = g * glue * end
         for _ in range(3):

@@ -1,0 +1,100 @@
+{
+ "url": "file:///home/user/udemy/episodes/_tour/recordings/todo.html",
+ "title": "invoice-desk.local",
+ "taken": "2026-12-23",
+ "w": 1280,
+ "h": 720,
+ "scale": 2,
+ "steps": [
+  {
+   "name": "start",
+   "kind": "snap",
+   "x": 640,
+   "y": 432,
+   "frames": [
+    "000.webp"
+   ]
+  },
+  {
+   "name": "write",
+   "kind": "type",
+   "x": 200,
+   "y": 134,
+   "rect": {
+    "x": 40,
+    "y": 108,
+    "w": 548,
+    "h": 52
+   },
+   "text": "Email Priya the receipt",
+   "frames": [
+    "001.webp",
+    "002.webp",
+    "003.webp",
+    "004.webp",
+    "005.webp",
+    "006.webp",
+    "007.webp",
+    "008.webp",
+    "009.webp",
+    "010.webp",
+    "011.webp",
+    "012.webp",
+    "013.webp"
+   ]
+  },
+  {
+   "name": "add",
+   "kind": "click",
+   "x": 632.7109375,
+   "y": 135.5,
+   "rect": {
+    "x": 593.0625,
+    "y": 113,
+    "w": 79.296875,
+    "h": 45
+   },
+   "before": "014.webp",
+   "frames": [
+    "015.webp"
+   ]
+  },
+  {
+   "name": "new",
+   "kind": "mark",
+   "x": 632.7109375,
+   "y": 135.5,
+   "rect": {
+    "x": 80,
+    "y": 244,
+    "w": 860,
+    "h": 66
+   },
+   "frames": [
+    "015.webp"
+   ]
+  },
+  {
+   "name": "down",
+   "kind": "scroll",
+   "x": 632.7109375,
+   "y": 135.5,
+   "frames": [
+    "016.webp",
+    "017.webp",
+    "018.webp",
+    "019.webp",
+    "020.webp",
+    "021.webp",
+    "022.webp",
+    "023.webp",
+    "023.webp",
+    "024.webp",
+    "025.webp",
+    "026.webp",
+    "027.webp",
+    "028.webp"
+   ]
+  }
+ ]
+}

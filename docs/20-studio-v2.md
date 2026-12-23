@@ -26,6 +26,15 @@ $PY studio/audio/mix.py episodes/<slug>                               # build/mi
 node studio/engine/render.mjs episodes/<slug>                         # build/<slug>.mp4 (--draft for a fast one, --scene id, --scale 2 for 4K)
 ```
 
+```bash
+node studio/tools/stills.mjs episodes/<slug> --scenes thumbs.js --sheet     # thumbnails, covers, figures: each scene in the file is one picture
+node studio/tools/record.mjs episodes/<slug>/recordings/app.mjs             # real software as a set of sharp states (see the file header)
+node studio/tools/shot.mjs https://... --find "exact words" --out ...       # a real page with the position of each quoted phrase
+```
+
+Fast camera moves and the `push` and `zoom` transitions get motion blur by themselves in a full render (not in drafts or stills).
+For anything else that flies across the frame, ask for it: `s.blur('spoken phrase', 0.5)`.
+
 Lint first, then one contact sheet, then fix. Do not look at frames one at a time. The machine has 4 cores
 and is often shared: prefix heavy commands with `nice -n 5`, use `--workers 2`, render only the scenes you changed.
 
@@ -99,7 +108,9 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Diagrams | `flow({nodes, links})` with `node`, `link`, `send`, `tone`, `dim` |
 | Simulated software | `chat` (`type`, `user`, `think`, `tool`, `ask`, `say`, `card`), `terminal`, `code`, `sheet`, `table`, `inbox`, `calendar`, `phone`, `win`, `toast`, `typeInto` |
 | Pointer and camera | `cursor` (`to`, `click`, `press`), `focus(s, el, at, {zoom})`, `wide`, `spotlight` |
+| Real software | `tools/record.mjs` drives the real app and saves each state; `recording(s, path)` plays the states on the spoken words: `play('step', at)`, `zoom('step', at)`, `wide(at)` |
 | Pictures | `picture`, `sprite` (Blender objects in assets/sprites), `flipbook`, `parallax`, `evidence` (a real page photographed with tools/shot.mjs), `doc` (quoted text set as a page) |
+| Vertical clips | `overlay: ep => captions(ep, { y: 1330 })` burns in captions word by word |
 | Icons | `await icons(s, ['bank'])` then `icon('bank', 64)` (Phosphor, MIT) |
 | Credit a fact | `source(s, 'who, date', at)`; label re-created screens with `sim(s)` |
 | Geometry | `box(s, el)`, `phrase(s, el, 'words')`, `ink(s)`, `place`, `wobble`, `noise`, `lerp`, `clamp` |
