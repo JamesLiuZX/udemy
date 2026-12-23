@@ -69,7 +69,7 @@ YouTube lets a channel test three titles or thumbnails against each other. We me
 
 | Film | First line | First picture |
 | --- | --- | --- |
-| F1 | "Fifty people stand in a room. Everyone gets a coin." | The coins land. One keeps landing on heads |
+| F1 | "This coin made forty-four percent last year." | One coin on its edge, with a beautiful chart behind it. It falls over. It is a coin |
 | F2 | "Here's the app on your phone. It says you own one share of Apple." | The phone, then Apple's real list of owners, without your name |
 | F3 | The same person, the same job. One answer scores ninety. One scores thirty-six | Two answers side by side, the needle drops |
 | F4 | Twenty messages, eight fifty in the morning, thirty minutes | The inbox, and the one that cannot wait |

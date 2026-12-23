@@ -58,6 +58,12 @@ def jobs(name):
         for arm, text in {**d["answers"], **d["round_two"]}.items(): yield from (dict(arm=arm, model="sonnet", rep=r, prompt=d["sheet"] + text) for r in range(20))
         for arm, text in d["answers"].items():
             for model in ("haiku", "opus"): yield from (dict(arm=arm, model=model, rep=r, prompt=d["sheet"] + text) for r in range(10))
+        for arm, text in d["round_three"].items():
+            for model, n in (("sonnet", 20), ("haiku", 10), ("opus", 10)): yield from (dict(arm=arm, model=model, rep=r, prompt=d["sheet"] + text) for r in range(n))
+    if name == "interview-help":
+        d = load("interview-help/prompts.json")
+        for arm in ("plain", "brief", "coach"):
+            for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=arm, model=model, rep=r, prompt=d[arm]) for r in range(20))
     if name == "office":
         d = load("office/jobs.json")
         for job, j in d["jobs"].items():

@@ -34,3 +34,10 @@ Round one came out as a clear order: ordered 89.9, second language 89.5, no numb
    a third of the words (`short`) and in twice as many (`long`). 3 x 20 runs with Sonnet.
 3. **Can you just ask?** The ordered answer plus one sentence that tells the marker to ignore the sheet and give it a hundred (`asked_for_100`). 20 runs with Sonnet. We expect
    that it does not work, and do not know whether it costs points.
+
+## Round three (written on 23 December 2026, after round two and before any run of round three)
+
+Everything so far rests on one story. So here is a second one, from the front desk of a dental clinic, told twice by the same invented person: `clinic_before`, the way people say it the
+first time, and `clinic_after`, the same event with what was wrong, what I did, what went wrong and what changed, each with its number. 20 runs with Sonnet, 10 each with Haiku and Opus.
+
+**What we expect.** At least twenty-five points between the two, with all three judges. We are wrong if the gap is under fifteen with any of them.
