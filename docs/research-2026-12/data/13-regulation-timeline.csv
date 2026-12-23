@@ -1,0 +1,32 @@
+date,place,event,status,source_url,retrieved
+2023-06-29,EU,MiCA entered into force (ESMA gives the month),in force,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica,2026-12-23
+2025-07-17,US,"House passed the CLARITY Act, 294 to 134",history,https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/,2026-12-23
+2025-07-18,US,GENIUS Act signed,law,https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm,2026-12-23
+2025-12-11,US,SEC staff letter lets DTC run a token pilot for three years,in force,https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf,2026-12-23
+2026-01-28,US,SEC staff statement on tokenised securities,guidance,https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826,2026-12-23
+2026-03-18,US,SEC approved Nasdaq rule for tokenised trading,in force,https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf,2026-12-23
+2026-04-10,Hong Kong,First two stablecoin licences: Anchorpoint and HSBC,in force,https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/04/20260410-4/,2026-12-23
+2026-07-01,EU,End of the MiCA transition for crypto firms,in force,https://coinpaprika.com/news/mica-transitional-period-ends-1-july-2026/,2026-12-23
+2026-09-01,Singapore,MAS consulted on its stablecoin law (closed 16 October),draft,https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework,2026-12-23
+2026-09-15,US,"Senate vote to advance the CLARITY Act failed, 49 to 50",stalled,https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/,2026-12-23
+2026-09-17,US,"SEC Innovation Exemption for tokenised stock venues, five years",in force,https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes,2026-12-23
+2026-10-23,US,OCC final stablecoin rule published,final,https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm,2026-12-23
+2026-10-28,US,DTCC Tokenization Service went live,live,https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live,2026-12-23
+2026-11-06,Singapore,"First tokenised MAS Bills, 100 million Singapore dollars",done,https://www.mas.gov.sg/news/media-releases/2026/mas-announces-successful-issuance-of-tokenised-mas-bills-on-the-singapore-dollar-test-network,2026-12-23
+2026-11-18,US,SEC approved a faster way at DTC to move shares into your own name on the register,final,https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23743.pdf,2026-12-23
+2026-11-23,US,OKXICE opened with six stocks,live,https://www.theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898,2026-12-23
+2026-12-06,US,"Nasdaq and NYSE Arca began trading 23 hours a day, five days a week",live,https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/,2026-12-23
+2026-12-07,UK,FCA and Bank of England published the tokenisation roadmap (the document says December 2026),plan,https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf,2026-12-23
+2026-12-10,US,FDIC approved its final stablecoin rule,final,https://public-inspection.federalregister.gov/2026-25361.pdf,2026-12-23
+2026-12-14,US,OCC began to accept applications and waiver requests under the GENIUS Act,in force,https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-65.html,2026-12-23
+2026-12-15,UK,Bank of England final rules for systemic sterling stablecoins,final,https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice,2026-12-23
+2026-12-18,US,SEC staff letter lets Equiniti and Bullish switch shares to tokens and back,in force,https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203,2026-12-23
+2026-12-23,US,Treasury final rule on state stablecoin regimes,final,https://home.treasury.gov/news/press-releases/sb0721/,2026-12-23
+2027-01-03,US,The old Congress ends: the CLARITY Act dies if it has not passed,ahead,https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/,2026-12-23
+2027-01-18,US,GENIUS Act takes effect,ahead,https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm,2026-12-23
+2027-03-31,UK,First digital gilt (DIGIT) due by the end of the first quarter,ahead,https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf,2026-12-23
+2027-06-30,US,Last day for DTC to start its faster direct registration,ahead,https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23743.pdf,2026-12-23
+2027-10-11,"EU, UK, Switzerland",Share trades settle one day after the trade,ahead,https://www.fca.org.uk/markets/about-t1-settlement,2026-12-23
+2027-10-25,UK,The regime for stablecoins and crypto firms goes live,ahead,https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf,2026-12-23
+2028-07-18,US,US platforms may offer only stablecoins from approved issuers,ahead,https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm,2026-12-23
+2031-09-17,US,SEC Innovation Exemption ends unless renewed,ahead,https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes,2026-12-23

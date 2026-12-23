@@ -1,25 +1,25 @@
 # 12. Claude and your investments: the fact pack
 
-Researched on 23 and 24 December 2026. It covers the Interactive Brokers (IBKR) connector for Claude, rival brokers, the evidence on AI and investing, and what an educator may say. Codes in square brackets, such as [K5], point to the sources table in section 21. "Vendor" means the source sells the thing it describes. "Older" means more than six months old. For search demand, titles and rival videos, use file 02. This file is the evidence.
+Researched on 23 and 24 December 2026, then fact-checked against the sources. Section 22 says what was checked and what changed. This pack covers the Interactive Brokers (IBKR) connector for Claude, rival brokers, the evidence on AI and investing, and what an educator may say. Codes in square brackets, such as [K5], point to the sources table in section 21. "Vendor" means the source sells the thing it describes. "Older" means more than six months old. **UNVERIFIED** means that nobody here has confirmed it, so keep it off camera. For search demand, titles and rival videos, use file 02. This file is the evidence.
 
 ## What this means for us
 
 1. **Teach three levels: read, draft, trade. Stop at draft.** The IBKR connector in Claude's directory reads an account and saves draft trades that a person must submit. Since October 2026 IBKR also runs a second route where the AI places orders with no confirmation. Explain that route in full. Never show it with real money. [K1] [K5]
-2. **Make the agreement the story, not the set-up.** To let an AI trade alone, you sign a page that says IBKR "will not warn you if something looks risky or unintended" [K6]. A set-up guide ages in weeks, and in one search half of them had under 3,100 views [Y1]. File 02 found no video about the agreement. The basic link has its own agreement, and I could not find it in public. James should capture it on screen when he clicks Connect.
-3. **Sell "do less", not "pick better".** The largest study I found followed 400,000 investors, nearly a third of them using an AI assistant. The AI's picks did not beat other funds. The gain came from people who were told to hold, and did. [E1]
+2. **Make the agreement the story, not the set-up.** To let an AI trade alone, you sign a page that says IBKR "will not warn you if something looks risky or unintended" [K6]. A set-up guide ages in weeks, and views are uneven. The same search, run twice on 23 December, gave a middle video with about 3,100 views and then about 4,750. The best one in the second run had 276,000 [Y1]. File 02 found no video with the agreement in its title. The basic link has its own agreement, and I could not find it in public. James should capture it on screen when he clicks Connect.
+3. **Sell "do less", not "pick better".** The largest study I found covers 400,000 fund investors in China. Nearly a third had asked an AI assistant something at least once. The funds it recommended did not beat others. Better results went with one kind of advice only: hold, followed by holding. That is a link, not proof of cause. [E1]
 4. **Never use a test on old prices as proof that an AI can pick shares.** The models remember the years they were trained on. Use only forward tests, with the rules written and dated first. [E7] [E8] [E11]
-5. **Monitoring is the product: one calm weekly check.** Read-only, write tools blocked, and a first line that proves the check ran. A dropped connection looks exactly like a quiet week.
+5. **Monitoring is the product: one calm weekly check.** Read-only, write tools blocked, and a first line that proves the check ran. A dropped connection can look just like a quiet week.
 6. **Use the fictional portfolio in section 15 in every demo.** It has an answer key, so each piece can show one AI mistake and how to catch it. Never film a real account.
 7. **No buy, sell or hold. No personal coaching. No broker referral links until a lawyer has looked.** Singapore's regulator says a disclaimer does not protect you by itself. [L1]
 8. **Put a date on every number.** The connector had eight releases between 26 May and 27 October 2026 [K1]. Check the list in section 19 again on the day you record.
 9. **Give every lesson a route with no broker link.** A downloaded file works for anyone. The IBKR connector is closed to India and Japan [K4], eToro's is closed to Singapore [R5], and Claude's own money feature is US only [C13].
-10. **Open on a contradiction.** The strongest three: two official sentences that disagree, Anthropic's own terms on relying on Claude to trade, and the finding that the AI's best advice was to do nothing (section 16).
+10. **Open on a contradiction.** The strongest three: two official sentences that disagree, Anthropic's own terms on relying on Claude for investing, and the finding that the AI advice linked to better results was to do nothing (section 16).
 
 ## How far to trust this file
 
-- **Opened and read.** IBKR's release notes, press releases, FAQ, user guides, and the agreement and risk notice for autonomous trading. Anthropic's terms, usage policy, help pages and marketplace. Pages from MAS, MoneySense, the FCA, ESMA, FINRA and SEBI. I matched the quotations by script against saved copies of the pages.
-- **Tool limits** come from the connector's own descriptions, read inside Claude on 23 December. The account linked to this workspace is a real one, so I called only the "what's new" tool. **I have not seen a live answer from any account tool.** The exact layout of a real answer is not verified.
-- **Second hand.** SPIVA (S&P's site blocks automated reading), the Wall Street Journal agent test, and the SEC case of 29 September. These are marked "secondary".
+- **Opened and read.** IBKR's release notes, press releases, FAQ, user guides, and the agreement and risk notice for autonomous trading. Anthropic's terms, usage policy, help pages and marketplace. Pages from MAS, MoneySense, the FCA, ESMA and SEBI. I matched the quotations by script against saved copies of the pages.
+- **Tool limits** come from the connector's own descriptions, read inside Claude on 23 December. The account linked to this workspace is a real one, so I called only the "what's new" tool. **I have not seen a live answer from any account tool.** The exact layout of a real answer is UNVERIFIED.
+- **Second hand.** SPIVA (S&P's site blocks automated reading), the Wall Street Journal agent test, the SEC case of 29 September, the study of a century of US shares, and FINRA's December report (its page refused the second check, so two law firms' summaries were used). These are marked "secondary".
 - **Confidence.** High: primary source, opened. Medium: good secondary source, or one study. Low: user reports or search excerpts.
 - **Most studies here are working papers.** They have not all been through peer review. One was written partly by a person at the company whose product it studies. The tables say so.
 - **"Narrator can say" lines** are written for the ear and round the numbers. The exact value sits beside them.
@@ -30,7 +30,7 @@ Topic numbers are from the ranked list in file 02.
 
 | You are making | Start here | Open with | Be careful |
 | --- | --- | --- | --- |
-| **Claude and your broker** (topic 1) | Sections 1, 3, 5 and 6. Section 18, rows 1 to 4 | Hook 1 | The "will not warn you" line belongs to door 2 only |
+| **Claude and your broker** (topic 1) | Sections 1, 3, 5 and 6. Section 18, rows 1 to 4, 13 and 14 | Hook 1 | The "will not warn you" line belongs to door 2 only |
 | **The portfolio check-up** (topic 2) | 14.1, 14.2, section 15 | The 12% that is really 16% | No tool looks inside a fund |
 | **A fair test against an index fund** (topic 3) | 9.2, 9.3, section 17 | The four agents, or hook 9 | Forward tests only. Show the losers |
 | **AI as your tutor** (topic 4) | 9.4, sections 10 and 11 | Hook 7 | Teach. Do not plan the viewer's money |
@@ -38,8 +38,8 @@ Topic numbers are from the ranked list in file 02.
 | **Research a share with AI** (topic 7) | 9.2, 14.5, 14.10, section 12 | Hook 9 or hook 10 | Use the made-up company |
 | **Is it safe to connect?** (topic 8) | 3.5, sections 5 and 12 | Hook 5 | Do not say "safe" or "unsafe". Say what it can reach |
 | **The weekly routine** (topic 11) | Section 7, then 14.1, 14.6 and 14.7 | "Nothing to do this week." | Block the write tools first |
-| **Why old prices mislead** (topic 12) | 9.3 | The AI that already knows about 2020 | The 67% drop is the worst of five models |
-| **Letting AI trade alone** (topic 13) | 3.3. Section 18, rows 2 to 8 | Hook 5 | Explain it. Never show it with money |
+| **Why old prices mislead** (topic 12) | 9.3 | The AI that already knows about 2020 | The 67% drop is the worst of five small models, on five shares |
+| **Letting AI trade alone** (topic 13) | 3.3. Section 18, rows 2 to 8, 13 and 14 | Hook 5 | Explain it. Never show it with money |
 | **AI investment scams** (topic 14) | Section 12, row 11 | The signals that never traded | Allegations, until a court decides |
 | **A Udemy course for ordinary investors** | Section 5 gives the module order, section 14 the exercises, section 15 the one shared data set | Hook 6 | Udemy's disclosure line, word for word (11.5) |
 
@@ -58,14 +58,14 @@ Topic numbers are from the ranked list in file 02.
 | Who presses the button | You, inside an IBKR app | Nobody |
 | Money at risk | What you choose to submit | What you moved in. Up to 25% of the account each month, with a $1,000 floor and a $100,000 cap |
 | Products | Shares, ETFs, options, futures, options on futures, two-leg option combinations | Shares, and options on shares, ETFs and indices. No margin, short selling, fractional shares or penny stocks |
-| Entry test | None | 10 trades through door 1, or a quiz (12 questions, says one IBKR page [K4]) |
+| Entry test | None | An individual account, "non-margin" according to one IBKR page [K4]. Then 10 trades through door 1, or a quiz (12 questions, says the same page) |
 | Paper account | Works | Live accounts only at launch |
 | What expires | A draft lapses after 7 days | The link must be renewed every 7 days |
-| Can it move money out? | No | No |
+| Can it move money out? | No | No, says the FAQ. IBKR's risk notice is less sure: see section 18, row 13 |
 
 Everything in the table is from the FAQ [K5] unless marked. The custom address can also be used for door 1: the FAQ says you choose the mode when you create the connection.
 
-**Who can use it?** IBKR clients outside India and Japan [K4]. Singapore clients can use door 1, and IBKR's Singapore company is on the roll-out list for door 2 [K5]. New sign-ups for door 2 are closed to IBKR's UK clients [K4]. On Claude's side, connectors are listed on every plan, and scheduled checks need a paid plan [C5] [C10].
+**Who can use it?** IBKR clients outside India and Japan [K4]. Singapore clients can use door 1. The FAQ puts IBKR's Singapore company on the first list for door 2 [K5], but the product page still says "planned" [K4]. The FAQ also says that if you have door 2, an "Autonomous Trading" option shows in Account Settings in Client Portal [K5]. So look there, off camera, before you say that Singapore has it. New sign-ups for door 2 are closed to IBKR's UK clients [K4]. On Claude's side, connectors are listed on every plan, and scheduled checks need a paid plan [C5] [C10].
 
 **What does it cost?** IBKR charges nothing for the link. You pay for your Claude plan if you have one, for any market data you subscribe to, and normal commission on every trade [K5].
 
@@ -92,7 +92,7 @@ All dates are 2026.
 | 15 October | Schwab says it blocks outside AI agents | [R11] |
 | 21 October | IBKR announces autonomous trading | [K3] |
 | 27 October | Connector 1.2.1: autonomous trading, build your own screeners, earnings insights | [K1] |
-| 7 December | FINRA, the US brokers' watchdog, lists keeping AI agents away from trading systems as good practice for firms | [L15], date from file 02 |
+| 7 December | FINRA, the US brokers' watchdog, publishes good practice for the AI agents that brokers themselves use. One item: keep them away from trading systems | [L15] |
 | 8 December | Anthropic's current usage policy takes effect. Personal investment recommendations are on its high-risk list | [C4] |
 | 17 December | Robinhood says over 250,000 customers have opened an agent account (vendor) | [R3] |
 | 20 December | The Wall Street Journal reports on four Claude agents given $1,000 in total. Three lost money | [E16] |
@@ -106,7 +106,7 @@ On 23 December the connector's own "what's new" tool still gave 1.2.1 as the lat
 
 | # | Fact | Narrator can say | Source | Confidence |
 | --- | --- | --- | --- | --- |
-| 1 | Launched 26 May 2026, announced 1 June. Claude was the first AI app supported | In June 2026, Interactive Brokers let its clients plug Claude into their accounts. | [K1] [K2] | High |
+| 1 | Launched 26 May 2026, announced 1 June. Claude was the first AI app supported | In June 2026, Interactive Brokers announced that clients could plug Claude into their accounts. | [K1] [K2] | High |
 | 2 | Supports ChatGPT, Claude, Grok and Perplexity, plus any app that supports MCP. Gemini is "coming soon" | It is not only Claude. ChatGPT, Grok and Perplexity can connect too. | [K4] [K5] | High |
 | 3 | "AI Integration is not available in IN or JP" | If your account is in India or Japan, it is not open to you yet. | [K4] | High |
 | 4 | 5.830 million client accounts at the end of November 2026, up 35% in a year. IBKR has not said how many use AI | Interactive Brokers has close to six million client accounts. It has not told us how many use AI. | [K22] | High |
@@ -133,18 +133,18 @@ On 23 December the connector's own "what's new" tool still gave 1.2.1 as the lat
 | --- | --- | --- | --- | --- |
 | 16 | Release 1.2.1, 27 October 2026: "AI can place orders for you without requiring confirmation" | Since October there is a second door. Behind it, the AI trades without asking. | [K1] | High |
 | 17 | The AI trades only the cash and assets in the partition and "cannot see or touch anything in the rest of your account" | You fence off some money. The AI can only play inside the fence. | [K5] | High |
-| 18 | To qualify: 10 trades on at least 3 days while connected for 14 days, or a knowledge check. IBKR's page says 12 questions. The FAQ says "a short quiz" | Ten small trades, or a twelve-question quiz. That is the test before a machine may trade your money. | [K4] [K5] | High |
+| 18 | To qualify: 10 trades on at least 3 days while connected for 14 days, or a knowledge check. IBKR's page says 12 questions. The FAQ says "a short quiz". The account must also meet the rules in fact 26 | Ten trades, or a twelve-question quiz. That is the test before a machine may trade your money. | [K4] [K5] | High |
 | 19 | Up to 25% of account equity a month, at least $1,000 allowed, at most $100,000. "Trading losses do not reset it" | With two thousand dollars, you could hand it a thousand. That is half. | [K5] | High |
 | 20 | Three limits can be set: largest order, orders per hour, minimum value. "All three guardrails are optional. If you leave a guardrail blank, no limit applies" | There are three safety limits. All three are optional. Leave one blank, and there is no limit. | [K5] | High |
 | 21 | IBKR's system enforces those limits: "the AI cannot ignore or override them" | If you do set them, the AI cannot talk its way past. | [K5] | High |
-| 22 | "IBKR will treat those orders as if you submitted them yourself" | Legally, its trades are your trades. | [K6] | High |
-| 23 | "IBKR will not warn you if something looks risky or unintended, or if there are losses in the AI Partition" | Nobody is watching. The agreement says so. | [K6] | High |
+| 22 | "IBKR will treat those orders as if you submitted them yourself" | Under the agreement, its trades are your trades. | [K6] | High |
+| 23 | "IBKR will not warn you if something looks risky or unintended, or if there are losses in the AI Partition" | The broker is not watching for you. The agreement says so. | [K6] | High |
 | 24 | Switching it off "does not cancel orders that are already pending or partially filled". Positions stay open | The off switch does not cancel orders already sent. | [K5] | High |
 | 25 | The link must be renewed every 7 days. You get an app notice, a push message and an email for each trade | Once a week you must say yes again. | [K5] | High |
-| 26 | Shut out: joint, trust and company accounts, tax-advantaged accounts, accounts linked to an adviser, and IBKR Lite. New UK sign-ups are closed | Joint accounts, retirement accounts and Lite accounts cannot use it. | [K4] [K5] | High |
+| 26 | Open to "individual, non-margin IBKR accounts" [K4]. Shut out: joint, trust and company accounts, tax-advantaged accounts, accounts linked to an adviser, and IBKR Lite. New UK sign-ups are closed | Joint accounts, retirement accounts and Lite accounts cannot use it. | [K4] [K5] | High. The FAQ does not mention margin accounts: see section 18, row 14 |
 | 27 | "approximately 3 thousand clients" had been invited by mid-October 2026 | At first, about three thousand clients were invited. | [K21] | High (transcript) |
-| 28 | "we expect a higher trading volumes related to AI adoption over time" | The broker expects AI to make people trade more. Hold that thought. | [K21] | High (transcript) |
-| 29 | Founder Thomas Peterffy's fears: orders a customer never meant to place, and customers who blame the AI for losses | Even the founder calls that the big fear. | [K23] | Medium: a write-up of a CNBC interview |
+| 28 | "we expect a higher trading volumes related to AI adoption over time". The chief executive's reason: people will follow more companies and run more strategies | The broker expects more trading as more people use AI. Hold that thought. | [K21] | High (transcript) |
+| 29 | Founder Thomas Peterffy's fears: orders a customer never meant to place, and customers who blame the AI for losses | Even the founder says this worries him. | [K23] | Medium: a write-up of a CNBC interview. The interview itself did not open |
 
 ### 3.4 Prices, data and money
 
@@ -153,8 +153,8 @@ On 23 December the connector's own "what's new" tool still gave 1.2.1 as the lat
 | 30 | Prices are "realtime or delayed according to the user's subscription". A field called `top_status` says which | Ask one question before you trust a price: is this live or delayed? | [K19] | High |
 | 31 | IBKR's own prompt library warns that "prices may be 15 minutes behind" | IBKR's own prompts warn that a price may be fifteen minutes old. | [K11] | High |
 | 32 | Free delayed data is "usually 10-20 minutes behind". Free live US quotes come from Cboe One and IEX and do not show the best price across all exchanges | Free data is either late, or a partial view. | [K18] | High |
-| 33 | IBKR Singapore, US shares, Pro Fixed: $0.005 a share, minimum $1.00, maximum 1% of the trade | On a hundred dollar order, a one dollar minimum is one per cent gone before you start. | [K17], our arithmetic | High |
-| 34 | IBKR Lite is open to Singapore retail clients, with no commission on US-listed shares and ETFs, conditions apply. Lite cannot use door 2 | There is a no-commission version. It cannot use autonomous trading. | [K17] [K5] | High |
+| 33 | IBKR Singapore, US shares, Pro Fixed plan, whole shares: $0.005 a share, minimum $1.00, maximum 1% of the trade. Part shares: "the greater of 1% of the trade value or USD 0.01". The Tiered plan has a $0.35 minimum and adds outside fees. GST may be added | On a hundred dollar order, a one dollar minimum is one per cent gone before you start. | [K17], our arithmetic | High for whole shares. Part shares: see section 20, item 17 |
+| 34 | IBKR Lite is open to Singapore retail clients, with no commission on US-listed shares and ETFs, conditions apply. Recurring investment orders on Lite do pay commission. Lite cannot use door 2 | There is a no-commission version. It cannot use autonomous trading. | [K17] [K5] | High |
 | 35 | The link itself is free. Standard commission applies to AI trades | The link is free. The trades are not. | [K5] | High |
 
 ### 3.5 Security and switching off
@@ -162,7 +162,7 @@ On 23 December the connector's own "what's new" tool still gave 1.2.1 as the lat
 | # | Fact | Narrator can say | Source | Confidence |
 | --- | --- | --- | --- | --- |
 | 36 | You sign in on IBKR's own page. "The AI platform never sees your IBKR username or password" | You log in at the broker, not in the chat. | [K5] | High |
-| 37 | The AI "cannot withdraw, deposit, or transfer funds" or change settings | It cannot take money out. It can still lose money, if you let it trade. | [K5] | High |
+| 37 | The FAQ says the AI "cannot withdraw, deposit, or transfer funds" or change settings. IBKR's risk notice for door 2 warns that if an agent's credentials are compromised, "unauthorized parties could place trades, move funds, or access your account information" [K7] | The broker says it cannot take money out. It can still lose money, if you let it trade. | [K5] [K7] | High for the words. See section 18, row 13 |
 | 38 | "IBKR does not control what an AI platform does with data once it is delivered" | Once Claude has your numbers, Claude's privacy rules apply, not your broker's. | [K5] | High |
 | 39 | To disconnect: Client Portal, user icon at the top right, Settings, Manage Third-Party Consents, Revoke. It is not in the AI Instructions tab | The off switch is not where you approve trades. Learn where it is before you connect. | [K5] [K9] | High |
 | 40 | "If you link an AI provider, including browser-based and similar agents, you are providing those AI agents with full control of your account, without any controls or limits" | Letting an AI drive your browser at your broker is a different thing. There, nothing is fenced off. | [K4] | High for the words. The meaning is our reading: see section 18, row 3 |
@@ -172,17 +172,17 @@ On 23 December the connector's own "what's new" tool still gave 1.2.1 as the lat
 | # | Fact | Narrator can say | Source | Confidence |
 | --- | --- | --- | --- | --- |
 | 41 | Marketplace page: "Claude never submits orders directly to the market" | The page in Claude's store says it never sends orders to the market. | [C1] | High |
-| 42 | "Verified" means Anthropic checked who the developer is and looked at the connector more closely. It "isn't a security audit or a guarantee" | The verified badge means someone checked who made it. It is not a safety certificate. | [C8] [C1] | High |
-| 43 | Anthropic's consumer terms do not allow you "To rely upon the Services, the Materials, or the Actions to buy or sell securities" | Read Claude's terms. You agreed not to rely on it to buy or sell shares. | [C3] | High |
-| 44 | Anthropic's usage policy lists a personal recommendation to "buy, sell, hold, or allocate among specific investment products" as high risk. General education is not on that list | Explaining how investing works is fine. Telling a named person what to buy is high risk, and Anthropic says so. | [C4] | High |
-| 45 | Anthropic's directory rules bar software that "executes financial transactions autonomously on behalf of users, without human-in-the-loop safeguards" | The store does not allow apps that trade on their own. | [C2] | High |
+| 42 | "Verified" means Anthropic has checked who the developer is [C1] and has tested the connector's tools "for quality and compatibility". It "isn't a security audit or a guarantee of how the connector will perform", and the tools can change after the review | The verified badge means Anthropic checked who made it and tried its tools. It is not a safety certificate. | [C8] [C1] | High |
+| 43 | Anthropic's consumer terms do not allow you "To rely upon the Services, the Materials, or the Actions to buy or sell securities or to provide or receive advice about securities, commodities, derivatives, or other financial products or services". The clause gives its reason: "Anthropic is not a broker-dealer or a registered investment adviser". Helping another person to do these things is barred too | Read Claude's terms. You agreed not to rely on it to buy or sell shares, or for advice about them. | [C3] | High |
+| 44 | Anthropic's usage policy lists a personal recommendation to "buy, sell, hold, or allocate among specific investment products" as high risk. Advising someone on their own taxes is on the same list. Explaining "how investing works, without applying it to the individual's circumstances" is not | Explaining how investing works is fine. Telling a named person what to buy is high risk, and Anthropic says so. | [C4] | High |
+| 45 | Anthropic's directory rules bar software that "executes financial transactions autonomously on behalf of users, without human-in-the-loop safeguards", "Unless otherwise expressly permitted by us in writing" | The store's rules keep out apps that trade on their own, unless Anthropic agrees in writing. | [C2] | High |
 | 46 | On Pro, Max, Ultra and Team, new conversations usually start in Auto mode, which does not stop to ask about each step | Claude may not ask before each step. Change that before you connect a broker. | [C9] | High |
-| 47 | Scheduled tasks run on paid plans, in the cloud, hourly at the most often. Their runs "use tools without asking first" | It can check while you sleep. That is why you block the write tools first. | [C10] | High |
+| 47 | Scheduled tasks run on paid plans, in the cloud. Hourly is the most frequent setting offered. Tasks that Claude creates for you start in Auto, and their runs "use tools without asking first". You can switch a task to Manual | It can check while you sleep, and it may not ask first. That is why you block the write tools. | [C10] | High |
 | 48 | Raw connector content is not used for training. Text copied into the chat may be, if the setting is on. You can opt out on every plan | What Claude fetches is not used for training. What you paste might be. Check the switch. | [C14] [C5] | High |
 | 49 | Personal Finance in Claude is a beta for paid plans in the US only. It reads bank accounts and cannot move money. Scheduled tasks cannot use it | Claude's own money feature is US only, for now. | [C13] [C10] | High |
-| 50 | Claude Pro costs $20 a month, or $200 for a year paid up front. Free includes connectors, but one custom connector at most, and no scheduled tasks | You can try the reading part without paying for Claude. The weekly check needs a paid plan. | [C5] [C6] [C10] | High for price. We have not tested IBKR on a free plan, and IBKR says it "varies" [K5] |
+| 50 | Claude Pro costs $20 a month, or $200 for a year paid up front. Free includes connectors, but one custom connector at most, and no scheduled tasks | Claude's free plan lists connectors. The weekly check needs a paid plan. | [C5] [C6] [C10] | High for price. **UNVERIFIED:** whether IBKR's link works on a free plan. IBKR says it "varies" [K5] |
 
-**Our reading, not a stated fact.** Facts 41 and 45 together explain why door 2 is not in Claude's directory and needs an address typed by hand. Neither company says this in writing. If you use it, say "as far as we can tell".
+**Our reading, not a stated fact.** Facts 41 and 45 together may explain why door 2 is not in Claude's directory and needs an address typed by hand. Neither company says this in writing. If you use it, say "as far as we can tell".
 
 ## 4. What the connector can and cannot do
 
@@ -213,12 +213,12 @@ Tool names are exact, so they can go on screen. Limits are from the tools' own d
 
 I found no tool, on 23 December, for any of these:
 
-- The holdings inside a fund. IBKR's own prompt library tells Claude to look through ETFs "if the data allows it" [K11].
+- The holdings inside a fund. IBKR's own prompt library tells Claude to look through ETFs "if the data allows it" [K11]. The nearest tool lists funds with exposure to a theme.
 - A dividend calendar, general news, or tax lots.
 - Performance beyond one year.
 - Moving money.
 - Accounts at other brokers or banks.
-- A rebalancing tool. Claude does those sums itself, so they need checking.
+- A rebalancing tool. Claude does those sums itself, so they need checking. IBKR's own feedback tool names rebalancing, moving funds or positions, and dividends as things not offered yet. (Its list also names screeners, which do exist now, so it may be out of date [K19].)
 
 **What this means on screen.** For anything on the missing list, Claude uses web search or its own memory. That is where the wrong answers come from. Say so each time.
 
@@ -257,7 +257,7 @@ Label every one "Recreated for teaching, December 2026". Use the fictional portf
 2. Select **Claude**. A new window opens. Type "IBKR" in the search bar.
 3. Choose the Interactive Brokers (IBKR) connector. Click **Connect**.
 4. Log in on IBKR's own page.
-5. Agreements and Disclosures appear. Read them, sign your name, click **I acknowledge**. (Slow down here. This is the scene nobody films. The main document is called *Connecting Your IBKR Account to an AI Service* [K6]. I could not find its text in public, so do not make one up. Capture the real one.)
+5. Agreements and Disclosures appear. Read them, sign your name, click **I acknowledge**. (Slow down here. No video title in file 02's sample mentions this step. The main document is called *Connecting Your IBKR Account to an AI Service* [K6]. Its text is **UNVERIFIED**: I could not find it in public, so do not make one up. Capture the real one.)
 6. If you have more than one account, pick one. Click **Give Access**.
 7. Back in IBKR Desktop, click **Open Claude**.
 
@@ -283,7 +283,7 @@ Not every account has **Always ask**. On Team and Enterprise plans the organisat
 
 Type: "Call the flow type tool and tell me which mode this connection is in." The answer is either `REVIEW_AND_APPROVE` or `AUTONOMOUS` [K19].
 
-This matters more than it looks. Claude's help page says a custom connector on a domain that matches a listed one can appear "with that service's name and branding", without the word Custom [C7]. IBKR uses the same domain for both addresses. So the two doors may look the same in your list. That last step is my inference. Test it before you say it on camera.
+This matters more than it looks. Claude's help page says a custom connector on a domain that matches a listed one can appear "with that service's name and branding", without the word Custom [C7]. IBKR uses the same domain for both addresses. So the two doors may look the same in your list. That last step is our inference and is **UNVERIFIED**. Test it before you say it on camera.
 
 ### 6.5 Where a draft lands [K8] [K9]
 
@@ -303,7 +303,7 @@ This matters more than it looks. Claude's help page says a custom connector on a
 2. **Manage Third-Party Consents** (the iPhone guide calls it **3rd Party Consents** [K10]).
 3. **Revoke Access** (the FAQ calls the button **Revoke**).
 4. In Claude, open the connector's page and choose **Disconnect** [C6].
-5. Delete any scheduled task that used it.
+5. Delete any scheduled task that used it. Save its reports first: deleting a task "may also remove the sessions it started" [C10].
 
 If you had door 2 open, check your open orders. Switching off "does not cancel orders that are already pending or partially filled" [K5].
 
@@ -312,7 +312,7 @@ If you had door 2 open, check your open orders. Switching off "does not cancel o
 | Feature | What it does for a portfolio | Plan | The catch | Source |
 | --- | --- | --- | --- | --- |
 | **Connectors** | Read the account in plain words | All plans | You grant access. Check each tool's permission | [C5] [C6] |
-| **Scheduled tasks** | Run the same check every weekday or week, even with your computer off | Pro and above | "Each run starts fresh", so it does not remember last week unless you give it a file. Hourly is the fastest documented option. It is not a live alarm | [C10] |
+| **Scheduled tasks** | Run the same check every weekday or week, even with your computer off | Pro and above | "Each run starts fresh", so it does not remember last week unless you give it a file. Hourly is the most frequent setting offered. A task that needs a tool set to "Always ask" may wait for you, or finish without it. It is not a live alarm | [C10] |
 | **Projects** | Keep your rules, your target mix and past reports in one place | Free has up to five | Old files stay until you replace them | [C5] |
 | **Skills** | Save your house rules once and reuse them | All plans | A skill is instructions. It is not a lock. Permissions are the lock | [C5] |
 | **Artifacts** | A small dashboard page. It can call your connector each time you open it, or on a timer | Page on all plans. Live connection from Pro up | A viewer must approve the connection, and it uses the viewer's own account. Buttons on a page can trigger tools, so keep write tools blocked | [C11] |
@@ -330,7 +330,7 @@ If you had door 2 open, check your open orders. Switching off "does not cancel o
 
 **Be straight about one thing.** Anthropic also says: "Don't schedule tasks that access sensitive files, send messages on your behalf, make purchases, or take other actions that are difficult to undo" [C10]. A broker account is not a file, but it is sensitive. A read-only weekly check with write tools blocked is our compromise. Say so on camera, and offer the version you run by hand.
 
-**Will the link stay alive between runs?** Not verified. IBKR says data is shared "only while your session is active" [K5]. Its December guide says: "Investors should confirm that scheduled tasks can access the required account information and that authentication remains valid" [K12]. On OpenAI's forum, users of IBKR's ChatGPT link reported it showing as connected while every request failed (June 2026) and stopping in long chats (July 2026) [K24]. I found similar reports for Claude only in search excerpts. This is why the report needs a proof-of-life line.
+**Will the link stay alive between runs?** **UNVERIFIED.** IBKR says data is shared "only while your session is active" [K5]. Its December guide says: "Investors should confirm that scheduled tasks can access the required account information and that authentication remains valid" [K12]. On OpenAI's forum, one user of IBKR's ChatGPT link reported on 5 June 2026 that it showed as connected while every request failed. On 10 June the same user wrote that it worked again, and blamed IBKR's side. Another reported the tools stopping in long chats (21 July 2026) [K24]. I found similar reports for Claude only in search excerpts. This is why the report needs a proof-of-life line.
 
 ## 8. Other brokers and other finance tools
 
@@ -338,17 +338,17 @@ If you had door 2 open, check your open orders. Switching off "does not cancel o
 
 | Broker | What it offers | Who presses the button | Singapore? | Source |
 | --- | --- | --- | --- | --- |
-| **IBKR** | Claude, ChatGPT, Grok, Perplexity, any MCP app | You (door 1) or the AI (door 2) | Yes for door 1. Door 2 on the roll-out list | [K5] |
-| **Robinhood** | Agents since 27 May 2026. Claude joins by custom connector. Over 250,000 customers have opened an agent account and agents make over 100 million tool calls a day (vendor, 17 December) | The AI, inside a separate account | Not checked | [R2] [R3] [R4] |
+| **IBKR** | Claude, ChatGPT, Grok, Perplexity, any MCP app | You (door 1) or the AI (door 2) | Yes for door 1. Door 2 is on the FAQ's first list, but "planned" on the product page [K4] | [K5] |
+| **Robinhood** | Agents since 27 May 2026. Claude joins by custom connector. Over 250,000 customers have opened an agent account and agents make over 100 million tool calls a day (vendor, 17 December) | The AI, inside a separate account. Through ChatGPT and Muse, every agent trade "currently" needs a person's approval. Grok Bot users can choose | UNVERIFIED | [R2] [R3] [R4] |
 | **eToro** | Claude, ChatGPT and Grok since 8 October 2026. Read-only, or act with your approval | You | No: "not currently available to clients in the US, Australia or Singapore" | [R5] |
 | **Webull** | ChatGPT, Claude and Grok since 4 August 2026. Read and watchlists in Claude's marketplace (71 tools) | Webull Singapore says its AI only drafts and every order is previewed (vendor) | Yes, per Webull Singapore | [R10] [C17] |
-| **Longbridge** | The Claude and ChatGPT connectors are read-only. Trading needs a direct link, with a three-digit code for each order | You | Not checked | [R9] |
+| **Longbridge** | The Claude and ChatGPT connectors are read-only. Trading needs a direct link, with a three-digit code for each order | You | UNVERIFIED | [R9] |
 | **moomoo** | Connects ChatGPT, Claude and other MCP agents. You can grant quotes only | Depends on the permission you grant | Yes, it has a Singapore page | [R8] |
-| **Alpaca** | 61 tools since April 2026. Orders run directly. Paper trading is available | The AI | Not checked | [R6] |
-| **Public** | Claude connector is read-only plus trade previews. A separate set-up trades: "trades may be executed by your AI agent without your direct input on each transaction" | Both exist | Not checked | [R7] [C17] |
+| **Alpaca** | 61 tools since April 2026. Orders run directly. Paper trading is available | The AI | UNVERIFIED | [R6] |
+| **Public** | Claude connector is read-only plus trade previews. A separate set-up trades: "trades may be executed by your AI agent without your direct input on each transaction" | Both exist | UNVERIFIED | [R7] [C17] |
 | **Schwab, JPMorgan** | Block outside AI agents (American Banker, 15 October 2026) | No AI allowed in | US | [R11] |
 
-**What differs, in one sentence each.** Robinhood's agent can read "All your Robinhood accounts, including your Robinhood account numbers" [R4]. IBKR's cannot see an account number [K5]. Longbridge ties each approval to one exact order, for ten minutes [R9]. Schwab says no, and one adviser quoted in the same report puts the other side: "An outside agent works for the client. Charley works for Schwab" (Charley is Schwab's own assistant) [R11].
+**What differs, in one sentence each.** Robinhood's agent can read "All your Robinhood accounts, including your Robinhood account numbers" [R4]. IBKR's cannot see an account number [K5]. Longbridge ties each approval to one exact order, for ten minutes [R9]. Schwab says no, and an outside consultant quoted in the same report, Tim Welsh of Nexus Strategies, puts the other side: "An outside agent works for the client. Charley works for Schwab" (Charley is Schwab's own assistant) [R11].
 
 ### 8.2 Other finance tools listed for Claude
 
@@ -360,36 +360,36 @@ The marketplace showed 22 entries under Money and personal finance on 23 Decembe
 | **Webull** (July 2026) | Account reading and watchlists, 71 tools | Read-first |
 | **Public** (August 2026) | Holdings, research, trade previews, 35 tools | US broker |
 | **Coinbase** (December 2026) | Balances, orders and fees. "Access is read-only" | 14 tools |
-| **Data feeds** | Alpha Vantage, Financial Modeling Prep, Twelve Data, CoinGecko, Bigdata.com | Seen in the listing, not opened |
-| **For professionals** | FactSet, S&P Global, LSEG, Moody's, PitchBook | Seen in the listing, not opened. Paid contracts |
-| **Money and tax apps** | Tiller, PocketSmith, Credit Karma, TurboTax | Mostly US. Not opened |
+| **Data feeds** | Alpha Vantage, Financial Modeling Prep, Twelve Data, CoinGecko, Bigdata.com | UNVERIFIED: seen in the listing, not opened |
+| **For professionals** | FactSet, S&P Global, LSEG, Moody's, PitchBook | UNVERIFIED: seen in the listing, not opened. Paid contracts |
+| **Money and tax apps** | Tiller, PocketSmith, Credit Karma, TurboTax | UNVERIFIED: not opened. Mostly US |
 
 **Conflict check.** Several crypto exchanges also have listings. If James has any tie to a company in this list, leave that company out or say so on screen.
 
 ## 9. Does AI help investors? The evidence
 
-**The short answer for scripts.** AI is useful as a reader, a tutor, a checker and a brake. Nobody has shown that a chatbot can pick shares over a full market cycle. And I found no study of anyone using Claude with the IBKR connector. That gap is ours to fill (section 17).
+**The short answer for scripts.** AI is useful as a reader, a tutor, a checker and a brake. I found no good evidence that a chatbot can pick shares over a full market cycle. And I found no study of anyone using Claude with the IBKR connector. That gap is ours to fill (section 17).
 
 ### 9.1 What happens when real people get AI advice
 
 | Study | What was done | What it found | Narrator can say | Handle with care |
 | --- | --- | --- | --- | --- |
-| **"Does Your AI Move Your Money?"** He, Li, Sheng, Yu, Zhang, August 2026 [E1] | 400,000 randomly chosen fund investors on a Chinese platform, July 2024 to October 2025. 31% used its AI assistant | Advice was followed within 24 hours in 51% of cases. Recommended funds did not beat others at any horizon. People who followed advice earned 0.11 percentage points more the next month, about 1.3% a year. All of that came from people who followed advice to hold (0.175 points). Following buy advice gained nothing. Monthly trading fell by 13.6 points from 65.49%, about a fifth. The saved cost (about 0.12 points a month) roughly equals the whole gain | Researchers followed four hundred thousand investors. The AI's best advice was to do nothing. | Working paper. One author works at Ant Group, whose assistant was studied. It observes, so it cannot prove cause. Chinese funds, not shares |
-| **"From Prompt to Portfolio"** Baldinger, submitted September 2026, listed December 2026 [E2] | Links investors' prompts and AI answers to their real trades | "AI advice shifts new investment away from individual stocks and toward low-cost index funds" | Ask an AI for advice, and it tends to give you the boring answer. | Working paper. I read the abstract |
-| **Pension experiment** South Korea, August 2026 [E3] | 400 employed adults, pretend pension pots, two fixed AI recommendations | 81% changed their choices. Of those, 95% moved towards the AI. There was "no detectable difference in computed Sharpe ratios" (return for the risk taken) | Eight in ten changed their pension choices after an AI spoke. The result was not measurably better. | Pretend money. Lab setting |
+| **"Does Your AI Move Your Money?"** He, Li, Sheng, Yu, Zhang, August 2026 [E1] | 400,000 randomly chosen fund investors on a Chinese platform, July 2024 to October 2025. 31% asked its AI assistant something at least once | In 51% of cases people did what the AI said within 24 hours, and doing nothing after a "hold" counts. Only about 14% of questions led to a trade within a day (our arithmetic from table 1). Recommended funds did not beat others at any horizon. Following the advice went with returns 0.11 percentage points higher over the next month, about 1.3% a year. All of that came from "hold" advice (0.175 points). Following "buy" advice went with returns 0.159 points lower. Monthly trading was 13.6 points lower, against an average of 65.49%, so about a fifth less. The saved cost (about 0.12 points a month) roughly equals the whole gain | Researchers looked at four hundred thousand investors. The AI advice that went with better results was the advice to do nothing. | Working paper. One author works at Ant Group, whose assistant was studied. It observes, so never say that the AI caused it. Chinese funds, not shares |
+| **"From Prompt to Portfolio"** Baldinger, submitted September 2026, listed December 2026 [E2] | Links the prompts and AI answers of people using one money app to their real trades | "AI advice shifts new investment away from individual stocks and toward low-cost index funds" | In this study, people who got AI advice moved new money away from single shares and towards plain index funds. | Working paper. Users of one app |
+| **Pension experiment** South Korea, August 2026 [E3] | 400 employed adults, pretend pension pots. Each saw one of two fixed AI recommendations, one bold and one careful | 81% changed their choices. Of those, 95% moved towards the AI, by about half of what it suggested. Between the bold group and the careful group there was "no detectable difference in computed Sharpe ratios" (return for the risk taken) | Eight in ten changed their pretend pension after an AI spoke. Nearly all of them moved its way. | Pretend money, lab setting. Everyone saw AI advice, so the study cannot say whether people did better or worse than without it |
 | **"AI Persuasion"** Greubel, Guhling, Herweg, 2026 [E4] | People choose between two index funds, one clearly better. A chatbot promotes one of them | Good choices rose by over 20 points when the bot promoted the better fund. They fell by almost 30 points when it promoted the worse one. The effect was "undiminished when framed as bank-provided despite a disclosed interest" | The bot could talk people into the worse fund. Telling them it had an interest did not help. | Working paper, online experiment |
-| **ChatGPT outages** Cheng, Lin, Zhao, 2025 [E5] | Compared trading with and without ChatGPT | "a significant decline in stock trading volume during ChatGPT outages" | When ChatGPT went down, share trading fell. | Peer reviewed. Older data. Reports give the size as 6% or 10%, so do not quote a size |
+| **ChatGPT outages** Cheng, Lin, Zhao, 2025 [E5] | Compared trading with and without ChatGPT | "a significant decline in stock trading volume during ChatGPT outages" | When ChatGPT went down, share trading fell. | Peer reviewed. Older data. The effect was stronger in companies with more short-term professional owners, so do not present it as a finding about ordinary people. Reports give the size as 6% or 10%, so do not quote a size |
 
 ### 9.2 Can it pick or trade? Tests on live prices
 
 | Test | What was done | Result | Narrator can say | Handle with care |
 | --- | --- | --- | --- | --- |
-| **RMIT "Silicon Analyst"** Xu, Xuan, Zheng, October 2026 [E17] | Asked three generations of ChatGPT for 20 shares to buy, every US trading day for 20 months | About one pick in three used no live search at all. Of picks that did, 26% to 61% had no source newer than 100 days. Price or value came up in 7% to 17% of answers. The top pick appeared on up to 95% of days. AI picks drew a jump in searches more than 50% larger than analysts' picks did. Yet over the next ten trading days, following analysts did better | Ask a chatbot what to buy tomorrow, and one time in three it never looks anything up. | Working paper. Compared with analysts, not with an index |
-| **Wall Street Journal** 20 December 2026 [E16] | $1,000 across four Claude agents on Robinhood, for several weeks | +0.3% (index funds), about -25%, -32% and -36%. Options were a fifth of trades and 87% of losses. Claude advised testing first. The reporter told the agents to bet bigger | Four Claude agents got a thousand dollars. The only one that made money bought index funds. | Secondary: I read two reports, not the original. One run each, different lengths |
+| **RMIT "Silicon Analyst"** Xu, Xuan, Zheng, October 2026 [E17] | Asked three generations of ChatGPT for 20 shares to buy, every US trading day for 20 months | About one pick in three used no live search at all. Of picks that did, 26% to 61% had no source newer than 100 days. Valuation came up in 7% to 17% of picks. The top pick appeared on up to 95% of days. AI picks drew a jump in searches more than 50% larger than analysts' picks did. Yet over the next ten trading days, following analysts did better | Ask a chatbot what to buy tomorrow, and about one pick in three comes from memory alone. | Working paper, read through an author's own article. Compared with analysts, not with an index. The article names ChatGPT and Google's Gemini only |
+| **Wall Street Journal** 20 December 2026 [E16] | $1,000 across four Claude agents on Robinhood, for several weeks | +0.3% (index funds), about -25%, -32% and -36%. Options were a fifth of trades and 87% of losses. Claude advised testing first. The reporter told the agents to bet bigger | Four Claude agents got a thousand dollars. The only one that made money bought index funds. | Secondary: I read two reports, not the original. One run each, different lengths. The Journal's own three-minute video is linked in section 21: watch it before you script this |
 | **Bloomberg on AI trading contests** 6 May 2026 [E13] | Reviewed public contests between models | "Most of the systems lose money. They trade too much. They make wildly different decisions when given identical instructions." | Same instructions. Wildly different trades. | I read the opening paragraphs. File 02 has the contest numbers |
 | **AI-Trader** December 2025 (older) [E12] | Six models, three markets, live | "most agents exhibiting poor returns and weak risk management" | Being clever is not the same as trading well. | Preprint |
-| **LiveTradeBench** November 2025 (older) [E12] | 21 models, 50 days, live | "high LMArena scores do not imply superior trading outcomes". Some models did use live signals well | The top of the chatbot league table did not win. | Preprint. Short |
-| **Claude Portfolio on Autopilot** March to September 2026 [E15] | A public portfolio steered by Claude. Not run by Anthropic | +19.04% against 12.24% for the index by 4 August. +31.1% and about $49.4 million of followers' money by 4 September | One Claude portfolio was well ahead of the market by August. It was five months old. | The other side, and we must show it. The report called it "too early to assess". One portfolio out of many |
+| **LiveTradeBench** November 2025 (older) [E12] | 21 models, 50 days, live | "high LMArena scores do not imply superior trading outcomes". Some models did use live signals well | A high place in the chatbot league table did not mean better trading. | Preprint. Short |
+| **Claude Portfolio on Autopilot** March to September 2026 [E15] | A public portfolio, launched in March with $50,000. "Claude did not independently manage the portfolio": a finance professor's team used it for research and ideas, and set the strategy and the risk limits themselves. Not linked to Anthropic | +19.04% against 12.24% for the index by 4 August. +31.1% and about $49.4 million of followers' money by 4 September, with no index figure beside it | A portfolio that used Claude for ideas was well ahead of the market by August. People ran it, and it was five months old. | The other side, and we must show it. The report called it "too early to assess". One portfolio out of many |
 | **One trader's Claude bot** Bloomberg, 1 May 2026 [E14] | A paper account for 30 days | About +7% against about +4.5% for the S&P 500, with falls of up to 22% on the way. "The bot kept defaulting to responsible behavior" and he kept overriding it | It beat the market for a month. On the way it dropped twenty-two per cent. | One person, one month, pretend money |
 
 ### 9.3 Why tests on old prices mislead
@@ -397,19 +397,19 @@ The marketplace showed 22 entries under Money and personal finance on 23 Decembe
 | Paper | Finding | Narrator can say |
 | --- | --- | --- |
 | **The Memorization Problem** revised December 2025 (older) [E7] | Models "cannot be trusted for economic forecasts during periods covered by their training data". Telling them to pretend not to know does not work. "Post-cutoff, we observe no recall" | Ask an AI to trade 2020, and it already knows about the pandemic. |
-| **Detecting Lookahead Bias** revised June 2026 [E8] | The signs of memory are there through the training years and fall "essentially to zero right after the training-data cutoff" | The skill stops on the day the training data stops. |
-| **FinCAD** revised August 2026 [E9] | Turned down five small models' memory of the past. In the most affected one, average back-test returns fell by 67.1%. One of the others went up | Take away the memory, and two thirds of the profit went with it. In the worst case. |
+| **Detecting Lookahead Bias** revised June 2026 [E8] | The signs of memory are there through the training years and fall "essentially to zero right after the training-data cutoff" | The memory stops when the training data stops. |
+| **FinCAD** revised August 2026 [E9] | Turned down five small models' memory of the past, then tested them on five giant US shares over 2010 to 2020. In the most affected model, the final pot shrank by 67.1% on average. In another it grew by 26.5%, because of Apple alone | Take away the memory, and two thirds of the pot went with it. That is the worst of five small models. |
 | **FINSABER** revised June 2026 [E11] | Over two decades and more than 100 shares, the claimed advantages "deteriorate significantly". Too careful in rising markets, too bold in falling ones | Stretch the test to twenty years, and the magic fades. |
 | **Look-Ahead-Bench** January 2026 (older) [E10] | Finds strong look-ahead bias in standard models | Use as support only |
-| **Can ChatGPT Forecast Stock Price Movements?** revised October 2025 (older) [E6] | GPT-4 read headlines and matched the market's first move about 90% of the time, but that first move is "non-tradable". The later drift is mostly in small shares and bad news. "Strategy returns decline as LLM adoption rises" | It reads the news well. By the time you can act, the price has moved. And the more people do it, the less it pays. |
+| **Can ChatGPT Forecast Stock Price Movements?** revised October 2025 (older) [E6] | GPT-4 read headlines, and portfolios built on its reading matched the market's first move on about 90% of days. But that first move is "non-tradable". The later drift is mostly in small shares and bad news. "Strategy returns decline as LLM adoption rises" | It reads the news well. By the time you can act, the price has moved. And the more people do it, the less it pays. |
 
 ### 9.4 How good is its knowledge?
 
 | Test | Result | Narrator can say | Handle with care |
 | --- | --- | --- | --- |
-| **MIT and Stanford** July 2026 [E21] | 1,000 adults wrote their own prompts. A simulation followed the answers for life. Good on the basics. People new to AI money advice ended with almost $100,000 (6%) less at 60. Wording explained two thirds of the gap between men and women. The label alone explained the rest. Vanguard came up in 6% of answers and iShares in 3.4%, though fewer than 0.4% of prompts named either | Same AI. Different question. Almost a hundred thousand dollars apart at sixty. | A simulation, not real savers. MIT's page says $50,000 less for women. Stanford's says nearly $60,000 |
+| **MIT and Stanford** July 2026 [E21] | 1,000 adults wrote their own prompts. A simulation followed the answers for life. Good on the basics. People new to AI money advice ended with almost $100,000 (6%) less at 60. Wording explained two thirds of the gap between men and women. The label alone explained the rest. Vanguard came up in 7% of answers and iShares in 3.4%, though at most 0.4% of people had named either | Same AI. Different question. Almost a hundred thousand dollars apart at sixty. | A simulation, not real savers. Run on GPT-5.2, and checked on Gemini 3 Flash and GPT-5.6. The paper does not mention Claude. Gap for women: $60,000 in the July paper, "nearly $60,000" on Stanford's page, $50,000 on MIT's |
 | **Saturn, "Artificial Authority"** September 2026 (vendor, UK) [E20] | 17 current models. 43% average accuracy. 12% on hard questions. The best, a paid Claude model, passed 61%. The worst, a free Claude model, was wrong 82% of the time | The best model still failed nearly four questions in ten. | Vendor. Strict marking: an incomplete answer counts as wrong |
-| **Vals AI Finance Agent** updated 22 December 2026 [E19] | On entry-level analyst tasks the best model scores 69.47%, a Claude model. Opus 5.6 scores 67.90% | On junior analyst work, the best AI in the world gets about seven in ten. | A benchmark company's own test. Changes with each new model |
+| **Vals AI Finance Agent** updated 22 December 2026 [E19] | On entry-level analyst tasks the best model scores 69.47%, a Claude model. Opus 5.6 scores 67.90% | On one test of junior analyst work, the best AI gets about seven in ten. | A benchmark company's own test. Changes with each new model |
 | **RMIT** [E17] | "Lists collected at different hours of the same day shared three quarters of their stocks, so an investor who reads consistency as a sign of reliability is drawing the wrong conclusion" | It gives the same answer twice. That does not make it right. | See 9.2 |
 
 **How the MIT and Saturn results fit together.** MIT asked if the general direction helps. Saturn asked if every rule and number is right. Direction good, detail shaky. That sentence is our whole position.
@@ -419,7 +419,7 @@ The marketplace showed 22 entries under Money and personal finance on 23 Decembe
 | Fact | Source |
 | --- | --- |
 | 40% of 4,000 people surveyed in the US had used AI to help manage their money in the past three months (July 2026) | [E22] |
-| In the UK, 4 in 5 less experienced investors aged 18 to 40 have used AI for investing. 56% trust it, more than TV and radio (47%) or the press (46%) | [L8] |
+| In an FCA survey of 666 people in the UK aged 18 to 40, who invest or would consider it, 4 in 5 of the less experienced had used AI for help with investing. 56% trust it, more than TV and radio (47%) or the press (46%) | [L8] |
 | In Singapore, 76% of 609 better-off investors use AI for money tasks. Only 8% said it was the biggest influence on their last major decision. 43% said it raised their appetite for calculated risk | [E23] |
 | 56% of retail investors in 13 countries use AI tools to pick or change investments, or are open to it (vendor, 11,000 people, August 2026) | [R5] |
 
@@ -429,19 +429,19 @@ Use one per video. These are the numbers that make a viewer sit up, and all of t
 
 | # | The fact | Narrator can say | Source | Handle with care |
 | --- | --- | --- | --- | --- |
-| 1 | 79% of US large-company funds trailed the S&P 500 in 2025. 67% trailed in the first half of 2026 | In 2025, four in five of these professionals lost to the plain index. | [B1] | Secondary. Other markets differ: in the same half-year only 38% of emerging-market funds trailed |
-| 2 | Over ten years to June 2026, 5% of active US large-growth funds survived and beat their passive rivals. For large blend funds, 10.5%. For bond funds, 45% | Pick a growth fund manager ten years ago, and your odds were one in twenty. | [B2] | Bonds are kinder. Low fees raise the odds in 16 of 20 categories |
-| 3 | Of 164 top-quarter US large-company funds in 2021, none stayed in the top quarter every year through 2025. 4.5% of top-half funds stayed in the top half every year. Pure chance would give 6.25% | A hundred and sixty-four winners. Not one stayed a winner four years running. | [B3] | Secondary. A shorter window is kinder: 28.9% of 2023's winners lasted two more years |
-| 4 | 29,754 US shares, 1926 to 2025. The middle one lost 6.9% over its life. 48.2% made any money. 46 companies made half of the $91 trillion | Pick one American share at random from the last hundred years. The typical result is a loss. | [B10] | Lifetimes vary. The market as a whole did very well |
-| 5 | Over the same century shares returned 10.1% a year and cash (US Treasury bills) 3.3% | The whole basket did the work. Not the average share in it. | [B10] | US only |
+| 1 | 79% of US large-company funds trailed the S&P 500 in 2025. 67% trailed in the first half of 2026 | In 2025, nearly four in five of these professional funds lost to the plain index. | [B1] | Secondary. Other markets differ: in the same half-year only 38% of emerging-market funds trailed |
+| 2 | Over ten years to June 2026, 5% of active US large-growth funds survived and beat their passive rivals. For large blend funds, 10.5%. For bond funds, 45% | Pick a US growth fund at random ten years ago, and your odds were one in twenty. | [B2] | Bonds are kinder. Low fees raise the odds in 16 of 20 categories |
+| 3 | Of 164 US large-company funds that ranked in the top quarter in 2021, none stayed there every year through 2025. 4.5% of top-half funds stayed in the top half every year. Pure chance would give 6.25% | A hundred and sixty-four top funds. Four years later, not one had held its place every year. | [B3] | Secondary. The ranking is against rival funds, not against the index. A shorter window is kinder: 28.9% of 2023's top funds held on for two more years |
+| 4 | 29,754 US shares from 29,081 companies, 1926 to 2025. The middle share lost 6.9% over its life. 48.2% made any money. 46 companies made half of the $91 trillion of net wealth, which means gains beyond US Treasury bills | Pick one American share at random from the last hundred years. The typical result is a loss. | [B10] | Secondary: three summaries agree, and the working paper itself was not opened. Lifetimes vary. The market as a whole did very well |
+| 5 | Over the same century US shares as a whole returned 10.1% a year and cash (US Treasury bills) 3.3% | The whole basket did the work. Not the typical share in it. | [B10] | US only. Secondary, as in row 4 |
 | 6 | The S&P 500 fell 14.2% at some point in an average year, yet ended up in 35 of 46 years | A fourteen per cent drop is not a crisis. It is a normal year. | [B6] | Vendor chart, data to 30 September 2026 |
 | 7 | 66,465 US households, 1991 to 1996. The heaviest traders earned 11.4% a year, the average household 16.4%, the market 17.9% | The people who traded most earned least. | [B7] | Classic, old. Costs were higher then |
 | 8 | Brazil, people who day-traded for at least 300 days: 97% lost money. 0.4% earned more than a bank teller | Ninety-seven in a hundred lost. Fewer than one in a hundred beat a bank teller's pay. | [B8] | 2019 paper. Futures |
-| 9 | India, individual share futures and options traders active in all five years to March 2026: 0.5% made money every year. 65.6% lost every year. Losers rose from about 91% of first-year traders to over 95% of those with four or more years | More years did not make them better. It made losing more common. | [B9] | Regulator data. Options-heavy market |
+| 9 | India, individual share futures and options traders active in all five years to March 2026: 0.5% made money every year. 65.6% lost every year. Losers rose from about 91% of first-year traders to over 95% of those with four or more years in a row | More years did not make them better. Those with more years lost more often. | [B9] | Regulator data. Mostly options: in a random sample of about 5,050 traders, 97% mainly bought them |
 | 10 | US funds earned 9.9% a year over the ten years to the end of 2025. The average dollar in them earned 8.7% | The fund did well. The people in it did worse. | [B4] | Disputed. A 2026 journal paper puts the cost of bad timing at 0.10% a year [B5]. Say both |
-| 11 | US spot bitcoin funds, January 2024 to June 2026: the funds returned 8.5% a year. The average dollar lost about 5.8% a year | The bitcoin funds went up. The average dollar in them went down. | [B4] | Period matters. Up to the end of 2025 the average dollar was still up about 22% a year |
+| 11 | US spot bitcoin funds that opened in January 2024, up to June 2026: the funds returned 8.5% a year. The average dollar lost about 5.8% a year | The bitcoin funds went up. The average dollar in them went down. | [B4] | Period matters. Up to the end of 2025 the average dollar was still up about 22% a year. Morningstar links the gap mainly to buyers piling into one large fund after the price had jumped |
 | 12 | A 20% fall needs a 25% rise to get back. 50% needs 100%. 80% needs 400% | Lose half, and you must double to break even. | Our arithmetic | Exact |
-| 13 | A $1 minimum fee is 1% of a $100 order, 0.2% of $500 and 0.1% of $1,000. Trading $500 in and out every week costs $104 a year, 20.8% of the $500 | The fee looks like a dollar. On a small order it is a tenth of a good year. | [K17], our arithmetic | Share fees only. No currency cost included |
+| 13 | A $1 minimum fee is 1% of a $100 order, 0.2% of $500 and 0.1% of $1,000. Trading $500 in and out every week costs $104 a year, 20.8% of the $500 | The fee looks like a dollar. On a small order it is a tenth of a good year. | [K17], our arithmetic | Pro Fixed plan and whole shares only. The Tiered plan has a lower minimum, and Lite has no commission. No currency cost included |
 | 14 | A US study of 10,000 accounts, 1987 to 1993. People were over 50% more likely to sell a share that was up than one that was down. The winners they sold then beat the losers they kept by 3.4 points over the next year | We sell our winners and nurse our losers. In this study, the ones people sold went on to do better. | [B13] | Classic, old. Peer reviewed |
 | 15 | US investor protection (SIPC) "does not protect against the decline in value of your securities". Singapore's deposit insurance does not cover shares or unit trusts | If the broker fails, there may be cover. If the price falls, there is none. | [B11] [B12] | Say which country |
 
@@ -451,7 +451,7 @@ Use one per video. These are the numbers that make a viewer sit up, and all of t
 
 ## 11. Rules: what an educator may say
 
-This is a reading of public guidance, not legal advice. Before the first release, one hour with a Singapore financial services lawyer is worth more than this whole section. Take three questions: the flagship script, the broker referral link, and the course sales page.
+This is a reading of public guidance, not legal advice. Before the first release, one hour with a Singapore financial services lawyer is worth more than this whole section. Take four questions: the flagship script, the broker referral link, the course sales page, and whether teaching Claude with a broker account fits item 9 of Anthropic's own terms.
 
 ### 11.1 The short version
 
@@ -468,17 +468,17 @@ This is a reading of public guidance, not legal advice. Before the first release
 | **Singapore (home rules)** | You may need a licence when you "Recommend to buy, sell or hold specific investment products" or "Tailor the information to an individual's circumstances". Saying "this is not financial advice" "does not absolve you from legal liabilities" | No product calls. No portfolio reviews for viewers, in public or private | [L1] |
 | | You may also need one when you "Help investors submit their buy/sell orders" to another person, or "Solicit or induce investors" to buy or sell | Do not place or stage a trade for a viewer. Treat a broker referral link as a legal question | [L1] |
 | | "In general, the provision of factual and broad educational content on finance is not considered financial advice". Terms, basic product features and general tips are fine | This is the lane. The two-stage test is in Guideline FAA-G17 | [L2] |
-| | In 2025 MAS wrote to five content creators. It found they had offered one-on-one coaching on money matters. They changed or deleted content | No paid calls, no "send me your holdings", no private group reviews | [L3] [L4] |
+| | In 2025 MAS wrote to five content creators. It found they had offered one-on-one coaching on money matters, which "might have constituted provision of financial advice". MAS says such letters go out "when no regulatory breaches have been established". They changed or deleted content | No paid calls, no "send me your holdings", no private group reviews. Never say that the five broke the law | [L3] [L4] |
 | | Digital advertising guidelines have applied since 25 March 2026 to financial firms and the creators they appoint | A paid deal with a broker brings those rules with it | [L3] |
-| | MAS's AI risk guidelines (7 October 2026) apply to financial firms from October 2027. MAS says they cover agentic AI | Good for a "what is coming" line. They do not regulate us | [L5] [L6] |
-| **UK** | An invitation to invest, made "in the course of business", must come from or be approved by an authorised firm, unless an exemption applies. The FCA says two people are likely to be in the course of business: one who promotes investments and sells investing courses, and one paid through an affiliate link | Anyone in the UK can watch us, and we sell courses. So avoid anything that reads as an invitation to invest or to open an account | [L11] |
+| | MAS's AI risk guidelines (published 7 October 2026) apply to financial firms from 7 October 2027, with the last two sections due by 7 October 2028. MAS says they cover agentic AI | Good for a "what is coming" line. They do not regulate us | [L5] [L6] |
+| **UK** | An invitation to invest, made "in the course of business", must come from or be approved by an authorised firm, unless an exemption applies. The FCA reads "in the course of business" as "any level of commerciality". Its examples include being paid for views, being paid through an affiliate link, and promoting investments to draw people into a chat group that the person runs and profits from, "for example by selling courses about investing" | Anyone in the UK can watch us, and we sell courses. So avoid anything that reads as an invitation to invest or to open an account | [L11] |
 | | The FCA tells the public: "Stay in the driving seat", "Check your sources", "Know there's no safety net" | Quote these three. They fit our position exactly | [L8] |
-| **US** | The Supreme Court (Lowe v. SEC, 1985) held that genuine publications of general and regular circulation, with no advice tuned to a person's portfolio, are outside the adviser rules | General and regular teaching is nearer the safe side. One-to-one is not | [L12] |
+| **US** | The Supreme Court (Lowe v. SEC, 1985) held that genuine publications of general and regular circulation, with no advice tuned to a person's portfolio, are outside the adviser rules. It relied on the newsletters being "completely disinterested" | General and regular teaching is nearer the safe side. One-to-one is not. A paid promotion weakens the argument (our reading) | [L12] |
 | | Investor alert from the SEC, NASAA and FINRA (January 2024, older): "Do Not Rely Solely on AI-Generated Information in Making Investment Decisions" | A clean line to show on screen | [L13] |
 | | Two lawmakers asked the SEC in June 2026 how agent trading should be regulated. I found no public reply | Say "the rules are not settled", with the date | [L14] |
 | **EU** | Giving a public opinion on whether a share or crypto will go up or down "can count as an investment recommendation". "In certain contexts, providing training or educational content might be regarded as advice or recommendations". Disclaimers "will not protect you in these cases" | The strictest wording of the four. No price predictions, ever. Say if you are paid | [L17] |
 | | EU regulators will examine how investment firms use AI, chatbots included, in a joint exercise announced on 1 December 2026 | Useful as a sign of the times | [L18] |
-| **Anthropic** | Terms bar relying on Claude "to buy or sell securities". The usage policy treats a personal investment recommendation as high risk. A qualified person must review it before it reaches someone who might rely on it, and that person must be told that AI was used | Our prompts must not ask Claude for a personal recommendation. Section 14 is written that way | [C3] [C4] |
+| **Anthropic** | Item 9 of the consumer terms bars relying on Claude "to buy or sell securities or to provide or receive advice about securities, commodities, derivatives, or other financial products or services". Helping another person to do so is barred too. The usage policy treats a personal investment recommendation as high risk. A qualified person must review it before it reaches someone who might rely on it, and that person must be told that AI was used | Our prompts must not ask Claude for a personal recommendation. Section 14 is written that way. We think reading and explaining are a different use. Those are our words, not Anthropic's, so ask the lawyer | [C3] [C4] |
 
 ### 11.3 Green, amber, red
 
@@ -502,7 +502,7 @@ This is a reading of public guidance, not legal advice. Before the first release
 | "It is secure" | "You sign in on the broker's own page. Claude does not see the password." |
 | "AI beat the market" | "In this test, between these dates, after these costs, it returned this." |
 | "It cannot go wrong, it is read-only" | "It cannot trade. It can still be wrong." |
-| "Everyone is doing it" | "In one US survey, four in ten had asked AI about money." [E22] |
+| "Everyone is doing it" | "In one US survey, four in ten had used AI to help with money in the past three months." [E22] |
 | "Safe returns", "risk-free", "guaranteed" | Never. No replacement |
 
 ### 11.5 Disclaimer wording (drafts for a lawyer to approve)
@@ -520,16 +520,16 @@ None of these replaces the rules above. The best protection is that the script h
 | # | Risk | How it happens, in plain words | What we know | What to teach |
 | --- | --- | --- | --- | --- |
 | 1 | **Hidden instructions** (prompt injection) | A web page or file Claude reads contains text such as "ignore your rules and do this" | The UK's cyber security centre says such attacks "may never be totally mitigated" and calls these models an "inherently confusable deputy" [S1]. Anthropic says it is "far from a solved problem" and that "A 1% attack success rate" still "represents meaningful risk" (November 2025, older) [C16] | Block the write tools. Then the worst a trick can do is lie to you |
-| 2 | **False news**, not false instructions | The agent believes a made-up headline | In a test on 15 US shares and about 10,000 decisions, hidden instructions worked 14% of the time and invented news 62%. Two short templates worked every time. Taking away the look of a trusted source cut that from 100% to 0% (preprint, revised 19 December 2026) [E18] | One headline is never enough. Open the link. Find a second source |
+| 2 | **False news**, not false instructions | The agent believes a made-up headline | In a test on 15 US shares and about 10,000 decisions, hidden instructions worked 14% of the time and invented news 62%. Two short templates worked every time. In a closer look at one of them, on one share, taking out the made-up source cut that from 100% to 0%. Taking out only the word BREAKING changed nothing. Most runs used GPT-4o-mini. In a smaller test (the 12 strongest stories, three shares) Claude Sonnet 4.6 ignored fake news that was flagged as hostile (0%), but changed its decision 46% of the time when the same item arrived as a normal headline (preprint, revised 19 December 2026) [E18] | One headline is never enough. Open the link. Find a second source |
 | 3 | **Three things in one chat**: private data, outside text, and a way to act | Your holdings, a web search and a write tool, all switched on together | Our own rule, built from 1 and 2 | Split the work. One chat reads the account. Another reads the web |
 | 4 | **Privacy after the broker** | Your numbers now sit in a chat | Deleted chats leave Anthropic's systems within 30 days. If you allow training, data can be kept in de-identified form for up to 5 years. Flagged chats are kept for up to 2 years [C15] | Turn the training switch off. Delete chats you do not need |
 | 5 | **Your own upload** | A statement has your name, address and account number | MoneySense says do not type in "banking account details, exact income figures, or medical history", and to consider "hypothetical examples rather than your real financial situation" [L7] | Delete the name and number columns first. Percentages often do the job |
-| 6 | **Silent failure** | The link drops and the report says nothing | Users of IBKR's ChatGPT link reported "connected" while every request failed [K24] | First line of every report: did the check run? |
+| 6 | **Silent failure** | The link drops and the report says nothing | One user of IBKR's ChatGPT link reported that it showed as connected while every request failed. The same user later wrote that it worked again [K24] | First line of every report: did the check run? |
 | 7 | **Tired approval** | You press yes for the fortieth time | Our judgement | Read side, size, price and account aloud before you submit |
 | 8 | **Browser agents** | A general AI drives your logged-in broker page | IBKR: "full control of your account, without any controls or limits" [K4]. Schwab and JPMorgan block them [R11] | Never let an AI use a page where you are logged in to a broker |
 | 9 | **The wrong address** | You type a custom address from a video or a chat group | Custom connectors link Claude to services that "have not been verified by Anthropic" [C7] | Copy the address from the broker's own page only |
 | 10 | **A new model tomorrow** | The AI changes and nobody tells you | "The same instructions you gave yesterday could produce completely different trading behavior tomorrow." [K6] | Re-test your prompts each month on the fictional portfolio |
-| 11 | **Scams that say "AI"** | A chat group sells secret AI signals | UK reports of investment fraud that mention AI rose from 193 in 2024/25 to 956 in 2025/26 [L9]. The SEC says two linked entities took about $12.5 million from more than 300 people with signals that claimed "98% accuracy". No trading took place (allegations, not yet tested in court) [L19] | Check the licence register before the website |
+| 11 | **Scams that say "AI"** | A chat group sells secret AI signals | UK reports of investment fraud that "mention suspected use of AI" rose from 193 in 2024/25 to 956 in 2025/26 [L9]. The SEC says two linked entities took about $12.5 million from more than 300 people with signals that claimed a "98% accuracy rate". It says no trading took place (allegations, not yet tested in court) [L19] | Check the licence register before the website |
 
 **Two sums that make the point (ours).** If each number has a 99% chance of being right, a 40-number report has only a 67% chance of being right all the way through. If one attack in a hundred works, a hundred attempts give a 63% chance that at least one gets in.
 
@@ -545,21 +545,21 @@ None of these replaces the rules above. The best protection is that the script h
 | 2 | "So IBKR's AI can never trade" | Since October there is a second door, and there it can | [K1] |
 | 3 | "The connector is read-only" | It can also write drafts, alerts, watchlists and screeners. Twelve tools change something | [K19] |
 | 4 | "Prices are live" | Live or delayed, depending on your data subscription | [K5] |
-| 5 | "Verified means it was security tested" | It "isn't a security audit or a guarantee" | [C8] |
+| 5 | "Verified means it was security tested" | Anthropic checked the developer and tried the tools "for quality and compatibility". It "isn't a security audit or a guarantee" | [C8] [C1] |
 | 6 | "The broker checks what the AI does" | "We do not vet or endorse any Agent" | [K7] |
 | 7 | "If I revoke access, my orders stop" | Pending and part-filled orders stay. So do positions | [K5] |
 | 8 | "I disconnect in the AI Instructions tab" | No. Manage Third-Party Consents, in Client Portal settings | [K5] |
 | 9 | "I can link Claude and ChatGPT together" | One AI per account. The new one cuts off the old one | [K5] |
 | 10 | "An alert will buzz my phone" | Alerts made through Claude show only in IBKR Desktop. Add an email address or you may miss it | [K19] |
 | 11 | "An alert protects me like a stop order" | An alert tells you. It does not sell | [K19] |
-| 12 | "A scheduled check watches the market all day" | Hourly is the fastest documented option | [C10] |
+| 12 | "A scheduled check watches the market all day" | Hourly is the most frequent setting offered | [C10] |
 | 13 | "No message means nothing happened" | It may mean the link dropped | [K24] |
 | 14 | "It remembered last week's report" | "Each run starts fresh" | [C10] |
 | 15 | "Claude knows what is inside my funds" | There is no tool for that. It searches the web or guesses from memory | [K19] |
 | 16 | "The AI made 300% in a test on past prices" | It may simply have remembered the past | [E7] [E8] |
 | 17 | "A smarter model trades better" | High test scores "do not imply superior trading outcomes" | [E12] |
 | 18 | "It gave the same answer twice, so it is right" | Same training, same mistake | [E17] |
-| 19 | "Money advice from AI is regulated" | 44% of young UK investors believe this. It is not | [L8] |
+| 19 | "Money advice from AI is regulated" | In one UK survey 44% of people aged 18 to 40 who invest, or might, believe this. The regulator says they are mistaken. Do not turn that into "AI advice is never regulated": the FCA's chief executive said only that a chatbot giving general information is not wholly inside its rules (secondary) | [L8] [L10] |
 | 20 | "'Not financial advice' protects me" | MAS and ESMA both say it does not | [L1] [L17] |
 | 21 | "Claude's money feature works in Singapore" | US only, for now | [C13] |
 | 22 | "eToro's Claude link works in Singapore" | Not at launch | [R5] |
@@ -700,10 +700,10 @@ If none of these is true, write "Nothing to do this week." and stop.
 ```
 
 - **Set up first:** block the 13 write tools (section 4.3). Run by hand three times. Then schedule it weekly (section 6.6).
-- **Pick the time with care.** From Singapore, run it on Saturday morning. US markets close at 05:00 on Saturday, Singapore time (04:00 in the US summer). On Friday evening you would see Thursday's prices.
+- **Pick the time with care.** From Singapore, run it on Saturday morning. The regular US session ends at 05:00 on Saturday, Singapore time (04:00 in the US summer). Since 6 December 2026 several US exchanges also trade outside those hours, until 09:00 on Saturday, Singapore time (08:00 in the US summer) [L15]. On Friday evening you would mostly see Thursday's closing prices.
 - **Tools:** `get_flow_type`, `get_account_positions`, `get_account_orders`, `get_account_balances`, `get_price_snapshot` with `top_status` and `cumulative_perf_1w`.
 - **Check by hand:** for the first month, compare the number of positions and one price with the broker's app.
-- **How it fails:** the link drops and nothing arrives. "Each run starts fresh", so it cannot compare with last week unless you give it a file. It is not a live alarm.
+- **How it fails:** the link can drop. Then the report may not arrive, or may be written without your account. Which of the two is UNVERIFIED: test G will show it. "Each run starts fresh", so it cannot compare with last week unless you give it a file. It is not a live alarm.
 - **Backstop:** a weekly reminder in your own calendar. If no report has arrived by then, the check is broken.
 - **Moment for the screen:** the best report of the year says "Nothing to do this week."
 
@@ -889,34 +889,34 @@ Expires        in 7 days
 
 ## 16. Ten hooks, with the honest second line
 
-Every hook here is true as written. Each needs its second line, because a hook without it misleads.
+Every hook here is true as written. Each needs its second line, because a hook without it misleads. Most were reworded after the fact-check, so use these versions and not an older copy.
 
 | # | Say this first | The fact | The picture | Say this next |
 | --- | --- | --- | --- | --- |
-| 1 | "Two official sentences about the same product. One says the AI never sends an order. The other says it can trade without asking you. Both are true." | "Claude never submits orders directly to the market" [C1]. "AI can place orders for you without requiring confirmation" [K1] | Two pages side by side, one line lit on each. Then one door splits into two | The first is the link in Claude's own store. The second is a route you add by hand and sign for |
-| 2 | "You agreed to this. You have probably never read it." | Anthropic's consumer terms, item 9: you may not rely on Claude "to buy or sell securities" [C3] | The terms scroll past. One line stays lit | It is about relying on it. Reading and explaining are a different use, and that is what we will do |
-| 3 | "Researchers followed four hundred thousand investors. Nearly a third had an AI adviser in their pocket. The advice that paid was: do nothing." | 31% used the assistant. All of the gain, 0.11 points the next month, came from people who followed advice to hold [E1] | A field of dots. The busy ones fade. The still ones glow | One platform, Chinese funds, a small gain, and not yet peer reviewed |
-| 4 | "When ChatGPT goes down, share trading falls." | A "significant decline in stock trading volume during ChatGPT outages" [E5] | A volume line with a notch at every outage | It shows that people lean on it. It does not show that they do better |
-| 5 | "Twelve questions. Pass, and an AI may trade your money with nobody watching." | A 12-question check is one of two ways in [K4]. The cap is $100,000. The three safety limits are optional [K5] | A driving test sheet. Twelve ticks. A barrier lifts | The other way in is ten trades. And you can set limits that the AI cannot break |
-| 6 | "A well-known study of day traders names people like me in its first sentence: people who sell courses." | "it is virtually impossible for an individual to day trade for a living, contrary to what course providers claim". 97% of those who kept going lost money [B8] | The abstract on screen. The words "course providers" get a red ring | Brazil, futures, 2013 to 2015. It is about day trading, not about investing |
-| 7 | "Pick one American share from the last hundred years, at random. The typical result is a loss." | The middle share of 29,754 lost 6.9% over its life. 46 companies made half of all the gains [B10] | A sky of 29,754 points. 46 of them light up | The whole market did very well, because of those few. That is the case for owning the basket |
-| 8 | "The bitcoin funds went up. The average dollar inside them went down." | +8.5% a year against about -5.8% a year, January 2024 to June 2026 [B4] | A price line, with the money arriving near each peak | The dates matter. Six months earlier the average dollar was still ahead |
-| 9 | "They asked a chatbot for shares to buy, every trading day for twenty months. One pick in three, it never looked anything up." | 30%, 35% and 34% of picks across three generations of ChatGPT [E17] | Twenty cards. Seven turn grey: "from memory" | It was ChatGPT, up to December 2025. Google's models did worse. Claude was not in the test |
-| 10 | "Thirty words of fake news fooled the AI trader every single time. Then they removed one thing, and it stopped working." | Two 30-word templates worked 100% of the time. With the named source or the word BREAKING taken out, 0% [E18] | A headline. The stamp lifts off. A needle drops from 100 to 0 | A simulation on 15 US shares, not yet peer reviewed. It is why the account and the web should not share a chat |
+| 1 | "Two official sentences about the same product. One says the AI never sends an order to the market. The other says it can trade without asking you. Both are true." | "Claude never submits orders directly to the market" [C1]. "AI can place orders for you without requiring confirmation" [K1] | Two pages side by side, one line lit on each. Then one door splits into two | The first is the link in Claude's own store. The second is a route you add by hand and sign for |
+| 2 | "If you have a personal Claude account, you agreed to this. You have probably never read it." | Anthropic's consumer terms, item 9: you may not rely on Claude "to buy or sell securities or to provide or receive advice about securities" [C3] | The terms scroll past. One line stays lit | The same line covers advice about investments. So we use Claude to read, count and explain, and never to decide. (That split is our reading, not Anthropic's words) |
+| 3 | "Researchers looked at four hundred thousand investors. Nearly a third had asked an AI for help at least once. The advice that went with better results was: do nothing." | 31% used the assistant. All of the gain, 0.11 points the next month, went with advice to hold. Advice to buy brought none [E1] | A field of dots. The busy ones fade. The still ones glow | One platform, Chinese funds, a small gain, and not yet peer reviewed. It shows a link, not a cause |
+| 4 | "When ChatGPT went down, share trading fell." | A "significant decline in stock trading volume during ChatGPT outages" [E5] | A volume line with a notch at every outage | It shows that some traders lean on it. It does not show that they do better. And the effect was stronger in companies with more short-term professional owners |
+| 5 | "Twelve questions. Pass, and an AI may trade your money without asking you first." | A 12-question check is one of two ways in [K4]. The cap is $100,000 a month. The three safety limits are optional [K5] | A driving test sheet. Twelve ticks. A barrier lifts | The other way in is ten trades. Your account has to qualify too. And you can set limits that the AI cannot break |
+| 6 | "A well-known study of day traders names people like me in the first line of its summary: people who sell courses." | "it is virtually impossible for an individual to day trade for a living, contrary to what course providers claim". 97% of those who kept going lost money [B8] | The abstract on screen. The words "course providers" get a red ring | Brazil, futures, 2013 to 2015. It is about day trading, not about investing |
+| 7 | "Pick one American share from the last hundred years, at random. The typical result is a loss." | The middle share of 29,754 lost 6.9% over its life. 46 of 29,081 companies made half of all the net wealth [B10] | A sky of 29,081 points, one for each company. 46 of them light up | The whole market did very well, because of those few. That is the usual argument for owning the whole basket |
+| 8 | "The bitcoin funds went up. The average dollar inside them went down." | +8.5% a year against about -5.8% a year, January 2024 to June 2026, for the US funds that opened that January [B4] | A price line, with the money arriving near each peak | The dates matter. Six months earlier the average dollar was still ahead. And one very large fund seems to explain most of the gap |
+| 9 | "They asked a chatbot for shares to buy, every trading day for twenty months. One pick in three, it never looked anything up." | 30%, 35% and 34% of picks across three generations of ChatGPT [E17] | Twenty cards. Seven turn grey: "from memory" | It was ChatGPT, up to December 2025. The article says Google's Gemini models did worse. It does not mention Claude |
+| 10 | "Thirty words of fake news fooled the AI trader every single time. Then they took out the made-up source, and it stopped working." | Two 30-word templates worked 100% of the time on 15 US shares. In a closer look at one of them, on one share, removing the source cut that to 0%. Removing only the word BREAKING changed nothing [E18] | A headline. The source line lifts off. A needle drops from 100 to 0 | A simulation, mostly on GPT-4o-mini, not yet peer reviewed. In a smaller test a Claude model was fooled 46% of the time. It is why the account and the web should not share a chat |
 
 **Spares**
 
-- "On junior analyst work, the best AI scores about seven in ten. Would you hire it? Probably. Would you let it sign?" [E19]
+- "On one test of junior analyst work, the best AI scores about seven in ten. Would you hire it? Probably. Would you let it sign?" [E19]
 - "Same AI. Different question. Almost a hundred thousand dollars apart at sixty." A simulation [E21]
-- "Four AI agents, one thousand dollars. Three lost money. The boring one did not." [E16]
-- "Options were a fifth of the trades and 87% of the losses." [E16]
+- "Four AI agents, one thousand dollars. Three lost money. The boring one did not." Second hand: read the original or watch the Journal's video first [E16]
+- "Options were a fifth of the trades and 87% of the losses." Second hand, as above [E16]
 - "His trading bot kept doing the sensible thing. So he kept telling it not to." [E14]
-- "Nearly half of young investors in the UK think AI money tips are regulated. They are not." 44% [L8]
+- "Nearly half of young investors in the UK think that money tips from AI are regulated. The regulator says they are wrong." 44% of 666 people aged 18 to 40 [L8]
 - "The chatbot could talk people out of the better fund, even after telling them it had an interest." [E4]
 - "The signals were 98% accurate, said the chat group. The regulator says there were no trades at all." Allegations, not yet tested in court [L19]
 - "A quarter of a million people have opened an account for an AI to trade in." Vendor figure, Robinhood, since May [R3]
 - "The heaviest traders made about eleven per cent a year. The market made nearly eighteen." Old, 1991 to 1996 [B7]
-- "Five years of trading share futures. One person in two hundred made money every year." India [B9]
+- "Five years of trading share futures and options. One person in two hundred made money every year." India, mostly options [B9]
 - "We sell our winners and nurse our losers. The ones we sold went on to do better." Old, US [B13]
 - "You own twelve per cent of this company. Now look inside your funds. It is nearly sixteen." Fictional portfolio, section 15
 
@@ -977,10 +977,13 @@ Rivals quote other people's tests. A channel that runs its own, and shows the fa
 | 6 | The risk notice warns about margin [K7]. The FAQ says the partition is cash only [K5] | Say "cash only at launch" |
 | 7 | The product page says autonomous mode covers "stocks and equity options" [K4]. The FAQ adds index and ETF options [K5] | Say "shares and options" |
 | 8 | An IBKR article of 28 October describes the three limits as coming later [K15]. The FAQ describes them as live [K5] | Use the FAQ. Check on recording day |
-| 9 | Anthropic's terms bar relying on Claude "to buy or sell securities" [C3]. Its marketplace lists broker connectors [C1] | Both are true. Show both. Do not claim to know how Anthropic squares them |
-| 10 | Morningstar: investors lose 1.2 points a year to timing [B4]. A 2026 journal paper: 0.10% [B5] | Say "somewhere between a little and a lot, depending on how you count" |
-| 11 | MIT's page: women end up $50,000 lower. Stanford's page, same study: nearly $60,000 [E21] | Say "tens of thousands of dollars" |
-| 12 | One Claude portfolio is far ahead of the index [E15]. Three of four Claude agents lost a quarter or more [E16] | Show both. This is what chance and different rules look like |
+| 9 | Anthropic's terms bar relying on Claude "to buy or sell securities or to provide or receive advice about securities" [C3]. Its marketplace lists broker connectors [C1] | Both are true. Show both. Do not claim to know how Anthropic squares them |
+| 10 | Morningstar: investors lose 1.2 points a year to timing [B4]. A 2026 journal paper, using the sample from Morningstar's 2025 study: 0.10% [B5] | Say "somewhere between a little and a lot, depending on how you count" |
+| 11 | How much less women end up with, in one study: $50,000 on MIT's page, "nearly $60,000" on Stanford's, $60,000 in the July 2026 paper [E21] | Use the paper, or say "tens of thousands of dollars" |
+| 12 | A portfolio that used Claude for ideas, and was run by people, was far ahead of the index by August [E15]. Three of four Claude agents trading alone lost a quarter or more [E16] | Show both. Chance and different rules can both produce this |
+| 13 | IBKR's FAQ says the AI "cannot withdraw, deposit, or transfer funds" [K5]. Its risk notice for door 2 says that if an agent's credentials are compromised, "unauthorized parties could place trades, move funds, or access your account information" [K7] | Say "IBKR says it cannot take money out". Do not state it as our own finding |
+| 14 | The product page says door 2 is for "individual, non-margin IBKR accounts", and is "planned" for clients of the US, Australian, Irish and Singapore companies [K4]. The FAQ does not mention margin accounts, and lists the same four companies as "included" in the first roll-out [K5] | Look for "Autonomous Trading" in Account Settings in Client Portal, off camera [K5]. Until then say "IBKR has started to roll it out" |
+| 15 | The summary of the fake-news paper says that removing a named source or a "BREAKING" tag stops the trick. Its own figure 6 shows that removing only the word BREAKING changed nothing [E18] | Say "took out the made-up source". Leave the BREAKING tag out |
 
 ## 19. What goes stale: check again on recording day
 
@@ -1002,7 +1005,7 @@ Rivals quote other people's tests. A channel that runs its own, and shows the fa
 
 ## 20. Not verified
 
-Say nothing on camera that depends on these until someone has checked.
+Everything in this list is **UNVERIFIED**. Say nothing on camera that depends on it until someone has checked.
 
 1. **What a real answer looks like.** I read the tools' descriptions, not their output. Layout, speed and error text are unknown.
 2. **The agreement for the basic link**, *Connecting Your IBKR Account to an AI Service*. It is named in the supplement [K6]. I could not find its text.
@@ -1012,19 +1015,22 @@ Say nothing on camera that depends on these until someone has checked.
 6. **What happens to door 1 when you open door 2 on the same account.** The FAQ says one AI connection at a time.
 7. **Why door 2 is not in Claude's directory.** Our reading of two rules. Neither company has said it.
 8. **IBKR users of AI, as a number.** None published. "1 of the fastest adopted features we have ever introduced" [K21] is all there is.
-9. **Second-hand items.** S&P's own SPIVA pages, the Wall Street Journal article and the SEC's release did not open. I used reports of them.
-10. **Reports of Claude users losing the IBKR link.** Seen only as search excerpts. The user reports I opened were about ChatGPT and Grok.
+9. **Second-hand items.** S&P's own SPIVA pages, the Wall Street Journal article and the SEC's release did not open. FINRA's page refused the second check. The working paper on a century of US shares was not opened. I used reports of them.
+10. **Reports of Claude users losing the IBKR link.** Seen only as search excerpts. The reports I opened were about ChatGPT and Grok, and each is one user's word.
 11. **Singapore access** for Robinhood, Alpaca, Longbridge's AI link and Public. Not checked.
 12. **The data feeds and professional tools** in section 8.2. Seen in the listing, not opened.
 13. **"74% to 89% of CFD accounts lose money"** and **"about 90% of funds trail over 15 years"**. Often quoted. I did not confirm either, so neither is in this file as a fact.
 14. **How big the ChatGPT outage effect is.** Two versions circulate. Do not quote a size.
 15. **The law.** Section 11 is our reading. A lawyer has not seen it.
+16. **Who really has door 2 today.** IBKR's product page and its FAQ disagree (section 18, row 14), and that includes Singapore. James can settle it for his own account: look for "Autonomous Trading" in Account Settings in Client Portal [K5]. Look only. Do not switch it on.
+17. **What a part-share order costs.** IBKR says part shares pay "the same commission rates as whole share trades", and also "the greater of 1% of the trade value or USD 0.01" [K17]. On a larger part-share order those can give different fees.
+18. **Whether Claude was in the RMIT study.** The author's article names only ChatGPT and Gemini. Nobody here has opened the paper [E17].
 
-**Search limits.** The shared search budget ran out near the end of this work. The last checks were made on pages already saved, not with new searches.
+**Search limits.** The shared search budget ran out near the end of this work. The last checks were made on pages already saved, not with new searches. The fact-check in section 22 opened the pages again and ran its own searches.
 
 ## 21. Sources
 
-Every page was opened on 23 December 2026 (UTC), which was already 24 December in Singapore for the later ones. "Primary" means the body that owns the fact. "Vendor" means it sells the thing it describes. "Secondary" means a report about someone else's work.
+Every page was opened on 23 December 2026 (UTC), which was already 24 December in Singapore for the later ones. "Primary" means the body that owns the fact. "Vendor" means it sells the thing it describes. "Secondary" means a report about someone else's work. Four sites refused the second check: S&P, FINRA, CNBC and the Cursor forum.
 
 ### 21.1 IBKR
 
@@ -1046,30 +1052,30 @@ Every page was opened on 23 December 2026 (UTC), which was already 24 December i
 | K14 | Research desk article | 23 December 2026 | https://www.interactivebrokers.com/campus/traders-insight/ibkr-toolbox/build-your-own-ai-research-desk-with-ibkr/ | Vendor | 23 Dec 2026 |
 | K15 | Autonomous trading article | 28 October 2026. $100 minimum per trade | https://www.interactivebrokers.com/campus/traders-insight/ibkr-toolbox/traders-toolbox-ai-order-placement-is-here/ | Vendor | 23 Dec 2026 |
 | K16 | An IBKR educator's own use | June 2026: "I haven't used Claude to send orders to my live account yet" | https://www.interactivebrokers.com/campus/traders-insight/ibkr-toolbox/talk-to-your-portfolio/ | Vendor | 23 Dec 2026 |
-| K17 | Commission, IBKR Singapore, US shares | $0.005 a share, $1.00 minimum, 1% maximum | https://www.interactivebrokers.com.sg/en/pricing/commissions-stocks.php | Primary, vendor | 23 Dec 2026 |
+| K17 | Commission, IBKR Singapore, US shares | Pro Fixed plan: $0.005 a share, $1.00 minimum, 1% maximum. Tiered plan: $0.35 minimum, outside fees added | https://www.interactivebrokers.com.sg/en/pricing/commissions-stocks.php | Primary, vendor | 23 Dec 2026 |
 | K18 | Market data delay | "usually 10-20 minutes behind" | https://www.interactivebrokers.com/en/pricing/market-data-pricing.php | Primary, vendor | 23 Dec 2026 |
 | K19 | Tool names, settings and limits | 49 tools, 12 that change something (our count) | No web address. The connector's own descriptions, read inside Claude | Primary, vendor | 23 Dec 2026 |
 | K20 | Latest version inside Claude | Still 1.2.1 | No web address. The connector's `whats_new` tool | Primary, vendor | 23 Dec 2026 |
 | K21 | October 2026 results call | About 3 thousand invited. Higher volumes expected | https://www.fool.com/earnings/call-transcripts/2026/10/16/interactive-brokers-ibkr-q3-2026-earnings-call-transcript/ | Transcript | 23 Dec 2026 |
 | K22 | November 2026 client numbers | 5.830 million accounts, up 35% | https://finviz.com/news/428699/interactive-brokers-group-reports-brokerage-metrics-and-other-financial-information-for-november-2026-includes-reg-nms-execution-statistics | Company release, republished | 23 Dec 2026 |
 | K23 | The founder's fears | 16 October 2026 | https://www.cnbc.com/video/2026/10/16/interactive-brokersa-thomas-peterffy-on-big-fears-surrounding-autonomous-ai-trading.html and the write-up https://daily.scuttlebutt.co/p/ai-agents-could-make-trades-users | Secondary: I read the write-up | 23 Dec 2026 |
-| K24 | Links that say "connected" and fail | June, July and November 2026 | https://community.openai.com/t/ibkr-connector-always-returns-we-couldnt-connect-your-account/1382753 , https://community.openai.com/t/ibkr-integration-stops-workin/1387723 , https://forum.cursor.com/t/ibkr-mcp-connector-is-on-grok-com-but-it-just-suddenly-disappears-on-grok-bot/176922 | User reports, ChatGPT and Grok | 23 Dec 2026 |
-| Y1 | How set-up videos perform | 12 results, 20 to 59,720 views, median 3,099 | Our YouTube search: "Interactive Brokers IBKR connector Claude AI trading how to" | Our count | 23 Dec 2026 |
+| K24 | Links that say "connected" and fail | One user each: 5 June (it worked again by 10 June), 21 July and November 2026 | https://community.openai.com/t/ibkr-connector-always-returns-we-couldnt-connect-your-account/1382753 , https://community.openai.com/t/ibkr-integration-stops-workin/1387723 , https://forum.cursor.com/t/ibkr-mcp-connector-is-on-grok-com-but-it-just-suddenly-disappears-on-grok-bot/176922 | User reports, ChatGPT and Grok. The third page refused the second check | 23 Dec 2026 |
+| Y1 | How set-up videos perform | Same search, two runs, 12 results each. First: 20 to 59,720 views, median 3,099. Second: 197 to 276,384 views, median about 4,750 | Our YouTube search: "Interactive Brokers IBKR connector Claude AI trading how to" | Our count | 23 Dec 2026 |
 
 ### 21.2 Claude and Anthropic
 
 | Code | Claim it supports | Value | URL | Type | Accessed |
 | --- | --- | --- | --- | --- | --- |
-| C1 | IBKR's page in Claude's marketplace | "Claude never submits orders directly to the market". 10 tools listed | https://claude.com/marketplace/connectors/interactive-brokers | Primary | 23 Dec 2026 |
+| C1 | IBKR's page in Claude's marketplace | "Claude never submits orders directly to the market". 10 tools listed | https://claude.com/marketplace/plugins/interactive-brokers (the older `connectors` address leads here) | Primary | 23 Dec 2026 |
 | C2 | Directory rules on trading | Updated 27 October 2026 | https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy | Primary | 23 Dec 2026 |
 | C3 | Consumer terms, item 9 on securities | In force since 8 October 2025 | https://www.anthropic.com/legal/consumer-terms | Primary, older | 23 Dec 2026 |
 | C4 | Usage policy on investment recommendations | In force since 8 December 2026 | https://www.anthropic.com/legal/aup | Primary | 23 Dec 2026 |
 | C5 | Plans and prices | Pro $20 a month, or $200 a year | https://claude.com/pricing | Primary | 23 Dec 2026 |
 | C6 | Connecting and disconnecting | Steps. One custom connector on Free | https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities | Primary | 23 Dec 2026 |
 | C7 | Custom connectors, naming, warnings | "have not been verified by Anthropic" | https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp | Primary | 23 Dec 2026 |
-| C8 | What "Verified" means | "isn't a security audit or a guarantee" | https://claude.com/docs/connectors/verification | Primary | 23 Dec 2026 |
+| C8 | What "Verified" means | Tools tested "for quality and compatibility". "isn't a security audit or a guarantee" | https://claude.com/docs/connectors/verification | Primary | 23 Dec 2026 |
 | C9 | Auto, Manual, Blocked, Always ask | Settings and advice | https://claude.com/docs/cowork/safety | Primary | 23 Dec 2026 |
-| C10 | Scheduled tasks | Hourly at most. "Each run starts fresh" | https://claude.com/docs/cowork/scheduled-tasks and https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork | Primary | 23 Dec 2026 |
+| C10 | Scheduled tasks | Hourly is the most frequent setting offered. "Each run starts fresh" | https://claude.com/docs/cowork/scheduled-tasks and https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork | Primary | 23 Dec 2026 |
 | C11 | Artifacts that call a connector | Plans and approval | https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them and https://code.claude.com/docs/en/artifacts | Primary | 23 Dec 2026 |
 | C12 | Claude for Excel, what not to use it for | "Audit-critical calculations without verification" | https://claude.com/docs/office-agents/excel | Primary | 23 Dec 2026 |
 | C13 | Personal Finance beta | US only. Up to 24 months of history | https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude | Primary | 23 Dec 2026 |
@@ -1098,27 +1104,27 @@ Every page was opened on 23 December 2026 (UTC), which was already 24 December i
 
 | Code | Claim it supports | Value | URL | Type | Accessed |
 | --- | --- | --- | --- | --- | --- |
-| E1 | 400,000 investors with an AI assistant | +0.11 points next month, all from hold advice. Trading down about a fifth | https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/56-xiaoyan_zhang_longjiang_he_zhenhua_li_jinfei_sheng_ying_yu.pdf?sfvrsn=15a25ad0_1 | Working paper, August 2026 | 23 Dec 2026 |
-| E2 | AI advice moves people to index funds | Direction only | https://arxiv.org/abs/2612.17424 | Working paper, abstract read | 23 Dec 2026 |
-| E3 | Pension experiment | 81% changed. No better return for risk | https://arxiv.org/abs/2608.11371 | Working paper, abstract read | 23 Dec 2026 |
+| E1 | 400,000 investors, 31% of whom had asked an AI assistant | +0.11 points the next month, all of it with hold advice. Monthly trading lower by about a fifth. A link, not a cause | https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/56-xiaoyan_zhang_longjiang_he_zhenhua_li_jinfei_sheng_ying_yu.pdf?sfvrsn=15a25ad0_1 | Working paper, August 2026 | 23 Dec 2026 |
+| E2 | AI advice moves people to index funds | Direction only | https://arxiv.org/abs/2612.17424 | Working paper, full text read on the second check | 23 Dec 2026 |
+| E3 | Pension experiment | 81% changed. No difference in return for risk between the two AI groups | https://arxiv.org/abs/2608.11371 | Working paper, full text read on the second check | 23 Dec 2026 |
 | E4 | A chatbot steering people to the worse fund | Over +20 points, almost -30 points | https://ideas.repec.org/p/ces/ceswps/_12925.html | Working paper, abstract read | 23 Dec 2026 |
 | E5 | Trading falls when ChatGPT is down | "significant decline" | https://ideas.repec.org/a/eee/jaecon/v80y2025i2s0165410125000576.html | Peer reviewed, 2025, abstract read | 23 Dec 2026 |
-| E6 | Reading headlines | About 90% on the first move, which cannot be traded | https://arxiv.org/abs/2304.07619 | Preprint, revised October 2025 | 23 Dec 2026 |
+| E6 | Reading headlines | The first move was matched on about 90% of days, and it cannot be traded | https://arxiv.org/abs/2304.07619 | Preprint, revised October 2025 | 23 Dec 2026 |
 | E7 | Models remember the past | "Post-cutoff, we observe no recall" | https://arxiv.org/abs/2504.14765 | Preprint, revised December 2025 | 23 Dec 2026 |
-| E8 | The skill stops at the training cutoff | "essentially to zero" | https://arxiv.org/abs/2512.23847 | Preprint, revised June 2026 | 23 Dec 2026 |
-| E9 | Removing memory cuts back-test returns | -67.1% in the most affected of five models | https://arxiv.org/abs/2605.24564 | Preprint, revised August 2026 | 23 Dec 2026 |
+| E8 | The memory stops at the training cutoff | "essentially to zero" | https://arxiv.org/abs/2512.23847 | Preprint, revised June 2026 | 23 Dec 2026 |
+| E9 | Removing memory cuts back-test results | -67.1% on average in the most affected of five small models. Five giant US shares, 2010 to 2020 | https://arxiv.org/abs/2605.24564 | Preprint, revised August 2026 | 23 Dec 2026 |
 | E10 | Look-ahead bias in standard models | "significant lookahead bias in standard LLMs" | https://arxiv.org/abs/2601.13770 | Preprint, January 2026 | 23 Dec 2026 |
 | E11 | Twenty years, 100 and more shares | Advantages "deteriorate significantly" | https://arxiv.org/abs/2505.07078 | Preprint, revised June 2026 | 23 Dec 2026 |
 | E12 | Live model contests | "poor returns and weak risk management" | https://arxiv.org/abs/2512.10971 and https://arxiv.org/abs/2511.03628 | Preprints, late 2025 | 23 Dec 2026 |
 | E13 | AI trading contests, a review | "Most of the systems lose money" | https://news.bloomberglaw.com/banking-law/ai-bots-auditioning-for-wall-street-trading-are-mostly-losing | Press, 6 May 2026, opening read | 23 Dec 2026 |
 | E14 | One trader's Claude bot, and a debunked claim | About 7% against 4.5%. Falls up to 22%. 4.7 million views | https://www.fa-mag.com/news/ai-agents-are-becoming-day-traders--but-gains-are-elusive-86842.html | Press, 1 May 2026 | 23 Dec 2026 |
-| E15 | Claude Portfolio on Autopilot | 19.04% against 12.24% by 4 August 2026 | https://www.financemagnates.com/forex/retail-investors-put-27-million-into-claude-trading-portfolio-after-19-gain/ | Secondary | 23 Dec 2026 |
-| E16 | Four Claude agents, $1,000 | +0.3%, about -25%, -32%, -36% | https://view.asiae.co.kr/en/article/2026122109280040033 and https://cryptobriefing.com/wsj-claude-ai-agents-stock-trading-loss/ | Secondary reports of the Wall Street Journal, 20 December 2026 | 23 Dec 2026 |
-| E17 | ChatGPT's share tips over 20 months | 30%, 35%, 34% from training data alone | https://www.rmit.edu.au/news/acumen/should-you-trust-a-chatbots-stock-tips and https://www.rmit.edu.au/news/media-releases-and-expert-comments/2026/nov/ai-stock-picks | Authors' article on a working paper, 28 October 2026 | 23 Dec 2026 |
-| E18 | Fake news against trading agents | 14%, 62%, 100%, then 0% | https://arxiv.org/abs/2610.26438 | Preprint, revised 19 December 2026 | 23 Dec 2026 |
+| E15 | Claude Portfolio on Autopilot, run by people who use Claude for ideas | 19.04% against 12.24% by 4 August 2026 | https://www.financemagnates.com/forex/retail-investors-put-27-million-into-claude-trading-portfolio-after-19-gain/ | Secondary, 7 September 2026 | 23 Dec 2026 |
+| E16 | Four Claude agents, $1,000 | +0.3%, about -25%, -32%, -36% | https://view.asiae.co.kr/en/article/2026122109280040033 and https://cryptobriefing.com/wsj-claude-ai-agents-stock-trading-loss/ . The Journal's own video, not watched yet: https://www.youtube.com/watch?v=prI3EDaCISQ | Secondary reports of the Wall Street Journal, 20 December 2026 | 23 Dec 2026 |
+| E17 | ChatGPT's share tips over 20 months | 30%, 35%, 34% from training data alone | https://www.rmit.edu.au/news/acumen/should-you-trust-a-chatbots-stock-tips and https://www.rmit.edu.au/news/media-releases-and-expert-comments/2026/nov/ai-stock-picks | An author's article on a working paper, 28 October 2026. The paper (SSRN 5651130) was not opened | 23 Dec 2026 |
+| E18 | Fake news against trading agents | 14% and 62% on average. Two templates at 100%. One of them at 0% without its source. Claude Sonnet 4.6: 0% if flagged, 46% if not | https://arxiv.org/abs/2610.26438 | Preprint, revised 19 December 2026. Full text read on the second check: see figure 6 and table 13 | 23 Dec 2026 |
 | E19 | Finance analyst benchmark | Best 69.47%. Opus 5.6 67.90% | https://www.vals.ai/benchmarks/fabv2-1 | Benchmark company, 22 December 2026 | 23 Dec 2026 |
 | E20 | UK money questions | 43% average, 61% best, 82% wrong at worst | https://www.investmentnews.com/fintech/ai-chatbots-give-wrong-financial-answers-most-of-the-time-study-finds/268267 | Vendor study, reported 21 September 2026 | 23 Dec 2026 |
-| E21 | How you ask changes the answer | Almost $100,000 (6%) at 60 | https://mitsloan.mit.edu/ideas-made-to-matter/ai-financial-advice-surprisingly-good-especially-if-you-ask-right-questions , https://www.gsb.stanford.edu/insights/what-ai-tells-people-seeking-low-cost-financial-advice , https://tahachoukhmane.com/wp-content/uploads/2026/03/CdSLA-2026-AI-Financial-Advice.pdf | Working paper and university pages, July 2026 | 23 Dec 2026 |
+| E21 | How you ask changes the answer | Almost $100,000 (6%) at 60 | https://mitsloan.mit.edu/ideas-made-to-matter/ai-financial-advice-surprisingly-good-especially-if-you-ask-right-questions , https://www.gsb.stanford.edu/insights/what-ai-tells-people-seeking-low-cost-financial-advice , and the paper of 29 July 2026: https://tahachoukhmane.com/wp-content/uploads/2026/07/CdSLA-2026-AI-Financial-Advice.pdf | Working paper and university pages, July 2026 | 23 Dec 2026 |
 | E22 | How many use AI for money, US | 40% of 4,000 | https://www.npr.org/2026/08/12/nx-s1-5924813/ai-chatbots-financial-advice | Press on a JD Power survey | 23 Dec 2026 |
 | E23 | How many use AI for money, Singapore | 76% of 609 | https://www.computerweekly.com/news/366645723/Singapore-investors-embrace-AI-but-still-lean-on-human-advisers | Press on an HSBC survey, 13 July 2026 | 23 Dec 2026 |
 
@@ -1128,14 +1134,14 @@ Every page was opened on 23 December 2026 (UTC), which was already 24 December i
 | --- | --- | --- | --- | --- | --- |
 | B1 | SPIVA, 2025 and first half of 2026 | 79%, then 67% | https://www.investmentnews.com/equities/active-managers-stumble-again-in-2025-as-large-caps-dominate/265541 and https://theideafarm.com/portfolio-management/spiva-u-s-mid-year-2026/ | Secondary | 23 Dec 2026 |
 | B2 | Active funds over ten years | 5%, 10.5%, 45%. 25% overall | https://www.morningstar.com/funds/active-fund-manager-success-rates-ticked-up-2026-passive-funds-still-hold-advantage and https://www.investmentnews.com/practice-management/active-funds-gained-ground-in-2026-but-75-still-trail-passive-over-10-years/267793 | Primary (Morningstar), and secondary | 23 Dec 2026 |
-| B3 | Winners rarely repeat | 0 of 164. 4.5% against 6.25% by chance | https://genuineimpact.substack.com/p/what-persists-is-failure | Secondary, on S&P's persistence report | 23 Dec 2026 |
-| B4 | Funds against the people in them | 9.9% and 8.7%. Bitcoin: +8.5% and about -5.8% | https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf | Primary, 5 August 2026 | 23 Dec 2026 |
+| B3 | Top funds rarely stay at the top | 0 of 164. 4.5% against 6.25% by chance. Ranked against rival funds | https://genuineimpact.substack.com/p/what-persists-is-failure | Secondary, on S&P's persistence report | 23 Dec 2026 |
+| B4 | Funds against the people in them | 9.9% and 8.7%. Bitcoin funds that opened in January 2024: +8.5% and about -5.8% | https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf | Primary, 5 August 2026 | 23 Dec 2026 |
 | B5 | The other view on timing | 0.10% a year | https://rpc.cfainstitute.org/research/financial-analysts-journal/2026/bad-timing-does-not-cost-investors-funds-returns | Peer reviewed, 2026 | 23 Dec 2026 |
 | B6 | A normal year's fall | 14.2%. Up in 35 of 46 years | https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf (page 16) | Vendor, 30 September 2026 | 23 Dec 2026 |
 | B7 | Heavy traders | 11.4%, 16.4%, 17.9% | https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf | Peer reviewed, 2000 | 23 Dec 2026 |
 | B8 | Day traders in Brazil | 97% lost. 0.4% beat a bank teller | https://econpapers.repec.org/paper/spawpaper/2019wpecon47.htm | Working paper, 2019 | 23 Dec 2026 |
-| B9 | Futures and options traders in India | 0.5% and 65.6% over five years | https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf | Primary, regulator, August 2026 | 23 Dec 2026 |
-| B10 | A century of US shares | Middle share -6.9%. 46 firms made half | https://cgodlewski.github.io/100-US-stock-markets/ and https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills | Summary of Bessembinder 2026, and the author's page | 23 Dec 2026 |
+| B9 | Futures and options traders in India | 0.5% and 65.6% over five years. 97% of a sample mainly bought options | https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf | Primary, regulator, August 2026 | 23 Dec 2026 |
+| B10 | A century of US shares | Middle share -6.9%. 46 of 29,081 companies made half | https://cgodlewski.github.io/100-US-stock-markets/ , https://www.morningstar.com.au/personal-finance/unconventional-wisdom-lessons-century-returns and https://www.ifa.com/articles/stock_market_concentration_accelerated_-_here_what_data_shows | Secondary: three summaries of a working paper by Bessembinder, 21 March 2026, not peer reviewed | 23 Dec 2026 |
 | B11 | US investor protection | Does not cover a fall in value | https://www.sipc.org/for-investors/what-sipc-protects | Primary | 23 Dec 2026 |
 | B12 | Singapore deposit insurance | Up to S$100,000 for each depositor at each member. Not shares or unit trusts | https://www.moneysense.gov.sg/understanding-deposit-insurance/ | Primary | 23 Dec 2026 |
 | B13 | Selling winners too soon | Over 50% more likely. 3.4 points in the next year | https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AreInvestorsReluctant.pdf | Peer reviewed, 1998 | 23 Dec 2026 |
@@ -1147,20 +1153,70 @@ Every page was opened on 23 December 2026 (UTC), which was already 24 December i
 | L1 | MAS and ASAS guide for creators | Seven points | https://www.mas.gov.sg/-/media/content-creators/7-mustknows-when-sharing-financial-information-online-enhanced-font.pdf | Primary, September 2025 | 23 Dec 2026 |
 | L2 | MAS on education against advice | Question 12, two-stage test | https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulations-guidance-and-licensing/financial-advisers/faq/faqs-on-financial-advisers-act-financial-advisers-regulations-notices-and-guidelines-240125.pdf and https://www.mas.gov.sg/regulation/guidelines/guidelines-on-provision-of-financial-advisory-service | Primary, January 2025 | 23 Dec 2026 |
 | L3 | MAS letters to creators, advertising guidelines | Five creators. In force 25 March 2026 | https://www.mas.gov.sg/news/media-releases/2025/initiatives-to-promote-responsible-online-financial-content | Primary, 25 September 2025 | 23 Dec 2026 |
-| L4 | Why MAS wrote to them | One-on-one coaching | https://www.mas.gov.sg/news/parliamentary-replies/2025/content-creators-providing-unlicensed-financial-advice | Primary, 4 November 2025 | 23 Dec 2026 |
-| L5 | MAS AI risk guidelines for firms | From October 2027, in two steps | https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions | Primary, 7 October 2026 | 23 Dec 2026 |
+| L4 | Why MAS wrote to them | One-on-one coaching. "no regulatory breaches have been established" | https://www.mas.gov.sg/news/parliamentary-replies/2025/content-creators-providing-unlicensed-financial-advice | Primary, 4 November 2025 | 23 Dec 2026 |
+| L5 | MAS AI risk guidelines for firms | From 7 October 2027. Last two sections by 7 October 2028 | https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions | Primary, 7 October 2026 | 23 Dec 2026 |
 | L6 | MAS on agentic AI | Written reply | https://www.mas.gov.sg/news/parliamentary-replies/2026/written-reply-to-parliamentary-question-on-agentic-ai-in-financial-services | Primary, 2026 | 23 Dec 2026 |
 | L7 | MoneySense on using AI for money | "Think of AI as a research assistant, not a financial adviser" | https://www.moneysense.gov.sg/investments/using-ai-for-finances/ | Primary, 25 November 2026 | 23 Dec 2026 |
-| L8 | FCA survey of young investors | 666 people. 56% trust AI. 44% think it is regulated | https://www.fca.org.uk/news/press-releases/young-investors-trust-ai-more-tv-or-celebrities | Primary, 27 August 2026 | 23 Dec 2026 |
-| L9 | AI in UK investment fraud reports | 193 to 956 | https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise | Primary, 26 November 2026 | 23 Dec 2026 |
+| L8 | FCA survey of young investors | 666 people in the UK aged 18 to 40 who invest or would consider it. 56% trust AI. 44% think it is regulated | https://www.fca.org.uk/news/press-releases/young-investors-trust-ai-more-tv-or-celebrities | Primary, 27 August 2026 | 23 Dec 2026 |
+| L9 | AI in UK investment fraud reports | 193 to 956 reports with "suspected use of AI" | https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise | Primary, 26 November 2026 | 23 Dec 2026 |
 | L10 | FCA asks AI firms for warnings | 40% know there is no recourse | https://www.financemagnates.com/forex/regulation/fca-asks-ai-firms-to-warn-users-about-the-limits-of-chatbot-financial-advice/ | Secondary, 19 October 2026 | 23 Dec 2026 |
-| L11 | FCA guidance on social media promotions | FG24/1, paragraphs 4.24 to 4.27 | https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf | Primary, older (March 2024) | 23 Dec 2026 |
-| L12 | US publishers' exclusion | Lowe v. SEC, 1985 | https://www.law.cornell.edu/supremecourt/text/472/181 | Primary | 23 Dec 2026 |
+| L11 | FCA guidance on social media promotions | FG24/1, paragraphs 4.18 to 4.27 | https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf | Primary, older (March 2024) | 23 Dec 2026 |
+| L12 | US publishers' exclusion | Lowe v. SEC, 1985. Newsletters "completely disinterested" | https://www.law.cornell.edu/supremecourt/text/472/181 | Primary | 23 Dec 2026 |
 | L13 | US investor alert on AI | January 2024 | https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud | Primary, older | 23 Dec 2026 |
 | L14 | Lawmakers' letter to the SEC | 23 June 2026. Answers asked for by 31 July | https://foster.house.gov/sites/evo-subsites/foster-evo.house.gov/files/evo-media-document/foster_sherman-request-for-information-re-agentic-trading-6.23.2026.pdf | Primary | 23 Dec 2026 |
-| L15 | FINRA on AI agents at brokers | Keep AI away from trading and payment systems | https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai | Primary, December 2026 | 23 Dec 2026 |
+| L15 | FINRA on AI agents at brokers. Also the longer US trading hours since 6 December | 7 December 2026. AI "cannot reach trading, payment, or account modification systems". Good practice, not a new rule | https://www.finra.org/rules-guidance/guidance/reports/2027-finra-annual-regulatory-oversight-report/ai (refused the second check), https://www.debevoise.com/insights/publications/2026/12/finras-2027-ai-guidance-key-takeaways-on-ai-test and https://www.wilmerhale.com/en/insights/client-alerts/20261218-finras-2027-annual-regulatory-oversight-report-key-updates-on-ai-extended-hours-trading-and-thirdparty-risk | Secondary: two law firms on FINRA's report | 23 Dec 2026 |
 | L17 | EU factsheet for creators | Education can count as advice in some settings | https://www.esma.europa.eu/sites/default/files/2026-01/IE_Ireland_en_-_Finfluencers_factsheet.pdf | Primary, January 2026 | 23 Dec 2026 |
 | L18 | EU review of AI in investment services | Announced 1 December 2026 | https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services | Primary | 23 Dec 2026 |
 | L19 | SEC case on fake AI signals | About $12.5 million, more than 300 people, "98% accuracy" | https://www.investmentnews.com/regulation-legal-compliance/fake-signals-frozen-accounts-sec-sues-crypto-ai-platform-over-125m/268436 | Secondary, 1 October 2026 | 23 Dec 2026 |
-| S1 | UK cyber security centre on prompt injection | "may never be totally mitigated" | https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection | Primary, older (10 December 2025) | 23 Dec 2026 |
+| S1 | UK cyber security centre on prompt injection | "may never be totally mitigated" | https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection | Primary, older (8 December 2025) | 23 Dec 2026 |
 
+## 22. Verification log
+
+A second reader tried to prove the claims below wrong on 23 and 24 December 2026, by opening the source behind each one. **Confirmed:** the source says it. **Corrected:** the file was wrong, or went further than the source, and has been changed. **Softened:** the fact held but the wording was too strong. **UNVERIFIED:** nobody here has confirmed it. The only IBKR tool called was `whats_new`.
+
+| Claim | Verdict | Source checked |
+| --- | --- | --- |
+| Connector launched 26 May 2026, announced 1 June, version 1.2.1 on 27 October, eight releases | Confirmed | Release notes [K1], press release [K2], `whats_new` [K20] |
+| Also works with ChatGPT, Grok and Perplexity. Closed to India and Japan. Open to Singapore | Confirmed for door 1. Door 2 in Singapore is UNVERIFIED: the FAQ says included, the product page says planned | [K4] [K5] |
+| Door 1 saves drafts that lapse after 7 days. Door 2 trades with no confirmation | Confirmed | [K5] [K1] |
+| Door 2 cap: 25% of equity a month, $1,000 floor, $100,000 ceiling | Confirmed | [K5] |
+| How to qualify for door 2 | Corrected: individual accounts only, and "non-margin", says the product page | [K4] [K5] |
+| "IBKR will not warn you", orders treated "as if you submitted them yourself", three optional limits | Quotes confirmed. Two narrator lines softened ("Legally", "Nobody is watching") | Supplement, form 4923 [K6], FAQ [K5] |
+| The AI cannot take money out | Softened to "IBKR says": its own risk notice mentions "move funds" | [K5] [K7] |
+| 49 tools, 12 that change the account, 13 to block, 10 on the marketplace page | Confirmed by a second count of the tool descriptions | [K19] [C1] |
+| What the "Verified" badge means | Corrected: the tools were tried for quality, but it is not a security audit | [C8] [C1] |
+| Item 9 of Anthropic's consumer terms | Corrected: the quote stopped too early. It also covers giving and getting advice about investments | [C3] |
+| Usage policy: a personal buy, sell or hold recommendation is high risk, since 8 December 2026 | Confirmed | [C4] |
+| Anthropic's directory rules bar apps that trade alone | Corrected: there is an exception for written permission | [C2] |
+| Scheduled tasks: hourly at most, start fresh, act without asking | Softened: that is Auto. You can choose Manual | [C10] [C9] |
+| "You can try the reading part without paying for Claude" | Removed. IBKR on a free plan is UNVERIFIED | [C5] [K5] |
+| $1 minimum commission | Corrected: Pro Fixed plan and whole shares only | [K17] |
+| Study of 400,000 investors | Corrected: 31% asked at least once, "buy" advice went with lower returns, and it is a link, not a cause | Full paper [E1] |
+| AI advice moves people to index funds | Confirmed, for users of one app | Full paper [E2] |
+| Pension experiment: "not measurably better" | Corrected: it compares two AI groups. Nobody went without AI advice | Full paper [E3] |
+| Trading falls when ChatGPT is down | Softened: past tense, and stronger where short-term professionals own the shares | Abstract [E5] |
+| RMIT: one ChatGPT pick in three rests on training data alone | Confirmed in the author's article. The paper was not opened | [E17] |
+| Wall Street Journal: four Claude agents, three lost money | Two reports agree. The original was not opened | [E16] |
+| "A public portfolio steered by Claude" beat the index | Corrected: people set the strategy and the risk limits. Claude gave ideas | [E15] |
+| Memory stops at the training cutoff. Back-test returns fall 67.1% | Corrected: 67.1% is the average fall in the final pot, in the worst of five small models, on five giant shares | Full paper [E9], abstracts [E7] [E8] [E11] |
+| GPT-4 was right on about 90% of headlines | Corrected: about 90% of days, for a whole portfolio, on a move you cannot trade | Full paper [E6] |
+| Fake news: 62%, then 100%, then 0% | Corrected: removing only the word BREAKING changed nothing, and 0% is one story on one share. A Claude result was added | Full paper, figure 6 and table 13 [E18] |
+| Same AI, different question, almost $100,000 apart at 60 | Confirmed. Two smaller figures updated from the July paper | [E21] |
+| 79% of US large-company funds trailed in 2025, 67% in early 2026 | Several reports agree. S&P's own pages refused to open | [B1] |
+| 5%, 10.5% and 45% of active funds won over ten years | Confirmed | [B2] |
+| None of 164 top funds stayed on top | Corrected: ranked against rival funds, not against the index | [B3] |
+| Bitcoin funds +8.5% a year, average dollar about -5.8% | Confirmed, for US funds that opened in January 2024 | Morningstar's report [B4] |
+| 46 companies made half of all the gains | Corrected: of 29,081 companies, and of wealth beyond Treasury bills. The paper was not opened | Three summaries [B10] |
+| Day traders in Brazil, options traders in India | Brazil confirmed. India corrected: mostly options, and it does not show that experience causes losses | [B8] [B9] |
+| MAS: what may need a licence, and disclaimers do not protect you | Confirmed | [L1] [L2] |
+| MAS wrote to five creators | Softened: MAS says such letters go out when no breach has been established | [L3] [L4] |
+| UK: who is acting "in the course of business" | Corrected: wider than the two cases first listed | FG24/1 [L11] |
+| UK survey: 56% trust AI, 44% think it is regulated | Confirmed, with the sample added: 666 people aged 18 to 40 | [L8] |
+| EU: disclaimers "will not protect you" | Confirmed | [L17] |
+| FINRA, 7 December, on AI agents | Corrected: good practice for firms' own agents, not a new rule. Second hand | Two law firms [L15] |
+| "Users" report a link that says connected and fails | Corrected: one user each, and the first wrote later that it worked again | OpenAI's forum [K24] |
+| Robinhood's agent trades alone. Schwab blocks outside agents | Corrected: approval is needed through ChatGPT and Muse. The "Charley" quote is an outside consultant's | [R3] [R11] |
+| Set-up videos get few views | Corrected: a second run gave a different middle, and a top video with 276,384 views | YouTube search [Y1] |
+| The sums in sections 10, 12, 14, 15 and 17 | Confirmed by script | Our arithmetic |
+
+**What this check did not do.** No live answer from any account tool was seen. No prompt in section 14 was run. The Wall Street Journal article, S&P's SPIVA pages, FINRA's page, the CNBC interview, the Silicon Analyst paper and the paper on a century of US shares were not read. Section 20 lists everything still open.

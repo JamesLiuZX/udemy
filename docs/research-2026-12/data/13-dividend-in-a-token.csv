@@ -1,0 +1,4 @@
+token,dividend_usd_a_share,record_day,cash_paid_to_shareholders,token_number_changed_utc,number_before,number_after,step_pct,share_price_if_30_pct_tax_was_taken,share_price_if_no_tax_was_taken,token_price_at_midnight_utc,source_url,retrieved
+Apple xStock,0.27,2026-11-12,2026-11-16,2026-11-12 01:30,1.0032690,1.0038023,0.0532,355.56,507.95,356.08,https://investor.apple.com/dividend-history/default.aspx,2026-12-23
+Nvidia xStock,0.25,2026-12-02,2026-12-23,2026-12-02 01:30,1.0017012,1.0028201,0.1117,156.67,223.81,155.97,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027,2026-12-23
+Tesla xStock,0,,,,1.0000000,1.0000000,0.0000,,,,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm,2026-12-23

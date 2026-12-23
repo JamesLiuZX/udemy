@@ -1,0 +1,9 @@
+route,funding_pct,purchase_pct,chain_transfer_pct,sale_pct,withdrawal_pct,total_pct,total_usd_on_200,total_time,wise_same_route_pct,note,source_url,retrieved
+Italy to Argentina,0,2.64,0.3,-2.64,0,0.3,0.6,under 20 minutes,3.20 to 3.80,,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+Argentina to Italy,0,5.36,0.25,2.78,0.58,8.96,17.92,under 20 minutes,0.26 to 0.31 (not actively served),,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+Italy to South Africa,0,2.59,0.29,1.7,0,4.58,9.16,1 to 2 days,5.14 to 5.15,,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+South Africa to Italy,0,1.67,0.36,2.84,0.58,5.44,10.88,1 to 2 days,not available,,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+Italy to UAE,0.58,0.53,0.4,2.28,3.4,7.2,14.4,about 1 day,2.24 to 2.25,last fee estimated by the authors,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+UAE to Italy,,6.17,1.4,0.81,0.58,8.95,17.9,under 20 minutes,1.02 to 1.03,funding by card and purchase are one number,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+Italy to Brazil,0.58,0.64,0.4,1.08,0,2.7,5.4,under 20 minutes,2.20,,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23
+Brazil to Italy,0,1.02,0.01,0.6,0.58,2.21,4.42,under 20 minutes,4.68 to 4.89,,https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf,2026-12-23

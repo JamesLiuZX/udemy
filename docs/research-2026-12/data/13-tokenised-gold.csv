@@ -1,0 +1,8 @@
+product,ticker,value_usd_m,minimum,minimum_for_a_bar,fees,physical_delivery,can_be_frozen,note,source_url,retrieved
+Tether Gold,XAUT,2771.5,50 tokens to buy direct,430 tokens for one bar,0.25 pct to buy or redeem,Switzerland only,"yes, at its discretion",terms on gold.tether.to,https://gold.tether.to/,2026-12-23
+PAX Gold,PAXG,1544.5,0.03 PAXG on paxos.com; any amount on the open market,430 tokens for one bar,redemption 0.125 to 0.50 pct; creation fee waived until 1 April 2027; no storage fee at this time,London bar through Paxos,yes,monthly check by an accounting firm,https://support.paxos.com/articles/5590384005-pax-gold-paxg-overview,2026-12-23
+DBS Physical Gold Token,PGT,,1 gram (about 160 Singapore dollars on 8 December 2026),not available at launch,"spread in the price, margin not disclosed",not available at launch,yes: bank records prevail,"not a deposit, not insured",https://www.dbs.com.sg/personal/support/wealth-invest-physical-gold-token.html,2026-12-23
+AZ Gold Reserve,AZG,137.4,not checked,not checked,not checked,not checked,not checked,,https://app.rwa.xyz/commodities,2026-12-23
+Pleasing Gold,PGOLD,70.3,not checked,not checked,not checked,not checked,not checked,,https://app.rwa.xyz/commodities,2026-12-23
+Matrixdock Gold,XAUm,48.2,not checked,not checked,not checked,not checked,not checked,,https://app.rwa.xyz/commodities,2026-12-23
+"Physical investment gold, for scale",,14000000.0,,,,,,"World Gold Council, end of Q3 2026",https://www.gold.org/goldhub/data/how-much-gold,2026-12-23

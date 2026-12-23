@@ -1,0 +1,5 @@
+firm,dates,who_was_owed,cents_per_dollar_of_allowed_claims,detail,source_url,retrieved
+Lehman Brothers Inc. (US broker),2008 to 2022,its customers,100.0,"111000 claims, 106 billion US dollars; most within weeks",https://www.sipc.org/news-and-media/news-releases/20220928,2026-12-23
+Lehman Brothers Inc. (US broker),2008 to 2022,"creditors with something pledged to them, and those the law puts first",100.0,allowed claims,https://www.sipc.org/news-and-media/news-releases/20220928,2026-12-23
+Lehman Brothers Inc. (US broker),2008 to 2022,creditors with nothing pledged to them,41.2841,over 9.372 billion US dollars; some may receive more later,https://www.sipc.org/news-and-media/news-releases/20220928,2026-12-23
+Bamboo 61 Pty Ltd (Australian savings app for crypto and metals),from 11 December 2026,"its customers, who are creditors with nothing pledged to them",,not known yet: about 10579 active customers with 2677 Australian dollars each on average,https://www.getbamboo.io/assets/media-release-2026-12-11.pdf,2026-12-23

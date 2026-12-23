@@ -1,0 +1,13 @@
+claim,period,usd_trillion,method,publisher_type,source_url,published,retrieved
+Everything that moved on chain,12 months to Nov 2026,89.98,"Visa and Allium, total",data product of a card network,https://visaonchainanalytics.com/transactions,2026-12,2026-12-23
+After removing bots and internal moves,12 months to Nov 2026,3.25,"Visa and Allium, adjusted",data product of a card network,https://visaonchainanalytics.com/transactions,2026-12,2026-12-23
+Labelled as payments,12 months to Nov 2026,0.4935,"Visa and Allium, payments label (a rule of thumb)",data product of a card network,https://visaonchainanalytics.com/transactions,2026-12,2026-12-23
+Gross transfers,calendar 2025,62.0,"BCG and Allium, gross",consultancy,https://www.bcg.com/assets/2026/white-paper-stablecoin-payments-truth-behind-numbers.pdf,2026-01,2026-12-23
+After cleaning,calendar 2025,4.2,"BCG and Allium, cleaned",consultancy,https://www.bcg.com/assets/2026/white-paper-stablecoin-payments-truth-behind-numbers.pdf,2026-01,2026-12-23
+"Real payments, low estimate",calendar 2025,0.35,BCG and Allium,consultancy,https://www.bcg.com/assets/2026/white-paper-stablecoin-payments-truth-behind-numbers.pdf,2026-01,2026-12-23
+"Real payments, high estimate",calendar 2025,0.55,BCG and Allium,consultancy,https://www.bcg.com/assets/2026/white-paper-stablecoin-payments-truth-behind-numbers.pdf,2026-01,2026-12-23
+Chainalysis adjusted volume quoted by the BIS,calendar 2025,28.0,"BIS Annual Economic Report 2026, footnote 29",central bank body,https://www.bis.org/publications/aer-2026/anchoring-trust-money,2026-06,2026-12-23
+"Visa adjusted data quoted by the BIS, net of moves between wallets of one owner",a year,0.39,"BIS Annual Economic Report 2026, footnote 29",central bank body,https://www.bis.org/publications/aer-2026/anchoring-trust-money,2026-06,2026-12-23
+"Visa network payments volume, for scale",Visa fiscal year 2026,15.7,Visa annual report,company filing,https://s29.q4cdn.com/385744025/files/doc_downloads/2026/AR/V_AR_2027_WO84_WR-85.pdf,2026-11,2026-12-23
+June 2026 adjusted volume as reported at the time,June 2026,1.79,"Visa and Allium, before the September relabelling",press report,https://cointelegraph.com/news/stablecoin-transaction-volume-hits-record-179-trillion-in-june-visa,2026-07,2026-12-23
+June 2026 adjusted volume as shown now,June 2026,0.275,"Visa and Allium, after the September relabelling",data product of a card network,https://visaonchainanalytics.com/transactions,2026-12,2026-12-23

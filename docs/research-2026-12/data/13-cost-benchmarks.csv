@@ -1,0 +1,13 @@
+method,amount_usd,cost_pct,note,source_url,retrieved
+"Stablecoin route, average of 270 corridors",200,2.18,IMF working paper 26/230,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Stablecoin route, median",200,1.99,IMF working paper 26/230,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Stablecoin route, dearest corridor",200,8.03,IMF working paper 26/230,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Stablecoin route, small amount",50,4.12,IMF working paper 26/230,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Stablecoin route, large amount",5000,1.54,IMF working paper 26/230,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Stablecoin route, the 33 routes that can be compared",200,1.02,"IMF working paper 26/230, table 7; uses the cheapest way on and off, so it is a best case",https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Traditional providers, the same 33 routes",200,5.81,"IMF working paper 26/230, table 7, all methods",https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Traditional providers, online only, the same 33 routes",200,4.24,"IMF working paper 26/230, table 7",https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"World average for remittances, Q3 2025",200,6.36,"World Bank, quoted by the IMF paper",https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+G20 target,200,3.0,quoted by the IMF paper,https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf,2026-12-23
+"Banks: currency margin on a wire, low",,2.0,BIS working paper 1385: often 200 to 400 basis points,https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf,2026-12-23
+"Banks: currency margin on a wire, high",,4.0,BIS working paper 1385: often 200 to 400 basis points,https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf,2026-12-23

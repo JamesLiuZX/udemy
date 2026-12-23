@@ -1,0 +1,74 @@
+/* Looks for numbers.js. Sizes that depend on the content are set by the component; everything else reads theme tokens. */
+.nm-title{position:absolute;left:0;top:0;width:100%;color:var(--ink);text-wrap:balance}
+
+/* sum: a ledger. One line per spoken number, the total alone. */
+.nm-sum{color:var(--ink)}
+.nm-sum-row{position:absolute;left:0;width:100%;display:flex;align-items:center}
+.nm-sum-l{flex:1;min-width:0;font-family:var(--f-body);font-weight:560;line-height:1.08;letter-spacing:-.008em;text-wrap:balance}
+.nm-sum-l small{display:block;font-weight:450;font-size:40px;line-height:1.15;color:var(--ink-2);margin-top:5px;letter-spacing:0}
+.nm-sum-op{flex:none;text-align:center;font-family:var(--f-num);font-weight:450;color:var(--ink-2);line-height:1}
+.nm-sum-v{flex:none;position:relative;display:flex;justify-content:flex-end;border-radius:12px}
+.nm-sum-m{display:block;overflow:clip;overflow-clip-margin:.1em;position:relative}
+.nm-sum-n,.nm-sum-was{display:block;font-family:var(--f-num);font-weight:700;font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.nm-sum-hair{position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--line);transform-origin:0 50%}
+.nm-sum-sub .nm-sum-n{font-weight:800}
+.nm-sum-total{align-items:last baseline}.nm-sum-total .nm-sum-l{font-weight:680;line-height:1.02;letter-spacing:-.015em}
+.nm-sum-total .nm-sum-n{font-weight:800;letter-spacing:-.035em}.nm-sum-total .nm-sum-m{overflow:visible}
+.nm-sum-total.stack{display:block}.nm-sum-total.stack .nm-sum-l{margin-bottom:18px}.nm-sum-total.stack .nm-sum-op{display:none}.nm-sum-total.stack .nm-sum-v{width:100%!important}
+.nm-sum-rule{position:absolute;left:0;width:100%;height:7px;background:var(--ink);transform-origin:0 50%}
+.nm-sum-was{position:absolute;right:0;color:var(--ink-2);transform-origin:100% 50%;font-weight:700}
+.nm-sum-was i{position:absolute;left:-4%;right:-4%;top:50%;height:.075em;min-height:5px;background:var(--bad);transform-origin:0 50%}
+.nm-sum-ruler{position:absolute;visibility:hidden;left:0;top:0}
+.nm-sum-head{position:absolute;text-align:right;font:650 44px/1.1 var(--f-body)}
+.nm-sum-head i{display:block;height:9px;margin-top:14px;transform-origin:0 50%}
+.nm-sum-tint{position:absolute;inset:-9px -16px -9px auto;border-radius:12px;transform-origin:0 50%}
+.nm-sum-gap{position:absolute;display:flex;align-items:baseline;gap:22px;white-space:nowrap}
+.nm-sum-gap b{font:800 104px/1 var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.03em}.nm-sum-gap span{font:560 48px/1.1 var(--f-body)}
+.nm-sum-gap.in{gap:14px}.nm-sum-gap.in b,.nm-sum-gap.in span{font-size:44px;line-height:inherit;letter-spacing:-.01em}.nm-sum-gap.in b{font-weight:750}
+.nm-sum-bar{position:absolute}.nm-sum-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}.nm-sum-bar i:first-child{width:100%;background:color-mix(in srgb,var(--ink) 9%,var(--bg))}
+.nm-sum-head+.nm-sum-bar i,.nm-sum.two .nm-sum-bar i{left:auto;right:0}
+
+/* scorecard: how sure we are is also how solid the stamp is. Yes and no are solid, partly is half, unproven is an outline. */
+.nm-score{color:var(--ink);--part:color-mix(in srgb,var(--c4) 80%,var(--ink));--open:var(--ink-2)}
+.nm-score-row{position:absolute;display:flex;align-items:center}.nm-score-hair{position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--line);transform-origin:0 50%}
+.nm-score-c{flex:1;min-width:0}.nm-score-c span{display:block;font-family:var(--f-body);font-weight:640;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+.nm-score-c small{display:block;margin-top:12px;font:500 28px/1.2 var(--f-mono);color:var(--ink-2)}
+.nm-score-v{flex:none;position:relative}.nm-score-slot{position:absolute;left:0;top:0;border:4px solid var(--line);border-radius:14px}
+.nm-score-s{position:absolute;left:0;top:0;display:flex;align-items:center;border-radius:14px;color:var(--bg);background:var(--k);box-shadow:inset 0 0 0 8px var(--k);transform-origin:40% 50%;white-space:nowrap}
+.nm-score-s svg{flex:none;stroke-linejoin:round}.nm-score-s b{padding:0 32px 0 10px;font-family:var(--f-display);font-weight:800;letter-spacing:.01em;line-height:1}
+.nm-score-s.yes{--k:color-mix(in srgb,var(--good) 86%,var(--ink))}.nm-score-s.no{--k:color-mix(in srgb,var(--bad) 88%,var(--ink))}.nm-score-s.partly{--k:var(--part);background:none}.nm-score-s.partly svg{background:var(--k);border-radius:14px 0 0 14px}.nm-score-s.partly b{color:var(--k);padding-left:26px}
+.nm-score-s.unproven{--k:var(--open);background:none;color:var(--k)}
+.nm-score-row.tall{display:block;padding-top:26px}.nm-score-row.tall .nm-score-v{margin-top:26px}
+
+/* gauge */
+.nm-gauge{color:var(--ink)}
+.nm-ga-name{position:absolute;white-space:nowrap;font:680 48px/1.1 var(--f-body);letter-spacing:-.01em}.nm-gauge.v .nm-ga-name{translate:-50% 0}
+.nm-ga-mark{position:absolute;white-space:nowrap;font:500 40px/48px var(--f-num);font-variant-numeric:tabular-nums lining-nums;color:var(--ink-2)}
+.nm-ga-num{position:absolute;left:0;top:0;white-space:nowrap}.nm-ga-num b{display:block;font:800 124px/.95 var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.035em}.nm-ga-num span{display:block;font:560 48px/1.1 var(--f-body)}
+.nm-gauge.v .nm-ga-num{text-align:right}.nm-gauge.v .nm-ga-num.top{text-align:center}.nm-gauge.v .nm-ga-num span{margin-top:12px}.nm-gauge.h .nm-ga-num{display:flex;align-items:baseline;gap:18px}
+.nm-ga-lim{position:absolute;white-space:nowrap;font:680 48px/56px var(--f-body);letter-spacing:-.01em}
+.nm-ga-note,.nm-ga-part{position:absolute;left:0;top:0;text-align:center;font:600 44px/1.08 var(--f-body)}.nm-ga-note{color:var(--ink);width:max-content}.nm-ga-part{white-space:nowrap}
+.nm-ga-feed{position:absolute;display:flex;align-items:center;gap:24px;padding:0 30px;background:var(--surface);border-radius:var(--radius);font:620 50px/1.05 var(--f-body);white-space:nowrap}.nm-ga-feed svg{flex:none}
+.nm-ga-feed.off{background:none;box-shadow:inset 0 0 0 3px var(--line)}
+
+/* true scale */
+.nm-ts svg{position:absolute;left:0;top:0;overflow:visible}.nm-ts-things{fill:color-mix(in srgb,var(--ink) 48%,var(--bg))}.nm-ts-things .b{fill:var(--bg)}.nm-ts-things .l{fill:none;stroke:var(--bg);stroke-width:2.5px;vector-effect:non-scaling-stroke}
+.nm-ts-lab,.nm-ts-tag,.nm-ts-key{position:absolute;left:0;top:0;white-space:nowrap}
+.nm-ts-lab b{display:block;margin-left:-.03em;font:800 104px/.95 var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.035em}.nm-ts-lab span{display:block;margin-top:10px;font:620 48px/1.1 var(--f-body)}
+.nm-ts-tag{font:560 44px/48px var(--f-body);color:var(--ink-2)}.nm-ts-key{font:620 44px/48px var(--f-body)}
+
+/* where the money goes */
+.nm-mf svg{position:absolute;left:0;top:0;overflow:visible}
+.nm-mf-src{position:absolute;translate:0 -100%;white-space:nowrap}.nm-mf-src b{display:block;margin-left:-.03em;font:800 96px/.95 var(--f-num);letter-spacing:-.035em}.nm-mf-src span{display:block;margin-top:8px;font:620 48px/1.1 var(--f-body)}
+.nm-mf-lab{position:absolute;translate:0 -50%;width:max-content}.nm-mf-lab div{display:flex;align-items:baseline;gap:20px}.nm-mf-lab b{font:800 var(--fs)/1 var(--f-num);letter-spacing:-.03em}.nm-mf-lab i{font:560 44px/1 var(--f-num);color:var(--ink-2)}.nm-mf-lab span{display:block;margin-top:0;font:600 var(--fn)/1.04 var(--f-body)}
+.nm-mf-sum{position:absolute;translate:0 -50%}.nm-mf-sum b{display:block;font:800 112px/.95 var(--f-num);letter-spacing:-.035em}.nm-mf-sum span{display:block;margin-top:12px;font:640 48px/1.1 var(--f-body);text-wrap:balance}.nm-mf-sum.tall{translate:0 0;display:flex;align-items:center;gap:28px}.nm-mf-sum.tall span{margin:0}
+.nm-mf b,.nm-mf i{font-variant-numeric:tabular-nums lining-nums}
+
+/* small multiples */
+.nm-mult svg{position:absolute;left:0;top:0;overflow:visible}.nm-mult-h{position:relative;display:inline-block;min-height:1px}.nm-mult-h p{margin-top:8px;font:540 44px/1.2 var(--f-body);color:var(--ink-2)}
+.nm-mult text{fill:var(--ink)}.nm-mult text.nm-mult-n{font-family:var(--f-body);font-weight:620}.nm-mult text.nm-mult-v,.nm-mult text.nm-mult-b,.nm-mult text.nm-mult-t{font-family:var(--f-num);font-variant-numeric:tabular-nums lining-nums}
+.nm-mult text.nm-mult-v{font-weight:700;text-anchor:end}.nm-mult text.nm-mult-b{font-size:92px;font-weight:800;letter-spacing:-.03em}.nm-mult text.nm-mult-t{font-size:40px;font-weight:500;fill:var(--ink-2)}
+.nm-mult-k{position:absolute;display:flex;align-items:center;gap:18px;font:640 44px/1.2 var(--f-body);white-space:nowrap}.nm-mult-k i{width:54px;height:10px;border-radius:5px}
+/* a crowd of dots */
+.nm-dots-n{position:absolute}.nm-dots-n b{display:block;margin-left:-.03em;font:800 124px/.95 var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.04em}.nm-dots-n span{display:block;margin-top:16px;font:620 48px/1.06 var(--f-body);text-wrap:balance}
+.nm-dots.tall .nm-dots-n b{font-size:104px}.nm-dots.tall .nm-dots-n span{font-size:46px}

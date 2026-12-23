@@ -1,0 +1,13 @@
+kind,name,value_usd_m,source_url,retrieved
+underlying,Nvidia,386.3,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Circle,246.4,https://app.rwa.xyz/stocks,2026-12-23
+underlying,SpaceX,245.0,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Nasdaq-100 fund (QQQ),198.9,https://app.rwa.xyz/stocks,2026-12-23
+underlying,S&P 500 fund (SPY),177.3,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Alphabet,175.6,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Strategy,142.3,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Tesla,108.2,https://app.rwa.xyz/stocks,2026-12-23
+underlying,Anthropic exposure,83.8,https://app.rwa.xyz/stocks,2026-12-23
+network,BNB Chain,1553.2,https://app.rwa.xyz/stocks,2026-12-23
+network,Ethereum,745.4,https://app.rwa.xyz/stocks,2026-12-23
+network,Solana,630.1,https://app.rwa.xyz/stocks,2026-12-23

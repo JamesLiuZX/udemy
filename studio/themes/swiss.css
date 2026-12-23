@@ -1,0 +1,43 @@
+/* The swiss look: flat fields of colour, one family of type, no texture, no shadow except under software.
+   Fields change with the argument: red is the shares, blue the register, yellow is you, paper is paper, ink is type.
+   Helpers and the 12 by 6 grid live in kit/looks/swiss.js. */
+#stage[data-theme=swiss]{
+  --bg:#f6f5f1;--surface:#ffffff;--ink:#14161a;--ink-2:#454a52;--ink-3:#6b7079;--line:#d5d4ce;
+  --accent:#e4502a;--accent-2:#2447d6;--accent-3:#12876f;--accent-4:#ffc72e;--good:#12876f;--bad:#c63c18;--hl:#ffc72e;--on-accent:#14161a;
+  --c1:#2447d6;--c2:#e4502a;--c3:#12876f;--c4:#a97a00;
+  --red:#e4502a;--blue:#2447d6;--yellow:#ffc72e;--paper:#f6f5f1;
+  --f-display:'Archivo';--f-body:'Archivo';--f-num:'Archivo';--f-mono:'Archivo';--f-hand:'Archivo';
+  --radius:0px;--shadow:none;--stroke:8px;
+  font-weight:500;letter-spacing:-.005em}
+
+/* One face. Weight and width do the work that a second family does elsewhere. */
+[data-theme=swiss] .t-mega{font:800 380px/.8 Archivo;letter-spacing:-.035em}
+[data-theme=swiss] .t-display{font:800 210px/.86 Archivo;letter-spacing:-.03em}
+[data-theme=swiss] .t-h1{font:800 132px/.92 Archivo;letter-spacing:-.028em}
+[data-theme=swiss] .t-h2{font:750 84px/.98 Archivo;letter-spacing:-.02em}
+[data-theme=swiss] .t-h3{font:700 62px/1.04 Archivo;letter-spacing:-.014em}
+[data-theme=swiss] .t-body{font:500 54px/1.18 Archivo;letter-spacing:-.008em}
+[data-theme=swiss] .t-small{font:550 42px/1.2 Archivo;letter-spacing:0;color:var(--ink-2)}
+[data-theme=swiss] .t-label{font:700 44px/1.1 Archivo;letter-spacing:-.005em}
+
+/* The strip under the grid: sources on the left, notes on re-created screens on the right. Always one line. */
+[data-theme=swiss] .src{left:60px;bottom:42px;font:600 30px/1.1 Archivo;letter-spacing:0;color:var(--ink);white-space:nowrap;font-variation-settings:'wdth' 92}
+[data-theme=swiss] .sim{right:60px;bottom:42px;font:600 30px/1.16 Archivo;letter-spacing:0;color:var(--ink);text-align:right;font-variation-settings:'wdth' 92}
+
+/* The engine names a computer voice on screen. Here it hangs from the top edge as an ink tab, which reads on every field.
+   Over red, yellow or paper it can be plain type on the margin instead: overlay: ep => { ep.stage.dataset.voice = 'plain'; } */
+[data-theme=swiss] .voice-label{background:var(--ink)!important;color:var(--paper)!important;border:0!important;border-radius:0!important}
+[data-theme=swiss][data-format="16:9"] .voice-label{margin:-14px 4px 0 0;height:60px!important;font:600 30px/58px Archivo!important;font-variation-settings:'wdth' 92!important}
+[data-theme=swiss][data-voice=plain] .voice-label{background:none!important;color:var(--ink)!important;padding:0!important}
+[data-theme=swiss][data-voice=plain][data-format="16:9"] .voice-label{margin-top:18px;height:auto!important;line-height:1.1!important}
+
+/* Kit components with the corners taken off. */
+[data-theme=swiss] .node{border-radius:0}
+[data-theme=swiss] .link-t{border-radius:0}
+[data-theme=swiss] .evidence,[data-theme=swiss] .docpage{box-shadow:0 0 0 2px rgba(20,22,26,.9)}
+[data-theme=swiss] .toast{border-radius:14px}
+[data-theme=swiss] .dtable .dh{border-bottom-width:8px}
+
+/* Software is the one thing with a shadow and a soft corner, because it is a real object on the field. */
+[data-theme=swiss] .win{border-radius:16px;box-shadow:0 0 0 2px rgba(20,22,26,.14),0 34px 70px rgba(20,22,26,.30)}
+[data-theme=swiss] .ring{border-width:10px;border-radius:50%;border-color:#14161a}

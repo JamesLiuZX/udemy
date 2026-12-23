@@ -1,0 +1,20 @@
+rank,name,ticker,issuer,value_usd,source_url,retrieved
+1,Circle USYC,USYC,Circle,2521630183,https://app.rwa.xyz/treasuries,2026-12-23
+2,Ondo US Dollar Yield,USDY,Ondo,2379950342,https://app.rwa.xyz/treasuries,2026-12-23
+3,BlackRock USD Institutional Digital Liquidity Fund,BUIDL,"BlackRock, through Securitize",2324203466,https://app.rwa.xyz/treasuries,2026-12-23
+4,iBENJI,iBENJI,Franklin Templeton,1967951643,https://app.rwa.xyz/treasuries,2026-12-23
+5,BENJI,BENJI,Franklin Templeton,1127826411,https://app.rwa.xyz/treasuries,2026-12-23
+6,WisdomTree Treasury Money Market Digital Fund,WTGXX,WisdomTree,703998843,https://app.rwa.xyz/treasuries,2026-12-23
+7,JPMorgan OnChain Liquidity-Token Money Market Fund,JLTXX,JPMorgan,608632057,https://app.rwa.xyz/treasuries,2026-12-23
+8,Invesco Short Duration US Government Securities Fund,USTB,"Invesco, through Superstate",550464569,https://app.rwa.xyz/treasuries,2026-12-23
+9,ChinaAMC USD Digital Money Market Fund Class I USD,CUMIU,ChinaAMC,507949800,https://app.rwa.xyz/treasuries,2026-12-23
+10,iShares 0 to 1 Year Treasury Bond ETF (Ondo tokenised),SHVon,Ondo wrapper,424628556,https://app.rwa.xyz/treasuries,2026-12-23
+11,Ondo Short-Term US Government Bond Fund,OUSG,Ondo,289374747,https://app.rwa.xyz/treasuries,2026-12-23
+12,OpenEden TBILL Vault,TBILL,OpenEden,284990255,https://app.rwa.xyz/treasuries,2026-12-23
+13,BlackRock Daily Reinvestment Stablecoin Reserve Vehicle,BRSRV,BlackRock,265746763,https://app.rwa.xyz/treasuries,2026-12-23
+14,State Street Galaxy OnChain Liquidity Sweep Fund,SWEEP,State Street and Galaxy,255777232,https://app.rwa.xyz/treasuries,2026-12-23
+15,sgBENJI,sgBENJI,Franklin Templeton,230316735,https://app.rwa.xyz/treasuries,2026-12-23
+16,Spiko US T-Bills Money Market Fund,USTBL,Spiko,163581390,https://app.rwa.xyz/treasuries,2026-12-23
+17,Bosera Digital Liquidity Income Fund SP,BELIF,Bosera,104613035,https://app.rwa.xyz/treasuries,2026-12-23
+18,VanEck Treasury Fund,VBILL,VanEck,59518526,https://app.rwa.xyz/treasuries,2026-12-23
+19,My OnChain Net Yield Fund,MONY,JPMorgan,53493607,https://app.rwa.xyz/treasuries,2026-12-23

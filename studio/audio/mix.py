@@ -71,18 +71,23 @@ class Bed:
         self.meta = json.loads((d / "bed.json").read_text()); self.stems = {s: read(find(d, s)) for s in self.meta["stems"]}
         self.len = min(len(x) for x in self.stems.values())
 
-    def lay(self, stem, start, n):
-        """n samples of one stem from bed time `start`, looping on the bar line with a short crossfade."""
+    def lay(self, stem, start, n, loops=None):
+        """n samples of one stem from bed time `start`, looping on the bar line with a short crossfade.
+        loops: how many times to go round before playing on through the ending; None goes round for ever."""
         x = self.stems[stem][: self.len]; a, b = (int(t * SR) for t in self.meta.get("loop", [0, self.len / SR])); b = min(b, self.len)
         out = np.zeros((n, 2), np.float32); pos, src, xf = 0, int(start * SR), int(0.03 * SR)
         first = True
         while pos < n:
-            take = min(b - src, n - pos)
-            if take <= 0: src = a; continue
+            take = min((self.len if loops == 0 else b) - src, n - pos)
+            if take <= 0:
+                if loops == 0: break                 # the ending has played: silence from here
+                src = a; continue
             seg = x[src: src + take + xf].copy()
             if not first: k = min(xf, len(seg)); seg[:k] *= np.linspace(0, 1, k)[:, None] ** 0.5
             if len(seg) > take: k = len(seg) - take; seg[take:] *= np.linspace(1, 0, k)[:, None] ** 0.5
             m = min(len(seg), n - pos); out[pos: pos + m] += seg[:m]; pos += take; src = a; first = False
+            if loops == 0: break
+            if loops: loops -= 1
         return out
 
 
@@ -104,11 +109,11 @@ def music_bus(events, n, voice):
         fade_out = (stop or (plays[k + 1] if k + 1 < len(plays) else {})).get("fade", 1.2)
         t1 = min(n / SR, end + fade_out); L = int((t1 - t0) * SR)
         if L <= 0: continue
-        start = m.get("sections", {}).get(e.get("section") or "", 0.0)
+        start = m.get("sections", {}).get(e.get("section") or "", 0.0); lo, hi = m.get("loop", [0, bed.len / SR]); loops = 0 if start >= hi else None
         if e.get("hit"):                             # choose the in-point so that a section lands exactly on a cue
             target, bar = m["sections"][e["hit"][0]], 240.0 / m["bpm"] * m.get("beats", 4) / 4
-            start = target - (e["hit"][1] - t0); lo, hi = m.get("loop", [0, bed.len / SR])
-            while start < 0: start += hi - lo
+            start = target - (e["hit"][1] - t0); loops = 0 if target >= hi else None      # a hit on "out" goes round until then and lands on the ending
+            while start < 0: start += hi - lo; loops = None if loops is None else loops + 1
         overall = np.full(L, float(e.get("gain", 0)), np.float32); cur = float(e.get("gain", 0))
         levels = {s: np.full(L, float((e.get("stems") or {}).get(s, 1.0)), np.float32) for s in bed.stems}
         for x in events:
@@ -118,7 +123,7 @@ def music_bus(events, n, voice):
             if x["op"] == "stems":
                 for s, v in x["levels"].items():
                     if s in levels: ramp(L, r0, r1, levels[s][min(L - 1, int(r0 * SR))], v, levels[s])
-        mix = sum(bed.lay(s, start, L) * levels[s][:, None] for s in bed.stems)
+        mix = sum(bed.lay(s, start, L, loops) * levels[s][:, None] for s in bed.stems)
         g = db(overall)[:, None]; fi, fo = int(e.get("fade", 0.8) * SR), int(fade_out * SR)
         env = np.ones(L, np.float32)
         if fi: env[:fi] *= np.sin(np.linspace(0, np.pi / 2, min(fi, L)))[: L]
@@ -146,7 +151,7 @@ def sfx_bus(events, n):
         if abs(r - 1) > 1e-3: w = resample_poly(w, 100, max(1, int(round(100 * r))), axis=0).astype(np.float32)
         a = (np.clip(e.get("pan", 0), -1, 1) + 1) * np.pi / 4; g = float(db(meta.get("gain", 0) + e.get("gain", 0)))
         w = w * np.array([np.cos(a), np.sin(a)], np.float32) * 1.414 * g
-        i = int((e["t"] - meta.get("peak", 0)) * SR); s0 = max(0, -i); i = max(0, i); m = min(len(w) - s0, n - i)   # `peak`: seconds before the hit
+        i = int((e["t"] - meta.get("peak", 0) / r) * SR); s0 = max(0, -i); i = max(0, i); m = min(len(w) - s0, n - i)   # `peak`: seconds before the hit, shorter when the sound plays faster
         if m > 0: bus[i: i + m] += w[s0: s0 + m]; send[i: i + m] += w[s0: s0 + m] * meta.get("send", 0.12)
     if missing: print("  no such sound:", ", ".join(sorted(missing)))
     wet = pb.Pedalboard([pb.HighpassFilter(250), pb.Reverb(room_size=0.42, damping=0.55, wet_level=1.0, dry_level=0.0, width=1.0)])(send.T, SR).T

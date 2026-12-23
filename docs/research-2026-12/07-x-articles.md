@@ -1,27 +1,27 @@
 # X Articles: what wins, why, and how we will do it
 
-Research track 7 of the December 2026 sweep. Checked on 23 December 2026 (UTC). Counts move daily, so every number is a snapshot. Numbers in square brackets, such as [12], point to the sources table in section 16.
+Research track 7 of the December 2026 sweep. Checked on 23 December 2026 (UTC). On 24 December a second researcher checked the claims that would do the most harm if wrong, and corrected this file. The verification log is at the very end. Counts move daily, so every number is a snapshot. Numbers in square brackets, such as [12], point to the sources table in section 16.
 
 ## 1. What this means for us
 
 1. **Publish one flagship Article a week, built from the same research as that week's video.** Only use ideas that have already worked as a short post, a video outlier or a lecture. The limit is publishing time, not drafts: the operator-notes schedule has 30 X posts marked ready and none marked as posted.
-2. **Judge every piece by saves (bookmarks) per 1,000 views, at 48 hours.** Aim for 5 or more: one in five of the widely seen Articles we read managed it. Under 2 means the idea needs rework. Views tell you almost nothing about saves (correlation 0.04 across 134 Articles).
-3. **Make the title and the cover before the body.** 120 of the 130 launch posts we could check were a bare card with no other text. The title and cover are the whole pitch. Use ten words or fewer, and a 3000 x 1200 cover with one drawn object and few or no words.
-4. **Show that James did the work inside the first 60 words.** 22 of the 42 most saved pieces do this. Only 8 of the 42 least saved do.
-5. **Write 1,500 to 2,500 words with about ten headings, paragraphs of about 20 words, and one thing the reader can copy.** That length had the best save rate.
-6. **Lane order: AI at work, then investing with AI, then crypto as plain questions about risk and money, then career as a method.** Avoid income-claim titles and trading-bot titles. They had the weakest save rates we measured.
+2. **Judge every piece by saves (bookmarks) per 1,000 views, at 48 hours.** Aim for 5 or more: one in five of the widely seen Articles we read managed it. Under 2 means the idea needs rework. High views do not predict a high save rate (rank correlation 0.04 across 134 Articles). The plain number of saves does rise with views (0.58), so always compare the rate.
+3. **Make the title and the cover before the body.** 120 of the 130 launch posts we could check were a bare card with no other text. The title and cover are the whole pitch. Use ten words or fewer, and a 3000 x 1200 cover with one drawn object. Test it two ways: with no words, and with a few very large words from the title.
+4. **Show that James did the work inside the first 60 words.** Two separate readings found this in 17 to 22 of the 42 most saved pieces and in 4 to 14 of the 42 least saved. The range depends on how strictly you judge.
+5. **Write 1,500 to 2,500 words with about ten headings, paragraphs of about 20 words, and one thing the reader can copy.** Pieces of 1,500 words or more were saved at a higher rate than shorter ones (2.8 against 1.7 per 1,000). Beyond 1,500, more length made no reliable difference.
+6. **Lane order: AI at work, then investing with AI, then crypto as plain questions about risk and money, then career as a method.** Avoid income-claim titles and trading-bot titles. They had the lowest middle save rates we measured, though the groups are small enough for that to be luck.
 7. **Launch on a Tuesday or Wednesday at about 21:00 Singapore time, then work the next 48 hours.** X's public code drops older posts from the For You feed. Quote the Article the next morning, at 24 hours and at 48 hours, then at one and three months, each time with a new idea and a new image or clip.
-8. **AI can research and draft. James supplies the test, the screenshots and the judgement, and he presses publish.** One large study found that close to half of long X Articles are AI-made or AI-assisted. X will not pay for posts made or posted "using automated means".
+8. **AI can research and draft. James supplies the test, the screenshots and the judgement, and he presses publish.** One AI-detector vendor's scan found that close to half of long X Articles are AI-made or AI-assisted. X will not pay for posts made or posted "using automated means".
 9. **X first, then a version made for each place.** Our own site keeps the master copy. Substack sends the email. LinkedIn gets a native rewrite with the link in a comment. Medium gets the import with an AI note.
-10. **Plan on small numbers and no payout money.** Expect hundreds to a few thousand views for early pieces, with rare breakouts. A million views pays roughly $36 to $160. The return is saves, follows, email sign-ups and course buyers.
+10. **Plan on small numbers and no payout money.** Expect hundreds to a few thousand views for early pieces, with rare breakouts. At the middle rate creators report, a million views would pay roughly $36 to $160, and accounts with few paying readers report far less. The return is saves, follows, email sign-ups and course buyers.
 
 ## 2. How to read this file
 
 **Labels.** [X] is X's own code, documents or help pages. [Measured] is my own count. [Vendor] is a company that sells a related product. [Press] is reporting. [Index] means the page blocks scripts, so I read a search engine's copy of it. [Older] means it dates from before late June 2026. UNVERIFIED means I could not confirm it.
 
-**A view is not a read.** X counts a view when a signed-in person sees the post, and the author's own views can count too [1]. For an Article, a view means the card crossed a screen. X gives authors no read count and no finish rate [2]. That is why this file leans on saves per 1,000 views.
+**A view is not a read.** X counts a view when a signed-in person sees the post, and the author's own views can count too [1]. For an Article, a view means the card crossed a screen. X's API offers no read count and no finish rate [2]. I could not check the analytics screen inside the app. That is why this file leans on saves per 1,000 views.
 
-**The sample [Measured].** I read 134 Articles in full, published from 1 February to 3 December 2026. They come from YouMind's public tracker, which listed 8,285 on 23 December [3]. Every one had passed 100,000 views. So the sample shows what separates good pieces from hollow ones among Articles that got seen. It cannot show how rare it is to get seen. It leans towards AI. Titles and lines by Japanese and Chinese authors are machine translations. The appendix lists all 134, so the numbers can be run again.
+**The sample [Measured].** I read 134 Articles in full, published from 1 February to 3 December 2026. They come from YouMind's public tracker, which listed 8,285 on 23 December [3]. Every one had passed 100,000 views. So the sample shows what separates good pieces from hollow ones among Articles that got seen. It cannot show how rare it is to get seen. It leans towards AI. It is also uneven in time: 95 of the 134 date from May to July, 23 from December, and none from September or October. So 107 of them came out before X's October ranking change (section 3). Titles and lines by Japanese and Chinese authors are machine translations. The appendix lists all 134, so the numbers can be run again.
 
 **The counts are early ones.** The tracker seems to record a piece once, when it first lists it, and not again. Half of the sample was recorded within 40 hours of launch, and nine in ten within six days. So final totals are higher. The clearest case shows 876,000 views after 23 hours, and had reached 2.7M about three weeks later (my match, explained in section 7). The "Counted" column gives the age of each count. I worked it out from the upload time of the tracker's copy of the cover image, so it is an estimate. The most saved and least saved groups were recorded at similar ages (medians of 45 and 37 hours), so age does not explain the gaps in section 6.
 
@@ -39,7 +39,7 @@ Research track 7 of the December 2026 sweep. Checked on 23 December 2026 (UTC). 
 | 7 Jan 2026 [Older] | Opened to every Premium subscriber [7, 8] | Supply jumped, so the bar rose |
 | 8 Jan 2026 [Older] | The Top Articles page disappeared [9]. I found no sign of its return | No browse page. Reach comes from the feed, quotes and search |
 | 16 to 28 Jan 2026 [Older] | Article prize: $2.15M paid in total. US residents, 1,000+ words, ranked on verified US Home views [10, 11] | A one-off. I found no second round |
-| 3 Mar 2026 [Older] | X Business said it "may weight formats like Articles more heavily than short-form content" and that it had more than doubled the payout pool [X, Index] [12] | "May" is not a rule. The public code shows no such boost |
+| 3 Mar 2026 [Older] | X Business said it "may weight formats like Articles more heavily than short-form content" and that it had more than doubled the payout pool [X, Index] [12] | This was about pay under Revenue Sharing, not about reach, and that programme ended on 7 September. I found no sign that it carried over. The public code shows no such boost |
 | 6 Mar 2026 [Older] | A Listen button on iOS reads popular English Articles aloud. X said Articles had grown 18 times in three months [13] | Write for the ear. Say in words what each chart shows |
 | 29 Mar and 7 Apr 2026 [Older] | Automatic translation of posts: US first, then worldwide [14, 15] | Plain sentences travel better than idioms |
 | Apr 2026 [Older] | Payouts cut for aggregators and "clickbait" accounts [16] | Original work only |
@@ -47,27 +47,28 @@ Research track 7 of the December 2026 sweep. Checked on 23 December 2026 (UTC). 
 | 13 Aug 2026 | X published the For You ranking weights [X] [18] | See section 4 |
 | 7 and 8 Sep 2026 | Revenue sharing ended. Original Content Rewards opened [19] | See section 12 |
 | 8 and 13 Oct 2026 | Ranking "predicts time spent much better". Post retrieval is now "trained to surface posts people read all the way through" [X] [18] | Finishing matters more than clicking. Cut any section that does not earn its place |
-| 13 Oct 2026 | New plans, US prices a month: Plus $8, Premium $30, Super $100, Ultra $200 [20] | Check which plan counts for payouts before paying for one |
+| 13 Oct 2026 | New plans, US prices a month: Plus $8, Premium $30, Super $100, Ultra $200 [20] | All four plans can publish Articles and apply for payouts, by X's help pages [25, 55]. So Plus is enough to start |
 | Nov 2026 | Up to 20 photos and videos in one post, and new vertical video tools [21, 22] | A follow-up post can be a swipe through the Article's diagrams |
 | 30 Nov 2026 | One X user (@Iorel_X) says X is building an Articles composer for phones [23]. I found no launch | Write on a computer for now |
 | 6 Dec 2026 | One post, repeated by SocialBee, says free accounts can now publish Articles [24, 22]. X's help page still lists paid plans only [25] | UNVERIFIED. If true, expect more noise |
-| Mid to late Dec 2026 | View counts left the main feed. Musk said likes, replies and the rest will follow, with a switch to bring them back [26, 27] | Readers can no longer scroll past "2M views" as proof. The title, the cover, the name and other people's quotes now carry it |
+| Mid to late Dec 2026 | View counts left the main feed. They still show when a post is opened. Musk said likes, replies and the rest will follow, with a switch to bring them back, but gave no date [26, 27] | Readers can no longer scroll past "2M views" as proof. The title, the cover, the name and other people's quotes now carry it |
 
 ## 4. How the feed treats an Article
 
 X publishes the code for its For You feed and says the default settings are meant to match the live ones [X] [18]. I read the version dated 23 December 2026. Eight facts should change how we work.
 
-1. **The public code has no bonus for Articles.** It stores an Article's title, cover and other media. It has no field for the body text. The text model reads the author's name, handle and bio, the words of the post, and the first 200 characters of the title. So put the topic in plain words in the title, and name our lanes in the bio.
-2. **Posts older than 48 hours are filtered out of For You.** After two days, only a new post that quotes the Article can bring it back.
-3. **Small accounts get a small head start.** An account with 50,000 followers or fewer can have one fresh post lifted to about position 16 in a viewer's feed. The post must be under two hours old, have fewer than 200 Home views, and not be a reply or a repost. It favours posts that earn early likes. It is a chance, not a promise [18, 28].
+1. **The public code has no bonus for Articles.** It stores an Article's title, cover and other media. It has no field for the body text. Its two newer text models read the author's name, handle, bio and follower numbers, the words of the post, and the first 200 characters of the title. An older one reads the whole title and looks at the cover and pictures, but not the bio. The code does not say which is live. When a post quotes the Article, the newer models read the words of the quote, not the title inside it. So put the topic in plain words in the title, name our lanes in the bio, and name the topic again in every quote post.
+2. **Posts older than 48 hours are filtered out of For You.** After two days, a new post that quotes the Article is the main way to bring it back. A fresh repost also passes the filter, but only for people who follow whoever reposted it.
+3. **Small accounts get a small head start.** Each time a feed loads, one fresh post from an account with 50,000 followers or fewer can be lifted to about position 16. The post must be under two hours old, have fewer than 200 Home views, be in a language the viewer reads, and not be a reply or a repost. Every eligible small account competes for that one place, and it favours posts that earn early likes. It is a chance, not a promise [18, 28].
 4. **Sharing is worth far more than liking.** The table below shows by how much.
-5. **Posting in bursts hurts.** Each extra post by the same author in one person's feed is worth half the one before, down to a quarter. Leave at least four hours between posts.
+5. **Posting in bursts hurts.** When one person's feed loads with several posts by the same author, the first scores in full, the second about 63%, the third 44% and the fourth 34%, and never less than 25%. The code sets no gap in hours. One writer keeps posts at least four hours apart: hers had a middle of 8,658 views, against 6,281 for posts under an hour apart, which she calls a modest gap [Vendor] [50].
 6. **Strangers are harder to reach.** Posts shown to people who do not follow you score at 0.75 of their value.
-7. **Swapping likes in groups does nothing.** Only actions on posts served in the Home feed are counted.
+7. **Swapping likes in groups does nothing.** Only actions on posts served in the Home feed are counted. X's own note in the code says that opening a post directly, for example from a group chat, has no effect on ranking.
 8. **Unpublishing removes the post from feeds.** Editing an Article unpublishes it first [25], and the code drops any post whose Article is not live. Proofread before launch.
 
 | What a reader does | Weight | What we build to earn it |
 | --- | --- | --- |
+| Goes on to post a video (my reading of the label) | 25.0, up from 0 on 15 December | Nothing to build for. It is the largest positive weight, and it shows what X wants more of |
 | Copies the link to share it | 20.0 | A checklist, prompt or chart worth sending to a colleague |
 | Quotes it | 7.0 | One line per section that people can agree or argue with |
 | Replies | 5.0, plus 15.0 between people who follow each other | A closing question that can be answered in one line |
@@ -75,15 +76,15 @@ X publishes the code for its For You feed and says the default settings are mean
 | Follows the author | 4.0 | A bio, a pinned Article and a cover style that tell one story |
 | Reposts | 1.0 | |
 | Likes | 0.7 | Ignore likes as a target |
-| Spends time after a click | 0.385 | Sections that pull the reader on |
+| Spends time after a click | 0.385 on the predicted time, so not comparable with the rest | Sections that pull the reader on |
 | Opens a link | 0.2 | Links are for later posts and replies |
 | Blocks / mutes | -31.2 / -58.8 | |
 | Taps "not interested" | -61.8 | Never promise in the title what the piece does not deliver |
 | Reports | -234.0 | |
 
-Read the table with care. Each weight multiplies X's guess at how likely you are to do that thing. They are not points to add up, and X has said so in public [18]. There is no published weight for bookmarks. The weights also change: copying a link went from 20 to 0 and back to 20 within five days in November, and quotes rose from 5 to 7 on 15 December. Check them again each quarter.
+Read the table with care. Each weight multiplies X's guess at how likely that one reader is to do that thing. For time spent, it multiplies the guessed length of time. They are not points to add up, and X says so in the notes that come with the code [18]. There is no published weight for bookmarks. The weights also change: likes rose from 0.5 to 0.7 on 5 December, and quotes from 5 to 7 on 15 December. Check them again each quarter.
 
-The October change matters most for us. X now tries to predict time spent, and to find posts that people read to the end. X has not said how heavily this counts [Press] [29, 30]. My inference: a long piece that holds attention is what this change should favour, and a long piece that people abandon is what it should bury.
+The October change matters most for us. X now tries to predict time spent, and to find posts that people read to the end. Press reports say X has not disclosed how heavily this counts [Press] [29, 30]. The code does give weights (0.0075 on the predicted time spent on a post in the feed, 0.385 after a click). It does not give the usual size of those predictions, so their share of the final score is unknown. My inference: a long piece that holds attention is what this change should favour, and a long piece that people abandon is what it should bury.
 
 ## 5. The Articles that won
 
@@ -107,7 +108,7 @@ The October change matters most for us. X now tries to predict time spent, and t
 | 30 Mar | @itsolelehmann | [How to finally trust Claude's advice (using Karpathy's LLM Council method)](https://x.com/itsolelehmann/status/2038661433626333649) | 1.6M | 71 days | 2,300 | 8,600 | 5.4 | 1,578 | Guide. Fixes one annoyance that everybody has |
 | 3 Dec | @gregisenberg | [How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://x.com/gregisenberg/status/2128546860163879229) | 1.3M | 24 h | 8,900 | 25,900 | 19.9 | 6,122 | Guide. Best save rate in the sample. 22 blocks to copy |
 | 22 Mar | @mvanhorn | [Every Claude Code Hack I Know (March 2026)](https://x.com/mvanhorn/status/2035857346602340637) | 917,000 | 78 days | 2,400 | 8,600 | 9.4 | 2,563 | Named steps. Built from his own best reply. Credits everyone |
-| 29 Nov | @tuanle | [A Masterclass On The Psychology Behind Addictive Storytelling](https://x.com/tuanle/status/2127094045239566601) | 876,000 | 23 h | 5,100 | 16,500 | 18.8 | 1,627 | Named steps. Five one-word steps, 17 drawings |
+| 29 Nov | @tuanle | [A Masterclass On The Psychology Behind Addictive Storytelling](https://x.com/tuanle/status/2127094045239566601) | 876,000 | 23 h | 5,100 | 16,500 | 18.8 | 1,627 | Named steps. Five one-word steps, 17 images, mostly diagrams |
 | 1 Feb | @dontbesilent | [From Topic Selection to Publishing: Claude Code Workflow (shortened)](https://x.com/dontbesilent/status/2017963276131598428) | 547,000 | 138 days | 1,800 | 3,700 | 6.8 | 1,286 | Case study. Shows his real folders |
 | 19 May | @milesdeutscher | [How I Turned Claude Into My Personal Assistant](https://x.com/milesdeutscher/status/2056750252175364388) | 345,000 | 3 days | 412 | 1,300 | 3.8 | 1,564 | Case study. 15 screenshots. Modest for a 680K account |
 | 19 Jun | @omarsar0 | [From Prompting Agents to Loop Engineering](https://x.com/omarsar0/status/2068008743153832264) | 249,000 | 2 days | 931 | 2,200 | 8.8 | 2,532 | Essay. Traces the claim, then says when not to do it |
@@ -148,11 +149,11 @@ More pieces, found on X itself, with view counts from a search engine's copy of 
 | 25 Sep | @milesdeutscher | [How to Build a Stock Market AI Trading Bot (step-by-step)](https://x.com/milesdeutscher/status/2103495193831911604) | Not found | Step 1 is linking Interactive Brokers, read-only [33] |
 
 **What this lane shows.**
-- A long time frame, a clear outcome and a track record beat a general beginner's guide.
+- In the few cases I found, a long time frame, a clear outcome and a track record beat a general beginner's guide.
 - The IBKR guide is proof of demand, with a catch. Its author writes for mainland Chinese readers, and says IBKR is one of the few smooth ways for them to buy US shares. Do not assume the same pull in English.
 - English readers already have a "Claude as my stock analyst" guide from a big account. Our version must add what those lack: what the tool cannot do, what it got wrong, and a dated log of a real test.
-- Trading-bot titles pull views and few saves: 1.3 per 1,000 against 2.5 for the rest.
-- A check on 50 viral X trading posts in January 2026 found that 61% of the trade calls lost money [Older] [34]. Honest testing is an open position.
+- Trading-bot titles pull views and few saves: 1.3 per 1,000 against 2.5 for the rest. That is only 10 pieces, so treat it as a hint.
+- A broker-comparison site scored 50 viral X trading posts from its own feed in January 2026. Averaged across its six kinds of flawed post, 61% were losing by the close of the same trading day [Vendor, Older] [34]. It says nothing about longer holds, so do not quote it as "61% of trading advice loses money". Honest testing is an open position.
 
 ### 5.3 Crypto, stablecoins and tokenisation
 
@@ -188,7 +189,7 @@ More pieces, with view counts from the sources named:
 
 | Date | Author | Title | Views | Note |
 | --- | --- | --- | --- | --- |
-| 12 Jan | @thedankoe | [How to fix your entire life in 1 day](https://x.com/thedankoe/status/2010751592346030461) | 150M in a week | About 750K followers at the time. It earned $4,495 in 14 days [Older] [38] |
+| 12 Jan | @thedankoe | [How to fix your entire life in 1 day](https://x.com/thedankoe/status/2010751592346030461) | 150M in a week | About 750K followers at the time. X paid his whole account $4,495 over 14 days, by a screenshot he shared [Older] [38] |
 | 11 Jan | @SahilBloom | [35 Things I Know At 35 I Wish I Knew At 25](https://x.com/SahilBloom/status/2010376554199572482) | 3.7M | 1M followers. One index reading [39] |
 | 26 Feb | @Tim_Denning | How to become Successful (while Unemployed) | 64,300 | 156K followers [Index] [40] |
 | 17 Feb | @Tim_Denning | [How to Become a Millionaire in Your 30s](https://x.com/Tim_Denning/status/2023697046608506960) | 36,200 | [Index] [40] |
@@ -196,7 +197,7 @@ More pieces, with view counts from the sources named:
 | 7 Jul | @EthanEvansVP | [An Article on combining AI skills with human skills](https://x.com/EthanEvansVP/status/2074566930414055811) | 2,742 | Former Amazon vice-president. His short posts this year show 474,600 and 506,000 [Index] [41] |
 | 21 Nov | @Tim_Denning | How to prepare for 2030 (6 simple steps) | 24,454 | 643 saves: 26 per 1,000 [Vendor] [4] |
 
-**What this lane shows.** The huge numbers belong to people with huge audiences. A respected writer with 156K followers gets 17,000 to 64,000 views here. An established career expert got under 3,000 for an Article while his short posts passed 470,000. This is the hardest lane to start in. Enter it with a method and a tool to copy (a one-page pay case, a 30-day plan). Leave the life advice to others.
+**What this lane shows.** Most of the huge numbers in English belong to people with huge audiences. I could not find follower counts for the two Japanese authors at the top of the first table. A respected writer with 156K followers gets 17,000 to 64,000 views here. An established career expert got under 3,000 for an Article while his short posts passed 470,000. This is the hardest lane to start in. Enter it with a method and a tool to copy (a one-page pay case, a 30-day plan). Leave the life advice to others.
 
 **The four lanes side by side.** Middle save rate of the pieces listed above: AI at work 6.8 per 1,000 (17 of 22 pieces at 5 or more), investing 3.8 (3 of 13), career 2.4 (3 of 10), crypto 1.2 (none of 6). I chose the pieces, so read this as a direction and not a measurement. Crypto still goes ahead of career in our order, for two reasons. James knows it first hand, and I found no rival explainer for ordinary investors. In career, even established experts struggled here.
 
@@ -204,8 +205,8 @@ More pieces, with view counts from the sources named:
 
 | Article | Reach | What it teaches |
 | --- | --- | --- |
-| Dan Koe, "How to fix your entire life in 1 day" (12 Jan) | 150M views in a week [38, 42]. 283M and 1.1M saves by early December, by one analyst's count [43] | It had run as a YouTube video two weeks earlier, with the same title. New Year timing, X's own push for long posts, and a large audience all lined up |
-| Matt Shumer, "Something Big Is Happening" (10 Feb, nearly 5,000 words) | 80M+ views by 17 Feb [44] | First person, high stakes, plain words ("I am no longer needed for the actual technical work of my job"). It also drew heavy criticism for claims without data. See section 13 |
+| Dan Koe, "How to fix your entire life in 1 day" (12 Jan) | 150M views in a week, from one report carried by two sites [38, 42]. 283M and 1.1M saves by early December, by one analyst's count [43] | It had run as a YouTube video two weeks earlier, with the same title. New Year timing, X's own push for long posts, and a large audience all lined up |
+| Matt Shumer, "Something Big Is Happening" (10 Feb, nearly 5,000 words [76]) | "Reportedly" more than 80M views, by Wikipedia's wording [44] | First person, high stakes, plain words ("I am no longer needed for the actual technical work of my job"). It also drew heavy criticism for claims without data. See section 13 |
 | Citrini Research, "The 2028 Global Intelligence Crisis" (22 Feb) | 24M to 27M views, depending on the report [45, 46] | A dated scenario, told as if looking back. Published on Substack first |
 | @beaverd on Deloitte and public contracts (Jan) | About 45M views, and the $1M prize [47] | He built his own database from public records. NBC reports the account has a history of racist posts [10], so copy the method and never cite the person |
 | The Kobeissi Letter, tariff playbook (Jan) | $500,000 prize [11] | It turned a policy pattern that kept repeating into a step-by-step framework |
@@ -239,7 +240,7 @@ Opening lines are word for word, or word for word from the machine translation f
 **AI, workflows and productivity**
 
 - **@gregisenberg, agents guide** (6,122 words, Guide)
-  - Opens: "Most people use AI every day and still get a fraction of what it can do. They open a chat, type a question, get a decent answer and move on."
+  - Opens, after two short paragraphs of promises: "Most people use AI every day and still get a fraction of what it can do. They open a chat, type a question, get a decent answer and move on."
   - Shape: Seven numbered parts with plain verb headings ("1. Brief it like a new hire", "2. Give it a memory"), 22 blocks to copy, then a shortcut and a short sign-off.
   - Take: One template (goal, context, what done looks like, what to avoid) runs through the whole piece, so readers leave with a tool.
 - **@coreyganim, Cowork masterclass** (1,087 words, Guide)
@@ -260,11 +261,11 @@ Opening lines are word for word, or word for word from the machine translation f
   - Take: Start far from the topic, with something the reader can feel. Then show the same law everywhere.
 - **@tuanle, storytelling masterclass** (1,627 words, Named steps)
   - Opens: "One of the first brands I edited videos for was a Japanese restaurant."
-  - Shape: Stop (438 words, 5 drawings), Stay (311), Feel (228), Finish (214), Send (206), summary (39).
+  - Shape: Stop (438 words, 5 images), Stay (311), Feel (228), Finish (214), Send (206), summary (39).
   - Take: Five one-word verbs are the structure. The proof lands within five lines: 200 or 300 views became 1.8 million.
 - **@tuanle, cult fans masterclass** (1,970 words, Named steps)
   - Opens: "TikTok has labeled more than 3 billion videos as AI-generated. Anyone can make content now, so going viral isn't enough anymore."
-  - Shape: Eight named biases, 21 drawings, a summary.
+  - Shape: Eight named biases, 21 images, a summary.
   - Take: The mould can be reused. The second one still reached 12.8 saves per 1,000.
 - **@aswincode, hot reload case study** (1,559 words, Case study)
   - Opens: "If you work in React Native or web, you're used to development feeling fast."
@@ -386,7 +387,7 @@ Opening lines are word for word, or word for word from the machine translation f
 
 ## 6. What separates saved pieces from pieces that were only seen
 
-[Measured] on the 127 Articles in the sample with 300 words or more, sorted by saves per 1,000 views and cut into thirds. These are middle values (medians). They show what went together, not what caused what.
+[Measured] on the 127 Articles in the sample with 300 words or more, sorted by saves per 1,000 views and cut into thirds. These are middle values (medians). They show what went together, not what caused what. Each gap was tested against chance on 24 December, and where luck could easily explain one, the text says so.
 
 | Third | Saves per 1,000 | Views | Words | Headings | Paragraphs | Words per paragraph | Images | List items | Bold runs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,7 +395,7 @@ Opening lines are word for word, or word for word from the machine translation f
 | Middle (43) | 2.3 | 322,000 | 2,108 | 8 | 72 | 19 | 0 | 4 | 17 |
 | Least saved (42) | 0.7 | 310,000 | 1,283 | 6.5 | 45.5 | 26.5 | 2.5 | 3.5 | 14.5 |
 
-Views are close across the thirds. Everything else that differs is about how the piece is built: longer, more steps to follow, more bold lines, and shorter paragraphs.
+Views are close across the thirds. What differs is how the piece is built: longer, with more headings, more steps to follow and shorter paragraphs. Those four gaps are too big for luck to explain easily. The gaps in views, images and bold lines are not.
 
 **Length.** Saves per 1,000 views by word count:
 
@@ -406,22 +407,24 @@ Views are close across the thirds. Everything else that differs is about how the
 | 2,500 to 3,999 | 27 | 2.78 |
 | 4,000 and over | 18 | 2.59 |
 
-**First-hand proof.** I read the first 50 to 60 words of the 42 most saved and the 42 least saved pieces. 22 of the first group contain something the writer did, tested, built or measured. Only 8 of the second group do, and 3 of those 8 are income claims. One person did this count, so treat it as a strong hint.
+The step that holds up is at 1,500 words: 2.78 saves per 1,000 for the 81 pieces at or above it, against 1.68 for the 46 below. The three longer bands cannot be told apart from each other. So 1,500 to 2,500 words is the shortest length that does well, not a proven best. Most of the gap comes from the 26 pieces published since the October ranking change: 9.1 for the 12 longer ones against 1.2 for the 14 shorter ones, several of which were company announcements.
 
-**The writer is present.** The most saved third uses "I", "my" and "we" about 13 times per 1,000 words. The least saved third does so about 5 times. Numbers appear 21 times per 1,000 words against about 12.
+**First-hand proof.** I read the first 50 to 60 words of the 42 most saved and the 42 least saved pieces. 22 of the first group contain something the writer did, tested, built or measured. Only 8 of the second group do, and 3 of those 8 are income claims. A second reading on 24 December, done without knowing which group each piece came from, found 17 against 4 on a strict test (the writer's own act or measurement) and 22 against 14 on a loose one (any first-hand sign). The direction holds each time. The size depends on where you draw the line, so treat it as a strong hint.
 
-**Scrubbing words is not enough.** Stock AI words (unlock, leverage, robust, delve) and the "not X, it's Y" pattern showed no real gap between the thirds. Readers complain about them, so our word rules stay. But what lifted saves was proof and use.
+**The writer is present.** The most saved third uses "I", "my" and "we" about 12 times per 1,000 words. The least saved third does so about 5 times. Numbers do not separate the groups: about 21 per 1,000 words against 18, which luck explains.
 
-**Pictures.** 16 of the 42 most saved pieces have no images at all. Images do not help by being there. They help when each one carries a claim, as in Tuan Le's pieces (one drawn diagram about every 95 words).
+**Scrubbing words is not enough.** Stock AI words (unlock, leverage, robust, delve) and the "not X, it's Y" pattern showed no real gap between the thirds. Readers complain about them, so our word rules stay. But what went with saves was proof and use.
 
-**Covers.** 26 of the 28 covers I could measure are 5:2. I compared 19 covers from high-save pieces with 19 from low-save pieces. 12 of the 19 high-save covers had no words or almost none. Only 5 of the low-save covers did. The other low-save covers were crowded: a restated title, a flow chart with ten or more boxes, glowing 3D stock art, coin piles, logos.
+**Pictures.** 16 of the 42 most saved pieces have no images at all. Images do not help by being there. My reading is that they help when each one carries a claim, as in Tuan Le's pieces (one image about every 95 words).
+
+**Covers.** 123 of the 134 covers are 5:2 and six are 16:9, measured on the tracker's copies. I compared 19 covers from high-save pieces with 19 from low-save pieces. 12 of the 19 high-save covers had no words or almost none, against 5 of the low-save ones. That gap only just clears luck. About half of the other low-save covers were crowded: a restated title, a flow chart with ten or more boxes, glowing 3D stock art, coin piles. The rest were plain, with a slogan or a logo. Big words can work too. The covers of both Tuan Le pieces and of @stanleybystan's use large title words, and Yang says the cover of the 946,000-view piece "used the title's own words in huge type and one drawn object" [49].
 
 **Titles.** Save rates and views by title pattern (all 134):
 
 | Title pattern | Count | Saves per 1,000 | Middle views | Rest of sample |
 | --- | --- | --- | --- | --- |
-| Guide, course, masterclass or roadmap | 22 | 2.9 | 588,000 | 2.1 and 318,000 |
-| First person ("I", "my", "our") | 14 | 3.2 | 220,500 | 2.1 and 354,500 |
+| Guide, course, masterclass or roadmap | 20 | 2.9 | 588,000 | 2.1 and 318,000 |
+| First person ("I", "my", "our") | 15 | 2.7 | 205,000 | 2.2 and 373,000 |
 | Starts with "How" | 30 | 2.0 | 424,500 | 2.4 and 318,000 |
 | Contains a number | 49 | 2.0 | 302,000 | 2.5 and 370,000 |
 | Claims income or money | 22 | 1.6 | 224,000 | 2.4 and 357,500 |
@@ -429,9 +432,10 @@ Views are close across the thirds. Everything else that differs is about how the
 | "Claude" in the title | 41 | 2.3 | 427,000 | 2.3 and 302,000 |
 | Ten words or fewer | 67 | 2.2 | 422,000 | 2.3 and 260,000 (11 words or more) |
 
-- Short titles got more views. They did not get more saves.
-- "Guide" words pull a crowd. First person pulls saves. The strongest titles we saw do both: a clear promise, then proof in line one.
-- A number in the title is no longer an edge by itself.
+- **None of these save-rate gaps is solid.** Luck could easily produce every one of them. Only two of the gaps in views come close to solid: short titles, and "guide" words.
+- Short titles got more views. They did not get a higher save rate.
+- "Guide" words seem to pull a crowd. First-person titles did only slightly better on saves, well within luck. The strongest titles we saw make a clear promise, then prove it in line one.
+- A number in the title gave no edge by itself.
 - YouTube evidence points the same way, from vidIQ's study of more than 4 million 2026 videos [Vendor, YouTube only] [48]. Against an average of 1.0, "turning X into Y" titles scored more than 3, and "how X did a surprising thing" nearly 2. Plain how-to titles scored 1.07, and titles ending in a question 0.82. "I was wrong" titles scored under 0.5.
 
 **Day and hour.** 106 of the 134 went out on a weekday. 52 went out on a weekday between 09:00 and 17:59 UTC, where chance alone would give about 36. The busiest hours were 09:00 and 14:00 UTC (12 each). Monday and Wednesday had 25 each, Sunday 11. Save rates by hour were too noisy to use. Timing is a small lever.
@@ -459,13 +463,13 @@ A high multiple with no saves is a warning. @vicky_grok reached 67 views per fol
 | Author | Weak version | Strong version | What changed |
 | --- | --- | --- | --- |
 | A founder with about 3,700 followers [Vendor] [49] | 5,100 views | 946,000 views and 17,000 saves in about 24 hours, now 2.7M | Nearly the same topic. Wider framing, title and cover made first, and a client story with a before and after number at the top |
-| Jeremy Lefebvre [Index] [32] | 16,200: "The Ultimate Stock Market Guide for Beginners" | 226,000 a day later: "How to get richer than 99% of investors in the stock market this decade" | A named outcome and a time frame |
+| Jeremy Lefebvre [Index] [32] | 16,200: "The Ultimate Stock Market Guide for Beginners" | 226,000 a day later: "How to get richer than 99% of investors in the stock market this decade" | A named outcome and a time frame. But his results swing widely: a near-identical title on 29 August showed 115,900, and a plain "4 Stocks I'm Buying in May 2026" 122,800. So the title cannot take all the credit |
 | Jay Yang [Vendor] [49] | 4,300 views with no quotes | 49,600 views and 879 saves, quoted 9 times | Both about growing on X, 5 days apart. Promotion |
 | Jay Yang [Vendor] [49] | 7,200 views, second time round | 253,600 views, first time | Near-identical promise, repeated within weeks |
 | A robotics chief executive [Vendor] [49] | Industry topics: middle of 3,800 views and 25 saves | Building a company: middle of 9,600 views and 147 saves | Wider topic, same expert |
 | Shruti Mishra, one story as three short posts [Vendor] [50] | 15,248 views | 7.6M views | Mostly the first line. She says the posts also competed with each other |
 
-**The 946,000-view breakout had help.** Jay Yang, who has about 105,000 followers and wrote it for the client, quoted it with "I can't believe this is free...". That one quote had 562,700 views [49]. The piece is very likely @tuanle's storytelling Article. Yang does not name his client, but the figures line up. The tracker shows 876,000 views and 16,500 saves after 23 hours. He reports 946,000 and 17,000 in about 24 hours. The length and the number of images match too. That is my inference, so keep it inside this file. The lesson is a fair warning: the best small-account result I found had a professional writer behind it and a push from a bigger account.
+**The 946,000-view breakout had help.** Jay Yang, who has about 105,000 followers [5] and wrote it for the client, quoted it with "I can't believe this is free...". That one quote had 562,700 views [49]. The piece is very likely @tuanle's storytelling Article. Yang does not name his client, but the figures line up. The tracker shows 876,000 views and 16,500 saves after 23 hours. He reports 946,000 and 17,000 in about 24 hours. The length and the number of images match too. That is my inference, so keep it inside this file. The lesson is a fair warning: the best small-account result I found had a professional writer behind it and a push from a bigger account.
 
 **What comes from the audience (my reading):** early likes in the first two hours, a floor of a few thousand views, and forgiveness for a thin piece. Alfred Lin's essay is 646 words. Chamath's ends by pointing to a paid write-up.
 
@@ -477,7 +481,7 @@ A high multiple with no saves is a warning. @vicky_grok reached 67 views per fol
 
 ### Title
 - [ ] Ten words or fewer, and under about 70 characters. The middle title in the sample was 63 characters.
-- [ ] Names the topic in words a friend would use. X's ranking model reads the title, not the body.
+- [ ] Names the topic in words a friend would use. X's public text models read the title, not the body.
 - [ ] Makes one promise: an outcome, a time frame, or an answer to a question people already ask.
 - [ ] Every number in it is true and is proved in the piece.
 - [ ] Contains one small surprise.
@@ -487,7 +491,7 @@ A high multiple with no saves is a warning. @vicky_grok reached 67 views per fol
 ### Cover
 - [ ] 5:2, made at 3000 x 1200, under 5 MB.
 - [ ] One drawn object that tells the title's story. Three elements and three colours at most.
-- [ ] No words, or up to four words taken from the title.
+- [ ] No words, or a few very large words taken from the title. The best small-account piece we found did the second.
 - [ ] Clear at phone width in one second.
 - [ ] In our own house style, so a regular reader knows it is ours before reading the name.
 - [ ] No glowing 3D stock art, no coin piles, no box-and-arrow maps, no logos as the main subject.
@@ -514,10 +518,10 @@ Here is a mould that meets all seven (about 80 words). Fill every bracket with s
 - [ ] Every section holds one of these: a step, a number, a screenshot, a quoted source, a mistake.
 - [ ] At least one block to copy: a prompt, a checklist, a table, a template.
 - [ ] A "where this fails" section. The strongest pieces have one ("The Honest Limits", "When not to loop", "What reloads and what needs a rebuild").
-- [ ] Section lengths vary. Equal-sized sections are one of the signs readers use to spot AI writing.
+- [ ] Section lengths vary. Sections all built the same way are one of the signs an AI-writing checker looks for [72].
 
 ### Numbers, charts and images
-- [ ] One image every 100 to 350 words in a guide (the range we measured in guides that use them). About one every 95 words in a drawn masterclass. None is fine in an essay.
+- [ ] About one image every 300 words in a guide. That is the middle figure for the 57 pieces in the sample with three or more images, and half of them fall between 170 and 480. About one every 95 words in a drawn masterclass. None is fine in an essay.
 - [ ] A chart's headline states the finding ("Fees ate a third of the gain"), not the topic ("Fees over time").
 - [ ] Every image makes sense on its own when someone screenshots it.
 - [ ] Text in images is readable on a phone. See section 12 for sizes.
@@ -709,12 +713,12 @@ Rules used: ten words or fewer where possible, one promise, no income claims, no
 | 3 hours before (about 18:00) | One short post: a fact from the piece or a question. No link | X's own advice is a short teaser or question a few hours ahead [25] |
 | Launch (about 21:00) | Publish. A bare card is normal. If you add text, use two sentences | See the teaser section below |
 | First 2 hours | Stay. Answer every real reply. Pin the Article | This is the window for the small-account lift. X suggests pinning for the first 24 to 72 hours |
-| Next morning, then at 24 and 48 hours | Quote it with one new idea and one image or clip each time | Yang suggests 3, 6, 12, 24 and 48 hours [Vendor] [49]. But X's code halves the value of bursts, and three hours after a 21:00 launch is midnight in Singapore. Morning in Singapore is evening in New York |
+| Next morning, then at 24 and 48 hours | Quote it with one new idea and one image or clip each time | Yang suggests 3, 6, 12, 24 and 48 hours [Vendor] [49]. But X's code marks down several posts by one author in the same feed, and three hours after a 21:00 launch is midnight in Singapore. Morning in Singapore is evening in New York |
 | 1 month and 3 months | Quote it again from a new angle | Linares still re-promotes an April Article in December. New followers never saw it |
 
 **Video first is a proven route.** Koe's most famous Article ran on YouTube first, on 28 December 2025, with the same title word for word [43]. The video had 641,000 views on 23 December 2026 [51]. We should publish the week's video, watch which title and which section hold people, and then write the Article.
 
-**Best window.** Buffer studied 8.7 million X posts and found 9:00 to 11:00 on weekdays strongest, with Tuesday at 9:00 on top. Fridays, Saturdays and evenings were weakest [Older] [52]. Sprout puts financial services at 8:00 to 13:00 and technology at 11:00 to 16:00, Tuesday to Thursday [Older] [53]. 9:00 in New York is 22:00 in Singapore in winter and 21:00 from mid March. So 21:00 in Singapore catches Europe's afternoon and the start of the US day. Launch on a Tuesday or Wednesday, so the 48 hours that matter fall on weekdays. A Thursday launch spends them on Friday and Saturday, the weakest days.
+**Best window.** Buffer studied 8.7 million X posts and found 9:00 to 11:00 on weekdays strongest, with Tuesday at 9:00 on top. Fridays, Saturdays and evenings were weakest [Older] [52]. Sprout puts financial services at 8:00 to 13:00 and technology at 11:00 to 16:00, Tuesday to Thursday [Older] [53]. 9:00 in New York is 22:00 in Singapore in winter and 21:00 from mid March. So 21:00 in Singapore catches Europe's afternoon and the start of the US day. Launch on a Tuesday or Wednesday, so the 48 hours that matter fall on weekdays. A Thursday launch spends most of them on Friday and Saturday, the weakest days.
 
 ### The launch post and the teasers
 
@@ -753,7 +757,7 @@ The three most saved pieces that did add text all used the same two-step form, a
 | Where | When | What to publish | Rule and evidence |
 | --- | --- | --- | --- |
 | Our own site | Day 0 | The master copy, with data, downloads and corrections | I found no way to set a canonical link on an X Article, so the site must hold the permanent version |
-| Substack | Day 1 | The full piece as an email, with a personal note on top | Do not post Substack links on X. In one test they got 24% fewer likes and 23% fewer views; only the likes gap was statistically solid [Older] [56] |
+| Substack | Day 1 | The full piece as an email, with a personal note on top | Keep Substack links off X for now. In one author's small test in November 2025 they got 24% fewer likes and 23% fewer views. That was three pairs of posts, so it is a hint and not proof [Older] [56] |
 | LinkedIn | Day 2 or 3 | A native rewrite: one claim, one chart, one story from work. The link goes in the first comment | Across 3.1M matched posts, a link preview card had 28% fewer impressions and a link in the text 16% fewer. A link in the author's own comment had 15% more, but Buffer warns that this group chose itself [Vendor] [57] |
 | Medium | Day 7 | Use Medium's import tool | It backdates the story and adds a canonical link to the original [58]. AI-generated writing cannot sit behind the paywall, and undisclosed AI text only reaches your own followers [Index] [59] |
 | YouTube | Before the Article | The video version | Link both ways from the pinned comment and the Article's last line |
@@ -782,7 +786,7 @@ If the test is not finished by Monday, skip the week. A missing week costs nothi
 
 ### Measure, then decide
 
-Check at 48 hours, because our benchmarks come from counts about 40 hours old. Check again at 30 days, and expect the rate to drop as strangers arrive. The storytelling piece went from 20.8 saves per 1,000 at 611,000 views, to 18 at 946,000, to about 14 at 2.7M [Vendor] [4, 49]. Wait for at least 2,000 views before trusting the save rate. At 1,000 views, a rate of 5 is only five people. Early pieces may never get there, so pool them: add up the saves and the views of the first five.
+Check at 48 hours, because our benchmarks come from counts about 40 hours old. Check again at 30 days, and expect the rate to drop as strangers arrive. If my match in section 7 is right, the storytelling piece went from 20.8 saves per 1,000 at 611,000 views, to 18 at 946,000, to about 14 at 2.7M [Vendor] [4, 49]. Wait for at least 2,000 views before trusting the save rate. At 1,000 views, a rate of 5 is only five people. Early pieces may never get there, so pool them: add up the saves and the views of the first five.
 
 | Saves per 1,000 | Views | Meaning | Next step |
 | --- | --- | --- | --- |
@@ -799,23 +803,23 @@ Also track follows, profile clicks and link clicks per Article. After ten Articl
 | --- | --- | --- |
 | Who can publish | Premium, Premium+, Business, Organisations, and the newer Plus, Premium, Super and Ultra plans | [X, Index] [25] |
 | Who can read | Anyone. An author can also limit an Article to paying subscribers | [X, Index] [25] |
-| Title length | X's API document sets no maximum. One tool enforces 100 characters. X's ranking model reads the first 200 | [X] [61, 18]; [Vendor] [62] |
+| Title length | X's API document sets no maximum. One tool enforces 100 characters. X's newer text models read the first 200 | [X] [61, 18]; [Vendor] [62] |
 | Body length | About 100,000 characters, or roughly 15,000 words, according to vendors. One publishing tool stops at 25,000 characters | [Vendor] [63, 62]. X's API document gives no figure |
 | Headings | Two levels only | [X] [64] |
 | Text styles | Bold, italic, strikethrough. Bulleted and numbered lists. Block quotes. Dividers | [X] [64] |
-| Code, tables, formulas | X's API accepts code blocks and tables (up to 10,000 weighted characters each) and LaTeX. Two tool makers say native tables are not available | [X] [64] against [Vendor] [65]. Check in the composer. Until then, make tables as images and repeat the key figures in the text |
+| Code, tables, formulas | X's API accepts code blocks and tables (10,000 weighted characters in total per Article), dividers and LaTeX. One tool maker says Articles do not support tables, and turns them into images [78]. Another says code blocks, dividers and nested lists are not supported [65] | [X] [64] against [Vendor] [78, 65]. Check in the composer. Until then, make tables as images and repeat the key figures in the text |
 | Embeds | Posts and links. Mentions, hashtags and cashtags work | [X] [64] |
 | Images | JPG, PNG, GIF or WEBP, up to 5 MB each, with captions | [X] [66, 64] |
 | Number of images | One author was stopped after 25 images. 25 is also the most in our sample | [Measured], one report. Not documented |
 | GIFs | Up to 15 MB | [X] [66] |
 | Video inside | Yes: X's help page and Typefully both say video and GIFs can go in the body. X's API document has no video block, so add video by hand | [X, Index] [25]; [Vendor] [65] |
-| Cover | 5:2. We make 3000 x 1200 | [Measured] 26 of 28 covers are 5:2, from 1,078 to 4,096 pixels wide. Ignore advice to use 16:9 |
+| Cover | 5:2. We make 3000 x 1200 | [Measured] 123 of 134 covers are 5:2. The 28 originals I could size ran from 1,078 to 4,096 pixels wide. Ignore advice to use 16:9 |
 | Editing | Unpublishes the Article until you publish it again | [X, Index] [25] |
-| Scheduling | I found no built-in Article scheduler. Typefully, PostEverywhere and OpenTweet offer it | [Vendor] [65, 62] |
+| Scheduling | I found no built-in Article scheduler. Typefully, PostEverywhere and OpenTweet offer it | [Vendor] [65, 62, 79] |
 | Daily limit | 10 Article actions per account per 24 hours | [Vendor] [62] |
 | API | Create a draft and publish. No edit, delete or schedule. The price list has no line for Articles | [X] [67, 68] |
 | Where to write | On a computer | [Vendor] [63] |
-| Analytics | Impressions, engagements, likes, replies, quotes, reposts, bookmarks, shares, detail expands, follows, link clicks, profile clicks. **No reads, no read time, no finish rate** | [X] [2] |
+| Analytics, by X's API | Impressions, engagements, likes, replies, quotes, reposts, bookmarks, shares, detail expands, follows, link clicks, profile clicks. **No reads, no read time, no finish rate** | [X] [2] |
 
 **Sizes for our image pipeline.** The cover size is measured. The rest are my recommendations, worked out from phone width.
 
@@ -830,35 +834,36 @@ Keep the main object inside the middle 80% of the cover. Save as PNG for drawing
 
 **Payouts: Original Content Rewards** [X, Index] [55], with detail from [69, 19]
 
-- You need to be 18 or over, in an eligible country (**Singapore is on the list**, paid through Stripe), and on Premium or higher. You also need 500 verified followers and 500,000 Home views from verified users in 90 days. Replies do not count.
+- You need to be 18 or over, in an eligible country (**Singapore is on the list**, paid through Stripe), and on Plus, Premium, Super or Ultra. Existing Premium, Premium+ and Premium Business subscriptions count too. Premium Basic does not. You also need 500 verified followers and 500,000 Home views from verified users in 90 days. Replies do not count. You have to keep meeting these rules after you join [19].
 - X pays every two weeks once you reach $30. It counts unique Home views by Premium members where at least half the post was visible.
-- Not eligible: copied work, content "created or posted using automated means", accounts that mainly coach people on making money from X, misleading content, and posts with a helpful Community Note.
-- X publishes no rate. A vendor's tally of 39 payouts by 27 creators has a median of **$0.89 per 1,000 verified views**. Because only a small share of views count, 1 million views came to **about $36 to $160** [Vendor] [70].
-- X does not define "automated means". Posting by hand, with James's own test inside, is the safe reading.
+- Not eligible: copied work, content "created or posted using automated means", content that only coaches people on making money from X, misleading content, and posts with a helpful Community Note.
+- X publishes no rate. A payout tool's tally of 39 payouts that 27 creators posted has a median of **$0.89 per 1,000 verified views**, and runs from $0.07 to $4.82. If 4% to 18% of viewers are verified, 1 million views would earn **about $36 to $160**. That is a worked example, not a payout anyone reported. Accounts where under 15% of views were verified had a median of only $0.13, which would be about $5 to $20 a million by my arithmetic [Vendor] [70].
+- If X turns an application down you get one appeal, and can apply again after 42 days [Vendor] [69].
+- X does not define "automated means". Posting by hand, with James's own test inside, is my cautious reading, not X's wording.
 
 ## 13. The backlash, and what readers call slop
 
-**How much is AI-made.** Pangram sells an AI detector. From April to June 2026 its browser extension scanned more than one million posts. On X, close to half of long-form articles were AI-generated or AI-assisted, and 29% of posts over 250 words were fully AI-generated. On LinkedIn that second figure was 41% [Vendor] [71].
+**How much is AI-made.** Pangram sells an AI detector. From April to June 2026 its browser extension scanned more than one million posts on five platforms. That is what the extension's users happened to browse, not a random sample. On X, close to half of long-form articles were AI-generated or AI-assisted, and 29% of posts over 250 words were fully AI-generated. On LinkedIn that second figure was 41% [Vendor] [71].
 
-**How little is worth reading.** XDigestly, a reading tool, sorted 700+ X Articles in April. It rated about 26% worth reading and 56% "competent, forgettable" [Vendor, Older] [72].
+**How little is worth reading.** XDigestly, a reading tool, has four AI agents score X Articles. By April they had rated about 26% of 700+ worth reading and 56% "competent, forgettable". Only about 1.8% were clear AI slop [Vendor, Older] [72]. These are machine scores, not readers' votes.
 
-**What readers and critics call out:**
+**What critics, and one rating tool, call out:**
 
 | What they notice | Who said it |
 | --- | --- |
-| Every section is the same size and shape | XDigestly [72] |
+| Every section is built the same way ("uniform section structure") | XDigestly [72] |
 | Hedging, vague openers and office words ("delve", "robust", "pivotal") | XDigestly [72] |
 | No first-hand detail at all | XDigestly [72]. Our own count agrees |
 | Big claims with no data. "He gives no actual data" and "a masterpiece of hype, written in the style of the old direct marketing campaigns" | Gary Marcus on Shumer's essay [73] |
 | A hidden sales pitch. "It reads at times like a sales pitch" | Paulo Carvao in Forbes, quoted on Wikipedia [44] |
-| Copying a famous format until it becomes a joke | Koe's "in 1 day" title became a meme [38] |
+| Copying a famous format until it becomes a joke | Koe's writing style became a meme, with many imitations [38] |
 | The format itself. "These ugly ass Articles have got to go" | The headline of an Article that itself went "moderately viral", reported by Business Insider in January [Older] [74] |
 
 **Platforms are acting on it.** More than one million people pressed LinkedIn's "seems like AI slop" button in its first two weeks, and LinkedIn says views of what it classes as AI slop fell 40% in a few weeks [Press] [75]. X cut payouts for clickbait in April and for automated content in September.
 
 **"Hand-written" is now a selling point.** @aiedge_ ends a 1.9M-view guide with "all my content is hand-written, based on how I'm actually using AI (no AI slop)".
 
-**Using AI openly can still work.** "Written by Bilal Ahmad and Claude. Yes, Claude co-wrote this one." opened a piece with 318,000 views. Shumer told Business Insider that AI helped write his essay [76].
+**Using AI openly can still work.** "Written by Bilal Ahmad and Claude. Yes, Claude co-wrote this one." opened a piece with 318,000 views, though it was saved at only 1.6 per 1,000. Shumer told Business Insider that AI helped write his essay [76].
 
 **Our rule.** AI may find sources, check numbers, draft, draw and edit. James must supply what a model cannot: the test, the screenshot, the mistake, the opinion and the name. Every Article ends with a short note, for example: "How this was made: I ran the test and wrote the conclusions. AI helped with research, drafting and charts." On Medium, move the note to the top. Some readers of its policy say disclosure has to come early, which I could not confirm.
 
@@ -879,14 +884,14 @@ James's X account is probably close to new. The operator-notes schedule has no X
 | Account | What happened | Source |
 | --- | --- | --- |
 | About 2,300 followers (@stanleybystan) | One Article: 19,383 views and 513 saves, or 26 per 1,000. A later one: 143,000 views and 1,800 saves after two days | [4, 3] |
-| About 3,700 followers (Yang's client) | Four Articles before the big one: 4,000 to 52,000 views, the last of them 5,100. Then 946,000 in about a day, with a push from a 105,000-follower account | [Vendor] [49] |
+| About 3,700 followers (Yang's client) | Four Articles before the big one: 4,000 to 52,000 views, the last of them 5,100. Then 946,000 in about a day, with a push from a 105,000-follower account | [Vendor] [49, 5] |
 | 4,578 followers (Bianca Bell-Chambers) | 90,920 views and only 51 saves: seen, not kept | [Vendor] [4] |
 | @zaimiri | 5,117 and 6,991 views, with 30 and 34 saves per 1,000: small, loved, and a good target for us | [Vendor] [4] |
 | @ryangrowthh | 9,001 views and 267 saves by midday on launch day: 30 per 1,000 | [Vendor] [4] |
 | @BuildingWaves | 22,464 views and 278 saves, or 12 per 1,000. Seven steps, each with a prompt to copy | [Vendor] [4] |
 | 156,000 followers (Tim Denning) | 16,800 to 64,300 views on career and money pieces | [Index] [40] |
-| 181,000 followers (Shruti Mishra) | 13 Articles, middle of 11,052 views. 15% passed 50,000, against 10% of all her posts. Her verdict: "Articles are the save format, not the reach format." | [Vendor] [50] |
-| Average X post across 1.1M posts | 2,711 views | 2025 data [Vendor, Older] [77] |
+| 181,000 followers (Shruti Mishra) | 13 Articles, middle of 11,052 views. Two of the 13 (15%) passed 50,000, against 10% of all her posts. Her verdict: "Articles are the save format, not the reach format." | [Vendor] [50] |
+| Average X post across 1.1M posts | 2,711 views. This is a mean, so a few big posts pull it up | 2025 data [Vendor, Older] [77] |
 
 Three of the best small save rates (@zaimiri, @ryangrowthh, @stanleybystan) are guides to writing on X, a topic whose readers save a lot. Do not expect 30 per 1,000 in our lanes.
 
@@ -907,16 +912,17 @@ Do not judge the lane on five Articles. Do not buy reach. The hollow pieces in s
 - **UNVERIFIED:** free accounts can publish Articles since 6 December 2026. One post and one blog say so. X's help page does not.
 - **UNVERIFIED:** whether a mobile composer has shipped.
 - **UNVERIFIED:** the 25-image cap, the exact title maximum, and the body limit inside X's own composer.
-- **UNVERIFIED:** whether tables and code blocks work in the web composer as they do in X's API document.
-- **UNVERIFIED:** what "automated means" covers in the payout rules, and whether the $8 Plus plan counts as "Premium or higher" for payouts.
+- **UNVERIFIED:** whether tables, code blocks and dividers work in the web composer as they do in X's API document. Tool makers disagree with it.
+- **UNVERIFIED:** what "automated means" covers in the payout rules.
 - **UNVERIFIED:** the API price for publishing an Article.
-- **UNVERIFIED:** how much weight X now gives to predicted time spent.
+- **UNVERIFIED:** how much predicted time spent moves the final score, and which of the text models in X's code is live.
 - **UNVERIFIED:** Linares's 3.8M views (his claim) and Bloom's 3.7M (seen in one of two index checks).
 - **UNVERIFIED:** any income figure in a title or an opening line. All are the authors' own claims.
+- **UNVERIFIED by the second check:** view counts on X posts that were read only through a search index [31, 33, 35, 39, 40, 41], and Medium's rules [58, 59]. Those pages block scripts, and the search budget ran out. X's help pages and X Business [1, 12, 25, 55] could only be read through the index, never directly.
 - **Not found:** an independent study of Article reach for accounts under 5,000 followers, a second X Article prize, and a general check of the tracker's counts against X's own analytics. Two counts fit outside figures closely (sections 2 and 7). The rest are untested.
 - **Thin evidence:** English career Articles by small accounts, and crypto Articles with strong saves.
 - **Not covered here:** Singapore's rules on financial advice and on promoting crypto to the public. The policy track must clear lanes 2 and 3 before anything goes live. This file assumes no personal advice, no buy or sell calls, no real account on screen, and no employer information.
-- **One gap in the method:** the first-hand proof count and the cover comparison were done by one person looking once.
+- **Gaps in the method:** the first-hand proof count has been read twice, and the size of the gap moved each time. The cover comparison is one person looking once at 38 covers. Most of the sample came out before the October ranking change.
 
 ## 16. Sources
 
@@ -935,13 +941,13 @@ All accessed on 23 December 2026. "Index" means read through a search engine's c
 | 9 | Top Articles page removed | 8 January 2026 | https://piunikaweb.com/2026/01/08/x-premium-top-articles-removed-ios-media-preview-toggle-missing/ | Press, Older | 2026-12-23 |
 | 10 | Prize winner and account history | $1M to @beaverd; history of racist posts | https://www.nbcnews.com/tech/internet/x-pays-1-million-prize-creator-history-racist-posts-rcna257768 | Press, Older | 2026-12-23 |
 | 11 | Prize pool and split | $2.15M total: $1M, $500,000, $250,000 and four at $100,000 | https://www.odaily.news/en/post/5209203 | Press, Older | 2026-12-23 |
-| 12 | X on weighting Articles | "may weight formats like Articles more heavily than short-form content"; payout pool more than doubled | https://business.x.com/en/blog/creator-updates-and-article-contest-replacement | X, Index, Older | 2026-12-23 |
+| 12 | X on paying more for Articles | Under Revenue Sharing, it "may weight formats like Articles more heavily than short-form content"; payout pool more than doubled | https://business.x.com/en/blog/creator-updates-and-article-contest-replacement | X, Index, Older | 2026-12-23 |
 | 13 | Listen button; growth of Articles | 18 times in three months; iOS, English, popular Articles | https://roboin.io/article/en/2026/03/07/x-launches-listen-feature-on-ios-to-read-articles-aloud-with-grok-voice/ | Press, Older | 2026-12-23 |
 | 14 | Automatic translation of posts | Global from 7 April 2026 | https://techcrunch.com/2026/04/08/x-is-rolling-out-automatic-translation-and-photo-editing-powered-by-grok/ | Press, Older | 2026-12-23 |
 | 15 | Same change, second report | 7 April 2026 | https://piunikaweb.com/2026/04/07/x-grok-auto-translate-global-rollout-ios-video-tab-redesign/ | Press, Older | 2026-12-23 |
 | 16 | April payout cuts; new programme | Aggregators and "clickbait" accounts paid less from April 2026 | https://techcrunch.com/2026/08/08/x-replaces-misaligned-revenue-sharing-program-with-original-content-rewards/ | Press | 2026-12-23 |
 | 17 | Articles API launch | 11 June 2026: draft and publish endpoints | https://docs.x.com/changelog | X, Older | 2026-12-23 |
-| 18 | Ranking weights, 48-hour filter, small-account lift, October updates, fields the model reads | Version of 23 December 2026 (commit 7e15606). Copy link 20.0, quote 7.0, reply 5.0, like 0.708, not interested -61.8, report -234.0; 172,800-second age limit; 50,000-follower cap | https://github.com/xai-org/x-algorithm | X | 2026-12-23 |
+| 18 | Ranking weights, 48-hour filter, small-account lift, October updates, fields the model reads | Version of 23 December 2026 (commit 7e15606). Post a video 25.0, copy link 20.0, quote 7.0, reply 5.0, like 0.708, not interested -61.8, report -234.0; 172,800-second age limit; 50,000-follower cap | https://github.com/xai-org/x-algorithm | X | 2026-12-23 |
 | 19 | Revenue sharing replaced | Ended 7 September; new programme open from 8 September 2026 | https://thenextweb.com/news/x-original-content-rewards-program-revenue-sharing-ends | Press | 2026-12-23 |
 | 20 | New plan names and prices | Plus $8, Premium $30, Super $100, Ultra $200 a month (US), 13 October 2026 | https://propakistani.pk/2026/10/13/x-launches-unified-ai-subscription-with-grok-cursor-and-x-premium/ | Press | 2026-12-23 |
 | 21 | Video tools and larger galleries | Up to 20 photos and videos per post; 25 November 2026 | https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/ | Press | 2026-12-23 |
@@ -957,20 +963,20 @@ All accessed on 23 December 2026. "Index" means read through a search engine's c
 | 31 | Ten-year investing Article and its promotions | 2.1M views in the index; 3.8M by his own claim on 3 December | https://x.com/alc2022/status/2128498910289408056 | X post, Index | 2026-12-23 |
 | 32 | Two Articles one day apart | 16,200 and 226,000 views | https://x.com/HolySmokas/status/2043355068301554166 | X post, Index | 2026-12-23 |
 | 33 | Deutscher's investing Articles | 127,100 for the Robinhood guide; 311,700 for the post pushing the analyst guide | https://x.com/milesdeutscher/status/2083326345040548224 | X post, Index | 2026-12-23 |
-| 34 | Accuracy of viral trading posts | 61% of trade calls in 50 viral posts lost money, January 2026 | https://www.daytrading.com/about-us/media/x | Vendor, Older | 2026-12-23 |
+| 34 | Accuracy of viral trading posts | Average 61% loss rate across six kinds of flawed post, judged at the same day's close; 50 posts, January 2026 | https://www.daytrading.com/about-us/media/x | Vendor, Older | 2026-12-23 |
 | 35 | Article on cryptography fears | 41,200 views, 8 October 2026 | https://x.com/hosseeb/status/2108234053023645777 | X post, Index | 2026-12-23 |
 | 36 | Eulogy for Bitcoin Maximalism | 22 August 2026; no view count found | https://x.com/nic_carter/status/2091197072145777042 | X post | 2026-12-23 |
 | 37 | Tokenised stock Article | 17 July 2026; no view count found | https://x.com/DennehyNiall/status/2078051382146293916 | X post | 2026-12-23 |
-| 38 | Koe's reach, income and audience | 150M views in a week; $4,495 in 14 days; 750K X followers | https://www.techflowpost.com/en-US/article/29995 | Press, Older | 2026-12-23 |
+| 38 | Koe's reach, income and audience | 150M views in a week; $4,495 from X over 14 days for the whole account; 750K X followers | https://www.techflowpost.com/en-US/article/29995 | Press, Older | 2026-12-23 |
 | 39 | Bloom's birthday Article | 3.7M views in one index reading; 1M followers | https://x.com/SahilBloom/status/2010376554199572482 | X post, Index, Older | 2026-12-23 |
 | 40 | Denning's career and money Articles | 16,800; 36,200; 64,300. Short post 398,200 | https://x.com/Tim_Denning/status/2082784910784238030 | X post, Index | 2026-12-23 |
 | 41 | Evans: Article against short posts | 2,742 against 474,600 and 506,000 | https://x.com/EthanEvansVP/status/2074566930414055811 | X post, Index | 2026-12-23 |
-| 42 | Koe's reach, second report | 150M views in a week | https://www.odaily.news/en/post/5208841 | Press, Older | 2026-12-23 |
+| 42 | Koe's reach, a copy of the report in [38] | 150M views in a week | https://www.odaily.news/en/post/5208841 | Press, Older | 2026-12-23 |
 | 43 | Analysis of Koe and of X's code | 283M views and 1.1M saves; 12 Articles, 39.8M views, median 2.3M; 7 of 12 began as short posts; 407,000 then 5.4M | https://x.com/stanleybystan/status/2128192595906244653 | Vendor | 2026-12-23 |
-| 44 | Shumer's essay and criticism | 80M+ views; nearly 5,000 words; Forbes quote | https://en.wikipedia.org/wiki/Something_Big_Is_Happening | Reference, Older | 2026-12-23 |
+| 44 | Shumer's essay and criticism | "Reportedly" more than 80M views; Forbes quote | https://en.wikipedia.org/wiki/Something_Big_Is_Happening | Reference, Older | 2026-12-23 |
 | 45 | Citrini's reach, lower figure | 24.4M views | https://forklog.com/en/news/citrini-research-predicts-economic-collapse-due-to-ai | Press, Older | 2026-12-23 |
 | 46 | Citrini's reach, higher figure | 27M+ views | https://www.kucoin.com/news/flash/citrini-report-sparks-market-panic-and-widespread-debate-on-ai-driven-economic-risks | Vendor, Older | 2026-12-23 |
-| 47 | What the prize winners had in common | "None of the winning articles were pure opinion pieces."; winner had about 45M views | https://www.htx.com/en-in/news/x-offers-1-million-reward-for-great-articles-what-kind-of-co-opzPhXgo/ | Vendor, Older | 2026-12-23 |
+| 47 | What the prize winners had in common (another translation of the report in [11]) | "None of the winning articles were pure opinion pieces."; winner had about 45M views | https://www.htx.com/en-in/news/x-offers-1-million-reward-for-great-articles-what-kind-of-co-opzPhXgo/ | Vendor, Older | 2026-12-23 |
 | 48 | YouTube title patterns | More than 4M videos from 2026; how-to 1.07, questions 0.82, "turning X into Y" over 3 | https://vidiq.com/research/youtube-title-formulas-study/ | Vendor | 2026-12-23 |
 | 49 | Same-account comparisons and promotion | 5,100 then 946,000 views and 17,000 saves; 4,300 against 49,600; 253,600 then 7,200; quote post 562,700 | https://jayyang.substack.com/p/how-to-write-a-viral-x-article | Vendor | 2026-12-23 |
 | 50 | 393 posts by one 181,000-follower writer | 13 Articles: median 11,052 views, 15% past 50,000 | https://postey.ai/how-to-go-viral-on-x | Vendor | 2026-12-23 |
@@ -979,7 +985,7 @@ All accessed on 23 December 2026. "Index" means read through a search engine's c
 | 53 | Best times by industry | Financial services 8:00 to 13:00; technology 11:00 to 16:00 | https://sproutsocial.com/insights/best-times-to-post-on-twitter/ | Vendor, Older | 2026-12-23 |
 | 54 | Text of each launch post | 120 of 130 readable launch posts are bare cards | https://publish.twitter.com/oembed?url=https://x.com/addyosmani/status/2128026328871952420 | X, Measured | 2026-12-23 |
 | 55 | Payout rules | 500 verified followers, 500,000 verified Home views in 90 days, $30 minimum, exclusions, Singapore listed | https://help.x.com/en/using-x/original-content-rewards | X, Index | 2026-12-23 |
-| 56 | Substack links on X | 24% fewer likes (p=0.02), 23% fewer views (p=0.16) | https://kucharski.substack.com/p/how-much-does-x-suppress-substack | Blog test, Older | 2026-12-23 |
+| 56 | Substack links on X | Three pairs of posts: 24% fewer likes (p=0.02), 23% fewer views (p=0.16) | https://kucharski.substack.com/p/how-much-does-x-suppress-substack | Blog test, Older | 2026-12-23 |
 | 57 | LinkedIn links | 3.1M matched posts: card -28%, link in text -16%, own comment +15% impressions | https://buffer.com/resources/data-linkedin-links/ | Vendor | 2026-12-23 |
 | 58 | Medium import and canonical links | Import tool sets the original as canonical | https://help.medium.com/hc/en-us/articles/360033930293-Set-a-canonical-link | Platform, Index | 2026-12-23 |
 | 59 | Medium AI rules | No paywall for AI-generated writing; undisclosed AI text gets network-only reach | https://help.medium.com/hc/en-us/articles/22576852947223 | Platform, Index | 2026-12-23 |
@@ -987,20 +993,22 @@ All accessed on 23 December 2026. "Index" means read through a search engine's c
 | 61 | Article fields in X's API document | Title minimum 1, no maximum; no body limit stated (v2.175) | https://api.x.com/2/openapi.json | X | 2026-12-23 |
 | 62 | Limits seen by a publishing tool | Title 100 characters; body 25,000 by its route; 10 actions a day; 5:2 cover | https://posteverywhere.ai/blog/post-articles-to-x | Vendor | 2026-12-23 |
 | 63 | Body limit | About 100,000 characters, roughly 15,000 words; written on desktop | https://www.unfollr.com/blog/twitter-articles-long-form-guide | Vendor | 2026-12-23 |
-| 64 | Formatting X's API accepts | Two heading levels; bold, italic, strikethrough; lists; quotes; dividers; code and tables to 10,000 weighted characters; LaTeX | https://docs.x.com/x-api/articles/create-draft-article | X | 2026-12-23 |
-| 65 | Tool support for Articles | Video and GIFs yes; no native tables; scheduling (29 July 2026) | https://support.typefully.com/en/articles/15887300-x-articles-support-in-typefully | Vendor | 2026-12-23 |
+| 64 | Formatting X's API accepts | Two heading levels; bold, italic, strikethrough; lists; quotes; dividers; code and tables to 10,000 weighted characters per Article; LaTeX | https://docs.x.com/x-api/articles/create-draft-article | X | 2026-12-23 |
+| 65 | Tool support for Articles | Video and GIFs yes; no code blocks, dividers or nested lists; scheduling (29 July 2026) | https://support.typefully.com/en/articles/15887300-x-articles-support-in-typefully | Vendor | 2026-12-23 |
 | 66 | Media limits | Images 5 MB; GIFs 15 MB; JPG, PNG, GIF, WEBP | https://docs.x.com/x-api/media/quickstart/best-practices | X | 2026-12-23 |
 | 67 | What the Articles API can do | Draft and publish only | https://docs.x.com/x-api/articles/introduction | X | 2026-12-23 |
 | 68 | API prices | No line for Articles | https://docs.x.com/x-api/getting-started/pricing | X | 2026-12-23 |
-| 69 | Payout programme details | Eligibility, appeals, two-weekly payment | https://circleboom.com/blog/x-original-content-rewards/ | Vendor | 2026-12-23 |
-| 70 | What X really pays | 39 payouts by 27 creators: median $0.89 per 1,000 verified views; 1M views is about $36 to $160 | https://contentrewards.com/articles/how-much-does-x-pay-per-1000-views | Vendor | 2026-12-23 |
+| 69 | Payout programme details | Eligible plans, appeals, two-weekly payment | https://circleboom.com/blog/x-original-content-rewards/ | Vendor | 2026-12-23 |
+| 70 | What X really pays | 39 payouts by 27 creators, tallied by the payout tool Postmoderno: median $0.89 per 1,000 verified views, range $0.07 to $4.82; 1M views works out at about $36 to $160 | https://contentrewards.com/articles/how-much-does-x-pay-per-1000-views | Vendor | 2026-12-23 |
 | 71 | Share of AI-made long posts | Close to half of long-form articles on X AI-made or AI-assisted; over 250 words, 29% fully AI on X and 41% on LinkedIn; April to June 2026 | https://the-decoder.com/linkedin-is-the-undisputed-king-of-long-form-ai-slop-according-to-a-study-spanning-five-platforms/ | Press on vendor data | 2026-12-23 |
-| 72 | Quality of 700+ Articles | 26% worth reading, 56% forgettable; list of tells (8 April 2026) | https://xdigestly.app/blog/dead-internet-x-articles-ai-slop/ | Vendor, Older | 2026-12-23 |
+| 72 | Quality of 700+ Articles | Scored by four AI agents: 26% worth reading, 56% forgettable, about 1.8% clear slop; list of tells (8 April 2026) | https://xdigestly.app/blog/dead-internet-x-articles-ai-slop/ | Vendor, Older | 2026-12-23 |
 | 73 | Criticism of Shumer's essay | Two quotes, February 2026 | https://garymarcus.substack.com/p/about-that-matt-shumer-post-that | Commentary, Older | 2026-12-23 |
 | 74 | Reader dislike of the format | Headline of a "moderately viral" Article; the contest "has created a glut of articles" (January 2026) | https://www.businessinsider.com/x-elon-musk-twitter-articles-feature-content-million-dollars-2026-1 | Press, Older | 2026-12-23 |
 | 75 | LinkedIn slop button | 1M+ clicks in two weeks; views of what LinkedIn classes as AI slop down 40% in a few weeks | https://fortune.com/2026/08/25/1-million-people-clicked-linkedin-ai-slop/ | Press | 2026-12-23 |
-| 76 | Shumer on using AI | AI helped write the essay | https://www.businessinsider.com/matt-shumer-interview-ai-something-big-is-coming-essay-2026-2 | Press, Older | 2026-12-23 |
-| 77 | Average X post | 2,711 impressions across 1,123,528 posts (2025 data) | https://metricool.com/x-twitter-statistics/ | Vendor, Older | 2026-12-23 |
+| 76 | Shumer on using AI | AI helped write the essay; nearly 5,000 words | https://www.businessinsider.com/matt-shumer-interview-ai-something-big-is-coming-essay-2026-2 | Press, Older | 2026-12-23 |
+| 77 | Average X post | Mean of 2,711 impressions across 1,123,528 posts (2025 data) | https://metricool.com/x-twitter-statistics/ | Vendor, Older | 2026-12-23 |
+| 78 | Tables in Articles | Says Articles "do not support native Markdown tables"; its tool turns them into images (8 December 2026) | https://youmind.com/blog/x-articles-formatting-image-sizes-and-markdown-export-guide | Vendor | 2026-12-23 |
+| 79 | Scheduling an Article | "X has no native scheduler for Articles"; the tool offers one | https://opentweet.io/how-to/write-an-x-article | Vendor | 2026-12-23 |
 
 ## Appendix: the full sample
 
@@ -1143,3 +1151,41 @@ date,author,slug,post_id,views,likes,saves,saves_per_1000,words,headings,images,
 2026-02-14,OpenAIDevs,codex-ai-moving-fast,2022763675233456205,229000,2200,0,0.00,28,0,0,B,2193
 2026-02-01,dontbesilent,claude-code-content-workflow-guide,2017963276131598428,547000,1800,3700,6.76,1286,12,2,B,3317
 ```
+
+## Verification log
+
+Checked on 23 December 2026 UTC (24 December in Singapore). A second researcher opened the sources again and tried to prove each claim wrong. "Confirmed" means the source says it, with the same unit and base. "Corrected" and "Softened" mean the text above was changed. "Removed" means it did not hold up. "UNVERIFIED" means do not use it as fact.
+
+| Claim | Verdict | Source checked |
+| --- | --- | --- |
+| No bonus for Articles, no body text read, first 200 characters of the title | Confirmed, with detail added. Two newer text models stop at 200 characters. An older one reads the whole title and the pictures. The code does not say which is live | [18], own copy of the code (7e15606, still the latest version) |
+| Weights: link copy 20.0, quote 7.0, reply 5.0, like 0.7 | Confirmed. The table had left out the largest positive weight (25.0, posting a video) and set a time weight beside the others. Both fixed | [18] |
+| Each extra post in a feed is worth half the one before | Corrected. X's formula gives about 63%, 44% and 34%, never under 25%. No rule in hours | [18], [50] |
+| The link-copy weight went from 20 to 0 and back in November | Removed. Only a back-up settings file changed. The main ranker stayed at 20 | [18], code history |
+| Posts past 48 hours leave For You, and only a quote brings an Article back | First half confirmed. Second half corrected: a fresh repost also passes, for the reposter's followers | [18] |
+| Small-account lift to about position 16 | Confirmed. One place per feed load, shared by every eligible account, in a language the reader knows | [18], [28] |
+| X "may weight formats like Articles more heavily" | Corrected. Real words, but about pay under a programme that ended on 7 September | [12], index copy |
+| Views and saves are unrelated (0.04) | Corrected. 0.04 is views against the save rate. Against the number of saves it is 0.58 | Appendix, recounted |
+| Views, likes and saves in the tables | Confirmed for the 24 headline pieces, read again live. No mismatch | [3] |
+| 1,500 to 2,499 words saves best (3.35) | Softened. The figure is right, but the longer bands cannot be told apart from it. The step at 1,500 words holds | Appendix, chance tests |
+| First-hand proof: 22 of 42 against 8 of 42 | Softened. A blind second reading gave 17 against 4 (strict) and 22 against 14 (loose) | Sample texts |
+| Numbers appear 21 times per 1,000 words against 12 | Removed. Eight ways of counting gave no reliable gap | Sample texts |
+| First-person titles pull saves | Removed. 2.7 against 2.2 is well within luck, as is every other save-rate gap by title | Appendix |
+| 120 of 130 launch posts are bare cards | Confirmed, post by post | [54] |
+| 26 of 28 covers are 5:2, and low-save covers are crowded | Extended to 123 of 134. "Crowded" softened to about half | Tracker's cover copies |
+| Payout rules, and Singapore on the list | Confirmed. The new Plus, Premium, Super and Ultra plans all qualify, and the rules must be kept up | [55] index copy, [69], [19] |
+| A million views pays $36 to $160 | Softened. A worked example, not an observed payout | [70] |
+| 5,100 then 946,000 views and 17,000 saves in about 24 hours, about 3,700 followers | Confirmed. The 105,000 followers come from [5], not [49] | [49], [5] |
+| 181,000 followers: 13 Articles, median 11,052, 15% past 50,000 | Confirmed. 15% is two pieces | [50] |
+| Same writer, 16,200 then 226,000 views, because of the title | Views confirmed. The cause is softened: near-identical and plainer titles later got 115,900 and 122,800 | [32], index copy |
+| IBKR guide 408,000 views and 1,900 saves; a 680,000-follower account in English | Confirmed | [3], [5] |
+| Koe: 150M views in a week; the Article earned $4,495 | Views confirmed from one report, not two. The money was for his whole account | [42], [38] |
+| Shumer: 80M+ views by 17 February | Softened to "reportedly". The date was only when a source was opened | [44], [76] |
+| View counts have left the main feed | Confirmed. They still show inside a post, and no date was given for likes and replies | [26], [27] |
+| Close to half of long Articles are AI-made or AI-assisted | Confirmed. The scan covers what the extension's users browsed, not a random sample | [71] |
+| XDigestly: 26% worth reading, 56% forgettable | Softened. Scored by four AI agents, not by readers | [72] |
+| 61% of viral trade calls lost money | Softened. An average across six kinds of flawed post, judged at the same day's close | [34] |
+| Code and tables up to 10,000 characters each; two tool makers say no tables | Corrected. The limit is 10,000 per Article. One tool maker says no tables. The other says no code blocks, dividers or nested lists | [64], [78], [65] |
+| Substack links cost 24% of likes on X | Softened. One author, three pairs of posts | [56] |
+| X gives authors no read count and no finish rate | Softened. True of X's API document. The app's own analytics screen was not checked | [2] |
+| View counts read only through a search index [31, 33, 35, 39, 40, 41], and Medium's rules [58, 59] | UNVERIFIED by this check. The pages block scripts and the search budget ran out | None |

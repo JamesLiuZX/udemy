@@ -1,0 +1,32 @@
+file,rows,what_it_holds,suggested_chart,retrieved
+13-stablecoin-supply-history.csv,428,"Total stablecoin supply, weekly since 2019, plus the peak days and the dates in the table of section 3","Area chart: USDT, USDC, all others. Mark May 2022, March 2023, 17 May 2026",2026-12-23
+13-stablecoin-split.csv,26,"The 25 largest stablecoins on 23 December 2026, plus all others. Coins with no market price are left out, as in the tracker total",Bar chart or treemap: two coins hold about 85%,2026-12-23
+13-treasury-holders.csv,22,"Largest foreign holders of US Treasuries, with Tether placed beside them","Horizontal bars, all grey, Tether in the accent colour",2026-12-23
+13-stablecoin-volume-monthly.csv,84,"Monthly stablecoin transfers: total, adjusted, and payments (Visa and Allium)","Three nested bars, then zoom in until the payments bar becomes visible",2026-12-23
+13-volume-claims-compared.csv,12,The same activity measured in different ways,"One bar per claim on a log scale, or a set of nested squares",2026-12-23
+13-tokenised-assets-by-class.csv,13,"Tokenised assets by class: tokens that can move, and records on a ledger",Two panels at the same scale. The repo bar breaks the axis: say why,2026-12-23
+13-tokenised-growth-points.csv,10,Dated size points from regulators and one live tracker,Points joined by a line for the IOSCO and RWA.xyz series only. Do not join the IMF point: different method,2026-12-23
+13-tokenised-treasury-funds.csv,19,Largest tokenised US Treasury products,Ranked bars with the issuer as the label,2026-12-23
+13-tokenised-stock-platforms.csv,10,"Tokenised stock platforms by value, with our reading of what each one sells","Bars grouped by the box column, not by brand",2026-12-23
+13-tokenised-stock-underlyings-networks.csv,12,What the stock tokens track and where they live,Two small bar charts,2026-12-23
+13-stock-token-rights-matrix.csv,11,"Who owes you what, for eleven ways to hold one share","The hero table: one row per product, colour only the answers no and partly",2026-12-23
+13-who-is-paid-when-a-firm-fails.csv,4,"What each queue got back when a broker failed, and an app that has just failed","Two blocks of 100 squares: 100 filled, 41 filled. Leave the last row as an empty block with a question mark",2026-12-23
+13-who-holds-the-switch.csv,11,"Who can stop, pause or take back a token: ten tokens, read from the code, the live record or the legal paper",Ten rows of three light switches. Set the code words in the mono face and leave them exactly as written,2026-12-23
+13-dividend-in-a-token.csv,3,"How the last dividend reached three stock tokens, read from the public chain and checked against the companies own dates","Two clocks. The number on the token rolls first, the cash lands in the broker account later",2026-12-23
+13-word-test.csv,10,"How often eight search words appear in ten legal papers, and the word that lands on the sentence that matters (our count)",A search box with a counter. Type each word into each paper and let the number roll,2026-12-23
+13-hours-open-per-week.csv,6,"How many hours a week you can trade one US share, by route (our arithmetic from published hours)","One week drawn as 168 squares. Fill them route by route: 32.5, 80, 115, 168",2026-12-23
+13-tokenised-gold.csv,7,"Gold tokens: size, minimums, fees, delivery","Table with three products, then a scale zoom to all investment gold",2026-12-23
+13-depegs-and-failures.csv,11,"Eleven failures, by cause","Group by the what_broke column: no backing, backing stuck, backing fell, key stolen, thin market, paperwork false",2026-12-23
+13-depeg-price-paths.csv,344,Daily prices through six depegs,Small multiples on one scale from 0 to 1. Daily data misses the worst minutes: USDC shows 0.961 and touched 0.86,2026-12-23
+13-who-earns-the-yield.csv,11,Where the interest on a stablecoin goes,"One flow from 3.50 into two pipes. The third pipe, to the holder, is dry",2026-12-23
+13-issuer-reserves.csv,18,What sits behind USDC and USDT,"Two stacked columns side by side, same order of items",2026-12-23
+13-cost-of-sending-200.csv,8,"What a central bank paid to send 200 dollars by stablecoin, step by step (24 and 26 March 2026)","Stacked bars, one per route. Colour the chain leg: it is nearly invisible",2026-12-23
+13-cost-benchmarks.csv,12,"Average cost of sending money, old and new",Dot plot with the 3 pct target as a line,2026-12-23
+13-settlement-timeline.csv,18,"One share, step by step, on the old rail and three token rails",Two lanes with a shared clock. Hide the empty steps: the gap is the story,2026-12-23
+13-dollar-journey.csv,11,"One dollar inside a stablecoin, and 200 dollars from Italy to Brazil",Storyboard for the follow the dollar film,2026-12-23
+13-regulation-timeline.csv,31,"Rules and launches, past and ahead",Horizontal timeline with today marked,2026-12-23
+13-stablecoin-rules-compared.csv,5,What five places make a stablecoin issuer promise,Five clocks: how long the issuer may take to pay you back,2026-12-23
+13-stablecoin-monthly-change.csv,83,"Change in total stablecoin supply, month by month since 2020 (our count from the DefiLlama daily series)",Bars above and below zero. Colour May 2022 and November 2026,2026-12-23
+13-mica-emt-issuers.csv,26,"Issuers of e-money tokens on the EU register, updated 22 December 2026",Map of Europe or a simple list. Tether is not on it,2026-12-23
+13-size-comparison.csv,10,Tokens beside the markets they copy,Zoom out: one square inside the next,2026-12-23
+13-companies-that-objected.csv,67,"The 67 companies that told the first exempt US stock token venue not to list their shares, in the order of its public notice of 20 November 2026","Sixty-seven envelopes, or a wall of name plates. The last column marks 20 names most viewers know (our choice)",2026-12-23

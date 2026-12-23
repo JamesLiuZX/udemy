@@ -1,0 +1,12 @@
+who,period,item,usd_m,share_pct,note,source_url,retrieved
+Circle,Q3 2026,Income earned on the reserves,658.0,100.0,company report,https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Circle,Q3 2026,Paid to distributors and other direct costs,412.0,62.6,company report,https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Circle,Q3 2026,Kept by Circle before its own running costs,246.0,37.4,subtraction,https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Circle,Q3 2026,Paid by Circle to people who hold the coin,0.0,0.0,no such payment in the report; US law forbids it from 18 January 2027,https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Coinbase,Q3 2026,Stablecoin revenue,306.9,100.0,secondary analysis of the filing,https://sec-api.io/insights/coinbase-coin-q3-2026-earnings-sec-filing-analysis,2026-12-23
+Coinbase,Q3 2026,Rewards paid to customers,129.2,42.1,secondary analysis of the filing,https://sec-api.io/insights/coinbase-coin-q3-2026-earnings-sec-filing-analysis,2026-12-23
+Tether,Q3 2026,Net operating profit,1500.0,,company report,https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/,2026-12-23
+Per 100 usd of USDC held for a year,at the Q3 2026 rate,Income on the reserve,3.5,100.0,"usd, not millions; our arithmetic",https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Per 100 usd of USDC held for a year,at the Q3 2026 rate,To distributors,2.19,62.6,"usd, not millions; our arithmetic",https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Per 100 usd of USDC held for a year,at the Q3 2026 rate,"To Circle, before its costs",1.31,37.4,"usd, not millions; our arithmetic",https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23
+Per 100 usd of USDC held for a year,at the Q3 2026 rate,"To the holder, from the issuer",0.0,0.0,"usd, not millions",https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results,2026-12-23

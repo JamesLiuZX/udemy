@@ -1,0 +1,12 @@
+token,network,stop_one_wallet,stop_everybody,take_it_or_destroy_it,the_words_in_the_code_or_paper,read_from,source_url,retrieved
+USDT,Ethereum,yes,yes,yes,addBlackList; pause; destroyBlackFunds,code,https://repo.sourcify.dev/1/0xdAC17F958D2ee523a2206206994597C13D831ec7,2026-12-23
+USDC,Ethereum,yes,yes,no line for it in this version,blacklist; pause,code,https://repo.sourcify.dev/1/0x43506849D7C04F9138D1A2050bbF3A0c054402dd,2026-12-23
+PAXG (gold),Ethereum,yes,yes,yes,freeze; pause; wipeFrozenAddress,code,https://repo.sourcify.dev/1/0x7da4c5d9eCa180A03765a6d27196F2A0380fa543,2026-12-23
+XAUT (gold),Ethereum,yes,no line for it in this version,yes,addToBlockedList; destroyBlockedFunds,code,https://repo.sourcify.dev/1/0x4C0d2c74A8D26f1E4F5653021c521F5471F9e566,2026-12-23
+Apple xStock,Solana,yes,yes,yes,freeze authority; pausable; permanent delegate,live record,https://explorer.solana.com/address/XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp,2026-12-23
+Apple (Ondo),Ethereum,yes,yes,"written in the code, but no wallet holds that key",isBlocked; isSanctioned; isTokenPaused; burn with BURNER_ROLE,code and live record,https://repo.sourcify.dev/1/0xebBcb2cEE51c2FeE4062c9C1270dcb98B0b22250,2026-12-23
+Apple (Ondo),Solana,yes,yes,no key for it,freeze authority; pausable,live record,https://explorer.solana.com/address/123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo,2026-12-23
+Robinhood Stock Tokens,,yes,yes,yes,"freezing, blocking, seizing, pausing",legal paper,https://www.asfromania.ro/uploads/articole/attachments/6a43794d45d17308227117.pdf,2026-12-23
+Coinbase certificates,,yes,yes,yes,"blacklist, freeze, and pause functions; freezing or confiscation",legal paper,https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf,2026-12-23
+Binance bStocks,,yes,yes,not stated in what we read,"blacklist, freeze and pause functions",legal paper,https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf,2026-12-23
+DTC tokens,,not stated in what we read,not stated in what we read,yes,claw-back and force transfer capabilities,company answer sheet,https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf,2026-12-23

@@ -1,27 +1,28 @@
 # The Udemy market and quality bar, December 2026
 
-Track 08. Researched 24 December 2026, Singapore time. Rules, news and company filings were opened and read that day, unless the sources table says otherwise. Udemy's own course pages are blocked, so their figures come from a search engine's copy.
+Track 08. Researched 24 December 2026, Singapore time. Rules, news and company filings were opened and read that day, unless the sources table says otherwise. Udemy's own course pages are blocked, so their figures come from a search engine's copy. A second reader checked the riskiest claims against their sources the same day and corrected the text. Section 14 lists what was checked and what changed.
 
 Tags such as [P1] point to the sources table in section 12. The other labels are explained at the end of section 1.
 
 ## 1. What this means for us
 
-1. **Do not submit the three finished courses as they are.** Udemy lists "Video content which is limited to a static image or presentation slide" as low quality [P3]. A stock synthetic voice was turned down in May 2026 as "not natural enough" [C1]. All three subtitles are over the 120-character limit and two titles are over 60.
-2. **Ask James to reopen one decision: his voice and his face.** In August 2026 he chose a stock synthetic voice and no camera. Udemy allows synthetic voice, but it restricts courses where "the instructor's role is not apparent" [P1]. The minimum fix is James on camera in the promo and the section openers, narrating in his own voice or in a clone of it that he approves. Then the screen fills the frame. A face window that never leaves also draws complaints [R1] [R2].
-3. **Move the AI sentence to the first line of every description.** Udemy's page now says "at the beginning" [P2]. Our docs, the new-course skill, `qc.py`, all three `course.yaml` files and two of this month's research files still put it last (section 2.2).
-4. **Build two flagships, one at a time. Do not build a library.** Udemy names fast, low-quality AI production as grounds for removal [P1]. About 6,300 new courses arrived every month in 2025 [M1], so one more average course is invisible.
-5. **The flagship we could own: "Claude for Investors".** YouTube has proved the demand: one guide to a Claude plus Interactive Brokers bot has 276,278 views [Y1]. Six searches of Udemy's index, and three more by Track 02, found no course that connects Claude to a brokerage account without code. Teach the process, never the pick.
-6. **The flagship that is safest to ship first: "Claude at Work".** It raises no financial-advice question. Aim for about six hours. The big ChatGPT and Claude courses run 19 to 45 hours, and learners complain about repetition, speed and shallow demos (section 5). The closest rival, "Claude AI for Work", has only about 600 ratings so far.
-7. **Crypto: one broad course, with stablecoins and tokenisation as its best sections.** Do not build a tokenisation-only course. Supply is tiny, but so is demand on Udemy: the largest tokenisation course has about 5,400 students.
-8. **Rebuild `ai-agents-for-work` and `ai-for-pms`. Add no other titles yet.** The most-rated AI product management course has only 1,190 ratings, and the general leader was first published in 2016. Move quickly: courses with nearly our angles appeared in late 2026, and none has more than a dozen ratings yet (section 10).
-9. **Win on clarity, motion and freshness, not on length.** One independent scorer gives 19 leading or rival courses a median of 8.0 out of 10 for depth and for practice, but 5.0 for clarity and 5.0 for being current [K2]. A two-hour course holds 103,844 ratings. I looked at 34 preview frames from 14 leading or rival courses: slides, crowded desktops and webcams. In none does animation explain an idea (section 6.4).
-10. **Treat Udemy as a shop window, not as the business.** Single-course revenue fell 30% in the first quarter of 2026 [M2]. A sale through our own link pays about 94% of the price. A sale Udemy finds pays about 36% [M5]. Make separate YouTube and X pieces for each course, because a paid course may not be free anywhere else [P12].
+1. **Do not submit the three finished courses as they are.** Udemy lists "Video content which is limited to a static image or presentation slide" as low quality [P3]. Ours are runs of still slides, so a reviewer could well see them that way (Judgement). One instructor reported in May 2026 that a lecture with a stock synthetic voice was turned down as "not natural enough" [C1]. All three subtitles are over the 120-character limit and two titles are over 60 [P13].
+2. **Ask James to reopen one decision: his voice and his face.** In August 2026 he chose a stock synthetic voice and no camera. Udemy allows synthetic voice, but it restricts courses where "the instructor's role is not apparent" [P1]. The safest minimum, in my judgement, is James on camera in the promo and the section openers, narrating in his own voice or in a clone of it that he approves. Udemy's pages do not say that a face is required, so let a Test Video decide (section 2.1). Then the screen fills the frame. A face window that never leaves also draws complaints [R1] [R2].
+3. **Move the AI sentence to the first line of every description.** Udemy's page now says "at the beginning" [P2]. Our docs, the new-course skill, `qc.py`, the three older `course.yaml` files and one of this month's research files still put it last. The new course, `courses/claude-at-work`, already has it both first and last (section 2.2).
+4. **Build two flagships, one at a time. Do not build a library.** Udemy says that using AI to "rapidly generate multiple low-quality courses" may lead to removal [P1]. More than 6,300 new courses arrived every month in 2025 [M1], so one more average course is easy to miss.
+5. **The flagship we could own: "Claude for Investors".** YouTube shows strong interest: one guide to a Claude plus Interactive Brokers bot has 276,278 views [Y1]. But the two biggest films build trading bots, so demand for a calm monitoring course is untested. Six searches of Udemy's index, three more by Track 02, and a check of 1,216 course titles on Comidoc found no course that connects Claude to a brokerage account without code. Teach the process, never the pick. Settle the name first: Anthropic wants to approve uses of its trademarks [A2] (section 10, concept 1).
+6. **The flagship that is safest to ship first: "Claude at Work".** It raises no financial-advice question. Aim for about six hours. Several big ChatGPT and Claude courses run 19 to 45 hours, and learners complain about repetition, speed and shallow demos (section 5). The rival closest in name, "Claude AI for Work", has only about 600 ratings so far. But a general Claude course for business users has 4,874, so we would not be alone (section 4.1).
+7. **Crypto: one broad course, with stablecoins and tokenisation as its best sections.** Do not build a tokenisation-only course. Supply is tiny, but so is demand on Udemy: the largest course on tokenised assets that I found has about 5,400 students.
+8. **Rebuild `ai-agents-for-work` and `ai-for-pms`. Add no other titles yet.** The biggest AI product management course has about 8,800 ratings, but it dates from 2020, before ChatGPT, and learners report missing the projects it promised (section 4.4). The general leader was first published in 2016. Courses with nearly our angles appeared during 2026, and none has more than a dozen ratings yet. That can mean an open shelf or little demand, so test before building (section 10).
+9. **Win on clarity, motion and freshness, not on length.** One independent scorer gives 19 leading or rival courses a median of 8.0 out of 10 for depth and for practice, but 5.0 for clarity and 5.0 for being current [K2]. A two-hour course holds 103,844 ratings. I looked at 34 preview frames from 14 leading or rival courses: mostly slides, crowded desktops and webcams. None shows a designed animation that explains an idea, though a still cannot prove that nothing moved (section 6.4).
+10. **Treat Udemy as a shop window, not as the business.** Single-course revenue fell 30% in the first quarter of 2026 [M2]. Before tax, a web sale through our own link pays about 94% of the price. A sale Udemy finds pays about 36%, or about 26% in its phone app [M5]. Make separate YouTube and X pieces for each course, because a paid course may not be free anywhere else [P12].
 
 ### Only James can do these
 
 - Decide voice and face (line 2). Options and their risks are in section 2.1.
 - Ask his employer's compliance team what he may teach in public about investing and crypto (section 2.5).
 - Email policy@udemy.com with the outline of the investing course before we film it. Udemy invites policy questions at that address [P21].
+- Ask Anthropic whether the name "Claude" may go in the title of a paid course. Its guidelines ask for approval first [A2]. A draft letter is in `15-policy-and-compliance.md`, section 6.4.
 - Look up both flagship topics in Marketplace Insights. It needs his login. It reports "student demand, search volume, and revenue for a particular topic" [P12].
 - Read the GenAI Program policy before the first upload. Taking part is the default (section 2.4).
 - Prove his identity, apply to be a premium instructor and set up payouts (section 2.8). None of this can be done for him.
@@ -29,8 +30,8 @@ Tags such as [P1] point to the sources table in section 12. The other labels are
 
 ### Where this file overrules another track
 
-- **The AI sentence goes first, not last.** `02-demand-investing.md` (section 12, item 10) and `06-creators-craft.md` (section 10) repeat our old rule. Udemy's own page says "at the beginning" [P2].
-- **AI for managers is not an empty shelf.** `04-demand-career-money.md` found rivals with 3 to 108 ratings. Two larger ones hold 52,591 and 18,775 (section 4.1).
+- **The AI sentence goes first, not last.** Udemy's own page says "at the beginning" [P2]. `06-creators-craft.md` (section 10) still repeats our old rule. `02-demand-investing.md` has since been corrected. `15-policy-and-compliance.md` (section 13.3) says first, and last as well until Udemy answers. That works: it meets the rule and raises no warning in `qc.py`.
+- **AI for managers is not an empty shelf.** The first version of `04-demand-career-money.md` found rivals with 3 to 108 ratings. It has since been corrected, and it found the biggest one, which I had missed. Three large courses hold about 68,700, 52,591 and 18,775 ratings (section 4.1).
 - **Not now: "Claude in Excel for finance staff"**, Track 02's second course. The bestseller already has about 600 ratings, and the course needs a teacher who builds financial models for a living. I have seen nothing that says James does. Put its best idea, proving that a model is right, into section 6 of "Claude at Work".
 
 ### How to read this file
@@ -57,24 +58,24 @@ All quotes in this table come from Udemy's "Use of AI" page [P1] unless tagged. 
 | Bad visuals | "AI-generated graphics with pixelation or irrelevant visuals" are restricted. | No filler images. No blurry upscales. |
 | Bad narration | "Course narration with inconsistent phrasing, unnatural language, or abrupt transitions between concepts." is restricted. | A human listens to every lecture end to end. |
 | Voice quality | "please ensure the audio quality is clear, easy to understand, and that your program can properly pronounce any acronyms and technical jargon used in your course." [P4] | Keep a pronunciation list. Test IBKR, ETF, DeFi, USDC, MCP and every name. |
-| Voice plus stills | "These courses must be accompanied by dynamic and clearly relevant visuals in accordance with the Video Standards." [P4] | A synthetic voice over still slides fails on both counts. |
+| Voice plus stills | "These courses must be accompanied by dynamic and clearly relevant visuals in accordance with the Video Standards." [P4] | A synthetic voice over still slides breaks this rule, however good the voice is. |
 | Quizzes written by AI | Allowed when they "are reviewed and edited by a human hand". | James or a named reviewer signs off each quiz. |
 | Punishment | "Decline to approve your course when it is submitted for review." Then: "Disable content after it has been published, if it is identified as part of an internal review." Then: "Repeated violations may result in account suspension or removal from the platform." | Passing review once is not the end. Udemy looks again. |
 
-Udemy also gained a tool to look again. In August 2026 its Content Quality Dashboard added a "Low Quality AI-Generated Content" signal that will "help flag content that may appear to be low-quality AI-generated material" [N5].
+Udemy has also given instructors a tool that looks again. Its Content Quality Dashboard, for members of the GenAI Program, reads reviews, Q&A posts and direct feedback, and shows which lectures learners flag as outdated [N6]. In August 2026 it gained a "Low Quality AI-Generated Content" signal to "help flag content that may appear to be low-quality AI-generated material", with "clear guidance on next steps" [N5]. Udemy presents it as help, "not a warning". It does not say how the signal works, or whether it affects approval or ranking (UNVERIFIED).
 
-**The voice decision, with options (Judgement).** Our checklist records that James chose full synthetic narration on 12 August 2026, knowing it would cost some sales. The evidence since then says it also raises the approval risk.
+**The voice decision, with options (Judgement).** Our checklist records that James chose full synthetic narration on 12 August 2026, knowing it would cost some sales. The evidence since then suggests it also raises the approval risk.
 
 | Option | Review risk | Learner risk | Work for James |
 |---|---|---|---|
 | A. James on camera for promo and section openers, and his own recorded voice throughout | Lowest | Lowest | High: about six hours of finished speech per course |
-| B. James on camera for promo and openers, and a clone of his own voice for the rest (recommended) | Low, if it sounds natural and passes a Test Video | Low to medium | About one hour of filming, a voice sample, and listening to everything |
+| B. James on camera for promo and openers, and a clone of his own voice for the rest (recommended) | Low to medium, and untested. A Test Video decides | Low to medium | About one hour of filming, a voice sample, and listening to everything |
 | C. A stock synthetic voice, and James on camera for promo and openers | Medium | Medium | About one hour of filming |
 | D. A stock synthetic voice and no James (today's build) | High | High | None, which is the problem |
 
-Udemy's own guide supports option B. It tells instructors to use "AI avatars or voice clones to fix mistakes without reshooting" and adds: "Learners watch your courses because of you." [G1] (September 2025, older). An instructor said it plainly after another course was rejected: "there are ways to create text-to-speech using your own voice." [C1]
+**Option B is allowed, but do not call it safe.** Udemy's policy accepts good synthetic voice for whole courses [P1] [P4]. Its production guide, though, talks about a cloned voice for repairs: "Use AI avatars or voice clones to fix mistakes without reshooting." It calls clones "surprisingly accurate, especially for short fixes and fill-ins", and adds "Let AI assist, not replace" and "Learners watch your courses because of you." [G1] (September 2025, older). I found no public case of a full course in a cloned voice that passed or failed. One instructor in the forum thinks clones of your own voice are accepted mainly "for video patching" [C1] (an opinion). So option A is the safest, and the Test Video settles B.
 
-**Test before you build.** Udemy offers a free Test Video review by a person. It takes about two business days and you can resubmit as often as you like [P28]. Send a two-minute sample with our real voice, motion and screen style before producing any full course.
+**Test before you build.** Udemy offers a free, optional Test Video review: "A real person on our team will review it". Each sample should run one to three minutes, and you may send "as many test videos as needed". Feedback takes about two business days [P28]. Send a two-minute sample with our real voice, motion and screen style before producing any full course. A good answer is advice on that sample. It is not a promise that the course will pass (Judgement).
 
 ### 2.2 The AI sentence goes first now
 
@@ -84,12 +85,12 @@ Udemy's own guide supports option B. It tells instructors to use "AI avatars or 
 >
 > "This course contains the use of artificial intelligence."
 
-- **It must be disclosed when AI wrote scripts or lecture content, made images or diagrams, produced speech "meant to emulate human instruction", generated substantial code, translated or cloned a voice, or wrote quizzes.** Udemy's own AI tools count too.
-- **It need not be disclosed for** spelling and grammar help, finding topics or background, noise reduction, or outlining from your own ideas.
-- **The end of the description is for a different sentence.** If a lecture shows an advert, an affiliate link or discounted software taught in the course, add "this course contains a promotion". Udemy recommends the end for that one.
-- **Conflicting report:** one instructor said in November 2025 that support told him to put the AI sentence at the end [C9]. An Instructor Moderator said it must be "the FIRST thing in a course description, even if it is ONLY Udemy's AI" [C9]. Follow the page.
+- **It must be disclosed when AI wrote scripts or lecture content, made images or diagrams, produced video or speech "meant to emulate human instruction", generated substantial code, translated or dubbed a course, or wrote quizzes.** Udemy's own AI tools count too. The page names voice cloning only "for multi-language versions". But a clone of James's voice is still artificial speech, so disclose it (my reading).
+- **It does "not typically" need disclosing for** spelling and grammar help, finding topics or background, noise reduction, or outlining from your own ideas.
+- **The end of the description is for a different sentence.** If a lecture or the Bonus Lecture carries an advert in its video, add "this course contains a promotion". Udemy counts promotions for our other courses, content outside Udemy, affiliate links, and discounted software taught in the course. It recommends the end for that sentence. Our Bonus Lecture will almost certainly need it.
+- **Conflicting report:** one instructor wrote in November 2025: "I was told by Udemy to add it at the end of the course description" [C9]. Earlier in the same thread a fellow instructor, who is a forum moderator, wrote that it must be "the FIRST thing in a course description, even if it is ONLY Udemy's AI" [C9]. Follow the page.
 
-**Our files say the opposite. Someone with permission to edit them should change all of these together:** `CLAUDE.md` (section 1 item 3, section 10 item 4), `docs/00-strategy.md` (section 2), `docs/01-compliance-checklist.md` (sections A and D), `.claude/skills/new-course/SKILL.md` (line 89), `pipeline/qc.py` (`check_policy`, which warns when the sentence is not last), and the description in all three `course.yaml` files. Change `qc.py` first, or a correct description will raise a warning. Two new research files repeat the old rule as well: `02-demand-investing.md` (section 12, item 10) and `06-creators-craft.md` (section 10). Ignore that line in both.
+**Our files say the opposite. Someone with permission to edit them should change all of these together:** `CLAUDE.md` (section 1 item 3, section 10 item 4), `docs/00-strategy.md` (section 2), `docs/01-compliance-checklist.md` (sections A and D), `.claude/skills/new-course/SKILL.md` (line 89), `pipeline/qc.py` (`check_policy`, which warns when the sentence is not last), and the description in the three older `course.yaml` files. Change `qc.py` first: today it warns whenever the sentence is not at the end. Until then put the sentence first and last, as `courses/claude-at-work` already does, with the promotion sentence just above the last line. One research file, `06-creators-craft.md` (section 10), still repeats the old rule. Ignore that line.
 
 ### 2.3 Limits at a glance
 
@@ -98,19 +99,19 @@ Udemy's own guide supports option B. It tells instructors to use "AI avatars or 
 | Video | At least 30 minutes and 5 lectures [P12] | Rule | 5 to 8 hours, 55 to 75 lectures |
 | Picture | At least 720p, 16:9, "dynamic and custom presentation visuals" [P3] | Rule | 1080p or better, no still frame unless the viewer is reading |
 | Sound | Every video must contain spoken instruction, in both channels, in sync, at an even volume [P4] | Rule | Stereo, one loudness target across the course |
-| Title | 60 characters [P13] | Rule, older page. The longest of 27 titles I measured is exactly 60 | 45 to 59, main keyword in the first three words |
-| Subtitle | 120 characters [P13] | Rule, older page. The longest of 27 is exactly 120 | 105 to 119 |
+| Title | 60 characters [P13] | Rule, but from an older page that would not open. The data agree: of 1,216 course titles on Comidoc, 196 are exactly 60 and none is longer | 45 to 59, main keyword in the first three words |
+| Subtitle | 120 characters [P13] | Rule, but from an older page that would not open. The longest of 27 I measured is exactly 120, and none of 35 on Comidoc is longer | 105 to 119 |
 | Learning objectives | At least four [P14] | Rule, older page | Five or six, each a thing the learner can do |
 | Description | AI sentence first. No images, external links, coupons, or links to other Udemy courses [P2] | Rule | See section 7 |
 | Course image | 750 x 422 pixels minimum, unique, no course name or text [P7] | Rule | James, one object, plain background |
 | Promo video | Optional, two minutes or less [P15] | Older page | 75 to 110 seconds |
 | Free preview | At least ten minutes, first lecture free [P29] | UNVERIFIED for 2026 | 15 to 25 minutes, including one full working result |
 | List price | 29 steps from 19.99 to 199.99. Udemy's own promotions can go down to 9.99 [M5] | Reported by a rival platform that read Udemy's pages in August 2026 | Start at 19.99, as three successful Claude courses do (Judgement, see 3.2) |
-| Coupons | Three per course per month [M5]. Free coupons stop at ten uses [N11] | As above. The second is from Udemy's February 2026 thread | Do not plan a mass free launch |
+| Coupons | Three per course per month [M5]. Free coupons stop at ten uses [N11] | As above. The figure of ten comes from instructors in Udemy's February 2026 thread. Staff there confirm "a significant reduction" and give no number | Do not plan a mass free launch |
 | Setup lecture | One, near the start, with "Setup" in the title, stating costs, cards and sign-ups [P8] | Rule | Always include it. State the Claude plan and broker account |
-| Bonus lecture | One, last, with "bonus" in the title. No other title may use the word. Not in the free preview. Do not describe its contents in the title or description [P9] | Rule | Name it exactly "Bonus Lecture". Moderators report strikes for other wording [C7] |
+| Bonus lecture | One, last, with "bonus" in the title. No other title may use the word. Not in the free preview. Do not describe its contents in the title or description [P9] | Rule | Name it exactly "Bonus Lecture". The rule asks only for the word "bonus", but an instructor who moderates the forum says he "and others have been given strikes" for any other wording [C7] |
 | Review time | "within 2 business days", sometimes longer, then up to 24 hours to appear in search [P5] | Rule | Allow two weeks before any launch date |
-| Instructor profile | Bio of at least 50 words, no links in it, up to six skills, two featured courses, a 16:9 video intro [P26]. Headline up to 150 characters [N8] | Rule | A real photo. "Using a profile picture of another person, even if from a stock image or an image that is AI-generated, is not permitted." [P25] |
+| Instructor profile | Bio of at least 50 words, no links in it, up to six skills, two featured courses, a 16:9 video intro [P26]. Headline up to 150 characters [N8], though the premium application still asks for a "60 character headline" [P31] | Rule | A real photo. "Using a profile picture of another person, even if from a stock image or an image that is AI-generated, is not permitted." [P25] |
 
 ### 2.4 Practice features: what exists and what we should use
 
@@ -121,12 +122,12 @@ Udemy's own guide supports option B. It tells instructors to use "AI avatars or 
 | Practice test | Up to two in a normal course, six in a practice-test course [P16] (older page) | Only for the product management course |
 | Coding exercise | Runs code in the browser: Python, SQL, web and others [P20] (older page) | Not for our learners. Our promise is no code |
 | Role Play | A spoken or typed AI conversation of 3, 5 or 10 minutes. No limit per course [P17] (via search). The video version with an avatar is an add-on for company plans only [P35] | Two to four per course: explain your holding, defend a launch decision, refuse a risky automation |
-| Graded Lab | New on 16 October 2026. The learner uploads a screenshot. AI scores it as "Passed, Needs revision, or Not attempted". One task per lab. One retry every 24 hours [N7] | One to three per course. "Show your weekly review." "Show the agent's log with the approval step." |
+| Graded Lab | New on 16 October 2026. The learner does one task in a "real-tool workspace", which we pick from Udemy's list, and uploads a screenshot. AI scores it as "Passed, Needs revision, or Not attempted". One retry every 24 hours. Udemy says labs work best for a skill "learners can demonstrate in a workspace, such as a technical task with a clear, checkable outcome" [N7] | A bonus, not a plan. In the same thread an iOS instructor found no fit for his course, and others hoped for something similar for non-technical skills. I found no workspace for Claude or office files (UNVERIFIED), so look at the list in the course editor first. Until then use assignments and role plays |
 
 Two things to know:
 
 - **Udemy's standard is one learning activity in every section** [P18] (older page).
-- **Role Plays, Graded Labs and the Quality Dashboard sit behind the GenAI Program.** Staff wrote in 2024: "If you want to participate, no action is needed!" [N16]. So taking part is the default, and leaving is possible only in a yearly window [M5]. The same policy governs how Udemy's AI may use course content. James should read it first.
+- **Role Plays [P17], Graded Labs [N7] and the Quality Dashboard [N6] sit behind the GenAI Program.** Staff wrote in 2024: "If you want to participate, no action is needed!" That year the window for leaving ran from 21 August to 12 September [N16]. A search copy says the choice is still made once a year [P17]. The next dates, and what a new instructor may do in between, are UNVERIFIED. The same policy governs how Udemy's AI may use course content. I could not open it, so James should read it first.
 
 ### 2.5 Finance and crypto
 
@@ -137,16 +138,16 @@ Two things to know:
 - "Misleading marketing messages" are banned on the landing page [P11]. Promised returns and "10x your money" lines belong here.
 - "business customers might be more sensitive to certain topics & presentations" [P6]. A calm investing course can reach Udemy Business. A trading-signals course probably cannot (Judgement).
 
-One warning case: a course called "Zero to Hero Crypto Trading 2024: The Complete Guide" was banned without warning in January 2025. The public thread does not say why [C5].
+One warning case: a course called "Zero to Hero Crypto Trading 2024: The Complete Guide" was banned without warning in January 2025. The public thread does not say why. The lead instructor's account was suspended at the same time and an identity check was stuck, so the topic may not be the reason [C5].
 
 **Singapore (James's own exposure. This is not legal advice).**
 
-- The Monetary Authority of Singapore (MAS) says coaching "may breach MAS' regulations if they constituted recommendations to buy, sell or hold specific investment products or tailored financial advice relating to an individual's circumstances" [S1].
+- In a written reply to Parliament on 4 November 2025, the Monetary Authority of Singapore (MAS) explained its letters to five online creators who offered "one-on-one coaching". Such coaching "may breach MAS' regulations if they constituted recommendations to buy, sell or hold specific investment products or tailored financial advice relating to an individual's circumstances" [S1]. MAS sends such letters when it has not established a breach but sees a risk of one. The same two tests apply to a course (my reading). `15-policy-and-compliance.md` (section 8.1) has MAS's fuller test, with its own examples about courses.
 - Its checklist for creators says you may need a licence when you "Recommend to buy, sell or hold specific investment products" or "Tailor the information to an individual's circumstances". It adds: "Simply disclaiming "this is not financial advice" does not absolve you from legal liabilities." [S4]
-- **One line to put to compliance.** The same checklist says a second licence may be needed when you "Help investors submit their buy/sell orders for capital markets products to another person" [S4]. A lesson that walks a learner through sending a real order may come close to that. Teach it on a paper account, and ask first.
+- **Two lines to put to compliance.** The same checklist says you may need a licence for dealing in capital markets products when you "Help investors submit their buy/sell orders for capital markets products to another person", or when you "Solicit or induce investors to buy/sell capital markets products from/to another person" [S4]. A lesson that walks a learner through sending a real order may come close to the first, and a paid referral link to a broker to the second (my reading). Teach orders on a paper account, take no referral money, and ask first.
 - "Persons who continue to provide financial advice without a licence will face enforcement action." [S2]
-- MAS and the advertising standards body published a guide for creators on when a licence is needed and how to disclose payment [S2]. Its digital advertising guidelines for financial firms have applied since 25 March 2026 [S2].
-- Crypto firms should not promote their services to the Singapore public "through the engagement of third parties, such as social media influencers" [S3] (January 2022, older. I found no 2026 change, UNVERIFIED). So never name or promote his employer's service, and get compliance to confirm in writing.
+- MAS and the advertising standards body published a guide for creators on when a licence is needed and how to disclose payment [S2]. Its digital advertising guidelines apply to financial firms "and their appointed third parties, including online content creators", and took effect on 25 March 2026 [S2]. A paid deal with a broker would bring us under them (my reading).
+- Crypto firms should not promote their services to the Singapore public "through the engagement of third parties, such as social media influencers" [S3] (17 January 2022, older). On 24 December 2026 MAS still listed these guidelines under that date and showed no revision [S5]. So never name or promote his employer's service, and get compliance to confirm in writing.
 
 | Safe to teach | Do not say or show |
 |---|---|
@@ -168,7 +169,7 @@ So a disclaimer is good manners, not protection. What we say and show is what co
 - **Subscriptions:** once Udemy puts a course in a subscription collection, "you agree not to offer on-demand content that directly competes with or injures the sales of that content on any site or platform other than your own." Your own website, coaching and books are exempt. Leaving can take "up to 12 months" [P23]. My advice is to join, because that is where Udemy's growth is, and to keep each YouTube film different enough that it does not compete (Judgement).
 - **Reviews:** never trade, reward or script them. Udemy may remove the course and the instructor for good [P22]. Do not count on friends either: "reviews left by friends and family have been hidden by this filter" [P32].
 - **Quiet courses can be unpublished.** Udemy removes courses with little recent traction, little past traction and no recent update [N17] [M5].
-- **Strikes:** a warning, then a month without messages, then a month without promotions, then a month without new students, then a permanent ban. Udemy may skip steps if the breach is serious. It looks at strikes on a six-month rolling basis [P21].
+- **Strikes:** a warning, then a month without messages, then a month without promotions, then a month without new students, then a permanent ban. Strikes "apply at a course level" and hit every instructor on that course. The ban takes the whole account. Udemy may skip steps if the breach is serious. It looks at strikes on a six-month rolling basis [P21].
 
 ### 2.7 Who got rejected or banned, and why
 
@@ -177,11 +178,11 @@ Forum reports are one side of a story. They still show what triggers trouble.
 | Date | What happened | Lesson for us |
 |---|---|---|
 | 11 Aug 2026 | A new instructor published two original courses on one day. Hours later Udemy asked for a signed statement of copyright ownership [C8] | Keep project files, licences and voice consent for every asset. Publish one course at a time |
-| 12 Aug 2026 | In the same thread, another instructor wrapped an AI-avatar video in admin lectures as a free course. He ignored the ownership request and the course was banned [C8] | Avatar plus filler is a red flag |
-| 29 May 2026 | One lecture was rejected because the AI narration was "not natural enough". It used a stock Clipchamp voice [C1] | Our stock voice carries the same risk |
-| 5 Apr 2026 | A first course was refused for lacking "instructor oversight", though the team wrote the script and used "an AI avatar solely as the delivery mechanism" [C2] | Writing the script is not enough. The instructor must be seen or heard |
+| 12 Aug 2026 | In the same thread, another instructor said he wrapped "a YouTube video on HeyGen AI" in administrative lectures as a 30-minute free course. He ignored the ownership request, and Udemy "eventually banned my course" [C8] | Answer every ownership request. Do not pad a re-used video into a course |
+| 29 May 2026 | One lecture was rejected because the AI narration was "not natural enough". It used a stock Clipchamp voice [C1] | Our stock voice may carry the same risk |
+| 5 Apr 2026 | A first course was refused for lacking "instructor oversight", though the team wrote the script and used "an AI avatar solely as the delivery mechanism" [C2] | Writing the script was not enough for them. Udemy did not say in public what would have been. Another instructor replied that a face is not strictly needed, but a human voice helps. Being seen or heard is our safest answer (Judgement) |
 | 21 Jul 2025 | AI-presenter courses were unpublished. Another instructor tested an AI voice on two lectures and "imediately got bad reviews and my sales dropped that month" [C3] | Learners notice too |
-| 8 Nov 2026 | A course went back for text inside its image, then waited over a week [C6] | No words in the image, not even inside a logo |
+| 8 Nov 2026 | A course went back for text inside its image, then waited a week for its second review [C6] | No words in the image. Udemy allows logos as a limited exception [P7], and at least 14 of the 38 images in section 4.8 carry words inside a logo or a sign. But another instructor warns that these can fail too, so leave them out |
 | Staff, 7 Aug 2024 (older) | Rejections happen "when the audio sounds robotic, with an unnatural tone or cadence, mispronunciations" [C4] | This is the test to pass |
 
 ### 2.8 The paperwork before the first upload
@@ -201,16 +202,16 @@ All **Rule**. Only James can do these. Start them now, because they can hold up 
 
 | Date | What changed | So what |
 |---|---|---|
-| 1 January | The pool that pays instructors for subscription viewing fell to 15% of subscription revenue, from 17.5% [M2] | Finished minutes now matter as much as sales. Cut padding |
-| 5 February and 6 August | Udemy launched an AI Content Quality Dashboard, then added a "Low Quality AI-Generated Content" signal and flags for dated lectures [N6] [N5] | Our lectures will be scanned. Plan updates from day one |
+| 1 January | The pool that pays instructors for subscription viewing fell to 15% of subscription revenue, from 17.5% [M2] | Minutes watched now matter too, not only sales. Cut padding |
+| 5 February and 6 August | Udemy launched a Content Quality Dashboard that reads learner feedback and flags dated lectures [N6], then added a "Low Quality AI-Generated Content" signal [N5] | Assume that weak AI work will be noticed. Plan updates from day one |
 | 11 February | Udemy opened an app inside ChatGPT, so learners can find courses there [N9] | Titles must say plainly what the learner gets |
 | 19 February and 18 June | Google courses and certificates arrived on Udemy [N10] | Do not compete on "AI basics". A famous brand now sits there |
-| 24 February | Free coupons are capped at ten uses each [N11] | The old launch plan, giving away hundreds of free seats, is dead |
+| 24 February | Free coupons are capped at ten uses each, instructors report [N11] | The old launch plan, giving away hundreds of free seats, is dead |
 | 18 March and 7 July | Udemy opened a 2.5 million dollar Content Innovation Fund for new formats such as role plays and labs, then picked a second wave of projects [N13] | Watch for another round. Our simulated tools would fit |
-| 6 April | Instructors can sell bundles of two or three courses [N12] | Our crypto and investing courses can be paired later |
+| 6 April | For members of its Deals Program, Udemy now sets a special price by itself on instructors' bundles of two or three courses [N12] | Our crypto and investing courses can be paired later, but "Instructors do not set a separate price for bundles" |
 | 11 May | Coursera completed its merger with Udemy [N1]. On 1 January 2027 the company becomes "Coursera Learning Group Inc." The Udemy brand and site stay [N2] | Re-read the Instructor Terms in January, before we submit |
 | 9 September | Udemy showed "Helix", a skills platform for companies. It will recommend existing courses "from day one, exactly as they are". Reusing single lessons needs the instructor's opt-in. It is due for companies in the first half of 2027 [N4] | Make every lecture stand alone: one idea, a clear title, complete in itself |
-| 16 October | Graded Labs opened to instructors [N7] | An early course with a good lab will stand out |
+| 16 October | Graded Labs opened to instructors [N7] | An early course with a good lab could stand out. The labs may not suit ours (section 2.4) |
 | 3 December | New instructor profile page [N8] | James needs a real headline and photo |
 | 4 December | Management: "The business isn't where we want it to be and we know many of you are feeling it in your earnings." No change to revenue share is "anticipated" on the existing platforms [N3] | Do not build a business plan on Udemy alone |
 
@@ -220,14 +221,14 @@ All **Rule**. Only James can do these. Start them now, because they can hold up 
 |---|---|---|
 | Udemy single-course and other consumer revenue, first quarter 2026 | 44.1 million, against 63.3 million a year earlier. Down 30% (my arithmetic) | [M2] |
 | Udemy consumer subscriptions, same quarter | 14.4 million, against 9.3 million. Up 55% (my arithmetic) | [M2] |
-| Coursera's consumer segment, third quarter 2026 (now includes Udemy) | 175.8 million, down 9% on a like-for-like basis. Subscriptions 130.6 million, up 17% | [M3] |
+| Coursera's consumer segment, third quarter 2026 (now includes Udemy) | 175.8 million. That is up 35% as reported, because Udemy is now inside it, but down 9% on Coursera's like-for-like ("normalized") basis. Subscriptions were 130.6 million, up 17% as reported, so not like for like | [M3] |
 | What all Udemy instructors earned in 2025 | 168 million, shared by more than 90,000 instructors | [M1] |
 | Instructors who earned more than the average annual income in their own country | "nearly 1,600". Fewer than 2 in 100 (my arithmetic) | [M1] |
 | Instructors who earned over 1 million | 11 | [M1] |
 | Average per instructor for the year | About 1,900 (my arithmetic: 168 million shared by 90,000). Most earn far less, because a few earn so much | [M1] |
 | New courses added | More than 6,300 a month in 2025, to a library of more than 290,000 | [M1] |
-| What James keeps from one 14.99 web sale, before tax | 14.10 through his own link. 5.38 when Udemy finds the buyer | [M5] |
-| Days with a sitewide sale, in one ten-course price panel | 23 of 160 tracked days to 23 December 2026. None in September, and none so far in December | [M6] |
+| What James keeps from one 14.99 sale, before tax | On the web, 14.10 through his own link and 5.38 when Udemy finds the buyer. In the phone app, 3.88 when Udemy finds the buyer | [M5] |
+| Days when a marketplace promotion was seen, in one ten-course price panel | 23 of 160 tracked days to 23 December 2026. None in September, and none so far in December. The page does not say whether partial promotions are counted | [M6] |
 | What an editor saw, logged out, on 11 December 2026 | The Complete AI Guide at 15.99 (list 79.99) and an Ed Donner course at 13.99 (list 109.99), both with a countdown timer | [R10] |
 | The leading AI courses in the December snapshots | Sold at 13.99 to 19.99, whatever the list price | Section 4.1 |
 | Three successful Claude courses (Ahmed, Voroniuk, Martínez) | Sold at 13.99 against a list price of only 19.99 | Sections 4.1 and 4.2 |
@@ -249,7 +250,7 @@ Three conclusions (Judgement):
 
 ### 3.3 What growing instructors have in common
 
-In October 2026 Udemy studied its fastest-growing instructors (its own data, a **vendor claim**, "Observational, not causal") [N18]. It reports "3x" median earnings growth for the group, measured against their own previous year. Their growth rate was roughly ten times that of instructors who teach AI in general. Three conditions appear together:
+In October 2026 Udemy studied its fastest-growing instructors (its own data, a **vendor claim**, "Observational, not causal") [N18]. It reports "> 3x" median earnings growth for the group, second quarter 2026 against second quarter 2025. But the group was chosen because it grew fastest, so the figure describes the choice. It is not what a new course can expect. The group's growth rate was "roughly ten times that of AI-focused instructors. The two groups overlap." Three conditions appear together:
 
 - "Changing learner demand meets genuine expertise"
 - "The course promises a specific, practical outcome"
@@ -259,8 +260,8 @@ What else the report says:
 
 - Udemy's own better question is not "should I teach AI?" but "where does AI change the work my learners do?" That is a good test for every title we consider.
 - 47% of the group's earnings came from instructors whose top course is about AI. The other 53% did not.
-- The topics that sell share "a named exam, a named tool, or a specific job someone needs to get done." The AI topics with the most learner spending from July to September 2026 were AI agents, Claude Code, Claude AI, ChatGPT, Microsoft Copilot and LangChain.
-- Two of its model course ideas describe our method exactly: "Review and validate AI-generated analysis before it reaches a business decision", and a finance course that includes "checking an AI-drafted version for broken links and hardcoded numbers".
+- Many of the topics that sell share "a named exam, a named tool, or a specific job someone needs to get done." The AI topics with the most learner spending from July to September 2026 were AI agents, Claude Code, Claude AI, ChatGPT, Microsoft Copilot and LangChain.
+- Two of its example courses, which it calls "hypothetical" and "illustrative only, not recommendations", are close to our method: "Review and validate AI-generated analysis before it reaches a business decision", and a finance course that includes "checking an AI-drafted version for broken links and hardcoded numbers".
 - It suggests "Testing a smaller, outcome-focused course" before a larger one.
 
 A human resources instructor added in the same thread: "learners stopped asking what AI is and started asking how to choose it and use it safely." [N18] That is our opening.
@@ -271,7 +272,7 @@ A human resources instructor added in the same thread: "learners stopped asking 
 
 ## 4. The winners, lane by lane
 
-Source letters: **U** is Udemy's index snapshot, December 2026. **O** is OnlineCourseing (editor-checked, earns affiliate fees). **C** is Comidoc. A blank cell means I could not find the figure. A date marked (C) comes only from Comidoc, which can lag. For one stock course it showed May 2024 when Udemy's page said December 2026. So read those dates as "not earlier than".
+Source letters: **U** is Udemy's index snapshot, December 2026. **O** is OnlineCourseing (editor-checked, earns affiliate fees). **C** is Comidoc. A blank cell means I could not find the figure. A date marked (C) comes only from Comidoc, which can lag. For one stock course it showed May 2024 when Udemy's page said December 2026. So read those dates as "not earlier than". Trust ratings more than students: free coupons swell the student count. Before the February cap, one instructor described "3k to 27k (extreme case) free coupons per month per course" [N11].
 
 ### 4.1 Lane 1: AI, workflows and productivity
 
@@ -282,6 +283,7 @@ Source letters: **U** is Udemy's index snapshot, December 2026. **O** is OnlineC
 | ChatGPT: Complete ChatGPT Course For Work 2026 (Steve Ballinger) | 4.5 | 131,135 | 287,470 | 19 | 164 | 19.99 (109.99) | Dec 2026 | [U](https://www.udemy.com/course/chatgpt-complete-chatgpt-course-for-work-2023-ethically-chat-gpt/), [C](https://comidoc.com/udemy/chatgpt-complete-chatgpt-course-for-work-2023-ethically-chat-gpt) |
 | Productivity and Time Management for the Overwhelmed (Josh Paulsen) | 4.5 | 115,810 | 321,691 | 1.8 | 32 | 13.99 (79.99) | June 2017 | [U](https://www.udemy.com/course/productivity-and-time-management/) |
 | Intro to AI Agents and Agentic AI (365 Careers) | 4.5 | 103,844 | 351,657 | 2.2 | 54 | | Aug 2026 | [O](https://onlinecourseing.com/best-udemy-ai-courses/) |
+| AI for Business Leaders (Richard Maxwell) | 4.5 | about 68,700 | about 128,400 | 2 | | (49.99) | Sept 2025 (C), first published 2023 | [C](https://comidoc.com/udemy/ai-for-business-leaders) |
 | The Complete AI Guide (Julian Melanson, Benza Maman) | 4.5 | 66,190 | 410,674 | 45 | 559 | 17.99 (79.99) | Dec 2026 | [U](https://www.udemy.com/course/complete-ai-guide/) |
 | Intro to ChatGPT and Generative AI (365 Careers) | 4.5 | 56,726 | 129,627 | 2.3 | | | Dec 2025 (C) | [U](https://www.udemy.com/course/intro-to-chatgpt-and-generative-ai/), [C](https://comidoc.com/udemy/intro-to-chatgpt-and-generative-ai) |
 | AI Engineer Agentic Track (Ed Donner) | 4.7 | 53,326 | 442,650 | 20.9 | | | Sept 2026 | [O](https://onlinecourseing.com/best-udemy-ai-courses/), [C](https://comidoc.com/udemy/the-complete-agentic-ai-engineering-course) |
@@ -289,6 +291,7 @@ Source letters: **U** is Udemy's index snapshot, December 2026. **O** is OnlineC
 | AI Engineer Core Track (Ed Donner, Ligency) | 4.7 | 46,726 | 386,759 | 33.5 | 210 | 13.99 (109.99) | Sept 2026 | [O](https://onlinecourseing.com/best-udemy-ai-courses/) |
 | AI 101 fundamentals for managers & leaders (Axel Rittershaus) | 4.5 | 18,775 | 67,932 | 3 | 51 | | Oct 2026 | [U](https://www.udemy.com/course/ai-for-managers/) |
 | The Complete Claude Code & Claude Cowork Masterclass (Prof. Ryan Ahmed) | 4.6 | 14,131 | 126,595 | 38 | 313 | 13.99 (19.99) | 18 Dec 2026 (C) | [U](https://www.udemy.com/course/claude-aiagents-cowork-masterclass/), [C](https://comidoc.com/udemy/claude-aiagents-cowork-masterclass) |
+| Claude AI: The AI Assistant You'll Actually Use (Anna Kolenkina) | 4.5 | 4,874 | about 30,600 | 9.3 | | (19.99) | June 2026 (C) | [C](https://comidoc.com/udemy/claude-ai-the-ai-assistant-youll-actually-use) |
 | Claude: Master Claude Cowork, Claude Code, Skills & Plugins (Wojtarowicz) | 4.3 | 2,737 | 29,328 | 26.5 | 160 | | Aug 2026 (C) | [U](https://www.udemy.com/course/claude-code-cowork-course/), [C](https://comidoc.com/udemy/claude-code-cowork-course) |
 | Claude AI for Work: Learn to Work Faster and Smarter (Anton Voroniuk, Phil Ebiner) | 4.7 | 606 | 5,708 | 9.5 | 90 | 13.99 (19.99) | Dec 2026 (C) | [U](https://www.udemy.com/topic/claude-ai/), [C](https://comidoc.com/udemy/claude-for-work-learn-to-work-faster-and-smarter) |
 
@@ -297,9 +300,10 @@ What it tells us:
 - **Short and clear can beat long.** Three of the five most-rated courses here run five hours or less.
 - **Evergreen skills age slowly. Tools do not.** A 1.8-hour productivity course last updated in 2017 still holds 115,810 ratings. An AI tool course is called "outdated" within months.
 - **A new tool resets the table.** Ryan Ahmed's Claude course launched on 13 March 2026 and had 126,595 students by 18 December. It grew from 22 hours in July to 38 in December.
-- **Claude has one leader, then a gap.** Comidoc lists 608 Claude courses [K1]. After Ahmed's 14,131 ratings, the next I found have 3,348, 2,840 and 2,737. The closest to our "work" idea has 606, and at least five other courses put both "Claude" and "work" in the title.
-- **AI for managers is not an empty shelf on Udemy.** Track 04 suggests a flagship for managers because the rivals it found had 3 to 108 ratings. The index also shows the two larger ones above, with 52,591 and 18,775. The gap is in the angle (how to become the AI person without becoming the free help desk), not in supply.
-- **Checking the answer is a lesson, not a thread.** The large general courses give it one lecture. A course devoted to it, "AI Safety at Work: Privacy, Hallucinations & AI Agents", has 310 students and no ratings yet ([C](https://comidoc.com/udemy/ai-safety-at-work-privacy-accuracy-and-risk-controls)). So build checking into every workflow. Do not sell it as the topic.
+- **Claude is already crowded, and courses for coders lead it.** Comidoc files 611 courses under Claude alone, about 250 of them exam products, and more under Claude Code and Cowork [K1]. The most-rated are for people who code: Schwarzmüller's Claude Code guide has about 18,900 ratings ([C](https://comidoc.com/udemy/claude-code-the-practical-guide)), Ligency's about 14,300 ([C](https://comidoc.com/udemy/ai-coder-from-vibe-coder-to-agentic-engineer)), and Ahmed's mix of Code and Cowork 14,131.
+- **For office people the shelf is smaller, not empty.** The biggest I found is "Claude AI: The AI Assistant You'll Actually Use" (Anna Kolenkina): 4.5 from 4,874 ratings, about 30,600 students, 9.3 hours ([C](https://comidoc.com/udemy/claude-ai-the-ai-assistant-youll-actually-use)). Then come courses with 3,348, 2,840, about 2,800 (dashboards only, [C](https://comidoc.com/udemy/dashboards-with-claude)) and 2,737. The closest to our title has 606. At least eight more sell Claude "at work" or "for work", and three of those launched between 14 November and 10 December 2026 [K1].
+- **AI for managers is not an empty shelf on Udemy.** Three of the courses above teach leaders: Maxwell's (about 68,700 ratings, two hours, role plays), Thakker's (52,591) and Rittershaus's (18,775). Track 04 first took this shelf for empty, and has since corrected itself. The gap is in the angle (how to become the AI person without becoming the free help desk), not in supply. Even there, a new course comes close: "AI Champion at Work: Build Workflows and Prove ROI", with 101 students and no ratings ([C](https://comidoc.com/udemy/ai-champion-at-work-build-workflows-and-prove-roi)). Thakker's is big but weak: Comidoc scores it 3.2 out of 10 overall and 0.5 for being current ([C](https://comidoc.com/udemy/generative-ai-for-leaders)).
+- **Checking the answer is a lesson, not a thread.** In the outlines I saw, the large general courses give it one lecture. A course devoted to it, "AI Safety at Work: Privacy, Hallucinations & AI Agents", has 310 students and no ratings yet ([C](https://comidoc.com/udemy/ai-safety-at-work-privacy-accuracy-and-risk-controls)). So build checking into every workflow. Do not sell it as the topic.
 
 ### 4.2 Lane 2: investing and personal finance
 
@@ -314,28 +318,28 @@ What it tells us:
 | Personal Finance & Financial Literacy: Easy Beginner Guide | 4.5 | 6,027 | | 7.5 | 180 | 18.99 | | [U](https://www.udemy.com/topic/personal-finance/) |
 | The Core Four of Personal Finance | 4.7 | 2,351 | | 5.5 | 160 | 18.99 | | [U](https://www.udemy.com/topic/personal-finance/) |
 
-**AI plus investing is thin.** These are the largest I found:
+**AI plus investing is thin for people who do not code.** These are the largest I found. Courses that teach trading in Python are far bigger: Jose Portilla's has about 18,100 ratings ([C](https://comidoc.com/udemy/python-for-finance-and-trading-algorithms)).
 
 | Course | Rating | Ratings | Students | Note | Source |
 |---|---|---|---|---|---|
 | AI for Finance (Investing & Analysis), Chris Haroun | 4.4 | 2,313 | 17,995 | ChatGPT era | [U](https://www.udemy.com/course/chatgpt-for-finance-professionals-investing-analysis/) |
-| Claude AI for Finance, Eduardo Aponte | 3.5 | 663 | 3,503 | 1.7 hours. It stood at 4.0 from 163 ratings earlier in the year [C](https://comidoc.com/udemy/claude-ai-for-finance) | [U](https://www.udemy.com/course/claude-ai-for-finance/) |
+| Claude AI for Finance, Eduardo Aponte | 3.5 | 663 | 3,503 | 1.7 hours. [Comidoc](https://comidoc.com/udemy/claude-ai-for-finance) shows 4.0 from 163 ratings. The sites seem to count differently, so this may not be a real fall | [U](https://www.udemy.com/course/claude-ai-for-finance/) |
 | Claude AI in Excel for Finance, Carlos Martínez and Mercedes Chávez | 4.5 to 4.6 | 576 to 605 | 4,707 | Bestseller. 4.4 hours. Sold at 13.99 (list 19.99). For finance staff, not for private investors | [U](https://www.udemy.com/course/claude-in-excel-for-finance/) |
 | ChatGPT for Stock Trading | 4.6 | 555 | 2,270 | Trading | [U](https://www.udemy.com/course/chatgpt-for-stock-trading-boost-your-investments-with-ai/) |
 | Stock Market Investing With AI (ChatGPT), Steve Ballinger | 4.4 | 458 | 5,111 | ChatGPT era | [U](https://www.udemy.com/course/stock-market-investing-with-chatgpt-ai-course/) |
 | AI Trading: Bitcoin, Stocks & Investing, Arnold Oberleiter | 4.3 | 426 | 4,365 | Trading | [U](https://www.udemy.com/course/ai-trading-bitcoin-stocks-investing-with-chatgpt-llms/) |
-| The Complete Claude AI for Financial Analysis Course, Manas Roy | 3.8 | 77 | 383 | Was 4.8 from 60 ratings a few months earlier | [U](https://www.udemy.com/course/claude-for-finance/), [C](https://comidoc.com/udemy/claude-for-finance) |
+| The Complete Claude AI for Financial Analysis Course, Manas Roy | 3.8 | 77 | 383 | Comidoc shows 4.8 from 60 ratings. Again, perhaps not a real fall (section 5.5) | [U](https://www.udemy.com/course/claude-for-finance/), [C](https://comidoc.com/udemy/claude-for-finance) |
 | Smart Investing with AI, Starweaver | 4.6 | 23 | 1,534 | 2.1 hours. Leans on fraud warnings | [C](https://comidoc.com/udemy/smart-investing-with-ai) |
 | Build Profitable Day Trading with Claude AI | 4.6 | 3 | 22 | Says it has no broker connection | [U](https://www.udemy.com/course/stock-trading-with-claude-ai-day-trading-screener-signals/) |
 | AI for Stock Analysis & Company Research With Claude | | | 10 | 21 lectures | [U](https://www.udemy.com/course/ai-for-stock-analysis-company-research-with-claude/) |
 
-**Nearest rival on brokers:** Mayank Rasu's Python course for Interactive Brokers was updated in June 2026. It adds a bonus section on an AI terminal with plain-language commands ([U](https://www.udemy.com/course/algorithmic-trading-using-interactive-brokers-python-api/)). It is for programmers who trade by algorithm. New courses also connect Claude to TradingView charts ([one example](https://www.udemy.com/course/ai-trading-assistance-claude/)), and Ed Donner's course builds a make-believe brokerage as a coding project. I found nothing for an ordinary investor who wants Claude to read a real account without code.
+**Nearest rival on brokers:** Mayank Rasu's Python course for Interactive Brokers (4.4 from 1,647 ratings on [Comidoc](https://comidoc.com/udemy/algorithmic-trading-using-interactive-brokers-python-api)) was updated in June 2026. It adds a bonus section on an AI terminal with plain-language commands ([U](https://www.udemy.com/course/algorithmic-trading-using-interactive-brokers-python-api/)). It is for programmers who trade by algorithm. New courses also connect Claude to TradingView charts ([one example](https://www.udemy.com/course/ai-trading-assistance-claude/)), and Ed Donner's course builds a make-believe brokerage as a coding project. I found nothing for an ordinary investor who wants Claude to read a real account without code. None of the 1,216 course titles on Comidoc's Claude, agent-connection and algorithmic trading shelves promises it either, though a title does not show everything.
 
-**What the connector does today.** The public page says you can "Ask about positions, balances, P&L, allocations, and open orders, or request real-time quotes and historical market data." It can also draft trade instructions "which are sent to your IBKR account for your review and approval. Claude never submits orders directly to the market." [B1] The connector's own tool list on 24 December 2026 also shows price alerts, watchlists and saved screeners, which the public page does not mention yet.
+**What the connector does today.** The public page says you can "Ask about positions, balances, P&L, allocations, and open orders, or request real-time quotes and historical market data." It can also draft trade instructions "which are sent to your IBKR account for your review and approval. Claude never submits orders directly to the market." [B1] That page is behind the times. Interactive Brokers' release notes add watchlists and price alerts (July 2026), then saved screeners and building new ones (October) [B4]. The connector's own tool list shows them all.
 
-**That page is not the whole story.** Interactive Brokers now has a second mode. "Autonomous mode: in a dedicated, funded partition you set up, the AI can place orders directly without requiring your approval." [B2] It was announced on 21 October 2026 [B3], and clients of the Singapore company are included at launch [B2]. It needs a separate custom connection. So "Claude cannot trade for you" is no longer true of every set-up, and our scripts must say which one we use. We teach the first mode, which Interactive Brokers calls "Review & Approve".
+**That page is not the whole story.** Interactive Brokers now has a second mode. "Autonomous mode: in a dedicated, funded partition you set up, the AI can place orders directly without requiring your approval." [B2] It was announced on 21 October 2026 [B3], and clients of the Singapore company are included at launch [B2]. It needs a separate custom connection and a live account in one person's name. First the client must pass a short quiz, or have been connected for 14 days with ten approved trades on at least three days. The AI cannot use margin or sell short, and the link must be authorised again every seven days [B2]. So "Claude cannot trade for you" is no longer true of every set-up, and our scripts must say which one we use. We teach the first mode, which Interactive Brokers calls "Review & Approve".
 
-**A safe way to film it.** The same page says "Review & Approve trading supports paper accounts." [B2] Track 02 found a staff reply that says otherwise, so test it. Track 02 section 8 has the full fact sheet. These pages change every few weeks: check them on the day of recording.
+**A safe way to film it.** The same page says "Review & Approve trading supports paper accounts." [B2] But when a reader asked to link only a paper account, staff replied on 24 June 2026: "it is not possible to exclusively provide access to a paper trading account" [B5]. So a paper account may work, but perhaps not on its own. Test it before planning any filming around it. Track 02 section 8 has the full fact sheet. These pages change every few weeks: check them on the day of recording.
 
 ### 4.3 Lane 3: crypto, stablecoins and tokenisation
 
@@ -347,7 +351,7 @@ What it tells us:
 | The Complete Cryptocurrency Course (Chris Haroun) | 4.5 | 19,560 | 167,000+ | 23 | 217 | Sept 2026 | [O](https://onlinecourseing.com/best-cryptocurrency-courses/) |
 | The Complete Cryptocurrency Investment Course (Mohsen Hassan) | 4.7 | 9,461 | | 11.5 | 64 | | [U](https://www.udemy.com/topic/cryptocurrency/) |
 | Introduction to Cryptocurrencies and Blockchain (free) | 4.6 | 7,965 | | 2 | 11 | | [U](https://www.udemy.com/topic/cryptocurrency/free/) |
-| Introduction to Blockchain: Industry Applications + ChatGPT (Kirill Eremenko and team) | 4.7 | 7,088 | 21,817 | 2.4 | 26 | Dec 2023 | [U](https://www.udemy.com/topic/blockchain/), [U](https://www.udemy.com/course/blockchain-introduction/) |
+| Introduction to Blockchain: Industry Applications + ChatGPT (Kirill Eremenko and team) | 4.7 | 7,088 | 21,817 | 2.4 | 26 | Dec 2023, or Sept 2025 (C) | [U](https://www.udemy.com/topic/blockchain/), [U](https://www.udemy.com/course/blockchain-introduction/), [C](https://comidoc.com/udemy/blockchain-introduction) |
 | The Complete Cryptocurrency & Bitcoin Trading Course (Wealthy Education) | 4.2 | 5,906 | | | | Dec 2026 | [U](https://www.udemy.com/course/the-complete-cryptocurrency-trading-course/) |
 
 **Stablecoins, tokenisation and DeFi:**
@@ -362,13 +366,16 @@ What it tells us:
 | Practical Skills on Stablecoin Investment (Kane Deng) | 4.7 | 32 | about 3,100 | 5.8 | Apr 2023 (C) | [C](https://comidoc.com/topic/stablecoins) |
 | Stablecoins Mastery (101 Blockchains) | 5.0 | 5 | 13 | 4.5 | July 2026 (C) | [C](https://comidoc.com/topic/stablecoins) |
 | Real World Asset (RWA) Tokenization Fundamentals | 3.8 | 8 | 64 | 5.8 | | [U](https://www.udemy.com/course/rwa-tokenization-fundamentals/) |
-| Tokenised Funds Mastery | | 0 | | | | [U](https://www.udemy.com/course/tokenised-funds-mastery/) |
+| Tokenised Funds Mastery (Stewart Southey) | 5.0 | 3 | 12 | 4 | Sept 2025 (C) | [U](https://www.udemy.com/course/tokenised-funds-mastery/), [C](https://comidoc.com/udemy/tokenised-funds-mastery) |
+| Real World Assets RWA: The Complete Foundation Course (Jonathan Titley) | 4.7 | 3 | 9 | 0.9 | Oct 2026 (C) | [C](https://comidoc.com/udemy/realworldassetsmasterclass) |
+| Mastering Stablecoins, Digital Assets & AML Compliance (Owais Ahmed Qureshi) | | 0 | 10 | 1.4 | Oct 2026 (C) | [C](https://comidoc.com/udemy/mastering-stablecoins-digital-assets-aml-compliance) |
+| Stablecoin Returns and Risks Explained (Al Zailskas) | | 0 | 20 | 0.7 | Dec 2026 (C) | [C](https://comidoc.com/udemy/how-to-earn-yield-with-stablecoins) |
 
 What it tells us:
 
 - **Demand sits under "crypto", "Bitcoin" and "blockchain".** The specialist words have almost no buyers on Udemy yet.
-- **I found no single course that joins stablecoins, tokenised US Treasury funds and the US GENIUS Act.** Three searches agreed. One 44-minute course covers the Act. Another, "Real World Assets RWA: The Complete Foundation Course", covers tokenised Treasuries, but I saw it in one search result only and found no figures for it.
-- **Most best sellers are built around investing, retirement or trading.** The calm course for a working professional is rare. The best I found is Eremenko's 2.4 hours on industry uses. It has 7,088 ratings, so people do want one, and it was last updated in December 2023.
+- **I found no single course that joins stablecoins, tokenised US Treasury funds and the US GENIUS Act.** Three searches agreed, and so did the public pages of the 17 nearest courses on Comidoc. Two short courses name the Act: Zailskas's 44 minutes has a lecture on it (search copy), and Qureshi's, launched in October 2026, has it in the subtitle. One search copy says that Titley's 51-minute course covers tokenised Treasuries. Its page on Comidoc does not mention them (UNVERIFIED).
+- **Most best sellers are built around investing, retirement or trading.** The calm course for a working professional is rare. The best I found is Eremenko's 2.4 hours on industry uses. It has 7,088 ratings, so people do want one. Udemy's copy dates its last update to December 2023, but Comidoc shows one in September 2025.
 
 ### 4.4 Lane 4: career and money
 
@@ -383,16 +390,19 @@ What it tells us:
 | English for Job Interviews | 4.8 | 7,313 | | 21 | 190 | | [U](https://www.udemy.com/topic/interviewing-skills/) |
 | Complete Job Interviewing Skills with Real Life Examples | 4.5 | 4,869 | | 3.5 | 58 | | [U](https://www.udemy.com/topic/interviewing-skills/) |
 
-**AI and career courses are small, and "make money with AI" is worse:**
+**AI product and career courses are small or old. "Make money with AI" courses are smaller still, or poorly rated:**
 
 | Course | Rating | Ratings | Students | Source |
 |---|---|---|---|---|
+| The Product Management for AI & Data Science Course (365 Careers, first published August 2020, updated September 2025 (C), 4.9 hours). Learners miss the hands-on projects it promised | 4.5 | 8,794 | about 39,300 | [C](https://comidoc.com/udemy/the-product-management-for-data-science-ai-course) |
+| Become a 10x Product Manager with ChatGPT & Generative AI (Yash Thakker, 2023) | 4.4 | 1,379 | 7,940 | [C](https://comidoc.com/udemy/become-a-10x-product-manager-with-chatgpt-generative-ai) |
 | Product Management & Product Design with Generative AI (Christ Raharja) | 4.5 | 1,190 | 8,973 | [U](https://www.udemy.com/course/product-management-product-design-with-generative-ai/) |
 | AI Product Manager Masterclass (2026) | 4.4 | 532 | | [U](https://www.udemy.com/topic/product-management/) |
 | AI Product Manager Bootcamp (Gary Schroeder) | 4.1 | 137 | 1,731 | [C](https://comidoc.com/udemy/ai-product-manager-bootcamp) |
 | Claude Code Bootcamp 2026, for product managers (Navdeep Yadav) | 4.4 | 70 | 2,652 | [C](https://comidoc.com/udemy/claude-code-for-product-manager) |
 | Salary Negotiation: Learn the Negotiation Mindset (Jim Hopkinson, free, 32 minutes, updated 2017 (C)) | 4.5 | 5,799 | 97,926 | [C](https://comidoc.com/udemy/how-to-negotiate-salary-the-negotiation-mindset) |
 | Salary Negotiation: How to Ask for and Receive a Pay Raise (TJ Walker) | 4.4 | 670 | 81,700 | [C](https://comidoc.com/topic/salary-negotiation) |
+| Learn ChatGPT, Midjourney, AI and Use it For Passive Income (Marcus Menti) | 3.8 | 602 | about 55,100 | [C](https://comidoc.com/udemy/learn-chatgpt-midjourney-ai-and-use-it-for-passive-income) |
 | AI Side Hustles: Earn Online with AI Tools | 4.6 | 72 | 911 | [U](https://www.udemy.com/course/make-money-with-ai-beginners-guide/) |
 | Make Money with AI in 2026: 15 Passive Income Streams | 2.0 | 2 | | [U](https://www.udemy.com/course/make-money-with-ai-in-2026-15-passive-income-streams/) |
 
@@ -400,7 +410,7 @@ Track 04 also found three general management courses with 28,854, 19,820 and 12,
 
 ### 4.5 Supply on Udemy against demand on YouTube
 
-Supply is the number of courses Comidoc lists under a topic [K1]. It indexes courses with coupons, so read it as relative size, not as Udemy's full count. Views were read on 24 December 2026.
+Supply is the number of courses Comidoc lists under a topic [K1]. It indexes courses with coupons, so read it as relative size, not as Udemy's full count. Views were read on 24 December 2026. The date after each film is its upload date: views on the older ones took years to build.
 
 | Topic | Courses indexed | Demand signal on YouTube |
 |---|---|---|
@@ -408,16 +418,16 @@ Supply is the number of courses Comidoc lists under a topic [K1]. It indexes cou
 | Career development | 1,430 | |
 | AI agents | 967 | |
 | Cryptocurrency | 636 | |
-| Claude | 608 (Claude Code 337, Cowork 29) | Jeff Su, "Learn 80% of Claude in Under 20 Minutes": 1,675,674 views [Y2]. Tina Huang, "Claude Cowork Fundamentals In 22 Minutes": 507,181 [Y3] |
+| Claude | 611, about 250 of them exam products (Claude Code 337, Cowork 29) | Jeff Su, "Learn 80% of Claude in Under 20 Minutes": 1,675,674 views [Y2] (April 2026). Tina Huang, "Claude Cowork Fundamentals In 22 Minutes": 507,181 [Y3] (May 2026) |
 | Product management | 399 | |
 | Personal finance | 363 | |
-| Salary negotiation | 98 | Full Disclosure, "EXACTLY How To Negotiate Your Salary": 2,822,202 [Y4] (2024) |
-| Tokenisation | 30, mostly language models or card payments | CNBC on tokenised property: 127,904 [Y5]. Blockchain Animations, "BlackRock & Larry Fink: Asset Tokenization Explained": 114,135 [Y6] |
-| Stablecoins | 12 | Whiteboard Crypto, "What is a Stablecoin? (How they work - ANIMATED)": 317,994 [Y7]. CBS News on the GENIUS Act: 139,877 [Y8] |
-| AI for investing | 11, the largest with 539 ratings | Samin Yasar, "Claude Just Changed the Stock Market Forever! (Tutorial)": 1,936,245 [Y9] |
-| Interactive Brokers | 3, two of them bots | Humbled Trader, "Claude + IBKR API: Complete AI Trading Bot Guide": 276,278 [Y1]. Kelvin Learns Investing: 82,779 [Y10]. Michael Automates: 59,720 [Y11] |
+| Salary negotiation | 98 | Full Disclosure, "EXACTLY How To Negotiate Your Salary": 2,822,202 [Y4] (September 2024) |
+| Tokenisation | 36. About a third are on tokenised assets. Another third are on language models, compilers or card payments. The rest are general crypto | CNBC on tokenised property: 127,904 [Y5] (April 2024). Blockchain Animations, "BlackRock & Larry Fink: Asset Tokenization Explained": 114,135 [Y6] (January 2024) |
+| Stablecoins | 12 | Whiteboard Crypto, "What is a Stablecoin? (How they work - ANIMATED)": 317,994 [Y7] (June 2021). CBS News on the GENIUS Act: 139,877 [Y8] (June 2025) |
+| AI for investing | 11 under that label, the largest with 539 ratings | Samin Yasar, "Claude Just Changed the Stock Market Forever! (Tutorial)": 1,936,245 [Y9] (April 2026). It builds trading bots through another broker, Alpaca |
+| Interactive Brokers | 3 under that label, two of them bots. Rasu's main course sits elsewhere, so at least 4 | Humbled Trader, "Claude + IBKR API: Complete AI Trading Bot Guide": 276,278 [Y1] (June 2026). Kelvin Learns Investing: 82,779 [Y10] (June 2026). Michael Automates: 59,720 [Y11] (September 2026) |
 
-The widest gap between YouTube demand and Udemy supply is Claude plus investing. The second is salary negotiation. Two of the six-figure crypto explainers above are animated films. On Udemy animation is still rare (section 4.9).
+The widest gap I can see between YouTube interest and Udemy supply is Claude plus investing. The second is salary negotiation. Read the first with care: both of the big Claude films build trading bots, and one of them needs code. They show interest in the subject. They do not show demand for a calm course on monitoring your own account. Two of the six-figure crypto explainers above are animated films. On Udemy animation is still rare (section 4.9).
 
 ### 4.6 What to copy and what to beat
 
@@ -443,7 +453,7 @@ The 365 Careers course matters to us. It shows that a drawn, presenter-light cou
 
 ### 4.7 One independent score for 19 leaders and rivals
 
-Comidoc scores each course from 0 to 10 on five parts [K2]. It uses AI on public evidence. It does not take the courses. A score near 5.0 is the middle of its scale and can mean mixed signals or thin evidence. The "currency" row is the weakest, because Comidoc's update dates can lag. Learners say the same thing in their own words, though: outdated content is their most common complaint (section 5.1).
+Comidoc scores each course from 0 to 10 on five parts [K2]. It uses AI on public evidence. It does not take the courses. A score near 5.0 is the middle of its scale and can mean mixed signals or thin evidence. Its display also "expands values around the midpoint", so gaps between courses look larger than they are. The "currency" row is the weakest, because Comidoc's update dates can lag. Learners say the same thing in their own words, though: outdated content is their most common complaint (section 5.1).
 
 | Part | Median | Range | Reading |
 |---|---|---|---|
@@ -462,7 +472,7 @@ I looked at 38 course images from winners and rivals.
 - 29 show a face that appears to be the instructor.
 - Of the 15 courses with more than 100,000 students, 14 show a face.
 - 16 show logos of the tools taught. Udemy's advice on other companies' brands is to "consult your attorney" [P7].
-- None carries the course title as text.
+- None carries the course title as text. But at least 14 carry words inside a logo or on a sign.
 
 So use James's face, one object that means something (a phone alert, a coin, a checklist), and a plain background. Test it at phone size.
 
@@ -474,14 +484,14 @@ This question matters most to our studio, so I searched for them. They exist. Th
 |---|---|---|---|---|---|---|---|
 | Personal Finance 101: Everything You Need to Know (MoneyCoach.io) | Free | 4.3 | 5,629 | 91,262 | 53 lectures, 3 hours | June 2017 | [U](https://www.udemy.com/course/personal-finance-101/) |
 | Ultimate Crypto & Web3 Course (BitcoinTwins Lab) | Paid | 4.5 | 202 | about 15,600 | 5.2 hours | Sept 2023 (C) | [C](https://comidoc.com/udemy/ultimate-crypto-web3) |
-| Understanding crypto from scratch (Vladyslav Depeshko) | | 4.7 | 110 | 1,137 | | Sept 2025 | [U](https://www.udemy.com/course/understanding-bitcoin-and-blockchain-with-animations/) |
+| Understanding crypto from scratch (Vladyslav Depeshko) | Paid (list 49.99) | 4.7 | 110 | 1,137 | 56 minutes | Sept 2025 | [U](https://www.udemy.com/course/understanding-bitcoin-and-blockchain-with-animations/), [C](https://comidoc.com/udemy/understanding-bitcoin-and-blockchain-with-animations) |
 | Artificial Intelligence Machine Learning Visually Explained | | not found | | | | Nov 2026 | [U](https://www.udemy.com/course/artificial-intelligence-machine-learning-visually-explained-no-coding/) |
 
-- **Learners notice animation and say it is worth paying for.** "Although there are many free crypto learning materials, I still think this course is worth every penny!!! It uses detailed animation to explain very complex crypto and web3 concepts" [R16].
-- **A hard-to-follow voice undoes it.** The same course drew this: "The lecturer is hard to comprehend due to their strong accent." (3 stars, 11 Apr 2024) [R16]. Good pictures do not rescue narration that is hard to follow. This is one more reason to test James's voice, or its clone, on strangers first.
+- **At least one learner paid for the animation and was glad of it.** "Although there are many free crypto learning materials, I still think this course is worth every penny!!! It uses detailed animation to explain very complex crypto and web3 concepts" [R16].
+- **A hard-to-follow voice can undo it.** The same course drew this: "The lecturer is hard to comprehend due to their strong accent." (3 stars, 11 Apr 2024) [R16]. Good pictures do not rescue narration that is hard to follow. This is one more reason to test James's voice, or its clone, on strangers first.
 - **The format suits short lectures.** The free animated finance course averages 3.4 minutes a lecture (my arithmetic).
 - **365 Careers is the only leader I found that leans on drawing.** Its agents course uses "an illustrated avatar to explain complex concepts" ([Comidoc](https://comidoc.com/udemy/intro-to-ai-agents-and-agentic-ai)).
-- **So animation is liked but under-used here.** Our bet is that excellent motion, with a clear and real human voice, beats both the slide courses and the small animated ones (Judgement).
+- **So animation looks under-used here, but the evidence that it sells is thin.** Our bet is that excellent motion, with a clear and real human voice, beats both the slide courses and the small animated ones (Judgement).
 
 ## 5. What learners praise and complain about
 
@@ -535,7 +545,7 @@ These comments are not in the count above.
 - "No 20-minute tangents about his morning routine. Just clear, practical teaching." [R11] (praise for one course)
 - One buyer guide, quoting Reddit habits second-hand, says to look for 4.5 stars or more, 1,000 reviews or more, and a recent update date [R13]. So the first 1,000 ratings are the hard part (Judgement).
 
-**Early scores fall.** Manas Roy's Claude finance course slid from 4.8 (60 ratings) to 3.8 (77 ratings) within months. Eduardo Aponte's went from 4.0 (163 ratings) to 3.5 (663). The two figures in each pair come from different sites, so treat the size of the drop with care. A small early sample flatters a course, and later buyers are stricter (Judgement).
+**Early scores are shaky.** Manas Roy's Claude finance course shows 4.8 from 60 ratings on Comidoc and 3.8 from 77 in Udemy's copy. Eduardo Aponte's shows 4.0 from 163 and 3.5 from 663. That looks like a fall, but do not call it one. Even seventeen one-star ratings in a row would only bring Roy's 4.8 down to about 4.0 (my arithmetic), so the two sites probably count in different ways. What is safe to say: a score that rests on a few dozen ratings tells a buyer little (Judgement).
 
 ## 6. Structure: how the best ones are built
 
@@ -564,10 +574,10 @@ These comments are not in the count above.
 
 ### 6.2 Length
 
-- **Lectures.** Across 26 leaders and rivals, the average lecture runs from 2.1 to 18 minutes. The median is 6.7. Eighteen of the 26 average under eight minutes (my arithmetic from hours and lecture counts).
+- **Lectures.** For the 30 courses in sections 4.1 to 4.4 that show both hours and a lecture count, the average lecture runs from 2.1 to 14.2 minutes. The median is 6.2. Twenty-two of the 30 average under eight minutes (arithmetic from the tables, redone in the second check).
 - **Udemy's own older guidance** is 2 to 6 minutes and "1 main concept" per lecture. For company learners it suggests under 5 minutes and one practice activity per section [P27].
 - **An instructor's view:** learners "like the way I divide the lecture into 3-7 minute videos (or under 10 minutes), because it helps them follow more easily and is less boring." [R14]
-- **Whole courses.** The same 26 have a median of about 12 hours. Length does not decide rank: courses of 1.8, 2.2 and 3.3 hours hold 115,810, 103,844 and 48,012 ratings.
+- **Whole courses.** The same 30 have a median of 12.5 hours. Length does not decide rank: courses of 1.8, 2.2 and 3.3 hours hold 115,810, 103,844 and 48,012 ratings.
 
 ### 6.3 Projects, quizzes and resources
 
@@ -592,16 +602,16 @@ Udemy's players are blocked, so I could not watch full lectures. Comidoc publish
 | Haroun, Crypto (0:44) | A leather wallet stamped "E-WALLET" | One good object makes an idea stick |
 | Levy, Blockchain (1:22, 1:33) | He stands in a suit beside a globe of dots, then beside a blue bullet slide | Trust comes from the person, not from the slide |
 | Mercer, Product Manager (0:46) | He writes a user story on a whiteboard by hand | Drawing an idea live still works |
-| Donner, AI Engineer (1:18, 3:40) | Logos on black, then code in small type with his cut-out head on top | Good energy, hard to read on a phone |
+| Donner, AI Engineer (1:18, 2:43, 3:40) | Logos on black, then code in small type, then a 3D chart of document vectors with his cut-out head on top | Good energy, hard to read on a phone |
 | Aakriti, Generative AI (1:17) | A table-of-contents slide | Never spend preview time on this |
 
 - The presenter is visible in 29 of the 34 frames, and in 12 of the 14 courses.
-- **In none of the 34 frames does motion or 3D explain an idea.** Slides, desktops and webcams are the norm.
+- **None of the 34 frames shows a designed animation that explains an idea.** Slides, desktops and webcams are the norm. The nearest is Donner's 3D chart (3:40). A still frame cannot show movement, so this is a strong hint and not proof.
 - The picture quality of Udemy's leaders is well below good YouTube. A studio that animates the idea itself, and rebuilds clean zoomed screens instead of filming a messy desktop, would stand out at once (Judgement, from still frames only).
 
 ### 6.5 Updates
 
-- Udemy says instructors updated its top Claude courses within 48 hours of a model release [N19] (vendor claim, via search).
+- Udemy says instructors updated several of its top Claude courses within 48 hours of a model release [N19]. This is the company's own claim, and I have it only from a search copy, because the page would not open (UNVERIFIED).
 - Ryan Ahmed added about 16 hours to his Claude course between July and December 2026.
 - Do not copy the "Retired Lectures" habit. Replace old lectures. One analysis says it "introduces ambiguity regarding the active learning path" ([Comidoc](https://comidoc.com/udemy/chatgpt-complete-chatgpt-course-for-work-2023-ethically-chat-gpt)).
 - Udemy: "Proactive updates prevent negative reviews, protect your ratings, and can keep learners engaging with your course." [N5]
@@ -644,6 +654,8 @@ What this course will not do: [two honest lines]
 What you need: [Claude plan and cost, broker account if any, no code]
 Who is teaching: [two true sentences about James, approved by him]
 Last checked: [month and year], and what changed
+[If any video, the Bonus Lecture included, promotes something: This course contains a promotion.]
+[Until `qc.py` is fixed, repeat the AI sentence here as the last line.]
 ```
 
 **A 90-second promo (Judgement):** 0 to 8 seconds, the finished result. To 25 seconds, the problem in the learner's words. To 60 seconds, three things they will build, each shown working. To 75 seconds, James on camera: who he is and how he checks the machine. To 90 seconds, what the first free lecture gives them.
@@ -654,11 +666,11 @@ Mark each line **R** (Udemy's rule), **M** (what the market shows) or **J** (our
 
 **Trust and approval**
 
-- [ ] R: James reads, corrects and signs off every script. No invented story, number or credential.
-- [ ] R: The AI sentence is the first line of the description.
+- [ ] J (our own rule): James reads, corrects and signs off every script. No invented story, number or credential. R: his part in the course is plain to see.
+- [ ] R: The AI sentence is the first line of the description. J: until `qc.py` is fixed, it is the last line too.
 - [ ] J: A two-minute sample has passed Udemy's Test Video before full production.
-- [ ] M: James is on camera in the promo and in every section opener, about 10% of the run time.
-- [ ] R: He narrates in his own voice, or in an approved clone, and every acronym is said correctly.
+- [ ] M: James is on camera in the promo. J: also in every section opener, about 10% of the run time.
+- [ ] R: The narration is clear and natural, and every acronym is said correctly. J: it is his own voice, or a clone he has approved.
 - [ ] J: Signed voice consent, music, font and image licences, and project files are stored together.
 
 **Picture and sound**
@@ -672,25 +684,27 @@ Mark each line **R** (Udemy's rule), **M** (what the market shows) or **J** (our
 
 **Teaching**
 
-- [ ] M: 5 to 8 hours, 55 to 75 lectures, a median lecture of 5 to 7 minutes and none over 10.
+- [ ] M: A median lecture of 5 to 7 minutes. J: none over 10, and 5 to 8 hours in 55 to 75 lectures.
 - [ ] M: A working result by minute 10. No history of AI.
 - [ ] M: One asset the learner grows through the whole course, plus three to five separate builds.
-- [ ] R: At least one practice activity in every section. J: with a basic task, a stretch task and a solution.
-- [ ] J: Three to five scenario questions per section. Two to four role plays. One to three graded labs.
+- [ ] R (older page): At least one practice activity in every section. J: with a basic task, a stretch task and a solution.
+- [ ] J: Three to five scenario questions and one assignment per section. Two to four role plays per course. A graded lab only if Udemy's list of tools fits the task (section 2.4).
 - [ ] J: Every workflow shows its cost, its failure and its check.
 - [ ] J: At least one honest "do not use this when" in each section.
 
 **Listing**
 
-- [ ] R: Title of 60 characters or fewer, subtitle of 120 or fewer.
+- [ ] R (older page): Title of 60 characters or fewer, subtitle of 120 or fewer.
 - [ ] R: Image has no words. M: it shows James's face and one object.
 - [ ] R: Costs, card and sign-ups stated under Requirements and in the Setup lecture.
 - [ ] J: 15 to 25 free minutes, including one full working result.
-- [ ] R: The last lecture is called "Bonus Lecture" and nothing else uses that word.
+- [ ] R: Only the last lecture has the word "bonus" in its title. J: it is called exactly "Bonus Lecture".
+- [ ] R: If any video promotes something, the Bonus Lecture included, the description says "This course contains a promotion".
+- [ ] J: The owner of every brand name in the title has said yes, or the title starts with our own words.
 
 **After launch**
 
-- [ ] M: A dated "What changed" lecture is replaced every month.
+- [ ] J: A dated "What changed" lecture is replaced every month.
 - [ ] J: A broken screen is fixed within 14 days. Questions get an answer within one working day.
 - [ ] J: The target rating is 4.6. At 4.4 we stop promoting and fix the lowest-rated section first.
 
@@ -698,15 +712,15 @@ Mark each line **R** (Udemy's rule), **M** (what the market shows) or **J** (our
 
 | Lane | Crowded | Thin | What James could own | Watch out for |
 |---|---|---|---|---|
-| 1. AI, workflows, productivity | General ChatGPT, prompt and beginner AI courses (2,461 ChatGPT courses indexed, leaders at 66,000 to 175,000 ratings) | A short, current Claude course for office people that carries the same files from start to finish. Agents a non-coder can test, limit and switch off | He builds agents with approvals and logs. Large rivals give checking one lecture. We put a check in every workflow | Fast decay. A strong Claude leader already exists, and "Claude for work" is filling up |
-| 2. Investing with AI | Stock basics, chart reading, trading bots | Claude plus a broker account, for research and monitoring, without code | He works on trading products, so he knows orders, alerts, limits and what goes wrong | MAS rules, employer approval, connector changes. No picks, ever |
+| 1. AI, workflows, productivity | General ChatGPT, prompt and beginner AI courses (2,461 ChatGPT courses indexed, leaders at 66,000 to 175,000 ratings) | A short, current Claude course for office people that carries the same files from start to finish. Agents a non-coder can test, limit and switch off | He builds agents with approvals and logs. Large rivals give checking one lecture. We put a check in every workflow | Fast decay. Several strong Claude courses already exist, and "Claude for work" is filling up |
+| 2. Investing with AI | Stock basics, chart reading, trading bots | Claude plus a broker account, for research and monitoring, without code. Demand for a calm version is untested | He works on trading products, so he knows orders, alerts, limits and what goes wrong | MAS rules, employer approval, connector changes. No picks, ever |
 | 3. Crypto, stablecoins, tokenisation | Bitcoin basics, trading, and how to get rich from coins | One current, joined-up explanation of stablecoins, tokenised funds and custody, for people who need to understand it at work | He knows exchanges, custody and settlement from the inside | Small demand for the specialist words. Never use employer facts or promote its service |
-| 4. Career and money | CVs, interviews, the 2016 product manager course | AI product management that builds one feature and proves it works, in plain words. New courses now promise this, but none has more than a dozen ratings | A working product owner who ships AI features | "Make money with AI" is a low-trust shelf. Promise skills, not income |
+| 4. Career and money | CVs, interviews, the 2016 product manager course, and a 2020 AI product course with 8,794 ratings | AI product management that builds one feature and proves it works, in plain words. New courses now promise this, but none has more than a dozen ratings. That may also mean little demand | A working product owner who ships AI features | "Make money with AI" is a low-trust shelf. Promise skills, not income |
 
 Two topics to make for YouTube and X first, not for Udemy:
 
 - **Salary negotiation.** Demand on YouTube is huge. Udemy's most-rated course on it is free, 32 minutes long and, per Comidoc, last updated in 2017. But a course needs James's own story, and we may not invent one.
-- **"The AI person at work" (Track 04's idea).** It has a strong angle. On Udemy it meets two AI-for-leaders courses with 52,591 and 18,775 ratings. Test it as a film and an article, then fold it into "Claude at Work" as the closing section.
+- **"The AI person at work" (Track 04's idea).** It has a strong angle. On Udemy it meets three large AI-for-leaders courses (about 68,700, 52,591 and 18,775 ratings) and a new one with nearly the same promise (section 4.1). Test it as a film and an article, then fold it into "Claude at Work" as the closing section.
 
 ## 10. Five course concepts
 
@@ -716,13 +730,13 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 
 | Concept | Proof of demand | Strongest rival | What we add that I did not find | Main risk | Build order |
 |---|---|---|---|---|---|
-| 1. Claude for investors | YouTube: 1,936,245 [Y9] and 276,278 views [Y1] | AI for Finance: 2,313 ratings, ChatGPT era | A broker link without code, and a calm monitoring habit | Singapore rules, employer approval, connector changes | Second, once permission arrives |
-| 2. Claude at work | 608 Claude courses indexed. The leader reached 126,595 students in nine months | Ryan Ahmed: 14,131 ratings, 38 hours. Closest in idea: Voroniuk, 606 | Six hours, one set of files, and a check inside every workflow | The most crowded lane. Monthly upkeep | First |
+| 1. Claude for investors | YouTube interest: 1,936,245 [Y9] and 276,278 views [Y1]. Both films build trading bots, so our calmer idea is untested | Without code, AI for Finance: 2,313 ratings, ChatGPT era. With Python, Portilla: about 18,100 | A broker link without code, and a calm monitoring habit | Singapore rules, employer approval, connector changes, the name | Second, once permission arrives |
+| 2. Claude at work | 611 Claude courses indexed. Ahmed's reached 126,595 students in nine months | Ryan Ahmed: 14,131 ratings, 38 hours. For business users: Kolenkina, 4,874. Closest in name: Voroniuk, 606 | Six hours, one set of files, and a check inside every workflow | The most crowded lane. Monthly upkeep | First |
 | 3. Crypto explained | Levy: 48,012 ratings. Animated stablecoin film: 317,994 views [Y7] | Levy, and Haroun with 19,560 | Stablecoins, tokenised funds and the new law in one well-animated course | Small demand for the specialist words | Fourth |
 | 4. AI agents without code | 365 Careers: 103,844 ratings | The same course | Testing, limits and an off switch in every build, not in one closing section | Overlap with concept 2. A new course has nearly the same idea | Third |
-| 5. AI product manager | General product course: 66,290 ratings | Best AI version: 1,190 | One feature followed from idea to rollback, with evals in plain words | Smaller audience, more jargon. A new course has nearly the same idea | Fifth |
+| 5. AI product manager | General product course: 66,290 ratings | Biggest AI version: 365 Careers, 8,794, first published in 2020 | One feature followed from idea to rollback, with evals in plain words | Smaller audience, more jargon. A new course has nearly the same idea | Fifth |
 
-**The closest rivals, new ones included.** Our angles are being discovered. None of the new courses has won yet, so quality and speed decide.
+**The closest rivals, new ones included.** Our angles are being discovered. The newest courses for concepts 4 and 5 have a dozen ratings at most. That can mean an open shelf, or it can mean little demand. Only a small test will tell (Judgement).
 
 | For | Rival | Rating (ratings) | Length | What to know | Source |
 |---|---|---|---|---|---|
@@ -730,15 +744,17 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 1 | Claude AI for Finance (Eduardo Aponte) | 3.5 (663) | 1.7 h, 15 lectures | Short and general, and marked down for it | [U](https://www.udemy.com/course/claude-ai-for-finance/) |
 | 1 | AI Trading Assistance with Claude & TradingView MCP | 2.0 (1) | 2.3 h | Connects Claude to charts, not to an account | [U](https://www.udemy.com/course/ai-trading-assistance-claude/), [C](https://comidoc.com/udemy/ai-trading-assistance-claude) |
 | 2 | Claude AI for Work (Voroniuk, Ebiner) | 4.7 (606) | 9.5 h, 90 lectures | Sections on prompting, skills, agents, documents, adverts and job search | [U](https://www.udemy.com/course/claude-for-work-learn-to-work-faster-and-smarter/) |
-| 2 | Claude AI at Work: Chat, Projects and Cowork Essentials (RPATech) | 4.5 (143) | 1.5 h, 42 lectures | For Microsoft 365 teams. Tracks by job role, scheduled tasks, and a last section on checking output | [U](https://www.udemy.com/course/claude-ai-at-work/) |
+| 2 | Claude AI: The AI Assistant You'll Actually Use (Anna Kolenkina) | 4.5 (4,874) | 9.3 h | The largest I found for business users. Leans on product management examples. Learners mention her accent and long waits on screen. Updated June 2026 (C) | [C](https://comidoc.com/udemy/claude-ai-the-ai-assistant-youll-actually-use) |
+| 2 | Claude AI at Work: Chat, Projects and Cowork Essentials (RPATech) | 4.5 (143, or 230 on Comidoc) | 1.5 h, 42 lectures | For Microsoft 365 teams. Tracks by job role, scheduled tasks, and a last section on checking output | [U](https://www.udemy.com/course/claude-ai-at-work/) |
 | 2 | Claude, Claude Code, Claude Cowork, and Claude in MS Office (Mike Wheeler) | 4.3 (2,840) | 3.7 h | A quick tour. Learners call it too basic | [U](https://www.udemy.com/course/claude-ai/) |
-| 3 | Introduction to Blockchain: Industry Applications (Eremenko) | 4.7 (7,088) | 2.4 h, 26 lectures | Calm and businesslike. Last updated December 2023 | [U](https://www.udemy.com/course/blockchain-introduction/) |
-| 3 | Stablecoins, CBDCs & Commercial Bank Money Tokens Explained (Al Zailskas) | 4.9 (55) | 44 minutes, 14 lectures | The only course I found that covers the GENIUS Act | [U](https://www.udemy.com/course/stablecoins-cbdc-commercial-bank-money-tokens-explained/), [C](https://comidoc.com/udemy/stablecoins-cbdc-commercial-bank-money-tokens-explained) |
+| 3 | Introduction to Blockchain: Industry Applications (Eremenko) | 4.7 (7,088) | 2.4 h, 26 lectures | Calm and businesslike. Last updated December 2023 in Udemy's copy, September 2025 on Comidoc | [U](https://www.udemy.com/course/blockchain-introduction/), [C](https://comidoc.com/udemy/blockchain-introduction) |
+| 3 | Stablecoins, CBDCs & Commercial Bank Money Tokens Explained (Al Zailskas) | 4.9 (55) | 44 minutes, 14 lectures | Has a lecture on the GENIUS Act. Qureshi's tiny new course names the Act too (section 4.3) | [U](https://www.udemy.com/course/stablecoins-cbdc-commercial-bank-money-tokens-explained/), [C](https://comidoc.com/udemy/stablecoins-cbdc-commercial-bank-money-tokens-explained) |
 | 4 | AI Agents at Work: Find, Build and Supervise No-Code Agents (Satyam Kumar) | 4.7 (9) | 3.1 h, 48 lectures | Launched 19 November 2026. Has tests, approval gates, a scorecard and a stop rule. **Nearly our idea** | [U](https://www.udemy.com/course/ai-agents-at-work-find-build-and-supervise-no-code-agents/), [C](https://comidoc.com/udemy/ai-agents-at-work-find-build-and-supervise-no-code-agents) |
 | 4 | AI Agents Fundamentals: Understand, Use and Supervise (School of AI) | none yet | 6.5 h | Launched 28 October 2026. 777 students | [C](https://comidoc.com/udemy/ai-agents-fundamentals-understand-use-and-supervise) |
-| 5 | AI Product Management: Ship and Prove a Real AI Feature (Akbar Khan) | none yet | 8.5 h, 76 lectures | New, listed at 39.99. A product document, evals with AI judges, pricing, trust and a launch plan. **Nearly our idea** | [U](https://www.udemy.com/topic/product-management/) |
-| 5 | Building & Managing AI Product Features: Evals to Launch | none yet | 2.5 h, 30 lectures | New, listed at 39.99 | [U](https://www.udemy.com/topic/product-management/) |
-| 5 | AI Product Management: Build What Actually Works (Siam Hossain) | 4.6 (12) | 9.4 h | 2,929 students | [C](https://comidoc.com/udemy/ai-product-management-build-what-actually-works) |
+| 5 | AI Product Management: Ship and Prove a Real AI Feature (Akbar Khan) | none yet | 8.5 h, 76 lectures | New, listed at 39.99. A product document, evals with AI judges, pricing, trust and a launch plan. **Nearly our idea**. Seen only in a search copy | [U](https://www.udemy.com/topic/product-management/) |
+| 5 | Building & Managing AI Product Features: Evals to Launch | none yet | 2.5 h, 30 lectures | New, listed at 39.99. Seen only in a search copy | [U](https://www.udemy.com/topic/product-management/) |
+| 5 | The Product Management for AI & Data Science Course (365 Careers) | 4.5 (8,794) | 4.9 h | The biggest AI version. First published in 2020. Learners miss the projects it promised | [C](https://comidoc.com/udemy/the-product-management-for-data-science-ai-course) |
+| 5 | AI Product Management: Build What Actually Works (Siam Hossain) | 4.6 (12) | 9.4 h | 2,929 students. On sale since 21 January 2026, and still only 12 ratings | [C](https://comidoc.com/udemy/ai-product-management-build-what-actually-works) |
 
 **An idea worth borrowing.** One new ChatGPT course gives learners deliberately flawed files so that they can practise catching mistakes ([U](https://www.udemy.com/course/chatgpt-openai-masterclass-2027-work-codex-ai-agents/), 4.3 from 12 ratings). We should do that in every course.
 
@@ -746,6 +762,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 
 - **Title A:** Claude for Investors: Research, Monitor, Decide
 - **Title B:** Invest With Claude: Research and Portfolio Monitoring
+- **The name needs a yes first.** Anthropic's guidelines say: "You may only use our trademarks as specifically permitted by us and only in materials we approve beforehand." [A2] Many Udemy courses put "Claude" in the title anyway, but that is not permission. `15-policy-and-compliance.md` has a draft letter (section 6.4) and safer titles (section 2.4). It drops "Claude for Investors", because Anthropic sells "Claude for Financial Services". Until Anthropic answers, start the title with our own words. The same goes for concept 2.
 - **Subtitle:** Read filings, track your portfolio and set alerts with Claude and your broker. No code, no tips. You place the trades.
 - **Learner:** an employed person with a brokerage account and 5 to 30 holdings. They check prices too often and cannot say why they own half of it. No code.
 - **Transformation:** from "I own twelve things and cannot say why" to one written reason and one rule for each holding, an alert when a rule breaks, and a 20-minute weekly review that Claude prepares and they decide.
@@ -766,7 +783,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 11. What changed this month | 10 | 2 | Connector and screen updates |
 | **Total** | **390** | **62** | About 6.5 hours |
 
-- **Why it can beat the field:** I found no course that connects Claude to a broker without code. The AI investing courses that exist peak at 2,313 ratings, and that one dates from the ChatGPT era. YouTube rivals sell trading bots and hype. We sell a calm weekly habit. A learner on a rival course asked for exactly this: "actual investment, how to measure them" [R5].
+- **Why it can beat the field:** I found no course that connects Claude to a broker without code. The AI investing courses that need no code peak at 2,313 ratings, and that one dates from the ChatGPT era. YouTube's two biggest films on Claude and investing build trading bots. We sell a calm weekly habit. Nobody has shown yet that people will pay for that, so test it with a film first. A learner on a rival course asked for exactly this: "actual investment, how to measure them" [R5].
 - **Risks:** Singapore's advice rules, employer approval, and a connector that will change. Use a paper account on screen (section 4.2 says what to test first). Never show James's own portfolio or name a product to buy. We use "Review & Approve" only. Trading without approval gets one lecture on its dangers, never a demo.
 - **Merge with Track 02.** It reached the same course from the demand side. Take three things from it: the permission levels as the spine of section 2, its portfolio check-up (which needs no connector at all) as section 3, and its fact sheet on the connector.
 - **Free siblings (different works):** a YouTube film, "I let Claude review a portfolio. Here is what it got wrong." An X article, "The 20-minute weekly review".
@@ -797,7 +814,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 12. What changed this month | 10 | 2 | Screen and plan updates |
 | **Total** | **382** | **63** | About 6.4 hours |
 
-- **Why it can beat the field:** six hours against 9.5 for the closest rival and 19 to 45 for the giants. The rivals tour features. We finish ten jobs. One made-up company's files run through all ten, the trick Haroun uses with one spreadsheet. Each workflow is broken and checked on screen, where the one rival that teaches checking leaves it to the last section. The learner measures their own time saved, so we never have to claim a number.
+- **Why it can beat the field:** six hours against 9.5 for the closest rival and 19 to 45 for the giants. As far as their outlines show, the rivals mostly tour features. We finish ten jobs. One made-up company's files run through all ten, the trick Haroun uses with one spreadsheet. Each workflow is broken and checked on screen, where RPATech, the rival I found that teaches checking, leaves it to the last section. The learner measures their own time saved, so we never have to claim a number.
 - **Risks:** it is the most crowded lane, and screens change monthly. Budget one update day a month.
 - **Free siblings:** ten separate short films, one per idea, with a different example. An X article, "Ten things I stopped doing by hand" (only if James's own list is true).
 
@@ -825,7 +842,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 11. What changed this month | 10 | 2 | Law and market updates |
 | **Total** | **410** | **67** | About 6.8 hours |
 
-- **Why it can beat the field:** the calm leader (Levy, 48,012 ratings) began in 2017 and is noted for dated details. Eremenko's business course was last updated in December 2023. The broad leader (Haroun, 23 hours) scores 4.3 out of 10 for being current [K2]. I found no course that joins stablecoins, tokenised Treasuries and the new US law. The largest paid animated crypto course I found has 202 ratings, and learners praised its animation but not its voice.
+- **Why it can beat the field:** the calm leader (Levy, 48,012 ratings) began in 2017 and is noted for dated details. The broad leader (Haroun, 23 hours) scores 4.3 out of 10 for being current [K2]. I found no course that joins stablecoins, tokenised Treasuries and the new US law, though short ones now cover parts of it. The largest paid animated crypto course I found has 202 ratings. One learner praised its animation, and another found its voice hard to follow.
 - **Risks:** specialist demand is still small on Udemy, so the title must lead with "Crypto". All facts must come from the crypto research track. No employer data, products or promotion.
 - **Free siblings:** a YouTube film, "Follow one dollar into crypto and back". An X article, "Who earns the interest on your stablecoin?"
 
@@ -854,8 +871,9 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 12. What changed this month | 10 | 2 | Tool updates |
 | **Total** | **367** | **61** | About 6.1 hours |
 
-- **Why it can beat the field:** the two-hour leader (365 Careers) explains well but scores 5.8 for practice and 3.5 for being current [K2]. A learner on Thakker's agents course found it "Difficult to follow if you're not a programmer" (3 stars, 10 Apr 2026) [R8]. None of the leaders makes testing, limits and stopping the main thread. One small course does: Kumar's, three hours, launched in November 2026. We go deeper, with five builds, a 20-case test sheet, and an off switch shown working in each build.
-- **Risks:** overlap with concept 2. Use different files, a different company and different jobs, or Udemy's overlap rule bites [P10]. A good graded lab: a screenshot of the agent's log with the approval step.
+- **Why it can beat the field:** the two-hour leader (365 Careers) explains well but scores 5.8 for practice and 3.5 for being current [K2]. A learner on Thakker's agents course found it "Difficult to follow if you're not a programmer" (3 stars, 10 Apr 2026) [R8]. As far as their public outlines show, none of the leaders makes testing, limits and stopping the main thread. One small course does: Kumar's, three hours, launched in November 2026. We go deeper, with five builds, a 20-case test sheet, and an off switch shown working in each build.
+- **The shelf is busier than the two-hour leader suggests:** Ahmed's Microsoft 365 Copilot and agents course has about 10,700 ratings, a Copilot Studio course about 6,900, and two n8n courses about 5,800 and 5,700 ([C](https://comidoc.com/topic/ai-agents)).
+- **Risks:** overlap with concept 2. Use different files, a different company and different jobs, or Udemy's overlap rule bites [P10]. A good assignment: a screenshot of the agent's log with the approval step.
 - **What we can keep from today's course:** the ten downloads and the checked scripts. Not the slides, and not the voice.
 - **Free siblings:** a YouTube film, "I gave an agent my inbox for a week" (only if James does it). An X article, "The 20-case test every agent should pass".
 
@@ -885,7 +903,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | 12. What changed this month | 10 | 2 | Model and price updates |
 | **Total** | **455** | **74** | About 7.6 hours |
 
-- **Why it can beat the field:** the general leader proves demand (66,290 ratings) but began in 2016, and its raw average is 3.9 ([Comidoc](https://comidoc.com/udemy/become-a-product-manager-learn-the-skills-get-a-job)). The most-rated AI version has 1,190. Akbar Khan's new course makes almost the same promise and has no ratings yet, so ours must be visibly better. It follows one feature from idea to rollback, on screen, with a working prototype that fails and gets fixed. The learner leaves with a portfolio piece.
+- **Why it can beat the field:** the general leader proves demand (66,290 ratings) but began in 2016, and its raw average is 3.9 ([Comidoc](https://comidoc.com/udemy/become-a-product-manager-learn-the-skills-get-a-job)). The biggest AI version (365 Careers, 8,794 ratings) dates from 2020, before ChatGPT, and learners miss the hands-on projects it promised. The next two have 1,379 and 1,190. Akbar Khan's new course makes almost the same promise as ours and has no ratings yet, so ours must be visibly better. It follows one feature from idea to rollback, on screen, with a working prototype that fails and gets fixed. The learner leaves with a portfolio piece.
 - **Risks:** the word "evals" means nothing to newcomers, so show the failure first and name it second. No examples from James's employer.
 - **What we can keep:** the twelve downloads and the checked scripts.
 - **Free siblings:** a YouTube film, "Would you ship this AI feature?" An X article, "The pass mark: how to decide an AI feature is good enough".
@@ -894,12 +912,12 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 
 ### 11.1 The hard list
 
-**Refused at review**
+**Likely to be refused at review.** Udemy states these as requirements. It does not say that each one alone ends in a refusal.
 
 1. Less than 30 minutes of video, or fewer than five lectures [P12].
 2. Lectures that are one still slide, or sound with no picture [P3].
 3. A voice that sounds unnatural or says terms wrongly [P4] [C1].
-4. No AI sentence, or the AI sentence in the wrong place [P2].
+4. No AI sentence [P2]. The sentence in the wrong place is a risk too, though Udemy does not say what follows (my reading).
 5. Words in the course image, an image reused from another course, or sensational visuals [P7]. Udemy calls image problems "one of the most common issues that cause a course to be rejected".
 6. Coupons, external links, images, or links to other Udemy courses in the description [P2].
 7. Copy recycled from another landing page [P11].
@@ -914,7 +932,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 13. Content repeated across our own courses [P10].
 14. Music, footage, logos or screenshots we cannot prove we may use [P7] [C8].
 15. The same course free on YouTube or anywhere else [P12], or competing on-demand content elsewhere while it sits in a subscription collection [P23].
-16. An advert, affiliate mention or discount in a lecture without the promotion sentence [P2].
+16. An advert, affiliate mention or discount in any video, the Bonus Lecture included, without the promotion sentence [P2].
 17. Misleading claims: promised returns, income promises, fake scarcity [P11]. "Money manifestation" teaching [P6].
 18. Content that breaks national law, such as unlicensed financial advice in Singapore [P6] [S1].
 19. High refund or unsubscribe rates, which Udemy may treat as a breach [P10].
@@ -935,16 +953,16 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | `ai-agents-for-work` | 67 characters, 7 over | 238, far over | Last. Must be first | The same | Hold. Rebuild as concept 4 |
 | `ai-ugc-ads` | 60 characters, at the limit | 213, far over | Last. Must be first | The same | Park it. It sits outside the four lanes and needs the most screenshots |
 
-Uploading all 259 lectures at once would also look exactly like the mass production Udemy warns about.
+Uploading all 259 lectures at once could also look like the mass production Udemy warns about.
 
 ## 12. Sources
 
-Every page was read on 24 December 2026, Singapore time. **Opened** means I read the page itself. The three company filings (M1 to M3) refuse plain downloads, so a fetch tool opened them and returned the lines I asked for. **Search copy** means the site blocked me and I read a search engine's copy or summary of it. **Older** means published more than six months ago, before 24 June 2026. Live pages from Udemy and the brokers carry no date, so they have no such mark. **Page data** means view counts and dates read from the video page by a tool. The course figures in sections 4, 5.4 and 10 carry their own links, marked U, O or C (section 4 explains the letters). Comidoc data is used under CC BY 4.0, with credit to Comidoc, https://comidoc.com ([licence](https://comidoc.com/data-license)).
+Every page was read on 24 December 2026, Singapore time. **Opened** means I read the page itself. The three company filings (M1 to M3) refuse plain downloads, so a fetch tool opened them and returned the lines I asked for. **Search copy** means the site blocked me and I read a search engine's copy or summary of it. **Older** means published more than six months ago, before 24 June 2026. Live pages from Udemy and the brokers carry no date, so they have no such mark. **Page data** means view counts and dates read from the video page by a tool. The course figures in sections 4, 5.4 and 10 carry their own links, marked U, O or C (section 4 explains the letters). The newer help-centre versions of P14, P16, P17 and P18 ask for a sign-in, so only James can read them. Comidoc data is used under CC BY 4.0, with credit to Comidoc, https://comidoc.com ([licence](https://comidoc.com/data-license)).
 
 | Tag | What it supports | Value | Address | How read | Date read |
 |---|---|---|---|---|---|
 | P1 | What Udemy accepts and restricts in AI-made courses | "Udemy does not accept courses that are entirely AI-generated." | https://success.udemy.com/s/article/30999984483607 | Opened | 24 Dec 2026 |
-| P2 | Where the AI sentence goes, and what a description may contain | "at the beginning of your course description" | https://success.udemy.com/s/article/33490280024087 | Opened | 24 Dec 2026 |
+| P2 | Where the AI and promotion sentences go, and what a description may contain | "at the beginning of your course description" | https://success.udemy.com/s/article/33490280024087 | Opened | 24 Dec 2026 |
 | P3 | Video standards | 720p or better, 16:9. A still slide is listed as low quality | https://success.udemy.com/s/article/229232767 | Opened | 24 Dec 2026 |
 | P4 | Audio standards, and rules for synthetic voice | Spoken instruction in every video, in both channels | https://success.udemy.com/s/article/229232367 | Opened | 24 Dec 2026 |
 | P5 | Review time | "within 2 business days", then up to 24 hours to appear in search | https://success.udemy.com/s/article/229605348 | Opened | 24 Dec 2026 |
@@ -955,11 +973,11 @@ Every page was read on 24 December 2026, Singapore time. **Opened** means I read
 | P10 | Links, overlap, watermarks, refund rates | "Any overlap in content across your courses must remain minimal." | https://success.udemy.com/s/article/229232927 | Opened | 24 Dec 2026 |
 | P11 | Landing page rules | No misleading marketing, no recycled copy | https://success.udemy.com/s/article/229233007 | Opened | 24 Dec 2026 |
 | P12 | Minimums, exclusivity from free sites, Marketplace Insights | 30 minutes and 5 lectures. Not free elsewhere if paid on Udemy | https://success.udemy.com/s/article/360003469994 | Opened | 24 Dec 2026 |
-| P13 | Title and subtitle limits | 60 and 120 characters. Matches the longest of 27 listings I measured | https://teach.udemy.com/clp-checklist-1-titles-subtitles-and-overall-tips/ | Search copy, older | 24 Dec 2026 |
+| P13 | Title and subtitle limits | 60 and 120 characters. The page would not open. Comidoc's data agree: none of 1,216 titles is over 60, and none of 35 subtitles is over 120 | https://teach.udemy.com/clp-checklist-1-titles-subtitles-and-overall-tips/ | Search copy, older | 24 Dec 2026 |
 | P14 | Learning objectives | At least four | https://support.udemy.com/hc/en-us/articles/229605208 | Search copy, older | 24 Dec 2026 |
 | P15 | Promo video | Optional, two minutes or less | https://teach.udemy.com/publishing/promo-video/ | Search copy, older | 24 Dec 2026 |
 | P16 | Practice tests | Two per normal course, six per practice-test course | https://support.udemy.com/hc/en-us/articles/231954647-Practice-Test-FAQ | Search copy, older | 24 Dec 2026 |
-| P17 | Role Play | 3, 5 or 10 minutes, no limit per course | https://support.udemy.com/hc/en-us/articles/31519972848791<br>https://teach.udemy.com/frequently-asked-questions-role-play/ | Search copy | 24 Dec 2026 |
+| P17 | Role Play | 3, 5 or 10 minutes, no limit per course. For GenAI Program members, who choose once a year | https://support.udemy.com/hc/en-us/articles/31519972848791<br>https://teach.udemy.com/frequently-asked-questions-role-play/ | Search copy | 24 Dec 2026 |
 | P18 | Practice in every section | One learning activity per section | https://support.udemy.com/hc/en-us/articles/229605248-Practice-Activities-Quality-Standards | Search copy, older | 24 Dec 2026 |
 | P19 | Assignments | One to twelve questions | https://support.udemy.com/hc/en-us/articles/115008174307-How-to-create-assignments-for-your-course | Search copy, older | 24 Dec 2026 |
 | P20 | Coding exercises | Python, SQL, web and others, in the browser | https://support.udemy.com/hc/en-us/articles/115002883587-How-to-create-a-coding-exercise | Search copy, older | 24 Dec 2026 |
@@ -970,7 +988,7 @@ Every page was read on 24 December 2026, Singapore time. **Opened** means I read
 | P25 | Identity and profile photo | No stock or AI-made photo | https://success.udemy.com/s/article/360006290314 | Opened | 24 Dec 2026 |
 | P26 | Instructor profile | Bio of at least 50 words | https://success.udemy.com/s/article/1500004119901 | Opened | 24 Dec 2026 |
 | P27 | Udemy on lecture length | 2 to 6 minutes, "1 main concept". Under 5 minutes for company learners | https://teach.udemy.com/wp-content/uploads/2016/01/Quality-Standards.pdf<br>https://teach.udemy.com/course-creation/outline-your-course/<br>https://teach.udemy.com/drive-engagement-on-ufb/ | Search copy, older | 24 Dec 2026 |
-| P28 | Test Video | Free, reviewed by a person, about two business days | https://community.udemy.com/en/discussion/159618/ensure-your-course-meets-udemy-s-standards-with-a-test-video | Opened, older | 24 Dec 2026 |
+| P28 | Test Video | Free and optional, one to three minutes, reviewed by a person (guide, 12 September 2025). About two business days (forum, 10 March 2025) | https://productionhub.udemy.com/learning/check-your-quality-with-test-video<br>https://community.udemy.com/en/discussion/159618/ensure-your-course-meets-udemy-s-standards-with-a-test-video | Opened, older | 24 Dec 2026 |
 | P29 | Free preview minimum | Ten minutes. UNVERIFIED for 2026 | https://community.udemy.com/t5/First-time-course-creation/Course-Preview/td-p/28692 | Search copy, old | 24 Dec 2026 |
 | P30 | Identity check | "2 -3 business days" | https://success.udemy.com/s/article/229234067 | Opened | 24 Dec 2026 |
 | P31 | Premium instructor application | "usually completed within 2 business days" | https://success.udemy.com/s/article/229604948 | Opened | 24 Dec 2026 |
@@ -982,35 +1000,35 @@ Every page was read on 24 December 2026, Singapore time. **Opened** means I read
 | N2 | New legal name | "Coursera Learning Group Inc." from 1 January 2027 (posted 18 Dec 2026) | https://community.udemy.com/en/discussion/164639/an-update-on-udemy-inc-s-legal-name-what-instructors-need-to-know | Opened | 24 Dec 2026 |
 | N3 | Management on earnings and revenue share | 4 December 2026 | https://community.udemy.com/en/discussion/164564/see-what-we-discussed-in-the-december-front-row-recap | Opened | 24 Dec 2026 |
 | N4 | Helix skills platform | 9 September 2026. Due for companies in the first half of 2027 | https://community.udemy.com/en/discussion/164032/a-first-look-at-the-ai-skills-platform-were-building-and-what-it-means-for-you | Opened | 24 Dec 2026 |
-| N5 | Dashboard flags weak AI content | 6 August 2026 | https://community.udemy.com/en/discussion/163860/new-content-quality-dashboard-updates | Opened | 24 Dec 2026 |
-| N6 | AI Content Quality Dashboard launched | 5 February 2026 | https://community.udemy.com/en/discussion/162684/new-ai-powered-content-quality-dashboard | Opened, older | 24 Dec 2026 |
-| N7 | Graded Labs | 16 October 2026. One task, one retry every 24 hours | https://community.udemy.com/en/discussion/164248/graded-labs-are-now-available-let-learners-prove-what-they-can-do | Opened | 24 Dec 2026 |
+| N5 | Dashboard gains a signal for weak AI content | 6 August 2026 | https://community.udemy.com/en/discussion/163860/new-content-quality-dashboard-updates | Opened | 24 Dec 2026 |
+| N6 | Content Quality Dashboard launched, for GenAI Program members | 5 February 2026 | https://community.udemy.com/en/discussion/162684/new-ai-powered-content-quality-dashboard | Opened, older | 24 Dec 2026 |
+| N7 | Graded Labs, for GenAI Program members | 16 October 2026. One task, one retry every 24 hours | https://community.udemy.com/en/discussion/164248/graded-labs-are-now-available-let-learners-prove-what-they-can-do | Opened | 24 Dec 2026 |
 | N8 | New instructor profile page | 3 December 2026. Headline up to 150 characters | https://community.udemy.com/en/discussion/164552/introducing-the-new-and-improved-instructor-profile-page | Opened | 24 Dec 2026 |
 | N9 | Udemy app inside ChatGPT | 11 February 2026 | https://community.udemy.com/en/discussion/162720/introducing-the-udemy-app-on-chatgpt | Opened, older | 24 Dec 2026 |
 | N10 | Google content on Udemy | 19 February and 18 June 2026 | https://community.udemy.com/en/discussion/162799/a-message-to-our-instructor-community-expanding-learning-opportunities-together<br>https://community.udemy.com/en/discussion/163572/new-opportunities-for-our-enterprise-customers | Opened, older | 24 Dec 2026 |
-| N11 | Free coupons capped | Ten uses each (24 February 2026) | https://community.udemy.com/en/discussion/162834/update-for-instructors-improving-free-coupons-better-targeting-higher-quality-learning | Opened, older | 24 Dec 2026 |
-| N12 | Course bundles | Two or three courses (6 April 2026) | https://community.udemy.com/en/discussion/163146/new-course-bundles-pricing-feature-new-pricing-feature | Opened, older | 24 Dec 2026 |
+| N11 | Free coupons capped | Ten uses each, by instructors' accounts. Staff say "a significant reduction" (24 February 2026) | https://community.udemy.com/en/discussion/162834/update-for-instructors-improving-free-coupons-better-targeting-higher-quality-learning | Opened, older | 24 Dec 2026 |
+| N12 | Course bundles, priced by Udemy | Two or three courses (6 April 2026) | https://community.udemy.com/en/discussion/163146/new-course-bundles-pricing-feature-new-pricing-feature | Opened, older | 24 Dec 2026 |
 | N13 | Content Innovation Fund | 2.5 million dollars (18 March). Second wave (7 July 2026) | https://community.udemy.com/en/discussion/162996/application-now-open-for-the-udemy-content-innovation-fund<br>https://community.udemy.com/en/discussion/163671/big-news-we-re-excited-to-announce-the-second-wave-of-supported-content-innovation-fund-projects | Opened | 24 Dec 2026 |
-| N16 | GenAI Program is opt-out | "no action is needed" to take part (21 August 2024) | https://community.udemy.com/en/discussion/157835/genai-opt-out-window-is-now-open | Opened, older | 24 Dec 2026 |
+| N16 | GenAI Program is opt-out | "no action is needed" to take part (21 August 2024). That year the window closed on 12 September | https://community.udemy.com/en/discussion/157835/genai-opt-out-window-is-now-open | Opened, older | 24 Dec 2026 |
 | N17 | Quiet courses can be unpublished | 22 July 2021 | https://community.udemy.com/en/discussion/84777/supporting-marketplace-health-with-a-new-program | Opened, older | 24 Dec 2026 |
-| N18 | What growing instructors have in common | 3x median growth on their own prior year (vendor data, 20 October 2026) | https://productionhub.udemy.com/reports/trends-q4<br>https://community.udemy.com/en/discussion/164273/what-do-instructors-growing-faster-than-their-peers-have-in-common | Opened | 24 Dec 2026 |
-| N19 | Claude courses updated within 48 hours of a model release | Vendor claim | https://about.udemy.com/udemy-news/2026-year-in-review-most-popular-content-on-udemy/ | Search copy | 24 Dec 2026 |
+| N18 | What growing instructors have in common | More than 3x median growth on their own prior year, in a group picked for fast growth (vendor data, 20 October 2026) | https://productionhub.udemy.com/reports/trends-q4<br>https://community.udemy.com/en/discussion/164273/what-do-instructors-growing-faster-than-their-peers-have-in-common | Opened | 24 Dec 2026 |
+| N19 | Several top Claude courses updated within 48 hours of a model release | Vendor claim. The page would not open. UNVERIFIED | https://about.udemy.com/udemy-news/2026-year-in-review-most-popular-content-on-udemy/ | Search copy | 24 Dec 2026 |
 | N21 | An instructor on weak AI courses | 28 July 2026 | https://community.udemy.com/en/discussion/163789/from-marni-where-we-are-and-where-were-headed-together | Opened | 24 Dec 2026 |
 | N22 | Shift from single sales to subscriptions | Third quarter 2025 call, quoted on 31 October 2025 | https://community.udemy.com/en/discussion/161826/questions-about-udemy-s-shift-toward-subscriptions | Opened, older | 24 Dec 2026 |
 | M1 | Udemy annual report for 2025 | 168 million to instructors, over 90,000 of them. 290,000 courses | https://www.sec.gov/Archives/edgar/data/1607939/000160793926000034/udmy-20251231.htm | Opened, older | 24 Dec 2026 |
 | M2 | Udemy first quarter 2026 | Transactions 44.1 million, was 63.3. Pool share 15%, was 17.5% | https://www.sec.gov/Archives/edgar/data/1607939/000160793926000061/udmy-20260331.htm | Opened, older | 24 Dec 2026 |
-| M3 | Coursera third quarter 2026 | Consumer segment 175.8 million, down 9% like for like | https://www.sec.gov/Archives/edgar/data/1651562/000165156226000068/cour-20260930xshareholde.htm | Opened | 24 Dec 2026 |
+| M3 | Coursera third quarter 2026 | Consumer segment 175.8 million. Up 35% as reported, down 9% like for like | https://www.sec.gov/Archives/edgar/data/1651562/000165156226000068/cour-20260930xshareholde.htm | Opened | 24 Dec 2026 |
 | M5 | Price steps, fees, coupon limits, net pay per sale | 14.99 sale pays 14.10 or 5.38. A rival platform, updated 1 November 2026 | https://www.ruzuku.com/compare/udemy-pricing | Opened, secondary | 24 Dec 2026 |
-| M6 | Sale days | 23 of 160 tracked days, ten-course panel | https://comidoc.com/udemy-sale-calendar | Opened | 24 Dec 2026 |
+| M6 | Sale days | 23 of 160 tracked days, ten-course panel. Not clear if partial promotions count | https://comidoc.com/udemy-sale-calendar | Opened | 24 Dec 2026 |
 | C1 | Stock voice rejected | "not natural enough" (29 May 2026) | https://community.udemy.com/en/discussion/163469/has-anyone-successfully-used-clipchamp-text-to-speech-voice | Opened, older | 24 Dec 2026 |
 | C2 | Avatar course refused for lack of oversight | 5 April 2026 | https://community.udemy.com/en/discussion/163135/whats-the-definition-of-instructor-oversight | Opened, older | 24 Dec 2026 |
 | C3 | AI-presenter courses unpublished | 21 July 2025 | https://community.udemy.com/en/discussion/160841/can-someone-tell-me-why-my-course-was-banned-in-udemy | Opened, older | 24 Dec 2026 |
 | C4 | Staff on why AI voices fail | 7 August 2024 | https://community.udemy.com/en/discussion/157642/ai-voices-for-lectures | Opened, older | 24 Dec 2026 |
 | C5 | Crypto trading course banned | 28 January 2025. Reason not public | https://community.udemy.com/en/discussion/159227/urgent-course-banned-without-warning-verification-issues | Opened, older | 24 Dec 2026 |
 | C6 | Course returned for text in its image | 8 November 2026 | https://community.udemy.com/en/discussion/164384/no-answer-regarding-course-approval | Opened | 24 Dec 2026 |
-| C7 | Strikes for wording of the bonus lecture | 10 October 2025 | https://community.udemy.com/en/discussion/161584/regarding-acceptable-content-in-courses | Opened, older | 24 Dec 2026 |
+| C7 | An instructor who moderates the forum, on strikes for the wording of a bonus lecture | 10 October 2025 | https://community.udemy.com/en/discussion/161584/regarding-acceptable-content-in-courses | Opened, older | 24 Dec 2026 |
 | C8 | Ownership statement demanded on day one | 11 August 2026 | https://community.udemy.com/en/discussion/163884/affidavit-of-rights-requested-on-the-same-day-my-original-courses-were-published | Opened | 24 Dec 2026 |
-| C9 | Conflicting advice on the AI sentence | 6 November 2025 | https://community.udemy.com/en/discussion/161910/ai-policy-clarification-course-quality-standards-and-new-disclosure-requirements | Opened, older | 24 Dec 2026 |
+| C9 | Instructors disagree on where the AI sentence goes | 6 to 20 November 2025 | https://community.udemy.com/en/discussion/161910/ai-policy-clarification-course-quality-standards-and-new-disclosure-requirements | Opened, older | 24 Dec 2026 |
 | R1 | Reviews of Ryan Ahmed's Claude course | Quoted in section 5 | https://comidoc.com/udemy/claude-aiagents-cowork-masterclass | Opened | 24 Dec 2026 |
 | R2 | Reviews of the same course on Coursera | Quoted in section 5 | https://www.coursera.org/specializations/complete-claude-code-claude-cowork-masterclass/reviews | Opened | 24 Dec 2026 |
 | R3 | Reviews of Wojtarowicz's Claude course | Quoted in section 5 | https://comidoc.com/udemy/claude-code-cowork-course | Opened | 24 Dec 2026 |
@@ -1028,31 +1046,35 @@ Every page was read on 24 December 2026, Singapore time. **Opened** means I read
 | R17 | Reviews of Wheeler's Claude tour | Quoted in section 5.4 | https://comidoc.com/udemy/claude-ai | Opened | 24 Dec 2026 |
 | R18 | Reviews of 365 Careers' ChatGPT course | Quoted in section 5.4 | https://comidoc.com/udemy/intro-to-chatgpt-and-generative-ai | Opened | 24 Dec 2026 |
 | R19 | Reviews of Angela Yu's AI course | Quoted in section 5.4 | https://comidoc.com/udemy/the-age-of-ai | Opened | 24 Dec 2026 |
-| K1 | Courses indexed per topic | Table in section 4.5 | https://comidoc.com/topic/claude-ai (the other topics follow the same pattern) | Opened | 24 Dec 2026 |
+| K1 | Courses indexed per topic, and the check of 1,216 titles on the Claude, agent-connection (MCP) and algorithmic trading shelves | Table in section 4.5. Claude showed 608 at first and 611 later the same day | https://comidoc.com/topic/claude-ai (the other topics follow the same pattern) | Opened | 24 Dec 2026 |
 | K2 | Five-part course scores and how they are made | Table in section 4.7 | https://comidoc.com/course-review-methodology | Opened | 24 Dec 2026 |
 | A1 | Claude certification | Claude Partner Network organisations only | https://anthropic-partners.skilljar.com/page/faq-certifications | Opened | 24 Dec 2026 |
+| A2 | Anthropic's trademark guidelines | "only in materials we approve beforehand" (1 August 2024) | https://www.anthropic.com/legal/trademark-guidelines | Opened, older | 24 Dec 2026 |
 | G1 | Udemy on voice clones and presence | September 2025 | https://productionhub.udemy.com/learning/best-ai-tools-course-video-editing | Opened, older | 24 Dec 2026 |
 | G2 | Udemy on testing a video before release | September 2025 | https://productionhub.udemy.com/learning/editing-tips-for-course-creators | Opened, older | 24 Dec 2026 |
-| S1 | MAS reply in Parliament on unlicensed advice | 2025 | https://www.mas.gov.sg/news/parliamentary-replies/2025/content-creators-providing-unlicensed-financial-advice | Opened, older | 24 Dec 2026 |
+| S1 | MAS reply in Parliament on unlicensed advice | 4 November 2025. Letters to five online creators | https://www.mas.gov.sg/news/parliamentary-replies/2025/content-creators-providing-unlicensed-financial-advice | Opened, older | 24 Dec 2026 |
 | S2 | MAS measures on online financial content | 25 September 2025. Guidelines apply from 25 March 2026 | https://www.mas.gov.sg/news/media-releases/2025/initiatives-to-promote-responsible-online-financial-content | Opened, older | 24 Dec 2026 |
 | S3 | MAS on promoting crypto to the public | 17 January 2022 | https://www.mas.gov.sg/news/media-releases/2022/mas-issues-guidelines-to-discourage-cryptocurrency-trading-by-general-public | Opened, older | 24 Dec 2026 |
 | S4 | MAS and ASAS checklist for creators | "does not absolve you from legal liabilities" | https://www.mas.gov.sg/-/media/content-creators/7-mustknows-when-sharing-financial-information-online-enhanced-font.pdf | Opened, older | 24 Dec 2026 |
+| S5 | MAS guideline PS-G02 on crypto promotion, as listed today | Dated 17 January 2022. No revision shown | https://www.mas.gov.sg/regulation/guidelines/ps-g02-guidelines-on-provision-of-digital-payment-token-services-to-the-public | Opened, older | 24 Dec 2026 |
 | B1 | What the Claude connector for Interactive Brokers does | "Claude never submits orders directly to the market." | https://claude.com/connectors/interactive-brokers | Opened | 24 Dec 2026 |
 | B2 | The two trading modes, paper accounts, who can use them | "Review & Approve trading supports paper accounts." | https://www.interactivebrokers.com/support/faq/content/1437187133 | Opened | 24 Dec 2026 |
 | B3 | Autonomous trading announced | 21 October 2026 | https://www.interactivebrokers.com/en/general/about/mediaRelations/10-21-26.php | Opened | 24 Dec 2026 |
+| B4 | Release notes for the broker's connector | Watchlists and price alerts (July 2026), screeners and autonomous trading (October 2026) | https://ibkrguides.com/releasenotes/connector-v1.1.3.htm<br>https://ibkrguides.com/releasenotes/connector-v1.1.6.htm<br>https://ibkrguides.com/releasenotes/connector-v1.2.0.htm<br>https://ibkrguides.com/releasenotes/connector-v1.2.1.htm | Opened | 24 Dec 2026 |
+| B5 | Broker staff on linking only a paper account | "it is not possible to exclusively provide access to a paper trading account" (24 June 2026) | https://www.interactivebrokers.com/campus/traders-insight/ibkr-toolbox/how-to-connect-claude-ai-and-chatgpt-to-your-ibkr-account/ | Opened | 24 Dec 2026 |
 | Y1 | Humbled Trader, Claude and IBKR bot guide (20 June 2026) | 276,278 views | https://www.youtube.com/watch?v=UgWQtQ3MEVE | Page data, older | 24 Dec 2026 |
-| Y2 | Jeff Su, Claude in 20 minutes (about April 2026) | 1,675,674 views | https://www.youtube.com/watch?v=z9rdrNrkvDY | Page data, older | 24 Dec 2026 |
-| Y3 | Tina Huang, Claude Cowork (about May 2026) | 507,181 views | https://www.youtube.com/watch?v=uGwDuvSqgYI | Page data, older | 24 Dec 2026 |
+| Y2 | Jeff Su, Claude in 20 minutes (7 April 2026) | 1,675,674 views | https://www.youtube.com/watch?v=z9rdrNrkvDY | Page data, older | 24 Dec 2026 |
+| Y3 | Tina Huang, Claude Cowork (10 May 2026) | 507,181 views | https://www.youtube.com/watch?v=uGwDuvSqgYI | Page data, older | 24 Dec 2026 |
 | Y4 | Full Disclosure, salary negotiation (24 September 2024) | 2,822,202 views | https://www.youtube.com/watch?v=kBIN2h16Rc4 | Page data, older | 24 Dec 2026 |
-| Y5 | CNBC, tokenised property (upload date not found) | 127,904 views | https://www.youtube.com/watch?v=6cCkimumA6Y | Page data | 24 Dec 2026 |
-| Y6 | Blockchain Animations, tokenisation (upload date not found) | 114,135 views | https://www.youtube.com/watch?v=NtE661v-J1k | Page data | 24 Dec 2026 |
-| Y7 | Whiteboard Crypto, stablecoins (upload date not found) | 317,994 views | https://www.youtube.com/watch?v=pGzfexGmuVw | Page data | 24 Dec 2026 |
-| Y8 | CBS News, GENIUS Act (upload date not found) | 139,877 views | https://www.youtube.com/watch?v=PWMiF5aCYAI | Page data | 24 Dec 2026 |
-| Y9 | Samin Yasar, Claude and the stock market (April 2026) | 1,936,245 views | https://www.youtube.com/watch?v=lH5wrfNwL3k | Page data, older | 24 Dec 2026 |
-| Y10 | Kelvin Learns Investing, prompts for IBKR (June 2026) | 82,779 views | https://www.youtube.com/watch?v=QZ2_d0NyLbs | Page data, older | 24 Dec 2026 |
-| Y11 | Michael Automates, Claude and IBKR (October 2026) | 59,720 views | https://www.youtube.com/watch?v=J5DqR1DZrFw | Page data | 24 Dec 2026 |
+| Y5 | CNBC, tokenised property (4 April 2024) | 127,904 views | https://www.youtube.com/watch?v=6cCkimumA6Y | Page data, older | 24 Dec 2026 |
+| Y6 | Blockchain Animations, tokenisation (21 January 2024) | 114,135 views | https://www.youtube.com/watch?v=NtE661v-J1k | Page data, older | 24 Dec 2026 |
+| Y7 | Whiteboard Crypto, stablecoins (12 June 2021) | 317,994 views | https://www.youtube.com/watch?v=pGzfexGmuVw | Page data, older | 24 Dec 2026 |
+| Y8 | CBS News, GENIUS Act (25 June 2025) | 139,877 views | https://www.youtube.com/watch?v=PWMiF5aCYAI | Page data, older | 24 Dec 2026 |
+| Y9 | Samin Yasar, Claude and the stock market, through the broker Alpaca (6 April 2026) | 1,936,245 views | https://www.youtube.com/watch?v=lH5wrfNwL3k | Page data, older | 24 Dec 2026 |
+| Y10 | Kelvin Learns Investing, prompts for IBKR (9 June 2026) | 82,779 views | https://www.youtube.com/watch?v=QZ2_d0NyLbs | Page data, older | 24 Dec 2026 |
+| Y11 | Michael Automates, Claude and IBKR through a third-party service (27 September 2026) | 59,720 views | https://www.youtube.com/watch?v=J5DqR1DZrFw | Page data | 24 Dec 2026 |
 
-Other files in this folder that I checked against: `02-demand-investing.md`, `04-demand-career-money.md` and `06-creators-craft.md`.
+Other files in this folder that I checked against: `02-demand-investing.md`, `04-demand-career-money.md` and `06-creators-craft.md`. The second check also used `12-facts-claude-investing.md` and `15-policy-and-compliance.md`.
 
 ## 13. What I could not confirm
 
@@ -1061,24 +1083,72 @@ Do not say any of these on camera or on a landing page until someone checks them
 **Rules**
 
 - **Udemy's Instructor Terms.** The page would not load. I do not know if it says anything about financial advice. James should read it, and read it again after 1 January 2027, when the company name changes.
-- **Limits taken from older pages.** Practice tests, role plays, assignments, coding exercises, promo length, learning objectives and the ten-minute free preview. The course editor will show the live limits.
-- **Price steps, coupon limits and the pay per sale.** These come from a rival platform that read Udemy's pages in August 2026.
-- **What the GenAI Program may do with a course.** I read the forum posts, not the full policy.
+- **Limits taken from older pages.** Title and subtitle length, practice tests, role plays, assignments, coding exercises, promo length, learning objectives and the ten-minute free preview. The course editor will show the live limits.
+- **Price steps, coupon limits and the pay per sale.** These come from a rival platform that read Udemy's pages in August 2026. The cap of ten uses on a free coupon comes from instructors.
+- **What the GenAI Program may do with a course.** I read the forum posts, not the full policy. I also do not know when the next yearly window opens, or what a new instructor can use before it.
+- **Whether a whole course in a cloned voice passes review.** I found no public case either way. The Test Video is the way to ask.
+- **How Udemy's low-quality AI signal works**, and whether it affects approval or ranking.
+- **Which tools a Graded Lab offers**, and whether a course about Claude or office files can use one.
+- **Whether Anthropic will let us put "Claude" in the title of a paid course.** Ask before any title card, thumbnail or landing page is made.
 - **The rating a course needs to enter or stay in the subscription collections.** Udemy does not state it on the page I read.
-- **Whether the MAS rules on promoting crypto changed in 2026.** I found no change, which is not proof.
+- **What else in Singapore law touches a crypto course.** MAS still lists its 2022 promotion guidelines without a revision [S5], but there is newer law on digital token services. See `15-policy-and-compliance.md`, section 8.1, and ask compliance.
 
 **Market**
 
-- **"No course connects Claude to a broker without code."** This rests on nine searches of an index. A new course could exist. Check Udemy's own search on the day of launch.
+- **"No course connects Claude to a broker without code."** This rests on nine searches of an index and on 1,216 course titles. A title does not show everything, and a new course could exist. Check Udemy's own search on the day of launch, and never say "the first" or "the only".
+- **Whether people want a calm investing course.** The large YouTube numbers belong to films about trading bots.
+- **Why the newest rivals are small.** They may be too new, or few people may want them.
 - **Full course outlines.** Udemy's course pages are blocked, so I saw section lists and summaries, not every lecture title.
-- **What the lectures look like.** I saw 34 still frames from public previews. I did not watch full lectures. The claim that no leader explains an idea with motion comes from those frames only.
+- **What the lectures look like.** I saw 34 still frames from public previews. I did not watch full lectures. The claim that no leader explains an idea with motion comes from those frames only, so say "in the previews we saw".
 - **Ratings move.** The same course shows different scores in different places. "Introduction to Blockchain" is 4.7 from 7,088 ratings on one Udemy page and 4.5 from 6,957 on another. Comidoc's stars look like a plain average and Udemy's like a weighted one. That is my reading, not a published fact.
-- **Update dates marked (C).** Comidoc can lag Udemy by months or more. Check the live page before saying that a rival is out of date.
+- **Update dates marked (C).** Comidoc can lag Udemy by months or more. It can also be ahead: Udemy's copy dates Eremenko's blockchain course to December 2023, and Comidoc to September 2025. Check the live page before saying that a rival is out of date.
 - **Comidoc's five-part scores** are produced with AI from public evidence. Use them to spot a pattern, never as a quote about a rival.
 - **How a Udemy instructor gets a course onto Coursera.** Ryan Ahmed's is there. I found no public route.
 - **Whether Udemy's search treats "tokenisation" and "tokenization" as the same word.**
 
 **Tools**
 
-- **Paper accounts with the Interactive Brokers link.** Its FAQ says yes for "Review & Approve". Track 02 found a staff reply from June that says no. Test it before we plan any filming around it.
-- **Alerts, watchlists and screeners through the link.** They are in the tool list this session can see, but not on the public page. Check them on the day of recording.
+- **Paper accounts with the Interactive Brokers link.** Its FAQ says yes for "Review & Approve" [B2]. In June its staff wrote that you cannot link only a paper account [B5]. Both can be true. Test it before we plan any filming around it.
+- **Alerts, watchlists and screeners through the link.** The broker's release notes confirm them [B4]. Claude's public page for the connector does not mention them yet. Check them on the day of recording.
+
+## 14. Verification log
+
+A second reader tried to refute the claims below on 24 December 2026, by opening the sources and counting again. "Not refuted" means that nothing I found speaks against it. That is weaker than proof.
+
+| Claim | Verdict | Source checked |
+|---|---|---|
+| The AI sentence goes "at the beginning" of the description | Confirmed, word for word. File 06 and `qc.py` still say the end | [P2], `06-creators-craft.md`, `qc.py`, all four `course.yaml` files |
+| A promotion sentence is needed when a lecture carries an advert | Corrected. The Bonus Lecture counts too | [P2] [P9] |
+| Udemy refuses fully AI-made courses, restricts those where the instructor's role is "not apparent", and calls a still slide low quality | Confirmed, word for word. That our courses fit the description is our reading | [P1] [P3] |
+| A stock voice was rejected as "not natural enough" | Confirmed as one instructor's report. Udemy has not said so in public | [C1] |
+| James on camera is "the minimum fix" | Softened. No Udemy page I read requires a face | [P1] [P4] [C2] |
+| Udemy's guide supports a cloned voice for a whole course | Corrected. The guide speaks of repairs. The policy allows good synthetic voice in general | [G1] [P1] [P4] |
+| The Test Video is free, read by a person, and takes two business days | Confirmed. It advises. It does not approve a course | [P28], both pages |
+| Udemy scans lectures for weak AI work | Softened. The dashboard reads learner feedback. How the AI signal works is UNVERIFIED | [N5] [N6] |
+| Titles stop at 60 characters and subtitles at 120. Ours run to 71 and 303 | Confirmed by counting. Udemy's own page would not open | [P13], 1,216 titles and 35 subtitles on Comidoc, our `course.yaml` files |
+| Moderators report strikes for other wording of the Bonus Lecture | Softened. One instructor who moderates the forum says so | [C7] [P9] |
+| Free coupons stop at ten uses | Softened. Instructors give the number. Staff confirm only a large cut | [N11] |
+| Graded Labs would suit our courses, and a yearly window (credited to a rival platform) decides who gets them | Corrected. Labs run on tools from Udemy's own list. The credit was wrong, and the dates after 2024 are UNVERIFIED | [N7] [N16] [P17] [M5] |
+| MAS on advice, licences, disclaimers and crypto promotion | Confirmed, word for word. A second licence trigger and two dates added | [S1] [S2] [S3] [S4] [S5] |
+| Single-course revenue fell 30%, subscriptions grew 55% and the pool fell to 15%. In 2025 more than 90,000 instructors shared 168 million | Confirmed and recalculated | [M1] [M2] |
+| Coursera's consumer segment is "down 9%" | Corrected. Up 35% as reported, down 9% like for like | [M3] |
+| A 14.99 sale pays 14.10 or 5.38. There were 23 sale days in 160 | Confirmed as two other sites' figures, for web sales. In the phone app it is 3.88 | [M5] [M6] |
+| Growing instructors earned three times as much | Softened. The group was picked because it grew fastest | [N18] |
+| No course connects Claude to a brokerage account without code | Not refuted, with 1,216 more titles read. Never say "the first" | [K1], nine searches |
+| "YouTube has proved the demand" | Softened. The views are real, but both big films build trading bots | [Y1] [Y9] |
+| View counts and upload dates | Counts confirmed to within 0.1%. One date was wrong [Y11]. Vague or missing dates filled in | Video pages [Y1] to [Y11] |
+| The broker link has two modes, includes Singapore clients and supports paper accounts | Confirmed. Its limits, a staff reply on paper accounts, and the release notes added | [B1] [B2] [B3] [B4] [B5] |
+| In 34 preview frames nothing explains an idea with motion or 3D | Softened after viewing all 34. One shows a 3D chart, and a still cannot show movement | Comidoc stills |
+| 38 course images: 29 faces, no titles, 16 with logos | Confirmed by viewing. At least 14 have words inside a logo or sign | Course images |
+| "Claude has one leader, then a gap" | **Wrong.** Two courses for coders are bigger, and one for business users has 4,874 ratings | [K1] and the course pages in section 4.1 |
+| The most-rated AI product management course has 1,190 ratings | **Wrong.** One from 2020 has 8,794 | [C](https://comidoc.com/udemy/the-product-management-for-data-science-ai-course) |
+| Near twins of our ideas have a dozen ratings at most | Confirmed. One has been on sale since January, so low demand is possible | [C](https://comidoc.com/udemy/ai-product-management-build-what-actually-works) |
+| AI for managers is not an empty shelf (52,591 and 18,775 ratings) | Confirmed and strengthened. The biggest, with about 68,700, was missing | [C](https://comidoc.com/udemy/ai-for-business-leaders) and Track 04 |
+| Only one course covers the GENIUS Act, and none joins it with stablecoins and tokenised Treasuries | First half **wrong**: a second course names the Act. Second half not refuted | [C](https://comidoc.com/udemy/mastering-stablecoins-digital-assets-aml-compliance) and 16 more pages |
+| Eremenko's course was last updated in December 2023 | Removed as an argument. Comidoc shows September 2025 | [C](https://comidoc.com/udemy/blockchain-introduction) |
+| "Early scores fall" | **Removed.** The arithmetic does not support it. The two sites seem to count differently | Comidoc and Udemy's copies |
+| The median lecture is 6.7 minutes, and length does not decide rank | Recalculated: 6.2 minutes across 30 courses. The point about rank holds | Tables 4.1 to 4.4 |
+| Comidoc's medians of 8.0, 8.0, 5.0, 5.0 and 6.5 | Confirmed by recalculating from 18 of the 19 pages | [K2] |
+| Learners' and critics' words in sections 4.9 and 5 | Confirmed, word for word | [R1] to [R19] |
+| Top Claude courses are updated within 48 hours | UNVERIFIED. The page would not open | [N19] |
+| The name "Claude" in a paid title | New risk, missing from the first version | [A2] |

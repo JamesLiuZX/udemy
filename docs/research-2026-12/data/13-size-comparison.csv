@@ -1,0 +1,11 @@
+what,usd_trillion,as_at,source_url,retrieved
+All stablecoins,0.28094,2026-12-23,https://stablecoins.llama.fi/stablecoincharts/all,2026-12-23
+Tokenised assets that can move between wallets,0.04163,2026-12-23,https://app.rwa.xyz/,2026-12-23
+Tokenised US Treasury products,0.015312,2026-12-23,https://app.rwa.xyz/treasuries,2026-12-23
+Tokenised gold,0.0045,2026-12-23,https://app.rwa.xyz/commodities,2026-12-23
+Tokenised stocks,0.00364,2026-12-23,https://app.rwa.xyz/stocks,2026-12-23
+US money market funds,8.08,2026-12-02,https://www.webull.com/news/16031733680317440,2026-12-23
+US Treasury bills,7.0,2026-12 (the BIS says over 7),https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar.pdf,2026-12-23
+Gold held as an investment,14.0,2026-09-30,https://www.gold.org/goldhub/data/how-much-gold,2026-12-23
+World stock markets,157.8,2025,https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf,2026-12-23
+Securities held at DTC,114.0,2026-10,https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live,2026-12-23

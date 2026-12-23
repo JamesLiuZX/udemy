@@ -1,0 +1,11 @@
+rank,platform,number_of_tokens,value_usd_m,legal_form_short,box_in_section_9,source_url,retrieved
+1,bStocks (Binance),126,1225.0,"certificate from an Abu Dhabi issuer, which says that it holds the shares on trust","3b certificate, shares on trust",https://app.rwa.xyz/stocks,2026-12-23
+2,Ondo,437,960.6,mostly a structured note from a BVI company,"3a debt, shares pledged",https://app.rwa.xyz/stocks,2026-12-23
+3,xStocks (Kraken),1537,755.7,tracker certificate from a Jersey company: a bearer debt instrument,"3a debt, shares pledged",https://app.rwa.xyz/stocks,2026-12-23
+4,Reality (Bitget),3246,238.3,terms not read,not read,https://app.rwa.xyz/stocks,2026-12-23
+5,Robinhood,211,144.8,secured debt security from a Jersey company,"3a debt, shares pledged",https://app.rwa.xyz/stocks,2026-12-23
+6,Securitize,52,105.2,its own shares (about 75m) and entitlement tokens,"1 share, and 2 claim on a share",https://app.rwa.xyz/stocks,2026-12-23
+7,Coinbase,548,72.0,"certificate from an Abu Dhabi issuer, which says that it holds the shares on trust","3b certificate, shares on trust",https://app.rwa.xyz/stocks,2026-12-23
+8,Figure,1,55.9,issuer-sponsored share,1 share,https://app.rwa.xyz/stocks,2026-12-23
+9,WisdomTree,6,27.5,fund shares,fund share,https://app.rwa.xyz/stocks,2026-12-23
+10,Superstate Opening Bell,3,19.5,issuer-sponsored shares,1 share,https://app.rwa.xyz/stocks,2026-12-23

@@ -1,0 +1,19 @@
+issuer,as_at,item,usd_bn,share_pct,source_url,retrieved
+Circle Reserve Fund,2026-12-22,Treasury repo (overnight loans backed by Treasuries),39.0,70.7,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund,2026-12-22,Treasury bills,16.2,29.3,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund: largest repo counterparties,2026-12-22,Barclays,,15.01,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund: largest repo counterparties,2026-12-22,Wells Fargo,,13.76,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund: largest repo counterparties,2026-12-22,Goldman Sachs,,11.77,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund: largest repo counterparties,2026-12-22,Mizuho,,11.46,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Circle Reserve Fund: largest repo counterparties,2026-12-22,BNP Paribas,,9.96,https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund,2026-12-23
+Tether,2026-09-30,"US Treasury bills, held directly",122.84,64.16,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Overnight reverse repo,9.519,4.97,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Term reverse repo,7.178,3.75,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Non-US Treasury bills,0.022,0.01,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Cash and bank deposits,0.02,0.01,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Precious metals (gold),19.085,9.97,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Secured loans,14.175,7.4,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Bitcoin,8.367,4.37,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Other investments,6.004,3.14,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Public equities,4.178,2.18,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23
+Tether,2026-09-30,Corporate bonds,0.064,0.03,https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/,2026-12-23

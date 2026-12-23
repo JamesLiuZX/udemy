@@ -1,7 +1,7 @@
 """Studio miniature: one look for every 3D object in the studio.
 
-    BPY=/path/to/a/python/with/bpy          (pip install bpy==5.3.1 pillow numpy; apt install pngquant)
-    $BPY studio/blender/render.py phone coin            quick look: 420 px, 12 samples, into studio/blender/build/draft
+    BPY=/path/to/a/python/with/bpy          (pip install bpy==5.3.1 pillow numpy)
+    $BPY studio/blender/render.py phone coin            quick look: 420 px, 8 samples, into studio/blender/build/draft
     $BPY studio/blender/render.py phone --final         finished sprite in studio/assets/sprites, index.json updated
     $BPY studio/blender/render.py --list | --all | --missing | --sheet
 
@@ -24,7 +24,7 @@ import numpy as np
 from mathutils import Vector, Matrix, Euler
 
 HERE = os.path.dirname(os.path.abspath(__file__)); BUILD = os.path.join(HERE, 'build'); os.makedirs(BUILD, exist_ok=True)
-PAL = dict(white='#F4F1EA', ink='#22252B', red='#E4502A', cobalt='#2447D6', green='#12876F', brass='#C9A13B', sand='#D9CBB0', sky='#BFD3E6')
+PAL = dict(white='#F4F1EA', ink='#22252B', red='#E4502A', cobalt='#2447D6', green='#12876F', brass='#C9A13B', sand='#D9CBB0', sky='#BFD3E6', oak='#C7A574', walnut='#94623C')
 TAU = math.tau
 rad = math.radians
 
@@ -32,19 +32,21 @@ rad = math.radians
 REG = {}          # name -> dict(fn, tags, px)
 META = {}         # filled while an object is built: anchor, screen, slots
 _mats = {}
+CACHES = []       # dicts of meshes that objects share within one scene
 
 def obj(name, tags='', **opt):
-    """Register an object. opt: px = long side of the final sprite, samples, turn = turntable frames."""
+    """Register an object. opt: px = long side of the object in the final sprite, samples, grade, turn = a function that builds it upright for the turntable, half = looks the same from behind."""
     def deco(f): REG[name] = dict(fn=f, tags=tags.split(), **opt); return f
     return deco
 
 def fresh(seed=7):
-    bpy.ops.wm.read_factory_settings(use_empty=True); _mats.clear(); META.clear(); random.seed(seed); np.random.seed(seed)
+    bpy.ops.wm.read_factory_settings(use_empty=True); _mats.clear(); META.clear(); [c.clear() for c in CACHES]; random.seed(seed); np.random.seed(seed)
 
-def screen(quad, ratio=None):
-    """Corners of a blank screen in world space: top left, top right, bottom right, bottom left (as the viewer sees them)."""
+def screen(quad, ratio=None, radius=None):
+    """Corners of a blank screen in world space: top left, top right, bottom right, bottom left (as the viewer sees them). ratio: width over height, radius: of its corners, as a share of its width."""
     META['screen'] = [Vector(p) for p in quad]
     if ratio: META['screenRatio'] = ratio
+    if radius: META['screenRadius'] = radius
 
 def slot(name, quad): META.setdefault('slots', {})[name] = [Vector(p) for p in quad]
 def anchor(x, y, z=0): META['anchor'] = Vector((x, y, z))
@@ -80,13 +82,15 @@ def mat(color='white', finish=None, shade=1.0, tex=None, vcol=False, bump=None, 
     key = (str(color), finish, shade, tex, vcol, bump, tuple(sorted(over.items())))
     if key in _mats: return _mats[key]
     f = {**FINISH[finish], **over}; m = bpy.data.materials.new('-'.join(map(str, key[:3]))); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']
-    c = {'steel': (.62, .64, .67), 'brass': (.80, .52, .16)}.get(color) if f.get('metal') else None
-    c = c or lin(color); c = tuple(min(1, x * shade) if shade <= 1 else 1 - (1 - x) / shade for x in c)
+    c = {'steel': (.62, .64, .67), 'brass': (.86, .56, .17)}.get(color) if f.get('metal') else None
+    c = c or lin(color); c = tuple(x * shade if shade <= 1 else (1 - (1 - x ** (1 / 2.2)) / (1 + (shade - 1) * .55)) ** 2.2 for x in c)
     I = b.inputs; I['Base Color'].default_value = (*c, 1); I['Roughness'].default_value = f['rough']; I['Metallic'].default_value = f.get('metal', 0)
     I['Specular IOR Level'].default_value = f['spec']; I['Diffuse Roughness'].default_value = f['dr']; I['Sheen Weight'].default_value = f['sheen']; I['Sheen Roughness'].default_value = .45
     I['Coat Weight'].default_value = f['coat']; I['Coat Roughness'].default_value = f['cr']
     if f['sss']: I['Subsurface Weight'].default_value = f['sss']; I['Subsurface Radius'].default_value = (1, .55, .35); I['Subsurface Scale'].default_value = .06
     if f.get('glow'): I['Emission Color'].default_value = (*c, 1); I['Emission Strength'].default_value = f['glow']
+    if f.get('rim'):   # another colour where the surface turns away: lit glass, skins
+        lw = _node(nt, 'ShaderNodeLayerWeight', Blend=.42); mr = _node(nt, 'ShaderNodeMix'); mr.data_type = 'RGBA'; mr.inputs[6].default_value = (*c, 1); mr.inputs[7].default_value = (*lin(f['rim']), 1); nt.links.new(lw.outputs['Facing'], mr.inputs[0]); nt.links.new(mr.outputs[2], I['Base Color']); nt.links.new(mr.outputs[2], I['Emission Color'])
     if f.get('alpha') is not None: I['Alpha'].default_value = f['alpha']
     L = nt.links; co = _node(nt, 'ShaderNodeTexCoord')
     if tex:
@@ -94,7 +98,7 @@ def mat(color='white', finish=None, shade=1.0, tex=None, vcol=False, bump=None, 
         L.new(t.outputs['Color'], I['Base Color'])
     if vcol: a = _node(nt, 'ShaderNodeVertexColor'); a.layer_name = 'col'; L.new(a.outputs['Color'], I['Base Color'])
     last = None  # two sizes of bump: a slow waviness that breaks up reflections, and a fine paint grain
-    for scale, strength, dist, detail in ((2.3, f['wave'], .10, 1), (95, f['grain'], .012, 3)):
+    for scale, strength, dist, detail in ((2.3, f['wave'], .10, 1), (95, f['grain'] if f['grain'] > .03 else 0, .012, 1)):
         if strength <= 0: continue
         n = _node(nt, 'ShaderNodeTexNoise', Scale=scale, Detail=detail, Roughness=.6); L.new(co.outputs['Object'], n.inputs['Vector'])
         bp = _node(nt, 'ShaderNodeBump', Strength=min(1, strength * 4), Distance=dist * .25); L.new(n.outputs['Fac' if 'Fac' in n.outputs else 0], bp.inputs['Height'])
@@ -108,14 +112,22 @@ def mat(color='white', finish=None, shade=1.0, tex=None, vcol=False, bump=None, 
     if last: L.new(last.outputs['Normal'], I['Normal'])
     _mats[key] = m; return m
 
-def glass(tint=(.93, .97, 1), density=.16, rough=.03, key='glass'):
-    """Clear glass that stays transparent in the sprite: whatever is behind the sprite shows through it."""
-    k = (key, tint, density)
+def glass(tint=(.97, .99, 1), density=.06, edge=.55, shine=.55):
+    """Clear glass that stays transparent in the sprite: whatever is behind the sprite shows through it. density: haze in the middle, edge: extra haze where it curves away, shine: strength of the window reflection. Only haze and light, no real reflections: those would leave the alpha noisy."""
+    k = ('glass', tint, density, edge, shine)
     if k in _mats: return _mats[k]
-    m = bpy.data.materials.new(key); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); L = nt.links
-    out = _node(nt, 'ShaderNodeOutputMaterial'); tr = _node(nt, 'ShaderNodeBsdfTransparent'); di = _node(nt, 'ShaderNodeBsdfDiffuse', Color=(*tint, 1)); mx = _node(nt, 'ShaderNodeMixShader', Fac=density)
-    gl = _node(nt, 'ShaderNodeBsdfGlossy', Roughness=rough); fr = _node(nt, 'ShaderNodeLayerWeight', Blend=.28); m2 = _node(nt, 'ShaderNodeMixShader')
-    L.new(tr.outputs[0], mx.inputs[1]); L.new(di.outputs[0], mx.inputs[2]); L.new(mx.outputs[0], m2.inputs[1]); L.new(gl.outputs[0], m2.inputs[2]); L.new(fr.outputs['Fresnel'], m2.inputs['Fac']); L.new(m2.outputs[0], out.inputs[0])
+    m = bpy.data.materials.new('glass'); m['glass'] = 1; m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); L = nt.links
+    def f(op, a, b=None, c=None):
+        n = _node(nt, 'ShaderNodeMath', operation=op)
+        for i, q in enumerate((a, b, c)):
+            if q is None: continue
+            if isinstance(q, (int, float)): n.inputs[i].default_value = q
+            else: L.new(q, n.inputs[i])
+        return n.outputs[0]
+    lw = _node(nt, 'ShaderNodeLayerWeight', Blend=.5); haze = f('MULTIPLY_ADD', f('POWER', lw.outputs['Facing'], 3.2), edge, density); co = _node(nt, 'ShaderNodeTexCoord'); K = side(-58, 53); r = K.cross(Vector((0, 0, 1))).normalized(); u = r.cross(K)
+    def dot(v): n = _node(nt, 'ShaderNodeVectorMath', operation='DOT_PRODUCT'); n.inputs[1].default_value = v; L.new(co.outputs['Reflection'], n.inputs[0]); return n.outputs['Value']
+    far = f('MAXIMUM', f('DIVIDE', f('ABSOLUTE', dot(r)), .30), f('DIVIDE', f('ABSOLUTE', dot(u)), .36)); win = f('MULTIPLY', f('SUBTRACT', 1, f('SMOOTH_MIN', 1, f('MAXIMUM', f('MULTIPLY', f('SUBTRACT', far, .80), 4), 0), .05)), f('GREATER_THAN', dot(K), 0))
+    tr = _node(nt, 'ShaderNodeBsdfTransparent'); em = _node(nt, 'ShaderNodeEmission', Color=(*tint, 1), Strength=.86); mx = _node(nt, 'ShaderNodeMixShader'); L.new(f('MINIMUM', f('MULTIPLY_ADD', win, shine, haze), .96), mx.inputs[0]); L.new(tr.outputs[0], mx.inputs[1]); L.new(em.outputs[0], mx.inputs[2]); out = _node(nt, 'ShaderNodeOutputMaterial'); L.new(mx.outputs[0], out.inputs[0])
     _mats[k] = m; return m
 
 # ------------------------------------------------------------------ objects and transforms
@@ -199,17 +211,21 @@ def _inset(pts, d):
     p = np.asarray(pts, float); a = p - np.roll(p, 1, 0); b = np.roll(p, -1, 0) - p; a /= np.linalg.norm(a, axis=1)[:, None] + 1e-12; b /= np.linalg.norm(b, axis=1)[:, None] + 1e-12
     na, nb = np.c_[-a[:, 1], a[:, 0]], np.c_[-b[:, 1], b[:, 0]]; n = na + nb; n /= (np.linalg.norm(n, axis=1)[:, None] + 1e-12); k = 1 / np.clip((n * na).sum(1), .35, 1); return p + n * (d * k)[:, None]
 
-def slab(outline, h, r=.03, at=(0, 0, 0), m=None, seg=4, rot=(0, 0, 0), top=None, cap=None, r2=None):
-    """Extrude a closed outline (counter-clockwise, no holes) by h with rounded edges. r2 = bottom radius. top = other material for the top face."""
-    r2 = r if r2 is None else r2; rings, n = [], len(outline)
-    for i in range(seg + 1): a = math.pi / 2 * (1 - i / seg); rings.append((r2 * (1 - math.cos(a)), r2 * (1 - math.sin(a))))
-    prof = [(r2 * (1 - math.sin(math.pi / 2 * i / seg)), r2 * (1 - math.cos(math.pi / 2 * i / seg))) for i in range(seg + 1)] if r2 else [(0, 0)]
-    prof += [(r * (1 - math.cos(math.pi / 2 * i / seg)), h - r * (1 - math.sin(math.pi / 2 * i / seg))) for i in range(seg + 1)] if r else [(0, h)]
-    v = [];
-    for d, z in prof: v += [(x, y, z) for x, y in (_inset(outline, d) if d else outline)]
-    f = [tuple(reversed(range(n)))] + [(k * n + i, k * n + (i + 1) % n, (k + 1) * n + (i + 1) % n, (k + 1) * n + i) for k in range(len(prof) - 1) for i in range(n)]; f.append(tuple((len(prof) - 1) * n + i for i in range(n)))
-    o = mesh(v, f, m, name='slab'); smooth(o, 50); w = o.modifiers.new('wn', 'WEIGHTED_NORMAL'); w.keep_sharp = True; w.weight = 80
-    if top: o.data.materials.append(top); o.data.polygons[len(f) - 1].material_index = 1
+def slab(outline, h, r=.03, at=(0, 0, 0), m=None, seg=4, rot=(0, 0, 0), top=None, r2=None):
+    """Extrude a closed outline (counter-clockwise, no holes) by h with rounded edges. r2 = bottom radius. top = other material for the top face. Normals are exact, so faces stay flat and edges stay round."""
+    r2 = r if r2 is None else r2; P = np.asarray(outline, float); n = len(P); q = lambda i: math.pi / 2 * i / seg; prof = []   # (inset, z, normal out, normal up)
+    prof += [(r2 * (1 - math.sin(q(i))), r2 * (1 - math.cos(q(i))), math.sin(q(i)), -math.cos(q(i))) for i in range(seg + 1)] if r2 else [(0, 0, 1, 0)]
+    prof += [(r * (1 - math.cos(q(i))), h - r * (1 - math.sin(q(i))), math.cos(q(i)), math.sin(q(i))) for i in range(seg + 1)] if r else [(0, h, 1, 0)]
+    v = [(x, y, z) for d, z, _, _ in prof for x, y in (_inset(P, d) if d else P)]; K = len(prof); f = [tuple(reversed(range(n)))] + [(k * n + i, k * n + (i + 1) % n, (k + 1) * n + (i + 1) % n, (k + 1) * n + i) for k in range(K - 1) for i in range(n)] + [tuple((K - 1) * n + i for i in range(n))]
+    e = np.roll(P, -1, 0) - P; e /= np.linalg.norm(e, axis=1)[:, None] + 1e-12; en = np.c_[e[:, 1], -e[:, 0]]; pn = np.roll(en, 1, 0); av = en + pn; av /= np.linalg.norm(av, axis=1)[:, None] + 1e-12; soft = (en * pn).sum(1) > .80; A, B = np.where(soft[:, None], av, en), np.where(np.roll(soft, -1)[:, None], np.roll(av, -1, 0), en)   # normal at the start and the end of every edge
+    N = [(0, 0, -1)] * n
+    for k in range(K - 1):
+        (_, _, o0, u0), (_, _, o1, u1) = prof[k], prof[k + 1]
+        for i in range(n): (ax, ay), (bx, by) = A[i], B[i]; N += [(ax * o0, ay * o0, u0), (bx * o0, by * o0, u0), (bx * o1, by * o1, u1), (ax * o1, ay * o1, u1)]
+    N += [(0, 0, 1)] * n; o = mesh(v, f, m, name='slab'); me = o.data
+    if len(me.loops) == len(N): me.polygons.foreach_set('use_smooth', np.ones(len(me.polygons), bool)); me.normals_split_custom_set(N)
+    else: smooth(o, 50)
+    if top: me.materials.append(top); me.polygons[len(me.polygons) - 1].material_index = 1
     return move(o, at, rot)
 
 def plate(outlines, h, r=.03, at=(0, 0, 0), m=None, rot=(0, 0, 0), res=4):
@@ -234,12 +250,12 @@ def round_corners(pts, r, n=5, closed=False):
         for j in range(n + 1): u = j / n; out.append((1 - u) ** 2 * q0 + 2 * u * (1 - u) * (p * .72 + (q0 + q1) * .14) + u * u * q1)
     return [tuple(v[:k]) for v in out]
 
-def lathe(prof, m=None, fillet=0, at=(0, 0, 0), rot=(0, 0, 0), seg=96, n=6, sharp=42, name='lathe', arc=360):
-    """Spin a profile [(radius, z), ...] round the z axis. Go up the outside, then down the inside. fillet rounds every corner."""
+def lathe(prof, m=None, fillet=0, at=(0, 0, 0), rot=(0, 0, 0), seg=96, n=6, sharp=42, name='lathe', arc=360, mod=None):
+    """Spin a profile [(radius, z), ...] round the z axis. Go up the outside, then down the inside. fillet rounds every corner. mod(angle, z) scales the radius: flutes, reeding, leaves."""
     p = round_corners(prof, fillet, n) if fillet else list(prof); full = arc >= 360; cols = seg if full else seg + 1; v, f, idx = [], [], []
     for r, z in p:
         if r < 1e-6: idx.append([len(v)] * cols); v.append((0, 0, z)); continue
-        idx.append(list(range(len(v), len(v) + cols))); v += [(r * math.cos(rad(arc) * j / seg), r * math.sin(rad(arc) * j / seg), z) for j in range(cols)]
+        idx.append(list(range(len(v), len(v) + cols))); k = [r * mod(rad(arc) * j / seg, z) if mod else r for j in range(cols)]; v += [(k[j] * math.cos(rad(arc) * j / seg), k[j] * math.sin(rad(arc) * j / seg), z) for j in range(cols)]
     for a, b in zip(idx, idx[1:]):
         for j in range(seg):
             k = (j + 1) % cols; q = [a[j], a[k], b[k], b[j]]; u = list(dict.fromkeys(q))
@@ -301,6 +317,12 @@ class sd:
         """A tapered capsule from a to b."""
         rb = ra if rb is None else rb; a, b = np.asarray(a, float), np.asarray(b, float); ab = b - a; h = np.clip(((p - a) @ ab) / (ab @ ab), 0, 1); return np.linalg.norm(p - a - h[..., None] * ab, axis=-1) - (ra + (rb - ra) * h)
     @staticmethod
+    def path(p, pts, radii, n=5):
+        """A smooth limb along a curve through pts, with a thickness at each point: fingers, arms, tails."""
+        Q = np.array(spline(pts, n)); R = np.array(spline([(r, 0, 0) for r in radii], n))[:, 0]; d = np.full(len(p), 9.0)
+        for i in range(len(Q) - 1): d = np.minimum(d, sd.limb(p, Q[i], Q[i + 1], R[i], R[i + 1]))
+        return d
+    @staticmethod
     def egg(p, c, r, rot=(0, 0, 0)):
         q = (p - np.asarray(c)) @ np.array(Euler([rad(a) for a in rot]).to_matrix()); r = np.asarray(r, float); k0 = np.linalg.norm(q / r, axis=-1); k1 = np.linalg.norm(q / (r * r), axis=-1); return k0 * (k0 - 1) / (k1 + 1e-9)
     @staticmethod
@@ -313,14 +335,27 @@ class sd:
     @staticmethod
     def ring(p, c, R, r, axis=2): q = p - np.asarray(c); i = [k for k in range(3) if k != axis]; return np.hypot(np.hypot(q[..., i[0]], q[..., i[1]]) - R, q[..., axis]) - r
 
+    @staticmethod
+    def poly(q, pts):
+        """2D distance to a polygon. q is (N, 2)."""
+        V = np.asarray(pts, float); d = np.full(len(q), 1e9); s = np.ones(len(q))
+        for i in range(len(V)):
+            a, b = V[i - 1], V[i]; e = b - a; w = q - a; t = np.clip((w @ e) / (e @ e + 1e-12), 0, 1); d = np.minimum(d, ((w - t[:, None] * e) ** 2).sum(1)); c1, c2, c3 = q[:, 1] >= a[1], q[:, 1] < b[1], e[0] * w[:, 1] > e[1] * w[:, 0]; s = np.where((c1 & c2 & c3) | (~c1 & ~c2 & ~c3), -s, s)
+        return s * np.sqrt(d)
+    @staticmethod
+    def lathe(p, prof, sy=1.0):
+        """A turned shape from its half profile (closed along the axis), squashed in y by sy."""
+        pr = [tuple(v) for v in prof]; pr += [(-r, z) for r, z in reversed(pr) if r > 1e-6]; return sd.poly(np.stack([np.hypot(p[:, 0], p[:, 1] / sy), p[:, 2]], 1), pr) * (1 if sy == 1 else .5 + .5 * sy)
+
 def smin(a, b, k=.1): h = np.maximum(k - np.abs(a - b), 0) / k; return np.minimum(a, b) - h * h * h * k / 6
 def smax(a, b, k=.1): return -smin(-a, -b, k)
 
 def blob(fn, lo, hi, m=None, res=150, name='blob'):
     """Mesh the surface fn(p) = 0 inside the box lo..hi. res = cells along the longest side. Normals come from the field, so it shades perfectly smooth."""
     lo, hi = np.asarray(lo, float), np.asarray(hi, float); h = (hi - lo).max() / res; n = np.ceil((hi - lo) / h).astype(int) + 1; ax = [lo[i] + h * np.arange(n[i]) for i in range(3)]
-    D = np.empty(n, np.float32)
-    for i, x in enumerate(ax[0]): Y, Z = np.meshgrid(ax[1], ax[2], indexing='ij'); D[i] = fn(np.stack([np.full(Y.size, x), Y.ravel(), Z.ravel()], 1)).reshape(n[1], n[2])
+    ev = lambda P: np.concatenate([fn(P[i:i + 200000]) for i in range(0, len(P), 200000)]) if len(P) else np.empty(0)
+    b = 4; nb = -(-n // b); q = np.indices(nb).reshape(3, -1).T; dc = ev(lo + h * (q * b + (b - 1) / 2)).reshape(nb); up = lambda a: a.repeat(b, 0).repeat(b, 1).repeat(b, 2)[:n[0], :n[1], :n[2]]   # blocks of 4: only those near the surface are worked out in full
+    D = up(dc).astype(np.float32).copy(); near = up(np.abs(dc) < h * b * 2.2); D[near] = ev(lo + h * np.argwhere(near))
     s = D < 0; corner = [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]; cnt = sum(s[a:n[0] - 1 + a, b:n[1] - 1 + b, c:n[2] - 1 + c].astype(int) for a, b, c in corner); act = (cnt > 0) & (cnt < 8); cells = np.argwhere(act); idx = -np.ones(act.shape, int); idx[act] = np.arange(len(cells))
     acc, w = np.zeros((len(cells), 3)), np.zeros(len(cells))
     for c0 in corner:  # average the crossings of the 12 cell edges
@@ -358,15 +393,27 @@ def _area(name, d, dist, size, power, color, centre, R, spread=180, size_y=None)
     if size_y: L.shape = 'RECTANGLE'; L.size_y = size_y * R
     o = bpy.data.objects.new(name, L); o.location = centre + d * dist * R; o.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); bpy.context.scene.collection.objects.link(o); return o
 
-LIGHT = dict(key=215, rim=95, sky=.34, warm=(1, .95, .875), rimc=(1, .80, .60))
+LIGHT = dict(key=215, rim=165, sky=.34, warm=(1, .95, .875), rimc=(1, .80, .60))
+
+def floors(): return [o for o in bpy.context.scene.objects if o.get('floor')]
+
+def glassy():
+    """Objects made of glass()"""
+    return [o for o in bpy.context.scene.objects if o.type == 'MESH' and any(m and m.get('glass') for m in o.data.materials)]
 
 def studio(px=420, samples=12, threads=0, pad=.05, floor=True, shadow=1.0):
     """Frame whatever has been built, light it, and return the camera."""
-    S = bpy.context.scene; V = bounds(); d, r, u = _axes(); lo, hi = V.min(0), V.max(0); c0 = Vector((lo + hi) / 2); q = V - np.array(c0); x, y = q @ np.array(r), q @ np.array(u); x0, x1, y0, y1 = x.min(), x.max(), y.min(), y.max()
-    W, H = x1 - x0, y1 - y0; R = max(W, H) / 2; ex = [.10, .42, .16, .20] if floor else [pad] * 4   # room for the shadow: left, right, bottom, top, in units of R
+    S = bpy.context.scene; V = bounds(); sink = V[:, 2].min()
+    if floor and sink < -.002 and not META.get('sink'):
+        for o in S.objects: o.matrix_world = Matrix.Translation((0, 0, -sink)) @ o.matrix_world
+        for q in META.get('screen', []) + [q for v in META.get('slots', {}).values() for q in v]: q.z -= sink
+        print(f'  lifted by {-sink:.3f}'); V = bounds()
+    d, r, u = _axes(); lo, hi = V.min(0), V.max(0); c0 = Vector((lo + hi) / 2); q = V - np.array(c0); x, y = q @ np.array(r), q @ np.array(u); x0, x1, y0, y1 = x.min(), x.max(), y.min(), y.max()
+    W, H = x1 - x0, y1 - y0; R = max(W, H) / 2; ex = [.48, .52, .48, .20] if floor else [pad] * 4   # room for the shadow: left, right, bottom, top, in units of R
     X0, X1, Y0, Y1 = x0 - ex[0] * R, x1 + ex[1] * R, y0 - ex[2] * R, y1 + ex[3] * R; centre = c0 + r * (X0 + X1) / 2 + u * (Y0 + Y1) / 2; k = px / (2 * R); rx, ry = int(math.ceil((X1 - X0) * k)), int(math.ceil((Y1 - Y0) * k))
     cam = bpy.data.cameras.new('cam'); cam.lens = LENS; cam.sensor_width = 36; cam.sensor_fit = 'AUTO'; co = bpy.data.objects.new('cam', cam); long = max(X1 - X0, Y1 - Y0); dist = long / 2 / math.tan(math.atan(18 / LENS)); co.location = centre + d * dist; co.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); cam.clip_end = dist * 4; cam.clip_start = dist * .01; S.collection.objects.link(co); S.camera = co
-    S.render.engine = 'CYCLES'; C = S.cycles; C.device = 'CPU'; C.samples = samples; C.use_adaptive_sampling = True; C.adaptive_threshold = .035; C.adaptive_min_samples = 8; C.use_denoising = True; C.denoiser = 'OPENIMAGEDENOISE'; C.denoising_input_passes = 'RGB_ALBEDO_NORMAL'; C.max_bounces = 6; C.diffuse_bounces = 3; C.glossy_bounces = 3; C.transmission_bounces = 4; C.transparent_max_bounces = 12; C.caustics_reflective = False; C.caustics_refractive = False; C.sample_clamp_indirect = 4; C.film_transparent_glass = True
+    P = V - np.array(centre); f = dist / (dist - P @ np.array(d)); fx, fy = P @ np.array(r) * f / (X1 - X0) + .5, P @ np.array(u) * f / (Y1 - Y0) + .5; META['_border'] = tuple(float(np.clip(v, 0, 1)) for v in (fx.min() - 3 / rx, fx.max() + 3 / rx, fy.min() - 3 / ry, fy.max() + 3 / ry))   # the part of the frame that the object fills
+    S.render.engine = 'CYCLES'; C = S.cycles; C.device = 'CPU'; C.samples = samples; C.use_adaptive_sampling = True; C.adaptive_threshold = .05; C.adaptive_min_samples = 6; C.use_denoising = True; C.denoiser = 'OPENIMAGEDENOISE'; C.denoising_input_passes = 'RGB_ALBEDO_NORMAL'; C.denoising_prefilter = 'FAST'; C.denoising_quality = 'BALANCED'; C.use_light_tree = False; C.max_bounces = 6; C.diffuse_bounces = 3; C.glossy_bounces = 3; C.transmission_bounces = 4; C.transparent_max_bounces = 12; C.min_transparent_bounces = 12; C.caustics_reflective = False; C.caustics_refractive = False; C.sample_clamp_indirect = 4; C.use_fast_gi = True; C.fast_gi_method = 'REPLACE'; C.ao_bounces = 1; C.ao_bounces_render = 1; C.film_transparent_glass = True
     S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = rx, ry, 100; S.render.film_transparent = True
     if threads: S.render.threads_mode = 'FIXED'; S.render.threads = threads
     g = Vector((c0.x, c0.y, max(lo[2], 0) * 0 + (hi[2] - lo[2]) * .4 + lo[2])); K = LIGHT
@@ -383,7 +430,7 @@ def _sky(nt, strength):
     stops = [(0, (.80, .74, .66)), (.47, (.86, .84, .82)), (.56, (.78, .85, .95)), (1, (.90, .95, 1.0))]; e[0].position, e[0].color = stops[0][0], (*stops[0][1], 1); e[1].position, e[1].color = stops[-1][0], (*stops[-1][1], 1)
     for p, c in stops[1:-1]: n = e.new(p); n.color = (*c, 1)
     # glossy rays see a tent with darker gaps and two bright strips, so brass has something to say
-    g = _node(nt, 'ShaderNodeValToRGB'); L.new(mr.outputs[0], g.inputs[0]); e = g.color_ramp.elements; st = [(0, .42), (.44, .50), (.505, .16), (.60, .34), (.74, 1.05), (.86, 1.35), (1, .75)]; e[0].position = 0; e[0].color = (st[0][1],) * 3 + (1,); e[1].position = 1; e[1].color = (st[-1][1],) * 3 + (1,)
+    g = _node(nt, 'ShaderNodeValToRGB'); L.new(mr.outputs[0], g.inputs[0]); e = g.color_ramp.elements; st = [(0, .46), (.30, .78), (.43, .66), (.505, .18), (.60, .36), (.74, 1.05), (.86, 1.35), (1, .75)]; e[0].position = 0; e[0].color = (st[0][1],) * 3 + (1,); e[1].position = 1; e[1].color = (st[-1][1],) * 3 + (1,)
     for p, v in st[1:-1]: n = e.new(p); n.color = (v, v, v, 1)
     lp = _node(nt, 'ShaderNodeLightPath'); mx = _node(nt, 'ShaderNodeMix'); mx.data_type = 'RGBA'; L.new(lp.outputs['Is Glossy Ray'], mx.inputs[0]); L.new(ramp.outputs[0], mx.inputs[6]); L.new(g.outputs[0], mx.inputs[7]); L.new(mx.outputs[2], bg.inputs[0])
 

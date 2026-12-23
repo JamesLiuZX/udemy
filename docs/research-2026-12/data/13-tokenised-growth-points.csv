@@ -1,0 +1,11 @@
+series,date,value,unit,method,source_url,retrieved
+Tokenised stocks,2025-07-01,0.33,USD bn,"IOSCO, using RWA.xyz",https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf,2026-12-23
+Tokenised stocks,2026-06-30,1.7,USD bn,"IOSCO, using RWA.xyz",https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf,2026-12-23
+Tokenised stocks,2026-07-31,2.3,USD bn,"IMF, equities line",https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf,2026-12-23
+Tokenised stocks,2026-12-23,3.64,USD bn,"RWA.xyz, live page",https://app.rwa.xyz/stocks,2026-12-23
+Tokenised stocks (euro series),2024-12-31,0.3,EUR bn,ESMA,https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf,2026-12-23
+Tokenised stocks (euro series),2026-06-30,1.9,EUR bn,ESMA,https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf,2026-12-23
+All real-world assets,2025-07-01,16.0,USD bn,"IOSCO, using RWA.xyz",https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf,2026-12-23
+All real-world assets,2026-06-30,37.0,USD bn,"IOSCO, using RWA.xyz",https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf,2026-12-23
+All real-world assets,2026-12-23,41.63,USD bn,"RWA.xyz, distributed value",https://app.rwa.xyz/,2026-12-23
+All real-world assets excluding repo (wider IMF method),2026-07-31,65.0,USD bn,IMF,https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf,2026-12-23

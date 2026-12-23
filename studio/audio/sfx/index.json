@@ -6,12 +6,12 @@
    "click-3",
    "click-4"
   ],
-  "gain": -11.4,
-  "peak": 0.02,
+  "gain": -9.5,
+  "peak": 0.0276,
   "send": 0.05,
   "kind": "ui",
   "use": "a mouse click on something in shot",
-  "source": "synthesis + freesound 202909 by Phil25 (CC0)"
+  "source": "freesound 333575 by Sillyslimeball (CC0)"
  },
  "click-soft": {
   "files": [
@@ -19,12 +19,72 @@
    "click-soft-2",
    "click-soft-3"
   ],
-  "gain": -13.6,
-  "peak": 0.015,
+  "gain": -13.7,
+  "peak": 0.0165,
   "send": 0.05,
   "kind": "ui",
   "use": "a quieter tap: selecting a row, ticking a box",
   "source": "synthesis + freesound 317851 by benniknop (CC0)"
+ },
+ "key": {
+  "files": [
+   "key-1",
+   "key-2",
+   "key-3",
+   "key-4",
+   "key-5",
+   "key-6",
+   "key-7",
+   "key-8",
+   "key-9",
+   "key-10",
+   "key-11",
+   "key-12"
+  ],
+  "gain": -12.4,
+  "peak": 0.018,
+  "send": 0.05,
+  "kind": "ui",
+  "use": "one keystroke; fire one per typed character, the takes rotate",
+  "source": "synthesis + freesound 243630 by Silvacine (CC0)"
+ },
+ "key-space": {
+  "files": [
+   "key-space-1",
+   "key-space-2",
+   "key-space-3"
+  ],
+  "gain": -13.4,
+  "peak": 0.0312,
+  "send": 0.05,
+  "kind": "ui",
+  "use": "the space bar: a wider, lower key",
+  "source": "freesound 256438 by HunteR4708 (CC0)"
+ },
+ "key-enter": {
+  "files": [
+   "key-enter-1",
+   "key-enter-2"
+  ],
+  "gain": -11.5,
+  "peak": 0.0332,
+  "send": 0.07,
+  "kind": "ui",
+  "use": "the return key: a line is sent",
+  "source": "synthesis + freesound 389703 by suspensiondigital (CC0) + freesound 256436 by HunteR4708 (CC0)"
+ },
+ "toggle": {
+  "files": [
+   "toggle-1",
+   "toggle-2",
+   "toggle-3"
+  ],
+  "gain": -12.2,
+  "peak": 0.067,
+  "send": 0.06,
+  "kind": "ui",
+  "use": "a switch in a user interface flips over",
+  "source": "synthesis + freesound 366897 by Marissrar (CC0) + freesound 373586 by Samulis (CC0)"
  },
  "tick": {
   "files": [
@@ -38,6 +98,732 @@
   "send": 0.08,
   "kind": "ui",
   "use": "one small mark: a point on an axis, a bullet arriving",
+  "source": "synthesis"
+ },
+ "pop": {
+  "files": [
+   "pop-1",
+   "pop-2",
+   "pop-3",
+   "pop-4"
+  ],
+  "gain": -16.6,
+  "peak": 0.014,
+  "send": 0.12,
+  "kind": "ui",
+  "use": "something appears: an icon, a label, a dot on a map",
+  "source": "synthesis"
+ },
+ "pop-low": {
+  "files": [
+   "pop-low-1",
+   "pop-low-2",
+   "pop-low-3"
+  ],
+  "gain": -13.9,
+  "peak": 0.017,
+  "send": 0.12,
+  "kind": "ui",
+  "use": "something larger appears: a card, a photograph, a panel",
+  "source": "synthesis"
+ },
+ "blip": {
+  "files": [
+   "blip-1",
+   "blip-2",
+   "blip-3"
+  ],
+  "gain": -16.9,
+  "peak": 0.014,
+  "send": 0.14,
+  "kind": "ui",
+  "use": "a small neutral signal: a value updates, a marker lights up",
+  "source": "synthesis"
+ },
+ "notify": {
+  "files": [
+   "notify-1"
+  ],
+  "gain": -17.1,
+  "peak": 0.012,
+  "send": 0.25,
+  "kind": "ui",
+  "use": "a phone or desktop notification arrives",
+  "source": "synthesis + freesound 373586 by Samulis (CC0)"
+ },
+ "send": {
+  "files": [
+   "send-1"
+  ],
+  "gain": -17.5,
+  "peak": 0.138,
+  "send": 0.18,
+  "kind": "ui",
+  "use": "a message or an order leaves",
+  "source": "synthesis"
+ },
+ "receive": {
+  "files": [
+   "receive-1"
+  ],
+  "gain": -16.8,
+  "peak": 0.016,
+  "send": 0.2,
+  "kind": "ui",
+  "use": "a message or a payment arrives",
+  "source": "synthesis + freesound 373586 by Samulis (CC0)"
+ },
+ "error": {
+  "files": [
+   "error-1"
+  ],
+  "gain": -14.1,
+  "peak": 0.014,
+  "send": 0.1,
+  "kind": "ui",
+  "use": "refused, wrong, not allowed",
+  "source": "synthesis"
+ },
+ "success": {
+  "files": [
+   "success-1"
+  ],
+  "gain": -16.2,
+  "peak": 0.012,
+  "send": 0.28,
+  "kind": "ui",
+  "use": "done, paid, approved",
+  "source": "synthesis + freesound 373586 by Samulis (CC0)"
+ },
+ "scroll": {
+  "files": [
+   "scroll-1",
+   "scroll-2"
+  ],
+  "gain": -19.2,
+  "peak": 0.042,
+  "send": 0.05,
+  "kind": "ui",
+  "use": "a page or a list scrolls: a short run of wheel clicks from t",
+  "source": "synthesis"
+ },
+ "whoosh": {
+  "files": [
+   "whoosh-1",
+   "whoosh-2",
+   "whoosh-3",
+   "whoosh-4"
+  ],
+  "gain": -8.5,
+  "peak": 0.311,
+  "send": 0.12,
+  "kind": "motion",
+  "use": "the standard cut or camera move; t is its loudest point",
+  "source": "synthesis"
+ },
+ "whoosh-soft": {
+  "files": [
+   "whoosh-soft-1",
+   "whoosh-soft-2",
+   "whoosh-soft-3"
+  ],
+  "gain": -13.5,
+  "peak": 0.4096,
+  "send": 0.12,
+  "kind": "motion",
+  "use": "a gentle move under speech: a card slides, a push in",
+  "source": "synthesis"
+ },
+ "whoosh-long": {
+  "files": [
+   "whoosh-long-1",
+   "whoosh-long-2"
+  ],
+  "gain": -10.5,
+  "peak": 0.9988,
+  "send": 0.18,
+  "kind": "motion",
+  "use": "a long camera flight or a change of chapter; peaks after 0.9 s",
+  "source": "synthesis"
+ },
+ "swipe": {
+  "files": [
+   "swipe-1",
+   "swipe-2",
+   "swipe-3"
+  ],
+  "gain": -13.1,
+  "peak": 0.1356,
+  "send": 0.08,
+  "kind": "motion",
+  "use": "a quick flick: a phone screen, a small label",
+  "source": "synthesis"
+ },
+ "slide": {
+  "files": [
+   "slide-1",
+   "slide-2",
+   "slide-3"
+  ],
+  "gain": -12.8,
+  "peak": 0.038,
+  "send": 0.08,
+  "kind": "motion",
+  "use": "a drawer runs and shuts: a panel or a bar slides into place; t is when it starts to move",
+  "source": "freesound 421030 by ChazzRavenelle (CC0)"
+ },
+ "riser": {
+  "files": [
+   "riser-1"
+  ],
+  "gain": -9.7,
+  "peak": 1.998,
+  "send": 0.2,
+  "kind": "motion",
+  "use": "two seconds of tension into a reveal; t is the end of the climb",
+  "source": "synthesis + freesound 375493 by Samulis (CC0)"
+ },
+ "riser-long": {
+  "files": [
+   "riser-long-1"
+  ],
+  "gain": -9.4,
+  "peak": 4.198,
+  "send": 0.2,
+  "kind": "motion",
+  "use": "four seconds of tension before a turn in the story; t is the end",
+  "source": "synthesis + freesound 375493 by Samulis (CC0)"
+ },
+ "reverse": {
+  "files": [
+   "reverse-1",
+   "reverse-2"
+  ],
+  "gain": -7.1,
+  "peak": 1.046,
+  "send": 0.15,
+  "kind": "motion",
+  "use": "a short pull backwards into a cut; t is the cut",
+  "source": "synthesis + freesound 375493 by Samulis (CC0) + freesound 375496 by Samulis (CC0)"
+ },
+ "thump": {
+  "files": [
+   "thump-1",
+   "thump-2",
+   "thump-3"
+  ],
+  "gain": -5.7,
+  "peak": 0.0302,
+  "send": 0.1,
+  "kind": "impact",
+  "use": "a heavy thing lands: a title, a block of a chart",
+  "source": "synthesis + freesound 344149 by Brokenphono (CC0) + freesound 344153 by Brokenphono (CC0)"
+ },
+ "thump-deep": {
+  "files": [
+   "thump-deep-1",
+   "thump-deep-2"
+  ],
+  "gain": -7.4,
+  "peak": 0.024,
+  "send": 0.12,
+  "kind": "impact",
+  "use": "a slower, lower landing for a big number or a full-screen card",
+  "source": "synthesis + sonic-pi CC0 sample perc_impact1.flac (freesound 415578 by hullum)"
+ },
+ "boom": {
+  "files": [
+   "boom-1",
+   "boom-2"
+  ],
+  "gain": -6.1,
+  "peak": 0.028,
+  "send": 0.16,
+  "kind": "impact",
+  "use": "the largest hit, once or twice in a film: a reveal, a collapse, a chapter card",
+  "source": "synthesis + sonic-pi CC0 sample perc_impact1.flac (freesound 415578 by hullum) + freesound 373919 by Samulis (CC0) + freesound 375532 by Samulis (CC0) + freesound 373920 by Samulis (CC0)"
+ },
+ "hit": {
+  "files": [
+   "hit-1",
+   "hit-2",
+   "hit-3"
+  ],
+  "gain": -4.9,
+  "peak": 0.02,
+  "send": 0.18,
+  "kind": "impact",
+  "use": "a tight punch on a word or a hard cut",
+  "source": "synthesis + sonic-pi CC0 sample perc_impact1.flac (freesound 415578 by hullum) + sonic-pi CC0 sample perc_impact2.flac (freesound 415581 by hullum) + freesound 373922 by Samulis (CC0) + freesound 375397 by Samulis (CC0) + freesound 373921 by Samulis (CC0)"
+ },
+ "knock": {
+  "files": [
+   "knock-1",
+   "knock-2",
+   "knock-3"
+  ],
+  "gain": -7.3,
+  "peak": 0.0389,
+  "send": 0.12,
+  "kind": "impact",
+  "use": "one knuckle on a wooden door; fire two or three for a visitor",
+  "source": "synthesis + freesound 237937 by jankooiker (CC0)"
+ },
+ "gavel": {
+  "files": [
+   "gavel-1",
+   "gavel-2",
+   "gavel-3"
+  ],
+  "gain": -6.2,
+  "peak": 0.0517,
+  "send": 0.2,
+  "kind": "impact",
+  "use": "a judge, a ruling, an auction: one strike",
+  "source": "synthesis + freesound 173941 by JohnsonBrandEditing (CC0)"
+ },
+ "stamp": {
+  "files": [
+   "stamp-1",
+   "stamp-2"
+  ],
+  "gain": -6.1,
+  "peak": 0.09,
+  "send": 0.08,
+  "kind": "impact",
+  "use": "a rubber stamp comes down on paper",
+  "source": "freesound 344149 by Brokenphono (CC0) + freesound 337225 by Anthousai (CC0) + freesound 319154 by cmorris035 (CC0)"
+ },
+ "switch": {
+  "files": [
+   "switch-1",
+   "switch-2",
+   "switch-3"
+  ],
+  "gain": -6.7,
+  "peak": 0.0321,
+  "send": 0.08,
+  "kind": "impact",
+  "use": "a light switch or a breaker: power on, power off",
+  "source": "synthesis + freesound 366897 by Marissrar (CC0)"
+ },
+ "coin": {
+  "files": [
+   "coin-1",
+   "coin-2",
+   "coin-3"
+  ],
+  "gain": -12.1,
+  "peak": 0.0743,
+  "send": 0.14,
+  "kind": "money",
+  "use": "one coin set down on a table",
+  "source": "synthesis + freesound 213985 by FenrirFangs (CC0) + freesound 181189 by Raventhornn (CC0) + freesound 213982 by FenrirFangs (CC0)"
+ },
+ "coins": {
+  "files": [
+   "coins-1",
+   "coins-2"
+  ],
+  "gain": -10.3,
+  "peak": 0.077,
+  "send": 0.12,
+  "kind": "money",
+  "use": "a handful of coins poured out; t is when they start to fall",
+  "source": "freesound 184372 by clairinski (CC0)"
+ },
+ "cash": {
+  "files": [
+   "cash-1",
+   "cash-2"
+  ],
+  "gain": -9.4,
+  "peak": 0.2401,
+  "send": 0.16,
+  "kind": "money",
+  "use": "ka-ching: a sale, a fee, money changes hands; t is the bell",
+  "source": "freesound 184372 by clairinski (CC0) + freesound 387992 by monotraum (CC0) + freesound 149268 by organicmanpl (CC0)"
+ },
+ "latch": {
+  "files": [
+   "latch-1",
+   "latch-2",
+   "latch-3"
+  ],
+  "gain": -9.2,
+  "peak": 0.2066,
+  "send": 0.12,
+  "kind": "impact",
+  "use": "a door lock turns: access given or refused",
+  "source": "synthesis + freesound 128178 by FunnyMan374 (CC0) + freesound 235661 by Coonick (CC0) + freesound 52161 by wogelife (CC0)"
+ },
+ "vault": {
+  "files": [
+   "vault-1"
+  ],
+  "gain": -8.4,
+  "peak": 0.2544,
+  "send": 0.25,
+  "kind": "impact",
+  "use": "a heavy steel door shuts: money, custody, no way back",
+  "source": "synthesis + freesound 128178 by FunnyMan374 (CC0) + freesound 426587 by MootMcnoodles (CC0) + freesound 369924 by mephisto_egmont (CC0)"
+ },
+ "paper-slide": {
+  "files": [
+   "paper-slide-1",
+   "paper-slide-2",
+   "paper-slide-3"
+  ],
+  "gain": -17.9,
+  "peak": 0.0976,
+  "send": 0.08,
+  "kind": "paper",
+  "use": "a document slides into place; t is when it starts to move",
+  "source": "freesound 211246 by Tomoyo Ichijouji (CC0)"
+ },
+ "paper-flip": {
+  "files": [
+   "paper-flip-1",
+   "paper-flip-2",
+   "paper-flip-3",
+   "paper-flip-4",
+   "paper-flip-5"
+  ],
+  "gain": -7.8,
+  "peak": 0.1609,
+  "send": 0.08,
+  "kind": "paper",
+  "use": "one card or sheet is turned over with a snap",
+  "source": "freesound 319154 by cmorris035 (CC0)"
+ },
+ "paper-tear": {
+  "files": [
+   "paper-tear-1",
+   "paper-tear-2",
+   "paper-tear-3"
+  ],
+  "gain": -15.5,
+  "peak": 0.3998,
+  "send": 0.08,
+  "kind": "paper",
+  "use": "a page is ripped: a claim fails, a contract ends",
+  "source": "freesound 343098 by edsward (CC0) + freesound 181773 by keweldog (CC0) + freesound 366909 by Marissrar (CC0)"
+ },
+ "paper-stack": {
+  "files": [
+   "paper-stack-1",
+   "paper-stack-2"
+  ],
+  "gain": -11.6,
+  "peak": 0.1643,
+  "send": 0.08,
+  "kind": "paper",
+  "use": "a bundle of papers is knocked square on a desk, or a file is dropped",
+  "source": "synthesis + freesound 319154 by cmorris035 (CC0) + freesound 320456 by Kukensius (CC0)"
+ },
+ "page": {
+  "files": [
+   "page-1",
+   "page-2",
+   "page-3"
+  ],
+  "gain": -9.6,
+  "peak": 0.1244,
+  "send": 0.08,
+  "kind": "paper",
+  "use": "a page of a report or a book is turned; t is when it starts to turn",
+  "source": "freesound 382654 by bbrocer (CC0) + freesound 332112 by rambler52 (CC0)"
+ },
+ "pencil": {
+  "files": [
+   "pencil-1",
+   "pencil-2",
+   "pencil-3"
+  ],
+  "gain": -16.4,
+  "peak": 0.089,
+  "send": 0.05,
+  "kind": "paper",
+  "use": "a pencil line is drawn; t is when it starts",
+  "source": "freesound 365891 by rui_aires (CC0)"
+ },
+ "marker": {
+  "files": [
+   "marker-1",
+   "marker-2",
+   "marker-3"
+  ],
+  "gain": -20.2,
+  "peak": 0.0907,
+  "send": 0.05,
+  "kind": "paper",
+  "use": "a marker underlines or circles; t is when it starts",
+  "source": "freesound 321137 by elliottmoo (CC0) + freesound 257016 by PickleJones (CC0)"
+ },
+ "typewriter": {
+  "files": [
+   "typewriter-1",
+   "typewriter-2",
+   "typewriter-3",
+   "typewriter-4",
+   "typewriter-5",
+   "typewriter-6",
+   "typewriter-7",
+   "typewriter-8",
+   "typewriter-9",
+   "typewriter-10",
+   "typewriter-11"
+  ],
+  "gain": -9.3,
+  "peak": 0.0209,
+  "send": 0.1,
+  "kind": "machine",
+  "use": "one typebar strike; fire one per character for documents of the 1960s",
+  "source": "synthesis + freesound 360603 by cabled_mess (CC0)"
+ },
+ "typewriter-bell": {
+  "files": [
+   "typewriter-bell-1"
+  ],
+  "gain": -18.7,
+  "peak": 0.0418,
+  "send": 0.15,
+  "kind": "machine",
+  "use": "the bell near the end of a line",
+  "source": "synthesis + freesound 433596 by mincedbeats (CC0)"
+ },
+ "typewriter-return": {
+  "files": [
+   "typewriter-return-1"
+  ],
+  "gain": -16.1,
+  "peak": 0.128,
+  "send": 0.1,
+  "kind": "machine",
+  "use": "the carriage runs back; t is when it starts, it stops half a second later",
+  "source": "freesound 318686 by ramsamba (CC0)"
+ },
+ "camera": {
+  "files": [
+   "camera-1",
+   "camera-2",
+   "camera-3"
+  ],
+  "gain": -8.1,
+  "peak": 0.0607,
+  "send": 0.1,
+  "kind": "machine",
+  "use": "a shutter: a photograph lands on the timeline",
+  "source": "freesound 337225 by Anthousai (CC0) + freesound 337226 by Anthousai (CC0) + freesound 337231 by Anthousai (CC0)"
+ },
+ "ding": {
+  "files": [
+   "ding-1",
+   "ding-2"
+  ],
+  "gain": -13.1,
+  "peak": 0.1253,
+  "send": 0.2,
+  "kind": "tone",
+  "use": "one clean bell: an idea, a correct answer, a price is hit",
+  "source": "freesound 149268 by organicmanpl (CC0) + freesound 149270 by organicmanpl (CC0)"
+ },
+ "market-bell": {
+  "files": [
+   "market-bell-1"
+  ],
+  "gain": -19.7,
+  "peak": 0.0376,
+  "send": 0.2,
+  "kind": "tone",
+  "use": "the brass bell that opens and closes trading; t is the first stroke",
+  "source": "freesound 418705 by Mrtenant (CC0)"
+ },
+ "chime": {
+  "files": [
+   "chime-1",
+   "chime-2"
+  ],
+  "gain": -14.7,
+  "peak": 0.053,
+  "send": 0.3,
+  "kind": "tone",
+  "use": "a warm open chord: a chapter opens, a good result settles",
+  "source": "synthesis + freesound 373586 by Samulis (CC0)"
+ },
+ "sparkle": {
+  "files": [
+   "sparkle-1",
+   "sparkle-2"
+  ],
+  "gain": -17.4,
+  "peak": 0.012,
+  "send": 0.3,
+  "kind": "tone",
+  "use": "a little magic: a highlight, a finished build",
+  "source": "freesound 373368 by Samulis (CC0) + freesound 373365 by Samulis (CC0) + freesound 373369 by Samulis (CC0) + freesound 373366 by Samulis (CC0) + freesound 375626 by Samulis (CC0)"
+ },
+ "confirm": {
+  "files": [
+   "confirm-1"
+  ],
+  "gain": -16.9,
+  "peak": 0.012,
+  "send": 0.18,
+  "kind": "tone",
+  "use": "a small yes: a step is done, a box is checked",
+  "source": "synthesis + freesound 373586 by Samulis (CC0) + freesound 373368 by Samulis (CC0)"
+ },
+ "glass": {
+  "files": [
+   "glass-1",
+   "glass-2",
+   "glass-3"
+  ],
+  "gain": -12.0,
+  "peak": 0.0374,
+  "send": 0.18,
+  "kind": "tone",
+  "use": "a glass is touched: a toast, something fragile",
+  "source": "freesound 245858 by blukotek (CC0) + freesound 198402 by ani_music (CC0) + freesound 269395 by SirMediabert (CC0)"
+ },
+ "data": {
+  "files": [
+   "data-1",
+   "data-2",
+   "data-3",
+   "data-4",
+   "data-5",
+   "data-6",
+   "data-7",
+   "data-8"
+  ],
+  "gain": -18.8,
+  "peak": 0.01,
+  "send": 0.03,
+  "kind": "ui",
+  "use": "one step of a running counter; fire many, up to 25 a second",
+  "source": "synthesis"
+ },
+ "count": {
+  "files": [
+   "count-1",
+   "count-2"
+  ],
+  "gain": -14.8,
+  "peak": 0.01,
+  "send": 0.06,
+  "kind": "ui",
+  "use": "a counter runs up for one second; t is when it starts, add a thump or a tick where it lands",
+  "source": "synthesis"
+ },
+ "swell": {
+  "files": [
+   "swell-1"
+  ],
+  "gain": -12.1,
+  "peak": 2.008,
+  "send": 0.25,
+  "kind": "tone",
+  "use": "a chord grows out of nothing under a big line; t is the crest",
+  "source": "synthesis + freesound 375519 by Samulis (CC0)"
+ },
+ "amb-room": {
+  "files": [
+   "amb-room-1"
+  ],
+  "gain": -28.8,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "the air of a quiet office, so that silence is never digital",
+  "source": "freesound 371244 by kintana24 (CC0)",
+  "loop": 12
+ },
+ "amb-server": {
+  "files": [
+   "amb-server-1"
+  ],
+  "gain": -23.2,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a server room: fans and mains hum",
+  "source": "synthesis + freesound 329546 by ivolipa (CC0)",
+  "loop": 12
+ },
+ "amb-vinyl": {
+  "files": [
+   "amb-vinyl-1"
+  ],
+  "gain": -15.6,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "the surface of an old record, for archive pictures and period music",
+  "source": "freesound 423890 by Groschi (CC0) + freesound 423889 by Groschi (CC0)",
+  "loop": 9
+ },
+ "amb-city": {
+  "files": [
+   "amb-city-1"
+  ],
+  "gain": -21.6,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a city from a high window: traffic, and once a round a siren far away",
+  "source": "freesound 319184 by jjjeahh (CC0) + freesound 93110 by Tgruber (CC0)",
+  "loop": 14
+ },
+ "amb-office-60s": {
+  "files": [
+   "amb-office-60s-1"
+  ],
+  "gain": -13.6,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a typing pool in 1962: machines near and far, bells, carriages, the room",
+  "source": "freesound 360603 by cabled_mess (CC0) + freesound 433596 by mincedbeats (CC0) + freesound 318686 by ramsamba (CC0) + freesound 371244 by kintana24 (CC0)",
+  "loop": 14.0
+ },
+ "clock": {
+  "files": [
+   "clock-1"
+  ],
+  "gain": -12.2,
+  "peak": 0.3,
+  "send": 0.05,
+  "kind": "loop",
+  "use": "a clock ticks once a second: waiting, a deadline",
+  "source": "freesound 339069 by cabled_mess (CC0)",
+  "loop": 12
+ },
+ "projector": {
+  "files": [
+   "projector-1"
+  ],
+  "gain": -19.4,
+  "peak": 0.0,
+  "send": 0.04,
+  "kind": "loop",
+  "use": "a film projector runs: archive footage",
+  "source": "freesound 244688 by meisterammac (CC0)",
+  "loop": 9.72
+ },
+ "glitch": {
+  "files": [
+   "glitch-1",
+   "glitch-2",
+   "glitch-3",
+   "glitch-4"
+  ],
+  "gain": -16.5,
+  "peak": 0.02,
+  "send": 0.06,
+  "kind": "machine",
+  "use": "a digital fault: a broken feed, a hack, a wrong number",
   "source": "synthesis"
  }
 }

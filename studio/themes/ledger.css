@@ -1,0 +1,33 @@
+/* The ledger look: an investigator's desk. Cool ledger paper, black printing ink, one vermilion for the rubber stamp and the twine.
+   Banknote green is the shares, bank blue is anything new and digital, black is the official record, red is you and the verdict.
+   The desk itself (pictures, papers, stamps, twine) is painted by kit/looks/ledger.js; this file dresses the kit parts laid on it. */
+#stage[data-theme=ledger]{
+  --bg:#dce6db;--surface:#f6f9f4;--ink:#17191b;--ink-2:#3b4542;--ink-3:#5c6963;--line:#a9c0b8;
+  --accent:#c8321a;--accent-2:#1c5c8c;--accent-3:#2f7f55;--accent-4:#a9761a;--good:#2f7f55;--bad:#c0391f;--hl:#ecd98e;--on-accent:#fbfdf9;
+  --c1:#1c5c8c;--c2:#c0391f;--c3:#2f7f55;--c4:#a9761a;
+  --f-display:'Archivo';--f-body:'Schibsted Grotesk';--f-num:'Archivo';--f-mono:'IBM Plex Mono';--f-hand:'Courier Prime';
+  --radius:2px;--shadow:1px 2px 3px rgba(27,43,35,.34),7px 12px 26px rgba(27,43,35,.2);--stroke:7px;
+  font-weight:500}
+
+/* Newspaper headline: heavy, very condensed, set solid. Typewriter for records, Schola italic for words that somebody said. */
+[data-theme=ledger] .t-mega{font:800 400px/.8 Archivo;font-stretch:62%;letter-spacing:-.005em}
+[data-theme=ledger] .t-display{font:800 230px/.84 Archivo;font-stretch:62%;letter-spacing:0}
+[data-theme=ledger] .t-h1{font:800 150px/.88 Archivo;font-stretch:66%;letter-spacing:.002em}
+[data-theme=ledger] .t-h2{font:800 96px/.94 Archivo;font-stretch:70%;letter-spacing:.004em}
+[data-theme=ledger] .t-h3{font:750 66px/1 Archivo;font-stretch:75%;letter-spacing:.004em}
+[data-theme=ledger] .t-body{font:500 52px/1.22 'Schibsted Grotesk'}
+[data-theme=ledger] .t-small{font:500 42px/1.24 'Schibsted Grotesk';color:var(--ink-2)}
+[data-theme=ledger] .t-label{font:600 40px/1.1 'IBM Plex Mono';letter-spacing:-.01em}
+[data-theme=ledger] .t-hand{font:700 60px/1.1 'Courier Prime'}
+[data-theme=ledger] .quote{font:italic 400 74px/1.16 'Schola'}
+
+/* Sources, notes on re-created screens and the voice label are slips of paper pinned to the edge of the frame. */
+[data-theme=ledger] .src,[data-theme=ledger] .sim,[data-theme=ledger] .voice-label{background:#fbfdf9;color:var(--ink);box-shadow:1px 2px 2px rgba(27,43,35,.34),4px 7px 16px rgba(27,43,35,.2);border-radius:1px;white-space:nowrap}
+[data-theme=ledger] .src{left:44px;bottom:34px;padding:11px 20px 12px;font:600 29px/1.1 'IBM Plex Mono';letter-spacing:-.025em;transform-origin:0 100%}
+[data-theme=ledger] .sim{right:44px;bottom:34px;padding:11px 20px 12px;font:600 29px/1.1 'IBM Plex Mono';letter-spacing:-.025em}
+[data-theme=ledger] .voice-label{background:#fbfdf9!important;color:var(--ink)!important;border:0!important;border-radius:1px!important}
+[data-theme=ledger][data-format="16:9"] .voice-label{margin:14px 16px 0 0;height:54px!important;padding:0 20px!important;font:600 29px/53px 'IBM Plex Mono'!important;letter-spacing:-.025em!important}
+
+/* Kit parts on this desk */
+[data-theme=ledger] .win,[data-theme=ledger] .card{border-radius:3px}
+[data-theme=ledger] .lg-twin{z-index:0}

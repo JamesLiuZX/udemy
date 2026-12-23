@@ -1,0 +1,11 @@
+paper,box_in_section_9,security_entitlement,debt,on_trust,derivative,voting,insolven,title,issuer,word_that_finds_the_key_sentence,key_sentence,source_url,retrieved
+OKXICE venue notice,2,1,0,0,0,5,2,3,18,security entitlement,Each token represents a security entitlement to one share,https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf,2026-12-23
+DTC questions and answers,2,1,0,0,0,1,2,8,3,security entitlement,"DTC will mint a token, representing the security entitlement",https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf,2026-12-23
+Ondo legal page,3a,0,1,0,0,2,0,0,6,debt,a structured note: a debt instrument,https://docs.ondo.finance/ondo-stocks/legal-and-regulatory,2026-12-23
+xStocks legal page,3a,0,2,0,0,2,0,1,7,debt,Each xStock is a bearer debt instrument,https://docs.xstocks.fi/docs/product-legal-overview,2026-12-23
+Robinhood token page,3a,0,2,0,0,0,0,0,3,debt,Stock Tokens are tokenised debt securities,https://docs.robinhood.com/chain/stock-tokens/,2026-12-23
+Robinhood base prospectus,3a,0,19,0,9,8,21,125,1684,debt,The Products are debt securities,https://www.asfromania.ro/uploads/articole/attachments/6a43794d45d17308227117.pdf,2026-12-23
+Binance bStocks prospectus (AMD),3b,0,4,6,0,18,32,55,854,on trust,on trust for the benefit of the Certificate holders,https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf,2026-12-23
+Coinbase prospectus (Apple),3b,0,3,19,0,45,24,127,967,on trust,on trust for the benefit of Holders,https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf,2026-12-23
+Robinhood Europe classic page,4,0,0,0,3,0,1,0,0,derivative,they are derivatives tracked on the blockchain,https://robinhood.com/eu/en/support/articles/about-stock-tokens/,2026-12-23
+Bamboo terms (not a stock token),none,0,0,0,3,0,3,17,0,creditor,you will be an unsecured creditor,https://www.getbamboo.io/legal/terms/,2026-12-23

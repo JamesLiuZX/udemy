@@ -1,0 +1,17 @@
+/* Words over the 3D stage: flat, fixed size, theme colours. Loaded once by stage3d.js. */
+.s3d{position:absolute;overflow:visible}
+.s3d canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.s3d-ink{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.s3d-line{fill:none;stroke:var(--ink-2);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s3d-dim{stroke-width:4}
+.s3d-dot{fill:var(--ink);stroke:var(--bg);stroke-width:3}
+.s3d-lab{position:absolute;left:0;top:0;width:max-content;max-width:560px;font:600 44px/1.14 var(--f-body);color:var(--ink);text-wrap:balance}
+.s3d-lab.left{text-align:right}.s3d-lab.top,.s3d-lab.bottom{text-align:center}
+.s3d-lab small{display:block;font:500 40px/1.15 var(--f-body);color:var(--ink-2);margin-top:4px}
+.s3d-lab b{font-weight:750}
+.s3d-lab.big{font:750 72px/1.02 var(--f-display);letter-spacing:-.018em;max-width:760px}
+.s3d-lab.plate{background:var(--bg);padding:10px 22px 12px;border-radius:10px}
+.s3d-num,.s3d-val{font:750 58px/1 var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.015em;white-space:nowrap}
+.s3d-cat{font:600 40px/1.1 var(--f-body);color:var(--ink-2);max-width:300px}
+.s3d-screen{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;background:#fff}
+[data-format="9:16"] .s3d-lab,[data-format="4:5"] .s3d-lab{max-width:460px}

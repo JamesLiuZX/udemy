@@ -1,0 +1,28 @@
+/* The marker look: a clean white board with a dotted grid, black pen, two marker colours and one highlighter.
+   Black draws. Blue is the official record. Red is you. Yellow is the one line that matters now.
+   The drawing itself is on canvas (kit/looks/marker.js); this sheet covers the lettering and any kit component used on top of it. */
+#stage[data-theme=marker]{
+  --bg:#fdfdfc;--surface:#ffffff;--ink:#17191e;--ink-2:#454b54;--ink-3:#6d747d;--line:#cdd5dd;
+  --accent:#1d62c9;--accent-2:#d64a2a;--accent-3:#22875a;--accent-4:#8a4fc0;--good:#22875a;--bad:#d64a2a;--hl:#ffe45c;--on-accent:#ffffff;
+  --c1:#1d62c9;--c2:#d64a2a;--c3:#22875a;--c4:#8a4fc0;
+  --f-display:'Shantell Sans';--f-body:'Shantell Sans';--f-num:'Shantell Sans';--f-mono:'Shantell Sans';--f-hand:'Caveat';
+  --radius:10px;--shadow:none;--stroke:7px;font-variation-settings:'BNCE' 12,'INFM' 40}
+
+[data-theme=marker] .t-mega{font:700 300px/.9 'Shantell Sans';letter-spacing:-.02em}
+[data-theme=marker] .t-display{font:700 168px/.96 'Shantell Sans';letter-spacing:-.018em}
+[data-theme=marker] .t-h1{font:650 112px/1.02 'Shantell Sans';letter-spacing:-.012em}
+[data-theme=marker] .t-h2{font:600 78px/1.08 'Shantell Sans';letter-spacing:-.008em}
+[data-theme=marker] .t-h3{font:600 60px/1.12 'Shantell Sans'}
+[data-theme=marker] .t-body{font:450 54px/1.26 'Shantell Sans'}
+[data-theme=marker] .t-small{font:500 40px/1.26 'Shantell Sans';color:var(--ink-2)}
+[data-theme=marker] .t-label{font:600 40px/1.15 'Shantell Sans';letter-spacing:0}
+[data-theme=marker] .t-hand{font:600 72px/1 'Caveat'}
+
+/* The invisible twins of the hand-drawn lettering (for lint): same face, but with a box from cap height to descender, as the ink is. */
+@font-face{font-family:'Marker Ghost';src:url('../assets/fonts/shantell.woff2') format('woff2');font-weight:300 800;ascent-override:74%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:'Marker Ghost Note';src:url('../assets/fonts/caveat.woff2') format('woff2');font-weight:400 700;ascent-override:74%;descent-override:20%;line-gap-override:0%}
+
+/* Source lines and notes on re-created screens: small printed slips laid on the board, so a drawing can run underneath. */
+[data-theme=marker] .src,[data-theme=marker] .sim{bottom:34px;padding:9px 18px 10px;background:#fdfdfc;color:var(--ink-2);font:500 29px/1.15 'Shantell Sans';font-variation-settings:'BNCE' 0,'INFM' 0;letter-spacing:.002em;white-space:nowrap}
+[data-theme=marker] .src{left:46px;right:auto}
+[data-theme=marker] .sim{right:46px;left:auto}

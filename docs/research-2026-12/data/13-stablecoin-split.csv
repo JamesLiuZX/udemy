@@ -1,0 +1,27 @@
+rank,name,symbol,peg,mechanism,tokens_bn,value_usd_bn,share_pct,change_30d_pct,price_usd,source_url,retrieved
+1,Tether,USDT,USD,fiat-backed,169.707,169.522,60.34,-2.8,0.9989,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+2,USD Coin,USDC,USD,fiat-backed,68.615,68.604,24.42,-0.1,0.9998,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+3,Ethena USDe,USDe,USD,crypto-backed,5.005,5.004,1.78,2.7,0.9997,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+4,Sky Dollar,USDS,USD,crypto-backed,4.51,4.522,1.61,38.1,1.0025,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+5,Dai,DAI,USD,crypto-backed,3.601,3.601,1.28,-3.9,1.0,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+6,Ripple USD,RLUSD,USD,fiat-backed,3.123,3.123,1.11,8.7,1.0,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+7,Global Dollar,USDG,USD,fiat-backed,2.594,2.593,0.92,-0.3,0.9999,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+8,PayPal USD,PYUSD,USD,fiat-backed,2.436,2.435,0.87,4.8,0.9996,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+9,World Liberty Financial USD,USD1,USD,fiat-backed,1.971,1.969,0.7,-30.7,0.9986,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+10,United Stables,U,USD,crypto-backed,1.793,1.792,0.64,9.3,0.9996,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+11,Open USD,OUSD,USD,fiat-backed,1.528,1.526,0.54,56.2,0.999,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+12,USDD,USDD,USD,crypto-backed,1.456,1.453,0.52,-1.6,0.9976,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+13,Falcon USD,USDf,USD,crypto-backed,1.457,1.45,0.52,-5.8,0.9951,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+14,USDGO,USDGO,USD,fiat-backed,1.26,1.26,0.45,25.8,0.9999,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+15,EUR CoinVertible,EURCV,EUR,fiat-backed,0.713,0.761,0.27,297.2,1.067,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+16,SoFiUSD,SOFID,USD,fiat-backed,0.714,0.714,0.25,86.7,0.9996,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+17,EURC,EURC,EUR,fiat-backed,0.522,0.557,0.2,7.3,1.0671,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+18,Usual USD,USD0,USD,fiat-backed,0.533,0.532,0.19,-0.7,0.9979,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+19,TrueUSD,TUSD,USD,fiat-backed,0.484,0.483,0.17,0.0,0.9988,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+20,Polymarket USD,pUSD,USD,crypto-backed,0.436,0.435,0.15,-10.9,0.9994,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+21,Multipli rwaUSDi,rwaUSDi,USD,crypto-backed,0.41,0.41,0.15,-28.4,0.9998,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+22,Ethena USDtb,USDTB,USD,fiat-backed,0.336,0.335,0.12,-2.7,0.9988,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+23,Gate USD,GUSD,USD,fiat-backed,0.32,0.319,0.11,0.0,0.9985,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+24,GHO,GHO,USD,crypto-backed,0.311,0.311,0.11,25.2,0.9989,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+25,First Digital USD,FDUSD,USD,fiat-backed,0.253,0.252,0.09,-8.7,0.9973,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
+26,All others,,mixed,mixed,,6.978,2.48,,,https://stablecoins.llama.fi/stablecoins?includePrices=true,2026-12-23
