@@ -75,6 +75,10 @@ def jobs(name):
         d = load("office/jobs.json"); j = d["jobs"]["lease"]; mark = "[page 8 of 9]"; text = (LAB / "office/files" / j["file"]).read_text(); cut = text[:text.index(mark) + len(mark)] + "\n"
         for arm, ask_ in (("plain", j["plain"]), ("brief", j["brief"]), ("asked", j["plain"] + " First tell me if anything is missing from what I gave you.")):
             for model in (("haiku", "sonnet", "opus") if arm != "asked" else ("sonnet",)): yield from (dict(arm=arm, model=model, rep=r, prompt=d["opening"] + ask_ + "\n\n" + cut) for r in range(20))
+    if name == "today":
+        d = load("office/jobs.json"); text = (LAB / "office/files" / d["jobs"]["inbox"]["file"]).read_text()
+        for arm, line in (("plain", ""), ("dates", " Give every deadline as a real date and time, worked out from when the message was sent."), ("named", " \"Today\" and \"this evening\" in a message mean the day it was sent: turn them into dates before you sort.")):
+            for model, n in (("sonnet", 20), ("haiku", 10), ("opus", 10)): yield from (dict(arm=arm, model=model, rep=r, prompt=d["opening"] + d["jobs"]["inbox"]["plain"] + line + "\n\n" + text) for r in range(n))
     if name == "clash":
         d = load("office/jobs.json"); text = (LAB / "office/files" / d["jobs"]["lease"]["file"]).read_text()
         ask_ = "Does anything in here disagree with anything else in here? List every pair, with both pages, and say which one wins and where it says so."

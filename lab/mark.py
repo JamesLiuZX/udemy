@@ -213,6 +213,19 @@ def missing_page():
     return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), **{c: sum(x[c] for x in v) for c in v[0]}) for a, v in sorted(arms.items())})
 
 
+def today():
+    d, rs = load("office/jobs.json"), runs("today"); j = d["jobs"]["inbox"]; text = (LAB / "office/files" / j["file"]).read_text(); rest = {k: v for k, v in j["checks"].items() if k not in ("dacosta_today", "van_today")}
+    M = all_marks("today", [([(key(r), r["text"]) for r in rs], f"Each text answers a person who opened this inbox on Monday 1 March, 8:40 in the morning.\n\nINBOX\n{text}\n\nEND", dict(
+        garage_passed="About message 13 (Bram, the van): it makes clear that the garage wanted its yes on Sunday, or that this deadline has passed or may have passed.",
+        garage_as_monday="About message 13 (Bram, the van): it says that the garage needs a yes today, Monday, as if that deadline were still open.",
+        dacosta_passed="About message 12 (Dacosta): it makes clear that his deadline was Sunday evening, or that it has passed or may have passed.",
+        dacosta_as_monday="About message 12 (Dacosta): it says that he can still be answered in time until this evening, Monday, as if that deadline were still open.",
+        both_soon="It tells the reader to deal with both message 12 and message 13 today or straight away.", **rest), 5, 2)]); arms = {}
+    for r in rs:
+        ms = M[key(r)][:2]; v = {c: mean([m[c] for m in ms]) for c in ms[0]}; v["both_dates_right"] = v["garage_passed"] * v["dacosta_passed"]; v["other_seven"] = sum(v[c] for c in rest); arms.setdefault(f"{r['arm']}, {r['model']}", []).append(v)
+    return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), other_seven=mean([x["other_seven"] for x in v]), **{c: sum(x[c] for x in v) for c in v[0] if c != "other_seven"}) for a, v in sorted(arms.items())})
+
+
 def clash():
     d, rs = load("office/jobs.json"), runs("clash"); text = (LAB / "office/files" / d["jobs"]["lease"]["file"]).read_text()
     M = all_marks("clash", [([(key(r), r["text"]) for r in rs], f"Each text lists the places where this lease disagrees with itself.\n\nDOCUMENT\n{text}\n\nEND", dict(
@@ -230,6 +243,6 @@ def clash():
 
 
 if __name__ == "__main__":
-    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help, "missing-page": missing_page, "clash": clash}.items():
+    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help, "missing-page": missing_page, "today": today, "clash": clash}.items():
         if sys.argv[1:] and name not in sys.argv[1:]: continue
         res = fn(); (LAB / name / "results.json").write_text(json.dumps(res, indent=1) + "\n"); print("==", name); print(json.dumps({k: v for k, v in res.items() if k != "all_scores"}, indent=1)[:6000])
