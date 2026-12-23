@@ -53,7 +53,7 @@ def line(text, bar=0, vel=0.7, up=0, beats=4):
     A length in beats holds until the next one is given, '-' rests, (F3 A3 C4) is a chord, ! is louder, ? is softer.
     '|' checks that the bar adds up, so a slip of the pen stops the build."""
     out, t, length = [], 0.0, 1.0
-    for tok in re.findall(r"\([^)]*\)\S*|\S+", text):
+    for tok in re.findall(r"\([^)]*\)[^\s|]*|\||[^\s|]+", text):
         if tok == "|":
             assert abs(t / beats - round(t / beats)) < 1e-6, f"bar does not add up at beat {t:g} in: {text}"; continue
         m = re.match(r"(\([^)]*\)|[A-G][#b]*-?\d|-)(?::([\d./]+))?([!?]*)$", tok)
@@ -381,7 +381,7 @@ def shot(name, tune=0.0, length=None, dark=None):
         w = _shots[name]; rate = 2 ** ((tune + rng.normal(0, 0.12)) / 12); w = np.interp(np.arange(0, len(w) - 1, rate), np.arange(len(w)), w)
         if length: w = w[: int(length * SR)] * fade(min(len(w), int(length * SR)), 0.0002, length * 0.5)
         return cut(w, high=min(18000, (dark or 16000) * (0.45 + 0.6 * vel) * rng.uniform(0.92, 1.08)), order=1) * vel ** 1.3
-    return play
+    play.__name__ = f"sample {name}"; return play
 
 
 def soundfont(notes, bank, program, n, sustain=()):
@@ -402,3 +402,211 @@ def soundfont(notes, bank, program, n, sustain=()):
                         "-o", "synth.polyphony=512", "-F", f"{d}/a.wav", SOUNDFONT, f"{d}/a.mid"], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         w, _ = sf.read(f"{d}/a.wav", dtype="float32", always_2d=True)
     w = w[int(0.02 * SR):][:n]; return np.pad(w, ((0, n - len(w)), (0, 0)))
+
+
+# ================================================================== the session: clock, arrangement, faders
+class Song:
+    """One bed. `form` is 'intro:4 A:16 ...' in bars; the loop runs from A to out unless told otherwise."""
+
+    def __init__(self, name, bpm, form, key, mood, seed, swing=0.5, grid=0.5):
+        self.name, self.bpm, self.key, self.mood, self.beat = name, bpm, key, mood, 60 / bpm
+        self.at, b = {}, 0
+        for part in form.split(): k, bars = part.split(":"); self.at[k] = b; b += int(bars)
+        self.bars, self.n = b, int(round(b * 4 * self.beat * SR))
+        self.rng, self.swing, self.grid, self.stems, self.score, self.used = np.random.default_rng(seed), swing, grid, {}, [], set()
+
+    def sec(self, beat):
+        """Beat number to seconds. Swing moves the off-beats late: 0.5 is straight, 0.667 is a full triplet."""
+        pair = 2 * self.grid; k, r = divmod(beat, pair); r /= pair
+        return (k + (r * 2 * self.swing if r < 0.5 else self.swing + (r - 0.5) * 2 * (1 - self.swing))) * pair * self.beat
+
+    def human(self, notes, jitter, late, strum):
+        """Notes in seconds with a player's timing: errors drift from one note to the next, chord notes land together."""
+        out, err, last = [], 0.0, None
+        for b, d, p, v in sorted(notes):
+            if b != last: err = 0.5 * err + self.rng.normal(0, jitter * 0.87); last, k = b, 0
+            t = max(0.0, self.sec(b) + late + float(np.clip(err, -2 * jitter, 2 * jitter)) + k * strum + self.rng.normal(0, 0.0012) * (k > 0)); k += 1
+            out.append((t, self.sec(b + d) - self.sec(b), p, float(np.clip(v * self.rng.uniform(0.92, 1.08), 0.05, 1.0))))
+        return out
+
+    def play(self, notes, inst, pan=0.0, wide=0.0, jitter=0.005, late=0.0, strum=0.0, mono=False, **kw):
+        """Render notes with an instrument. mono: a note ends where the next begins. wide: spread by pitch, low left."""
+        self.score.append((inst.__name__, notes)); self.used.add(inst.__name__); ns = self.human(notes, jitter, late, strum); out = np.zeros((self.n, 2), np.float32)
+        ps = [p for _, _, p, _ in ns]; mid, span = (max(ps) + min(ps)) / 2 if ps else 0, max(1, (max(ps) - min(ps)) / 2) if ps else 1
+        for i, (t, d, p, v) in enumerate(ns):
+            if mono and i + 1 < len(ns): d = min(d, max(0.03, ns[i + 1][0] - t))
+            w = inst(float(hz(p)), d, v, self.rng, **(kw | {"t": t} if inst is synth else kw)); a = (np.clip(pan + wide * (p - mid) / span, -1, 1) + 1) * np.pi / 4
+            g = np.array([math.cos(a), math.sin(a)], np.float32) * 1.414; i0 = int(t * SR); m = min(len(w), self.n - i0)
+            if m > 0: out[i0: i0 + m] += (w[:m] if w.ndim > 1 else w[:m, None]) * g
+        return out
+
+    def sampled(self, notes, program, bank=0, jitter=0.006, late=0.0, strum=0.004, sustain=()):
+        self.score.append((f"preset {bank}:{program}", notes)); self.used.add(f"preset {bank}:{program}"); return soundfont(self.human(notes, jitter, late, strum), bank, program, self.n, [(self.sec(b), v) for b, v in sustain])
+
+    def curve(self, moves, log=False):
+        """'0:-6 4:-2 20:0' (bar:value) joined by straight lines, one value per sample. log for frequencies."""
+        b, g = zip(*(map(float, m.split(":")) for m in moves.split())); x = np.arange(self.n) / SR / (4 * self.beat)
+        return np.exp(np.interp(x, b, np.log(g))) if log else np.interp(x, b, g)
+
+    def ride(self, x, moves): return (x * amp(self.curve(moves))[:, None]).astype(np.float32)
+
+    def pump(self, x, hits, depth=4.0, rel=0.22):
+        """Duck a part under the kick, by time, so the shape is the same on every beat."""
+        g = np.zeros(self.n)
+        for b, _, _, v in hits:
+            i = int(self.sec(b) * SR); m = min(self.n - i, int(rel * 4 * SR)); s = np.arange(m) / SR; g[i: i + m] = np.maximum(g[i: i + m], v * np.minimum(1, s / 0.006) * np.exp(-s / rel * 1.6))
+        return (x * amp(-depth * g)[:, None]).astype(np.float32)
+
+    def swell(self, bars, inst=None, beats=2.0, p=72):
+        """Reversed cymbal or note whose tail runs backwards into the first beat of each bar given."""
+        out = np.zeros((self.n, 2), np.float32); inst = inst or shot("drum_splash_soft"); self.used.add(inst.__name__)
+        for b in bars:
+            m = int(beats * self.beat * SR); w = stereo(inst(float(hz(p)), 0.6, 0.9, self.rng)); w = np.pad(w, ((0, int(3 * SR)), (0, 0))); w = (w + wet(w, "hall") * 1.2)[:m][::-1] * (np.linspace(0, 1, m)[:, None] ** 1.6)
+            i = int(self.sec(b * 4) * SR) - m; s = max(0, -i); out[i + s: i + m] += w[s:]
+        return out
+
+    def add(self, stem, x, lu):
+        """Mix a part into a stem, `lu` LU relative to the full mix, measured while it plays."""
+        x = stereo(x)[: self.n]; self.stems[stem] = self.stems.get(stem, np.zeros((self.n, 2), np.float32)) + x * float(amp(TARGET + lu - loudness(x)))
+
+    def provenance(self):
+        cc0 = sorted(u[7:] for u in self.used if u.startswith("sample ")); gm = sorted(u[7:] for u in self.used if u.startswith("preset "))
+        return "Original composition, synthesised by studio/audio/music.py." + (f" MuseScore General soundfont (MIT), presets {', '.join(gm)}." if gm else "") + \
+            (f" CC0 one-shots from sonic-pi-samples: {', '.join(cc0)}." if cc0 else "")
+
+    def finish(self, folder, wav=False, quality=None, mono=("bass",)):
+        """Glue, set the level, hold the peaks, write. One gain curve is shared by all stems, so they still add up to the mix."""
+        S = {k: cut(x, low=28) for k, x in self.stems.items()}; end = np.ones(self.n, np.float32); k = int(0.4 * SR); end[-k:] = np.cos(np.linspace(0, np.pi / 2, k)); end[:96] = np.linspace(0, 1, 96)
+        for s in mono: S[s] = np.repeat(S[s].mean(1, keepdims=True), 2, 1)
+        mix = sum(S.values()); g = float(amp(TARGET - loudness(mix))); glue = squash(mix * g, TARGET + 6, 1.6, 0.03, 0.30, gain_only=True); g = g * glue * end
+        for _ in range(3):
+            y = mix * g[:, None]; g = g * float(amp(TARGET - loudness(y))); y = mix * g[:, None]
+            up = np.abs(resample_poly(y, 4, 1, axis=0)).max(1).reshape(-1, 4).max(1); w = int(0.003 * SR)
+            g = g * uniform_filter1d(minimum_filter1d(np.minimum(1, amp(-3.9) / np.maximum(up, 1e-9)), 2 * w + 1), w)
+        out = Path(folder) / self.name; out.mkdir(parents=True, exist_ok=True)
+        for f in out.glob("*.ogg"): f.unlink()
+        for s, x in S.items():
+            x = (x * g[:, None]).astype(np.float32); x = x.mean(1, keepdims=True) if s in mono else x
+            with sf.SoundFile(out / f"{s}.ogg", "w", SR, x.shape[1], format="OGG", subtype="VORBIS", compression_level=1 - (quality or {}).get(s, 0.4)) as f:
+                for i in range(0, len(x), SR): f.write(x[i: i + SR])
+        t = lambda b: round(b * 4 * self.beat, 6); order = [s for s in ("drums", "bass", "pad", "keys", "lead", "texture") if s in S]
+        (out / "bed.json").write_text(json.dumps({"bpm": self.bpm, "beats": 4, "key": self.key, "stems": order, "sections": {k: t(b) for k, b in self.at.items()},
+            "loop": [t(self.at["A"]), t(self.at["out"])], "mood": self.mood, "provenance": self.provenance()}, indent=1) + "\n")
+        if wav: sf.write(out / "mix.wav", mix * g[:, None], SR, subtype="PCM_16")
+        size = sum(f.stat().st_size for f in out.glob("*.ogg")) / 1e6
+        print(f"{self.name:8s} {self.n / SR:6.1f}s  {self.bpm} bpm  {len(S)} stems  {size:.2f} MB  glue {20 * math.log10(glue.min()):.1f} dB", flush=True)
+        return S
+
+
+# ================================================================== the beds
+def expand(plan, book):
+    """'Dm*2 G ...' and a chord book {name: (bass note, voicing)} -> one entry per bar, a list of (name, bass, [notes]).
+    'As,A7' puts two chords in a bar."""
+    out = []
+    for tok in plan.replace("|", " ").split():
+        names, _, k = tok.partition("*"); out += [[(c, pitch(book[c][0]), chord(book[c][1])) for c in names.split(",")]] * int(k or 1)
+    return out
+
+
+def at_beat(bar, beat): return bar[min(len(bar) - 1, int(beat * len(bar) / 4))]
+
+
+def held(bars, start=0, vel=0.65):
+    """Pad notes from a chord list. A note shared with the next chord is held, not struck again."""
+    out, ringing = [], {}
+    for i, b in enumerate(bars):
+        for j, c in enumerate(b):
+            t = (start + i) * 4 + j * 4 / len(b)
+            for p in [p for p in ringing if p not in c[2]]: a = ringing.pop(p); out.append((a, t - a, p, vel))
+            for p in c[2]: ringing.setdefault(p, t)
+    return out + [(a, (start + len(bars)) * 4 - a, p, vel) for p, a in ringing.items()]
+
+
+def rows(*table):
+    """Rows of (first bar, how many bars, pattern or list of patterns to cycle, velocity) -> (bar, pattern, velocity)."""
+    return [(a + i, pat if isinstance(pat, str) else pat[i % len(pat)], v) for a, k, pat, v in table for i in range(k)]
+
+
+def groove(*table): return [n for bar, pat, v in rows(*table) for n in steps(pat, bar, v)]
+
+
+def pick(bars, *table, low=12):
+    """Ostinato over a chord list. '0:L 3:1 6:3+ 14:2?' = 16th step : chord tone. L is the bass note `low` semitones up,
+    a digit indexes the voicing, + is an octave higher, ! and ? are louder and softer."""
+    out = []
+    for bar, pat, v in rows(*table):
+        for tok in pat.split():
+            m = re.match(r"(\d+):(L|\d)(\+?)([!?]?)$", tok); c = at_beat(bars[bar], int(m[1]) / 4)
+            p = c[1] + low if m[2] == "L" else c[2][int(m[2]) % len(c[2])]
+            out.append((bar * 4 + int(m[1]) / 4, 0.25, p + 12 * bool(m[3]), v * {"!": 1.25, "?": 0.7, "": 1}[m[4]]))
+    return out
+
+
+def lead_in(bars, i):
+    """The bass note that walks into bar i + 1 from a step above or below."""
+    a, b = bars[i][-1][1], bars[min(i + 1, len(bars) - 1)][0][1]; return b + (2 if b < a else -2 if b > a else 7 if a < 36 else -5)
+
+
+def curious():
+    """A question in the air. The bass sinks D B Bb A under two notes that never move; F major opens in the middle."""
+    s = Song("curious", 104, "intro:4 A:16 B:8 C:12 out:6", "D dorian", "light, forward, asking; the default explainer bed", seed=11)
+    A, B, C, O = (s.at[k] for k in ("A", "B", "C", "out"))
+    h = expand("Dm*2 Bb As | Dm*2 G*2 Bb*2 As A7 | Dm*2 G*2 Bb*2 Gm Cs | F C/E Dm7 Bb9 F/A Gm7 Bb9 C9 | Dm+ G+ Bb+ Bb+,A+ Dm+ Em F+ G6 Bb^ C6 Dm+ As | Dm*2 G Bb end*2", {
+        "Dm": ("D2", "F3 A3 C4 E4"), "G": ("B1", "G3 A3 D4 E4"), "Bb": ("Bb1", "F3 A3 D4 E4"), "As": ("A1", "G3 A3 D4 E4"), "A7": ("A1", "G3 A3 C#4 E4"),
+        "Gm": ("G1", "F3 A3 Bb3 D4"), "Cs": ("C2", "F3 A3 Bb3 D4"), "F": ("F2", "A3 C4 E4 G4"), "C/E": ("E2", "G3 C4 D4 G4"), "Dm7": ("D2", "A3 C4 F4 G4"),
+        "Bb9": ("Bb1", "A3 D4 F4 C5"), "F/A": ("A1", "C4 F4 G4 C5"), "Gm7": ("G1", "Bb3 F4 A4 C5"), "C9": ("C2", "Bb3 D4 F4 C5"),
+        "Dm+": ("D2", "A3 C4 E4 F4"), "G+": ("B1", "A3 D4 E4 G4"), "Bb+": ("Bb1", "A3 D4 E4 G4"), "A+": ("A1", "A3 C#4 E4 G4"), "Em": ("E2", "B3 D4 E4 G4"),
+        "F+": ("F2", "C4 E4 G4 A4"), "G6": ("G1", "D4 E4 A4 B4"), "Bb^": ("Bb1", "D4 F4 A4 C5"), "C6": ("C2", "D4 E4 G4 A4"), "end": ("D2", "A3 D4 E4 B4")})
+
+    # pizzicato and marimba share one pattern, three hits each to a bar, so neither ever sounds busy
+    turn = "0:L 6:3 11:2 14:3?"
+    pizz = s.sampled(pick(h, (0, 3, ["0:L 6:3 11:1?", "0:L 6:3 11:1"], .55), (3, 1, turn, .55), (A, 16, ["0:L 6:3 11:1", "0:L 6:3 10:2 14:1?"], .62), (B, 8, ["2:0 6:2 10:1 14:3", "2:0 6:2 10:3 14:1"], .55),
+        (C, 11, ["0:L! 6:3 11:1", "0:L 6:3 10:2 14:1"], .72), (C + 11, 1, turn, .55), (O, 4, ["0:L 6:3 11:1", "0:L 6:3"], .5)), 45, jitter=0.007)
+    mar = s.play(pick(h, (A + 4, 12, ["3:1+ 8:2+ 14:3+", "3:1+ 8:2+ 12:3+ 15:2+?"], .5), (B, 8, ["0:0+ 4:1+ 8:2+ 12:3+", "0:0+ 4:2+ 8:1+ 12:3+"], .5),
+        (C, 11, ["3:1+ 8:2+ 14:3+", "3:1+ 8:3+ 12:2+ 15:1+?"], .6), (O, 2, "3:1+ 8:2+ 14:3+", .4)), mallet, pan=0.28, wide=0.2, jitter=0.006, kind="marimba", soft=0.9)
+    pizz = drive(squash(fx(cut(pizz, low=120), peak(340, -2, 1), peak(3500, 3, .6), high(7000, 3)), -26, 2.5), 1.6)
+    s.add("keys", verb(verb(width(pizz, 0.8), "room", -9), "hall", -15), -7); s.add("keys", verb(verb(fx(mar, peak(3000, 3, .6)), "room", -12), "hall", -13), -10)
+
+    # the motif climbs four notes and stops on the ninth: it asks. Later phrases answer lower, then climb further
+    tune = line("-:1.5 A4:.5 C5 D5 E5:1 | -:4 | -:1.5 B4:.5 D5 E5 D5:1 | -:2.5 B4:.5? A4:1? | -:1.5 A4:.5 C5 D5 E5:1 | -:2.5 G5:.5 E5:1 | -:1.5 D5:.5 F5 E5 D5:1 | -:4", A + 8, .62)
+    tune += line("-:1 G4:.5 C5 E5:2 | -:4 | -:1 A4:.5 C5 F5:2 | -:2.5 E5:.5? D5:1? | -:1 C5:.5 F5 A5:2 | -:4 | -:1 A5:.5 F5 D5:2 | -:4", B, .55)
+    tune += line("-:1.5 A4:.5 C5 D5 E5:1 | -:4 | -:1.5 A4:.5 D5 E5 G5:1 | -:1 E5:.5? C#5:2.5? | -:1.5 A4:.5 C5 D5 E5:1 | -:1.5 B4:.5 D5 E5 G5:1 | -:1.5 C5:.5 E5 G5 A5:1 | -:1.5 D5:.5 G5 A5 B5:1! | C6:1.5 A5:.5? F5:2? | -:2 E5:1? D5?", C, .66)
+    tune += line("-:1.5 A4:.5 C5 D5 E5:1 | -:4 | -:4 | -:4 | -:1 A4:.5? D5? E5:2", O, .5)
+    bell = s.play(tune, mallet, pan=-0.12, jitter=0.008, late=0.006, kind="marimba", ring=1.5) + s.play(shift(tune, up=12, gain=.55), mallet, pan=0.1, jitter=0.008, late=0.010, kind="glass", ring=0.5) * 0.4
+    s.add("lead", verb(echo(bell, 0.75 * s.beat, 0.35, 2600, -13), "hall", -9), -8.5)
+
+    air = 1 + 0.12 * np.sin(np.arange(s.n) / SR * 2 * np.pi / (8 * s.beat))
+    pd = ladder(s.play(held(h, vel=.45), pad, att=0.7, rel=1.4), s.curve("0:520 4:560 12:800 20:1700 27:1400 28:1000 38:1300 39:520 40:560 46:300", log=True) * air, 0.25)
+    pd = fx(cut(chorus(pd, mix=0.45), low=190), peak(400, -3, .8), high(3000, 3)); s.add("pad", s.ride(verb(width(pd, 1.15), "hall", -8), "0:-3 4:-3 12:-1.5 20:0 28:-1 38.9:-1 39:-3 40:-3 46:-6"), -10)
+
+    bs = []
+    for i in range(2, O + 3):
+        r = h[i][0][1]
+        if len(h[i]) > 1: bs += [(i * 4, 1.5, r, .8), (i * 4 + 2, 1.25, h[i][1][1], .7), (i * 4 + 3.5, .45, lead_in(h, i), .55)]
+        elif i < A + 8 or i >= C + 11: bs += [(i * 4, 2.6, r, .7)] + [(i * 4 + 3.5, .45, lead_in(h, i), .5)] * (i % 2)
+        elif B <= i < C: bs += [(i * 4, 2.8, r, .72), (i * 4 + 3, .9, r + 7 if r < 40 else r - 5, .55)]
+        else: bs += [(i * 4, 1.3, r, .85), (i * 4 + 1.5, .9, r, .62), (i * 4 + 2.5, .8, r + 12 if i % 2 else r + 7, .6), (i * 4 + 3.5, .45, lead_in(h, i), .55)]
+    s.add("bass", fx(s.play(bs, bass, mono=True, jitter=0.004, late=-0.002, bite=0.5), peak(130, 2, .8), peak(300, -1, 1)), -8)
+
+    roll = "........ o.g.x.x."; tick = "........ g.gogogx"
+    s.add("drums", s.play(groove((A + 4, 4, "x....... ........", .8), (A + 8, 7, "x.....o. x.......", .8), (B, 7, "x....... ........", .8), (C, 11, "x.....x. x.....o.", .85)), kick, jitter=0.003, low_f=52, ring=0.17, click=0.2), -12)
+    s.add("drums", verb(s.play(groove((3, 1, roll, .7), (A + 4, 4, "....o... ....o...", .7), (A + 8, 8, "....x... ....x..g", .7), (C, 11, "....x..g ....x...", .75), (C + 11, 1, roll, .7)), rim, pan=0.16, jitter=0.004, late=0.004), "room", -8), -18)
+    s.add("drums", s.play(groove((3, 1, tick, .6), (A + 8, 8, "ogxg ogxg ogxg ogxo", .6), (B, 8, "o.x. o.x. o.x. o.xg", .6), (C, 11, "xgXg xgXg xgXg xgXo", .6), (C + 11, 1, tick, .6), (O, 2, "o.x. o.x. o.x. o.x.", .5)), shaker, pan=-0.3, jitter=0.005, late=-0.003), -17)
+    s.add("drums", verb(s.play(groove((B, 8, "........ x.......", .7)), shot("perc_snap", dark=12000), pan=0.1, late=0.006), "plate", -8), -17)
+    s.add("drums", verb(s.play(groove(*[(a, 1, "........ ..o.o.xx", .6) for a in (A + 15, B + 7, C + 7)]), shot("drum_tom_mid_soft", dark=4000), pan=-0.15), "room", -9), -17)
+    s.add("texture", s.swell((A, A + 8, B, C, O)), -19)
+    return s
+
+
+BEDS = dict(curious=curious)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("beds", nargs="*", help=f"any of: {', '.join(BEDS)}"); ap.add_argument("--out", default=str(HERE / "music")); ap.add_argument("--wav", action="store_true")
+    a = ap.parse_args()
+    for name in a.beds or BEDS: BEDS[name]().finish(a.out, a.wav)
+
+
+if __name__ == "__main__":
+    main()

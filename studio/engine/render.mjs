@@ -43,11 +43,9 @@ export async function openPage(browser, url, W, H, scale = 1) {
 
 export function episodeUrl(base, dir, o) {
   const q = new URLSearchParams({ ep: dir });
-  for (const k of ['format', 'theme', 'scenes', 'timing']) if (o[k] && o[k] !== true) q.set(k, o[k]);
+  for (const k of ['format', 'theme', 'scenes', 'timing', 'still']) if (o[k] && o[k] !== true) q.set(k, o[k]);
   return `${base}/studio/engine/player.html?${q}`;
 }
-
-const SIZES = { '16:9': [1920, 1080], '9:16': [1080, 1920], '4:5': [1080, 1350], '1:1': [1080, 1080] };
 
 async function main() {
   const o = args(process.argv.slice(2));

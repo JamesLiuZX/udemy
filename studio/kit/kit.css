@@ -12,3 +12,6 @@
 .evidence{background:#fff;box-shadow:0 0 0 1px rgba(20,18,12,.10),0 6px 14px rgba(20,18,12,.10),0 40px 90px rgba(20,18,12,.22)}
 .docpage{background:#fffefb;color:#1b1a17;padding:54px 76px 46px;box-shadow:0 0 0 1px rgba(20,18,12,.10),0 6px 14px rgba(20,18,12,.10),0 40px 90px rgba(20,18,12,.22);font-family:'Source Serif 4';line-height:1.46}
 .docpage header{display:flex;justify-content:space-between;gap:30px;font:600 26px/1.25 'IBM Plex Sans';color:#55524a;border-bottom:3px solid #1b1a17;padding-bottom:16px;margin-bottom:30px}.docpage h2{font:680 1.4em/1.16 'Source Serif 4';margin-bottom:24px;letter-spacing:-.01em}.docpage p+p{margin-top:.75em}.docpage ul{padding-left:1.1em}.docpage footer{font:500 23px/1.2 'IBM Plex Mono';color:#8a867a;margin-top:30px}
+.caps{position:absolute;text-align:center;font-family:var(--display);font-weight:800;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;z-index:50}.caps-g{display:inline-block;transform-origin:50% 60%}
+.caps-box .caps-g{background:var(--ink);color:var(--bg);padding:.16em .34em .2em}.caps-box .now{color:var(--hl)}
+.caps-plain .caps-g{color:var(--ink)}.caps-plain .now{color:var(--accent)}.caps-plain span{transition:none}

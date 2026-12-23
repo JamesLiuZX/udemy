@@ -24,8 +24,9 @@ const q = new URLSearchParams(location.search), dir = q.get('ep'), format = q.ge
 const errs = window.__errors = [];
 addEventListener('error', e => errs.push(String(e.message))); addEventListener('unhandledrejection', e => errs.push(String(e.reason?.stack || e.reason)));
 try {
-  const [mod, timing] = await Promise.all([import(`/${dir}/${q.get('scenes') || 'scenes.js'}`), fetch(`/${dir}/${q.get('timing') || 'build/timing.json'}`).then(r => r.json())]);
-  const def = mod.default, themes = [].concat(def.themes || def.theme || 'base');
+  const still = q.has('still'), [mod, read] = await Promise.all([import(`/${dir}/${q.get('scenes') || 'scenes.js'}`), still ? null : fetch(`/${dir}/${q.get('timing') || 'build/timing.json'}`).then(r => r.json())]);
+  // Still mode (tools/stills.mjs): no narration; every scene is six silent seconds and is photographed at its end.
+  const def = mod.default, ids = Object.keys(def.scenes), timing = read || { fps: 30, still: true, duration: ids.length * 6, scenes: ids.map((id, i) => ({ id, start: i * 6, end: i * 6 + 6, words: [], cues: {} })) }, themes = [].concat(def.themes || def.theme || 'base');
   if (q.get('theme')) { def.theme = q.get('theme'); themes.push(def.theme); }
   for (const th of new Set(themes)) if (th !== 'base') await new Promise(ok => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = `/studio/themes/${th}.css`; l.onload = l.onerror = ok; document.head.appendChild(l); });
   const ep = window.ep = new Episode({ slug: dir, def, timing, format });

@@ -28,7 +28,7 @@ CustomEase.create('snap', '0.3,1.35,0.4,1');      // one small overshoot, for ob
 CustomBounce.create('drop', { strength: 0.28, squash: 1.2 });
 CustomWiggle.create('shake', { wiggles: 6, type: 'easeOut' });
 
-export const FORMATS = { '16:9': [1920, 1080], '9:16': [1080, 1920], '4:5': [1080, 1350], '1:1': [1080, 1080] };
+export const FORMATS = { '16:9': [1920, 1080], '9:16': [1080, 1920], '4:5': [1080, 1350], '1:1': [1080, 1080], '5:2': [2000, 800], '3:2': [1620, 1080], 'og': [1200, 630] };
 
 const norm = w => w.toLowerCase().replace(/[\u2019\u2018]/g, "'").replace(/[^\p{L}\p{N}%$'.]/gu, '').replace(/^[.']+|[.']+$/g, '');
 const hash = str => { let h = 2166136261; for (const c of String(str)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
@@ -48,6 +48,7 @@ export class Scene {
   /** Scene-local second at which `phrase` is spoken. opts: n (nth match), edge 'start'|'end', offset. */
   at(phrase, opts = {}) {
     if (typeof phrase === 'number') return phrase;
+    if (this.ep.timing.still) return 0.5;                    // a still has no narration: everything has already happened
     const { n = 1, edge = 'start', offset = 0 } = typeof opts === 'number' ? { offset: opts } : opts;
     if (phrase.startsWith('#')) return this.cue(phrase.slice(1)) + offset;
     const want = phrase.split(/\s+/).map(norm).filter(Boolean);
