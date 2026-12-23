@@ -1,0 +1,72 @@
+"""Runs the lab's tests: many fresh, tool-free Claudes, one message each. Every answer is kept.
+
+    python3 lab/run.py portfolio-check one-line agreement interview [--at-once 6] [--dry]
+"""
+import argparse
+import concurrent.futures as cf
+import json
+import random
+import subprocess
+import tempfile
+import threading
+import time
+from pathlib import Path
+
+LAB = Path(__file__).resolve().parent
+SYSTEM = "You are Claude, a helpful assistant in a chat app. The message you get is all you have: no files, no web, no tools, no earlier chat."
+load = lambda p: json.loads((LAB / p).read_text())
+
+
+def ask(prompt, model="sonnet", effort="medium", system=SYSTEM, tries=4):
+    """One fresh Claude, one message, text back."""
+    cmd = ["claude", "-p", "--model", model, "--effort", effort, "--tools", "", "--strict-mcp-config", "--setting-sources", "", "--disable-slash-commands",
+           "--no-session-persistence", "--system-prompt", system, "--output-format", "json"]
+    for k in range(tries):
+        t = time.time()
+        with tempfile.TemporaryDirectory() as empty:
+            try:
+                r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, cwd=empty, timeout=600); out = json.loads(r.stdout); out = out[-1] if isinstance(out, list) else out
+                if not out.get("is_error") and out.get("result"): return dict(text=out["result"], seconds=round(time.time() - t, 1), tokens=out["usage"]["output_tokens"])
+                why = str(out.get("result"))[:200]
+            except (json.JSONDecodeError, subprocess.TimeoutExpired) as e: why = repr(e)[:200]
+        time.sleep(15 * (k + 1))
+    raise RuntimeError(why)
+
+
+def jobs(name):
+    if name == "portfolio-check":
+        for arm, text in load("portfolio-check/prompts.json").items():
+            for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=arm, model=model, rep=r, prompt=text) for r in range(20))
+    if name == "one-line":
+        for task, t in load("one-line/tasks.json").items():
+            lines = t["lines"]; arms = {"plain": [], "all": list(lines), **{f"without {k}": [x for x in lines if x != k] for k in lines}, **{f"only {k}": [k] for k in lines}}
+            for arm, use in arms.items():
+                text = " ".join([t["ask"]] + [lines[k] for k in use]) + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]
+                yield from (dict(arm=f"{task}: {arm}", model="sonnet", rep=r, prompt=text) for r in range(6))
+    if name == "agreement":
+        d = load("agreement/decisions.json")
+        for dk, facts in d["decisions"].items():
+            for arm, tail in d["arms"].items(): yield from (dict(arm=f"{dk.strip('_')}: {arm}", model="sonnet", rep=r, prompt=f"{facts} {tail}\n\n{d['score']}") for r in range(6))
+    if name == "interview":
+        d = load("interview/answers.json")
+        for arm, text in d["answers"].items(): yield from (dict(arm=arm, model="sonnet", rep=r, prompt=d["sheet"] + text) for r in range(20))
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser(); a.add_argument("tests", nargs="+"); a.add_argument("--at-once", type=int, default=6); a.add_argument("--dry", action="store_true"); o = a.parse_args(); lock = threading.Lock(); todo = []
+    for name in o.tests:
+        f = LAB / name / "runs.jsonl"; have = {(r["arm"], r["model"], r["rep"]) for r in map(json.loads, f.read_text().splitlines())} if f.exists() else set()
+        all_ = list(jobs(name)); new = [(name, j) for j in all_ if (j["arm"], j["model"], j["rep"]) not in have]; todo += new; print(f"{name}: {len(all_)} runs in the plan, {len(new)} to do", flush=True)
+    random.Random(2027).shuffle(todo)      # so that the time of day is spread evenly over the versions
+    if o.dry: raise SystemExit
+
+    def one(x):
+        name, j = x
+        try: r = ask(j["prompt"], j["model"])
+        except RuntimeError as e: print("FAILED", name, j["arm"], j["model"], j["rep"], e, flush=True); return 0
+        with lock, (LAB / name / "runs.jsonl").open("a") as f: f.write(json.dumps(dict(arm=j["arm"], model=j["model"], rep=j["rep"], day=time.strftime("%Y-%m-%d", time.gmtime()), **r), ensure_ascii=False) + "\n")
+        return 1
+
+    with cf.ThreadPoolExecutor(o.at_once) as ex:
+        for i, ok in enumerate(ex.map(one, todo), 1):
+            if i % 25 == 0: print(f"{i} of {len(todo)}", flush=True)

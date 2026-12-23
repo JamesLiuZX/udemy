@@ -20,7 +20,13 @@ published, with the losers left in.
 | [`agreement`](agreement/) | Ask the same question while leaning each way. Does the AI follow? | 180 | see folder |
 | [`interview`](interview/) | Score one job interview answer told five ways, twenty times each. What moves the score? | 100 | see folder |
 
-**How the AI tests are run.** Each run is a fresh Claude that sees one message and nothing else: no memory, no web, no
-earlier chat. The runs go through Claude Code, not through the Claude app, so the app may behave a little differently.
-Models are the ones current on the day in the folder's plan. Repeat them later and you will get other numbers.
+**How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
+Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat. The runs go
+through the Claude Code command line at medium effort, not through the Claude app, so the app may behave a little differently.
+Models are the ones current on the day in the folder's plan. Repeat the tests later and you will get other numbers.
 That is normal, and it is one of the lessons.
+
+```bash
+python3 lab/run.py portfolio-check one-line agreement interview   # does only the runs that are missing
+python3 lab/mark.py                                               # blind marking, then results.json in each folder
+```
