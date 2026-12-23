@@ -1,0 +1,43 @@
+{
+ "click": {
+  "files": [
+   "click-1",
+   "click-2",
+   "click-3",
+   "click-4"
+  ],
+  "gain": -11.4,
+  "peak": 0.02,
+  "send": 0.05,
+  "kind": "ui",
+  "use": "a mouse click on something in shot",
+  "source": "synthesis + freesound 202909 by Phil25 (CC0)"
+ },
+ "click-soft": {
+  "files": [
+   "click-soft-1",
+   "click-soft-2",
+   "click-soft-3"
+  ],
+  "gain": -13.6,
+  "peak": 0.015,
+  "send": 0.05,
+  "kind": "ui",
+  "use": "a quieter tap: selecting a row, ticking a box",
+  "source": "synthesis + freesound 317851 by benniknop (CC0)"
+ },
+ "tick": {
+  "files": [
+   "tick-1",
+   "tick-2",
+   "tick-3",
+   "tick-4"
+  ],
+  "gain": -19.5,
+  "peak": 0.01,
+  "send": 0.08,
+  "kind": "ui",
+  "use": "one small mark: a point on an axis, a bullet arriving",
+  "source": "synthesis"
+ }
+}

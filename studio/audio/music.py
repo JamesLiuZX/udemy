@@ -616,7 +616,130 @@ def curious():
     return s
 
 
-BEDS = dict(curious=curious)
+
+def pulse():
+    """Technology and tools. A sixteenth arpeggio built from notes all four chords share, so only the filter and the bass move."""
+    s = Song("pulse", 112, "intro:4 A:16 B:8 C:12 out:4", "A minor", "modern, clean, moving; technology and tools", seed=23)
+    A, B, C, O = (s.at[k] for k in ("A", "B", "C", "out"))
+    h = expand("Am*2 F Es | Am*2 F*2 Dm*2 Em*2 | Am*2 F*2 Dm*2 Em Es | F+ G+ Am+ C/E F^ G^ Dm+ E+ | Am+ Am+ F^ F^ C G+ Dm+ E+ F+ G+ Am+ Es | Am*2 F end", {
+        "Am": ("A1", "G3 B3 C4 E4"), "F": ("F1", "G3 A3 C4 E4"), "Dm": ("D2", "F3 A3 C4 E4"), "Em": ("E2", "G3 B3 D4 E4"), "Es": ("E2", "A3 B3 D4 E4"),
+        "F+": ("F1", "A3 C4 E4 G4"), "G+": ("G1", "B3 D4 E4 A4"), "Am+": ("A1", "B3 C4 E4 G4"), "C/E": ("E2", "C4 D4 G4 B4"), "F^": ("F1", "C4 E4 G4 A4"),
+        "G^": ("G1", "D4 E4 A4 B4"), "Dm+": ("D2", "A3 C4 E4 F4"), "E+": ("E2", "A3 B3 D4 E4"), "C": ("C2", "B3 D4 E4 G4"), "end": ("A1", "G3 B3 E4 A4")})
+    k_half, k_four = "x....... ..x.....", "x...x... x...x..."
+    kicks = groove((A + 4, 4, "x....... ........", .85), (A + 8, 8, [k_half, "x.....o. ..x....."], .9), (B, 6, "x....... ........", .8), (C, 10, k_four, .92), (C + 10, 1, "x...x... x.......", .9))
+
+    # arpeggio: ten of the sixteen steps, the gaps are the groove; a dotted-eighth echo fills some of them back in
+    arp = pick(h, (0, 4, "0:0 2:2 3:1 6:3 8:0 10:2 11:1 14:3", .5), (A, 8, ["0:0! 2:2 3:1 6:3 8:0 10:2 11:1 14:3", "0:0! 2:2 3:1 6:3 8:0 11:2 12:1 14:3 15:2?"], .6),
+        (A + 8, 8, ["0:0! 2:2 3:1 5:3? 6:3 8:0 10:2 11:1 13:2? 14:3", "0:0! 2:2 3:1 5:3? 6:3 8:0+ 10:2 11:1 13:2? 14:3 15:1?"], .66),
+        (B, 8, "0:0 3:2 6:3 8:1 11:2 14:3", .55), (C, 11, ["0:0! 2:2 3:1 4:0+? 6:3 8:0 10:2 11:1 12:0+? 14:3", "0:0! 2:2 3:1 5:3? 6:3 8:0+ 10:2 11:1 13:2? 14:3 15:0+?"], .72),
+        (C + 11, 1, "0:0 2:2 3:1 6:3 8:0 10:2 11:1 14:3", .5), (O, 3, "0:0 2:2 3:1 6:3 8:0 11:1", .5))
+    open_ = s.curve("0:420 3.9:560 4:560 12:760 20:900 21:620 28:1000 29:1250 36:1700 38.9:1500 39:560 40:560 43:300", log=True); lfo = 1 + 0.22 * np.sin(np.arange(s.n) / SR * np.pi / (8 * s.beat))
+    keys = s.play(arp, synth, wide=0.25, jitter=0.002, amount=2.2, decay=0.13, k=0.7, sq=0.5, fc_at=lambda t: float((open_ * lfo)[min(s.n - 1, int(t * SR))]))
+    keys = s.pump(verb(echo(chorus(drive(keys, 1.5), mix=0.35), 0.75 * s.beat, 0.45, 2400, -9), "plate", -15), kicks, 2.0); s.add("keys", keys, -7)
+
+    pd = ladder(s.play(held(h, vel=.45), pad, att=0.5, rel=1.0, detune=9, tri=0.2), s.curve("0:420 4:600 12:900 19:1500 20:2300 27:2600 28:1300 36:1900 38.9:1500 39:600 40:600 44:260", log=True), 0.4)
+    s.add("pad", s.ride(s.pump(verb(width(cut(chorus(pd, 0.003, 0.3, 0.6), low=170), 1.2), "hall", -9), kicks, 4.5, 0.24), "0:-2 4:-2 20:0 28:-1.5 38.9:-1.5 39:-2 44:-6"), -9)
+
+    bs = []
+    for i in range(2, O + 3):
+        r = h[i][0][1]
+        if A + 8 <= i < B: bs += [(i * 4, .7, r, .85), (i * 4 + .75, .4, r, .55), (i * 4 + 1.5, .9, r, .7), (i * 4 + 2.75, .4, r + 12, .5), (i * 4 + 3.5, .45, lead_in(h, i), .55)]
+        elif C <= i < C + 11: bs += [(i * 4 + b, .42, r + u, v) for b, u, v in ((.5, 0, .8), (1.5, 0, .75), (1.75, 12, .4), (2.5, 0, .8), (3.5, 0 if i % 2 else 12, .6))] + [(i * 4, .3, r, .5)]
+        else: bs += [(i * 4, 3.9, r, .7)]
+    low_ = s.play(bs, sub, mono=True, jitter=0.001) + fx(s.play(bs, synth, mono=True, jitter=0.001, fc=230, amount=1.4, decay=0.2, k=0.5, sq=0.8), high(1500, -6)) * 0.5
+    s.add("bass", s.pump(squash(low_, -18, 2), kicks, 5.0, 0.13), -8)
+
+    # the lead waits for the last section: long glassy notes over the moving floor, call in one bar, silence in the next
+    tune = line("-:2 E5:1.5? D5:.5? | B4:3? -:1 | -:4 | -:4 | -:2 G5:1.5? E5:.5? | D5:3? -:1 | -:4 | -:4", B, .5)
+    tune += line("E5:1.5 D5:.5 B4:2 | -:4 | E5:1.5 G5:.5 A5:2 | -:4 | G5:1.5 E5:.5 D5:2 | -:2 A5:1? B5:1? | A5:1.5 F5:.5 E5:2 | -:2 D5:1? B4:1? | C5:1.5 E5:.5 G5:2 | B5:1.5 A5:.5 G5:2 | E5:3 -:1", C, .7)
+    glass = s.play(tune, mallet, kind="glass", pan=0.1, late=0.004) + s.play(shift(tune, up=-12, gain=.7), synth, pan=-0.1, fc=700, amount=1.5, decay=0.5, k=0.2, rel=0.5, sq=0.1) * 0.35
+    s.add("lead", verb(echo(glass, 0.75 * s.beat, 0.5, 3200, -8), "hall", -7), -9.5)
+
+    s.add("drums", s.play(kicks, kick, jitter=0.001, low_f=49, high_f=190, fall=0.018, ring=0.13, click=0.35), -9.5)
+    s.add("drums", s.play(groove((3, 1, "........ g.g.gogo", .5), (A + 4, 4, "..o...o. ..o...o.", .6), (A + 8, 8, ["g.x.g.x. g.x.g.xg", "g.x.g.x. g.xgg.xo"], .62), (B, 8, "....o... ....o.g.", .5), (C, 11, ["ggxggoxg ggxggoxg", "ggxggoxg ggxgooxo"], .66), (C + 11, 1, "........ g.g.gogo", .5), (O, 2, "..o...o. ..o...o.", .4)), hat, pan=0.2, jitter=0.002), -17)
+    clap = groove((A + 8, 8, "........ x.......", .75), (B, 8, "........ o.......", .7), (C, 11, "....x... ....x...", .8))
+    s.add("drums", verb(cut(s.play(clap, shot("perc_snap2", dark=14000), jitter=0.002), low=400) + 0.5 * cut(s.play(clap, shot("sn_dub", tune=3, length=0.09, dark=9000), jitter=0.002), low=500), "plate", -9), -15)
+    s.add("drums", verb(s.play(groove((A + 8, 8, ["...g.... ......g.", ".....g.. ...g...g"], .6), (C, 11, ["...o.... .g....g.", ".....g.. ...o...g"], .6)), rim, pan=-0.35, jitter=0.002), "plate", -10), -23)
+
+    # noise that breathes in for two bars before each new section, plus a quiet scatter of data ticks
+    rise = np.zeros((s.n, 2), np.float32)
+    for bar, k in ((A, 1), (A + 8, 1), (B, 2), (C, 2), (O, 1)):
+        i, m = int(s.sec((bar - k) * 4) * SR), int(k * 4 * s.beat * SR); ramp = np.linspace(0, 1, m); rise[i: i + m] += svf(s.rng.standard_normal((m, 2)).astype(np.float32), 500 * 14 ** ramp, 1.2, "band") * (ramp ** 2.2)[:, None]
+    s.add("texture", verb(rise, "hall", -8), -22)
+    cell = [(float(x) / 4, .1, int(p), .3 + .4 * s.rng.random()) for x, p in zip(np.sort(s.rng.choice(32, 11, replace=False)), s.rng.choice([88, 91, 93, 95, 100, 103], 11))]
+    s.add("texture", verb(cut(s.play(repeat(cell, A + 8, 4, 2) + repeat(cell, C, 5, 2), mallet, kind="glass", ring=0.12, wide=0.8, jitter=0.002), low=1500), "plate", -8), -25)
+    return s
+
+
+def warm():
+    """Close felt piano. The bass walks down the scale from F to C, and once, near the end, B flat turns minor."""
+    s = Song("warm", 78, "intro:4 A:8 B:8 C:8 out:4", "F major", "close, personal, unhurried; money in real life", seed=31, slope=-2.1)
+    A, B, C, O = (s.at[k] for k in ("A", "B", "C", "out"))
+    h = expand("F2 Bb/F F2 C9 | F C/E Dm Cm,F7 Bb F/A Gm C9 | Bb+ C/Bb Am Dm+ Gm+ As,A7 Dm+ C9 | F C/E Dm Cm,F7 Bb Bbm F/A,Gm C9 | F2 Bb/F end*2", {
+        "F2": ("F2", "A3 C4 G4"), "Bb/F": ("F2", "A3 D4 F4"), "C9": ("C2", "Bb3 D4 G4"), "F": ("F2", "A3 E4 G4"), "C/E": ("E2", "G3 D4 E4"), "Dm": ("D2", "F3 C4 E4"),
+        "Cm": ("C2", "Eb3 Bb3 D4"), "F7": ("F2", "Eb3 A3 D4"), "Bb": ("Bb1", "D3 A3 C4"), "F/A": ("A1", "F3 C4 E4"), "Gm": ("G1", "Bb3 D4 F4"), "Bb+": ("Bb1", "D4 F4 A4"),
+        "C/Bb": ("Bb1", "C4 E4 G4"), "Am": ("A1", "C4 E4 G4"), "Dm+": ("D2", "A3 C4 F4"), "Gm+": ("G1", "Bb3 D4 F4"), "As": ("A1", "G3 D4 E4"), "A7": ("A1", "G3 C#4 E4"),
+        "Bbm": ("Bb1", "Db4 F4 G4"), "end": ("F2", "A3 C4 G4")})
+
+    # left hand rolls the bass and a fifth, right hand answers with the chord; the melody is one three-note rise and its fall
+    lh, rh = [], []
+    for i, b in enumerate(h):
+        for j, (nme, r, vo) in enumerate(b):
+            t, half = i * 4 + 2 * j, len(b) > 1
+            lh += [(t, 1.95 if half else 3.9, r, .52), (t + .5, 1.4 if half else 3.4, r + (12 if nme in ("C/E", "F/A", "C/Bb") else 7), .36)]
+            if i < O + 2: rh += [(t + 1, .95 if half else 2.9, p, .34) for p in vo] + ([] if half or i % 2 == 0 else [(t + 2.5, 1.4, p, .26) for p in vo[-2:]])
+    tune = line("-:1 C5:1 E5:1.5 D5:.5 | C5:1 G4:3 | -:1 A4:1 C5:1.5 Bb4:.5 | G4:1.5 Bb4:.5 A4:2 | -:1 D5:1 F5:1.5 E5:.5 | C5:1 A4:3 | -:1 Bb4:1 D5 F5 | F5:1.5 D5:.5 C5:2", A, .5)
+    tune += line("F5:1.5 E5:.5 D5:1 C5 | E5:3 -:1 | -:1 C5:.5 D5 E5:1 G5 | F5:1.5 E5:.5 C5:2 | Bb4:1 D5 A5:1.5 G5:.5 | G5:1 E5 C#5:2 | D5:1 F5 E5:2 | D5:1.5 C5:.5 C5:2", B, .55)
+    tune += line("-:1 C5:1 E5:1.5 D5:.5 | C5:1 G4:3 | -:1 A4:1 C5:1.5 Bb4:.5 | G4:1.5 Bb4:.5 A4:2 | -:1 D5:1 F5 A5 | G5:1.5 F5:.5 Db5:2 | C5:1 F5 D5 Bb4", C, .55)
+    tune += line("-:1 C5:1? E5:1.5? D5:.5? | C5:1? A4:3? | -:2 C6:2??", O, .45)
+    pn = s.sampled(lh + rh + tune, 0, bank=8, jitter=0.009, strum=0.010); thump = s.play([(b, .1, 60, v) for b, _, _, v in lh + rh[::3] + tune], felt, wide=0, jitter=0.009)
+    pn = fx(cut(pn, low=45, high=2600), peak(190, 2, .8), peak(420, -1.5, 1), peak(1500, 1.5, .8)); pn = squash(pn, -30, 2.4, 0.02, 0.25)
+    pn = tape(width(pn, 0.7), s.rng, wow=3.5, flutter=0.8, g=1.8, top=6500) + thump * 0.05; s.add("keys", verb(verb(pn, "room", -10), "hall", -14), -4.5)
+
+    pd = ladder(s.play(held(h[A + 4:], A + 4, .5), pad, att=1.2, rel=1.8, detune=5, tri=0.6), s.curve("8:420 12:700 20:900 27:700 28:380 32:300", log=True), 0.1)
+    s.add("pad", s.ride(verb(cut(pd, low=160), "hall", -5), "0:-6 8:-6 12:-1 20:0 27:-2 28:-5 32:-9"), -12)
+    strings = s.sampled([n for n in held(h[C:C + 7], C, .5)] + [(C * 4 + b, d, p, .42) for b, d, p in ((0, 4, 81), (4, 4, 79), (8, 4, 77), (12, 4, 74), (16, 4, 74), (20, 4, 73), (24, 4, 72))], 49, late=-0.08, jitter=0.012)
+    s.add("pad", s.ride(verb(cut(strings, 180, 4500), "hall", -5), "0:-9 20:-6 21:0 26.5:0 27:-9 32:-9"), -12)
+
+    bs = []
+    for i in range(A, O):
+        for j, (_, r, _) in enumerate(h[i]):
+            half = len(h[i]) > 1; bs += [(i * 4 + 2 * j, 1.7 if half else 2.6, r, .75)] + ([] if half else [(i * 4 + 3, .9, lead_in(h, i) if i % 2 else r + 7, .5)])
+    s.add("bass", fx(s.play(bs, bass, mono=True, jitter=0.007, late=0.006, bite=0.25, top=650), peak(120, 2, .8)), -9)
+
+    # half-time brushes: the backbeat is a tap on three, the left hand keeps stirring
+    on = ((A + 4, 4, .7), (B, 8, .8), (C, 7, .85))
+    s.add("drums", s.play(groove(*[(a, k, ["x....... ..o.....", "x.....o. ........"], v) for a, k, v in on]), kick, jitter=0.005, low_f=54, high_f=110, ring=0.14, click=0.05), -13)
+    taps = [(b, d, 38, v * .8) for b, d, _, v in groove(*[(a, k, ["........ x.....g.", "......g. x....g.g"], v) for a, k, v in on])]
+    s.add("drums", verb(cut(s.sampled(taps, 40, bank=128, jitter=0.006, late=0.010), low=140), "room", -7), -15)
+    s.add("drums", s.play([(i * 4 + b, 1, 60, v) for a, k, _ in on for i in range(a, a + k) for b, v in ((0, .5), (1, .7), (2, .5), (3, .7))], stir, jitter=0.012, wide=0, pan=-0.2), -21)
+    s.add("texture", tape_air(s), -30)
+    return s
+
+
+def felt(f, dur, vel, rng):
+    """The knock and rustle of a felted hammer, heard from inside the piano."""
+    n = int(0.09 * SR); t = np.arange(n) / SR; x = cut(rng.standard_normal(n), 90, 420 * rng.uniform(0.8, 1.2)) * np.exp(-t / 0.014) * 3 + cut(rng.standard_normal(n), 1500, 5000) * np.exp(-t / 0.03) * 0.10
+    return x * fade(n, 0.002, 0.02) * vel
+
+
+def stir(f, dur, vel, rng):
+    """A brush drawn across the snare head: noise whose pitch and level follow the speed of the hand."""
+    n = int(dur * 1.15 * SR); u = np.linspace(0, 1, n); hand = np.sin(np.pi * u ** 0.8) ** 1.5 * (1 + 0.15 * drift(n, rng, 14)); x = rng.standard_normal(n).astype(np.float32)
+    return (svf(x, 1900 + 2600 * hand * vel, 0.8, "band") + 0.35 * cut(x, 6000)) * (hand * vel).astype(np.float32)
+
+
+def tape_air(s, crackle=0.0):
+    """Tape hiss with a slow wander, and dust clicks if asked for. Different left and right."""
+    w = cut(s.rng.standard_normal((s.n, 2)), 300, 7500, 1) * (1 + 0.2 * np.stack([drift(s.n, s.rng, 0.3), drift(s.n, s.rng, 0.3)], 1))
+    if crackle:
+        d = np.zeros((s.n, 2)); k = int(s.n / SR * 9); at = s.rng.integers(0, s.n - 400, k)
+        for i, a, pan in zip(at, s.rng.pareto(2.2, k).clip(0, 9), s.rng.uniform(0.2, 0.8, k)): d[i: i + 3] += a * s.rng.choice([-1, 1]) * np.array([1 - pan, pan])
+        w = w + cut(d, 900, 6500, 1) * crackle
+    return w.astype(np.float32)
+
+
+BEDS = dict(curious=curious, pulse=pulse, warm=warm)
 
 
 def main():
