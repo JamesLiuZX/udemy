@@ -22,7 +22,7 @@ What it measures
             uses it. It removes channel growth, the head start older videos have, and a
             change in what YouTube counts: from that date a public view is counted at
             the first frame instead of after roughly 30 seconds. `analyse` prints the
-            jump it caused (about 1.7x) next to months where nothing changed.
+            jump it caused (about 1.75x) next to months where nothing changed.
   Boosted   a video with very few likes for its views, both in absolute terms and
             against its own channel. That is what paid promotion looks like from
             outside. It is an inference, not a disclosure. Boosted videos stay in the
@@ -945,8 +945,9 @@ def cmd_words(a):
     if a.lane != "all":
         data = [r for r in data if r["lane"] == a.lane]
     for pattern in a.patterns:
-        flag = {r["id"]: bool(re.search(pattern, r["title"], re.I)) for r in data}
-        print("\n" + pattern)
+        flag = {r["id"]: r["duration_s"] >= 60 * a.min_minutes
+                and bool(re.search(pattern, r["title"], re.I)) for r in data}
+        print("\n" + pattern + (f"  ({a.min_minutes:g} minutes or longer)" if a.min_minutes else ""))
         for name in [*SETS, "both"]:
             part = [r for r in data if name in (r["sample"], "both")]
             yes = [r for r in part if flag[r["id"]]]
@@ -1014,12 +1015,17 @@ def main():
     s.add_argument("--csv", default=CSV_PATH)
     s.add_argument("--lane", default="all", choices=["all"] + list(CHANNELS))
     s.set_defaults(fn=cmd_words)
+    s.add_argument("--min-minutes", type=float, default=0, help="only count matches this long or longer")
+
     s = sub.add_parser("score", help="show the measured features in draft titles")
     s.add_argument("titles", nargs="+")
     s.add_argument("--csv", default=CSV_PATH)
     s.set_defaults(fn=cmd_score)
     a = p.parse_args()
-    a.fn(a)
+    try:
+        a.fn(a)
+    except BrokenPipeError:             # the reader, `head` for example, stopped early
+        sys.stderr.close()
 
 
 if __name__ == "__main__":

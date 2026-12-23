@@ -108,6 +108,8 @@ def check_film(e, rep, lo=-17.0, hi=-13.0):
     if m and not lo <= m.get("input_i", -14) <= hi: rep.warn(f"{tag} loudness {m['input_i']:.1f} LUFS, wanted {lo} to {hi}.")
     if m and m.get("input_tp", -9) > -0.7: rep.fail(f"{tag} true peak {m['input_tp']:.1f} dB will clip.")
     if not (b / "captions.srt").exists(): rep.fail(f"{tag} no captions.srt.")
+    timing = json.loads((b / "timing.json").read_text()) if (b / "timing.json").exists() else {}
+    if timing.get("standin"): rep.fail(f"{tag} the recording misses {len(timing['standin'])} passage(s), read by the stand-in voice: {', '.join(map(str, timing['standin'][:8]))}.")
     if not (b / "mix.wav").exists(): rep.warn(f"{tag} rendered without a mixed soundtrack.")
     return float(i.get("duration") or 0)
 

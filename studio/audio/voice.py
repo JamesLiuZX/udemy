@@ -3,6 +3,7 @@
 
     /home/user/.venvs/audio/bin/python studio/audio/voice.py episodes/<slug>
         [--engine kokoro] [--voice af_heart] [--speed 1.0] [--check] [--silent]
+        [--recorded take1.m4a take2.m4a | folder]   a person's own reading, see recorded.py
 
 Each paragraph (or piece between explicit pauses) is synthesised once and cached by
 its text, engine, voice and speed. Word times come from forced alignment of the
@@ -133,6 +134,7 @@ def captions(scenes, max_chars=42):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode"); ap.add_argument("--script", default="script.md")
     ap.add_argument("--engine"); ap.add_argument("--voice"); ap.add_argument("--speed", type=float); ap.add_argument("--check", action="store_true")
+    ap.add_argument("--recorded", nargs="+", help="sound files of a person reading the script (default: the episode's recordings/ folder, if there is one)")
     ap.add_argument("--silent", action="store_true"); ap.add_argument("--tag", default="", help="write build/<tag>-narration.wav etc, to compare voices")
     a = ap.parse_args()
     ep = Path(a.episode); build = ep / "build"; build.mkdir(parents=True, exist_ok=True)
@@ -142,7 +144,15 @@ def main():
         if v: eng[k] = v
     pre = a.tag + "-" if a.tag else ""
     segs = [(s, g) for s in scenes for g in s.segments if g.tokens]
-    if a.silent:
+    own = a.recorded or ([ep / "recordings"] if (ep / "recordings").is_dir() and not a.tag else None); standin = []
+    if own and not a.silent:
+        import recorded
+        clips, report = recorded.passages(segs, own, build / "voice"); wavs = [None if c is None else trim(c, -42) for c in clips]
+        todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo})
+        for i, w in zip(todo, synth([segs[i][1].say for i in todo], eng, build / "voice") if todo else []): wavs[i] = w
+        eng = {"engine": "recorded", "files": [Path(x).name for x in own]}
+        for kind, scene, text in report: print(f"  {'NOT READ YET' if kind == 'missing' else 'READ DIFFERENTLY'} [{scene}] {text}")
+    elif a.silent:
         wavs = [np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32) for _, g in segs]
     else:
         wavs = synth([g.say for _, g in segs], eng, ep / "build" / "voice")
@@ -187,7 +197,7 @@ def main():
         for w in s["words"]: w["s"] = round(w["s"] - d0, 3); w["e"] = round(w["e"] - d0, 3)
         s["cues"] = {k: round(v - d0, 3) for k, v in s["cues"].items()}
         s["start"], s["end"] = round(round(s["start"] * fps) / fps, 4), round(round(s["end"] * fps) / fps, 4)
-    timing = {"fps": fps, "duration": out[-1]["end"], "title": meta.get("title"), "voice": eng, "scenes": out}
+    timing = {"fps": fps, "duration": out[-1]["end"], "title": meta.get("title"), "voice": eng, "scenes": out, **({"standin": standin} if standin else {})}
     (build / f"{pre}timing.json").write_text(json.dumps(timing, ensure_ascii=False))
     cs = captions(out)
     (build / f"{pre}captions.srt").write_text("\n".join(f"{i}\n{srt_time(x)} --> {srt_time(y)}\n{z}\n" for i, (x, y, z) in enumerate(cs, 1)), encoding="utf-8")

@@ -1,0 +1,875 @@
+# Demand: crypto, stablecoins, tokenisation, on-chain finance and prediction markets
+
+Track 03. Researched 23 December 2026 (UTC), which is 24 December in Singapore. A tag such as [S1] points to the sources table at the end, which gives the value, the link and the access date. YouTube videos are cited by ID: put it after `https://www.youtube.com/watch?v=`. "m" is million, "k" is thousand, "bn" is billion. Long dashes in video titles are replaced with colons or commas.
+
+Labels: **(vendor)** means the source sells something related to the claim. **UNVERIFIED** means do not say it on camera.
+
+## What this means for us
+
+1. **Build two flagships first: the film "What is a stablecoin, really?" and the course "Tokenisation for people who work in finance".** In Asia Pacific 66% of consumers have heard of stablecoins and 6% can explain them (vendor) [S1]. This year's 104 matching YouTube videos have a median of 2,346 views. The most viewed one looks like paid promotion: 251,223 views and 14 likes.
+2. **Sell the course to finance professionals, but do not launch it cold on Udemy.** Fourteen Udemy courses on this subject have opened since April 2025. Half have 12 students or fewer, and the only two that passed 1,000 ran 100% off coupons [S2]. LinkedIn Learning has nothing on stablecoins or tokenised assets that I could find [S3]. Business schools charge $2,500 to $8,950 [S4][S5]. So: film first, then a live workshop and a LinkedIn Learning pitch, with Udemy as the shop window.
+3. **Own one picture: "who owes you what".** Draw it for every token: the claim, the person who owes, and what happens when they fail. Since September ESMA, IOSCO, MAS and the FDIC have all published on this point [S6][S7][S8][S9]. I found no popular video that shows it.
+4. **Never lead a title with "tokenisation" or "blockchain".** "Uses blockchain technology" was the weakest message in a 2,008-person test [S10]. Name the thing owned, the company or the wrong. The biggest film in this lane (12.3m views) is about Polymarket, and its title never says so. (Udemy is the exception: there the search word must be in the title.)
+5. **Make "Why Apple, Nvidia and 65 others said no to stock tokens" the first news film.** Everybody knows the names, and the best video I found on it has 23 views. The venue is half owned by OKX, a rival exchange [S11], so the employer has to clear it.
+6. **Define the term in the first 60 seconds, with one object on the table.** The second most liked comment under Bloomberg's stablecoin film says it never defines a stablecoin. A rival film gets to its definition of tokenisation at minute 13.
+7. **Make one prediction market film only: public data, no bets, no links, no sponsor.** It is the largest audience in this lane and the most crowded. Betting on these sites from Singapore is an offence [S12], and YouTube may age-restrict films that show betting sites [S13].
+8. **Keep a fast slot ready.** A channel with 8,660 subscribers published one day after the Binance hack and reached 2.6m views. Its eight other films have 390 to 8,700. Prepare the timeline, the money trail and the evidence stamps in advance.
+9. **Publish "GENIUS Act day one" by 14 January 2027, or drop it.** The law takes effect on 18 January [S14][S9].
+10. **Show doubt on screen, and stay inside the rules.** Stamp facts "confirmed", "reported" or "unknown". Show two trackers that disagree. No price calls, coin picks, referral links or one-to-one coaching [S15]. James must clear his employer's content policy before any film that names a rival exchange (topics 3, 4 and 7).
+
+---
+
+## 1. The 25 topics, ranked
+
+**How the score works.** Four marks out of five: demand now (D), gap left by others (G), how credibly James can make it (F), shelf life (L). Demand counts twice, because a gap nobody wants is worth nothing. The total is out of 25. The marks are my judgement from the evidence in this file. Ties are broken by hand.
+
+**How saturation was measured.** For each topic I ran four YouTube searches (two phrases, each sorted by views and by relevance, limited to this year). I counted the videos longer than two minutes whose title matched. It is a sample and not a census. Audience: (a) curious saver, (b) finance professional, (c) crypto native.
+
+| # | Topic (working title) and score | Audience | Demand evidence | Why now | Saturation | Uncovered angle | Best format |
+|---|---|---|---|---|---|---|---|
+| 1 | **What is a stablecoin, really? Follow one dollar.** 23 (D4 G5 F5 L5) | a, b | 66% have heard of them, 6% can explain one (vendor) [S1]. "What is a stablecoin" is up 350% among rising web searches [S16]. Under Bloomberg's film: "Crazy they don't even define stablecoin" (40 likes) | US law starts on 18 January 2027 [S14]. Singapore is drafting its own [S17] | 104 videos, none above 1m, median 2,346 | Follow one dollar through five hands: you, the exchange, the issuer, the reserve, the shop. At each step ask who owes it | **Flagship film**, 10 to 12 minutes, object animation. X Article. Course lesson |
+| 2 | **Tokenisation for people who work in finance. Settle the same trade twice.** 22 (D4 G5 F5 L4) | b | 71% of 100 UK finance leaders expect it to change the industry [S18]. 42% of institutions report a skills gap (vendor) [S19]. 47% of business leaders do not know how they will adapt [S20]. A 2021 blockchain course on LinkedIn Learning has 135,327 viewers [S21] | DTCC's service went live on 28 October [S22]. The UK published an 18-step roadmap on 7 December [S23] | General explainers: 109 videos, none above 1m, median 7,406. Aimed at bankers: 172 videos, median 281. LinkedIn Learning: none found [S3] | Run one trade on old rails and on token rails, side by side. Count who disappears, who stays, and who must find the cash sooner | **Flagship course**, 3 to 4 hours. Trailer film, 12 minutes. Workshop. LinkedIn Learning pitch |
+| 3 | **Are tokenised stocks real shares? Four things sold under one name.** 21 (D4 G5 F4 L4) | a, c | $3.64bn in tokenised stocks, 5.24m holders [S24]. People type "are tokenized stocks" with "safe", "legal", "halal", "derivatives" [S25] | ESMA and IOSCO both warned about ownership this autumn [S6][S7] | On what you own: 35 videos, one above 10k, median 40 | Four boxes on a table: a share from the company, a 1 to 1 entitlement, a wrapped note, a price bet. Ask each one: do I vote, do I get dividends, who can fail? | 10 minute film. X Article. One-page checklist |
+| 4 | **Why Apple, Nvidia and 65 others said no to stock tokens.** 20 (D4 G5 F4 L3) | a, b, c | A Fox clip on round-the-clock token trading made 339,682 views, 25 times that channel's normal (qemx5rzZ21Y) | 67 objections by the launch on 23 November [S26]. Reuters covered the pushback on 9 December [S27] | 4 videos. The best has 23 views | Six names traded on day one, all of them crypto or trading firms [S11]. Explain what a company loses when it cannot see its own shareholders | 8 minute news explainer, made fast. X Article. **Clear employer policy first** |
+| 5 | **Is my stablecoin safe? Who pays you back?** 20 (D3 G5 F5 L4) | a | Google completes "are stablecoins" with "safe" and "fdic insured", and "can stablecoins" with "lose value" and "be frozen" [S25] | From 18 January US rules say the reserve is insured to the issuer and not to you [S9] | 49 videos, none above 4k | Two doors. The issuer's door at Tether needs a verified account and $100,000 [S28]. Yours is the exchange. Show what happens when a door shuts | 8 minute film. X Article. Calm answer to a real fear |
+| 6 | **Tokenised deposit or stablecoin? Two tokens, two promises.** 20 (D3 G5 F5 L4) | b | "Stablecoin vs tokenized deposit" is Google's first completion for "stablecoin vs". The first for "are tokenized deposits" is "fdic insured" [S25]. A main theme at Sibos [S29] | Four large US banks plan a shared network as early as the first half of 2027 [S30]. MAS published its guide on 18 November [S8] | 55 videos, four above 10k, median 190 | Same phone screen, two different debts. One is your bank's promise, the other a company's | 9 minute film. Course module. LinkedIn carousel |
+| 7 | **What do you own when your coins sit on an exchange?** 20 (D5 G3 F3 L4) | a, c | The hack film by Gloam: 2.6m (5eZj1OnC1C4). "Is my crypto safe on" completes with the names of exchanges and wallets [S25] | Binance lost $6.34bn on 29 October, covered it with its own funds, and fully reopened withdrawals on 26 November [S31][S32][S33] | The hack: very high. "Who owns your coins": 90 videos, one above 100k, median 35 | The heist has been told. The claim has not: what your balance is in law, and what would have happened if the firm could not pay | 12 minute film. **Clear employer policy first. It covers a rival** |
+| 8 | **Who actually makes money on prediction markets?** 19 (D5 G2 F3 L4) | a, c | Eight films above 1m since late March, led by 12.3m (WOOwVvYoq5I) | The leaders passed $50bn a month in July [S34]. One tracker counts $145.7bn for November (vendor) [S35] | Very high: 75 videos, six above 1m, median 57,915 | The ledger and not the scandal. Most people end near zero [S36]. One account in a thousand took 67% of the profit [S37]. And "volume" is not money: traders paid about 21 cents for each dollar counted [S35] | One 10 minute data film. No bets, no links (section 11) |
+| 9 | **Why instant settlement is not free.** 19 (D2 G5 F5 L5) | b, c | Weak search demand. It earns its place because topics 2, 6 and 21 depend on it | ESMA says instant settlement "may increase liquidity requirements" [S6] | 40 videos, none above 10k, median 59 | Netting removes 98% of what brokers owe each other [S38]. Collapse 100 trades into two payments, then switch netting off | 7 minute simulation. Interactive page. Centrepiece of the course |
+| 10 | **US stocks now trade through Asia's working day. Who is on the other side?** 19 (D4 G4 F4 L3) | a, c | Most liked comment I loaded on the Fox clip (541): "great stuff now we can have first ever 3.33am market crash" | 23-hour trading began on 6 December. The new session is 10:00 to 17:00 in Singapore in winter [S39] | 26 videos, four above 100k, median 1,111 | Quiet hours cost money: spreads about three times wider, and half the trading in ten names [S39] | 8 minute film built around one clock. Singapore cut |
+| 11 | **How a stablecoin company makes money.** 19 (D3 G4 F5 L4) | a, b, c | Google completes "how do stablecoins" and "how does tether" with "make money" [S25]. Founder stories travel: the Kalshi one made 21 times its channel's normal (cpTqYOiJcfQ) | Tether earned $1.5bn in one quarter [S40]. Open USD now shares that income with partners [S41] | 70 videos, none above 100k, median 126 | You hand over a dollar and get no interest. They buy Treasury bills. The gap is the business. Who is trying to take it? | 10 minute business story. X Article with one chart |
+| 12 | **The 12 questions to ask when someone pitches you tokenisation.** 19 (D2 G5 F5 L5) | b | "Asset tokenization certification" is a live search [S25]. Institutions pay for this: see section 7 | 2027 budgets. 88% of banks have committed or expect to commit money (vendor) [S19] | 28 videos on due diligence, one above 10k, median 115 | Everyone teaches how to issue. Nobody teaches how to say no | Worksheet, live workshop, last course module. LinkedIn carousel |
+| 13 | **Tokenised gold: buy one gram. To take it home you need a thousand.** 19 (D4 G4 F4 L3) | a | A Hindi film with 985,685 views (b-ZrPgn0V48). "Dbs tokenized gold how to buy" is a live search [S25]. "Kitco news gold tokenization" is up 2,650% [S16] | DBS opened gold tokens to ordinary customers on 8 December, from one gram, about S$160 [S42]. Tether Gold holds about $2.8bn [S43] | 62 videos, three above 100k, all by one Hindi creator. On DBS I found two, best 1,991 views | Three sets of terms on one desk. No bars yet [S44]. The bank's own records beat the blockchain [S45]. Paxos wants 430 tokens for a bar, about $1.5m [S46][S47] | 8 minute film with the terms on screen. X Article. Singapore cut |
+| 14 | **Sending money abroad: bank, Wise or stablecoin? The receipts.** 18 (D3 G4 F4 L4) | a | 46% in Asia Pacific say they will probably use a stablecoin within five years (vendor) [S1]. "Cheapest way to send money" completes with the Philippines, Mexico and Pakistan [S25] | Two serious cost studies came out in October [S48][S49] | 29 close videos, best 990. I found no creator who had tested it. Italy's central bank has [S48] | The chain is the cheap part. In a third of routes the old way still wins [S48]. Singapore to the Philippines already cost 2.28% in early 2025, about the same as the stablecoin average [S50] | 10 minute experiment with real receipts. Someone must send real money |
+| 15 | **Where does the yield come from?** 18 (D3 G4 F4 L4) | a, c | "Stablecoin yield" up 60% on the web and 90% on YouTube [S16] | Issuers may not pay interest just for holding [S51]. Regulators dropped a wider limit on indirect rewards [S52] | News of the political fight is crowded. Explainers are not: 75 videos, median 802 | For every percent, name the payer: the US Treasury, a borrower, a marketing budget, or the next depositor | 9 minute film: four taps, one bucket. X Article |
+| 16 | **Digital euro, stablecoin, card or bank transfer: one coffee, four rails.** 18 (D4 G3 F3 L4) | a, b | TLDR News EU 580,446 in eight days (XZpait8ybY8). HugoDécrypte 608,410 (itqQN2LD8Uk) | Political deal on 10 December, pilot in 2027 [S53] | 100 videos, eight above 100k, median 3,511 | Viewers care who can block a payment: the most liked comment I loaded (1,000) is about US card firms deciding what Europeans may sell. Pay for one coffee four ways: who sees it, who charges, who can stop it | 9 minute film. Europe and Asia cuts |
+| 17 | **Is crypto dead? What survived a 60% fall.** 17 (D5 G2 F3 L2) | a, c | Graham Stephan 1.06m (Z2zbs_j1z_g). TLDR Business 575,507, 2.4 times normal (zLmU0sd_OFQ). "Is bitcoin dead this time" [S25] | From $126,296 in October 2025 to a low of $40,788 on 5 December [S54] | High | Price fell. Use did not: stablecoin supply down about 10%, payments up 46% (vendor) [S55] | 8 minute chart film, soon, or one chapter |
+| 18 | **Private credit, and why a token does not make it liquid.** 17 (D4 G3 F3 L3) | a, b | How Money Works 1.23m and Patrick Boyle 1.10m, both in March. Eurodollar University 276,613 this month (ccnvXCGWQdU) | A $30bn fund paid out 5% against about 15% requested [S56] | Crisis films: high. The tokenised version: 19 videos, best 5,478 | A token lets you sell to another buyer. It does not make the loan repay sooner | 9 minute film: one loan, one door |
+| 19 | **Will AI or quantum computers break Bitcoin and your bank?** 17 (D5 G2 F3 L2) | a, c | CBC 3.17m (khu__Pmq-6U). Computerphile 1.43m (1rQEGKjcVEM). BBC 1.22m (bgONnPA8QU8) | The Anthropic cryptography story of late November [S57][S58] | 84 videos, 22 above 100k | A calm order of events: what breaks first, who must act, what you should do now | 8 minute film within two weeks, or skip. We use Claude, so say so |
+| 20 | **A digital-assets career without writing code.** 17 (D3 G4 F4 L3) | b | "How to get a job in crypto with no experience" [S25]. About 35 live Singapore postings on tokenised assets [S59] | JPMorgan Asset Management: "It's really about domain overlap" [S60] | YouTube: best real match 1,568 views, and YouTube suggests no such searches | Map today's job to tomorrow's: custody, fund accounting, compliance, treasury. Be honest that the jobs are few | LinkedIn, article and course module. **Not a YouTube film** |
+| 21 | **Tokenised collateral and money funds: the use banks already pay for.** 17 (D2 G5 F4 L4) | b | Collateral and repo: 31% of surveyed investment banks live, 54% planned (vendor) [S61] | Tokenised Treasury funds stand at $15.31bn [S62] | 26 and 43 videos, one above 10k in each | The asset stays still and the pledge moves. Tell it as a margin call at 5pm on a Friday | Course module. 6 minute LinkedIn film |
+| 22 | **Perpetual futures, explained with a simulator.** 17 (D3 G3 F4 L4) | c | $72.4bn of stock perpetuals traded on chain in August (vendor) [S63]. Two Kalshi explainers near 200k, with thin like rates (yPtgP8WJ7KE) | The first US bitcoin perpetual was cleared on 29 May [S64] | 63 videos, three above 100k, median 927 | Let the viewer choose the leverage and watch the account die. Show funding as rent | 8 minute simulation. Interactive page. Name no venue |
+| 23 | **GENIUS Act day one: what changes on 18 January 2027.** 16 (D3 G4 F4 L2) | b, c | "Genius act 2027" and "effective date" [S25]. The most viewed explainer is a fear film with 219,936 views (GNxT3s4QqTg) | The date itself [S14][S9] | 96 videos on what changes, median 242 | Three lists: what starts, what stops, what nobody has decided | 7 minute film and X Article **by 14 January, or drop it** |
+| 24 | **Singapore's digital money plan.** 16 (D2 G4 F5 L3) | b | S$100m of tokenised MAS Bills, settled in central bank digital money [S65]. 70,000 people at the November festival (organiser) [S66] | Draft stablecoin law, deposit guide and collateral framework, all since September [S17][S8][S67] | Not measured. I came across no strong explainer | One map: who issues what, and who owes it | LinkedIn article. Course case study |
+| 25 | **AI agents that pay: what x402 really adds up to.** 15 (D2 G4 F4 L3) | c | "X402 explained" [S25]. A Stripe talk has 175,019 views (UH_d_78do2I) | $24m reported, $1.6m after fake trades are removed [S68] | 95 videos, two above 100k, median 409 | Run it live and print the receipt. Put the claimed number beside the real one | 7 minute demo. X post or short article |
+
+**Three bundles that share research.** Bundle A, "who owes you": 1, 5, 6, 11, 15. Bundle B, "what do you own": 3, 4, 7, 13. Bundle C, "how it really settles": 2, 9, 10, 21. Build each hero diagram once and use it in the film, the course and the article.
+
+**On the bench.** Scam money trails (very crowded, although crypto investment fraud cost Americans $7.2bn in 2025 [S69]). Tokenised property (small: $233.8m in tokens that can move between wallets [S70]). Bank blockchains such as Canton, Tempo and Arc (73 videos, none above 100k, mostly watched by coin holders).
+
+**Rejected.** Coin picks, price targets, XRP content, NFTs, country crypto tax guides and smart contract coding. They are either crowded, risky for James, or outside his voice.
+
+---
+
+## 2. Script starters for the top ten, and one bonus
+
+Every script needs a human voice. Where James's own experience would help, write `[INSTRUCTOR-INPUT: ...]` and leave the gap. Do not invent it. The questions real people type, sorted by topic, are in section 9.5.
+
+### 2.1 What is a stablecoin, really?
+
+- **Promise:** in ten minutes you can say who owes you the dollar.
+- **Cold open (20 seconds):** put a dollar note on a table. "Hand it to a company. They give you a token. They keep the dollar, lend it to the US government, and keep the interest. That token is a stablecoin." The definition is done before the first minute.
+- **Hero picture:** one dollar passes through five hands. Each hand wears a name tag. A thin arrow shows who owes whom.
+- **Beats:** the handover. Where the dollar goes: Tether held $132.4bn of US Treasury bills in the third quarter [S40]. The two ways out: the issuer's door and the exchange's door. The weekend the door shut: in March 2023 USDC traded at 86 cents [S71]. What the US law adds and does not add [S51]. One sentence to remember.
+- **Numbers for the screen:** $280.9bn of stablecoins on 23 December, down about 10% from the May peak. USDT $169.7bn, USDC $68.65bn [S72].
+- **Name the cost:** if you already have a good bank account in a stable country, it may do nothing for you. The central bankers' bank says stablecoins fall short as money [S73].
+- **Titles to test:** "Who Is Holding Your Digital Dollar?" / "I Followed One Stablecoin Dollar" / "Stablecoins, Explained With One Dollar".
+- **End action:** open your app, find the issuer's name, find its redemption page, and check if it would let you in.
+
+### 2.2 Tokenisation for people who work in finance (course and trailer film)
+
+- **Promise:** explain it to your boss on Monday without saying "blockchain".
+- **Hero picture:** one share trade on two tracks, split screen, one clock. Left: broker, clearing house, depository, bank. Right: the token version. Grey out each party only when it really goes.
+- **Course shape (3 to 4 hours, nine modules):**
+  1. A token is a record. The claim behind it is what matters.
+  2. Four kinds of ownership, in one table.
+  3. Settle the same trade twice.
+  4. Three kinds of money on chain: stablecoin, tokenised deposit, central bank money.
+  5. Collateral, repo and money funds.
+  6. Custody, keys and what fails.
+  7. The rules by region on one page, with a date stamp: US, UK, EU, Singapore.
+  8. The business case and the 12 questions (section 3).
+  9. Your job: where you already fit.
+- **Downloads:** claim map, the 12 questions, glossary, netting spreadsheet, "pitch autopsy" template, and one marked-up set of real terms (see 2.11).
+- **Facts that show we are honest:** 80% to 85% of the work is integration and compliance (vendor) [S19]. Surveyed investment banks report 0% live use for shares and 46% for deposits and money (vendor) [S61]. Only 0.006% of tokenised cash traded in August [S74].
+- **Where to sell it, in this order:**
+  1. The trailer film and the X Article bring the audience. A cold Udemy launch does not work here: see section 7.1.
+  2. A live workshop for teams. Singapore's Wealth Management Institute charges S$2,000 before tax for 8.5 hours, S$780 after subsidy [S75]. HKU SPACE charges HK$9,300 [S76]. Cambridge charges $2,500 for eight weeks [S4].
+  3. A pitch to LinkedIn Learning, where I found no rival title [S3]. It films people or screens, and it judges delivery [S77]. A synthetic voice is unlikely to pass. James would have to record himself.
+  4. Udemy as the shop window and the proof of authority.
+- **Udemy titles (60 characters or fewer):** "Tokenization for Finance Professionals: What Really Changes" (59). Or one that also catches wider searches: "Digital Assets for Finance: Stablecoins and Tokenization" (56).
+
+### 2.3 Are tokenised stocks real shares?
+
+- **Cold open, version A:** two phones, same price, same company logo. "One of these is a share. One is a promise from somebody else. The price will not tell you which."
+- **Cold open, version B, for everyone:** type "do I own" into Google. The first suggestion is "do I own my Steam games" [S25]. "You paid. It is in your library. It is not yours. Now try the same question on a stock token."
+- **Hero picture:** four identical boxes. Open each one. Inside: a share certificate, a claim on a custodian, an IOU from an issuer, a betting slip.
+- **Beats:** the four kinds. ESMA's line: "because legal ownership remains off-chain, token transfers do not convey legal title" [S6]. PwC Legal's version is better for the ear: "The token changes hands. The share does not." [S78] The better model: OKXICE tokens are 1 to 1 entitlements with dividends and votes [S26]. The price bet: $72.4bn of perpetuals against $12.6bn of spot in August [S63].
+- **Name the cost:** many of these markets are tiny. The median onchain pool for tokenised shares held $92 at the end of August [S79].
+- **Titles to test:** "Your Tokenized Nvidia Share May Not Be a Share" / "Four Things Called a Stock Token" / "You Paid for It. Do You Own It?"
+- **End action:** open the terms and search for four words: title, vote, issuer, insolvency.
+
+### 2.4 Why Apple, Nvidia and 65 others said no
+
+- **Cold open:** "On 23 November the owner of the New York Stock Exchange helped open a market that never closes. Apple is not on it. Nor is Nvidia, Tesla or Microsoft. They wrote in to say no."
+- **Beats:** what the US regulator allowed, for five years only [S80]. The veto: a company has 30 days to object [S81]. Who said no: 67 companies, among them Apple, Microsoft, Alphabet, Nvidia, Amazon, Tesla, Meta, JPMorgan Chase, Goldman Sachs, Walmart, Costco, Boeing and Netflix [S26]. Who was live on day one: Coinbase, Circle, Robinhood, Strategy, BitGo and Securitize [S11]. What companies fear, according to Reuters: not seeing who owns their shares, damage to their name, and legal liability if a venue fails [S27]. The other side: the regulator's chair believes they have misunderstood, a source told Reuters [S27]. Meanwhile the ordinary exchanges now open for 23 hours [S39].
+- **The irony worth a full minute:** JPMorgan moves dollar deposits as tokens with DBS [S82], and it still blocked a token of its own shares [S26]. So this is not a fear of the technology. It is about who controls the record of owners.
+- **Trap:** counts differ. The Block says 67 objected [S26]. Reuters says at least 66 opted out [S27]. Give the date with the number.
+- **Trap:** I found no company that has explained its own objection in public, and one explainer in October said the same [S81]. Never put a reason in Apple's mouth. Say "industry groups say".
+- **Trap:** 113 is the number of assets confirmed for a staged launch. Six were trading on day one [S26][S11].
+- **Titles to test:** "Apple Just Said No to Stock Tokens. So Did 66 Others." / "The 67 Companies That Blocked Their Own Stock Tokens".
+- **Conflict of interest:** the venue is a joint venture between OKX and the owner of the New York Stock Exchange [S11]. OKX is a rival exchange. Clear the script with the employer, and say on camera that James works in this trade.
+- **Speed:** the count can change any week. Make this film first and check the numbers on the day.
+
+### 2.5 Is my stablecoin safe?
+
+- **Cold open:** a phone shows 1.00. "This is a price. It is not a promise. Here is where the promise lives, and who may use it."
+- **Hero picture:** a building with two doors. A small brass door for big verified customers. A crowded side door called "the exchange".
+- **Beats:** the brass door at Tether needs a verified account, at least $100,000, and a fee of $1,000 or 0.1%, whichever is greater [S28]. Circle says: "You may not redeem USDC with Circle unless and until you open a Circle Mint account" [S83]. In November DBS opened that door for eligible institutions in Asia, not for ordinary customers [S82]. Federal Reserve staff put it plainly: ordinary holders "rely on secondary markets" [S84]. Case study: March 2023, $3.3bn stuck in a failed bank, 86 cents at the low, repaired when the US government stepped in [S71]. What is inside the box: riskier assets were nearly 24% of USDT's reserves in December 2025, while USDC's are mainly cash and short government debt [S85].
+- **What the US law does from 18 January:** holders rank first against the required reserves. The issuer must be able to freeze or destroy coins on a lawful order. It may not pay interest just for holding. It is unlawful to say the coin is insured [S51]. Reserve deposits are insured to the issuer only [S9].
+- **Name the cost of the alternative:** a foreign bank wire is slow and dear, but the deposit behind it is insured up to a limit.
+- **End action:** five checks. Who is the issuer? What is in the reserve? Can I redeem directly? Who can freeze it? What does my exchange owe me?
+- **Titles to test:** "Is Your Stablecoin Actually Safe?" / "The $100,000 Door You Cannot Use".
+
+### 2.6 Tokenised deposit or stablecoin?
+
+- **Hero picture:** one phone screen splits in two. Behind it, two balance sheets.
+
+| Question | Tokenised deposit | Stablecoin |
+|---|---|---|
+| Who owes you? | Your bank | The issuing company |
+| Insured in the US? | Yes, like any deposit, up to the normal limit [S9] | No [S51] |
+| Can a stranger hold it? | The bank must know the holder. MAS does not expect bearer tokens to qualify [S8] | Usually yes, with a wallet |
+| Does it pay interest? | It can, like a deposit [check each bank] | The issuer may not pay just for holding, under US law [S51] |
+| What moves when you pay another bank? | A record. The banks still settle with each other. Swift's words: "We are just recording that interbank liability" [S86] | The token itself |
+
+- **Why now:** JPMorgan, Citi, Bank of America and Wells Fargo plan a shared network as early as the first half of 2027 [S30]. At least 19 banks are due on Swift's ledger by the end of 2026 [S29]. DBS and Citi made a weekend dollar payment between Singapore and the US this way in September [S82].
+- **Answer the real question first:** "are tokenized deposits" completes with "fdic insured", then "the same as stablecoins" [S25].
+- **Line to use:** the FDIC says "a deposit is a deposit regardless of the technology used to record the deposit" [S9].
+- **Name the cost:** the difference shows up in only two moments, when you pay someone at another bank and when somebody fails.
+- **Titles to test:** "Your Bank Is Making a Token. It Is Not a Stablecoin." / "Two Digital Dollars, Two Different Promises".
+
+### 2.7 What do you own on an exchange?
+
+- **Hero picture:** a vault with a ledger nailed to the front door. Your balance is a line in the ledger. The coins are inside.
+- **Beats:** the heist in 60 seconds, then stop. Binance lost $6.34bn on 29 October [S31]. It paid from its own treasury, a user protection fund and part of a futures insurance fund [S33]. Customer tokens were covered by 12 November [S32], and withdrawals were fully open again on 26 November [S33]. The question nobody asked: what if it could not pay? Then the claim: own coins, coins held on trust, or a debt. Singapore's rules require licensed firms to keep customer assets apart and on trust [S87]. Keys at home have their own risks: see the teardown of a bugged hardware wallet bought at an airport (Nf4FEFlgv3Q).
+- **Trap:** customer rights depend on the country and on the terms. Read the terms before recording. General statements here are UNVERIFIED.
+- **Conflict of interest:** James works in this trade. Say so in the first minute, or do not make the film.
+
+### 2.8 Who actually makes money on prediction markets?
+
+- **Cold open:** 1,000 grey dots. One turns gold. "That one took two thirds of the profit." This matches the data: 0.1% of 1.6m Polymarket accounts took 67% of the profit [S37].
+- **Beats:** how a yes-or-no contract works, in one minute. Then three findings that seem to clash and do not.
+  1. The typical person barely moves. Pew followed 11,989 accounts for six weeks: the typical trade was $6.50 and 58% ended within $100 of where they began [S36].
+  2. More people lose than win: 56% behind, 44% ahead in Pew's sample [S36]. More than 1.1m accounts are down in the longer Wall Street Journal data, and Kalshi has 2.9 losing users for every winner [S37].
+  3. The gains pool at the top. The best 1% of winners took 76.5% of profits [S88].
+- **The number to correct:** monthly "volume" counts a contract at its $1 payout. Kalshi traders paid about 21 cents for each dollar counted (vendor) [S35].
+- **Why it feels as if everyone is doing it:** Kalshi's own channel has a celebrity advert with 54.2m views (-yloj9Npv6k). John Oliver's film about the whole industry has 4.6m (ZN4njIQcSR4).
+- **Why the wins in your feed looked so easy:** about $1.9m of staged bets in more than 1,100 creator videos [S89].
+- **Rules for this film:** no bet, no link, no code, no sponsor, no "how to". Show data and never the betting screen: YouTube may age-restrict a film that depicts online gambling, with some room for educational work [S13]. Say once that using these sites from Singapore is an offence [S12].
+- **Titles to test:** "Where the Money Goes on Polymarket" / "1 in 1,000: Who Wins on Prediction Markets".
+
+### 2.9 Why instant settlement is not free
+
+- **Cold open:** 100 people in a room all owe each other money. "Pay everyone now" needs a mountain of cash. "Wait until five o'clock and cancel out" needs almost none.
+- **Hero picture:** a tangle of 100 arrows collapses into two. Then the switch flips to "instant" and the tangle comes back.
+- **Numbers:** netting cuts payment obligations by 98% on average [S38]. On its record day DTCC's netting service handled $5.55 trillion. Its average safety deposit is $18.3bn [S90].
+- **Be fair:** instant settlement cuts the hours in which the other side can fail, and it frees that safety deposit. The bill moves to whoever must hold cash all day.
+- **Titles to test:** "Why the Stock Market Waits a Day, On Purpose" / "Instant Settlement Has a Price".
+- **Asset:** make the simulator a web page too. It can serve the film, the course and the article.
+
+### 2.10 US stocks in Asia's working day
+
+- **Cold open:** 10:00 in Singapore. New York is asleep. Nvidia is moving. "Who is selling it to you?"
+- **Numbers:** the session opened on Sunday 6 December and runs from 9pm to 4am in New York [S39]. That is 10:00 to 17:00 in Singapore in winter and 09:00 to 16:00 in summer (my conversion). Before the change, overnight trading was about 0.8% of dollar value. About half sat in ten names. Spreads on S&P 500 stocks were about 3.1 times wider [S39].
+- **Compare:** the token venue never closes, but it opened with six names [S11].
+- **Name the cost:** the price you see at lunch in Singapore may be the thinnest price of the day.
+- **End action:** use a limit order and compare the spread at 11:00 and at 23:00. This is education and not advice.
+
+### 2.11 Bonus: tokenised gold. "I read the terms so you don't have to"
+
+This is topic 13. It gets a full card because it is the best teaching case I found in the whole lane: a real product, an ordinary bank, a thing people understand, and terms that anyone can open. All quotes come from the bank's own pages, read on 23 December 2026.
+
+- **Cold open:** a one gram gold bar on a fingertip. "Since 8 December this bank will sell you one gram of gold as a token, for about S$160 [S42]. I wanted to know three things. Can I hold it? Can I move it? Is it mine?"
+- **Can I hold it?** "No. Physical redemption is not available at launch" [S44]. When it comes, the least you can take is 1,000 tokens, which is one kilogram [S91]. That is about S$160,000 (my arithmetic). The film's line: "Buy one gram. To take it home you need a thousand."
+- **Can I move it?** You may sell it back to the bank. Otherwise you may not "sell, assign, transfer, trade" it unless the bank agrees in writing [S45].
+- **Is it mine?** Yes, with conditions. The agreement gives you legal title to a share of the pool of gold, and no right to any particular bar. Your tokens may sit in one pooled account. If the bank or its agent fails, "you may not receive your full entitlement" [S45]. Deposit insurance does not cover it [S44].
+- **The twist for the finance audience:** when you buy or sell, "there may not be any change to the holder of the Physical Gold Token as recorded on the Ethereum blockchain". And if the two records disagree, the bank's "off-chain records shall prevail over the records on the Blockchain" [S45]. So the blockchain is the copy. The contract is the product.
+- **The cost:** the spread can be up to 3% of the gold price. Account fees are waived until the end of December 2027 [S45]. The help page says the bank does not disclose the exact margin [S44].
+- **Compare:** Paxos sets a minimum of 430 PAXG tokens, plus a fee, for one bar [S46]. At $3,586 a token [S47] that is about $1.5m.
+- **Be fair:** none of this is a scandal. It is how custody usually works, at a regulated bank, written in public. The lesson is where to look, and not that the product is bad.
+- **Trap:** the help page says the gold is held "on an unallocated basis" [S44]. The agreement says "on an allocated basis" [S45]. Ask the bank which is right before recording, and do not guess on camera. These are my readings and not legal advice.
+- **Hero picture:** a stack of paper beside a coin. Highlight one clause at a time. A small tug of war between "blockchain" and "bank's ledger" ends with the ledger holding the rope.
+- **Titles to test:** "I Read the Terms of a Bank's Gold Token" / "One Gram of Gold You Can't Take Home" / "The Blockchain Is Just the Copy".
+- **End action:** four searches in any token's terms: "prevail", "insolvent", "transfer", "redeem".
+
+---
+
+## 3. Notes for topics 11 to 25
+
+**11. How a stablecoin company makes money.** Tether held $132.4bn of Treasury bills [S40]. If yields fall by one percentage point, that pile earns about $1.3bn a year less (my arithmetic). Circle earned $658m on its reserves in the third quarter, down 8%, and paid out $412m in "distribution, transaction and other costs" [S92]. That is about 63 cents for every reserve dollar (my arithmetic). The firms that put a coin in front of users want the gap, and that is the fight in one number. Leave out Circle's total of $865m: it includes $182m from a one-off token presale [S92]. Its reserves earned 3.5%, down 0.61 points in a year [S92]. Open USD, backed by more than 140 firms, shares the income with partners [S41]. It grew from about $0.98bn to $1.53bn in a month [S72].
+
+**12. The 12 questions.** Use these as the worksheet.
+1. What does the holder own: the asset, a claim on a custodian, a debt, or a price bet?
+2. If the token and the register disagree, which one wins? (In the DBS gold agreement, the bank's own records win [S45].)
+3. Who must agree before a transfer counts?
+4. What happens if the issuer fails? The custodian? The chain?
+5. Who can freeze, reverse or reissue a token, and on whose order?
+6. What pays for it: stablecoin, tokenised deposit or an ordinary transfer?
+7. If it settles at once, how much more cash do we need during the day?
+8. Who is the buyer on a bad Friday? Show us the order book or the pool.
+9. What does it replace, and on what date do we switch the old system off?
+10. Which rule allows this, and when does the permission end?
+11. How do we account for it, and has our auditor agreed? In May the accountants' body ICAEW still called the treatment unclear [S93].
+12. What would we lose if we used a shared database instead?
+
+**13. Tokenised gold.** See 2.11. For the wider market: ounces held rose about 52% in 2026 while the gold price fell 14% (vendor) [S55]. Even so, tokenised gold is under 1% of the gold in ordinary funds [S74].
+
+**14. Sending money abroad.** The IMF put a $200 stablecoin transfer at 2.18% on average: trading fees 0.85, bank and card rails 0.67, the crypto transfer 0.48, premium and spread 0.18 [S48]. Italy's central bank sent real USDC on ten routes and paid from 0.30% to nearly 9% [S48]. Fintech transfer firms cost 0.40% to 1.50% [S49]. Banks averaged 15% on small transfers in 2025 [S94]. The route matters more than the rail: World Bank data put Singapore to the Philippines at 2.28% in early 2025, against a world average of 6.49% [S50]. Most large providers already use stablecoins behind the scenes, so you may be using one without knowing [S94]. Film the test: same amount, same hour, three routes, all receipts on screen. Use licensed firms only.
+
+**15. Yield.** Four payers. The US Treasury: tokenised funds paid 3.80% on 23 December [S62]. A borrower: onchain credit yields from about 3% to 13% (vendor) [S63]. A marketing budget: rewards from an exchange. The next depositor: a scam. Note that in August tokenised money funds paid less than plain Treasury bills [S74]. Leave the lobbying fight alone: one crypto news channel has at least eight videos above 120k this year with "stablecoin yield" in the title.
+
+**16. Digital euro.** Say "political deal", not "law": it has not been formally adopted. The holding cap of about EUR 3,000 is a suggestion. First issue is "as early as 2029" [S53].
+
+**17. Is crypto dead?** Lead with the chart of price against use. Bitcoin traded at $47,060 on 23 December, 63% below its record [S54]. Do not predict. The Birdeye payment figures come from a vendor [S55].
+
+**18. Private credit.** The case to use is Cliffwater: requests of about 15% in the fourth quarter, 16% in the third and 17% in the second, against 5% paid [S56].
+
+**19. AI and quantum.** The reported cost of the attack runs from hundreds of millions to billions of dollars [S57], with no effect on systems in use according to the company [S58]. We make our films with Claude, which Anthropic makes. Disclose it.
+
+**20. Careers.** Section 8 has the numbers. The honest line: this is a skill to add to a finance job, and rarely a job on its own.
+
+**21. Collateral.** Lead with the 5pm Friday margin call. "The asset did not move. The pledge did."
+
+**22. Perpetuals.** Show funding as rent paid between the two sides. Show how 20 times leverage dies on a 5% move. That is arithmetic and needs no source.
+
+**23. GENIUS day one.** Starts: licensing, reserve and redemption rules, two business days to redeem [S52]. Stops: interest paid by the issuer just for holding. Undecided: the money-laundering rules were still a separate proposal in mid December [S52]. I found no list of approved issuers. Check on 11 January.
+
+**24. Singapore.** The MAS deposit guide has four worked examples that could each be a slide [S8]. The stablecoin law is a draft [S17]. MAS issued S$100m of four-week tokenised bills on 6 November, and is renaming its test network the SG Digital Ledger [S65]. DBS links dollar deposits with JPMorgan around the clock and sells gold by the gram [S82]. One bank, one regulator, four kinds of token: that is a complete map.
+
+**25. x402.** The $24m to $1.6m count is from March and is the best I found [S68]. It comes from an investor in the sector, which makes the low number more believable. Update it before recording.
+
+---
+
+## 4. Where good explanation is thin, and where a practitioner can win
+
+**Read this table with care.** Few views can mean a poor supply of good films. They can also mean that nobody wants the topic on YouTube. I separate the two by checking whether people ask the question elsewhere: in Google's completions, in viewer comments, in surveys and at conferences.
+
+| Topic searched | Videos found | Over 1m | Over 100k | Over 10k | Median views | Do people ask? | Verdict |
+|---|---|---|---|---|---|---|---|
+| Stablecoin basics | 104 | 0 | 6 | 33 | 2,346 | Yes: searches, surveys, comments | **Win here** |
+| Is a stablecoin safe | 49 | 0 | 0 | 0 | 27 | Yes: top Google completions | **Win here** |
+| Stablecoin yield | 75 | 0 | 2 | 14 | 802 | Yes: rising searches | **Win here, as an explainer and not as news** |
+| How Tether and Circle make money | 70 | 0 | 0 | 5 | 126 | Yes: completions | **Win here, told as a business story** |
+| What you own in a stock token | 35 | 0 | 0 | 1 | 40 | Yes: completions, two regulators | **Win here** |
+| Issuers who said no | 4 | 0 | 0 | 0 | 15 | The event is new. Household names | **Win here, fast** |
+| Tokenised deposits | 55 | 0 | 0 | 4 | 190 | Yes at work: first completion, Sibos | **Win here: course, LinkedIn, one film** |
+| Tokenised gold | 62 | 0 | 3 | 13 | 437 | Yes, loudest in Hindi. New in Singapore | **Win here in English, by reading the terms** |
+| Instant settlement and netting | 40 | 0 | 0 | 0 | 59 | Mostly at work | Course centrepiece. Film as proof of craft |
+| Tokenised collateral and repo | 26 | 0 | 0 | 1 | 339 | At work only | Course only |
+| Tokenised Treasuries and money funds | 43 | 0 | 0 | 1 | 54 | At work, some savers | Course only |
+| How to judge a tokenisation offer | 28 | 0 | 0 | 1 | 115 | At work | Worksheet and workshop |
+| Digital-asset careers | 3 | 0 | 0 | 0 | 11 | Yes on Google, no on YouTube | LinkedIn and article |
+| Sending money abroad by stablecoin | 19 | 0 | 1 | 3 | 57 | Yes in surveys and searches | Win with a real test |
+| GENIUS Act | 68 | 0 | 2 | 11 | 642 | Yes, mostly through fear | One dated explainer |
+| US stocks round the clock | 26 | 0 | 4 | 8 | 1,111 | Yes: loud comments | Win with a clock and data |
+| Tokenisation basics | 109 | 0 | 8 | 52 | 7,406 | Yes | Crowded by fan channels. Enter through topics 3 and 4 |
+| Tokenised stocks | 81 | 0 | 1 | 28 | 3,655 | Yes | Enter through ownership |
+| DTCC tokenisation | 86 | 0 | 0 | 31 | 6,322 | Mostly XRP holders | Use as a case, never as a title |
+| Bank blockchains | 73 | 0 | 0 | 17 | 5,576 | Mostly coin holders | Skip |
+| Tokenised property | 69 | 0 | 2 | 15 | 457 | Some | Skip: tiny market |
+| Private credit exits | 61 | 0 | 0 | 5 | 67 | Yes. The big films use other titles | Enter only with the token angle |
+| Digital euro | 100 | 0 | 8 | 40 | 3,511 | Yes, across Europe | Enter with the four-rails demo |
+| Perpetual futures | 63 | 0 | 3 | 15 | 927 | Traders | Simulator |
+| AI agents that pay | 95 | 0 | 2 | 9 | 409 | Builders | Demo |
+| Who owns your coins | 90 | 0 | 1 | 13 | 35 | Yes, after the hack | Win if James is cleared to speak |
+| Quantum and Bitcoin | 84 | 2 | 22 | 50 | 18,841 | Yes | Crowded |
+| Who wins on prediction markets | 26 | 1 | 6 | 12 | 5,343 | Yes | One data film |
+| How prediction markets work | 75 | 6 | 25 | 53 | 57,915 | Yes | Crowded |
+
+Method and limits are in section 12. A second pass with new search phrases confirmed the thin spots: "what you own" (35 videos, one above 10k), "stablecoin against Wise" (29, best 990), "tokenisation for bankers" (172, median 281), "GENIUS rules start" (96, median 242), "tokenised private credit" (19, best 5,478).
+
+**The thinnest shelf of all is at work.** On LinkedIn Learning I ran 14 searches and found 241 courses. None is about stablecoins or tokenised assets [S3]. On Udemy there are courses, and almost nobody has bought them (section 7.1).
+
+**Why these gaps suit James.** They need someone who knows how a trade, a ledger and a product launch work, and who will say what does not work. They do not need a face with a million followers. The channels that fill the space today are coin holders (XRP and Solana), vendors, and fear merchants. That leaves the calm practitioner's seat free.
+
+---
+
+## 5. Demand by audience
+
+### (a) The curious saver
+
+- **What they ask Google** [S25]: are stablecoins safe, are stablecoins fdic insured, are stablecoins backed by anything, can stablecoins lose value, can stablecoins be frozen, can stablecoins pay interest, is usdc safe, is binance safe now, is bitcoin dead this time, should i sell my bitcoin at a loss, what is a digital euro account, tokenized gold vs etf, are prediction markets gambling, can you lose money on polymarket.
+- **What stops them:** 38% of those who know stablecoins but do not use them fear scams, and 36% do not understand them (vendor) [S1]. 41% wrongly think stablecoins always rise in value [S1]. In the US 56% had never heard of them (vendor) [S95].
+- **What moves them:** bank-level protection lifted intent from 36% to 56% (vendor) [S95]. Plain, practical words beat technology words [S10].
+- **What they are afraid of underneath:** losing the thing itself. The most liked comment under a BlackRock tokenisation explainer (115 likes, NtE661v-J1k) ends: "You rent it to use it." Answer that fear with the ownership picture. Do not mock it and do not feed it.
+- **How to talk to them:** use the words owe, own, pay, lock, door. Say what it costs. Never assume they want to buy.
+- **What they get:** the free films and X Articles on topics 1, 5, 13, 14, 15 and 16. Sell them nothing at first.
+
+### (b) The finance professional who has been told it is coming
+
+- **What they ask** [S25]: what is tokenization in finance, what is tokenization in banking, stablecoin vs tokenized deposit, tokenized deposits explained, tokenized deposits examples, are tokenized deposits regulated, why tokenize money market funds, genius act effective date, dtcc tokenization launch date, asset tokenization certification.
+- **The pressure on them:** 71% of 100 senior UK finance people expect tokenisation to change the industry [S18]. About 90% of 3,500 business leaders expect faster adoption, yet 47% do not know how they will adapt [S20]. 42% of institutions name a skills gap (vendor) [S19]. Half of 100 asset managers have introduced tokenisation in some form, and the other half are still testing it (vendor) [S96].
+- **What is real today:** deposits, money, collateral and repo come first. Shares come last [S61]. A course that opens with tokenised houses teaches the wrong thing. In the wider economy use is thin: 13% of mid-sized US firms report using stablecoins, and 88% of the firms that receive them turn them into dollars at once (vendor) [S97].
+- **How to talk to them:** in their own nouns: ledger, settlement, custody, collateral, treasury. Give them sentences they can repeat in a meeting.
+- **What they buy:** certificates and workshops, often with an employer's money. Section 7 has prices.
+- **What they get:** the flagship course, topics 2, 6, 9, 12, 21, 23 and 24, plus LinkedIn carousels.
+
+### (c) The crypto native
+
+- **What they ask** [S25]: how do prediction markets make money, tokenized stocks vs regular stocks, why buy tokenized stocks, kalshi perpetual futures explained, x402 explained, binance hack technical explanation, will quantum computers break bitcoin.
+- **What they respect:** data they have not seen, a method they can check, and somebody willing to say a number is fake. Examples: an analysis of three years of Polymarket trades (783,610 views, CTUqmUHvd2Y), three reverse-engineered bots (349,869, LgarA3zdif4), a hardware wallet taken apart (745,906 from a channel with 2,330 subscribers, Nf4FEFlgv3Q).
+- **What they ignore:** "what is blockchain", and any film that arrives a week after the thread.
+- **How to talk to them:** show the query, the contract or the terms page. Skip the definitions, or put them in a side note.
+- **What they get:** data films and X Articles on topics 3, 4, 7, 8, 10, 22 and 25. They bring reach and credibility more than course sales.
+
+---
+
+## 6. What is working on YouTube
+
+### 6.1 Outliers, late March to December 2026
+
+"Against channel's normal" is this film's views divided by the median of up to 40 recent uploads from the same channel. "Not measured" means I did not have enough of the channel's other films. Views were read on 23 December 2026.
+
+**Prediction markets**
+
+| Views | Film | Channel (subscribers) | Date | Length | Against channel's normal | What to notice |
+|---|---|---|---|---|---|---|
+| 12,315,707 | The Most Disgusting Influencer Campaign of 2026 (WOOwVvYoq5I) | fern (5.8m) | 23 Sep 2026 | 21 min | not measured | About Polymarket's paid creators. The title never says so. The description credits its two newspaper sources first |
+| 5,326,150 | Polymarket Asked To Work With Us. We Exposed Their Scam Instead. (A654vzQTGbQ) | More Perfect Union (5.2m) | 15 Apr 2026 | 21 min | x4.3 | First-hand: the company approached them |
+| 4,552,007 | Prediction Markets: Last Week Tonight with John Oliver (HBO) (ZN4njIQcSR4) | LastWeekTonight (10.3m) | 20 Apr 2026 | 33 min | x1.2 | Comedy with research |
+| 1,973,881 | huge polymarket scandal (-L-EH5dryuU) | voidzilla (1.6m) | 24 Jun 2026 | 14 min | x1.3 | One scandal, one channel voice |
+| 1,342,151 | Prediction Markets Are a Scam With a Chart (e0nsou-1Q2k) | Patrick Boyle (1.4m) | 18 Apr 2026 | 31 min | x1.0 | One line that changes how you see it |
+| 1,155,925 | Why're prediction markets spending so much on ads you can't notice? (pXrBWFqBB4g) | Morning Brew and A Show About The News (joint upload) | 27 Aug 2026 | 11 min | x4.2 | Follows the advertising money |
+| 862,848 | Prediction markets are a trap (E_V7m_lnybY) | Christophe (429k) | 17 Jun 2026 | 17 min | x1.6 | A clear verdict in five words |
+| 783,610 | We analysed 3 years worth of Polymarket trades. Here's what we found. (CTUqmUHvd2Y) | InGenius by Veritasium (171k) | 14 Oct 2026 | 37 min | not measured | Own analysis of three years of trades |
+| 434,160 | The Loophole That Makes Prediction Markets Legal (lixwB5gYDbA) | Half as Interesting (3m) | 18 Nov 2026 | 8 min | x1.0 | 'The loophole that...' in 8 minutes |
+| 349,869 | I Reverse Engineered 3 Polymarket Bots That Made $4.3M (LgarA3zdif4) | Lewis Jackson (250k) | 20 Oct 2026 | 16 min | x36 | Reverse engineering, with a number |
+| 348,088 | I Gave AI $10,000 to Bet on Polymarket (lzj28aW513c) | BentoBoi (47k) | 29 Jul 2026 | 9 min | x54 | An experiment with a sum of money |
+
+**The Binance hack and custody**
+
+| Views | Film | Channel (subscribers) | Date | Length | Against channel's normal | What to notice |
+|---|---|---|---|---|---|---|
+| 2,604,260 | How Binance Lost $6,300,000,000 in One Night (5eZj1OnC1C4) | Gloam (8,660) | 30 Oct 2026 | 15 min | about x2,400 (8 other films) | Exact sum in the title, one day after the event |
+| 1,398,498 | The Biggest Crypto Theft In History (m7hL3bVoUuQ) | Andrei Jikh (3.4m) | 30 Oct 2026 | 20 min | x0.9 | Large channel, same day |
+| 745,906 | Spy implant found in Ledger Flex bought at Singapore airport (Nf4FEFlgv3Q) | Mark Karpeles (2,330) | 13 Oct 2026 | 18 min | not measured | A practitioner takes a bugged device apart |
+| 686,276 | The safest way to store Bitcoin was just hacked... (2X2V3xv_jik) | Fireship (4.4m) | 5 Aug 2026 | 5 min | not measured | 5 minutes, technical and funny |
+| 213,795 | Binance Hack: How Hackers Stole $6,300,000,000 (LPqYeleGo78) | Reconstructed and 9 more (joint upload) | 1 Nov 2026 | 18 min | not measured | One 3D set used for the whole film. Posted jointly with nine other accounts, so channel size is no guide |
+| 130,739 | Binance Hackers Stole $6.3B. So Why Can't They Spend It? (chLH-gaulto) | In Coin We Trust (1,270) | 16 Nov 2026 | 9 min | not measured | Asks the follow-up question |
+
+**Will it survive?**
+
+| Views | Film | Channel (subscribers) | Date | Length | Against channel's normal | What to notice |
+|---|---|---|---|---|---|---|
+| 4,473,145 | Trump & Crypto: Last Week Tonight with John Oliver (HBO) (A9iZ10yIRwM) | LastWeekTonight (10.3m) | 27 Jul 2026 | 27 min | x1.1 | Politics and money |
+| 3,169,909 | I tried to understand Anthropic's 'galactic' quantum threat, About That (khu__Pmq-6U) | CBC News (4.8m) | 7 Dec 2026 | 13 min | x155 | A reporter admits confusion, then works it out |
+| 1,687,577 | The Bitcoin Singularity Is Here (RJyjJRVJUlI) | Andrei Jikh (3.4m) | 8 Dec 2026 | 25 min | x1.1 | Large channel, fear and hope |
+| 1,432,463 | Bank Encryption is Not Broken! - Computerphile (1rQEGKjcVEM) | Computerphile (2.6m) | 1 Dec 2026 | 11 min | not measured | Calm correction by an academic |
+| 1,221,139 | How AI could be coming for your bank account, BBC News (bgONnPA8QU8) | BBC News (20.4m) | 27 Nov 2026 | 16 min | not measured | 'Your bank account' in the title |
+| 1,055,037 | EMERGENCY UPLOAD: Bitcoin Going To "Zero" (Z2zbs_j1z_g) | Graham Stephan (5.2m) | 6 Dec 2026 | 22 min | x1.8 | Panic framing, large channel |
+| 575,507 | Why Bitcoin is Suddenly Crashing (zLmU0sd_OFQ) | TLDR Business (249k) | 8 Dec 2026 | 9 min | x2.4 | Plain question, 8 minutes |
+| 388,431 | Sell a Kidney for Bitcoin: The Downfall of Michael Saylor (8ZzhbTLmpzM) | Paper Thin (2,200) | 17 Nov 2026 | 30 min | x111 | One person's rise and fall, told with archive clips |
+| 224,402 | Michael Saylor's Bitcoin Empire Is Underwater (and the bills keep coming) (TGAh3x7aRWo) | Dime Logic (1,790) | 6 Dec 2026 | 16 min | x33 | Stick figures and highlighted filings |
+
+**Tokenisation, stablecoins and digital money**
+
+| Views | Film | Channel (subscribers) | Date | Length | Against channel's normal | What to notice |
+|---|---|---|---|---|---|---|
+| 1,833,559 | Hindi: 'Forget UPI, Modi is bringing ULI', with de-dollarisation and asset tokenisation (USFuBhQHamU) | Coffee With Sumeet Jain (852k) | 15 Sep 2026 | 20 min | not measured | A national story, with tokenisation inside it |
+| 985,685 | Hindi: 'More gold for less money: Tokenized Gold Investing' (b-ZrPgn0V48) | Sagar Sinha (5.5m) | 22 Nov 2026 | 42 min | x1.5 | A thing people already want |
+| 608,410 | French: 'The digital euro is coming to France, here is what's changing' (itqQN2LD8Uk) | HugoDécrypte - Actus du jour (3.9m) | 29 Jun 2026 | 14 min | x1.0 | 'What changes for you' |
+| 580,446 | The EU Moves Towards a Digital Euro: What Next? (XZpait8ybY8) | TLDR News EU (1.2m) | 15 Dec 2026 | 8 min | x1.3 | News explainer within days |
+| 481,199 | French: 'That's it, the digital euro is coming' (Xcac5wFdPi0) | Hasheur (828k) | 18 Oct 2026 | 29 min | not measured | Same story, longer |
+| 419,877 | They Will Turn Your Money Off! Incoming Stablecoins More Dangerous Than CBDCs - Fitts (jpbAkRpDB_M) | ITM TRADING, INC. (637k) | 14 Sep 2026 | 38 min | not measured | Fear. 2.72% like rate, so real viewers |
+| 339,682 | NYSE preps for MASSIVE 24/7 trading tokenization REVOLUTION (qemx5rzZ21Y) | Fox News Clips (887k) | 17 May 2026 | 9 min | x25 | Everyday trading, new hours |
+| 219,936 | The GENIUS Act: Sinister Plan to Trigger a Global Financial Reset, Catherine Austin Fitts (GNxT3s4QqTg) | Danny Jones Clips (733k) | 5 Nov 2026 | 9 min | not measured | Fear. The most viewed explainer of this law I found |
+| 144,448 | Stablecoins Are Quietly Changing How the World Sends Money (NF6XTB8uGYU) | Bloomberg Television (3.4m) | 11 May 2026 | 12 min | x19 | Good film, never defines the word |
+| 121,335 | Robinhood CEO Vlad Tenev: Tokenization will take over the entire financial system (SYYccbE0zC8) | CNBC Television (3.4m) | 19 Aug 2026 | 7 min | not measured | Interview. Viewers asked what the word means |
+| 91,065 | Tokenized Stocks and Treasuries: What Wall Street Is Doing (bvzOlrbndOw) | Mark Moss (834k) | 1 Oct 2026 | 22 min | x1.0 | Definition starts at 13:44 of 22:28 |
+| 72,914 | The Digital Euro, Explained: Who Sees What You Pay? (3T31Am73Ndo) | EU Decoded (7,560) | 10 Dec 2026 | 10 min | not measured | Small channel, precise question |
+
+**Private credit, perpetuals, agents and business stories**
+
+| Views | Film | Channel (subscribers) | Date | Length | Against channel's normal | What to notice |
+|---|---|---|---|---|---|---|
+| 658,297 | I Turned Claude Into a 24/7 Trader (6MC1XqZSltw) | Nate Herk, AI Automation (1.2m) | 17 Apr 2026 | 33 min | not measured | Cross-lane: AI plus markets |
+| 547,630 | They Made $0 for 4 Years. Then Built a $22B Startup, The Kalshi Story (cpTqYOiJcfQ) | EO (715k) | 15 May 2026 | 31 min | x21 | Founder story |
+| 276,613 | How Private Credit Works, and Why Investors Can't Get Their Money Out (ccnvXCGWQdU) | Eurodollar University (238k) | 8 Dec 2026 | 20 min | x2.7 | 'How it works, and why investors can't get out' |
+| 244,240 | BlackRock Insider Reveals What's REALLY Happening in Private Credit (37ha28jJPnc) | Eurodollar Talk (5,570) | 6 Aug 2026 | 36 min | not measured | An insider talks. 4.16% like rate |
+| 217,943 | Kalshi Crypto Perps Explained: How It Works (yPtgP8WJ7KE) | CRYPTO VANGUARD (4.5m) | 14 Sep 2026 | 3 min | not measured | Short how-to. Low like rate (0.32%), so treat with care |
+| 175,019 | The future of agentic payments (UH_d_78do2I) | Stripe Developers (1.2m) | 23 Mar 2026 | 15 min | not measured | Conference talk |
+
+**Older than nine months, still worth studying.** Good Work, "So we're betting on everything now?" 1,902,957 (February, mOptJl8Xkx0). How Money Works, "Is Private Credit About To Crash The Global Economy?" 1,226,013 (15 March, gWLuTxn2fMI). Patrick Boyle, "The $3.5 Trillion Crisis No One Is Talking About" 1,102,663 (20 March, 8Qc5U00IiAk). TLDR News EU on a European answer to Visa and Mastercard, 1,142,166 (February, rJq9QOo8Ak0). Part Time Larry, "Why Kalshi Bettors Lose (72 Million Trades Analyzed)" 173,961 (January, vT0qMNgOkxo).
+
+**Two more above a million that are not in the tables.** voidzilla, "prediction market wars are crazy" 1,820,330 (5 November, JigVUyYzKA0). Lord Draugr, in Spanish, on the dark side of Polymarket 1,167,904 (12 April, YdzF938MDsA). With the six above, that makes eight prediction market films over one million since late March.
+
+**How to read the table.** For the big channels the topic made little difference. John Oliver, Patrick Boyle, Half as Interesting and HugoDécrypte all scored about their normal. The topic holds an audience there. It does not create one. The useful rows are the ones where a film beat its own channel: BentoBoi, Lewis Jackson, Paper Thin, Dime Logic, Gloam, the Kalshi founder story and the Fox clip. CBC and Bloomberg also score high, but their normal is a short daily clip, so discount those two.
+
+### 6.2 Views that are not demand
+
+Many "tokenisation" and "stablecoin" videos with large counts have almost no likes. A like rate near zero usually means paid promotion. Do not quote these as proof of interest: Global X Canada, stablecoins and tokenisation, 251,223 views and 14 likes (me_PjJPqnJI). Hindustan Times, tokenised property, 248,117 views and about 17 likes (CFyaGsslZ58). Money Travels with Visa, 373,225 views and about 88 likes (XWxxHUU7hus). Hoover Institution, 224,748 views and about 48 likes (CPIIGn-FlgI). Fireblocks, 159,368 views and a like rate of 0.00% (rhqykGhsRVQ). Stripe's "An AI agent with a wallet", 98,481 views and a like rate of 0.01% (Pi0p3AJXNq8). Kalshi's celebrity adverts show up to 54.2m views each (-yloj9Npv6k). They are adverts, so I left them out of every count.
+
+### 6.3 How the breakout films are built
+
+I looked at YouTube's own preview frames, chapter marks and "most replayed" data. I did not watch the films end to end, and captions were not available. I cannot tell which tools were used.
+
+**Gloam, "How Binance Lost $6,300,000,000 in One Night"** (90 frames, about one every ten seconds). No host at all.
+- Three looks repeat. Rendered 3D objects carry the story: a vault, gold coins, a cash register, a stopwatch. Cream paper with serif numbers carries the explaining. Real posts, pages and news clips are framed as evidence.
+- Rubber stamps mark how sure they are: "FROZEN", "UNVERIFIED", "NO EVIDENCE", "Likely. Not certain."
+- A five-step strip along the edge lights up as the film moves.
+- Chapters: 0:00 93 cents, $6.3 billion. 0:46 how Binance keeps your money. 2:05 the heist, minute by minute. 5:27 the race to freeze it. 7:47 "one laptop"? 9:29 who did it. 11:36 where the money is now.
+- The most replayed part is 2:05 to 2:31: the start of the minute-by-minute account, straight after the explanation.
+- Its film on mortgages has the same polish in the frames I saw and few views. Topic and timing did the work. Polish kept people there.
+
+**Four breakout films, four different looks.** I compared about 24 frames from each.
+
+| Film | Look | Devices worth borrowing |
+|---|---|---|
+| Reconstructed (LPqYeleGo78) | One 3D room, a wall of vault doors labelled by blockchain, reused from start to finish | The label "A model. Not a real place." Clock times on screen. Stolen boxes in black, frozen boxes in blue ice |
+| Paper Thin (8ZzhbTLmpzM) | Archive clips on blurred backgrounds | Source and date on every clip. Calendar pages. One red number at a time |
+| Dime Logic (TGAh3x7aRWo) | White page, stick figures, one recurring character with a snorkel | Yellow highlighter on real documents. Handwritten sums |
+| Gloam (5eZj1OnC1C4) | 3D objects plus cream paper | Evidence stamps and the progress strip |
+
+**What they share.** One visual world, held for the whole film. Real documents, highlighted. Exact numbers. Dates on everything. No host in any frame I sampled. So a film without a face can work here, if the evidence is on screen. That is good news for three of our looks: a 3D set, a paper-and-ink desk, and a drawn character.
+
+**What the larger films taught me.**
+- Bloomberg's stablecoin film (73 frames) is mostly people talking and street scenes. About six frames explain anything. The second most liked comment complains that the word is never defined.
+- People replay the moment of the largest stake (BentoBoi, 5:59 to 6:15), the worked sum (Computerphile, 6:35 to 7:22) and the slide that says who is on the other side (Part Time Larry, 5:32). Put your best diagram there and hold it for longer than feels natural.
+- Length: 25 of these 44 films run 8 to 20 minutes. Thirteen at least doubled their own channel's normal, and ten of those run 9 to 20 minutes. The eight films over 30 minutes mostly come from channels with an existing audience, or follow one person's story.
+
+### 6.4 Title patterns that beat the channel's normal
+
+| Pattern | Example | Our version |
+|---|---|---|
+| Exact sum and a short time | "How Binance Lost $6,300,000,000 in One Night" | "$132 Billion, No Interest: How a Stablecoin Company Gets Paid" |
+| A sum given to a machine | "I Gave AI $10,000 to Bet on Polymarket" | "I Sent the Same $200 Three Ways" (legal, licensed routes only) |
+| A number and a verb of proof | "I Reverse Engineered 3 Polymarket Bots" | "I Read the Terms of a Bank's Gold Token" |
+| A fall from grace | "Sell a Kidney for Bitcoin" | Avoid for a practitioner. It ages badly |
+| The question everyone skipped | "Binance Hackers Stole $6.3B. So Why Can't They Spend It?" | "Your Bank Is Making a Token. Who Asked for It?" |
+
+Use the American spelling "tokenization" in titles, tags and descriptions, because every rising search I recorded uses it. Keep British spelling in the script and on screen.
+
+---
+
+## 7. What people buy: courses and certificates
+
+### 7.1 Udemy: old and broad sells, new and narrow does not
+
+Udemy blocks automated reading, so I used Comidoc, a public mirror. It can lag Udemy, so check the numbers there before quoting them. Each course is at `https://comidoc.com/udemy/` plus the short name in brackets.
+
+**Every course on this subject that I found opened since April 2025.** Fourteen of them. Half have 12 students or fewer.
+
+| Course | Opened | Length | Students |
+|---|---|---|---|
+| Stablecoins, CBDCs & Commercial Bank Money Tokens Explained (stablecoins-cbdc-commercial-bank-money-tokens-explained) | January 2026 | 44m | 1,270. Rated 4.9 (55). Four 100% off coupons on record |
+| Real Estate Tokenization (real-estate-tokenization) | September 2025 | 3h12m | 1,054. Rated 4.2 (5). One 100% off coupon on record |
+| Asset Tokenization Mastery (asset-tokenization-mastery-w) | April 2025 | 2h23m | 89 |
+| Build Your Own Bank with Stablecoins (build-your-own-bank-with-stablecoins) | May 2025 | 3h35m | 63 |
+| Blockchain & Digital Assets for Legal & Financial Experts (blockchain-digital-assets-for-legal-financial-experts) | April 2025 | 2h35m | 34 |
+| Stablecoin Returns and Risks Explained (how-to-earn-yield-with-stablecoins) | September 2026 | 39m | 20 |
+| Stablecoins Mastery, by 101 Blockchains (stablecoins-mastery) | July 2026 | 4h31m | 13 |
+| Tokenised Funds Mastery (tokenised-funds-mastery) | September 2025 | 4h | 12 |
+| MiCA Explained: EU Compliance Guide for Crypto Startups (mica-eu-compliance-for-business-leaders-in-crypto-fintech) | February 2026 | 1h21m | 10 |
+| Mastering Stablecoins, Digital Assets & AML Compliance (mastering-stablecoins-digital-assets-aml-compliance) | October 2026 | 1h21m | 10 |
+| Real World Assets RWA: The Complete Foundation Course (realworldassetsmasterclass) | February 2026 | 51m | 9 |
+| Tokenisation & Tokenised Deposits: From Basics to Payments (tokenisation-tokenised-deposits-from-basics-to-payments) | November 2026 | 1h20m | 9 |
+| Introduction to Stablecoins: How And When To Use Them (introduction-to-stablecoins) | December 2025 | 1h06m | 1 |
+| Digital Finance: API's, Blockchain, Stablecoins, CBDCs (digital-finance-the-future-of-banking-technology) | October 2026 | 3h47m | None shown |
+
+**The incumbents are old and broad.**
+
+| Course | Students | Rating (reviews) | Length | Opened, last updated |
+|---|---|---|---|---|
+| The Complete Cryptocurrency Course [S98] | 167,328 | 4.5 (19.5k) | 23h19m | 2018, September 2026 |
+| Blockchain and Bitcoin Fundamentals [S98] | 136,530 | 4.5 (45.5k) | 3h16m | 2017, November 2025 |
+| Tokenisation and Encryption in Digital Payments [S99] | 11.7k | 4.5 (2,861) | 2h06m | 2020, August 2025. About card payments, a different meaning |
+| Blockchain For Finance [S98] | 8,200 | 4.6 (1,549) | 2h45m | 2021, February 2026 |
+| Tokenization: Bringing Crypto to the Real World [S99] | 5,427 | 4.4 (110) | 1h10m | 2022, never updated |
+| Introduction to Bitcoin & Crypto Assets [S98] | 5,112 | 4.5 (1,746) | 1h20m | 2021, not updated |
+| Stablecoins: Rebuilding Global Financial Systems [S98] | 4,920 | 4.1 (455) | 1h25m | 2022, February 2025 |
+| Practical Skills on Stablecoin Investment [S100] | 3,121 | 4.7 (32) | 5h51m | 2023. Aimed at investors |
+| Tokenization of Real-World Assets with DigiShares [S99] | 2,026 | 4.2 (249) | 4h13m | 2023, April 2024. Made by a vendor |
+| Tokenization of Real-World Assets: A Complete Guide for 2026 [S99] | 700 | 4.6 (73) | 1h11m | 2024, January 2026. Free |
+| Blockchain Masterclass for Banking and Finance [S98] | 465 | 4.3 (129) | 4h38m | 2023, not updated |
+
+**What this tells us.**
+- Udemy will not find our audience for us. Five of the new courses have been open for 15 months or more. They have 12, 34, 63, 89 and 1,054 students, and the last one gave itself away.
+- The words that sell on Udemy are "crypto", "bitcoin", "blockchain" and "finance". Decision 4 at the top is for films and articles. On Udemy the search word has to be in the title.
+- Quality is not the barrier. The best-rated new rival has 4.9 from 55 reviews. Reach is the barrier.
+- So bring the audience from film, LinkedIn and the article. Then Udemy is a good place to take payment and collect reviews.
+
+### 7.2 Coursera: the universities have the trust
+
+| Course | Enrolled | Rating (reviews) | Notes |
+|---|---|---|---|
+| Bitcoin and Cryptocurrency Technologies, Princeton [S101] | 869,483 | 4.6 (3,125) | An old course. Shows how large the beginner market once was |
+| Blockchain Basics [S102] | 287,750 | 4.6 (7,780) | For beginners, with a technical slant |
+| Decentralized Finance, Duke, four courses [S103] | 48,363 | 4.8 (2,226) | Technical |
+| Blockchain Revolution in Financial Services, INSEAD [S104] | 21,573 | 4.7 (1,039) | Closest to audience (b) |
+| Digital Assets [S105] | 1,805 | Not shown | By the instructor of Blockchain Basics |
+| Understanding Stablecoins, Duke [S106] | 1,530 | 5.0 (33) | 8 hours. Updated March 2026. The best content rival |
+| Applied Blockchain for Fintech, DeFi and Tokenization, INSEAD [S107] | Not shown | Not shown | Updated October 2026. Watch this one |
+
+### 7.3 LinkedIn Learning: the empty shelf
+
+LinkedIn Learning is sold to companies as a staff benefit, so many people in audience (b) already have it. I ran 14 search words while logged out and found 241 different courses [S3]. **None is about stablecoins or tokenised assets.** The only stablecoin lesson that surfaced is a three-minute video inside a 2022 course on decentralised finance.
+
+| Course | Viewers | Published |
+|---|---|---|
+| Blockchain Basics [S21] | 135,327 | December 2021 |
+| How Blockchains Will Change Business [S3] | 107,863 | October 2020 |
+| The Future of AI for Finance and Accounting (for comparison) [S3] | 88,967 | January 2025 |
+| Introduction to NFTs [S3] | 63,859 | May 2021 |
+| Blockchain: Beyond the Basics [S3] | 55,379 | March 2022 |
+| Cryptocurrency Foundations [S3] | 43,166 | May 2022 |
+| What Is Web3? [S3] | 39,911 | June 2022 |
+| Foundations of Decentralized Finance (DeFi) [S3] | 33,538 | May 2022 |
+| Cryptocurrencies and Blockchain Security Fundamentals (the newest crypto title) [S3] | 2,119 | December 2025 |
+
+- **Read it with care.** Viewers build up over years, and the older titles caught the last boom. The newest crypto title is small. The gap is real, and the demand for it on this platform is not proven.
+- **How to get in.** There is an application form that asks for a sample film. They reply only "if there's a good fit" [S77]. Reviewers judge "depth of knowledge, instructional style, and conversational delivery". Courses are either an instructor on camera or an instructor narrating a screen [S108]. An older guide asks for three to five minutes "from the middle of a course" [S109].
+- **What it needs from James.** His own voice, and probably his face. This is a step only he can take. The netting simulator (topic 9) or the four boxes (topic 3) would make a strong sample.
+
+### 7.4 Certificates and corporate training
+
+| Programme | Price | Format | Source |
+|---|---|---|---|
+| Kellogg, Digital Assets and Tokenized Finance | $8,950 | 13 to 15 April 2027 | [S5] |
+| Frankfurt School, Digital Assets and Blockchain Expert | EUR 7,540 | Certificate course | [S110] |
+| MIT Professional Education | $3,500 | Next runs 3 March and 15 September 2027 | [S111] |
+| Cambridge, Digital Assets for Enterprises | $2,500 plus tax where due | Eight weeks online, 5 to 6 hours a week | [S4] |
+| HKU SPACE, Tokenisation and Digital Asset Trading | HK$9,300 | Module certificate | [S76] |
+| Wealth Management Institute, Singapore | S$2,000 before tax, S$780 after subsidy | 8.5 training hours | [S75] |
+| Blockchain Council, RWA certificate | $499 | 12 hours. Claims 5,000+ enrolled (vendor) | [S112] |
+| edX, DECx Digital Asset 101 | $297 | Three months, part time | [S113] |
+| ICBA, Tokenized Deposits | $179 members, $299 others | One 17-minute lesson | [S114] |
+| Hong Kong Securities and Investment Institute, Introduction to Tokenisation | HK$300 members, HK$600 others | One hour | [S115] |
+| Edstellar, corporate course for banks | On request | Made to order | [S116] |
+
+**The price ladder.** A free film. A Udemy course: two of the new rivals list at $19.99. A bankers' association charges $179 to $299 for one short lesson. Singapore's subsidised 8.5 hours cost S$780. Business schools start at $2,500. The empty step is between about $300 and $2,500: a practical, live, half-day or one-day workshop for a team, with worksheets, taught by somebody who works in the trade.
+
+The CFA Institute has no tokenisation certificate that I could find. It is running a 2027 webinar that asks whether tokenisation is real or "still searching for scale" [S117]. That doubt is a good tone to match.
+
+---
+
+## 8. Is it a real job market?
+
+**Singapore, 23 December 2026, from the government job board** [S59]. I searched live postings and read each match for meaning.
+
+| Word in the posting | Live postings | Middle of the pay range (median, a month) |
+|---|---|---|
+| Tokenise, tokenisation and similar | 57, of which about 35 mean assets | about S$8,000 (asset meaning) |
+| Stablecoin | 18 | S$10,000 |
+| Digital asset(s) | 157 | S$6,000 |
+| Blockchain or distributed ledger | 69 | S$10,000 |
+| Crypto | 44 | S$8,500 |
+| Prediction market | 1 | not useful |
+
+- Seventeen of the 35 come from two groups: Hydra X (7), and FOMO Group, which includes FOMO Pay and CapBridge (10). Several of those only mention tokenised assets in the company description, an HR internship among them. The true number of specialist jobs is smaller than 35.
+- Senior examples: a vice president for digital assets product in post-trade and collateral at S$18,000 to S$22,000. A Standard Chartered lead for digital asset custody and tokenised deposits at S$14,583 to S$22,900. A junior example: a business analyst for digital assets and tokenisation at S$3,500 to S$4,500.
+- In New York, JPMorgan Asset Management's Paul Przybylski said "It's really about domain overlap". Candidates are "strong in one area, but less experienced in the other". Base pay went up to $265,000 at Morgan Stanley and $270,000 at BlackRock [S60]. This report is seven months old.
+- LinkedIn's global list of rising skills for 2026 has no digital asset skill on it [S118].
+
+**Honest line for scripts:** the jobs are real, few, and mostly for people who already know custody, settlement, compliance or treasury. Sell this as an extra skill for a finance job. Do not sell it as an escape route.
+
+---
+
+## 9. What is badly explained today, and what to say instead
+
+### 9.1 Viewers in their own words
+
+| Where | What they wrote (likes) | What was missing |
+|---|---|---|
+| Bloomberg, stablecoins (NF6XTB8uGYU) | "Crazy they don't even define stablecoin" (40) | A definition |
+| Same film | "This video is noise, it doesn't actually state the advantages and disadvantages of these tokens" (14) | A trade-off |
+| Blockchain Animations, BlackRock tokenisation (NtE661v-J1k, film from 2024) | "I need a video that clearly explains what tokenization is. Right now, you're discussing it as if I already understand the definition, but I don't. Break it down in plain English." (16) | Plain words before names |
+| Same film | "How is the deed recorded? Who owns the original deed?" (3) | The claim and the paper |
+| Same film | "Own nothing and You will be Happy" (51) | An honest answer to the fear of losing ownership |
+| CNBC, Robinhood chief (SYYccbE0zC8) | "I'm sorry maybe I missed this but what is tokenization and how is it going to help you or I?" (7) | The benefit to a person |
+| Fox, round-the-clock trading (qemx5rzZ21Y) | "great stuff now we can have first ever 3.33am market crash" (541). "24/5 is enough please don't go 24/7" (43) | Who is on the other side at 3am |
+| TLDR News EU, digital euro (XZpait8ybY8) | "i still don't get it. So will i be able to get a digitaleuro card, instead of a visa card down in the bank?" (72) | What it looks like in the hand |
+| Half as Interesting, prediction markets (lixwB5gYDbA) | "I'm not gambling. I'm just buying a contract from the casino that the next number on roulette will be black" (196) | Nothing. This is the best one-line summary in the lane |
+| Same film | "An ad saying 'we operate under US law' is wild" (1,400, the most liked I loaded) | A film with no advert for the thing it explains |
+
+**The pattern.** Six things go missing again and again: the definition, the person who owes, the paper behind the token, the cost, the bad day, and what the viewer will hold in their hand. Use these six as a checklist for every script.
+
+### 9.2 Say this, not that
+
+| Common claim | Say this | Why |
+|---|---|---|
+| "A tokenised stock is a share on the blockchain" | "Some are. Many are a promise about a share" | ESMA: transfers "do not convey legal title" for the common kind [S6] |
+| "The blockchain is the record of who owns it" | "Read the terms. Sometimes the company's own records win" | In the DBS gold agreement, off-chain records "shall prevail" [S45] |
+| "Stablecoins are backed by the government" | "Backed by assets the company holds. Not insured, not guaranteed" | US law says so, and bans saying otherwise [S51] |
+| "You can always swap one for a dollar" | "Big verified customers can. You usually sell to someone else" | [S28][S83][S84] |
+| "Stablecoins are the cheap way to send money" | "On average, yes. In about one route in three, no" | [S48]. Good transfer firms charge 0.40% to 1.50% [S49] |
+| "The blockchain makes it cheap" | "The blockchain fee is under a quarter of the bill" | [S48] |
+| "Instant settlement is simply better" | "It is safer in one way and needs more cash in another" | [S38][S6] |
+| "Tokenisation makes things easy to sell" | "Only if a buyer turns up. The median onchain pool for tokenised shares held $92" | [S79] |
+| "The tokenised market is worth $X" | "It depends what you count" and show two numbers | See 9.3 |
+| "Your stablecoin pays you 5%" | "Someone pays it. Under US law the issuer may not, just for holding" | [S51] |
+| "113 stocks trade on the new venue" | "113 confirmed for a staged launch. Six on day one" | [S26][S11] |
+| "Quantum computers have broken Bitcoin" | "A costly attack was described. The company says systems in use are not affected" | [S57][S58] |
+| "AI agents already pay each other billions" | "$24 million was claimed for one month. $1.6 million was left after removing fake trades" | [S68], March data |
+| "Everyone on Polymarket loses their shirt" or "ordinary people can beat it" | "Most people end near zero. A tiny group takes most of the profit" | 58% ended within $100 of break-even over six weeks [S36]. One account in a thousand took two thirds of the profit [S37] |
+| "Google searches for stablecoins fell 54%" | Do not use it | See 9.4 |
+
+### 9.3 Numbers that disagree, and how to show them
+
+Put both numbers on screen and name the difference. This builds more trust than one neat figure.
+
+| Question | Number one | Number two | Why they differ |
+|---|---|---|---|
+| How big is tokenisation? | $41.63bn "distributed" [S119] | $456.88bn "represented" [S119] | Distributed tokens can move between wallets. Represented ones are records on a chain that cannot move freely |
+| The same, from others | $50.4bn in mid December (vendor) [S55] | About $37bn on 30 June 2026 [S120] | Different dates and different lists |
+| Tokenised stocks | $3.64bn worldwide [S24] | EUR 1.9bn in June 2026 [S6] | Different date and scope. The market also grew |
+| Stablecoins | $280.9bn [S72] | $271.28bn [S119] | Different coins counted |
+| Prediction market size | $145.7bn of "volume" in November (vendor) [S35] | About 21 cents paid for each $1 of volume on Kalshi (vendor) [S35] | Volume counts each contract at its $1 payout, even when it cost a few cents |
+
+### 9.4 Search interest, with a health warning
+
+- Google Trends web index, worldwide, monthly average [S16]. In December 2024, June 2026 and December 2026: stablecoin 2.7, 26.0, 2.7. Tokenization 1.0, 16.2, 1.7. Prediction market 2.3, 46.0, 3.7. Polymarket 4.3, 87.8, 17.3. Kalshi 1.0, 44.8, 29.0.
+- **Do not build a story on the rise and fall.** Plain control words moved in the same way at the same time. "Mortgage" went from 55.5 in July 2025 to 66.2 in August, reached 80.8 in September 2026, then dropped to 46.2 in October. "Inflation" doubled and halved on the same dates. I do not know the cause. My guess is a change in how Google measures, or automated traffic. This is why the widely quoted 54% fall in stablecoin searches [S121] is unsafe.
+- What is safe to say: over two years, searches for Polymarket and Kalshi grew far more than searches for stablecoins or tokenisation.
+- **A second meter: Wikipedia page views by people** [S122]. Polymarket had 31,324 in June 2025, a peak of 150,451 in April 2026 and 33,157 in November. Bitcoin had 188,739 in February 2026 and 113,313 in November. Post-quantum cryptography had 21,827 in November and 150,455 in the first 22 days of December, so that wave is real and is happening now. The page on tokenised real-world assets had 125 in November. Few people look the word up. They look up the thing.
+- **Rising searches over 12 months** [S16]. Web: "ousd stablecoin" +2,100%, "kitco news gold tokenization" +2,650%, "what is a stablecoin" +350%, "what is tokenization" +190%, "binance tokenized stocks" +130%, "dtcc tokenization" +100%, "stablecoin yield" +60%. YouTube: "stablecoin regulation" +1,700%, "dtcc tokenization" +300%, "rwa" +110%, "stablecoin yield" +90%. New or breakout on YouTube: "nyse tokenization", "oil tokenization", "what does tokenization mean", "claude polymarket bot".
+- **"Tokenization" has three meanings:** assets, card payments and language models. Always add "stocks", "assets" or "real world" in the title and the tags.
+
+### 9.5 The question bank: what people type
+
+These are live Google completions in US English on 23 December 2026 [S25]. Use them as chapter titles, FAQ entries, article subheads and course Q&A. Completions show that a question is asked. They do not show how often.
+
+| Topics | Questions |
+|---|---|
+| 1. Stablecoin basics | why are stablecoins needed. why are stablecoins better than dollars. how do stablecoins maintain their peg. stablecoin vs cbdc. stablecoin vs dollar. can stablecoins increase in value |
+| 5. Safety | are stablecoins safe. are stablecoins fdic insured. are stablecoins backed by anything. are stablecoins actually stable. can stablecoins crash. can stablecoins be frozen. can stablecoins be banned. is usdc safe. is usdc on coinbase fdic insured. what happens if tether collapses. how does tether freeze usdt |
+| 2, 12. Tokenisation at work | what is tokenization in finance. what is tokenization in banking. what is tokenization of assets. what is tokenization in the stock market. tokenization of oil. how does tokenization of real estate work. asset tokenization certification |
+| 3, 4. Stock tokens | are tokenized stocks safe. legal. legal in the us. halal. securities. derivatives. worth it. tokenized stocks vs regular stocks. why buy tokenized stocks. will stocks be tokenized |
+| 6. Deposits | stablecoin vs tokenized deposit. are tokenized deposits fdic insured. are tokenized deposits the same as stablecoins. are tokenized deposits regulated. what are tokenized deposits in banking |
+| 7. Custody | is my crypto safe on (then the names of ten exchanges and wallets). is my crypto insured on coinbase. is binance safe now. binance hack explained. binance hack technical explanation |
+| 8. Prediction markets | how do prediction markets make money. how do prediction markets set odds. are prediction markets gambling. are prediction markets accurate. are prediction markets taxed. why are prediction markets not considered gambling. can you lose more money than you bet on polymarket. how to win kalshi every time |
+| 11. The business | how do stablecoins make money. how does tether make money. is tether a publicly traded company |
+| 13. Gold | tokenized gold dbs. dbs tokenized gold how to buy. tokenized gold vs etf. tokenized gold vs physical gold. tokenized gold vs bitcoin |
+| 14. Sending money | cheapest way to send money to philippines from usa. to mexico. internationally. to pakistan from usa. to canada from us |
+| 15. Yield | how do stablecoins generate yield. can stablecoins pay interest. stablecoin yield comparison. stablecoin yield ban |
+| 16. Digital euro | what is a digital euro account. digital euro explained |
+| 17. Crash | is bitcoin dead this time. should i sell my bitcoin at a loss. should i sell my bitcoin or wait. why is bitcoin so low. what happens to crypto if ai bubble bursts. what happens to crypto if the stock market crashes |
+| 18. Private credit | is private credit in trouble. is private credit a bubble. is private credit a good investment. why are investors withdrawing from private credit |
+| 19. Quantum | will quantum computers break bitcoin. encryption. passwords. the internet |
+| 22, 25. For natives | perpetual futures explained. kalshi perpetual futures explained. funding rate explained. x402 explained |
+| 23. The law | genius act effective date. genius act 2027 |
+| 20. Careers | how to get a job in crypto with no experience. crypto jobs non tech |
+| Cold opens | do i own my steam games. crypto explained with bananas. crypto for dummies |
+
+---
+
+## 10. Conferences and dates ahead
+
+**What the industry put on stage this autumn.** Sibos in Miami: tokenised deposits were "a major point of focus", while stablecoins were "less of a priority for many banks" [S29][S123]. Money20/20 USA gave digital assets one of its four pillars [S124]. TOKEN2049 Singapore announced 25,000 attendees and 1,000 side events (organiser figures from before the event) [S125]. Singapore FinTech Festival counted 70,000 participants (organiser) [S66].
+
+**Dates to hang releases on.**
+
+| Date | Event | Use it for |
+|---|---|---|
+| By 14 January 2027 | Publish before the US law starts | Topic 23, then link to topics 1 and 5 |
+| 18 January 2027 | GENIUS Act and the OCC and FDIC rules take effect [S14][S9] | Topics 1, 5, 15 |
+| 13 to 15 April 2027 | Kellogg's $8,950 programme runs [S5] | Launch the course before it |
+| First half of 2027, as early as | US banks' shared tokenised deposit network [S30] | Topic 6, updated |
+| 2027 | Digital euro pilot [S53] | Topic 16, updated |
+| No date yet | DBS opens gold redemption [S91] | Topic 13, updated |
+| October and November 2027 | TOKEN2049 and Singapore FinTech Festival (dates not checked) | Topic 24, workshop |
+| Mid 2028 | UK permanent regime for tokenised markets [S23] | Course refresh |
+| 2029, as early as | First digital euro [S53] | Course refresh |
+
+**A release order I would back.** It is a judgement, not a finding.
+
+| When | Release | Why this order |
+|---|---|---|
+| Now to early January | Topic 4 (Apple and Nvidia said no) | The names are famous, the shelf is empty, and the count goes stale. It needs employer clearance. If that is slow, start with topic 23 |
+| By 14 January | Topic 23 (GENIUS day one), film and article | The date is fixed |
+| The week of 18 January | Topic 1 (one dollar), the flagship | The law puts the word in the news |
+| February | Topics 5 and 13 (the two doors, and the gold terms) | Same picture as topic 1, two new stories |
+| March | Topic 9 simulator and the course trailer | Proof of craft for audience (b) |
+| Late March or early April | The course and the first workshop | Before Kellogg's April run |
+
+---
+
+## 11. Guardrails for James
+
+He is based in Singapore and works in crypto trading. These are my readings of public pages and not legal advice. He should confirm them before publishing.
+
+1. **Employer first.** Ask for the content policy in writing. Films about a rival exchange, trading products or listed tokens need clearance. That covers topics 3, 4 and 7, and any screen that shows a venue's name. Ask also about anything the employer itself sells in these fields: prediction markets, stock tokens, perpetuals, stablecoin rewards. Say who he works for only if the employer agrees. Use public sources only.
+2. **Prediction markets.** The Ministry of Home Affairs says it is an offence to gamble with unlicensed remote operators, "including through remote gambling services such as prediction market platforms" [S12]. The reported penalty is up to S$10,000, six months in jail, or both [S126]. Advertising unlicensed betting is also an offence [S127]. So: no first-person bets, no links, no codes, no sponsors.
+3. **YouTube on gambling.** It bans "facilitating access" to betting sites that are not certified. It may age-restrict content that "promotes, or depicts online gambling", which cuts reach. It leaves some room for educational and documentary work [S13]. I found no line in the policy that names prediction markets. So show data, contracts and court papers, and keep the betting screen out of the film and the thumbnail.
+4. **Money content.** MAS rules on digital advertising have applied since 25 March 2026, and it has a guide for creators [S128]. One-to-one coaching, buy or sell calls on named products, and tailored advice may need a licence [S15]. An older guideline says crypto firms should not use influencers to promote to the public in Singapore [S129].
+5. **Reading somebody's terms on camera.** Quote exactly, show the page and the date, and ask the company to comment first. Say what is normal as well as what is odd. Topic 13 names a bank, so clear it with the employer too.
+6. **Teach, and do not sell.** No affiliate links to exchanges, wallets or tokens. That also keeps the "calm practitioner" position honest.
+7. **Watch the comments.** The five most liked comments I loaded under one crypto investing film (bvzOlrbndOw) all read like adverts for schemes. Hold links and brand names for review from day one, and pin a note: we never message you, and we never sell a coin.
+8. **Disclose the tool.** We write and animate with Claude. When Anthropic is part of the story (topic 19), say so.
+9. **Never invent his experience.** Leave `[INSTRUCTOR-INPUT: ...]` where a story from work would help, and use only what he can share in public.
+
+---
+
+## 12. Limits of this research
+
+- **YouTube.** Counts come from search samples taken on 23 December 2026. They undercount. For "stablecoin yield" I found two films above 100,000 views, and one news channel (Paul Barron Network) turned out to have at least eight above 120,000. YouTube began refusing some requests, so a few channels lack a "normal" figure. Subscriber numbers on joint uploads are unreliable. I analysed preview frames, chapters and replay data, and did not watch films in full. Captions were blocked.
+- **Udemy** blocked me. Numbers come from Comidoc, a mirror that lags. One example: a free course shows 700 students there and 852 in a search extract of Udemy's own page. I read the counts for the 14 new courses once. A second reading for checking was not possible.
+- **LinkedIn Learning.** I searched while logged out, with 14 search words. A course could have escaped me. Check once from a logged-in account before we say "nobody teaches this".
+- **Low views are not proof of a gap.** Topics 9, 12, 20 and 21 have weak public demand. I rank them for the course and for trust.
+- **Search interest.** Google Trends is unsafe for this period (section 9.4). The advice on American spelling rests on the rising searches and on judgement, because a direct comparison failed.
+- **Scores are judgement.**
+- **LinkedIn job counts** match words loosely, so I left them out.
+
+**UNVERIFIED: do not say these on camera.**
+- Whether DBS holds the gold behind its token on an allocated or an unallocated basis. Its help page and its agreement use different words [S44][S45].
+- Any claim about Tether Gold's redemption rules. I could not open its own terms.
+- That the ledger pilot between HSBC and Standard Chartered took place on 19 August 2026. The transaction is reported [S86]. The date is not confirmed.
+- That 3% of Americans are very familiar with tokenised assets (attributed to Ipsos). I did not find the original.
+- That DTCC's launch covered exactly 34 securities.
+- How a customer's claim on an exchange ranks if it fails. It depends on the country and the contract.
+- Why any single company objected to stock tokens.
+- Tokenised deposit interest rates.
+
+**Say these only with the source named on screen.**
+- The $92 median pool for tokenised shares: "according to CryptoSlate, citing Dune" [S79]. I did not find the table in Dune's own pages.
+- Prediction market volumes for November: "according to Coinperps" [S35]. Trackers differ.
+- The Birdeye growth figures [S55] and every line marked (vendor).
+- The Wall Street Journal's Polymarket numbers [S37]: I read them in a syndicated copy.
+
+---
+
+## 13. Sources
+
+All links were read on 23 December 2026 (UTC). "Read" in the last column means I opened the page itself, unless it says otherwise. Sources older than six months are marked.
+
+| Tag | Claim | Value | Link | Date accessed | What it is |
+|---|---|---|---|---|---|
+| S1 | Visa survey, 14,250 consumers in 14 Asia Pacific markets, 5 Oct 2026 | 66% aware of stablecoins, 6% can explain them, 41% think they always rise in value, 46% likely to use one within five years, 38% of aware non-users fear scams, 36% do not understand them | https://en.cryptonomist.ch/2026/10/05/stablecoin-consumer-interest-asia/ | 23 Dec 2026 | Vendor survey, read in news report |
+| S2 | Fourteen Udemy courses on this subject opened since April 2025, read through Comidoc | Student counts from none shown to 1,270: full list and page names in section 7.1. The two above 1,000 have 100% off coupons on record | https://comidoc.com/udemy/stablecoins-cbdc-commercial-bank-money-tokens-explained | 23 Dec 2026 | Third-party mirror, each course page read once |
+| S3 | LinkedIn Learning, 14 search words while logged out, 23 Dec 2026 | 241 different courses; none about stablecoins or tokenised assets; viewer counts in section 7.3 | https://www.linkedin.com/learning/search?keywords=stablecoin | 23 Dec 2026 | Search pages, read |
+| S4 | Cambridge Judge Business School, Digital Assets for Enterprises | $2,500, plus tax for UK and some EU learners; eight weeks online, 5 to 6 hours a week | https://www.jbs.cam.ac.uk/wp-content/uploads/2026/08/ccaf-cdae-hdn-brochure-2026.pdf | 23 Dec 2026 | Course brochure, August 2026, read |
+| S5 | Kellogg, Digital Assets and Tokenized Finance | $8,950; next run 13 to 15 April 2027 | https://kellogg.northwestern.edu/executive-education/individual-programs/executive-programs/das.aspx | 23 Dec 2026 | Course page, read |
+| S6 | ESMA risk monitor, 10 Sept 2026, pages 47 to 48 | Tokenised shares grew from EUR 0.3bn (end 2024) to EUR 1.9bn (June 2026), mostly 'wrapped'; 'because legal ownership remains off-chain, token transfers do not convey legal title'; instant settlement 'may increase liquidity requirements' | https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf | 23 Dec 2026 | Primary, read |
+| S7 | IOSCO, 18 Nov 2026 | 'Investors must understand the rights and risks attached to what they hold' | https://www.iosco.org/news/pdf/IOSCONEWS809.pdf | 23 Dec 2026 | Primary, read |
+| S8 | MAS guide on tokenising bank deposits, 18 Nov 2026 | A tokenised deposit must stay account based; bearer tokens are not expected to qualify; four worked examples | https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/ppd/guide-on-the-tokenisation-of-bank-deposits/guide-on-the-tokenisation-of-bank-deposits_18-nov-2026vf.pdf | 23 Dec 2026 | Primary, read |
+| S9 | FDIC final rule, Dec 2026, effective 18 Jan 2027 | 'a deposit is a deposit regardless of the technology used to record the deposit'; reserve deposits are insured to the issuer only, not passed through to coin holders | https://public-inspection.federalregister.gov/2026-25361.pdf | 23 Dec 2026 | Primary rule text, read |
+| S10 | HarrisX for the Coalition for Tokenized Markets (industry lobby), 2,008 US voters, 1 to 4 May 2026 | 31% familiar with tokenised assets; interest reaches 50% after an explanation; 'Uses blockchain technology' is the weakest message; 45% trust traditional firms, 28% trust crypto firms | https://www.harrisx.com/posts/new-harrisx-ctm-national-survey-americans-are-open-to-tokenized-assets----when-framed-as-practical-protected-familiar-finance | 23 Dec 2026 | Lobby-funded survey, read |
+| S11 | What traded on OKXICE on day one | Six names live: Coinbase, Circle, Robinhood, Strategy, BitGo, Securitize; 0.30% fee; orders pre-funded in stablecoins; no leverage; the venue is a 50/50 joint venture of OKX and ICE, which owns the New York Stock Exchange | https://www.altcoinbuzz.io/okxice-launches-with-6-tokenized-stocks-after-67-companies-object | 23 Dec 2026 | Trade press, read. A second search result listed the same six |
+| S12 | Singapore Ministry of Home Affairs FAQ | 'It is an offence to gamble with unlicensed remote gambling operators, including through remote gambling services such as prediction market platforms.' | https://ask.gov.sg/mha/questions/cmqu6lgkk008f4401iyk6rjzx | 23 Dec 2026 | Primary, read |
+| S13 | YouTube policy on illegal or regulated goods and services | Bans 'Facilitating access to an online gambling or sports betting site that is not certified'; content that 'facilitates access to, promotes, or depicts online gambling' can be age-restricted; exceptions for educational, documentary, scientific or artistic work. Changes of March and November 2025 are listed at https://support.google.com/youtube/answer/10008196 | https://support.google.com/youtube/answer/9229611 | 23 Dec 2026 | Primary, read |
+| S14 | OCC final rule bulletin, 21 Oct 2026 | Effective 18 Jan 2027 | https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html | 23 Dec 2026 | Primary, read |
+| S15 | MAS written reply, 4 Nov 2025 | One-to-one coaching, buy or sell calls on named products, or tailored advice may need a licence | https://www.mas.gov.sg/news/parliamentary-replies/2025/content-creators-providing-unlicensed-financial-advice | 23 Dec 2026 | Primary, read. Older than six months |
+| S16 | Google Trends, unofficial data feed, 15 Dec 2024 to 21 Dec 2026 | Index figures and rising queries in section 9.4 | https://trends.google.com/trends/ | 23 Dec 2026 | Read through the page's own data feed |
+| S17 | MAS consultation on the stablecoin law, Sept 2026 | Draft amendments published | https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework | 23 Dec 2026 | Primary, read |
+| S18 | Lloyds survey of 100 UK senior financial decision makers, Apr to May 2026 | 71% expect tokenisation to change financial services; 60% name faster payments and settlement; 41% name collateral and liquidity | https://www.crowdfundinsider.com/2026/10/315255-uk-finance-professionals-now-expect-tokenization-to-fundamentally-transform-how-assets-move-research/ | 23 Dec 2026 | Bank survey, read in news report |
+| S19 | PYMNTS and FIS, 13 Oct 2026 | 42% of institutions cite skills gaps; 88% of banks have committed or expect to commit budget; 80% to 85% of the work is integration and compliance | https://www.pymnts.com/blockchain/2026/digital-assets-the-changing-talent-picture/ | 23 Dec 2026 | Vendor survey, read |
+| S20 | HSBC survey of 3,500 business leaders, 8 Apr 2026 | About 90% expect faster adoption; 47% do not know how their business will adapt | https://news.bloomberglaw.com/crypto/hsbc-says-companies-arent-ready-to-adopt-digital-finance | 23 Dec 2026 | Bank survey, read in news report |
+| S21 | LinkedIn Learning: Blockchain Basics, 1 Dec 2021 | 135,327 viewers | https://www.linkedin.com/learning/blockchain-basics-14414119 | 23 Dec 2026 | Course page, read. Older course |
+| S22 | DTCC Tokenization Service, 28 Oct 2026 | Live with 20 participants; its depository holds more than $114 trillion | https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live | 23 Dec 2026 | Primary, read |
+| S23 | FCA and Bank of England tokenisation roadmap, 7 Dec 2026 | 18 initiatives; permanent regime by mid 2028; central bank money link in 2028 | https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf | 23 Dec 2026 | Primary, read |
+| S24 | RWA.xyz, tokenised stocks | $3.64bn; 5.24m holders; $95.43bn monthly transfers; bStocks $1.2bn, Ondo $960.6m, xStocks $755.7m, Robinhood $144.8m | https://app.rwa.xyz/stocks | 23 Dec 2026 | Live tracker, read |
+| S25 | Google autocomplete, US English | Question list in section 9.5 | https://suggestqueries.google.com/complete/search | 23 Dec 2026 | Read |
+| S26 | OKXICE launch, 23 Nov 2026 | 113 assets confirmed; 67 companies filed objections, including Apple, Microsoft, Alphabet, Nvidia, Amazon, Tesla, Meta, JPMorgan Chase, Goldman Sachs, Walmart, Costco, Boeing and Netflix; tokens are 1 to 1 security entitlements with dividends and votes; pools on Uniswap v4 | https://theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898 | 23 Dec 2026 | News, read |
+| S27 | Reuters, 9 Dec 2026 | At least 66 issuers opted out; only six had agreed by 20 Nov; worries are visibility of owners, reputation and legal liability; a source says the SEC chair believes issuers misunderstand | https://businessday.co.za/world/international-companies/2026-12-09-wall-street-pushes-back-against-sec-blockchain-stock-plan | 23 Dec 2026 | News, read |
+| S28 | Tether fee page | Minimum redemption $100,000; fee is the greater of $1,000 or 0.1%; $150 verification fee | https://tether.to/en/fees/ | 23 Dec 2026 | Primary, read |
+| S29 | Sibos 2026 report from the floor | Tokenised deposits are 'a major point of focus'; stablecoins 'less of a priority for many banks'; at least 19 banks due on Swift's ledger by end 2026 | https://www.fxcintel.com/research/analysis/sibos-2026-highlights-takeaways | 23 Dec 2026 | Analyst, read |
+| S30 | US shared tokenised deposit network | JPMorgan, Citi, Bank of America and Wells Fargo, run by The Clearing House; planned as early as first half of 2027 | https://www.theblock.co/post/403701/jpmorgan-citi-major-banks-tokenized-deposit-network | 23 Dec 2026 | News, read |
+| S31 | Binance hack, 29 Oct 2026 | $6.34bn taken; blamed on North Korea; covered from Binance's own balance sheet | https://cryptobriefing.com/binance-hack-recovery-no-external-financing/ | 23 Dec 2026 | News, read |
+| S32 | Binance finishes repayment | Customer tokens fully covered by 12 Nov 2026 | https://news.bgov.com/crypto/binance-finishes-covering-6-3-billion-of-stolen-customer-tokens | 23 Dec 2026 | News, read |
+| S33 | Binance reopens withdrawals, 26 Nov 2026 | All hack-related limits lifted; $6.34bn paid from its corporate treasury, user protection fund and futures insurance fund; about $1.9bn still unfrozen with the thieves | https://en.cryptonomist.ch/2026/11/27/binance-withdrawals-reopening/ | 23 Dec 2026 | News, read |
+| S34 | Kalshi and Polymarket combined volume, July 2026 | $50.59bn, the first month above $50bn and a record at the time | https://theblock.co/post/410382/kalshi-polymarket-volume-july | 23 Dec 2026 | News, read |
+| S35 | Coinperps statistics page, Dec 2026, using DeFi Rate data | $145.7bn of volume in November on Kalshi, Polymarket and Polymarket US; Kalshi traders paid $26.9bn for $125.2bn of 30-day volume, about 21 cents for each $1 | https://www.coinperps.com/learn/prediction-market-statistics | 23 Dec 2026 | Vendor data page, read |
+| S36 | Pew Research Center, 22 July 2026, 11,989 Polymarket accounts followed from 7 May to 19 June | Average trade $6.50 for the typical user; 44% finished ahead and 56% behind (my sums from its table); 58% ended within $100 of break-even; 9% lost more than $1,000. Leaves out the newer US platform and Kalshi | https://www.pewresearch.org/short-reads/2026/07/22/what-we-know-about-the-typical-polymarket-user/ | 23 Dec 2026 | Primary, read |
+| S37 | Wall Street Journal analysis of 1.6m Polymarket accounts since Nov 2022 | 0.1% of accounts took 67% of profits; more than 1.1m accounts lost money; on Kalshi 2.9 losing users for every winner | https://finance.yahoo.com/markets/crypto/articles/two-thirds-polymarket-profits-just-100500195.html | 23 Dec 2026 | News on WSJ data, read |
+| S38 | DTCC clearance and settlement guide | Netting cuts payment obligations by 98% on average; $608 trillion of equity trades in 2025 | https://www.dtcc.com/clearance-settlement-guide/index.html | 23 Dec 2026 | Primary, read |
+| S39 | 23-hour US stock trading, from 6 Dec 2026 | Overnight session 9pm to 4am New York time; the older 8pm to 4am window was about 0.8% of dollar value in Q2 2026; about half in ten names; S&P 500 stocks' overnight spreads about 3.1 times wider | https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/ | 23 Dec 2026 | News, read |
+| S40 | Tether Q3 2026 | $1.5bn profit in the quarter; $4.5bn in nine months; reserves $191.5bn; Treasury bills $132.4bn | https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/ | 23 Dec 2026 | News on issuer attestation, read |
+| S41 | Open USD (OUSD) | Announced 30 June 2026 by over 140 firms, shares reserve income; live 30 Sept 2026 | https://www.americanbanker.com/payments/news/open-standards-shared-stablecoin-goes-live | 23 Dec 2026 | News, read |
+| S42 | DBS launch of the Physical Gold Token, 8 Dec 2026 | For retail and wealth customers, from one gram, about S$160 on the day; gold held in a DBS vault in Singapore | https://www.theasianbanker.com/press-releases/dbs-opens-gram-level-tokenised-physical-gold-to-retail-and-wealth-customers-in-singapore | 23 Dec 2026 | Press release copy, read |
+| S43 | RWA.xyz, tokenised commodities | $7.11bn distributed; Tether Gold about $2.77bn; Paxos Gold about $1.54bn; about 493,600 holders | https://app.rwa.xyz/commodities | 23 Dec 2026 | Live tracker, read |
+| S44 | DBS help page on the Physical Gold Token | 'Physical redemption is not available at launch'; not covered by deposit insurance; 'DBS holds the gold on an unallocated basis'; the bank does not disclose the exact margin; at most S$200,000 a trade for retail customers | https://www.dbs.com.sg/personal/support/wealth-invest-physical-gold-token.html | 23 Dec 2026 | Primary, read |
+| S45 | DBS Physical Gold Token terms and conditions | Legal title to an undivided share of the gold; may be pooled with other customers' tokens; 'you may not receive your full entitlement' if the bank or its agent fails; 'there may not be any change to the holder of the Physical Gold Token as recorded on the Ethereum blockchain'; 'off-chain records shall prevail over the records on the Blockchain'; spread up to 3%; account fees waived until end of Dec 2027; gold held 'on an allocated basis' | https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf | 23 Dec 2026 | Primary legal text, read. Clauses 3.2, 5.2, 6.3, 6.6, 6.7 and Schedules 1 and 2 |
+| S46 | Paxos terms for PAX Gold | 'You must redeem a minimum of 430 PAXG tokens plus the fee' for one London Good Delivery bar | https://www.paxos.com/terms-and-conditions/pax-gold-terms-conditions | 23 Dec 2026 | Primary legal text, read |
+| S47 | PAX Gold price on Coinbase, 23 Dec 2026 | $3,586.44 a token, so 430 tokens are about $1.54m | https://api.exchange.coinbase.com/products/PAXG-USD/ticker | 23 Dec 2026 | Exchange data feed, read. The sum is my arithmetic |
+| S48 | IMF working paper WP/26/230, Oct 2026 | $200 by stablecoin costs 2.18% on average across 270 routes; about 5 points cheaper than the traditional average in 33 matched routes; cheapest traditional provider still wins in about one third; blockchain fee is under a quarter of the cost | https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf | 23 Dec 2026 | Primary paper, read from a mirror because imf.org blocked me |
+| S49 | BIS working paper 1385 (Harvard authors), Oct 2026 | Fintech transfer firms 0.40% to 1.50%; bank wire exchange markups 2% to 4% (small sample); 'stablecoins are not a panacea' | https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf | 23 Dec 2026 | Primary paper, read |
+| S50 | World Bank remittance prices for Q1 2025, quoted in a South African Reserve Bank paper | Singapore to the Philippines 2.28% on average; world average 6.49% for $200 | https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/cross-border-payments-conference/documents/paper-cost-patterns-remittance.pdf | 23 Dec 2026 | Central bank paper, read. The data is over a year and a half old |
+| S51 | GENIUS Act, Public Law 119-27, 18 July 2025 | Issuers may not pay interest 'solely in connection with the holding, use, or retention'; stablecoins are not insured or government backed; holders rank first against required reserves; takes effect 18 months after enactment at the latest | https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm | 23 Dec 2026 | Primary law text, read |
+| S52 | Arnold & Porter note, 18 Dec 2026 | FDIC and OCC dropped a proposed presumption about indirect yield; redemption within two business days; the OCC has begun taking applications | https://www.arnoldporter.com/en/perspectives/advisories/2026/12/implementing-the-genius-act-fdic-issues-final-rule-and-occ-begins-accepting-ppsi-applications | 23 Dec 2026 | Law firm note, read |
+| S53 | Digital euro political deal, 10 Dec 2026 | Pilot 2027; first issue as early as 2029; holding cap of about EUR 3,000 suggested; not yet formally adopted | https://thenextweb.com/news/eu-digital-euro-legal-framework-agreement | 23 Dec 2026 | News, read |
+| S54 | Bitcoin price in US dollars, daily candles from Coinbase | High $126,296 on 6 Oct 2025; low $40,788 on 5 Dec 2026; $47,060 on 23 Dec 2026 | https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400 | 23 Dec 2026 | Exchange data feed, read. The percentages are my arithmetic |
+| S55 | Birdeye report, 17 Dec 2026 | Tokenised assets $35.4bn to $50.4bn in 2026; stocks up nearly sevenfold to $3.71bn; stablecoin supply down 9.8% while onchain payments rose 46% to $647bn; tokenised gold ounces up about 52% while gold fell 14% | https://crypto.news/tokenized-assets-growth-crypto-market-downturn-birdeye/ | 23 Dec 2026 | Vendor report, read in news article |
+| S56 | Cliffwater private credit fund, Q4 2026 | $30bn fund bought back 5% against about 15% requested (16% in Q3, 17% in Q2); the industry is about $1.8 trillion | https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/ | 23 Dec 2026 | News, read |
+| S57 | Anthropic cryptography research | Reported attack cost runs from hundreds of millions to billions of dollars | https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions | 23 Dec 2026 | News, read |
+| S58 | Same story, investor view | No effect on systems in use, according to the company | https://fool.com/investing/2026/12/02/ai-encryption-rumor-and-long-term-bitcoin-risk | 23 Dec 2026 | News, read |
+| S59 | MyCareersFuture, Singapore government job board, searched 23 Dec 2026 | 57 live postings use a form of 'tokenise', about 35 of them about assets; stablecoin 18; digital asset(s) 157; blockchain or DLT 69; crypto 44; prediction market 1 | https://api.mycareersfuture.gov.sg/v2/search | 23 Dec 2026 | Government data feed, read; the sorting by meaning is mine |
+| S60 | Bloomberg on Wall Street crypto hiring, 7 May 2026 | JPMorgan Asset Management: 'It's really about domain overlap'; base pay up to $265,000 at Morgan Stanley and $270,000 at BlackRock | https://www.fa-mag.com/news/wall-street-firms-post-dozens-of-crypto-jobs--with-a-catch-86917.html | 23 Dec 2026 | News, read. Seven months old |
+| S61 | Fireblocks and SODA survey of investment banks, July 2026 (sample size not confirmed) | Live or planned use: deposits and money 46% and 46%; collateral and repo 31% and 54%; bonds 23% and 7%; funds 16% and 0%; equities 0% and 8% | https://www.fireblocks.com/wp-content/uploads/2026/07/Fireblocks_Soda_Tokenization-report_web.pdf | 23 Dec 2026 | Vendor report, read |
+| S62 | RWA.xyz, tokenised US Treasury funds | $15.31bn; 7-day yield 3.80%; 86,521 holders | https://app.rwa.xyz/treasuries | 23 Dec 2026 | Live tracker, read |
+| S63 | Dune, After Issuance report, data to 31 Aug 2026 | Tokenised assets above $34bn, up 141% in a year; stocks are 8% of the market and 93% of onchain spot trading; $12.6bn spot against $72.4bn perpetual volume in August; onchain credit yields about 3% to 13% | https://macaubusiness.com/dune-report-finds-tokenized-markets-often-diverge-from-the-assets-they-reference/ | 23 Dec 2026 | Vendor press release, read |
+| S64 | First US bitcoin perpetual, 29 May 2026 | The CFTC cleared Kalshi's contract | https://www.theblock.co/news/regulation/2026-05-29-cftc-opens-door-for-crypto-perpetual-future-contracts-in-us-as-coinbase-kalshi-move-forward-403040 | 23 Dec 2026 | News, read |
+| S65 | MAS on tokenised MAS Bills, 19 Nov 2026 | S$100m of four-week bills issued on 6 Nov 2026 and settled in wholesale central bank digital currency; the Singapore Dollar Test Network will be renamed SG Digital Ledger | https://www.mas.gov.sg/news/media-releases/2026/mas-announces-successful-issuance-of-tokenised-mas-bills-on-the-singapore-dollar-test-network | 23 Dec 2026 | Primary, read |
+| S66 | Singapore FinTech Festival, Nov 2026 | 70,000 participants (organiser figure) | https://ffnews.com/news/singapore-fintech-festival-2026-concludes-with-70-000-global-cd38f7dd | 23 Dec 2026 | Trade press, read |
+| S67 | Announcements at Singapore FinTech Festival, Nov 2026 | Tokenised collateral framework and a payments field guide | https://www.allenandgledhill.com/sg/publication/articles/35036/key-fintech-initiatives-announced-at-singapore-fintech-festival-2026 | 23 Dec 2026 | Law firm note, read on 23 Dec. The page returned an error on a second visit |
+| S68 | a16z crypto count of AI agent payments, 11 Mar 2026 | $24m reported, about $3m found onchain, $1.6m after wash trades are removed, same 30 days | https://a16zcrypto.com/posts/article/ai-agent-payments-honest-number | 23 Dec 2026 | Investor research, read. Nine months old |
+| S69 | FBI Internet Crime report for 2025 | Crypto investment fraud $7.2bn, the largest loss category; all crypto-linked losses $11.366bn, up 22% | https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf | 23 Dec 2026 | Primary, read |
+| S70 | RWA.xyz, tokenised property | $233.8m distributed, $2.04bn represented, about 19,900 holders; largest distributed item $115.1m | https://app.rwa.xyz/real-estate | 23 Dec 2026 | Live tracker, read |
+| S71 | Federal Reserve staff note, 17 Dec 2025, on the March 2023 USDC break | $3.3bn, about 8% of reserves, was stuck in a failed bank; USDC traded at 86 cents at its lowest while direct redemption was shut over the weekend | https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html | 23 Dec 2026 | Primary, read. A year old |
+| S72 | DefiLlama, stablecoin supply | $280.9bn on 23 Dec 2026; peak about $313.5bn in mid May 2026; $305.5bn in Dec 2025; USDT $169.7bn, USDC $68.65bn, OUSD $1.53bn (about $0.98bn a month before) | https://stablecoins.llama.fi/stablecoins?includePrices=true | 23 Dec 2026 | Live data feed, read. History: https://stablecoins.llama.fi/stablecoincharts/all |
+| S73 | BIS annual report chapter, 23 June 2026 | Stablecoins fall short as money | https://www.bis.org/publ/arpdf/ar2026e3.htm | 23 Dec 2026 | Primary, read |
+| S74 | Dune report, further detail | 0.006% of tokenised cash traded in August; tokenised money funds yielded 3.2% to 3.6% against 3.91% on three-month Treasury bills; tokenised gold equals 0.86% of the gold held in ordinary funds | https://blockhead.co/2026/10/02/report-finds-onchain-investors-trade-tokenised-stocks-while-tokenised-treasuries-sit-idle | 23 Dec 2026 | News report on vendor data, read |
+| S75 | Wealth Management Institute, Singapore | S$2,000 before tax, S$780 after subsidy, 8.5 training hours, one module on stablecoins and tokenisation | https://wmi.edu.sg/programmes/asset-management/certificate-digital-assets-strategies-risks/ | 23 Dec 2026 | Course page, read |
+| S76 | HKU SPACE, Tokenisation and Digital Asset Trading | HK$9,300 | https://hkuspace.hku.hk/prog/cert-for-module-tokenisation-and-digital-asset-trading | 23 Dec 2026 | Course page, read |
+| S77 | LinkedIn Learning instructor application | Asks for a sample film; they reply only 'if there's a good fit' | https://business.linkedin.com/learn/instructors | 23 Dec 2026 | Primary, read |
+| S78 | PwC Legal on ESMA's view | 'The token changes hands. The share does not.' An xStock is described as a bearer debt instrument | https://legal.pwc.de/en/news/articles/esma-expresses-its-views-on-legal-title-gap-in-tokenised-equities | 23 Dec 2026 | Law firm note, read |
+| S79 | Size of onchain pools for tokenised shares, 31 Aug 2026 | Median pool held $92; 78 of 5,484 pools held 81% of the money | https://cryptoslate.com/nyse-backed-crypto-venture-faces-90-stock-rejection-as-92-liquidity-problem-threatens-tokenization-dream/ | 23 Dec 2026 | News report citing Dune, read. I did not find the table in Dune's own pages |
+| S80 | SEC Innovation Exemption, 17 Sept 2026 | Five years, with conditions; a company may object to third-party tokens of its shares; tier limits of 75 and 250 symbols | https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes | 23 Dec 2026 | Law firm note, read |
+| S81 | Explainer on the objections, Oct 2026 | No objecting company had said why in public; the rule gives a company 30 days to object | https://www.bit.com/sg/knowledge-hub/why-companies-object-tokenized-stocks | 23 Dec 2026 | Vendor explainer, read. Dated before the final count |
+| S82 | The Block on DBS, 8 Dec 2026 | DBS and Citi made a weekend dollar payment between Singapore and the US with tokenised deposits in Sept 2026; DBS and JPMorgan link dollar deposits around the clock since Nov; DBS offers USDC minting and redemption to eligible institutions in Asia | https://theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224 | 23 Dec 2026 | News, read |
+| S83 | Circle USDC terms | 'You may not redeem USDC with Circle unless and until you open a Circle Mint account' | https://www.circle.com/legal/usdc-terms | 23 Dec 2026 | Primary, read |
+| S84 | Federal Reserve staff note, 23 Feb 2024, on how stablecoins are issued | Issuers tend to deal only with institutional customers, 'meaning that retail traders rely on secondary markets' | https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html | 23 Dec 2026 | Primary, read. Old, but it explains the two doors |
+| S85 | New York Fed, July 2026 | USDT and USDC are over 80% of the market; riskier assets (corporate bonds, gold, Bitcoin, loans and other) were nearly 24% of USDT reserves in Dec 2025; USDC reserves are mainly cash and short-term US government securities | https://libertystreeteconomics.newyorkfed.org/2026/07/stablecoins-and-noncrypto-shocks-a-2026-update/ | 23 Dec 2026 | Primary, read |
+| S86 | Swift shared ledger, summer 2026 | 17 banks at readiness on 9 July, including DBS, OCBC, UOB, HSBC and Standard Chartered; 'We are not actually exchanging value in this circumstance' | https://www.theasianbanker.com/updates-and-articles/can-tokenised-deposits-become-mainstream-money | 23 Dec 2026 | Trade press, read |
+| S87 | Singapore custody rule for crypto firms | Customer assets must be kept apart and held on trust; due in force six months after 4 April 2024 | https://www.clydeco.com/en/insights/2024/04/singapore-payment-services-act-to-now-cover-token | 23 Dec 2026 | Law firm note, read. Old: check the current regulations |
+| S88 | CEPR discussion paper 21615, 2026, 588m Polymarket trades | The top 1% of winning users took 76.5% of the profits | https://ideas.repec.org/p/cpr/ceprdp/21615.html | 23 Dec 2026 | Academic paper, abstract read |
+| S89 | Fake bets in creator videos (WSJ) | About $1.9m of staged bets in over 1,100 videos | https://thedefiant.io/news/defi/wsj-1-9m-fake-bets-polymarket-creator-videos | 23 Dec 2026 | News on WSJ report, read |
+| S90 | DTCC netting service page, data as of Q3 2026 | 98.6% netted; record $5.55 trillion in one day; average margin $18.3bn | https://www.dtcc.com/clearing-and-settlement-services/equities-clearing-services/cns | 23 Dec 2026 | Primary, read |
+| S91 | DBS product page for the Physical Gold Token | 'Once available, a minimum of 1,000 Gold Tokens (1,000g) will be required for redemption' | https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token | 23 Dec 2026 | Primary, read |
+| S92 | Circle results for Q3 2026, 4 Nov 2026 | Reserve income $658m, down 8%; distribution, transaction and other costs $412m; total revenue $865m, including $182m from a token presale; reserve return rate 3.5%, down 61 basis points; average USDC $73.3bn | https://www.financialcontent.com/article/bizwire-2026-11-4-circle-reports-third-quarter-2026-results | 23 Dec 2026 | Company press release, read on a wire copy |
+| S93 | ICAEW on accounting for tokens, May 2026 | Accounting treatment is still unclear | https://www.icaew.com/insights/viewpoints-on-the-news/2026/may-2026/what-is-tokenisation-and-the-challenges-for-accountants | 23 Dec 2026 | Professional body, read. Over six months old |
+| S94 | Center for Global Development policy paper 417, Dec 2026 | Digital providers average 4.6%, non-digital 7.3%, banks 15% in 2025; most large providers use stablecoins behind the scenes to settle | https://www.cgdev.org/sites/default/files/are-stablecoins-disrupting-remittance-market.pdf | 23 Dec 2026 | Primary paper, read |
+| S95 | Visa and Morning Consult, 2,192 US adults, Sept 2026 | 56% had never heard of stablecoins; intent to use rises from 36% to 56% with bank-level protection | https://www.theblock.co/news/regulation/2026-09-23-stablecoin-adoption-intent-rises-from-36-to-56-with-bank-level-protections-visa-says-416136 | 23 Dec 2026 | Vendor survey, read in news report |
+| S96 | Apex Group survey of 100 asset managers and fund firms | Half have introduced tokenisation: 17% broad, 33% limited; the other 50% are at proof of concept | https://www.apexgroup.com/insights/tokenisation-gaining-altitude-what-100plus-asset-management-executives-really-think/ | 23 Dec 2026 | Vendor survey, read |
+| S97 | PYMNTS Intelligence, March 2026, US middle-market firms | 88% of firms that receive stablecoins turn them into dollars at once; 13% report actual use | https://pymnts.com/legal/2026/fdic-stablecoin-rule-clarifies-the-scope-of-deposit-insurance | 23 Dec 2026 | Vendor survey, read in PYMNTS article |
+| S98 | Larger or older Udemy courses, read through Comidoc | The Complete Cryptocurrency Course 167,328; Blockchain and Bitcoin Fundamentals 136,530; Blockchain For Finance 8,200; Introduction to Bitcoin & Crypto Assets 5,112; Stablecoins: Rebuilding Global Financial Systems 4,920; Blockchain Masterclass for Banking and Finance 465 | https://comidoc.com/udemy/the-complete-cryptocurrency-course-more-than-5-courses-in-1 | 23 Dec 2026 | Third-party mirror, read. Page names of the others: blockchain-and-bitcoin-fundamentals, blockchain-for-finance-blockchain-smart-contracts, bitcoin-and-crypto, stablecoin-fundamentals-by-sam-ghosh, blockchain-masterclass-for-banking-and-finance |
+| S99 | Udemy topic 'Tokenization', read through Comidoc | 30 courses, about seven of them about assets. DigiShares 2,026 students, 4.2 (249), 4h13m; Sam Ghosh 5,427, 4.4 (110), 1h10m, last updated 2022; BlockWise free course 700, 4.6 (73), 1h11m; card-payment course 11.7K, 4.5 (2,861) | https://comidoc.com/topic/tokenization | 23 Dec 2026 | Third-party mirror, read |
+| S100 | Udemy topic 'Stablecoins', read through Comidoc | Kane Deng 3,121 students, 4.7 (32), 5h51m | https://comidoc.com/topic/stablecoins | 23 Dec 2026 | Third-party mirror, read |
+| S101 | Coursera: Bitcoin and Cryptocurrency Technologies, Princeton | 869,483 enrolled; 4.6 from 3,125 reviews | https://www.coursera.org/learn/cryptocurrency | 23 Dec 2026 | Course page, read |
+| S102 | Coursera: Blockchain Basics | 287,750 enrolled; 4.6 from 7,780 reviews | https://www.coursera.org/learn/blockchain-basics | 23 Dec 2026 | Course page, read |
+| S103 | Coursera: Duke, Decentralized Finance specialisation | 48,363 enrolled; 4.8 from 2,226 reviews | https://www.coursera.org/specializations/decentralized-finance-duke | 23 Dec 2026 | Course page, read |
+| S104 | Coursera: Blockchain Revolution in Financial Services, INSEAD | 21,573 enrolled; 4.7 from 1,039 reviews | https://www.coursera.org/specializations/blockchain-financial-services | 23 Dec 2026 | Course page, read |
+| S105 | Coursera: Digital Assets, by Bina Ramamurthy | 1,805 enrolled | https://www.coursera.org/learn/digital-assets | 23 Dec 2026 | Course page, read |
+| S106 | Coursera: Duke, Understanding Stablecoins (updated March 2026) | 1,530 enrolled; 5.0 from 33 reviews; 8 hours | https://www.coursera.org/learn/understanding-stablecoins | 23 Dec 2026 | Course page, read |
+| S107 | Coursera: Applied Blockchain for Fintech, DeFi and Tokenization, INSEAD | Updated October 2026; enrolment not shown | https://www.coursera.org/specializations/applied-blockchain-for-fintech-defi-and-tokenization | 23 Dec 2026 | Course page, read |
+| S108 | LinkedIn Learning, nine steps to a course | Sample films are judged on 'depth of knowledge, instructional style, and conversational delivery'; two styles: 'Live action - instructor on camera' or 'Screen capture - instructor narrating their computer actions' | https://business.linkedin.com/content/dam/lem/business/en/learn/instructor-hub/resources/9_steps_to_creating_a_lil_course_infograhpic.pdf | 23 Dec 2026 | Primary, read. Undated |
+| S109 | LinkedIn Learning sample film guide, September 2019 | 3 to 5 minutes, from the middle of a course | https://learning.linkedin.com/content/dam/me/learning/en-us/pdfs/li-learning-instructor-toolkit-guidelines-recording-sample-video-09-19.pdf | 23 Dec 2026 | Primary, read. Old: check for a newer one |
+| S110 | Frankfurt School, Digital Assets and Blockchain Expert | EUR 7,540 | https://www.frankfurt-school.de/en/home/executive-professional-education/blockchain-artificial-intelligence/certificates/digital-assets-blockchain-expert | 23 Dec 2026 | Course page, read |
+| S111 | MIT Professional Education, blockchain and DeFi course | $3,500; next runs 3 March and 15 Sept 2027 | https://prolearn.mit.edu/blockchain-and-crypto-applications-decentralized-finance-web-3 | 23 Dec 2026 | Course page, read |
+| S112 | Blockchain Council, RWA tokenisation certificate | $499; 12 hours; '5,000+ enrolled' | https://www.blockchain-council.org/certifications/certified-rwa-tokenization-expert/ | 23 Dec 2026 | Vendor claim, read |
+| S113 | edX, DECx Digital Asset 101 | $297, listed at $330; three months at 3 to 4 hours a week | https://proxy.edx.org/certificates/professional-certificate/decx-digital-asset-101 | 23 Dec 2026 | Course page, read |
+| S114 | ICBA, Tokenized Deposits | A 17-minute course at $179 for members and $299 for others | https://www.icba.org/p/digital-assets-tokenized-deposits-individual- | 23 Dec 2026 | Course page, read |
+| S115 | Hong Kong Securities and Investment Institute, Introduction to Tokenisation | One hour; HK$300 for members, HK$600 for others | https://www.hksi.org/development/activities/1014247-introduction-to-tokenisation/ | 23 Dec 2026 | Course page, read |
+| S116 | Edstellar corporate course on tokenisation and stablecoins for banks | Price on request | https://www.edstellar.com/corporate-training/financial-services/digital-assets-tokenisation-stablecoins-for-financial-institutions-course | 23 Dec 2026 | Course page, read |
+| S117 | CFA Institute 2027 webinar, 'Will tokenization transform capital markets?' | One learning credit; asks whether this is 'a genuine inflection point' or 'still searching for scale' | https://www.cfainstitute.org/insights/events/2027/tokenization-transform-capital-markets | 23 Dec 2026 | Event page, read |
+| S118 | LinkedIn Skills on the Rise 2026 | No digital asset skill on the global list | https://news.linkedin.com/2026/Skills-on-the-rise-2026 | 23 Dec 2026 | Primary, read |
+| S119 | RWA.xyz home page | $41.63bn distributed, $456.88bn represented, 6.17m asset holders, $271.28bn stablecoins | https://app.rwa.xyz/ | 23 Dec 2026 | Live tracker, read |
+| S120 | IOSCO report on tokenised assets | About $16bn (1 July 2025) to $37bn (30 June 2026) | https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf | 23 Dec 2026 | Primary, read |
+| S121 | The Block, 25 June 2026: stablecoin searches down 54% | I advise against using it: see section 9.4 | https://www.theblock.co/news/ecosystems/2026-06-25-stablecoin-google-searches-down-54-supply-growth-stalls-after-2025-boom-405856 | 23 Dec 2026 | News headline claim. I tested it against control words |
+| S122 | Wikipedia page views by people, English, monthly | Polymarket, Bitcoin, Post-quantum cryptography and Tokenized real-world asset pages: figures in section 9.4 | https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Polymarket/monthly/20250601/20261222 | 23 Dec 2026 | Primary data feed, read. Change the page name in the link for the others |
+| S123 | Sibos 2026, Miami | More than 500 speakers; tokenised money and AI agents led the week | https://thefintechtimes.com/sibos-2026-the-week-miami-made-trust-the-price-of-speed/ | 23 Dec 2026 | Trade press, read |
+| S124 | Money20/20 USA, 18 to 21 Oct 2026 | Digital assets and payments is one of four pillars | https://thefintechtimes.com/money20-20-usa-unveils-2026-agenda-focused-on-ai-transformation-borderless-infrastructure-and-regulatory-guardrails/ | 23 Dec 2026 | Trade press, read |
+| S125 | TOKEN2049 Singapore, 7 to 8 Oct 2026 | 25,000 attendees, 160 countries, 1,000 side events (organiser figures, before the event) | https://www.aap.com.au/aapreleases/cision20260806ae20700/ | 23 Dec 2026 | Press release, read |
+| S126 | Penalty for the gambler | Up to S$10,000, six months in jail, or both | https://igamingbusiness.com/crypto-gambling/singapore-sees-rise-in-illegal-prediction-market-wagers/ | 23 Dec 2026 | News, read |
+| S127 | Ministry of Home Affairs statement, 6 May 2026 | Advertising unlicensed betting is an offence, with a fine of up to $20,000 | https://www.mha.gov.sg/media-room/newsroom/risk-of-illegal-and-offshore-betting-activities-tightening-controls-on-gambling-related-advertising-and-enforcement-measures-to-minimise-exposure-to-vulnerable-groups/ | 23 Dec 2026 | Primary, read |
+| S128 | MAS measures on online financial content, 25 Sept 2025 | Advertising guidelines in force from 25 Mar 2026; creators' guide '7 must-knows'; advisory letters to five creators | https://www.mas.gov.sg/news/media-releases/2025/initiatives-to-promote-responsible-online-financial-content | 23 Dec 2026 | Primary, read. Older than six months, still in force |
+| S129 | MAS guidelines, 17 Jan 2022 | Crypto firms should not use third parties such as influencers to promote their services to the Singapore public | https://www.mas.gov.sg/news/media-releases/2022/mas-issues-guidelines-to-discourage-cryptocurrency-trading-by-general-public | 23 Dec 2026 | Primary, read. Old, still cited |

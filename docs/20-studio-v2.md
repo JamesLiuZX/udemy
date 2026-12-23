@@ -38,6 +38,19 @@ For anything else that flies across the frame, ask for it: `s.blur('spoken phras
 Lint first, then one contact sheet, then fix. Do not look at frames one at a time. The machine has 4 cores
 and is often shared: prefix heavy commands with `nice -n 5`, use `--workers 2`, render only the scenes you changed.
 
+## Read it yourself
+
+Your own voice beats any synthetic one, and Udemy's reviewers and YouTube's rules both prefer it. You need a quiet room, a phone or a USB
+microphone, and no editing at all:
+
+1. Open the script and read it aloud, passage by passage. Fluffed a line? Pause, say it again, go on. Skip what you like and record it later.
+2. Put the files in `episodes/<slug>/recordings/` (any names, wav, m4a or mp3) and run the usual command:
+   `$PY studio/audio/voice.py episodes/<slug> --check`. Or name them: `--recorded take1.m4a take2.m4a`.
+
+The studio listens to the whole recording, finds every passage of the script, keeps the last good take of each, evens out the levels and re-times
+the film to you. Passages you have not read yet are spoken by the synthetic voice as a stand-in, so the film can be watched at any moment.
+It prints `NOT READ YET` and `READ DIFFERENTLY` with the words. `qc.py --release` refuses a film that still has stand-ins.
+
 ## script.md
 
 ```
