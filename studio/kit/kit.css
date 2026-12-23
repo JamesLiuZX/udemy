@@ -1,17 +1,17 @@
 /* Component styles. Everything reads theme tokens, so a theme restyles the kit without touching it. */
 .chart{color:var(--ink)}.chart-title{max-width:1500px}.chart-sub{margin-top:10px}
 .node{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--node,var(--surface));color:var(--ink);border-radius:var(--radius);padding:18px 24px;text-align:center}
-.node-t{font:650 38px/1.12 var(--f-body)}.node-t small{display:block;font:500 28px/1.25 var(--f-body);color:var(--ink-2);margin-top:6px}
+.node-t{font:650 44px/1.1 var(--f-body)}.node-t small{display:block;font:500 34px/1.2 var(--f-body);color:var(--ink-2);margin-top:6px}
 .node.hot{background:var(--accent);color:var(--on-accent,#fff)}.node.hot small{color:inherit;opacity:.85}
 .node.bad{background:var(--bad);color:#fff}.node.bad small{color:inherit;opacity:.85}.node.good{background:var(--good);color:#fff}.node.good small{color:inherit;opacity:.85}
 .node.plain{background:none;padding:0}
-.link-t{position:absolute;font:600 30px/1.15 var(--f-body);color:var(--ink);background:var(--bg);padding:6px 14px;border-radius:10px;white-space:nowrap;text-align:center}
+.link-t{position:absolute;font:600 40px/1.12 var(--f-body);color:var(--ink);background:var(--bg);padding:6px 14px;border-radius:10px;white-space:nowrap;text-align:center}
 .callout{line-height:1.22}
 .packet img{display:block}
 .pic{background:var(--line)}
 .evidence{background:#fff;box-shadow:0 0 0 1px rgba(20,18,12,.10),0 6px 14px rgba(20,18,12,.10),0 40px 90px rgba(20,18,12,.22)}
 .docpage{background:#fffefb;color:#1b1a17;padding:54px 76px 46px;box-shadow:0 0 0 1px rgba(20,18,12,.10),0 6px 14px rgba(20,18,12,.10),0 40px 90px rgba(20,18,12,.22);font-family:'Source Serif 4';line-height:1.46}
-.docpage header{display:flex;justify-content:space-between;gap:30px;font:600 26px/1.25 'IBM Plex Sans';color:#55524a;border-bottom:3px solid #1b1a17;padding-bottom:16px;margin-bottom:30px}.docpage h2{font:680 1.4em/1.16 'Source Serif 4';margin-bottom:24px;letter-spacing:-.01em}.docpage p+p{margin-top:.75em}.docpage ul{padding-left:1.1em}.docpage footer{font:500 23px/1.2 'IBM Plex Mono';color:#8a867a;margin-top:30px}
+.docpage header{display:flex;justify-content:space-between;gap:30px;font:600 30px/1.25 'IBM Plex Sans';color:#55524a;border-bottom:3px solid #1b1a17;padding-bottom:16px;margin-bottom:30px}.docpage h2{font:680 1.4em/1.16 'Source Serif 4';margin-bottom:24px;letter-spacing:-.01em}.docpage p+p{margin-top:.75em}.docpage ul{padding-left:1.1em}.docpage footer{font:500 28px/1.2 'IBM Plex Mono';color:#6b675c;margin-top:30px}
 .caps{position:absolute;text-align:center;font-family:var(--f-display);font-weight:800;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;z-index:50}.caps-g{display:inline-block;transform-origin:50% 60%}
 .caps-box .caps-g{background:var(--ink);color:var(--bg);padding:.16em .34em .2em}.caps-box .now{color:var(--hl)}
 .caps-plain .caps-g{color:var(--ink)}.caps-plain .now{color:var(--accent)}

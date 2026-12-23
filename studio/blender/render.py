@@ -17,11 +17,14 @@ def neutral(c):
     """Khronos PBR Neutral: base colours survive the light, only highlights are compressed."""
     x = c.min(-1, keepdims=True); c = c - np.where(x < .08, x - 6.25 * x * x, .04); peak = c.max(-1, keepdims=True); s = .76; d = 1 - s; new = 1 - d * d / (np.maximum(peak, s) + d - s); hot = peak > s; g = 1 - 1 / (.15 * (peak - new) + 1); return np.where(hot, c * np.where(hot, new / np.maximum(peak, 1e-6), 1) * (1 - g) + new * g, c)
 
-def grade(rgba, exposure=1.0, contrast=.10, shadow=(.118, .098, .090), strength=1.0):
-    """Linear premultiplied RGBA -> 8 bit straight RGBA. The shadow is tinted a warm ink and its long faint tail is removed."""
-    a = np.clip(rgba[..., 3:], 0, 1); c = np.maximum(rgba[..., :3], 0) / np.maximum(a, 1e-4) * exposure; c = np.clip(neutral(c), 0, 1); c = np.where(c <= .0031308, c * 12.92, 1.055 * c ** (1 / 2.4) - .055)
-    s = c * c * (3 - 2 * c); c = c * (1 - contrast) + s * contrast; T = np.array(shadow); solid = np.clip((a - .90) / .09, 0, 1); c = np.where(solid < 1, np.maximum(c, T) * (1 - solid) + c * solid, c)
-    a = np.clip((a - .022) / (1 - .022), 0, 1); return np.round(np.concatenate([c, a], -1) * 255).astype(np.uint8)
+def grade(rgba, mask=None, exposure=1.0, contrast=.10, tint=(.17, .135, .125), strength=.78):
+    """Linear premultiplied RGBA -> 8 bit straight RGBA. mask = coverage of the object alone, so the shadow can be tinted a warm ink, softened and faded out before the edge of the frame."""
+    a = np.clip(rgba[..., 3:], 0, 1); m = np.minimum(mask[..., None], a) if mask is not None else a; c = np.maximum(rgba[..., :3], 0) / np.maximum(m, 1e-3) * exposure; c = np.clip(neutral(c), 0, 1); c = np.where(c <= .0031308, c * 12.92, 1.055 * c ** (1 / 2.4) - .055)
+    s = c * c * (3 - 2 * c); c = c * (1 - contrast) + s * contrast
+    if mask is None: return np.round(np.concatenate([c, a], -1) * 255).astype(np.uint8)
+    sh = np.where(m < .999, (a - m) / np.maximum(1 - m, 1e-3), 0); sh = np.clip((sh - .03) / .97, 0, 1) * strength; ys, xs = np.where(m[..., 0] > .5); h, w = m.shape[:2]; R = max(np.ptp(xs), np.ptp(ys)) / 2; Y, X = np.mgrid[0:h, 0:w]
+    d = np.hypot(np.maximum(np.maximum(xs.min() - X, X - xs.max()), 0), np.maximum(np.maximum(ys.min() - Y, Y - ys.max()), 0)) / R; e = np.minimum(np.minimum(X, w - 1 - X), np.minimum(Y, h - 1 - Y)) / R; f = lambda t: np.clip(t, 0, 1) ** 2 * (3 - 2 * np.clip(t, 0, 1)); sh = sh * (1 - f((d - .04) / .42) * .85)[..., None] * f(e / .09)[..., None]
+    A = m + (1 - m) * sh; c = (c * m + np.array(tint) * (1 - m) * sh) / np.maximum(A, 1e-4); return np.round(np.clip(np.concatenate([c, A], -1), 0, 1) * 255).astype(np.uint8)
 
 def read_exr(path):
     import bpy
@@ -32,7 +35,15 @@ def shoot(name, px, samples, threads=0, floor=True):
     import bpy, kit
     t = time.time(); kit.fresh(); kit.REG[name]['fn'](); t1 = time.time(); cam = kit.studio(px, samples, threads, floor=floor); S = bpy.context.scene; exr = os.path.join(kit.BUILD, f'_{name}_{os.getpid()}.exr'); S.render.image_settings.file_format = 'OPEN_EXR'; S.render.image_settings.color_mode = 'RGBA'; S.render.image_settings.color_depth = '16'; S.render.filepath = exr
     with quiet(): bpy.ops.render.render(write_still=True)
-    a = read_exr(exr); os.remove(exr); return grade(a, **kit.REG[name].get('grade', {})), cam, (t1 - t, time.time() - t1)
+    a = read_exr(exr); g = coverage(exr) if floor else None; os.remove(exr); return grade(a, g, **kit.REG[name].get('grade', {})), cam, (t1 - t, time.time() - t1)
+
+def coverage(exr):
+    """Alpha of the object without its floor: a flat emission render, a second or two."""
+    import bpy, kit
+    S = bpy.context.scene; C = S.cycles; keep = C.samples, C.use_denoising, C.max_bounces, C.use_adaptive_sampling; m = bpy.data.materials.new('mask'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); o = nt.nodes.new('ShaderNodeOutputMaterial'); e = nt.nodes.new('ShaderNodeEmission'); nt.links.new(e.outputs[0], o.inputs[0])
+    fl = [q for q in S.objects if q.get('floor')]; [setattr(q, 'hide_render', True) for q in fl]; S.view_layers[0].material_override = m; C.samples = 24; C.use_denoising = False; C.max_bounces = 0; C.use_adaptive_sampling = False
+    with quiet(): bpy.ops.render.render(write_still=True)
+    a = read_exr(exr)[..., 3].copy(); C.samples, C.use_denoising, C.max_bounces, C.use_adaptive_sampling = keep; S.view_layers[0].material_override = None; [setattr(q, 'hide_render', False) for q in fl]; return np.clip(a, 0, 1)
 
 class quiet:
     def __enter__(self): sys.stdout.flush(); self.o = os.dup(1); self.n = os.open(os.devnull, os.O_WRONLY); os.dup2(self.n, 1)
@@ -81,7 +92,7 @@ def contact(names, src, out, cell=300, cols=8, bg='#ECEBE6', label=True):
     for i, n in enumerate(names):
         s = Image.open(os.path.join(src, n + '.png')).convert('RGBA'); k = min((cell - 18) / s.width, (cell - 18) / s.height); s = s.resize((max(1, round(s.width * k)), max(1, round(s.height * k))), Image.LANCZOS); x, y = i % cols * cell, i // cols * (cell + lh); im.paste(s, (x + (cell - s.width) // 2, y + (cell - s.height) // 2 + 4), s)
         if label: d.text((x + cell / 2, y + cell + lh / 2 - 2), n, fill='#5b5f66', font=font, anchor='mm')
-    im.save(out, quality=90); print(out, im.size)
+    im.save(out, quality=92); print(out, im.size)
 
 if __name__ == '__main__':
     A = argparse.ArgumentParser(); A.add_argument('names', nargs='*'); [A.add_argument('--' + k, action='store_true') for k in ('final', 'all', 'missing', 'list', 'sheet', 'draft', 'turn')]; A.add_argument('--px', type=int); A.add_argument('--samples', type=int); A.add_argument('--threads', type=int, default=3); A.add_argument('--out'); A.add_argument('--cell', type=int, default=300); A.add_argument('--cols', type=int, default=8); A.add_argument('--bg', default='#ECEBE6'); o = A.parse_args()

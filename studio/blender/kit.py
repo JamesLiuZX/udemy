@@ -358,7 +358,7 @@ def _area(name, d, dist, size, power, color, centre, R, spread=180, size_y=None)
     if size_y: L.shape = 'RECTANGLE'; L.size_y = size_y * R
     o = bpy.data.objects.new(name, L); o.location = centre + d * dist * R; o.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); bpy.context.scene.collection.objects.link(o); return o
 
-LIGHT = dict(key=430, fill=0, rim=150, sky=.62, warm=(1, .955, .89), rimc=(1, .86, .70))
+LIGHT = dict(key=215, rim=95, sky=.34, warm=(1, .95, .875), rimc=(1, .80, .60))
 
 def studio(px=420, samples=12, threads=0, pad=.05, floor=True, shadow=1.0):
     """Frame whatever has been built, light it, and return the camera."""
@@ -366,11 +366,11 @@ def studio(px=420, samples=12, threads=0, pad=.05, floor=True, shadow=1.0):
     W, H = x1 - x0, y1 - y0; R = max(W, H) / 2; ex = [.10, .42, .16, .20] if floor else [pad] * 4   # room for the shadow: left, right, bottom, top, in units of R
     X0, X1, Y0, Y1 = x0 - ex[0] * R, x1 + ex[1] * R, y0 - ex[2] * R, y1 + ex[3] * R; centre = c0 + r * (X0 + X1) / 2 + u * (Y0 + Y1) / 2; k = px / (2 * R); rx, ry = int(math.ceil((X1 - X0) * k)), int(math.ceil((Y1 - Y0) * k))
     cam = bpy.data.cameras.new('cam'); cam.lens = LENS; cam.sensor_width = 36; cam.sensor_fit = 'AUTO'; co = bpy.data.objects.new('cam', cam); long = max(X1 - X0, Y1 - Y0); dist = long / 2 / math.tan(math.atan(18 / LENS)); co.location = centre + d * dist; co.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); cam.clip_end = dist * 4; cam.clip_start = dist * .01; S.collection.objects.link(co); S.camera = co
-    S.render.engine = 'CYCLES'; C = S.cycles; C.device = 'CPU'; C.samples = samples; C.use_adaptive_sampling = True; C.adaptive_threshold = .02; C.use_denoising = True; C.denoiser = 'OPENIMAGEDENOISE'; C.denoising_input_passes = 'RGB_ALBEDO_NORMAL'; C.max_bounces = 6; C.diffuse_bounces = 3; C.glossy_bounces = 3; C.transmission_bounces = 4; C.transparent_max_bounces = 12; C.caustics_reflective = False; C.caustics_refractive = False; C.sample_clamp_indirect = 4; C.film_transparent_glass = True
+    S.render.engine = 'CYCLES'; C = S.cycles; C.device = 'CPU'; C.samples = samples; C.use_adaptive_sampling = True; C.adaptive_threshold = .035; C.adaptive_min_samples = 8; C.use_denoising = True; C.denoiser = 'OPENIMAGEDENOISE'; C.denoising_input_passes = 'RGB_ALBEDO_NORMAL'; C.max_bounces = 6; C.diffuse_bounces = 3; C.glossy_bounces = 3; C.transmission_bounces = 4; C.transparent_max_bounces = 12; C.caustics_reflective = False; C.caustics_refractive = False; C.sample_clamp_indirect = 4; C.film_transparent_glass = True
     S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = rx, ry, 100; S.render.film_transparent = True
     if threads: S.render.threads_mode = 'FIXED'; S.render.threads = threads
     g = Vector((c0.x, c0.y, max(lo[2], 0) * 0 + (hi[2] - lo[2]) * .4 + lo[2])); K = LIGHT
-    _area('key', side(-52, 47), 6.2, 4.6, K['key'], K['warm'], g, R); _area('rim', side(142, 34), 6, 2.6, K['rim'], K['rimc'], g, R, size_y=4)
+    _area('key', side(-58, 53), 4.6, 3.6, K['key'], K['warm'], g, R); _area('rim', side(138, 30), 5, 2.4, K['rim'], K['rimc'], g, R, size_y=3.6)
     w = bpy.data.worlds.new('w'); S.world = w; w.use_nodes = True; _sky(w.node_tree, K['sky'])
     if floor:
         o = mesh([(-60, -60, 0), (60, -60, 0), (60, 60, 0), (-60, 60, 0)], [(0, 1, 2, 3)], mat('white', 'paper'), name='floor'); o['floor'] = 1; o.is_shadow_catcher = True; o.scale = (R, R, 1); o.location = (c0.x, c0.y, 0)

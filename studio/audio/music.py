@@ -694,7 +694,7 @@ def warm():
     tune += line("-:1 C5:1? E5:1.5? D5:.5? | C5:1? A4:3? | -:2 C6:2??", O, .45)
     pn = s.sampled(lh + rh + tune, 0, bank=8, jitter=0.009, strum=0.010); thump = s.play([(b, .1, 60, v) for b, _, _, v in lh + rh[::3] + tune], felt, wide=0, jitter=0.009)
     pn = fx(cut(pn, low=45, high=2600), peak(190, 2, .8), peak(420, -1.5, 1), peak(1500, 1.5, .8)); pn = squash(pn, -30, 2.4, 0.02, 0.25)
-    pn = tape(width(pn, 0.7), s.rng, wow=3.5, flutter=0.8, g=1.8, top=6500) + thump * 0.05; s.add("keys", verb(verb(pn, "room", -10), "hall", -14), -4.5)
+    pn = tape(width(pn, 0.7), s.rng, wow=3.5, flutter=0.8, g=1.8, top=6500) + thump * 0.05; s.add("keys", s.ride(verb(verb(pn, "room", -10), "hall", -14), "0:3.5 3.7:3.5 4:0 26.9:0 27:3.5 28:3.5 32:3"), -4.5)
 
     pd = ladder(s.play(held(h[A + 4:], A + 4, .5), pad, att=1.2, rel=1.8, detune=5, tri=0.6), s.curve("8:420 12:700 20:900 27:700 28:380 32:300", log=True), 0.1)
     s.add("pad", s.ride(verb(cut(pd, low=160), "hall", -5), "0:-6 8:-6 12:-1 20:0 27:-2 28:-5 32:-9"), -12)
@@ -712,8 +712,8 @@ def warm():
     s.add("drums", s.play(groove(*[(a, k, ["x....... ..o.....", "x.....o. ........"], v) for a, k, v in on]), kick, jitter=0.005, low_f=54, high_f=110, ring=0.14, click=0.05), -13)
     taps = [(b, d, 38, v * .8) for b, d, _, v in groove(*[(a, k, ["........ x.....g.", "......g. x....g.g"], v) for a, k, v in on])]
     s.add("drums", verb(cut(s.sampled(taps, 40, bank=128, jitter=0.006, late=0.010), low=140), "room", -7), -15)
-    s.add("drums", s.play([(i * 4 + b, 1, 60, v) for a, k, _ in on for i in range(a, a + k) for b, v in ((0, .5), (1, .7), (2, .5), (3, .7))], stir, jitter=0.012, wide=0, pan=-0.2), -21)
-    s.add("texture", tape_air(s), -30)
+    s.add("drums", s.play([(i * 4 + b, 2, 60, v) for a, k, _ in on for i in range(a, a + k) for b, v in ((0.1, .6), (2.1, .8))], stir, jitter=0.02, pan=-0.2), -25)
+    s.add("texture", tape_air(s), -40)
     return s
 
 
@@ -726,12 +726,12 @@ def felt(f, dur, vel, rng):
 def stir(f, dur, vel, rng):
     """A brush drawn across the snare head: noise whose pitch and level follow the speed of the hand."""
     n = int(dur * 1.15 * SR); u = np.linspace(0, 1, n); hand = np.sin(np.pi * u ** 0.8) ** 1.5 * (1 + 0.15 * drift(n, rng, 14)); x = rng.standard_normal(n).astype(np.float32)
-    return (svf(x, 1900 + 2600 * hand * vel, 0.8, "band") + 0.35 * cut(x, 6000)) * (hand * vel).astype(np.float32)
+    return cut(svf(x, 1500 + 2400 * hand * vel, 0.7, "band"), 500, 8000) * (hand * vel).astype(np.float32)
 
 
 def tape_air(s, crackle=0.0):
     """Tape hiss with a slow wander, and dust clicks if asked for. Different left and right."""
-    w = cut(s.rng.standard_normal((s.n, 2)), 300, 7500, 1) * (1 + 0.2 * np.stack([drift(s.n, s.rng, 0.3), drift(s.n, s.rng, 0.3)], 1))
+    w = cut(s.rng.standard_normal((s.n, 2)), 250, 3800, 1) * (1 + 0.2 * np.stack([drift(s.n, s.rng, 0.3), drift(s.n, s.rng, 0.3)], 1))
     if crackle:
         d = np.zeros((s.n, 2)); k = int(s.n / SR * 9); at = s.rng.integers(0, s.n - 400, k)
         for i, a, pan in zip(at, s.rng.pareto(2.2, k).clip(0, 9), s.rng.uniform(0.2, 0.8, k)): d[i: i + 3] += a * s.rng.choice([-1, 1]) * np.array([1 - pan, pan])

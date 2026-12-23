@@ -41,7 +41,7 @@ export function hide(s, target, at, { mode = 'fade', dur = 0.3, stagger = 0.02, 
 
 /** Match the words of an element to the narration, starting at a phrase. Returns [[node, time]]. Unmatched words are interpolated. */
 export function syncWords(s, nodes, from = 0, until) {
-  const t0 = s.at(from) - 0.01, t1 = until === undefined ? s.dur : s.at(until, { edge: 'end' }), spoken = s.words.filter(w => w.s >= t0 && w.s <= t1);
+  const t0 = s.on(from) - 0.01, t1 = until === undefined ? s.dur : s.on(until, { edge: 'end' }), spoken = s.words.filter(w => w.s >= t0 && w.s <= t1);
   let k = 0; const times = nodes.map(n => {
     const w = norm(n.textContent); if (!w) return null;
     for (let j = k; j < Math.min(spoken.length, k + 7); j++) { const v = norm(spoken[j].w); if (v === w || (w.length > 3 && (v.startsWith(w) || w.startsWith(v)) && v.length > 3)) { k = j + 1; return spoken[j].s; } }
@@ -57,7 +57,7 @@ export function syncWords(s, nodes, from = 0, until) {
 }
 
 /** Words appear as they are spoken. mode: rise, pop, ink (dim to full, for quotes), type. */
-export function speak(s, target, from = 0, { mode = 'rise', lead = 0.06, dim = 0.16, until, sfx } = {}) {
+export function speak(s, target, from = 0, { mode = 'rise', lead = 0.1, dim = 0.16, until, sfx } = {}) {
   const els = s.$$(target); if (!els.length) { s.fail(`speak("${target}") matches nothing`); return; }
   const sp = new SplitText(els, mode === 'rise' ? { type: 'words', mask: 'words', wordsClass: 'split-word' } : { type: 'words', wordsClass: 'split-word' });
   const pairs = syncWords(s, sp.words, from, until);

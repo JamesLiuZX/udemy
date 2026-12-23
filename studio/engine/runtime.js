@@ -24,7 +24,11 @@ CustomEase.create('std', '0.2,0,0,1');            // default: quick start, long 
 CustomEase.create('out', '0.16,1,0.3,1');         // entrances
 CustomEase.create('in', '0.7,0,0.84,0');          // exits
 CustomEase.create('inout', '0.65,0,0.35,1');      // camera moves
-CustomEase.create('snap', '0.3,1.35,0.4,1');      // one small overshoot, for objects that land
+CustomEase.create('snap', '0.3,1.2,0.4,1');       // one small overshoot, for physical things that land. Never for text or charts
+CustomEase.create('enter', '0.05,0.7,0.1,1');     // the same jobs under their meaning: enter 0.3-0.5 s, move 0.5-0.8 s,
+CustomEase.create('move', '0.2,0,0,1');           // exit 0.2-0.3 s, camera 1.0-1.5 s. Data (lines, counters, clocks) runs 'none'
+CustomEase.create('exit', '0.3,0,0.8,0.15');
+CustomEase.create('camera', '0.4,0.14,0.3,1');
 CustomBounce.create('drop', { strength: 0.28, squash: 1.2 });
 CustomWiggle.create('shake', { wiggles: 6, type: 'easeOut' });
 
@@ -45,8 +49,17 @@ export class Scene {
   }
 
   // ---------------------------------------------------------------- timing
-  /** Scene-local second at which `phrase` is spoken. opts: n (nth match), edge 'start'|'end', offset. */
+  /** When the picture for `phrase` should start: 0.1 s before the words are said, so it has settled as they are heard.
+   *  opts: n (nth match), edge 'start'|'end' (the end of the words has no lead), offset, lead. A number passes through. */
   at(phrase, opts = {}) {
+    if (typeof phrase === 'number') return phrase;
+    const o = typeof opts === 'number' ? { offset: opts } : opts;
+    return Math.max(0, this.on(phrase, o) - (o.edge === 'end' ? 0 : o.lead ?? 0.1));
+  }
+  /** Big things (a new set, a map, a document page) start 0.27 s early, so they have landed when they are named. */
+  arrive(phrase, opts = {}) { return this.at(phrase, { ...(typeof opts === 'number' ? { offset: opts } : opts), lead: 0.27 }); }
+  /** Exactly on the word: punchlines, prices, answers, the hit of a sound. */
+  on(phrase, opts = {}) {
     if (typeof phrase === 'number') return phrase;
     if (this.ep.timing.still) return 0.5;                    // a still has no narration: everything has already happened
     const { n = 1, edge = 'start', offset = 0 } = typeof opts === 'number' ? { offset: opts } : opts;
@@ -68,7 +81,7 @@ export class Scene {
     return this.dur / 2;
   }
   /** Words spoken between two times or phrases, for karaoke and caption components. */
-  between(a, b) { const t0 = this.at(a), t1 = b === undefined ? this.dur : this.at(b, { edge: 'end' }); return this.words.filter(w => w.s >= t0 - 1e-3 && w.e <= t1 + 1e-3); }
+  between(a, b) { const t0 = this.on(a), t1 = b === undefined ? this.dur : this.on(b, { edge: 'end' }); return this.words.filter(w => w.s >= t0 - 1e-3 && w.e <= t1 + 1e-3); }
   fail(msg) { this.errors.push(msg); console.error('[studio] ' + msg); }
 
   // ---------------------------------------------------------------- building
@@ -96,7 +109,7 @@ export class Scene {
   /** Move the camera over the world. x, y is the world point put at frame centre. */
   camTo(to, at = 0, dur = 1.2, ease = 'inout') { this.tl.to(this.cam, { ...to, duration: dur, ease }, this.at(at)); return this; }
   camSet(to) { Object.assign(this.cam, to); return this; }
-  /** Slow drift so no shot is ever dead still. */
+  /** Slow drift, for photographs, maps and 3D only. Text and charts must hold still while they are read. */
   drift({ from = 1, to = 1.035, x = 0, y = 0 } = {}) {
     this.tl.fromTo(this.driftV, { z: from, x: 0, y: 0 }, { z: to, x, y, duration: this.dur + 1, ease: 'none' }, 0); return this;
   }
@@ -121,8 +134,8 @@ export class Scene {
 
   /** Start a music bed (a folder in audio/music). opts: gain (dB), fade, section 'A', hit ['B', 'spoken phrase'] (section B
    *  lands exactly on that phrase), stems {drums: 0}. It plays until the next music() or musicStop(). */
-  music(bed, t = 0, { gain = -20, fade = 0.8, section, hit, stems } = {}) {
-    this.musicEvents.push({ op: 'play', bed, t: +(this.start + this.at(t)).toFixed(3), gain, fade, section, hit: hit && [hit[0], +(this.start + this.at(hit[1])).toFixed(3)], stems }); return this;
+  music(bed, t = 0, { gain = -13, fade = 0.8, section, hit, stems } = {}) {
+    this.musicEvents.push({ op: 'play', bed, t: +(this.start + this.at(t)).toFixed(3), gain, fade, section, hit: hit && [hit[0], +(this.start + this.on(hit[1])).toFixed(3)], stems }); return this;
   }
   musicStop(t, { fade = 0.5 } = {}) { this.musicEvents.push({ op: 'stop', t: +(this.start + this.at(t)).toFixed(3), fade }); return this; }
   musicGain(t, db, dur = 0.6) { this.musicEvents.push({ op: 'gain', t: +(this.start + this.at(t)).toFixed(3), db, dur }); return this; }

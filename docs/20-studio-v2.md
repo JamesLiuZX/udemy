@@ -59,7 +59,8 @@ It has {21,458|twenty one thousand, four hundred and fifty eight} names on it. [
 - `{shown|spoken}` separates what captions show from what is said. Money, percentages, years, times and most acronyms are
   normalised for you; add stubborn words to `studio/audio/lexicon.yaml`.
 - Write for the ear: short sentences, one idea each, plain words. British spelling. No em or en dashes.
-- Pace is 155 to 165 words a minute.
+- Pace: 175 to 190 words a minute while talking in a film, 160 to 175 in a lesson, with planned silences on top. The voice at
+  `speed: 1.0` already does this; slow a sum or a definition with short sentences and `[pause]`, not with `speed`.
 
 ## scenes.js
 
@@ -76,19 +77,21 @@ export default {
       mark(s, h, 'owns', { kind: 'underline' });
       s.tl.to(h, { x: 200, duration: 0.8 }, s.at('this', { edge: 'end', offset: 0.3 }));
       s.sfx('thump', 'owns'); s.drift();
-      s.music('curious', 0, { gain: -20 });
+      s.music('curious', 0);                                              // sits about 20 dB under the voice by itself
       source(s, 'Apple Form 10-K, 23 Oct 2026', '#reveal');
     },
   },
 };
 ```
 
-`s` gives you: `s.at(phrase | '#cue' | seconds, { n, edge, offset })`, `s.dur`, `s.words`, `s.tl` (a paused GSAP timeline; a string
+`s` gives you: `s.at(phrase | '#cue' | seconds, { n, edge, offset })` (0.1 s before the word, right for almost everything),
+`s.arrive(phrase)` (0.27 s early, for a new set, a map, a page), `s.on(phrase)` (exactly on the word, for punchlines and prices), `s.dur`, `s.words`, `s.tl` (a paused GSAP timeline; a string
 position is a spoken phrase), `s.html(markup, parent)`, `s.css()`, `s.$()`, `s.$$()`, `s.img(src)`, `s.load(promise)`, `s.after(fn)`,
 `s.onFrame(fn(t))`, `s.value(v)`, `s.camTo({x,y,zoom,rot}, at, dur)`, `s.camSet()`, `s.drift()`, `s.rand()`, `s.sfx()`, `s.music()`,
 `s.musicStop()`, `s.musicGain()`, `s.musicStems()`. Layers: `s.back` (behind the camera), `s.world` (moves with the camera),
-`s.hud` (fixed). World is 1920 by 1080; `(960, 540)` is the centre. Eases: `out` (entrances), `std`, `inout` (camera), `in` (exits),
-`snap` (small overshoot), `drop` (bounce), `shake`.
+`s.hud` (fixed). World is 1920 by 1080; `(960, 540)` is the centre. Eases by meaning: `enter` (0.3 to 0.5 s), `move` (0.5 to 0.8),
+`exit` (0.2 to 0.3), `camera` (1.0 to 1.5), `none` for anything that is data (a line drawing, a counter, a clock), `snap` only for a
+physical thing that lands (coin, ticket, stamp). Also `out`, `std`, `in`, `inout`.
 
 **The one hard rule: a frame depends only on time.** No `setTimeout`, no CSS animation or transition, no `Date`, no video element,
 no counters that add up between frames. Anything per-frame goes in `s.onFrame(t => ...)` and is computed from `t`. `Math.random`
@@ -120,16 +123,26 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 
 ## What good looks like
 
-1. **One idea per shot, and a new picture every 2 to 5 seconds.** A shot may hold longer only while something in it keeps developing.
-2. **Show the thing being talked about.** The register, the app, the invoice, the chart. Text on an empty background is the last resort,
-   and never two such shots in a row.
-3. **The picture lands on the word.** Use `s.at('phrase')` for every entrance. Nothing arrives early and gives the line away.
-4. **The voice explains, the screen proves.** Never put the narration on screen as sentences. Three to six words, a number, a label.
-5. **Carry something across the cut.** An object, a colour, a position or a direction of movement links one shot to the next.
-6. **Big.** Nothing a viewer must read is under 30 px. The subject takes most of the frame. Watch it at phone size.
-7. **Motion has weight.** Fast start, long settle; exits quicker than entrances; two or three things overlap by 60 to 120 ms; no bounce on
-   serious subjects; a slow camera drift so nothing is dead still.
-8. **Sound every action that matters, quietly.** One whoosh for a big move, ticks for counts, a thump on the number of the film.
-   Silence before the most important line: `s.musicStop()` or drop the drums.
-9. **Every number and quote carries a source on screen**, and comes from the verified research files. Made-up data in a demonstration says so.
-10. **Colour means something.** One accent for the thing that matters now. The same entity keeps its colour for the whole film.
+Numbers from 34 winning videos we measured (`research-2026-12/06-creators-craft.md`, sections 5, 6, 8 and 9: read them before a script or a scene).
+
+1. **Decide the promise first.** One sentence, the title and the thumbnail before any scene. Then a script with three columns in your head:
+   what is heard, what is seen, where it comes from. "Text appears" is not something seen.
+2. **A new picture every 3 to 5 seconds on average** (2 to 3 in the first half minute, 5 to 8 in a lesson), uneven on purpose: 1.5 s next to 8 s.
+   A shot may hold up to 20 s only while something in it keeps developing. Nothing is frozen for more than 4 s.
+3. **One master picture per film that returns and grows.** Lay it out once in its final form and reveal it part by part. It carries a third
+   to a half of the film, and ends whole.
+4. **Show the thing being talked about.** The register, the app, the invoice, the chart, an object you could hold. Text on an empty
+   background is the last resort, and never two such shots in a row.
+5. **The voice explains, the screen proves.** About five words on screen, twelve at most, never the narration as sentences.
+6. **Big.** 54 px for anything that must be read, 40 for labels, 28 for source lines, 96 to 200 for the number of the shot.
+   The bottom 150 px stay free of anything essential: captions and player controls live there.
+7. **The picture lands just before the word,** and choose the entrance by meaning: lines draw, bars grow from the base, moved things slide
+   from where they were, verdicts stamp, input types, before and after wipes. If everything fades up, nothing means anything.
+8. **One thing moves at a time, then stillness.** Text and charts hold still while they are read. `s.drift()` is for photographs, maps and 3D.
+9. **A cut is a hard cut.** Zoom in means "inside this", a wipe means "before and after", pulling out means "so the whole picture is".
+   Carry an object, a colour or a position across the cut.
+10. **A worked example with real numbers in the middle,** on an almost empty frame, one line per spoken number, the total alone.
+11. **Sound every action that matters, quietly.** Four to eight effects a minute in a film, one to three in a lesson. Music changes, drops a layer
+    or stops every 20 to 60 s; none under teaching in a lesson. Half a second of silence before the line that matters.
+12. **Every number and quote carries a source on screen,** and comes from the verified research files. Made-up data in a demonstration says so.
+13. **Colour means something.** One ground, one ink, one voice colour, one warning colour. The same entity keeps its colour for the whole film.
