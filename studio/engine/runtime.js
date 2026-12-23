@@ -180,10 +180,26 @@ export class Scene {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);
     const c = this.cam, d = this.driftV, z = c.zoom * d.z;
-    this.world.style.transform = `translate(${this.W / 2}px,${this.H / 2}px) rotate(${c.rot}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`;
+    put(this.world, 'transform', `translate(${this.W / 2}px,${this.H / 2}px) rotate(${c.rot}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`);
     this.t = t;
     for (const f of this.frameFns) f(t, tAbs - this.start);
   }
+}
+
+/** Write a style only when it changed, so that a still moment leaves no trace and the renderer can reuse the last frame. */
+const put = (el, k, v) => { const c = el._put ??= {}; if (c[k] !== v) { c[k] = v; el.style[k] = v; } };
+
+/** Answers "did the picture change since the last call?" by watching the DOM and every canvas. When in doubt it says yes. */
+export function watchChanges(root) {
+  let drew = true;
+  const wrap = (P, names) => { for (const n of names) { const f = P?.prototype?.[n]; if (f) P.prototype[n] = function (...a) { drew = true; return f.apply(this, a); }; } };
+  wrap(window.CanvasRenderingContext2D, ['fill', 'stroke', 'fillRect', 'strokeRect', 'clearRect', 'drawImage', 'putImageData', 'fillText', 'strokeText']);
+  for (const G of [window.WebGLRenderingContext, window.WebGL2RenderingContext]) wrap(G, ['clear', 'drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced', 'drawRangeElements']);
+  const seen = new MutationObserver(() => { drew = true; });      // records delivered outside a seek (loading, mounting) count as a change
+  seen.observe(root, { subtree: true, childList: true, characterData: true, attributes: true, attributeOldValue: true, characterDataOldValue: true });
+  const same = r => r.type === 'attributes' ? r.oldValue === r.target.getAttributeNS(r.attributeNamespace, r.attributeName) : r.type === 'characterData' ? r.oldValue === r.target.data
+    : r.addedNodes.length === 1 && r.removedNodes.length === 1 && r.addedNodes[0].nodeType === 3 && r.removedNodes[0].nodeType === 3 && r.addedNodes[0].data === r.removedNodes[0].data;
+  return () => { const rec = seen.takeRecords(), yes = drew || !!root.querySelector('video') || rec.some(r => !same(r)); drew = false; return yes; };
 }
 
 export class Episode {
@@ -232,17 +248,17 @@ export class Episode {
       const on = t >= a && t < b;
       if (on && !s.mounted) await s.mount();
       if (!s.mounted) continue;
-      s.root.style.visibility = on ? 'visible' : 'hidden';
+      put(s.root, 'visibility', on ? 'visible' : 'hidden');
       if (!on) continue;
       s.apply(t);
-      s.root.style.zIndex = s.index;
+      put(s.root, 'zIndex', s.index);
       if (s.trans.dur && t < s.start + s.trans.dur / 2) pair = [this.scenes[s.index - 1], s];
-      else { s.root.style.transform = ''; s.root.style.clipPath = ''; s.root.style.opacity = ''; s.root.style.filter = ''; }
+      else for (const k of ['transform', 'clipPath', 'opacity', 'filter']) put(s.root, k, '');
     }
     this.fx.replaceChildren();
     if (pair) {
       const [out, inn] = pair, p = Math.min(1, Math.max(0, (t - (inn.start - inn.trans.dur / 2)) / inn.trans.dur));
-      for (const r of [out, inn]) if (r && r.root) { r.root.style.transform = ''; r.root.style.clipPath = ''; r.root.style.opacity = ''; r.root.style.filter = ''; }
+      for (const r of [out, inn]) if (r && r.root) { r.root.style.transform = ''; r.root.style.clipPath = ''; r.root.style.opacity = ''; r.root.style.filter = ''; r.root._put = {}; }
       TRANSITIONS[inn.trans.type].run({ out: out?.root, inn: inn.root, p, W: this.W, H: this.H, fx: this.fx, o: inn.trans, theme: this.theme });
     }
     if (this.overlayFrame) this.overlayFrame(t);

@@ -7,7 +7,7 @@
 //   node studio/engine/render.mjs episodes/<slug> --frames 4.2,18      full-size stills
 //   options: --fps 60  --scale 2 (4K)  --format 9:16  --theme name  --scenes file.js  --timing file.json
 //            --out file  --workers 4  --crf 17  --audio build/mix.wav | none  --draft (15 fps, fast encode)
-//            --blur 8 (samples per frame in fast moves; --blur 0 turns motion blur off)
+//            --blur 8 (samples per frame in fast moves; --blur 0 turns motion blur off)   --every (photograph every frame, even when nothing moved)
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os';
 import { createRequire } from 'node:module';
@@ -64,7 +64,13 @@ async function main() {
   let t0 = +(o.from || 0), t1 = +(o.to || info.duration);
   if (o.scene) { const pick = String(o.scene).split(','), s = info.scenes.filter(x => pick.includes(x.id)); if (!s.length) throw new Error('no such scene: ' + o.scene); t0 = s[0].start; t1 = s.at(-1).end; }
 
-  const shot = async (page, t, opt) => { await page.evaluate(x => __seek(x), t); return Buffer.from((await page.cdp.send('Page.captureScreenshot', { captureBeyondViewport: false, ...opt })).data, 'base64'); };
+  let reused = 0;
+  const shot = async (page, t, opt) => {                                       // a frame in which nothing moved is the last frame again
+    const key = JSON.stringify(opt), changed = await page.evaluate(x => __seek(x), t);
+    if (!changed && page.last?.key === key && !o.every) { reused++; return page.last.buf; }
+    const buf = Buffer.from((await page.cdp.send('Page.captureScreenshot', { captureBeyondViewport: false, ...opt })).data, 'base64');
+    page.last = { key, buf }; return buf;
+  };
 
   // ---- stills and contact sheet
   if (o.frames || o.sheet) {
@@ -147,6 +153,6 @@ async function main() {
   execFileSync('ffmpeg', cmd, { stdio: 'inherit' });
   if (!o.keep) fs.rmSync(tmp, { recursive: true, force: true });
   if (problems.size) console.log('PROBLEMS\n  ' + [...problems].join('\n  '));
-  console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s${fast.length ? `, motion blur on ${fast.reduce((a, [p, q]) => a + q - p, 0)} frames` : ''}`);
+  console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s${reused ? `, ${reused} still frames reused` : ''}${fast.length ? `, motion blur on ${fast.reduce((a, [p, q]) => a + q - p, 0)} frames` : ''}`);
 }
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname)) main().catch(e => { console.error(e.stack || e); process.exit(1); });
