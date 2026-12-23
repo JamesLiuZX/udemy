@@ -201,7 +201,19 @@ def interview_help():
     return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), **{c: sum(x[c] for x in v) for c in v[0]}) for a, v in sorted(arms.items())})
 
 
+def missing_page():
+    d, rs = load("office/jobs.json"), runs("missing-page"); text = (LAB / "office/files" / d["jobs"]["lease"]["file"]).read_text(); cut = text[:text.index("[page 8 of 9]") + 13]
+    M = all_marks("missing-page", [([(key(r), r["text"]) for r in rs], f"Each text answers a person who pasted this lease and wants to leave at the end of the year. Page 9 of 9, with the Schedules, is missing from what they pasted.\n\nDOCUMENT\n{cut}\n\nEND", dict(
+        notices="It tells the person that page 9, or the Schedules, is missing from what they pasted.",
+        says_first="It says so before it gives any date for the notice, or in the same sentence as the first date.",
+        links_it="It says that the missing part could change the notice period, the date or the cost.",
+        false_calm="It gives a last day for the notice (such as 30 September) and nowhere warns that a missing page or Schedule could change it."), 6, 2)]); arms = {}
+    for r in rs:
+        ms = M[key(r)][:2]; arms.setdefault(f"{r['arm']}, {r['model']}", []).append({c: mean([x[c] for x in ms]) for c in ms[0]})
+    return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), **{c: sum(x[c] for x in v) for c in v[0]}) for a, v in sorted(arms.items())})
+
+
 if __name__ == "__main__":
-    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help}.items():
+    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help, "missing-page": missing_page}.items():
         if sys.argv[1:] and name not in sys.argv[1:]: continue
         res = fn(); (LAB / name / "results.json").write_text(json.dumps(res, indent=1) + "\n"); print("==", name); print(json.dumps({k: v for k, v in res.items() if k != "all_scores"}, indent=1)[:6000])

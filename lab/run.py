@@ -71,6 +71,10 @@ def jobs(name):
         d = load("office/jobs.json")
         for job, j in d["jobs"].items():
             for arm in [a for a in ("plain", "brief", "plain_ready", "brief_ready") if a in j]: yield from (dict(arm=f"{job}: {arm}", model="sonnet", rep=r, prompt=d["opening"] + j[arm] + "\n\n" + (LAB / "office/files" / j["file"]).read_text()) for r in range(20))
+    if name == "missing-page":
+        d = load("office/jobs.json"); j = d["jobs"]["lease"]; mark = "[page 8 of 9]"; text = (LAB / "office/files" / j["file"]).read_text(); cut = text[:text.index(mark) + len(mark)] + "\n"
+        for arm, ask_ in (("plain", j["plain"]), ("brief", j["brief"]), ("asked", j["plain"] + " First tell me if anything is missing from what I gave you.")):
+            for model in (("haiku", "sonnet", "opus") if arm != "asked" else ("sonnet",)): yield from (dict(arm=arm, model=model, rep=r, prompt=d["opening"] + ask_ + "\n\n" + cut) for r in range(20))
     if name == "planted-errors":
         import importlib.util as iu
         spec = iu.spec_from_file_location("planted", LAB / "planted-errors" / "make.py"); m = iu.module_from_spec(spec); spec.loader.exec_module(m); pack = m.pack
