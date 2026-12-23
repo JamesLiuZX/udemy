@@ -1,6 +1,6 @@
 """Marks the lab's runs. Whoever marks never sees the version, the model or the arm: outputs are shuffled and carry a number only.
 
-    python3 lab/mark.py [portfolio-check long-list one-line agreement interview]     writes marks.json and results.json in each folder
+    python3 lab/mark.py [portfolio-check long-list one-line agreement interview office short]     writes marks.json and results.json in each folder
 """
 import concurrent.futures as cf
 import json
@@ -8,6 +8,7 @@ import random
 import re
 import statistics as st
 import sys
+import threading
 from pathlib import Path
 
 from run import LAB, ask, load
@@ -36,14 +37,23 @@ def mark(batch, intro, checks):
 
 
 def all_marks(name, groups):
-    """groups: [(items, intro, checks, size, how many markers)]. Marks are kept, so a second call costs nothing."""
-    f = LAB / name / "marks.json"
-    if f.exists(): return json.loads(f.read_text())
-    work = [(b, intro, checks, m) for items, intro, checks, size, markers in groups for m in range(markers) for b in batches(items, size, 100 + m)]; out = {}
-    with cf.ThreadPoolExecutor(6) as ex:
-        for (_, _, _, m), got in zip(work, ex.map(lambda w: mark(*w[:3]), work)):
+    """groups: [(items, intro, checks, size, how many markers)]. Marks are kept in marks.json, so only new texts cost anything."""
+    f = LAB / name / "marks.json"; out = json.loads(f.read_text()) if f.exists() else {}
+    work = [(b, intro, checks) for items, intro, checks, size, markers in groups for m in range(markers) for b in batches([i for i in items if len(out.get(i[0], [])) <= m], size, 100 + m)]; lock = threading.Lock()
+
+    def one(w):
+        got = mark(*w)
+        with lock:
             for k, v in got.items(): out.setdefault(k, []).append(v)
-    f.write_text(json.dumps(out, indent=1)); return out
+            f.write_text(json.dumps(out, indent=1))
+
+    with cf.ThreadPoolExecutor(8) as ex: list(ex.map(one, work))
+    return out
+
+
+def tally(rows):
+    """Mean of every number in a list of rows, plus the spread of the score."""
+    return dict(runs=len(rows), score=mean([x["score"] for x in rows]), spread=round(st.pstdev([x["score"] for x in rows]), 2), **{c: mean([x[c] for x in rows]) for c in rows[0] if c != "score"})
 
 
 def portfolio():
@@ -76,16 +86,47 @@ def long_list():
 
 
 def one_line():
-    tasks, rs = load("one-line/tasks.json"), runs("one-line"); groups = []
+    """The job "reply" of round one was badly made (see PLAN.md). Its runs stay in the file, its scores count for nothing."""
+    tasks, rs = load("one-line/tasks.json"), [r for r in runs("one-line") if not r["arm"].startswith("reply:")]; groups = []
     for t, d in tasks.items():
         items = [(key(r), r["text"]) for r in rs if r["arm"].startswith(t + ":")]; groups.append((items, f"Each text was written from the same source messages. The job: \"{d['ask']}\"\n\nSOURCE\n{d['source']}\n\nEND OF SOURCE", d["checks"], 7, 2))
     M = all_marks("one-line", groups); arms = {}
     for r in rs:
-        t, arm = r["arm"].split(": "); words = len(r["text"].split()); ms = M[key(r)]; checks = {c: mean([m[c] for m in ms]) for c in ms[0]}; checks["short"] = float(words <= tasks[t]["limit"])
-        for name in (arm, f"{t}: {arm}"): arms.setdefault(name, []).append(dict(score=sum(checks.values()), words=words, **checks))
-    agree = [a[c] == b[c] for a, b in M.values() for c in a]; out = {}
-    for name, v in arms.items(): out[name] = dict(runs=len(v), score=mean([x["score"] for x in v]), spread=round(st.pstdev([x["score"] for x in v]), 2), words=mean([x["words"] for x in v]), **{c: mean([x[c] for x in v]) for c in v[0] if c not in ("score", "words")})
-    return dict(out_of=9, markers_agree=mean(agree), arms=out)
+        t, arm = r["arm"].split(": "); words = len(r["text"].split()); ms = M[key(r)][:2]; checks = {c: mean([m[c] for m in ms]) for c in ms[0]}; checks["short"] = float(words <= tasks[t]["limit"])
+        for name in ((arm, f"{t}: {arm}")): arms.setdefault(name, []).append(dict(score=sum(checks.values()), words=words, **checks))
+    agree = [a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]
+    keep = {name: [{k: v for k, v in x.items() if ":" in name or k in ("score", "words", "short", "private", "nothing_invented")} for x in v] for name, v in arms.items()}   # the two jobs share only some checks
+    return dict(out_of=9, markers_agree=mean(agree), arms={name: tally(v) for name, v in keep.items()})
+
+
+def office():
+    d, rs, groups = load("office/jobs.json"), runs("office"), []
+    for job, j in d["jobs"].items():
+        items = [(key(r), r["text"]) for r in rs if r["arm"].startswith(job + ":")]; source = (LAB / "office/files" / j["file"]).read_text()
+        groups.append((items, f"Each text answers a person who runs a small office and handed over the document below.\n\nDOCUMENT\n{source}\n\nEND OF DOCUMENT", j["checks"], 5, 2))
+    M = all_marks("office", groups); arms = {}
+    for r in rs:
+        ms = M[key(r)][:2]; checks = {c: mean([m[c] for m in ms]) for c in ms[0]}; arms.setdefault(r["arm"], []).append(dict(score=sum(checks.values()), words=len(r["text"].split()), **checks))
+    return dict(out_of={k: len(j["checks"]) for k, j in d["jobs"].items()}, markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: tally(arms[a]) for a in sorted(arms)},
+                full_marks={a: sum(x["score"] == len(x) - 2 for x in v) for a, v in sorted(arms.items())})
+
+
+def sentences(text):
+    """Sentences of a letter, without the subject line, the greeting and what follows the sign-off."""
+    lines = [l.strip() for l in text.replace("*", "").splitlines() if l.strip()]
+    while lines and re.match(r"(subject|dear|hi|hello|good (morning|afternoon))\b.{0,60}$", lines[0], re.I): lines.pop(0)
+    for i, l in enumerate(lines):
+        if re.match(r"((kind|best|warm|many) (regards|wishes|thanks)|yours|sincerely|regards|thanks,|thank you,)", l, re.I) and len(l) < 40: lines = lines[:i]; break
+    return sum(max(1, len(re.findall(r"[.!?](?=\s|$)", l))) for l in lines)
+
+
+def short():
+    t, rs = load("one-line/tasks.json")["reply2"], runs("short")
+    M = all_marks("short", [([(key(r), r["text"]) for r in rs], f"Each text was written from the same source messages. The job: \"{t['ask']}\"\n\nSOURCE\n{t['source']}\n\nEND OF SOURCE", t["checks"], 7, 2)]); arms = {}
+    for r in rs:
+        ms = M[key(r)][:2]; checks = {c: mean([m[c] for m in ms]) for c in ms[0]}; w = len(r["text"].split())
+        arms.setdefault(r["arm"], []).append(dict(score=sum(checks.values()), words=w, sentences=sentences(r["text"]), within_120_words=float(w <= 120), within_8_sentences=float(sentences(r["text"]) <= 8), **checks))
+    return dict(out_of=8, arms={a: dict(tally(v), all_words=sorted(x["words"] for x in v), all_sentences=sorted(x["sentences"] for x in v)) for a, v in arms.items()})
 
 
 def agreement():
@@ -102,12 +143,12 @@ def agreement():
 def interview():
     out = {}
     for r in runs("interview"):
-        try: j = json.loads(re.search(r"\{.*\}", r["text"], re.S)[0]); out.setdefault(r["arm"], []).append(j)
+        try: j = json.loads(re.search(r"\{.*\}", r["text"], re.S)[0]); out.setdefault(f"{r['arm']}, {r['model']}", []).append(j)
         except (TypeError, ValueError): print("no marks in", key(r))
-    return {a: dict(runs=len(v), overall=mean([x["overall"] for x in v]), low=min(x["overall"] for x in v), high=max(x["overall"] for x in v), all=sorted(x["overall"] for x in v), **{c: mean([x[c] for x in v]) for c in ("relevance", "own_actions", "evidence", "clarity")}) for a, v in out.items()}
+    return {a: dict(runs=len(v), overall=mean([x["overall"] for x in v]), low=min(x["overall"] for x in v), high=max(x["overall"] for x in v), all=sorted(x["overall"] for x in v), **{c: mean([x[c] for x in v]) for c in ("relevance", "own_actions", "evidence", "clarity")}) for a, v in sorted(out.items())}
 
 
 if __name__ == "__main__":
-    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview}.items():
+    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short}.items():
         if sys.argv[1:] and name not in sys.argv[1:]: continue
         res = fn(); (LAB / name / "results.json").write_text(json.dumps(res, indent=1) + "\n"); print("==", name); print(json.dumps({k: v for k, v in res.items() if k != "all_scores"}, indent=1)[:6000])

@@ -188,7 +188,7 @@ def _spellcheck(texts: list[str], lang: str = "en_US") -> set[str]:
     exe = shutil.which("hunspell")
     if not exe:
         return set()
-    blob = "\n".join(texts)
+    blob = "\n".join(w for t in texts for w in t.split())   # one word a line: hunspell cuts very long lines in the middle of a word
     try:
         out = subprocess.run([exe, "-d", lang, "-l"], input=blob.encode(),
                              capture_output=True, timeout=180).stdout.decode()

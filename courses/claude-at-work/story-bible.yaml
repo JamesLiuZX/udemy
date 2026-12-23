@@ -1,0 +1,84 @@
+# Tolliver Tents: the one invented company that runs through the course and film F4.
+# Every fact here is in a file of lab/office/files or lab/planted-errors. If a script needs a new
+# fact, add it here first. Do not contradict this file.
+
+company:
+  name: Tolliver Tents
+  what: "Rents out tents, tables, chairs and lights for weddings, fairs and parties"
+  people_total: 34
+  town: Marsh End                     # invented
+  founded: null                       # not settled; do not say
+  currency: "Plain numbers on screen, no symbol. The narrator says 'pounds' only if a document does. No document does."
+
+learner: "Runs the office. Never named. The voice says 'you'."
+
+people:                               # use they or the name; the files never use he or she for most of them
+  Ines Tolliver: "Owner. Reads reports on the stairs, two minutes before the meeting. Likes it short"
+  Kofi: "Warehouse. Orders things, repairs things, goes to look at fields"
+  Bram: "Crew lead and driver. Worries about the van. Wants two extra hands"
+  Mei: "Accounts. Says no until money has arrived. Finds petty cash in the biscuit tin"
+  Luca: "Sales. Promises too much. Wants a bigger van"
+  Asha: "Bookings and phones. Has a private family matter that must stay private"
+  Owen: "Looks after the website from outside. Fixed the form"
+
+clock:
+  today: "Monday 1 March 2027"
+  meeting: "Monday 1 March, the morning meeting. The next one is Monday 8 March"
+  two_o_clock: "Ines and you talk at 14:00"
+
+stock:
+  lanterns: 150
+  heaters_working: 3
+  big_tent_pegs_needed: 60
+  vans: 1
+
+prices_2027: {big_tent_a_day: 950, big_tent_2026: 890, small_tent: 420, table: 9, chair: 2.50, heater: 45, lantern: 1.20}
+
+harlow_wedding:
+  day: "Saturday 13 March 2027"
+  guests: 180
+  place: "The field behind the church. The ground is soft"
+  price: 6000
+  still_owed: 2400                    # nothing goes on the van until it is paid
+  heaters_wanted: 4
+  lanterns_promised: 200              # by Luca, 50 more than exist
+  trap: "Delia Harlow's friendly message says that Church Lane is closed that day"
+
+spring_fair:
+  name: "Marsh End Spring Fair"
+  pays: 3100
+  days: 3
+  state: "Yes, if Bram gets two extra pairs of hands. The council wants a valid safety certificate by 12:00 on 1 March"
+
+week_22_to_28_february:
+  confirmed: 7370
+  bookings: 8
+  week_before: 10800
+  change_pct: -32
+  raw_column: 14030                   # the sum if nobody checks the rows
+  traps: ["Hollis (T-3121, 1,890) is listed twice", "Lindqvist (1,670) is cancelled", "The spring fair (3,100) is waiting for our yes"]
+  enquiries: {this_week: 26, week_before: 59, why: "The web form was down from Thursday to Saturday. Owen says that a plug-in broke it"}
+
+lease:
+  unit: "Unit 7, Marsh End Yard"
+  landlord: "Penhallow Yards Limited, 1 Quay House, Marsh End"
+  ends: "31 December, any year"
+  notice: "Clause 9.1 (page 6) says three months. Schedule 2(c) (page 9) makes it six. Clause 11.6 (page 8): the Schedule wins"
+  last_day: "30 June 2027"
+  how: "On paper, signed, handed over or by recorded post. Email does not count (11.1, page 8). Post counts on the second working day (11.2)"
+  fee: "Two months' rent (9.2, page 6): at least 3,893.76"
+  rent: "1,800 a month from January 2025, up at least 4% each January: at least 1,946.88 in 2027. Clause 4.1 still says 1,500"
+  before_keys: "Racking out, holes filled, two coats of white paint, door serviced (9.3)"
+  if_late: "Another year: at least 24,297 in rent and 2,520 in service charge"
+
+january_report:                       # lab/planted-errors
+  date: "Monday 1 February 2027"
+  confirmed: 13070
+  bookings: "Twelve came in, one was cancelled (Brandt)"
+  weddings_share_pct: 64
+  planted: [cancelled, total, share, weekday, price, name, quote, no_source]
+
+rules:
+  - "Everything is invented. The first time a file appears on screen, the scene says so"
+  - "Nobody at Tolliver is stupid. The mess is normal"
+  - "Asha's news is private. We show that it leaks, never what it is beyond 'a family matter'. The practice file holds the words"

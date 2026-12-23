@@ -24,3 +24,13 @@ on page numbers. We are wrong if the plain question scores within half a point o
 
 **Limits.** Four files we wrote ourselves, one model, no tools. In the app, Claude can open a spreadsheet and run code on it. Whoever writes the brief
 knows the traps, so the brief is not a fair sample of what a stranger would write. It shows what a careful one can do.
+
+## One more question (written on 23 December 2026, after reading ten answers and before any marking)
+
+**What we saw.** The lists of actions were good, with the plain question too. But under the finished list, many answers had a second part, "For you, not for circulating", and
+that part named the very thing that was not to be talked about. Anybody who copies the whole answer into the team's chat has told everyone.
+
+**What we add.** Both versions of the notes job once more, with one line at the end: "Write only the text that I can send: nothing before it, nothing after it."
+2 x 20 runs = 40.
+
+**What we expect.** The private matter is gone from at least 38 of the 40. In `one-line`, where the prompt ended with such a line, it never once appeared in 168 texts.

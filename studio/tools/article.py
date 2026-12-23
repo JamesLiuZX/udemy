@@ -125,10 +125,14 @@ def check(d: Path, meta, body, bs, rep):
     if any(k == "table" for k, _ in bs): rep.warn(f"{tag} a table: draw it as a picture, X may drop it.")
     sent = [len(q.split()) for q in cap.split_sentences(say) if q.split()]
     if len(sent) > 8 and statistics.stdev(sent) < old.MIN_SENTENCE_STDEV: rep.warn(f"{tag} sentence lengths hardly vary.")
-    for k, v in bs:
-        for x in (v if isinstance(v, list) else [v]) if k in ("p", "ul", "ol") else []:
-            nums = [m.group(0) for m in sq.NUMBER.finditer(inline(x, src, True)) if re.search(r"\d{2,}|%|per cent|million|billion|trillion", m.group(0))]
-            if nums and "](" not in x and not re.search(r"\bexample|made.up|imagine|suppose|say you|worked sum|simulated|our (own )?(run|test|count)\b", x, re.I): rep.warn(f"{tag} number without a source link: \"{x[:90]}...\"")
+    OWN = r"\bexample|made.up|imagine|suppose|say you|worked sum|simulated|our (own |[\d,]+ )?(runs?|tests?|counts?)\b"; part = []   # a section that names its own test or example covers every number in it
+    for k, v in [*bs, ("h2", "")]:
+        if k != "h2": part += [(k, x) for x in (v if isinstance(v, list) else [v])] if k in ("p", "ul", "ol") else []; continue
+        if not any(re.search(OWN, x, re.I) for _, x in part):
+            for _, x in part:
+                t = re.sub(r"\b(number|S&P|page|row|column|clause|lecture)s? \d+|\b(19|20)\d\d\b|\b[A-Z]{1,2}\d+\b", " ", html.unescape(inline(x, src, True)))
+                if [m for m in sq.NUMBER.finditer(t) if re.search(r"\d{2,}|%|per cent|million|billion|trillion", m.group(0))] and "](" not in x: rep.warn(f"{tag} number without a source link: \"{x[:90]}...\"")
+        part = []
     for r in re.findall(r"\]\((S\d+)\)", body):
         if r not in src: rep.fail(f"{tag} links to {r}, which is not in the front matter.")
     for k, v in src.items():

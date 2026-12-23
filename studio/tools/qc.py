@@ -123,6 +123,7 @@ def report(rep):
 
 def run_course(path: Path, release=False):
     rep = old.Report(); course = yaml.safe_load((path / "course.yaml").read_text(encoding="utf-8")); old.check_policy(course, rep); done = []
+    if "[INSTRUCTOR-INPUT" in str(course.get("description", "")): rep.fail("the landing copy still has an open [INSTRUCTOR-INPUT] marker. Only James can fill it.")
     if len(str(course.get("title", ""))) > 60: rep.fail(f"title is {len(course['title'])} characters; Udemy allows 60.")
     if len(str(course.get("subtitle", ""))) > 120: rep.fail(f"subtitle is {len(course['subtitle'])} characters; Udemy allows 120.")
     folders = {p.name.split("-")[0]: p for p in sorted((path / "lectures").iterdir()) if p.is_dir()} if (path / "lectures").exists() else {}

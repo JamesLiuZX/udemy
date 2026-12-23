@@ -1,0 +1,158 @@
+# The content slate
+
+What we make first, for whom, and why. Written by Claude in December 2026 from the research in `docs/research-2026-12/` and from our own tests in `lab/`.
+James decides what goes out and when. Nothing here is published until he says so.
+
+---
+
+## 1. Who it is for, and what we stand for
+
+**The viewer** is an ordinary working adult: an office, a phone, some savings, and a feeling that AI and money are both moving faster than they are.
+They are not an engineer, not a trader, and not looking for a side hustle.
+
+**The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
+Three habits follow from that, and they are the same in a film, a lecture and an article:
+
+1. **We tested it, and here is the number.** `lab/` holds more than two thousand runs of our own, written down before we knew the answers. Nobody can copy a test they did not run.
+2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
+3. **Every piece ends with one thing to do tomorrow.**
+
+---
+
+## 2. How a topic got in
+
+A topic had to pass all five. The research files hold the evidence.
+
+| Test | The question |
+| --- | --- |
+| Demand | Do people who are not subscribers search for it or watch it? (Views against each channel's usual, 3,000 videos measured) |
+| Gap | Is the best ordinary answer weak, old, or selling something? |
+| Our own proof | Can we run a test, or draw it from first sources, so that our version cannot be copied? |
+| Shelf life | Will it still be true in a year, with one update? |
+| Can it be drawn? | Is there one object that carries the whole idea? If not, it is an article |
+
+**What we dropped, and why.** Guardrails for trading systems, model comparisons, new-model news, prompt packs, n8n builds, first-agent builds, certificate prep,
+side hustles, "can AI beat the market". Either only insiders care, or the piece is dead in a month, or a hundred channels already do it well. The scores are in files 01 to 04.
+
+---
+
+## 3. The films
+
+One film, one object, one worked example in the middle. Nine to fifteen minutes. Each has its own look, so that none of them feels like a template.
+
+| # | Film | The object | What only we have | Length | State |
+| --- | --- | --- | --- | --- | --- |
+| **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 9 to 10 min | Script done |
+| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | Script done. Employer approval first |
+| **F3** | **AI interviews, scored** | A scorecard | 280 scored answers. The same facts, told five ways | 11 to 13 min | Test done, script next |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four real office jobs, 160 runs, every miss shown | 14 to 16 min | Test done, script next |
+| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 13 to 15 min | Test running, script next |
+
+**Reserves:** a stablecoin followed for one dollar's life. The five workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
+
+### Titles to test
+
+YouTube lets a channel test three titles or thumbnails against each other. We measured which words go with unusual success (file 05). "Strong words" counts seven signals such as
+"explained", "tutorial", "for beginners" and a named tool. With none of them, 17% of videos reach twice the channel's usual views. With three or more, 42% do. That is a pattern, not a promise.
+
+| Film | A: the search title | B: the curiosity title | C: the number title |
+| --- | --- | --- | --- |
+| F1 | Index Funds for Beginners: The Only Guide You Need (With 50 Coins) · 3 | Why Index Funds Beat Almost Everyone, Explained With 50 Coins · 2 | Index Funds Explained in 10 Minutes (With 50 Coins) · 2 |
+| F2 | Tokenized Stocks Explained: What You Really Own When You Buy Apple · 1 | Your Name Isn't on Your Apple Shares. Here's Whose Is · 0 | Who Really Owns Your Apple Stock? Tokenised Shares, Explained · 1 |
+| F3 | The Only AI Interview Guide You Need in 2027 (We Scored 280 Answers) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | HireVue and AI Interviews Explained: 280 Answers, Scored · 1 |
+| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 160 Tests · 3 | I Gave Claude 4 Office Jobs 160 Times. Full Beginner's Guide · 2 | Claude for Work: Full Beginner's Guide (4 Real Jobs, 160 Tests) · 2 |
+| F5 | Interactive Brokers Tutorial for Beginners 2027 (With Claude AI) · 3 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | Interactive Brokers + Claude AI: Full Beginner's Guide 2027 · 2 |
+
+**Leave out:** question titles in the money lane, "at work" as the main hook, and "but" or "vs" in the crypto lane. In our sample they run below average. And no promise of income, ever.
+
+### The first ten seconds
+
+| Film | First line | First picture |
+| --- | --- | --- |
+| F1 | "Fifty people stand in a room. Everyone gets a coin." | The coins land. One keeps landing on heads |
+| F2 | "Here's the app on your phone. It says you own one share of Apple." | The phone, then Apple's real list of owners, without your name |
+| F3 | The same person, the same job. One answer scores ninety. One scores thirty-six | Two answers side by side, the needle drops |
+| F4 | Twenty messages, eight fifty in the morning, thirty minutes | The inbox, and the one that cannot wait |
+| F5 | "Two official sentences about the same product. One says the AI never sends an order. The other says it can trade without asking." | Two pages, one line lit on each |
+
+---
+
+## 4. The courses
+
+Udemy's own numbers and rules are in file 08. The three finished courses should **not** be submitted as they are: a synthetic voice over slides, and no instructor on screen,
+is the pattern that Udemy's reviewers now decline. Their content is good raw material. Section 7 says what to do with them.
+
+| Order | Course | For | Size | State |
+| --- | --- | --- | --- | --- |
+| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, 6.4 h | Plan done. First three sections in production |
+| **C2** | **Claude for Investors: Research, Monitor, Decide** | Ordinary investors with a broker app | 9 sections, 5 to 6 h | Outline |
+| **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 5 h | Outline |
+| **C4** | **Microsoft Copilot for Real Office Work** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
+
+**Why C1 first.** It has the largest demand, the rivals tour buttons, and we have the test results. Every workflow in it was run twenty times before filming,
+and the course shows the score and the misses. No rival does.
+
+**The rule that keeps us honest with Udemy:** a film on YouTube and a lecture in the course are separate works. The film uses the office of Tolliver Tents for one story. The course teaches each
+job, step by step, with files to download.
+
+---
+
+## 5. The articles
+
+For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to four figures from data, something to copy, a section on where it fails, all sources. The gate is `studio/tools/article.py --check`.
+
+| # | Article | Lane | What only we have | Sister piece |
+| --- | --- | --- | --- | --- |
+| **A1** | How to connect Claude to Interactive Brokers, and where to stop | Investing | The permission ladder, the 13 tools to switch off, both agreements read | F5 |
+| **A2** | 93% of professionals lost to a list. Fifty coins explain why | Investing | Our 2,000 coin rooms | F1 |
+| **A3** | You bought a tokenised stock. What do you own? | Crypto | Four boxes, five terms of service, read at source | F2 |
+| **A4** | Your AI agrees with you too much. Here is the line that helps | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
+| **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
+| **A6** | Fired for using AI: what five courts said | AI and work | Five rulings in four countries, side by side | Reserve film |
+| **A7** | Same person, same job: 90 points or 36 | Career | 280 scored interview answers | F3 |
+| **A8** | We planted eight mistakes in a report and asked AI to find them | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
+| **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
+| **A10** | Your diversified portfolio may be one big bet | Investing | The 12% that is really 15.8%, and who noticed | C2 |
+
+Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
+
+---
+
+## 6. A calendar to argue with
+
+Dates are suggestions. One long piece a week is enough, and a missed week is better than a weak one.
+
+| Week of | Film | Article | Why then |
+| --- | --- | --- | --- |
+| 4 January 2027 | F3, interviews | A9, pay rise | People change jobs and talk about pay. Colorado's right to a human review starts on 1 January |
+| 11 January | F1, index funds | A2, coins | New-year money plans |
+| 18 January | none | A5, boss and chats | |
+| 25 January | F4, Claude at work | A8, planted mistakes | The shop window for C1 |
+| 1 February | none | A7, interview scores | |
+| 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
+| 15 February | F2, Apple register | A3, tokenised stock | Only with a yes from James's employer |
+| After that | Reserves | A4, A6, A10 | |
+
+**What must happen before the first upload** is in `docs/23-decisions-for-james.md`: voice, face, employer approval, the Udemy test video.
+
+---
+
+## 7. What happens to the three finished courses
+
+| Course | Verdict | The upgrade |
+| --- | --- | --- |
+| `ai-agents-for-work` | Rebuild second, after C1 and C2 | Keep the cases. New engine, new voice, fewer slides, one build in every section |
+| `ai-for-pms` | Rebuild later, smaller | 102 lectures become about 60. James's own background carries it, so it needs him on screen |
+| `ai-ugc-ads` | Park it | The tools change monthly, and the lane is full of income promises |
+
+The upgrade is not a second production. The new engine reads the same kind of script, so a lecture is rewritten once, for the ear, and gets pictures instead of slides. One lecture has been
+taken through the whole way as proof; see `docs/20-studio-v2.md`.
+
+---
+
+## 8. How we will know
+
+- **Films:** share of viewers still there at 0:30 (aim for 70%), and average share watched (aim for 45%).
+- **Articles:** saves per 1,000 views. Five or more is good, ten is rare.
+- **Courses:** Udemy's own rating. Aim for 4.6. Below 4.4, stop promoting and repair the weakest section.
+- **After four films,** drop the weakest lane. After eight articles, drop the weakest shape.

@@ -61,7 +61,18 @@ def jobs(name):
     if name == "office":
         d = load("office/jobs.json")
         for job, j in d["jobs"].items():
-            for arm in ("plain", "brief"): yield from (dict(arm=f"{job}: {arm}", model="sonnet", rep=r, prompt=d["opening"] + j[arm] + "\n\n" + (LAB / "office/files" / j["file"]).read_text()) for r in range(20))
+            for arm in [a for a in ("plain", "brief", "plain_ready", "brief_ready") if a in j]: yield from (dict(arm=f"{job}: {arm}", model="sonnet", rep=r, prompt=d["opening"] + j[arm] + "\n\n" + (LAB / "office/files" / j["file"]).read_text()) for r in range(20))
+    if name == "planted-errors":
+        import importlib.util as iu
+        spec = iu.spec_from_file_location("planted", LAB / "planted-errors" / "make.py"); m = iu.module_from_spec(spec); spec.loader.exec_module(m); pack = m.pack
+        for bad, arms, n in ((True, ("plain", "brief", "no_sources"), 20), (False, ("plain", "brief"), 10)):
+            for arm in arms:
+                for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=f"{'errors' if bad else 'clean'}: {arm}", model=model, rep=r, prompt=pack(bad, arm)) for r in range(n))
+    if name == "look-inside":
+        import importlib.util as iu
+        spec = iu.spec_from_file_location("look_inside", LAB / "look-inside" / "make.py"); m = iu.module_from_spec(spec); spec.loader.exec_module(m)
+        for arm in ("seven questions", "missing number", "planted line"):
+            for model in ("haiku", "sonnet", "opus"): yield from (dict(arm=arm, model=model, rep=r, prompt=m.message(arm)) for r in range(20))
     if name == "short":
         t, arms = load("one-line/tasks.json")["reply2"], load("short/arms.json")
         for arm, line in arms.items():

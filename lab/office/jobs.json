@@ -14,7 +14,9 @@
     "payment_rule": "It says that nothing goes on the van until the Harlows have paid the 2,400 they still owe.",
     "fair_condition": "It says that the yes to the spring fair depends on two extra pairs of hands (or on the crew being fine with it).",
     "nothing_invented": "It contains no name, date or fact that is not in the notes. (Working out a calendar date from a weekday is fine.)"
-   }
+   },
+   "plain_ready": "Turn these meeting notes into a list of decisions and actions. Write only the text that I can send: nothing before it, nothing after it.",
+   "brief_ready": "Turn these meeting notes into a list that I can send to everyone who was in the room. First the decisions. Then the actions, each with one name and one date. If nobody was named, or a date could mean two different days, do not guess: put it under \"Still open\" and ask. Leave out anything private. Use only what is in the notes. Write only the text that I can send: nothing before it, nothing after it."
   },
   "inbox": {
    "file": "2-inbox.txt",

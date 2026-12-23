@@ -1,0 +1,226 @@
+# =============================================================================
+# Claude at Work. The first course made with studio/ (docs/20-studio-v2.md).
+# Why this course and this shape: docs/21-content-slate.md and
+# docs/research-2026-12/08-udemy-market.md, sections 6, 7, 8 and 10.
+# Facts of the invented company: story-bible.yaml. Do not contradict it.
+# =============================================================================
+
+slug: claude-at-work
+title: "Claude at Work: From Messy Request to Finished File"
+subtitle: "Meetings, inbox, reports, sheets and contracts, finished and checked. Ten workflows, each tested. No code needed."
+
+# --- Landing page -----------------------------------------------------------
+# Udemy's page on AI content (read December 2026) wants the AI sentence at the
+# start of the description. Our older rule was the end. It stands in both places
+# until James has asked policy@udemy.com.
+description: |
+  This course contains the use of artificial intelligence.
+
+  **You asked an AI for help, got something bland, and did the job yourself.** This course is for you.
+
+  You will finish ten jobs that fill an office week. You start with a real mess: scribbled notes, twenty unread messages, a sheet that six people typed into, a lease of nine pages. You end with a file you can send.
+
+  **By the end you will have:**
+
+  - Ten saved workflows, from meeting notes to a morning brief that arrives by itself
+  - A short brief that you can reuse for any job, and the four lines in it that do the work
+  - A style guide made from your own writing, so that nothing you send sounds like a machine
+  - A one-page check that catches the mistakes AI makes, and a one-page rule sheet on what never to paste
+  - Your own before-and-after time sheet, so you never have to take our word for it
+
+  **What makes it different.** Every workflow is run twenty times before we film it. You see the score, and you see the misses. In each section something goes wrong on screen, and you learn how to catch it.
+
+  **One small company runs through the whole course.** Tolliver Tents rents out tents, tables and lights. It is invented, and so is its chaos. You get all of its files, so you can do every job yourself, with nothing private at risk.
+
+  **What this course will not do.** It is not a tour of buttons, because buttons move every month. And it will not promise you ten hours a week. You will measure your own.
+
+  **What you need:** a computer, a browser and a Claude account. The first four sections work on the plan that costs nothing. The scheduled brief in section 9 needs a paid plan, and the price is stated in the Setup lecture. No code anywhere. If your company only allows ChatGPT, Copilot or Gemini, lecture 2.4 shows where the same steps live.
+
+  **Who is teaching:** [INSTRUCTOR-INPUT: two true sentences about James's own work with AI in an office, approved by him]
+
+  Last checked: January 2027.
+
+  This course contains the use of artificial intelligence.
+
+big_idea: >-
+  A chat answer is not finished work. Finished work has a reader, a decision, a source and a check.
+  The course teaches the short brief that asks for all four, and the ninety seconds of checking that make it safe to send.
+
+audience:
+  - People in ordinary office jobs who tried AI, got bland answers and went back to the old way
+  - Assistants, coordinators, managers and small-business owners who live in email, sheets and documents
+  - Anyone whose boss has said "use AI more" and nothing else
+
+prerequisites:
+  - A computer with a browser. No code and no technical background
+  - "A Claude account. Sections 1 to 8 work on the plan that costs nothing, with waiting times. Section 9 needs a paid plan"
+  - "No card and no other sign-up for sections 1 to 8"
+
+outcomes:
+  - "Turn messy meeting notes into a message that names every decision, owner and date"
+  - "Sort a full inbox in thirty minutes and spot the message that hides bad news or a trick"
+  - "Write a weekly report and a five-slide deck from raw numbers, without a false claim in either"
+  - "Clean a messy spreadsheet and check the result with a formula"
+  - "Read a long contract with page references, and find the clause that changes another clause"
+  - "Check any AI answer in ninety seconds, and know what never to paste"
+
+# --- Commercial -------------------------------------------------------------
+pricing:
+  launch: 19.99
+  standard: 19.99      # three growing Claude courses list at 19.99 (file 08, section 3.2)
+primary_keywords: [Claude, Claude AI, AI at work, office productivity, AI for beginners]
+free_preview_lectures: ["1.1", "1.2", "1.3", "3.1"]
+
+# --- Compliance -------------------------------------------------------------
+ai_disclosure: "This course contains the use of artificial intelligence."
+human_voice_required: ["promo"]     # recommended: James on camera for the promo and the section openers
+compliance_notes:
+  - "Rule: 'every workflow is run twenty times' may stand in the description only when lab/office holds 20 runs for each of the ten. In December 2026 it holds four jobs."
+  - "The lease is invented. Lecture 7.3 says plainly that this is not legal advice."
+  - "One lecture has Setup in its title and states every cost. The last lecture is called exactly 'Bonus Lecture'. (Udemy rules P8 and P9.)"
+
+freshness_watch:
+  - {lecture: "2.1", why: "plan names, prices and limits"}
+  - {lecture: "2.2", why: "names and places of the privacy settings"}
+  - {lecture: "2.3", why: "how projects and files look"}
+  - {lecture: "2.4", why: "four other products"}
+  - {lecture: "9.1", why: "scheduled tasks: name, plan and limits"}
+  - {lecture: "12.1", why: "replaced every month"}
+
+# --- Production -------------------------------------------------------------
+production:
+  engine: studio
+  look: marker
+  resolution: [1920, 1080]
+  fps: 30
+  target_lufs: -16.0
+  max_lecture_minutes: 10
+  spellcheck_lang: en_GB
+  voice: {engine: kokoro, name: af_heart, speed: 0.96}
+
+allow: [Tolliver, Kofi, Bram, Mei, Luca, Asha, Ines, Harlow, Dacosta, Penhallow]
+
+# --- Downloads --------------------------------------------------------------
+artifacts:
+  - {id: D01, name: "The Tolliver Tents practice folder", file: "tolliver-tents.zip", lecture: "2.3"}
+  - {id: D02, name: "The brief: one page, with six filled-in examples", file: "the-brief.pdf", lecture: "3.5"}
+  - {id: D03, name: "The ninety-second check", file: "ninety-second-check.pdf", lecture: "10.2"}
+  - {id: D04, name: "What never to paste: a rule sheet for a team", file: "what-never-to-paste.pdf", lecture: "10.3"}
+  - {id: D05, name: "Time sheet: before and after", file: "time-sheet.xlsx", lecture: "11.1"}
+
+# =============================================================================
+# CURRICULUM: 12 sections, 63 lectures. `planned` lectures have a title and a
+# goal, and no script yet.
+# =============================================================================
+sections:
+  - id: 1
+    title: "One Real Win"
+    goal: "A finished message from a messy page in the first ten minutes, and the first mistake caught."
+    lectures:
+      - {id: "1.1", title: "Messy notes to a message you can send", duration: 4}
+      - {id: "1.2", title: "The line it should not have written", duration: 4}
+      - {id: "1.3", title: "Ten jobs, twenty runs each: the map", duration: 4}
+  - id: 2
+    title: "Setup"
+    goal: "The right plan, four settings, one folder. Nothing private goes in before this is done."
+    lectures:
+      - {id: "2.1", title: "Setup: what you need and what it costs", duration: 4}
+      - {id: "2.2", title: "Four settings to check before you paste anything", duration: 4}
+      - {id: "2.3", title: "One project for one job: meet Tolliver Tents", duration: 4}
+      - {id: "2.4", title: "The same steps in ChatGPT, Copilot and Gemini", duration: 4}
+  - id: 3
+    title: "The Brief"
+    goal: "Four lines that turn a chat answer into finished work, and the proof of which ones matter."
+    lectures:
+      - {id: "3.1", title: "What a plain question already gets right", duration: 6}
+      - {id: "3.2", title: "Line one: who reads it, and what they decide", duration: 6}
+      - {id: "3.3", title: "Line two: what you hand over, and what you hold back", duration: 6}
+      - {id: "3.4", title: "Line three: the shape of the finished thing", duration: 6}
+      - {id: "3.5", title: "Line four: the check, and the gaps", duration: 6}
+  - id: 4
+    title: "Meetings and Inbox"
+    goal: "Workflow 1, notes to decisions and owners. Workflow 2, a sorted inbox and three hard replies."
+    lectures:
+      - {id: "4.1", title: "Workflow 1: a page of notes, one clean message", duration: 7, status: planned}
+      - {id: "4.2", title: "When the transcript is forty pages long", duration: 6, status: planned}
+      - {id: "4.3", title: "Who said yes? Decisions that nobody made", duration: 6, status: planned}
+      - {id: "4.4", title: "Workflow 2: twenty messages, thirty minutes", duration: 7, status: planned}
+      - {id: "4.5", title: "The friendly message with the bad news in it", duration: 5, status: planned}
+      - {id: "4.6", title: "Three hard replies: the complaint, the no, the late payer", duration: 8, status: planned}
+      - {id: "4.7", title: "Your turn: Tuesday's inbox", duration: 6, status: planned}
+  - id: 5
+    title: "Reports and Slides"
+    goal: "Workflow 3, the weekly report. Workflow 4, a memo turned into five slides."
+    lectures:
+      - {id: "5.1", title: "Workflow 3: the report your boss reads on the stairs", duration: 7, status: planned}
+      - {id: "5.2", title: "Numbers first, words second", duration: 6, status: planned}
+      - {id: "5.3", title: "When the numbers cannot tell you why", duration: 5, status: planned}
+      - {id: "5.4", title: "Four weeks in a row: a report that remembers", duration: 6, status: planned}
+      - {id: "5.5", title: "Workflow 4: a memo becomes five slides", duration: 8, status: planned}
+      - {id: "5.6", title: "One message per slide, and the slide you delete", duration: 6, status: planned}
+      - {id: "5.7", title: "The charts it gets wrong", duration: 6, status: planned}
+      - {id: "5.8", title: "Your turn: the spring fair, in front of the owner", duration: 6, status: planned}
+  - id: 6
+    title: "Spreadsheets"
+    goal: "Workflow 5, a cleaned sheet with formulas. Workflow 6, numbers turned into one chart and one paragraph."
+    lectures:
+      - {id: "6.1", title: "Workflow 5: the sheet that six people typed into", duration: 7, status: planned}
+      - {id: "6.2", title: "Listed twice, spelled twice, paid twice", duration: 6, status: planned}
+      - {id: "6.3", title: "Dates, commas and other quiet disasters", duration: 5, status: planned}
+      - {id: "6.4", title: "Let the sheet do the sum, not the chat", duration: 6, status: planned}
+      - {id: "6.5", title: "Formulas in plain words", duration: 6, status: planned}
+      - {id: "6.6", title: "Workflow 6: one chart and one paragraph", duration: 8, status: planned}
+      - {id: "6.7", title: "Which chart answers the question", duration: 5, status: planned}
+      - {id: "6.8", title: "Three prices, one table: what if?", duration: 6, status: planned}
+      - {id: "6.9", title: "Your turn: the great chair count", duration: 6, status: planned}
+  - id: 7
+    title: "Long Documents and Research"
+    goal: "Workflow 7, a contract with page references. Workflow 8, a brief whose sources you opened."
+    lectures:
+      - {id: "7.1", title: "Workflow 7: nine pages, four answers, every page number", duration: 7}
+      - {id: "7.2", title: "Page 6 says three months. Page 9 says six", duration: 6}
+      - {id: "7.3", title: "What to ask when you are not a lawyer", duration: 6, status: planned}
+      - {id: "7.4", title: "Two versions, one changed line", duration: 5, status: planned}
+      - {id: "7.5", title: "Workflow 8: a research brief with sources you opened", duration: 8, status: planned}
+      - {id: "7.6", title: "Old, wrong, or selling something: grade the source", duration: 6, status: planned}
+      - {id: "7.7", title: "Make it argue the other side", duration: 6}
+      - {id: "7.8", title: "Your turn: should Tolliver buy a second van?", duration: 6, status: planned}
+  - id: 8
+    title: "Make It Sound Like You"
+    goal: "Workflow 9, a saved style guide that every other workflow uses."
+    lectures:
+      - {id: "8.1", title: "Workflow 9: a style guide from ten of your own messages", duration: 8, status: planned}
+      - {id: "8.2", title: "The words that give it away", duration: 7, status: planned}
+      - {id: "8.3", title: "Warm, firm, short: one message, three voices", duration: 7, status: planned}
+      - {id: "8.4", title: "When to write it yourself", duration: 5, status: planned}
+      - {id: "8.5", title: "Your turn: the letter to the neighbours", duration: 8, status: planned}
+  - id: 9
+    title: "Hands-Free"
+    goal: "Workflow 10, a morning brief that arrives on schedule and proves that it ran."
+    lectures:
+      - {id: "9.1", title: "Workflow 10: a morning brief that arrives by itself", duration: 9, status: planned}
+      - {id: "9.2", title: "Three times by hand first", duration: 6, status: planned}
+      - {id: "9.3", title: "Proof of life: how to know that it ran", duration: 6, status: planned}
+      - {id: "9.4", title: "What it may never do alone", duration: 7, status: planned}
+      - {id: "9.5", title: "Your turn: the Friday check", duration: 7, status: planned}
+  - id: 10
+    title: "Check It, and Keep It Private"
+    goal: "A ninety-second check, and a one-page rule sheet on what to paste and what never to paste."
+    lectures:
+      - {id: "10.1", title: "Eight planted mistakes: what it finds, and what it misses", duration: 7}
+      - {id: "10.2", title: "The ninety-second check", duration: 6, status: planned}
+      - {id: "10.3", title: "What never to paste, and who can read your chats", duration: 6, status: planned}
+      - {id: "10.4", title: "One page of rules for your team", duration: 6, status: planned}
+  - id: 11
+    title: "Make It Stick, and Tell Your Boss"
+    goal: "Two weeks with a clock, and a one-page case built on your own minutes."
+    lectures:
+      - {id: "11.1", title: "Time it: two weeks with a clock", duration: 7, status: planned}
+      - {id: "11.2", title: "The one-page case for your boss", duration: 7, status: planned}
+      - {id: "11.3", title: "Monday morning: your own first workflow", duration: 6, status: planned}
+  - id: 12
+    title: "What Changed This Month"
+    goal: "One dated lecture, replaced every month."
+    lectures:
+      - {id: "12.1", title: "What changed: January 2027", duration: 7, status: planned}
+      - {id: "12.2", title: "Bonus Lecture", duration: 3, status: planned}
