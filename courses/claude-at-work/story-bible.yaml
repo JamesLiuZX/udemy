@@ -49,6 +49,10 @@ spring_fair:
   pays: 3100
   days: 3
   state: "Yes, if Bram gets two extra pairs of hands. The council wants a valid safety certificate by 12:00 on 1 March"
+  when: "Friday 23 to Sunday 25 April 2027"            # lecture 7.7, file 7-spring-fair.txt
+  wants: "The big tent and 20 tables for three days. At list price that is 3,390, so the fair pays 290 less"
+  against: ["The big tent is gone for a whole weekend in April", "Two of the crew were off sick last Friday", "The van is making its noise again"]
+  unknown: ["What two extra people cost for three days", "Whether the Costa wedding wants the big tent on Saturday 24 April (they asked, nothing is agreed)"]
 
 week_22_to_28_february:
   confirmed: 7370

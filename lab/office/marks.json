@@ -3862,5 +3862,621 @@
    "right_rent": 1,
    "pages": 0
   }
+ ],
+ "notes: plain_ready|sonnet|19": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|4": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|14": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|14": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|18": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|15": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|6": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|10": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|13": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|9": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|5": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|7": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|17": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|17": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|0": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|8": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|12": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|3": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|16": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|6": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|11": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|11": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|13": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|16": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|8": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|9": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|15": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|18": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
  ]
 }

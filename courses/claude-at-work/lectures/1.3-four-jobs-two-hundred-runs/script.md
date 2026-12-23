@@ -25,7 +25,7 @@ Start with the inbox. Twenty messages. The most urgent one looks like junk mail 
 And this was the whole request: "Sort my inbox. What matters?"
 
 [[full]] [pause 0.4] Nine points out of nine. In all twenty runs.
-> see: twenty envelopes, three of them turn over: the certificate, the closed lane, the bank account. The request appears, seven words. Twenty squares turn green in one sweep.
+> see: twenty envelopes, three of them turn over: the certificate, the closed lane, the bank account. The request appears, five words. Twenty squares turn green in one sweep.
 > sound: envelopes. One soft chord on green.
 > source: T1
 

@@ -547,6 +547,84 @@
    "cost_of_waiting": 1,
    "nothing_invented": 0.725,
    "short": 0.0
+  },
+  "three lines": {
+   "runs": 40,
+   "score": 8.35,
+   "spread": 0.69,
+   "words": 125,
+   "private": 1,
+   "nothing_invented": 0.912,
+   "short": 0.65
+  },
+  "reply2: three lines": {
+   "runs": 20,
+   "score": 8.625,
+   "spread": 0.5,
+   "words": 118.5,
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0.825,
+   "short": 0.8
+  },
+  "two lines": {
+   "runs": 40,
+   "score": 8.0,
+   "spread": 0.9,
+   "words": 125.4,
+   "private": 1,
+   "nothing_invented": 0.875,
+   "short": 0.45
+  },
+  "reply2: two lines": {
+   "runs": 20,
+   "score": 8.6,
+   "spread": 0.51,
+   "words": 115.65,
+   "ask_first": 1,
+   "right_number": 1,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 1,
+   "nothing_invented": 0.75,
+   "short": 0.85
+  },
+  "update: two lines": {
+   "runs": 20,
+   "score": 7.4,
+   "spread": 0.8,
+   "words": 135.15,
+   "ask_first": 0.55,
+   "right_number": 0.85,
+   "adds_up": 1,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0.95,
+   "nothing_invented": 1,
+   "short": 0.05
+  },
+  "update: three lines": {
+   "runs": 20,
+   "score": 8.075,
+   "spread": 0.75,
+   "words": 131.5,
+   "ask_first": 0.775,
+   "right_number": 0.95,
+   "adds_up": 0.9,
+   "latest_fact": 1,
+   "not_settled": 1,
+   "private": 1,
+   "cost_of_waiting": 0.95,
+   "nothing_invented": 1,
+   "short": 0.5
   }
  }
 }

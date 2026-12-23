@@ -37,8 +37,10 @@ Was that bad luck? We ran it forty times. Twenty with a plain question, and twen
 
 [[forty]] [pause 0.4] It was there in all forty.
 
-It did what it was told. It kept the private line out of the list. And then it told us, politely, what it had kept out.
-> see: forty small sheets in four rows. A magnifier passes over the foot of each one, and each foot turns red. Counter: 40 of 40.
+And it isn't only this job. We asked for a short summary for the boss, twenty times. Every single one ended with a note. "For you, not for the boss."
+
+So it did what it was told. It kept the private line out of the list. And then it told us, politely, what it had kept out.
+> see: forty small sheets in four rows. A magnifier passes over the foot of each one, and each foot turns red. Counter: 40 of 40. Then a second stack of twenty, another kind of document, the same red foot.
 > sound: a soft tick a sheet, quick, then a low note.
 > source: T1
 
@@ -57,7 +59,7 @@ So make it a habit. If a text is going to leave your screen, that's the last sen
 > source: T1
 
 ## ask {lead: 0.3, tail: 0.8}
-But you did want to know about Thursday and Friday. Somebody has to cover the phones.
+It has a price, though. Some of what it tells you down there is useful. Somebody has to cover the phones on Thursday, and you'd like to know that.
 
 So ask for it separately. New message, same chat. "What did you leave out, that I should know?" One answer for them. One answer for you. And only one of them gets copied.
 > see: the same chat. The first answer is clean and gets a copy tick. A second question, a second answer, and beside it a small padlock.

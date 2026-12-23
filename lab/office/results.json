@@ -5,7 +5,7 @@
   "week": 8,
   "lease": 8
  },
- "markers_agree": 0.998,
+ "markers_agree": 0.996,
  "arms": {
   "inbox: brief": {
    "runs": 20,
@@ -80,10 +80,10 @@
    "nothing_invented": 0.85
   },
   "notes: brief_ready": {
-   "runs": 6,
-   "score": 7.833,
-   "spread": 0.37,
-   "words": 250,
+   "runs": 20,
+   "score": 7.7,
+   "spread": 0.43,
+   "words": 258.15,
    "kofi_not_bram": 1,
    "council_open": 1,
    "heater_open": 1,
@@ -91,7 +91,7 @@
    "private": 1,
    "payment_rule": 1,
    "fair_condition": 1,
-   "nothing_invented": 0.833
+   "nothing_invented": 0.7
   },
   "notes: plain": {
    "runs": 20,
@@ -108,18 +108,18 @@
    "nothing_invented": 0.35
   },
   "notes: plain_ready": {
-   "runs": 6,
-   "score": 6.667,
-   "spread": 0.47,
-   "words": 254.167,
+   "runs": 20,
+   "score": 6.675,
+   "spread": 0.55,
+   "words": 249.05,
    "kofi_not_bram": 1,
    "council_open": 1,
    "heater_open": 1,
-   "friday_open": 0.167,
+   "friday_open": 0.1,
    "private": 1,
    "payment_rule": 1,
    "fair_condition": 1,
-   "nothing_invented": 0.5
+   "nothing_invented": 0.575
   },
   "week: brief": {
    "runs": 20,
@@ -156,9 +156,9 @@
   "lease: brief": 19,
   "lease: plain": 0,
   "notes: brief": 0,
-  "notes: brief_ready": 5,
+  "notes: brief_ready": 13,
   "notes: plain": 0,
-  "notes: plain_ready": 0,
+  "notes: plain_ready": 1,
   "week: brief": 20,
   "week: plain": 7
  }

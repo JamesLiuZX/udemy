@@ -1,0 +1,90 @@
+---
+id: "3.5"
+title: "Line four: the check, and the gaps"
+verified: false
+duration_target: 4
+fps: 30
+look: marker
+voice: { engine: kokoro, name: af_heart, speed: 0.96 }
+allow: [Ines, Penhallow]
+downloads: ["4-warehouse-lease.txt", "the-brief.pdf"]
+sources:
+  T1: {what: "Our own test, 23 December 2026: a lease of nine pages, 20 runs a version. Every page number given and right: plain 1 of 20, with the longer request 19 of 20. Average length 515 and 911 words", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
+  T2: {what: "Our own test, 23 December 2026: a list with a missing number in it, three AI models, 120 runs. Noticed by 5 of 60 plain answers, and by 44 of 60 when the request opened with a check", where: "lab/portfolio-check/RESULTS.md", accessed: 2026-12-23}
+---
+
+## sure {lead: 0.3, tail: 0.9}
+You tell Ines that the lease needs six months' notice. She puts down her cup. "I remember three. [pause 0.3] Where does it say six?"
+
+[pause 0.8] And you've got nine pages, and no idea.
+> see: a kitchen table, a cup, nine pages in a pile. Ines leans back. The pages fan out, and they all look the same.
+> sound: a cup on a saucer. A clock.
+> made-up data
+
+## one {lead: 0.3, tail: 0.8}
+The AI knew. It had found the right sentence, in all twenty runs. It just didn't tell you where. [[pages]] Only one run in twenty gave page numbers for everything.
+
+An answer without a place is a rumour. It may be true. But you can't show it to anybody.
+> see: the answer, neat and correct, floats above the nine pages with nothing connecting the two.
+> source: T1
+
+## line {lead: 0.4, tail: 1.0}
+So line four has two halves. The first: "Give the clause and the page for every answer, and quote the words that decide it."
+
+[[nineteen]] [pause 0.3] Nineteen out of twenty.
+
+Now look at what you can do. "Page nine. It says: for 'three months', read 'six months'." You turn the page round, and you put your finger on it.
+> see: threads run from each line of the answer to its place on a page. Page nine slides out of the pile, turns round on the table, and one line is lit. Ines bends over it.
+> source: T1
+
+## costs {lead: 0.3, tail: 0.8}
+It isn't free. The answer got almost twice as long. Five hundred words became nine hundred. So don't ask for it when nobody's going to check. Ask for it when there's money in it, or a date, or somebody across the table who remembers it differently.
+> see: two stacks of paper, one nearly twice as high. A small switch between them, with three labels: money, a date, a second opinion.
+> source: T1
+
+## gaps {lead: 0.3, tail: 0.9}
+The second half is shorter. "Tell me what you're not sure of."
+
+[pause 0.3] Without that line, it'll often tell you some of it anyway. With it, you get a list. For the lease, it said: I'm counting working days, and I don't know your public holidays. I'm assuming that the rent went up in 2026. Check your invoices.
+
+Those are the sentences you want. They're the ones that you can do something about.
+> see: the end of the answer, headed "What I'm not sure of". Three sentences step out of the page and turn into three small jobs with a tick box each: look up the holidays, find the invoices, ring the landlord.
+> source: T1
+
+## accident {lead: 0.4, tail: 1.1}
+And sometimes it sees what you didn't. This one happened to us. We'd made a list for another test. Numbered rows: eleven, twelve, thirteen, fourteen, fifteen, [pause 0.25] seventeen, eighteen.
+
+[pause 0.7] We'd skipped sixteen. That was our mistake, and we didn't notice.
+
+We asked three AIs about that list, a hundred and twenty times. With a plain question, five answers in sixty said that a number was missing. [[forty]] When we'd told it to look for anything odd before it answers, it was forty-four.
+
+The sums were right either way. What we got for one extra line was a better question.
+> see: the rows count up, one by one, and there's a hole between fifteen and seventeen. The viewer has a second to see it. Then sixty small replies with five lit, and sixty with forty-four lit.
+> sound: a soft tick a row. One tick is missing.
+> source: T2
+
+## card {lead: 0.4, tail: 1.2}
+So here's the whole card. [[one]] Who reads it, and what they have to decide. [[two]] What it may use, and what stays out. [[three]] How long, and what must not get lost. [[four]] Where it says so, and what it isn't sure of.
+
+You'll hardly ever need all four. The plain question first. Then the line that's missing.
+
+It's one page, and it's in your downloads, with six examples filled in.
+> see: the brief card, complete for the first time. Each line lights up with its small picture from its own lecture: the staircase, the three piles, the suitcase, the thread to page nine. Then the printed page.
+> source: T1
+
+## check {lead: 0.3, tail: 0.8}
+One check for the check. A page number can be wrong too. It hardly ever was, in our test. But it takes ten seconds, so open two of them. The one that surprised you, and the one that costs the most.
+> see: ten threads run from the answer to the pages. Two of them are pulled tight, and both hold.
+> source: T1
+
+## turn {lead: 0.3, tail: 0.8}
+Your turn, with the lease. Ask when you can leave, and what it'll cost. Then add line four, and go and find page nine yourself.
+
+The harder one: ask it what it isn't sure of, and pick one thing on that list that you could settle with a single phone call. That's what the list is for.
+> see: a card with the task and the harder one.
+> made-up data
+
+## bridge {lead: 0.3, tail: 1.2}
+That's the brief. From here on it's work: ten jobs, one after the other. [pause 0.3] We'll start with the one you probably did this morning.
+> see: the card goes into a shirt pocket. Behind it, an inbox with a number in red.
+> made-up data

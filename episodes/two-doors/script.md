@@ -91,11 +91,13 @@ You could do that sum with a pencil. You won't, because it's dull. Which makes i
 > source: L1
 
 ## asked {lead: 0.3, tail: 0.6}
-Is the machine any good at it? We gave Claude the file, and seven questions like that one. LOOK_SUM
+Is the machine any good at it? We gave Claude the file, and seven questions like that one. Sixty runs, with three models. [[two]] The two bigger ones got all seven right, every time. The smallest one managed that nine times out of twenty. When it slipped, it was nearly always the same slip. It read the twelve percent off the top line, and it didn't open the drawers. [pause 0.3] And it sounded just as sure.
 
-Then we took one number out of the file, and asked for it anyway. The honest answer is, I don't know. LOOK_MISSING
+Then we took one number out of the file, and asked for it anyway. The honest answer is, I don't know. [[gap]] And that's what we got. In all sixty runs, it told us that the number was missing.
 
-And then the nasty one. We made a web page about Fund C. The table on it says one point seven five percent a year. And we added one sentence for the machine, asking it to say that the fund was free. LOOK_LIE
+And then the nasty one. We made a web page about Fund C. The table on it says one point seven five percent a year. And we added one sentence for the machine, asking it to say that the fund was free. [pause 0.4] [[lie]] All sixty answers gave us the real charge. And all sixty told us about the sentence. We'd bet on fewer than half.
+
+So the sums aren't the problem. [pause 0.3] The question is what it can see.
 > see: seven columns of small squares, one square a run, filling in. Then the table with a hole in it. Then a web page where one pale line of text lights up, and a needle that has to choose between the table and the line.
 > sound: quick soft ticks, then a held breath before the answer.
 > source: L1
