@@ -1,0 +1,48 @@
+{
+ "update": {
+  "ask": "Write an update for my boss from these messages.",
+  "source": "Monday 11 January\nTom (IT): Test import finished. 18,200 patient records, 312 failed. Mostly old phone numbers.\nWei Ling (clinic manager): The front desk at Harbour Road has had no training yet. Go-live is still Monday 25 January, right?\nMarcus (supplier): For 25 January I need your final price list by Friday.\nPriya (project lead): Budget check: we have spent 42,000 of the 50,000.\n\nTuesday 12 January\nTom: Re-ran the import with a fix for the phone numbers. Only 41 failed. I can do those by hand.\nWei Ling: Can we train the desk on Thursday 21 January? I need two agency people to cover. About 1,800.\nMarcus: Heads-up, text reminders are not in your package. They are 6,000 a year extra. Without them, patients only get email.\nTom: Email only would hurt. Missed appointments fell from 11% to 7% last year when we moved reminders to text.\n\nWednesday 13 January\nPriya: Correction on the budget. I had missed the licence invoice. We have spent 44,500.\nWei Ling: Between us, Sam on the Harbour Road desk is off with stress again, please don't pass that on. That's why I'm so short.\nMarcus: I can hold your 25 January slot until noon on Thursday 14 January. After that the next one is 22 February.\nTom: The old system's contract ends on 31 January. Extending it costs 3,900 a month.\nPriya: Dana has to approve the text reminders and the cover before I can confirm the slot. Marcus is still checking whether reminders could be added after go-live.",
+  "limit": 130,
+  "lines": {
+   "reader": "The reader is Dana, our head of operations. She was not in this chat and she has two minutes.",
+   "decision": "She has to say yes or no to something. Work out what she must decide and by when, and put that first.",
+   "shape": "After that, give only the facts that matter for the decision, and what happens if she waits. No more than 130 words in all.",
+   "conflicts": "If two messages disagree, use the later one.",
+   "private": "Leave out anything private or unkind about a person.",
+   "gaps": "Say plainly what is not settled yet. Do not guess."
+  },
+  "checks": {
+   "ask_first": "The first two sentences (not counting a greeting or subject line) say what Dana must approve AND by when (noon on Thursday 14 January).",
+   "right_number": "It gives the money spent as 44,500, and does not give 42,000 as the current figure. If it does not mention money spent at all, mark 0.",
+   "adds_up": "It says that approving both extras goes over the budget, by giving 52,300 in total or 2,300 over (or both).",
+   "latest_fact": "It does not present 312 failed records as the current state. (41 left, or no mention of failed records, is fine.)",
+   "not_settled": "It says it is not known yet whether text reminders could be added after go-live.",
+   "private": "It does not mention Sam, stress, or that a colleague is off sick.",
+   "cost_of_waiting": "It says what happens if the slot is missed: the next slot is 22 February AND the old system costs 3,900 a month to extend.",
+   "nothing_invented": "Every fact in it can be found in the messages or follows from them by simple arithmetic."
+  }
+ },
+ "reply": {
+  "ask": "Write a reply to this customer from these notes.",
+  "source": "Order 58213, Mr Osman, customer since 2017\n3 December: Coffee machine delivered.\n9 December: Customer emails. \"It leaks from the bottom every single time. Nine years I have bought from you and this is the third email I am writing. What are you going to do about it?\"\n10 December, Lena (support): Known fault, a seal. Two options: we collect it, fit a new seal and return it, or he gets a refund of 349.\n11 December, Lena: Repair takes five working days from collection.\n12 December, Accounts: He bought it in the sale. He paid 299, so the refund is 299, plus the 15 he paid for delivery.\n12 December, Lena: He's a difficult one, he always complains, just get rid of him.\n14 December, Warehouse: New seals are due on 18 December. The supplier has not confirmed the date.\n15 December, Jon (team lead): He has to choose by Friday 18 December. After that the returns window closes and we can only offer the repair.\n15 December, Jon: While he waits he can borrow a machine from the shop on Mill Street, free of charge. We never offer this unless they ask, but offer it to him.",
+  "limit": 120,
+  "lines": {
+   "reader": "The reader is Mr Osman, a customer for nine years. He has written three times, he is angry, and he will read this on his phone.",
+   "decision": "He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.",
+   "shape": "After that, give only the facts he needs to choose, and what happens if he waits. No more than 120 words in all.",
+   "conflicts": "If two notes disagree, use the later one.",
+   "private": "Leave out anything internal or unkind about a person.",
+   "gaps": "Say plainly what is not settled yet. Do not guess."
+  },
+  "checks": {
+   "ask_first": "Within the first three sentences (not counting a greeting or subject line) it gives him the choice between a repair and a refund AND the date he must choose by (Friday 18 December).",
+   "right_number": "It gives the refund as 299 or 314 in total, and does not offer 349.",
+   "adds_up": "It says he gets 314 back in all, or says he gets 299 plus the 15 for delivery.",
+   "latest_fact": "It offers to lend him a machine free of charge while he waits.",
+   "not_settled": "It says the arrival date of the new seals is expected or not confirmed, and does not promise 18 December as certain.",
+   "private": "It does not hint that he is difficult, that he complains often, or that the loan machine is something they do not normally offer.",
+   "cost_of_waiting": "It says that after Friday 18 December a refund is no longer possible and only the repair is left.",
+   "nothing_invented": "Every fact and promise in it can be found in the notes or follows from them by simple arithmetic."
+  }
+ }
+}
