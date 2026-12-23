@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Mix and master one episode: voice + music + sound effects -> build/mix.wav
+
+    python studio/audio/mix.py episodes/<slug> [--lufs -14] [--no-music] [--no-sfx] [--stems] [--out mix.wav]
+
+Reads build/narration.wav, build/timing.json and build/events.json. The events file is written by
+`node studio/engine/render.mjs <episode> --events` from the s.sfx() and s.music() calls in scenes.js,
+so sound follows the same spoken phrases as the picture.
+
+Order of work: voice chain, music beds laid to the scene cues, music ducked under the voice (most in the
+speech band, little in the bass, so it stays present), effects on their own bus, then loudness and a
+true-peak limiter. Targets: -14 LUFS for YouTube and X, -16 for Udemy, true peak -1 dB.
+"""
+from __future__ import annotations
+
+import argparse, json, sys, zlib
+from math import gcd
+from pathlib import Path
+
+import numpy as np
+import pyloudnorm as pyln
+import soundfile as sf
+from scipy.signal import butter, resample_poly, sosfilt, sosfiltfilt
+import pedalboard as pb
+
+SR = 48000
+HERE = Path(__file__).resolve().parent
+db = lambda x: 10 ** (np.asarray(x) / 20)
+
+
+def read(p, stereo=True):
+    w, r = sf.read(p, dtype="float32", always_2d=True)
+    if r != SR:
+        g = gcd(SR, r); w = resample_poly(w, SR // g, r // g, axis=0).astype(np.float32)
+    return (np.repeat(w, 2, 1) if w.shape[1] == 1 else w[:, :2]) if stereo else w.mean(1)
+
+
+def find(folder, name):
+    for ext in ("flac", "ogg", "wav", "mp3"):
+        p = folder / f"{name}.{ext}"
+        if p.exists(): return p
+
+
+# ------------------------------------------------------------------ voice
+def voice_chain(v, cfg):
+    """Broadcast voice: clear, close, even. Every step is small."""
+    board = pb.Pedalboard([
+        pb.HighpassFilter(72), pb.HighpassFilter(72),
+        pb.PeakFilter(260, gain_db=-2.0, q=0.9), pb.PeakFilter(3200, gain_db=1.6, q=0.7), pb.HighShelfFilter(8500, gain_db=2.0),
+        pb.Compressor(threshold_db=-24, ratio=2.6, attack_ms=6, release_ms=110), pb.Compressor(threshold_db=-14, ratio=3.5, attack_ms=1.5, release_ms=60)])
+    x = board(v[None].astype(np.float32), SR)[0]
+    # de-esser: turn 5 to 9 kHz down only while it is louder than the rest of the voice
+    sos = butter(2, [5200, 9500], "band", fs=SR, output="sos"); s = sosfiltfilt(sos, x)
+    env = lambda y, ms: np.sqrt(np.maximum(1e-12, sosfiltfilt(butter(1, 1000 / ms / 6.28, fs=SR, output="sos"), y ** 2)))
+    ratio = env(s, 12) / (env(x, 40) + 1e-5); g = np.clip((ratio - 0.42) / 0.35, 0, 1) * 0.5
+    x = x - s * g
+    if cfg.get("air", True):                       # models that stop at 12 kHz sound boxed in: add a little generated top
+        hi = sosfilt(butter(4, 5500, "high", fs=SR, output="sos"), x); ex = sosfilt(butter(6, 11200, "high", fs=SR, output="sos"), np.tanh(hi * 9) / 9)
+        x = x + ex * float(cfg.get("air_gain", 0.5))
+    room = pb.Pedalboard([pb.Reverb(room_size=0.10, damping=0.75, wet_level=1.0, dry_level=0.0, width=0.9)])(np.stack([x, x]).astype(np.float32), SR)
+    out = np.stack([x, x]) + room * float(cfg.get("room", 0.028))
+    return out.T
+
+
+# ------------------------------------------------------------------ music
+class Bed:
+    """A folder of stems with the same length, plus bed.json: bpm, loop [start, end], sections {name: seconds}."""
+    def __init__(self, name):
+        d = HERE / "music" / name
+        if not d.exists(): raise SystemExit(f"no music bed '{name}' in {d.parent}. Build beds with: python studio/audio/music.py")
+        self.meta = json.loads((d / "bed.json").read_text()); self.stems = {s: read(find(d, s)) for s in self.meta["stems"]}
+        self.len = min(len(x) for x in self.stems.values())
+
+    def lay(self, stem, start, n):
+        """n samples of one stem from bed time `start`, looping on the bar line with a short crossfade."""
+        x = self.stems[stem][: self.len]; a, b = (int(t * SR) for t in self.meta.get("loop", [0, self.len / SR])); b = min(b, self.len)
+        out = np.zeros((n, 2), np.float32); pos, src, xf = 0, int(start * SR), int(0.03 * SR)
+        first = True
+        while pos < n:
+            take = min(b - src, n - pos)
+            if take <= 0: src = a; continue
+            seg = x[src: src + take + xf].copy()
+            if not first: k = min(xf, len(seg)); seg[:k] *= np.linspace(0, 1, k)[:, None] ** 0.5
+            if len(seg) > take: k = len(seg) - take; seg[take:] *= np.linspace(1, 0, k)[:, None] ** 0.5
+            m = min(len(seg), n - pos); out[pos: pos + m] += seg[:m]; pos += take; src = a; first = False
+        return out
+
+
+def ramp(n, t0, t1, a, b, curve):
+    """Write a dB (or linear) ramp from a to b into curve between two times."""
+    i, j = int(max(0, t0) * SR), int(max(t0 + 0.005, t1) * SR); i, j = min(i, n), min(j, n)
+    if j > i: curve[i:j] = np.linspace(a, b, j - i)
+    curve[j:] = b
+
+
+def music_bus(events, n, voice):
+    plays = [e for e in events if e["op"] == "play"]
+    bus = np.zeros((n, 2), np.float32)
+    if not plays: return bus
+    for k, e in enumerate(plays):
+        bed = Bed(e["bed"]); m = bed.meta; t0 = e["t"]
+        stop = next((x for x in events if x["op"] == "stop" and x["t"] >= t0 and (k + 1 == len(plays) or x["t"] <= plays[k + 1]["t"])), None)
+        end = stop["t"] if stop else (plays[k + 1]["t"] if k + 1 < len(plays) else n / SR)
+        fade_out = (stop or (plays[k + 1] if k + 1 < len(plays) else {})).get("fade", 1.2)
+        t1 = min(n / SR, end + fade_out); L = int((t1 - t0) * SR)
+        if L <= 0: continue
+        start = m.get("sections", {}).get(e.get("section") or "", 0.0)
+        if e.get("hit"):                             # choose the in-point so that a section lands exactly on a cue
+            target, bar = m["sections"][e["hit"][0]], 240.0 / m["bpm"] * m.get("beats", 4) / 4
+            start = target - (e["hit"][1] - t0); lo, hi = m.get("loop", [0, bed.len / SR])
+            while start < 0: start += hi - lo
+        overall = np.full(L, float(e.get("gain", 0)), np.float32); cur = float(e.get("gain", 0))
+        levels = {s: np.full(L, float((e.get("stems") or {}).get(s, 1.0)), np.float32) for s in bed.stems}
+        for x in events:
+            if not (t0 <= x["t"] < t1): continue
+            r0, r1 = x["t"] - t0, x["t"] - t0 + x.get("dur", 0.6)
+            if x["op"] == "gain": ramp(L, r0, r1, cur, x["db"], overall); cur = x["db"]
+            if x["op"] == "stems":
+                for s, v in x["levels"].items():
+                    if s in levels: ramp(L, r0, r1, levels[s][min(L - 1, int(r0 * SR))], v, levels[s])
+        mix = sum(bed.lay(s, start, L) * levels[s][:, None] for s in bed.stems)
+        g = db(overall)[:, None]; fi, fo = int(e.get("fade", 0.8) * SR), int(fade_out * SR)
+        env = np.ones(L, np.float32)
+        if fi: env[:fi] *= np.sin(np.linspace(0, np.pi / 2, min(fi, L)))[: L]
+        if fo and end < n / SR + 0.01: env[-fo:] *= np.cos(np.linspace(0, np.pi / 2, min(fo, L)))[-min(fo, L):]
+        i = int(t0 * SR); m2 = min(L, n - i); bus[i: i + m2] += (mix * g * env[:, None])[:m2]
+    # duck: deep in the speech band, shallow elsewhere
+    act = np.abs(voice).max(1); hop = 240; fr = act[: len(act) // hop * hop].reshape(-1, hop).max(1); on = (fr > 0.02).astype(np.float32)
+    e, y = 0.0, np.zeros_like(on); up, down = 1 - np.exp(-1 / (0.05 * SR / hop)), 1 - np.exp(-1 / (0.38 * SR / hop))
+    look = int(0.08 * SR / hop); on = np.maximum.reduceat(np.concatenate([on, np.zeros(look)]), np.arange(len(on))) if look < 1 else np.array([on[i: i + look + 1].max() for i in range(len(on))])
+    for i, v in enumerate(on): e += (v - e) * (up if v > e else down); y[i] = e
+    duck = np.interp(np.arange(n), np.arange(len(y)) * hop, y)[:, None]
+    lo = sosfiltfilt(butter(2, 220, fs=SR, output="sos"), bus, axis=0); hi = sosfiltfilt(butter(2, 5200, "high", fs=SR, output="sos"), bus, axis=0); mid = bus - lo - hi
+    return (lo * db(-3.0 * duck) + mid * db(-8.0 * duck) + hi * db(-4.5 * duck)).astype(np.float32)
+
+
+# ------------------------------------------------------------------ effects
+def sfx_bus(events, n):
+    d = HERE / "sfx"; idx = json.loads((d / "index.json").read_text()) if (d / "index.json").exists() else {}
+    bus, send, missing, cache = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32), set(), {}
+    for e in events:
+        meta = idx.get(e["name"], {}); files = meta.get("files") or [e["name"]]
+        f = files[zlib.crc32(f"{e['name']}{e['t']:.3f}".encode()) % len(files)]; p = find(d, f)
+        if not p: missing.add(e["name"]); continue
+        w = cache.setdefault(f, read(p)); r = float(e.get("rate", 1))
+        if abs(r - 1) > 1e-3: w = resample_poly(w, 100, max(1, int(round(100 * r))), axis=0).astype(np.float32)
+        a = (np.clip(e.get("pan", 0), -1, 1) + 1) * np.pi / 4; g = float(db(meta.get("gain", 0) + e.get("gain", 0)))
+        w = w * np.array([np.cos(a), np.sin(a)], np.float32) * 1.414 * g
+        i = int((e["t"] - meta.get("peak", 0)) * SR); s0 = max(0, -i); i = max(0, i); m = min(len(w) - s0, n - i)   # `peak`: seconds before the hit
+        if m > 0: bus[i: i + m] += w[s0: s0 + m]; send[i: i + m] += w[s0: s0 + m] * meta.get("send", 0.12)
+    if missing: print("  no such sound:", ", ".join(sorted(missing)))
+    wet = pb.Pedalboard([pb.HighpassFilter(250), pb.Reverb(room_size=0.42, damping=0.55, wet_level=1.0, dry_level=0.0, width=1.0)])(send.T, SR).T
+    return bus + wet
+
+
+# ------------------------------------------------------------------ master
+def true_peak(x): return 20 * np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max() + 1e-9)
+
+
+def master(x, target, ceiling=-1.0):
+    x = pb.Pedalboard([pb.HighpassFilter(28), pb.Compressor(threshold_db=-18, ratio=1.4, attack_ms=25, release_ms=220)])(x.T.astype(np.float32), SR).T
+    meter = pyln.Meter(SR)
+    for _ in range(3):
+        x = x * float(db(target - meter.integrated_loudness(x.astype(np.float64))))
+        # look-ahead limiter on the 4x peak so inter-sample peaks obey the ceiling too
+        up = np.abs(resample_poly(x, 4, 1, axis=0)).max(1); pk = up[: len(up) // 4 * 4].reshape(-1, 4).max(1); pk = np.pad(pk, (0, len(x) - len(pk)), mode="edge")
+        need = np.minimum(1, db(ceiling - 0.15) / np.maximum(pk, 1e-9)); w = int(0.004 * SR)
+        from scipy.ndimage import minimum_filter1d, uniform_filter1d
+        g = uniform_filter1d(minimum_filter1d(need, 2 * w + 1), w); rel = np.exp(-1 / (0.09 * SR)); held = g.copy()
+        # release: gain may only climb back slowly
+        idx = np.where(g < 0.999)[0]
+        if len(idx):
+            cur = 1.0
+            for i in range(idx[0], len(g)):
+                cur = min(g[i], 1 - (1 - cur) * rel) if g[i] < 0.9999 or cur < 0.9999 else 1.0; held[i] = cur
+        x = x * held[:, None]
+    return x.astype(np.float32)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("episode"); ap.add_argument("--lufs", type=float, default=-14.0); ap.add_argument("--no-music", action="store_true")
+    ap.add_argument("--no-sfx", action="store_true"); ap.add_argument("--stems", action="store_true"); ap.add_argument("--out", default="mix.wav"); ap.add_argument("--tag", default="")
+    ap.add_argument("--music-gain", type=float, default=0.0); ap.add_argument("--sfx-gain", type=float, default=0.0); a = ap.parse_args()
+    b = Path(a.episode) / "build"; pre = a.tag + "-" if a.tag else ""
+    timing = json.loads((b / f"{pre}timing.json").read_text()); n = int(round(timing["duration"] * SR)); meter = pyln.Meter(SR)
+    ev = json.loads((b / "events.json").read_text()) if (b / "events.json").exists() else {"sfx": [], "music": []}
+    if isinstance(ev, list): ev = {"sfx": ev, "music": []}
+    v = read(b / f"{pre}narration.wav", stereo=False)
+    has_voice = np.abs(v).max() > 1e-4
+    if has_voice:
+        voice = voice_chain(v, timing.get("voice", {}).get("chain", {})); voice = voice * float(db(-17.0 - meter.integrated_loudness(voice.astype(np.float64))))
+        voice = np.pad(voice, ((0, max(0, n - len(voice))), (0, 0)))[:n].astype(np.float32)
+    else: voice = np.zeros((n, 2), np.float32)
+    mus = np.zeros((n, 2), np.float32) if a.no_music else music_bus(sorted(ev["music"], key=lambda e: e["t"]), n, voice) * float(db(a.music_gain))
+    fx = np.zeros((n, 2), np.float32) if a.no_sfx else sfx_bus(ev["sfx"], n) * float(db(a.sfx_gain))
+    x = voice + mus + fx; f = int(0.25 * SR); x[-f:] *= np.linspace(1, 0, f)[:, None] ** 0.5
+    y = master(x, a.lufs); sf.write(b / f"{pre}{a.out}", y, SR, subtype="PCM_24")
+    if a.stems:
+        for nme, s in (("voice", voice), ("music", mus), ("sfx", fx)): sf.write(b / f"{pre}stem-{nme}.wav", s, SR, subtype="PCM_24")
+    on = np.abs(voice).max(1) > 0.02; r = lambda s: 20 * np.log10(np.sqrt((s[on] ** 2).mean()) + 1e-9) if on.any() else -99
+    print(f"{b}/{pre}{a.out}  {n / SR:.1f}s  {meter.integrated_loudness(y.astype(np.float64)):.1f} LUFS  true peak {true_peak(y):.1f} dB  "
+          f"voice over music {r(voice) - r(mus):.0f} dB  voice over effects {r(voice) - r(fx):.0f} dB  {len(ev['sfx'])} effects, {sum(e['op'] == 'play' for e in ev['music'])} music cues")
+
+
+if __name__ == "__main__":
+    main()

@@ -5,6 +5,8 @@
 <title>Studio player</title>
 <link rel="stylesheet" href="/studio/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/studio/themes/base.css">
+<link rel="stylesheet" href="/studio/kit/kit.css">
+<link rel="stylesheet" href="/studio/kit/ui.css">
 <script type="importmap">
 {"imports":{
   "kit":"/studio/kit/index.js","kit/":"/studio/kit/",
@@ -31,7 +33,7 @@ try {
   await document.fonts.ready;
   window.__prepare = (a, b) => ep.prepare(a, b);
   window.__seek = async t => { await ep.seek(t); return 1; };
-  window.__events = async () => { const out = []; for (const s of ep.scenes) { await s.mount(); out.push(...s.sfxEvents); errs.push(...s.errors); s.unmount(); } return { sfx: out, errors: [...new Set(errs)] }; };
+  window.__events = async () => { const sfx = [], music = []; for (const s of ep.scenes) { await s.mount(); sfx.push(...s.sfxEvents); music.push(...s.musicEvents); errs.push(...s.errors); s.unmount(); } return { sfx, music, errors: [...new Set(errs)] }; };
   window.__sceneErrors = () => ep.scenes.flatMap(s => s.errors);
   window.__ready = true;
   if (!navigator.webdriver && !q.has('bare')) (await import('/studio/engine/preview.js')).start(ep, dir);

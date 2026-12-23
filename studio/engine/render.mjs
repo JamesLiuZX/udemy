@@ -93,10 +93,10 @@ async function main() {
 
   // ---- sound events for the mixer
   const ev = await pg.evaluate(() => __events());
-  fs.writeFileSync(path.join(build, 'events.json'), JSON.stringify(ev.sfx, null, 1));
+  fs.writeFileSync(path.join(build, 'events.json'), JSON.stringify({ sfx: ev.sfx, music: ev.music }, null, 1));
   if (ev.errors.length) { console.log('PROBLEMS\n  ' + ev.errors.join('\n  ')); if (!o.force) { console.log('fix these or pass --force'); await probe.close(); server.close(); process.exit(2); } }
   await probe.close();
-  if (o.events) { console.log(`${ev.sfx.length} sound events -> build/events.json`); server.close(); return; }
+  if (o.events) { console.log(`${ev.sfx.length} sound effects, ${ev.music.length} music cues -> build/events.json`); server.close(); return; }
 
   // ---- video: chunks on scene edges, taken from a queue by N browsers
   const f0 = Math.round(t0 * fps), f1 = Math.round(t1 * fps), cuts = [f0], max = Math.max(60, Math.min(+(o.chunk || 150), Math.ceil((f1 - f0) / workers)));

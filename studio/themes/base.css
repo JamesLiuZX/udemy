@@ -4,7 +4,8 @@
 html,body{background:#000;overflow:hidden}
 #stage{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:44px;line-height:1.28;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased;font-kerning:normal;contain:strict;
   --bg:#fff;--surface:#f4f4f1;--ink:#14161a;--ink-2:#565d66;--ink-3:#8c939b;--line:#d8dadc;
-  --accent:#d6402b;--accent-2:#1f4e8c;--accent-3:#2f7d5b;--accent-4:#d9a441;--good:#2f7d5b;--bad:#c4372b;
+  --accent:#d6402b;--accent-2:#1f4e8c;--accent-3:#2f7d5b;--accent-4:#d9a441;--good:#1e7a52;--bad:#c4372b;--hl:#ffe45c;--on-accent:#fff;
+  --c1:#2447d6;--c2:#e4502a;--c3:#12876f;--c4:#a97a00;
   --f-display:'Archivo';--f-body:'Schibsted Grotesk';--f-num:'Archivo';--f-mono:'IBM Plex Mono';--f-hand:'Caveat';
   --radius:18px;--shadow:0 2px 4px rgba(20,22,26,.06),0 18px 40px rgba(20,22,26,.12);--stroke:6px}
 #fx,#over{position:absolute;inset:0;pointer-events:none}#fx{z-index:900}#over{z-index:950}
@@ -28,5 +29,5 @@ html,body{background:#000;overflow:hidden}
 .t-hand{font:600 64px/1 var(--f-hand)}
 .muted{color:var(--ink-2)}.accent{color:var(--accent)}.accent2{color:var(--accent-2)}.good{color:var(--good)}.bad{color:var(--bad)}
 .src{position:absolute;left:64px;bottom:38px;font:500 26px/1.2 var(--f-mono);color:var(--ink-3);letter-spacing:0}
-.split-line-mask{overflow:clip!important;overflow-clip-margin:.12em}
+.split-line-mask,.split-word-mask{overflow:clip!important;overflow-clip-margin:.17em}
 svg{overflow:visible;display:block}svg text{font-family:var(--f-body)}

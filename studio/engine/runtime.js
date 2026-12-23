@@ -39,7 +39,7 @@ export class Scene {
     Object.assign(this, { ep, fn, index, id: spec.id, start: spec.start, end: spec.end, dur: spec.end - spec.start,
       words: spec.words || [], cues: spec.cues || {}, meta: spec.meta || {} });
     this.W = ep.W; this.H = ep.H; this.theme = ep.theme;
-    this.sfxEvents = []; this.frameFns = []; this.loads = []; this.errors = [];
+    this.sfxEvents = []; this.musicEvents = []; this.frameFns = []; this.loads = []; this.afterFns = []; this.errors = [];
     this.rand = mulberry(hash(ep.slug + ':' + spec.id));
     this.mounted = false;
   }
@@ -82,6 +82,8 @@ export class Scene {
   $$(q) { return typeof q === 'string' ? [...this.root.querySelectorAll(q)] : [].concat(q); }
   /** Await something before the scene can be shown (images, models, data). */
   load(p) { this.loads.push(p); return p; }
+  /** Run once the whole scene is built and its pictures are loaded, for anything that needs final layout. */
+  after(fn) { this.afterFns.push(fn); return this; }
   img(src) { const im = new Image(); im.src = src; this.load(im.decode().catch(() => this.fail('image failed to load: ' + src))); return im; }
   split(el, opts = {}) { return new SplitText(this.$$(el), { type: 'lines,words', mask: 'lines', ...opts }); }
 
@@ -99,6 +101,16 @@ export class Scene {
   }
   /** Register a sound. name is a file in audio/sfx or a synth preset; t is scene-local. */
   sfx(name, t, { gain = 0, pan = 0, rate = 1 } = {}) { this.sfxEvents.push({ name, t: +(this.start + this.at(t)).toFixed(3), gain, pan, rate, scene: this.id }); return this; }
+
+  /** Start a music bed (a folder in audio/music). opts: gain (dB), fade, section 'A', hit ['B', 'spoken phrase'] (section B
+   *  lands exactly on that phrase), stems {drums: 0}. It plays until the next music() or musicStop(). */
+  music(bed, t = 0, { gain = -20, fade = 0.8, section, hit, stems } = {}) {
+    this.musicEvents.push({ op: 'play', bed, t: +(this.start + this.at(t)).toFixed(3), gain, fade, section, hit: hit && [hit[0], +(this.start + this.at(hit[1])).toFixed(3)], stems }); return this;
+  }
+  musicStop(t, { fade = 0.5 } = {}) { this.musicEvents.push({ op: 'stop', t: +(this.start + this.at(t)).toFixed(3), fade }); return this; }
+  musicGain(t, db, dur = 0.6) { this.musicEvents.push({ op: 'gain', t: +(this.start + this.at(t)).toFixed(3), db, dur }); return this; }
+  /** Bring parts of the bed in or out: s.musicStems('spoken phrase', { drums: 0, bass: 0 }, 0.3) */
+  musicStems(t, levels, dur = 0.5) { this.musicEvents.push({ op: 'stems', t: +(this.start + this.at(t)).toFixed(3), levels, dur }); return this; }
 
   // ---------------------------------------------------------------- engine
   async mount() {
@@ -130,9 +142,10 @@ export class Scene {
     try { await this.fn(this, this.ep); } catch (e) { this.fail(`scene "${this.id}" threw: ${e.stack || e}`); }
     Math.random = realRandom;
     await Promise.all(this.loads);
+    for (const f of this.afterFns) try { await f(); } catch (e) { this.fail(`scene "${this.id}" after(): ${e.stack || e}`); }
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
   }
-  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; }
+  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);
