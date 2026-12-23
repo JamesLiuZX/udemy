@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Studio player</title>
+<link rel="stylesheet" href="/studio/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/studio/themes/base.css">
+<script type="importmap">
+{"imports":{
+  "kit":"/studio/kit/index.js","kit/":"/studio/kit/",
+  "gsap":"/studio/vendor/gsap.mjs","d3":"/studio/vendor/d3.mjs","three":"/studio/vendor/three.mjs",
+  "rough":"/studio/vendor/rough.mjs","topojson":"/studio/vendor/topojson.mjs","freehand":"/studio/vendor/freehand.mjs"
+}}
+</script>
+</head>
+<body>
+<div id="stage"><div id="fx"></div><div id="over"></div></div>
+<script type="module">
+// Two modes. Headless render: the page exposes __seek/__prepare and waits. In a normal browser: a scrubber with sound.
+import { Episode } from '/studio/engine/runtime.js';
+const q = new URLSearchParams(location.search), dir = q.get('ep'), format = q.get('format');
+const errs = window.__errors = [];
+addEventListener('error', e => errs.push(String(e.message))); addEventListener('unhandledrejection', e => errs.push(String(e.reason?.stack || e.reason)));
+try {
+  const [mod, timing] = await Promise.all([import(`/${dir}/${q.get('scenes') || 'scenes.js'}`), fetch(`/${dir}/${q.get('timing') || 'build/timing.json'}`).then(r => r.json())]);
+  const def = mod.default, themes = [].concat(def.themes || def.theme || 'base');
+  if (q.get('theme')) { def.theme = q.get('theme'); themes.push(def.theme); }
+  for (const th of new Set(themes)) if (th !== 'base') await new Promise(ok => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = `/studio/themes/${th}.css`; l.onload = l.onerror = ok; document.head.appendChild(l); });
+  const ep = window.ep = new Episode({ slug: dir, def, timing, format });
+  await Promise.all([...document.fonts].map(f => f.load().catch(() => {})));
+  await document.fonts.ready;
+  window.__prepare = (a, b) => ep.prepare(a, b);
+  window.__seek = async t => { await ep.seek(t); return 1; };
+  window.__events = async () => { const out = []; for (const s of ep.scenes) { await s.mount(); out.push(...s.sfxEvents); errs.push(...s.errors); s.unmount(); } return { sfx: out, errors: [...new Set(errs)] }; };
+  window.__sceneErrors = () => ep.scenes.flatMap(s => s.errors);
+  window.__ready = true;
+  if (!navigator.webdriver && !q.has('bare')) (await import('/studio/engine/preview.js')).start(ep, dir);
+} catch (e) { errs.push(String(e.stack || e)); window.__ready = 'failed'; }
+</script>
+</body>
+</html>

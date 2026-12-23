@@ -1,0 +1,146 @@
+#!/usr/bin/env node
+// Render an episode to video, stills or a contact sheet.
+//
+//   node studio/engine/render.mjs episodes/<slug>                      full render to build/<slug>.mp4
+//   node studio/engine/render.mjs episodes/<slug> --from 12 --to 30    a range (seconds), or --scene hook
+//   node studio/engine/render.mjs episodes/<slug> --sheet [--step 3]   one contact sheet jpg: the cheap way to look
+//   node studio/engine/render.mjs episodes/<slug> --frames 4.2,18      full-size stills
+//   options: --fps 60  --scale 2 (4K)  --format 9:16  --theme name  --scenes file.js  --timing file.json
+//            --out file  --workers 4  --crf 17  --audio build/mix.wav | none  --draft (15 fps, fast encode)
+import { spawn, execFileSync } from 'node:child_process';
+import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os';
+import { createRequire } from 'node:module';
+import { serve, ROOT } from './server.mjs';
+
+const require = createRequire(import.meta.url);
+let chromium;
+try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright'))); }
+
+export function args(argv) {
+  const o = { _: [] };
+  for (let i = 0; i < argv.length; i++) {
+    if (argv[i].startsWith('--')) { const k = argv[i].slice(2), n = argv[i + 1]; if (n === undefined || n.startsWith('--')) o[k] = true; else { o[k] = n; i++; } } else o._.push(argv[i]);
+  }
+  return o;
+}
+
+export const CHROME = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--font-render-hinting=none', '--disable-lcd-text',
+  '--force-color-profile=srgb', '--hide-scrollbars', '--disable-frame-rate-limit', '--disable-gpu-vsync', '--disable-background-timer-throttling', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'];
+
+export async function openPage(browser, url, W, H, scale = 1) {
+  const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: scale });
+  const noise = [];
+  page.on('console', m => { if (m.type() === 'error' && !/GL Driver|favicon/.test(m.text())) noise.push(m.text()); });
+  page.on('pageerror', e => noise.push(String(e.message)));
+  await page.goto(url);
+  await page.waitForFunction('window.__ready', null, { timeout: 120000 });
+  const state = await page.evaluate(() => ({ ready: window.__ready, errors: window.__errors }));
+  if (state.ready === 'failed') throw new Error('episode failed to load:\n' + [...state.errors, ...noise].join('\n'));
+  page.noise = noise; page.cdp = await page.context().newCDPSession(page);
+  return page;
+}
+
+export function episodeUrl(base, dir, o) {
+  const q = new URLSearchParams({ ep: dir });
+  for (const k of ['format', 'theme', 'scenes', 'timing']) if (o[k] && o[k] !== true) q.set(k, o[k]);
+  return `${base}/studio/engine/player.html?${q}`;
+}
+
+const SIZES = { '16:9': [1920, 1080], '9:16': [1080, 1920], '4:5': [1080, 1350], '1:1': [1080, 1080] };
+
+async function main() {
+  const o = args(process.argv.slice(2));
+  const dir = path.relative(ROOT, path.resolve(o._[0] || '')).split(path.sep).join('/');
+  const abs = path.join(ROOT, dir), build = path.join(abs, 'build'); fs.mkdirSync(build, { recursive: true });
+  const slug = path.basename(dir);
+  const timing = JSON.parse(fs.readFileSync(path.join(abs, o.timing && o.timing !== true ? o.timing : 'build/timing.json')));
+  const { server, url: base } = await serve();
+  const url = episodeUrl(base, dir, o);
+  const scale = +(o.scale || 1), workers = +(o.workers || Math.min(4, os.cpus().length));
+  const probe = await chromium.launch({ args: CHROME });
+  const pg = await openPage(probe, url, 1920, 1080, scale);
+  const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, duration: ep.duration, fps: ep.fps, scenes: ep.scenes.map(s => ({ id: s.id, start: s.start, end: s.end })) }));
+  const { W, H } = info, fps = +(o.fps || (o.draft ? 15 : info.fps));
+  let t0 = +(o.from || 0), t1 = +(o.to || info.duration);
+  if (o.scene) { const pick = String(o.scene).split(','), s = info.scenes.filter(x => pick.includes(x.id)); if (!s.length) throw new Error('no such scene: ' + o.scene); t0 = s[0].start; t1 = s.at(-1).end; }
+
+  const shot = async (page, t, opt) => { await page.evaluate(x => __seek(x), t); return Buffer.from((await page.cdp.send('Page.captureScreenshot', { captureBeyondViewport: false, ...opt })).data, 'base64'); };
+
+  // ---- stills and contact sheet
+  if (o.frames || o.sheet) {
+    await pg.setViewportSize({ width: W, height: H });
+    const out = [];
+    if (o.frames) {
+      for (const t of String(o.frames).split(',').map(Number)) { await pg.evaluate(x => __prepare(x, x), t); const f = path.join(build, `${o.out && o.out !== true ? o.out : 'still'}-${t.toFixed(2)}.png`); fs.writeFileSync(f, await shot(pg, t, { format: 'png' })); out.push(f); }
+    } else {
+      const step = +(o.step || Math.max(1.5, (t1 - t0) / 48)), tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sheet-')), files = [];
+      const times = []; for (let t = t0 + Math.min(0.8, step / 2); t < t1; t += step) times.push(t);
+      for (const t of times) {
+        await pg.evaluate(x => __prepare(x, x), t);
+        const s = info.scenes.find(x => t >= x.start && t < x.end) || info.scenes.at(-1);
+        const f = path.join(tmp, `${String(files.length).padStart(4, '0')}.jpg`);
+        fs.writeFileSync(f, await shot(pg, t, { format: 'jpeg', quality: 88, clip: { x: 0, y: 0, width: W, height: H, scale: (+(o.tile || 480)) / W / scale } }));
+        files.push('-label', `${s.id}  ${t.toFixed(1)}s`, f);
+      }
+      const cols = +(o.cols || (W > H ? 5 : 8)), file = path.join(build, `${o.out && o.out !== true ? o.out : 'sheet'}.jpg`);
+      execFileSync('montage', [...files, '-tile', `${cols}x`, '-geometry', '+6+6', '-background', '#d9d9d9', '-font', 'DejaVu-Sans', '-pointsize', '15', '-quality', '86', file]);
+      fs.rmSync(tmp, { recursive: true }); out.push(file);
+    }
+    const errs = await pg.evaluate(() => [...new Set([...__errors, ...__sceneErrors()])]);
+    if (errs.length) console.log('PROBLEMS\n  ' + errs.join('\n  '));
+    console.log(out.join('\n')); await probe.close(); server.close(); return;
+  }
+
+  // ---- sound events for the mixer
+  const ev = await pg.evaluate(() => __events());
+  fs.writeFileSync(path.join(build, 'events.json'), JSON.stringify(ev.sfx, null, 1));
+  if (ev.errors.length) { console.log('PROBLEMS\n  ' + ev.errors.join('\n  ')); if (!o.force) { console.log('fix these or pass --force'); await probe.close(); server.close(); process.exit(2); } }
+  await probe.close();
+  if (o.events) { console.log(`${ev.sfx.length} sound events -> build/events.json`); server.close(); return; }
+
+  // ---- video: chunks on scene edges, taken from a queue by N browsers
+  const f0 = Math.round(t0 * fps), f1 = Math.round(t1 * fps), cuts = [f0], max = Math.max(60, Math.min(+(o.chunk || 150), Math.ceil((f1 - f0) / workers)));
+  for (const s of info.scenes) { const e = Math.round(s.end * fps); if (e > cuts.at(-1) && e < f1) { while (e - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(e); } }
+  while (f1 - cuts.at(-1) > max * 1.4) cuts.push(cuts.at(-1) + max); cuts.push(f1);
+  const jobs = cuts.slice(0, -1).map((a, i) => ({ i, a, b: cuts[i + 1] })).filter(j => j.b > j.a), parts = [];
+  const tag = o.out && o.out !== true ? path.basename(o.out, '.mp4') : slug + (o.draft ? '-draft' : '');
+  const tmp = path.join(build, `chunks-${tag}`); fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
+  let done = 0; const total = f1 - f0, began = Date.now(), problems = new Set();
+  const next = [...jobs];
+  await Promise.all(Array.from({ length: Math.min(workers, jobs.length) }, async () => {
+    const browser = await chromium.launch({ args: CHROME });
+    const page = await openPage(browser, url, W, H, scale);
+    for (let job; (job = next.shift());) {
+      const file = path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`); parts[job.i] = file;
+      await page.evaluate(([a, b]) => __prepare(a, b), [job.a / fps, job.b / fps]);
+      const first = await shot(page, job.a / fps, { format: 'png', optimizeForSpeed: true });
+      const jpg = first.length > 2.2e6 * scale * scale, fmt = jpg ? { format: 'jpeg', quality: 96 } : { format: 'png', optimizeForSpeed: true };
+      const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', jpg ? 'mjpeg' : 'png', '-framerate', String(fps), '-i', '-', '-an',
+        '-vf', jpg ? 'scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p' : 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p',
+        '-c:v', 'libx264', '-preset', o.draft ? 'veryfast' : (o.preset || 'medium'), '-crf', String(o.crf || (o.draft ? 24 : 17)), '-tune', 'animation', '-threads', '2',
+        '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-g', String(fps * 2), '-video_track_timescale', '90000', file], { stdio: ['pipe', 'inherit', 'inherit'] });
+      const closed = new Promise((ok, no) => ff.on('close', c => c ? no(new Error('ffmpeg exit ' + c)) : ok()));
+      for (let f = job.a; f < job.b; f++) {
+        const buf = f === job.a && !jpg ? first : await shot(page, f / fps, fmt);
+        if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+        if (++done % 300 === 0) console.log(`  ${done}/${total} frames  ${(done / ((Date.now() - began) / 1000)).toFixed(1)} fps`);
+      }
+      ff.stdin.end(); await closed;
+      for (const e of await page.evaluate(() => [...new Set([...__errors, ...__sceneErrors()])])) problems.add(e);
+    }
+    await browser.close();
+  }));
+  server.close();
+  const list = path.join(tmp, 'list.txt'); fs.writeFileSync(list, parts.filter(Boolean).map(p => `file '${p}'`).join('\n'));
+  const out = o.out && o.out !== true ? path.resolve(o.out) : path.join(build, tag + '.mp4');
+  const wav = ['mix.wav', 'narration.wav'].map(f => path.join(build, f)).find(f => fs.existsSync(f));
+  const audio = o.audio === 'none' ? null : o.audio && o.audio !== true ? path.resolve(abs, o.audio) : wav;
+  const cmd = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
+  if (audio) cmd.push('-ss', String(t0), '-t', String((f1 - f0) / fps), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2');
+  cmd.push('-c:v', 'copy', '-movflags', '+faststart', out);
+  execFileSync('ffmpeg', cmd, { stdio: 'inherit' });
+  if (!o.keep) fs.rmSync(tmp, { recursive: true, force: true });
+  if (problems.size) console.log('PROBLEMS\n  ' + [...problems].join('\n  '));
+  console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s`);
+}
+if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname)) main().catch(e => { console.error(e.stack || e); process.exit(1); });

@@ -1,0 +1,41 @@
+{
+  "name": "studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-driven video studio: word-synced motion graphics, simulated screen recordings, 3D and sound, rendered frame by frame.",
+  "scripts": {
+    "render": "node engine/render.mjs",
+    "lint": "node engine/lint.mjs",
+    "sheet": "node engine/render.mjs --sheet"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/caveat": "^5.3.1",
+    "@fontsource-variable/martian-mono": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource-variable/shantell-sans": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/gloock": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/im-fell-english": "^5.3.1",
+    "@fontsource/young-serif": "^5.3.1",
+    "@phosphor-icons/core": "^2.1.1",
+    "d3": "^7.9.2",
+    "gsap": "^3.15.1",
+    "lucide-static": "^1.96.0",
+    "opentype.js": "^2.0.2",
+    "perfect-freehand": "^1.2.3",
+    "rough-notation": "^0.5.1",
+    "roughjs": "^4.6.6",
+    "three": "^0.188.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

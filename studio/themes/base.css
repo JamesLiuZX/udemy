@@ -1,0 +1,32 @@
+/* Base sheet: sizes are for a 1920x1080 frame watched on a phone, so nothing a viewer must read goes under 28px.
+   A theme file overrides the tokens in :root scope [data-theme=...] and may restyle the classes. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;overflow:hidden}
+#stage{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:44px;line-height:1.28;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased;font-kerning:normal;contain:strict;
+  --bg:#fff;--surface:#f4f4f1;--ink:#14161a;--ink-2:#565d66;--ink-3:#8c939b;--line:#d8dadc;
+  --accent:#d6402b;--accent-2:#1f4e8c;--accent-3:#2f7d5b;--accent-4:#d9a441;--good:#2f7d5b;--bad:#c4372b;
+  --f-display:'Archivo';--f-body:'Schibsted Grotesk';--f-num:'Archivo';--f-mono:'IBM Plex Mono';--f-hand:'Caveat';
+  --radius:18px;--shadow:0 2px 4px rgba(20,22,26,.06),0 18px 40px rgba(20,22,26,.12);--stroke:6px}
+#fx,#over{position:absolute;inset:0;pointer-events:none}#fx{z-index:900}#over{z-index:950}
+.scene{position:absolute;inset:0;overflow:hidden;background:var(--bg)}
+.back,.hud{position:absolute;inset:0}.hud{pointer-events:none;z-index:50}
+.world{position:absolute;left:0;top:0;width:var(--w,1920px);height:var(--h,1080px);transform-origin:0 0}
+.abs{position:absolute}.fill{position:absolute;inset:0}
+.center{display:flex;align-items:center;justify-content:center;text-align:center}
+.row{display:flex;align-items:center}.col{display:flex;flex-direction:column}
+/* type */
+.t-mega{font:800 300px/0.86 var(--f-display);letter-spacing:-.035em}
+.t-display{font:800 168px/0.94 var(--f-display);letter-spacing:-.03em}
+.t-h1{font:750 112px/1.0 var(--f-display);letter-spacing:-.025em}
+.t-h2{font:700 76px/1.06 var(--f-display);letter-spacing:-.018em}
+.t-h3{font:650 54px/1.14 var(--f-display);letter-spacing:-.01em}
+.t-body{font:450 44px/1.32 var(--f-body)}
+.t-small{font:500 34px/1.3 var(--f-body);color:var(--ink-2)}
+.t-label{font:600 30px/1.2 var(--f-mono);letter-spacing:.04em}
+.t-num{font-family:var(--f-num);font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.02em}
+.t-mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.t-hand{font:600 64px/1 var(--f-hand)}
+.muted{color:var(--ink-2)}.accent{color:var(--accent)}.accent2{color:var(--accent-2)}.good{color:var(--good)}.bad{color:var(--bad)}
+.src{position:absolute;left:64px;bottom:38px;font:500 26px/1.2 var(--f-mono);color:var(--ink-3);letter-spacing:0}
+.split-line-mask{overflow:clip!important;overflow-clip-margin:.12em}
+svg{overflow:visible;display:block}svg text{font-family:var(--f-body)}

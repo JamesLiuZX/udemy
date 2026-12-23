@@ -17,3 +17,6 @@ growth/data/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Studio (video engine) dependencies: `cd studio && npm ci` restores them.
+node_modules/

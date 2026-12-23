@@ -1,0 +1,32 @@
+# Pronunciation. `say` maps a display token to what the voice reads. Use {say, align} when the
+# aligner needs a phonetic spelling. `spelled` lists capitals read letter by letter.
+say:
+  "S&P": {say: "S and P", align: "ess and pee"}
+  "IBKR": {say: "I B K R", align: "eye bee kay ar"}
+  "n8n": {say: "n eight n", align: "en eight en"}
+  "24/7": "twenty four seven"
+  "T+1": {say: "T plus one", align: "tee plus one"}
+  "T+2": {say: "T plus two", align: "tee plus two"}
+  "T+0": {say: "T plus zero", align: "tee plus zero"}
+  "vs": "versus"
+  "vs.": "versus"
+  "e.g.": "for example"
+  "i.e.": "that is"
+  "etc.": "et cetera"
+  "xStocks": {say: "X Stocks", align: "ex stocks"}
+  "USDC": {say: "U S D C", align: "you ess dee see"}
+  "USDT": {say: "U S D T", align: "you ess dee tee"}
+  "DeFi": {say: "dee-fye", align: "dee fie"}
+  "stablecoin": {say: "stable coin", align: "stable coin"}
+  "stablecoins": {say: "stable coins", align: "stable coins"}
+  "Cede": {say: "Seed", align: "seed"}
+  "BUIDL": {say: "Biddle", align: "biddle"}
+  "MiCA": {say: "Meeka", align: "meeka"}
+  "OAuth": {say: "O-auth", align: "oh auth"}
+  "ChatGPT": {say: "Chat G P T", align: "chat gee pee tee"}
+  "GPT": {say: "G P T", align: "gee pee tee"}
+  "PDFs": {say: "P D Fs", align: "pee dee effs"}
+  "CSV": {say: "C S V", align: "see ess vee"}
+  "=": "equals"
+  "+": "plus"
+spelled: [AI, API, ETF, ETFs, IBM, IPO, CEO, CFO, SEC, MAS, ECB, FBI, UK, EU, US, USA, HR, PR, IT, ID, IOU, IOUs, UI, UX, OK, KYC, AML, RWA, RWAs, APR, APY, PE, EPS, ROI, LLM, LLMs, MCP, DTC, DTCC, NYSE, FX, KPI, KPIs, PM, PMs, QA, VAT, GST, CPF, REIT]
