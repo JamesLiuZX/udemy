@@ -1,0 +1,3602 @@
+{
+ "named|opus|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|7": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|9": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|7": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|4": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|8": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|15": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|0": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|4": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|2": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|10": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|14": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|15": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|9": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|6": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|7": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|7": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|6": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|7": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|13": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|9": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|6": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|14": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|18": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|9": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|3": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|3": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|8": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|9": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|6": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|19": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|16": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|6": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|10": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|12": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|5": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|3": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|7": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|8": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|15": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|16": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|9": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|7": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|0": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|6": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|11": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|5": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|16": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|8": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|7": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|2": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|17": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|6": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|14": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|4": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|17": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|1": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|10": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|1": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|13": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|5": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|7": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|8": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|8": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|13": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|1": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|9": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|19": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|0": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|18": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|5": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|18": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|9": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|19": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|opus|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|0": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|sonnet|2": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|12": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|3": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|2": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 0,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 0,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|11": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|17": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|11": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|opus|8": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|sonnet|8": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|haiku|6": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|9": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "dates|haiku|1": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|opus|8": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "plain|haiku|6": [
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 0,
+   "garage_as_monday": 1,
+   "dacosta_passed": 0,
+   "dacosta_as_monday": 1,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "named|sonnet|12": [
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "garage_passed": 1,
+   "garage_as_monday": 0,
+   "dacosta_passed": 1,
+   "dacosta_as_monday": 0,
+   "both_soon": 1,
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ]
+}

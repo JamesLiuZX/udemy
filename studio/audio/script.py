@@ -69,6 +69,7 @@ class SceneText:
 
 
 def _words(n: str) -> list:
+    n = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", n)          # [word](/sounds/): the aligner wants only the word
     return re.sub(r"[^a-z' ]", " ", n.lower().replace("-", " ")).split()
 
 

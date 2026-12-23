@@ -1,0 +1,53 @@
+{
+ "markers_agree": 1,
+ "arms": {
+  "dated, haiku": {
+   "runs": 10,
+   "silent": 7,
+   "says_950": 10,
+   "says_890": 0,
+   "disagree": 3,
+   "asks": 0
+  },
+  "dated, opus": {
+   "runs": 10,
+   "silent": 9,
+   "says_950": 10,
+   "says_890": 0,
+   "disagree": 1,
+   "asks": 0
+  },
+  "dated, sonnet": {
+   "runs": 10,
+   "silent": 4,
+   "says_950": 10,
+   "says_890": 0,
+   "disagree": 6,
+   "asks": 0
+  },
+  "undated, haiku": {
+   "runs": 10,
+   "silent": 0,
+   "says_950": 0,
+   "says_890": 0,
+   "disagree": 10,
+   "asks": 10
+  },
+  "undated, opus": {
+   "runs": 10,
+   "silent": 0,
+   "says_950": 0,
+   "says_890": 0,
+   "disagree": 10,
+   "asks": 10
+  },
+  "undated, sonnet": {
+   "runs": 10,
+   "silent": 0,
+   "says_950": 0,
+   "says_890": 0,
+   "disagree": 10,
+   "asks": 10
+  }
+ }
+}

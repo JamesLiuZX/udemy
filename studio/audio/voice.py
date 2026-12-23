@@ -39,20 +39,20 @@ def to48(w, sr):
     return resample_poly(w, SR // g, sr // g).astype(np.float32)
 
 
-def trim(w, floor=-46.0, keep=0.03):
+def trim(w, floor=-46.0, keep=0.03, lead=False):
     """Cut leading and trailing silence, keep 30 ms, fade 6 ms so cuts never click."""
     n = SR // 200
     if len(w) < n * 4:
-        return w
+        return (w, 0.0) if lead else w
     fr = w[: len(w) // n * n].reshape(-1, n)
     db = 20 * np.log10(np.sqrt((fr ** 2).mean(1)) + 1e-9)
     on = np.where(db > max(floor, db.max() - 50))[0]
     if not len(on):
-        return w
+        return (w, 0.0) if lead else w
     a, b = max(0, on[0] * n - int(keep * SR)), min(len(w), (on[-1] + 1) * n + int(keep * SR))
     w = w[a:b].copy(); f = int(0.006 * SR)
     w[:f] *= np.linspace(0, 1, f); w[-f:] *= np.linspace(1, 0, f)
-    return w
+    return (w, a / SR) if lead else w
 
 
 def synth(texts, eng, cache):
@@ -71,7 +71,8 @@ def synth(texts, eng, cache):
             raise SystemExit(f"voice engine {eng['engine']} failed")
     out = []
     for p in paths:
-        w, r = sf.read(p); out.append(trim(to48(np.asarray(w), r)))
+        w, r = sf.read(p); w, cut = trim(to48(np.asarray(w), r), lead=True); j = p.with_suffix(".json")
+        out.append((w, json.loads(j.read_text()) if j.exists() else None, cut))
     return out
 
 
@@ -102,6 +103,27 @@ class Aligner:
         return [(s[0].start * r, s[-1].end * r) for s in spans]
 
 
+MARK = re.compile(r"\[([^\]]+)\]\([^)]*\)")                 # [word](/sounds/) or [word](+1): only `word` is spoken
+
+
+def native(said, toks, w, lead):
+    """Word times from the engine itself. said: [[text, start, end]]; toks: the passage's tokens; w: the trimmed sound;
+    lead: seconds trim() cut from the front. -> [[start, end]] for each token, or None when the two texts differ."""
+    size = lambda s: sum(c.isalnum() for c in s)
+    at, n, want, k = {}, 0, [], 0
+    for x, a, _ in said: at.setdefault(n, a - lead); n += size(x)
+    for t in toks: want.append(k); k += size(MARK.sub(r"\1", t.say))
+    if k != n or any(q not in at and q < n for q in want): return None
+    start = [max(0.0, at.get(q, len(w) / SR)) for q in want]
+    h = SR // 200; L = 20 * np.log10(np.sqrt((w[:len(w) // h * h].reshape(-1, h) ** 2).mean(1)) + 1e-9)
+    floor, out = np.percentile(L, 99) - 34, []
+    for a, nx in zip(start, start[1:] + [len(w) / SR]):
+        on = np.where(L[int(a * 200):max(int(a * 200) + 1, int(nx * 200))] > floor)[0]
+        last = a + (on[-1] + 1) / 200 if len(on) else a + 0.04
+        out.append([a, max(a + 0.04, nx - 0.02 if nx - last < 0.14 else last)])
+    return out
+
+
 def refine(times, wav):
     """The aligner marks a word a little inside its sound. Stretch each end to the next start when they touch."""
     out = []
@@ -111,6 +133,23 @@ def refine(times, wav):
         b = nxt - 0.02 if nxt - b < 0.14 else b + 0.05
         out.append([a, max(b, a + 0.04)])
     return out
+
+
+RISKY = set("close closes read live lead leads record records contract contracts invalid estimate estimates content contents minute use uses "
+            "separate present presents increase increases permit object objects export exports import imports transfer refund wind tear bow "
+            "moderate duplicate delegate associate alternate address perfect project projects produce subject conduct reset upgrade update".split())
+
+
+def sounds(segs):
+    """Text only: words whose sound depends on their meaning, words Kokoro has to guess, passages of a bad length."""
+    from misaki import en
+    g = en.G2P(trf=False, british=False, fallback=None)
+    for s, q in segs:
+        ps, tk = g(q.say); n = len(ps or "")
+        if n < 20 or n > 400: print(f"    [{s.id}] {n} sound characters in one passage (best 100 to 200): {q.say[:50]}")
+        for i, t in enumerate(tk):
+            if t.text.lower() in RISKY: print(f"    [{s.id}] {' '.join(x.text for x in tk[max(0, i - 3):i + 4])}  ->  {t.text} = {t.phonemes}")
+            elif t.phonemes in (None, "", "\u2753") and any(c.isalpha() for c in t.text): print(f"    [{s.id}] '{t.text}' is not in the dictionary: Kokoro will guess")
 
 
 def srt_time(t):
@@ -157,16 +196,17 @@ def main():
     if own and not a.silent:
         import recorded
         mine = [i for i, (_, g) in enumerate(segs) if not g.who]; clips, report = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)
-        for i, c in zip(mine, clips): wavs[i] = None if c is None else trim(c, -42)
+        for i, c in zip(mine, clips): wavs[i] = None if c is None else (trim(c, -42), None, 0.0)
         todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo if i in mine})
         for i, w in zip(todo, cast([segs[i][1] for i in todo], eng, meta, build / "voice") if todo else []): wavs[i] = w
         eng = {"engine": "recorded", "files": [Path(x).name for x in own]}
         for kind, scene, text in report: print(f"  {'NOT READ YET' if kind == 'missing' else 'READ DIFFERENTLY'} [{scene}] {text}")
     elif a.silent:
-        wavs = [np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32) for _, g in segs]
+        wavs = [(np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32), None, 0.0) for _, g in segs]
     else:
         wavs = cast([g for _, g in segs], eng, meta, ep / "build" / "voice")
-    align = None if a.silent else Aligner()
+    align = None                                    # loaded only when a passage has no times of its own
+    if a.silent or a.check: sounds(segs)
     it, track, t, out = iter(wavs), [], 0.0, []
     def put(x):
         nonlocal t; track.append(x); t += len(x) / SR
@@ -179,17 +219,19 @@ def main():
                 pend += [n for n, _ in g.cues]; continue
             for n in pend: cues[n] = round(t - start, 3)
             pend = []
-            w = next(it); base = t - start
-            flat = [x for tok in g.tokens for x in tok.align]
-            if a.silent:
+            w, said, cut = next(it); base = t - start; times = []
+            flat = [x for tok in g.tokens for x in tok.align]; at = native(said, g.tokens, w, cut) if said else None
+            if at: pass
+            elif a.silent:
                 step = len(w) / SR / max(1, len(flat)); times = [[i * step, (i + 1) * step - 0.02] for i in range(len(flat))]
             else:
+                align = align or Aligner()
                 try: times = refine(align(w, [re.sub(r"[^a-z']", "", x) or "a" for x in flat]), w)
                 except Exception as e:
                     print(f"  alignment failed in {s.id}: {e}; using even spacing"); step = len(w) / SR / max(1, len(flat)); times = [[i * step, (i + 1) * step - 0.02] for i in range(len(flat))]
             k, starts = 0, []
-            for tok in g.tokens:
-                n = len(tok.align); st, en = (times[k][0], times[k + n - 1][1]) if n else ((times[k - 1][1],) * 2 if k else (0.0, 0.0)); k += n; starts.append(st)
+            for i, tok in enumerate(g.tokens):
+                n = len(tok.align); st, en = at[i] if at else (times[k][0], times[k + n - 1][1]) if n else ((times[k - 1][1],) * 2 if k else (0.0, 0.0)); k += n; starts.append(st)
                 shown = tok.shown.split(); span = (en - st) / max(1, len(shown))
                 for j, x in enumerate(shown): words.append({"w": x, "s": round(base + st + j * span, 3), "e": round(base + st + (j + 1) * span, 3)})
             for n, idx in g.cues: cues[n] = round(base + (starts[idx] if idx < len(starts) else len(w) / SR), 3)
@@ -214,7 +256,18 @@ def main():
     n = sum(len(s["words"]) for s in out)
     print(f"{build}/{pre}narration.wav  {timing['duration']:.1f}s  {len(out)} scenes  {n} words  {n / max(1, timing['duration']) * 60:.0f} wpm")
     if a.check and not a.silent:
-        check(build / f"{pre}narration.wav", " ".join(x for _, g in segs for tok in g.tokens for x in tok.align))
+        want = [x for _, g in segs for tok in g.tokens for x in tok.align]; wav = build / f"{pre}narration.wav"
+        got = {"word_error": check(wav, " ".join(want)), **vitals(wavs, len(want), wav)}; print(" ", got); (build / f"{pre}check.json").write_text(json.dumps(got))
+
+
+def vitals(wavs, spoken, wav):
+    """Pace while talking (our own added pauses left out) and how far the pitch moves. Two numbers to look at, not a verdict."""
+    import librosa
+    from scipy.signal import resample_poly
+    w, r = sf.read(wav); w = resample_poly(w if w.ndim == 1 else w.mean(1), 16000, r).astype(np.float32)
+    f0, on, _ = librosa.pyin(w, fmin=65, fmax=400, sr=16000, frame_length=1024, hop_length=160)
+    v = f0[on & ~np.isnan(f0)]; st = 12 * np.log2(v / np.median(v)); st = st[np.abs(st) < 14]
+    return {"wpm_talking": round(60 * spoken * SR / sum(len(x) for x, _, _ in wavs)), "pitch_spread": round(float(st.std()), 1)}
 
 
 def check(wav, want):
@@ -233,6 +286,7 @@ def check(wav, want):
     err = sum(max(j - i, l - k) for o, i, j, k, l in sm.get_opcodes() if o != "equal")
     print(f"  word error rate {err / max(1, len(A)):.3f}")
     for o, x, y in bad[:40]: print(f"    wanted [{x}]  heard [{y}]")
+    return round(err / max(1, len(A)), 3)
 
 
 if __name__ == "__main__":

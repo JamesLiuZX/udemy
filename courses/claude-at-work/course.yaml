@@ -34,7 +34,7 @@ description: |
 
   **What this course will not do.** It is not a tour of buttons, because buttons move every month. And it will not promise you ten hours a week. You will measure your own.
 
-  **What you need:** a computer, a browser and a Claude account. The first four sections work on the plan that costs nothing. The scheduled brief in section 9 needs a paid plan, and the price is stated in the Setup lecture. No code anywhere. If your company only allows ChatGPT, Copilot or Gemini, lecture 2.4 shows where the same steps live.
+  **What you need:** a computer, a browser and a Claude account. Everything except section 9 works on the plan that costs nothing, with waiting times when you reach the limit. The brief that arrives by itself, in section 9, needs a paid plan, and the price is stated in the Setup lecture. No code anywhere. If your company only allows ChatGPT, Copilot or Gemini, lecture 2.4 shows where the same steps live.
 
   **Who is teaching:** [INSTRUCTOR-INPUT: two true sentences about James's own work with AI in an office, approved by him]
 
@@ -53,7 +53,7 @@ audience:
 
 prerequisites:
   - A computer with a browser. No code and no technical background
-  - "A Claude account. Sections 1 to 8 work on the plan that costs nothing, with waiting times. Section 9 needs a paid plan"
+  - "A Claude account. Everything except section 9 works on the plan that costs nothing, with waiting times. Section 9 needs a paid plan"
   - "No card and no other sign-up for sections 1 to 8"
 
 outcomes:

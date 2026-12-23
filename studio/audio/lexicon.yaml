@@ -27,6 +27,21 @@ say:
   "GPT": {say: "G P T", align: "gee pee tee"}
   "PDFs": {say: "P D Fs", align: "pee dee effs"}
   "CSV": {say: "C S V", align: "see ess vee"}
+  # Names that Kokoro would have to guess, in its own sound characters.
+  "Buffett": {say: "[Buffett](/bˈʌfɪt/)", align: "buffett"}
+  "Buffett's": {say: "[Buffett](/bˈʌfɪts/)", align: "buffetts"}
+  "Protégé": {say: "[Protege](/pɹˈOɾəʒˌA/)", align: "protege"}
+  "Bogle": {say: "[Bogle](/bˈOɡəl/)", align: "bogle"}
+  "Bogle's": {say: "[Bogles](/bˈOɡəlz/)", align: "bogles"}
+  "Kofi": {say: "[Kofi](/kˈOfi/)", align: "kofi"}
+  "Asha": {say: "[Asha](/ˈɑʃə/)", align: "asha"}
+  "Ines": {say: "[Ines](/inˈɛz/)", align: "ines"}
+  "Harlow": {say: "[Harlow](/hˈɑɹlˌO/)", align: "harlow"}
+  "Harlows": {say: "[Harlows](/hˈɑɹlˌOz/)", align: "harlows"}
+  "Tolliver": {say: "[Tolliver](/tˈɑləvəɹ/)", align: "tolliver"}
+  "Microsoft": {say: "[Microsoft](/mˈIkɹəsˌɔft/)", align: "microsoft"}
+  "JPMorgan": {say: "J P Morgan", align: "jay pee morgan"}
+  "pinboard": {say: "pin board", align: "pin board"}
   "=": "equals"
   "+": "plus"
 spelled: [AI, API, ETF, ETFs, IBM, IPO, CEO, CFO, SEC, MAS, ECB, FBI, UK, EU, US, USA, HR, PR, IT, ID, IOU, IOUs, UI, UX, OK, KYC, AML, RWA, RWAs, APR, APY, PE, EPS, ROI, LLM, LLMs, MCP, DTC, DTCC, NYSE, FX, KPI, KPIs, PM, PMs, QA, VAT, GST, CPF, REIT]

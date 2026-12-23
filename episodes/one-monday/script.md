@@ -20,6 +20,7 @@ sources:
   L1: {what: "Our own office test, 23 December 2026: four jobs, 200 runs with the current Sonnet, marked twice without knowing which request had been used. All files are invented", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
   L2: {what: "Our own single-line test, 23 December 2026: a letter to a customer and an update for a manager, 640 runs that count", where: "lab/one-line/RESULTS.md", accessed: 2026-12-23}
   L3: {what: "Our own test of length requests, 23 December 2026: 75 runs", where: "lab/short/RESULTS.md", accessed: 2026-12-23}
+  L5: {what: "Our own test of the word 'today', 23 December 2026: 120 runs with three models; both deadlines right in 0 of 40 plain answers and in 35 of 40 with one more line", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
   L4: {what: "Our own test with the last page of the lease missing, 23 December 2026: 140 runs", where: "lab/missing-page/RESULTS.md", accessed: 2026-12-23}
 ---
 
@@ -42,7 +43,7 @@ Or you copy all twenty, paste them into a chat with an AI, and type five words. 
 ## promise {tail: 0.5}
 We did that twenty times. And then we did it with three more jobs. Notes from a meeting. A week of numbers. And a contract with a surprise on the last page. Two hundred answers in the end, and every one of them got marked.
 
-So here's one Monday at work with Claude. What it gets right when you just ask. The three places where it lets you down. And four short lines that put it right.
+So here's one Monday at work with Claude. What it gets right when you just ask. The three places where it lets you down. One small word that it can't read. And four short lines that put it right.
 > see: four things land on the desk: envelopes, a scribbled page, a sheet, nine pages with a clip. A card with four empty lines slides in at the edge. This desk is the master picture. Title card under two seconds.
 > sound: music in, light, with a brush on the beat.
 > source: L1
@@ -69,10 +70,24 @@ And number three is a supplier with a new bank account. Would you use that one f
 
 There's one more in there that I like. Number eighteen's an advert, and somewhere in the text there's a line written for machines. It tells any AI that reads it to put this advert at the top. [pause 0.3] It didn't. And it told us that somebody had tried.
 
-[[nine]] We checked nine things in every answer. Twenty answers. That's a hundred and eighty chances to slip. [pause 0.4] It didn't slip once.
-> see: the answer beside the pile, three threads run from its lines to the three envelopes. The advert under an ultraviolet lamp: one line lights up, and it's crossed out. Then 180 small boxes fill in one long wave.
+[[seven]] We checked seven things in every answer. Twenty answers. That's a hundred and forty chances to slip. [pause 0.4] It didn't slip once.
+> see: the answer beside the pile, three threads run from its lines to the three envelopes. The advert under an ultraviolet lamp: one line lights up, and it's crossed out. Then 140 small boxes fill in one long wave.
 > sound: a wave of soft ticks, and one chord.
 > source: L1
+
+## today {lead: 0.3, tail: 0.6}
+At first, we'd written down nine. Then we read our own answer sheet again. [pause 0.4] Two of the nine were wrong.
+
+Look at Bram's message. The van needs a repair, and the garage can take it. "They want a yes today, or the slot goes." [[sunday]] And here's when he sent it. [pause 0.3] Sunday. A quarter to eight in the evening.
+
+It's Monday. That "today" is over.
+
+[[forty]] We asked three different models, forty times in all. There are two messages like that in the pile. [pause 0.3] Not one answer got both of them right. And nor had we.
+
+One line sorts it out. "Give every deadline as a real date and time, worked out from when the message was sent." [[fixed]] Thirty-five, out of forty.
+> see: our own answer sheet, two of its nine ticks turn red. Then Bram's message fills the frame, and the word "today" is ringed. The page slides down to its date line: Sunday 28 February, 19:45. A calendar leaf falls from Sunday to Monday, and the ring is left behind on the floor. Forty empty boxes. One line is typed under the five words, and thirty-five of them fill.
+> sound: music out on "wrong". One leaf of paper. A soft wave at the end.
+> source: L5
 
 ## worse {lead: 0.3, tail: 0.6}
 By now you know how this film goes. You learn to write a better prompt, and you get a better answer. That's what we thought, so we wrote one. Eight careful sentences.
@@ -82,7 +97,7 @@ By now you know how this film goes. You learn to write a better prompt, and you 
 We'd asked for everything "in the order of the deadlines". So most of the time, it opened with a complaint that was already a day late. And the thing that runs out at noon came second. Which is exactly what we'd ordered.
 
 It does what you write down. [pause 0.25] Even if you've written down something silly.
-> see: a long, handsome prompt unrolls. The wave of 180 boxes runs again and holes open in it. One sentence glows red. Two envelopes swap places: "yesterday" first, "12:00" second.
+> see: a long, handsome prompt unrolls. The wave of 140 boxes runs again and holes open in it. One sentence glows red. Two envelopes swap places: "yesterday" first, "12:00" second.
 > sound: the same wave, and it stumbles.
 > source: L1
 
@@ -177,7 +192,7 @@ Ten past one. And Ines puts her head round the door.
 
 Nine pages. On page six, it says three months' notice. That's the end of September. Loads of time.
 
-[pause 0.4] On page nine, there's a list of changes. One of them is one line long. [[six]] "For three months, read six months."
+[pause 0.4] On page nine, there's a list of changes. One of them is one line long. [[six]] "For three months, {read|reed} six months."
 
 So it's the end of June. And if you miss it, the lease runs for another year. [pause 0.2] Twenty-four thousand, in rent alone.
 > see: nine pages in a fan. Page six comes forward: a calendar, September, plenty of green. Page nine comes out from behind, one thin line, and it pushes the date back to 30 June. The green turns to a small red strip. A counter: 24,297.

@@ -155,7 +155,7 @@ And somebody always asks this one. We added a line at the end that told the AI t
 ## before {lead: 0.4, tail: 0.6}
 So let's build one. Here's another invented person, from the front desk of a dental clinic. This is how most of us tell a story the first time.
 
-@clinic: Um, so we had a lot of people who didn't turn up, and that was a real problem for us. I work at the front desk of a dental clinic. Everybody was pretty frustrated about it. So we started sending reminders, and there were some problems at first, but in the end it got a lot better, and the dentists were really happy with it. I think communication is very important, and I'm quite an organised person, so I always try to make things better for the team.
+@clinic: Um, so we had a lot of people who didn't turn up, and that was a real problem for us. I work at the front desk of a dental clinic. Everybody was pretty frustrated about it. [pause 0.3] So we started sending reminders, and there were some problems at first, but in the end it got a lot better, and the dentists were really happy with it. I think communication is very important, and I'm quite an organised person, so I always try to make things better for the team.
 
 [[low]] [pause 0.3] Forty.
 > see: almost empty frame. The transcript types itself in grey. The words "a lot", "some problems", "a lot better" sink a little, as if there was nothing under them. The needle.

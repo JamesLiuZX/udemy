@@ -116,7 +116,7 @@ In this made-up example, about 35 years. (The sum: 1.96 times 6, divided by 2, t
 
 All fifty coins in one jar, for next to nothing.
 
-It holds a piece of every company on a list. When the list goes up, you go up. Nobody is guessing, so there is almost nothing to pay for. You will never own number 30. You will never own number 49 either.
+It holds a piece of every company on a list. When the list goes up, you go up. Nobody is guessing, so there is almost nothing to pay for. You will never own number 30. You will never own number 44 either, and that one lost 27%.
 
 It was not a popular idea. When Jack Bogle offered the first one to ordinary savers in 1976, he hoped to raise up to 150 million dollars. [He got a little more than eleven](S8). He later called it an abject failure. Other people called it Bogle's Folly.
 

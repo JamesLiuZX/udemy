@@ -17,7 +17,7 @@ sources:
   S1: {what: "S&P Dow Jones Indices, SPIVA US Scorecard, Year-End 2025. Report 1a: large-cap funds behind the S&P 500 over 1 year 78.78 percent, 20 years 92.89 percent. Report 3: 20 years to end 2025, S&P 500 11.00 percent a year, average large-cap fund 8.86 percent", url: "https://www.ariesadvisors.com/files/spiva-us-year-end-2025.pdf", accessed: 2026-12-23}
   S2: {what: "S&P US Persistence Scorecard, Year-End 2025, as reported by Genuine Impact, 4 August 2026: of 334 large-cap funds in the top half in 2021, 4.5 percent stayed there in each of the next four years, against 6.25 percent by chance. Of 338 in 2023, 49.4 percent stayed two years, against 25 percent by chance", url: "https://genuineimpact.substack.com/p/what-persists-is-failure", accessed: 2026-12-23}
   S3: {what: "William F. Sharpe, The Arithmetic of Active Management, Financial Analysts Journal, January/February 1991", url: "https://web.stanford.edu/~wfsharpe/art/active/active.htm", accessed: 2026-12-23}
-  S4: {what: "MSCI World Index factsheet, 30 November 2026: 1,249 companies, ten largest 26.40 percent", url: "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", accessed: 2026-12-23}
+  S4: {what: "MSCI World Index factsheet, 30 November 2026: 1,249 constituents, the ten largest 26.40 percent", url: "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", accessed: 2026-12-23}
   S5: {what: "Aswath Damodaran, NYU Stern, annual returns on the S&P 500 including dividends: 2008, minus 36.55 percent", url: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html", accessed: 2026-12-23}
   S6: {what: "Morningstar US Fund Fee Study 2026: average charge paid in 2025, 0.32 percent across all US funds, 0.58 percent for active US stock funds. Passive funds averaged 0.11 percent in 2024", url: "https://www.morningstar.com/business/insights/blog/us-fund-fee-study", accessed: 2026-12-23}
   S7: {what: "Warren Buffett, letter to Berkshire Hathaway shareholders for 2017, pages 11 and 12: the ten-year bet, 2008 to 2017. Index fund up 125.8 percent, five funds of hedge funds up 21.7, 42.3, 87.7, 2.8 (closed in 2017) and 27.0. All five beat the index in 2008", url: "https://www.berkshirehathaway.com/letters/2017ltr.pdf", accessed: 2026-12-23}
@@ -137,7 +137,7 @@ So in the nineteen seventies, somebody had a lazy idea. Stop looking for the bes
 
 That's an index fund. It holds a piece of every company on the list. When the list goes up, you go up. And because nobody's guessing, there's almost nothing to pay for.
 
-It'll never be number thirty. [pause 0.3] It'll never be number forty-nine, either.
+It'll never be number thirty. [pause 0.3] It'll never be number forty-four, either.
 > see: a forearm-wide sweep: all fifty coins pour off the table into one glass jar. The fifty lines of the master picture melt into one calm line through the middle. The label is written on the jar by hand: "everything".
 > sound: the pour. This is the big sound of the film. Then quiet.
 > source: L1

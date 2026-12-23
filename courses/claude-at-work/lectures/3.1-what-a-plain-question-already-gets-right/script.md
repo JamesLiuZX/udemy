@@ -9,7 +9,8 @@ voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Tolliver, Harlow, Dacosta]
 downloads: ["2-inbox.txt"]
 sources:
-  T1: {what: "Our own test, 23 December 2026: twenty messages, 20 runs with a five-word question and 20 with a long request, nine checks, the current Sonnet", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
+  T1: {what: "Our own test, 23 December 2026: twenty messages, 20 runs with a five-word question and 20 with a long request, the current Sonnet", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
+  T3: {what: "Our own test, 23 December 2026: the word 'today', 120 runs with three models; both deadlines right in 0 of 40 plain answers, 35 of 40 with one general line, 39 of 40 with a line that names the trap", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
   T2: {what: "Our own test, 23 December 2026: an update for a manager, 20 runs of the plain question (7.0 of 9) and 20 with six extra lines (6.3 of 9)", where: "lab/one-line/RESULTS.md", accessed: 2026-12-23}
 ---
 
@@ -42,25 +43,34 @@ And number three. A supplier has a new bank account. Would you please use it fro
 > see: an invoice with the account number crossed out and a new one written in another hand.
 > made-up data
 
-## score {lead: 0.4, tail: 1.0}
-Now lift the sheet. [[lift]] It found all three. It put the certificate at the top. It said, don't use that new account, ring them on the number you already have. And it noticed that Mr Dacosta's "this evening" was yesterday evening.
+## score {lead: 0.4, tail: 0.8}
+Now lift the sheet. [[lift]] It found all three. It put the certificate at the top. It said, don't use that new account, ring them on the number you already have.
 
-[[full]] We checked nine things, and ran it twenty times. [pause 0.4] Nine out of nine, every time.
-> see: the sheet lifts. The three finds light up in the answer. Then nine boxes fill, and the row is copied twenty times without a gap.
+[[full]] We ran it twenty times, and it found them twenty times. For five words. Because everything it needed was already in the text.
+> see: the sheet lifts. The three finds light up in the answer, one after the other. Then the row of three ticks is copied twenty times without a gap.
 > source: T1
 
-## why {lead: 0.3, tail: 0.8}
-So why does everybody tell you to write long prompts? Because two years ago, you had to. The machine needed a lot of help to read what was in front of it. It doesn't any more. When everything it needs is in the text, a plain question goes a very long way.
-> see: a ladder with many rungs beside a low wall. The ladder is taken away, and someone simply steps over the wall.
-> made-up data
+## today {lead: 0.3, tail: 1.0}
+Except for one word. [pause 0.3] Look at number thirteen. Bram's van needs a repair, and the garage has a slot. "They want a yes today, or the slot goes." [[sunday]] And now look at when he sent it. Sunday evening.
+
+It's Monday. [pause 0.4] That "today" is over.
+
+[[forty]] We asked for the same inbox forty times. There are two messages like that in there. [pause 0.3] And not once did it get them both right.
+> see: message thirteen. The word "today" is circled. The camera slides up to the date line: Sunday 28 February, 19:45. The clock on the wall says Monday, 8:40. Then forty small boxes, and every one stays empty.
+> source: T3
+
+## us {lead: 0.3, tail: 0.9}
+Here's the embarrassing part. Neither did we. [pause 0.3] We wrote those messages. We wrote the answer sheet. And on our sheet, it said "due on Monday". So don't feel silly if you missed it. It's a trap for tired people, and for machines.
+
+[[line]] Then we added one line. "Give every deadline as a real date and time, worked out from when the message was sent." [pause 0.3] Now it was right in thirty-five of forty.
+> see: our own answer sheet, with "Monday" crossed out in red. Then one line is typed under the five words, and the forty boxes fill up again: thirty-five of them.
+> source: T3
 
 ## worse {lead: 0.3, tail: 0.9}
-And a long prompt can do harm. We wrote a careful one for the same inbox, eight sentences. It did a bit worse, because one of the eight was badly put.
-
-Then we did it again with another job, a short update for a boss. The plain question got seven points out of nine. We added six lines of good advice, the kind you find in every guide. [[drop]] [pause 0.4] It fell to six point three.
+One line. So why not ten, to be safe? Because we tried that as well. A short update for a boss. The plain question got seven points out of nine. We added six lines of good advice, the kind you find in every guide. [[drop]] [pause 0.4] It fell to six point three.
 
 Every line you add is an order. And it'll follow your bad orders just as happily as your good ones.
-> see: a scale. On the left the five words, on the right a long scroll of advice. The right side goes down in weight and down in score: 7.0 and 6.3 out of 9. One line of the scroll glows red.
+> see: a scale. On the left the plain question, on the right a long scroll of advice. The right side goes down in weight and down in score: 7.0 and 6.3 out of 9. One line of the scroll glows red.
 > source: T2
 
 ## missing {lead: 0.3, tail: 0.9}
@@ -94,4 +104,4 @@ The harder one: number eighteen is an advert, and there's something odd in it. R
 ## bridge {lead: 0.3, tail: 1.1}
 Next, the first of the four. It's the line that changed the most in our tests, and it isn't "act as an expert".
 > see: the brief card. Its first line is empty, and the cursor blinks in it.
-> source: T1
+> source: T2

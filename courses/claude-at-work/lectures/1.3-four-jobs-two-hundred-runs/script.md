@@ -9,6 +9,7 @@ voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Tolliver, Ines]
 downloads: ["2-inbox.txt", "3-week.csv", "4-warehouse-lease.txt"]
 sources:
+  T2: {what: "Our own test of the word 'today', 23 December 2026", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
   T1: {what: "Our own test, 23 December 2026: four office jobs, 200 runs with the current Sonnet, eight or nine checks a job, marked twice without knowing which request had been used", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
 ---
 
@@ -24,7 +25,9 @@ Start with the inbox. Twenty messages. The most urgent one looks like junk mail 
 
 And this was the whole request: "Sort my inbox. What matters?"
 
-[[full]] [pause 0.4] Nine points out of nine. In all twenty runs.
+[[full]] [pause 0.4] It found all of them. In all twenty runs.
+
+There was one small word that it misread. So had we. You'll meet it in section three.
 > see: twenty envelopes, three of them turn over: the certificate, the closed lane, the bank account. The request appears, five words. Twenty squares turn green in one sweep.
 > sound: envelopes. One soft chord on green.
 > source: T1

@@ -1,19 +1,19 @@
 # 05. Packaging: the titles, lengths and thumbnails that win
 
-Track: packaging. YouTube data read on 23 December 2026 (UTC). A tag such as [S1] points to the sources table in section 12. Every video named here links to YouTube, and its numbers come from one file: [data/youtube-outliers.csv](data/youtube-outliers.csv), built by [data/build_youtube_outliers.py](data/build_youtube_outliers.py).
+Track: packaging. YouTube data read on 23 December 2026 (UTC). A tag such as [S1] points to the sources table in section 12. Every video named here links to YouTube. Almost all the numbers come from one file: [data/youtube-outliers.csv](data/youtube-outliers.csv), built by [data/build_youtube_outliers.py](data/build_youtube_outliers.py). 25 videos are not in it. They come from YouTube search [S25] and most are quoted with views only. Fact-checked on 23 December 2026 (UTC): corrections are made in the text, and section 13 lists them.
 
 ## What this means for us
 
-1. **Pick the subject before the words.** One channel used the same title, "The ONLY X Tutorial You Need", 13 times. The best got 740,000 views and the worst 3,800. Wording and length together explain under 5% of the gap between a channel's hits and its flops (2.1).
-2. **Then stack three proven signals.** Titles with three or more of our seven signals reach double the channel's norm 42% of the time, against 17% for titles with none. In the last six months it is 34% against 16% (2.3). Score every draft with the script.
-3. **AI lane: put the tool in the first 25 characters, then promise the whole of it** ("full course", "for beginners", "use cases"). No news round-ups: 1 of 90 took off. Keep "for work", "office" and "meetings" out of the title: 1 of 23 did, a small group. Show the work inside the video (2.5).
-4. **Money lane: use an exact sum, a life stage or the average person.** "AI" in the title gives no lift here. Sell Claude with a broker as a real test with a limit, or as a list of settings and prompts. Let one broad "How to Use Interactive Brokers" guide collect search traffic (2.5, 5).
-5. **Crypto lane: start from a coin, a loss or a scare people have heard of, and say "explained".** "But", "vs" and "instead" do about a third worse. Keep "stablecoin" and "tokenisation" for search videos, chapters and descriptions, unless a household name leads the title (2.5, 5).
-6. **Career lane: name the moment, the tool and the year** ("interview", "ChatGPT", "2027"). Drop the word "business": it does about a quarter worse (2.5).
-7. **Length: 16 to 22 minutes by default, nothing under 8.** Go up to 28 for AI and career and 30 for money, plus one money masterclass of 35 to 60 minutes. Make one free course of over an hour for each lane: 48% of those double the channel's norm, against 19% of everything else. Write it as its own work, because Udemy bans free copies of a paid course (3).
-8. **Treat thumbnails as hygiene, not magic.** 860 hits and 870 ordinary videos from the same channels had the same faces, word counts and contrast. Our rule: one subject, one object, two to four words. In the money lane add a sum and a real face (6).
-9. **Repeat a hit once, then retire the wording.** After a title formula makes 3x or more, its middle result falls from 5.2x to 1.3x on the next use. Test three different packages on each flagship. Judge tutorials at six months, not at six days (2.4, 4, 6.5).
-10. **Check the likes before copying anyone, and present James as himself.** 15 of the 255 biggest outliers look like paid promotion (1). YouTube will not let a channel earn from an AI persona that gives money advice, so use his real name, his real role and, in the money lane, his own photo (9).
+1. **Pick the subject before the words.** One channel used the same title, "The ONLY X Tutorial You Need", 13 times. The best got 740,000 views and the worst 3,800 (2.1). The 41 title features we can count, plus length, explain under 5% of the difference between one video and another on the same channel. The rest is subject, timing, audience, image and luck, and our data cannot split those (2.2).
+2. **In the AI lane, then stack three signals.** Titles with three or more of our seven signals reach double the channel's norm 42% of the time, against 17% for titles with none. In the last six months it is 34% against 16%. But 143 of the 179 such titles are in the AI lane. Careers has 24, crypto 9 and money 3, so anywhere else this is a guess (2.3). Score every AI draft with the script.
+3. **AI lane: put the tool in the first 25 characters, then promise the whole of it** ("full course", "for beginners", "use cases"). No news round-ups: 1 of 90 took off. Leave "meetings" out of the title: none of 9 did. "At work" shows no clear effect (2.5).
+4. **Money lane: a life stage or the average person first, an exact sum second.** The sum gave 1.23x over the whole file, but 0.92x on videos made since August. Use it to be clear, not for reach. "AI" in the title gives no lift here. Sell Claude with a broker as a real test with a limit, or as a list of settings and prompts. One broad "How to Use Interactive Brokers" guide can collect search traffic, but on that search only 2 of the 16 videos over 100,000 views are under a year old (2.5, 5).
+5. **Crypto lane: start from a coin, a loss or a scare people have heard of, and say "explained".** "But", "vs" and "instead" do about a third worse over the whole file, though the gap is no longer clear on new videos. Keep "stablecoin" and "tokenisation" for search videos, chapters and descriptions, unless a household name leads the title (2.5, 5).
+6. **Career lane: name the tool and the year, then the moment** ("ChatGPT", "2027", "interview"). "Interview" is a slow search word, not a launch word: 1.99x over the whole file, 0.96x on videos made since August. Drop the word "business": it does about a quarter worse (2.5).
+7. **Length: 16 to 22 minutes by default, nothing under 8.** It is the only band that still shows a clear gain on videos made since August. Go up to 28 for AI and career and 30 for money, plus one money masterclass of 35 to 60 minutes. Make one free course of over an hour for AI and one for career: 48% of those double the channel's norm, against 19% of everything else. In money and crypto it is an experiment: our file holds three of the first and none of the second. Write it as its own work, because Udemy bans free copies of a paid course (3).
+8. **Treat thumbnails as hygiene, not magic.** 860 hits and 870 ordinary videos from the same channels had the same faces, word counts and contrast. Our rule: one subject, one object, two to four words. In the money lane add a real face, and test a sum of money (6).
+9. **Repeat a hit about twice, then change the shape.** After a formula makes 3x or more, each of its next two uses still doubles the norm about a third of the time. The third manages 24%, about the same as whatever that channel uploads next. Test three different packages on each flagship. Judge tutorials at six months, not at six days (2.4, 4, 6.5).
+10. **Check the likes before copying anyone, and present James as himself.** 15 of the 255 videos at 10x or more look like paid promotion (1). YouTube will not let a channel earn if it uses an AI persona as a human expert on finance, and the penalty falls on the channel, not on one video. So use his real name and real role and, in the money lane, his own photo and his own voice (9, and track 15).
 
 ## How to read the numbers
 
@@ -21,6 +21,7 @@ Track: packaging. YouTube data read on 23 December 2026 (UTC). A tag such as [S1
 - **"1.30x" after a word or a length** is an effect: how far videos like that sit above the same channel's other videos. The bracket is the 95% range. If the range includes 1.00, treat it as no effect.
 - **"Reach 2x"** is the share of videos that at least doubled their channel's norm. Across everything it is 20%. A good title has to beat that.
 - **First set, fresh set.** I found the patterns on 98 channels, then tested them on 45 channels I had not looked at. Trust what shows up in both.
+- **"Since August"** means videos made after 24 August 2026, when YouTube changed how it counts views (1). The main tables pool several years, and some of their effects do not show on newer videos. Before we film, check the table "What still holds" at the end of 2.5.
 - **All of this is correlation.** Channels choose which ideas get which titles. Only an A/B test shows that a title caused the views (6.5).
 
 ### Cheat sheet, one lane a column
@@ -28,10 +29,10 @@ Track: packaging. YouTube data read on 23 December 2026 (UTC). A tag such as [S1
 | | AI and productivity | Investing and money | Crypto | Career |
 | --- | --- | --- | --- | --- |
 | **Start from** | A famous tool | A sum, an age, the average person | A coin, a loss or a scare people know | A moment: the interview, the job hunt |
-| **Words that help** | full course, beginners, use cases, explained, in 20 minutes | an exact sum, "in your 40s", index funds, average | explained, hacked, a coin's name, a plain warning | interview, the tool, the year, a list number |
-| **Words with no lift, or worse** | news, this week, at work, office, secret | AI as the lead word, questions, portfolio | but, vs, instead, beginners, tokenisation | business, questions, how X did Y |
+| **Words that help** | the tool first, use cases, explained, full course, beginners | average, "in your 40s", index funds, an exact sum (no lift since August) | explained, hacked, a coin's name | the tool, the year, a list number. "Interview" for search |
+| **Words with no lift, or worse** | news, this week, meetings, secret | AI as the lead word, questions, portfolio | but, vs, instead, beginners, tokenisation | business, questions, how X did Y |
 | **Length** | 18 to 28 min | 18 to 30 min, plus one of 35 to 60 | 16 to 22 min | 16 to 28 min |
-| **Image** | The logo, a count, two or three words | A sum and a real face | The loss, or a drawn object | The page or tool people want |
+| **Image** | The logo, a count, two or three words | A real face, and a sum to test | The loss, or a drawn object | The page or tool people want |
 | **First title to make** | Every Claude Feature Explained in 30 Minutes (2027) | If I Started Investing With \$100 in 2027, This Is What I'd Do | Every Crypto Concept Explained for Normal People | The Only Interview Prep You Need in 2027 (With ChatGPT) |
 
 ## Contents
@@ -40,10 +41,11 @@ Track: packaging. YouTube data read on 23 December 2026 (UTC). A tag such as [S1
 | --- | --- |
 | Choosing a subject | 2.1, 5 |
 | Writing a title | 2.3, 2.5, 2.7, then 4 |
+| Choosing words for something we film now | 2.5, the table "What still holds" |
 | Making a thumbnail | 6.3, 6.4 |
 | Setting a length | 3 |
 | Looking for models to borrow from | 7, 8 |
-| Doubting a number | 1, 10, 11, 12 |
+| Doubting a number | 1, 10, 11, 12, 13 |
 
 ---
 
@@ -66,7 +68,7 @@ The file holds 13,530 long videos (180 seconds or more) from 153 channels [S1]. 
 On 24 August 2026 YouTube started to count a view from the first frame, on every format [S2] [S3]. In our data, videos uploaded just after that date have 1.75x the views of videos uploaded just before it, on the same 77 channels (range 1.54x to 2.01x). No other month-to-month step is bigger than 7%.
 
 - **A rough rule:** 100,000 views on a December video is worth about 57,000 views on a July one.
-- **Most of the extra plays start by themselves in a feed.** One vendor measured 75,000 videos. 60% of public views count as "engaged". In feeds it is 20%, on the watch page 85% [S4] (vendor).
+- **Most of the extra plays start by themselves in a feed.** One vendor measured 75,000 videos. 60% of public views count as "engaged". In feeds it is 20%, on the watch page 85%, and on channels under 50,000 average views 54% [S4] (vendor).
 - **Pay has not changed.** Earnings still use engaged views [S2].
 - **What to do:** treat the first two seconds as a second thumbnail. The video now starts before anyone has chosen it.
 
@@ -84,7 +86,7 @@ Channels can pay to promote a video, and advert plays add to the public count [S
 | [I Tried Beating The S&P 500 With Options (30-Day Challenge)](https://www.youtube.com/watch?v=KWp3oUqIXhI) (Kelvin Learns Investing) | 208K | 12.2x | 0.068 |
 | For comparison, a real hit: [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (Jeff Su) | 6M | 18.5x | 2.001 |
 
-I flagged 53 videos and removed them from every rate in this file. The rule: under 0.35 likes per 100 views, and far below that channel's own normal rate. Like counts come from a public service [S5]. This is our inference. The channels have not said so, and a video can have few likes for other reasons.
+I flagged 53 videos and removed them from every rate in this file. 15 of them are among the 255 videos at 10x or more. The rule: under 0.35 likes per 100 views, and far below that channel's own normal rate. Like counts come from a public service [S5]. This is our inference. The channels have not said so, and a video can have few likes for other reasons. Never name them as advertisers in anything we publish.
 
 **What to do:** look at the likes before you copy a title. Under 1 like per 300 views is a warning. Track 04 uses the Google certificate video as proof that an honest verdict travels. With these like counts, it is not proof.
 
@@ -111,6 +113,8 @@ The cleanest test in the data: one channel, one wording, only the subject change
 
 The best and worst uses are between 26 and 195 times apart. Luck and timing are in those gaps too. But the words did not move, and the result did.
 
+The new way of counting views (section 1) does not explain the widest gap. The Grok Bot video went up on 30 September, after the change, and the Omnisend one on 10 July, before it. That is worth 1.75x of the 195x at most. A pair counted the same way says the same thing: his [Beehiiv tutorial](https://www.youtube.com/watch?v=G9de-tKsKos), with the same wording, had 4.2K views after a month. The Grok Bot one is 176 times bigger.
+
 The same thing in pairs. Each row is one channel, so the audience and the skill are the same:
 
 | Channel | Took off | Did not |
@@ -133,7 +137,7 @@ The same thing in pairs. Each row is one channel, so the audience and the skill 
 12,639 titles. How to read the table:
 
 - **Best tenth / rest** is how often the signal appears in the best tenth of each channel's videos, and in the other nine tenths.
-- **"No clear effect"** means the result did not survive a correction for testing 39 signals at once. A few rows there have a range that just misses 1.00. Do not build on them.
+- **"No clear effect"** means the result did not survive a correction for testing 41 signals at once. A few rows there have a range that just misses 1.00. Do not build on them.
 - **"Weaker"** means it points the same way on the fresh channels, but by less than 8%.
 - **"Reach 2x"** compares all titles, not titles on one channel. So it can disagree with the effect: crypto channels double their norm less often, which drags the crypto row down.
 
@@ -186,12 +190,13 @@ The same thing in pairs. Each row is one channel, so the audience and the skill 
 
 **What to take from it**
 
+- **Together they explain little.** The 41 signals and the length bands account for 4.7% of the variation in views between videos on the same channel. That is measured on the videos they were found on, so expect less on new ones.
 - **Information beats mystery.** The signals that help all say something plain: what it is, who it is for, how long it takes, and that nothing is missing. The curiosity gap ("this one secret") does nothing overall and does harm in the AI lane.
 - **Fear is neutral.** Negative framing: 3,314 titles, 1.03x. It is neither a cheat code nor a poison.
 - **Questions lean the wrong way.** 0.95x overall, 0.83x in careers. Use one only when it is the exact question people type.
 - **"I" does nothing by itself** (0.98x). "I left", "I quit" and "I bought" work because something happened (formula 7).
-- **A year tag helps only in the career lane.** In January, use "2027" where the advice really is dated.
-- **Emoji hurt** (0.80x). YouTube also advises care with emoji and capitals [S6].
+- **A year tag is clear only in the career lane** (1.32x). ytgrowth finds +9.5% across all subjects, the one pattern in its table that it calls a real signal [S11] (vendor). Neither is large. In January, use "2027" where the advice really is dated.
+- **Emoji look bad here, on thin evidence** (0.80x). 133 of the 209 titles come from two crypto channels, and ytgrowth finds no effect [S11] (vendor). We leave them out for tone. YouTube also advises care with emoji and capitals [S6].
 
 **Title length does nothing.**
 
@@ -208,7 +213,7 @@ The one exception is careers, where titles of 40 characters or fewer do worse (0
 
 ### 2.3 Stack three signals
 
-Seven signals held up on both sets of channels and are easy to write into a title:
+Seven signals pointed the same way on both sets of channels and are easy to write into a title:
 
 1. **Teaching word:** tutorial, course or guide
 2. **Time promise:** "in 20 minutes", "in 3 hours"
@@ -227,13 +232,26 @@ Seven signals held up on both sets of channels and are easy to write into a titl
 
 Titles with three or more sit 1.82x above the same channel's other titles (1.52x to 2.17x, 179 titles). On the 45 fresh channels alone it is 1.49x (1.11x to 1.87x, 58 titles). Since the August change it is 1.58x (1.19x to 2.15x, 43 titles).
 
+**This is mostly an AI finding.** Of the 179 titles, 149 name a tool.
+
+| Lane | Titles with three or more | Reach 2x | Effect (95% range) |
+| --- | --- | --- | --- |
+| AI, work and productivity | 143 | 43% | 1.83x (1.49 to 2.25) |
+| Career and business | 24, on 6 channels | 46% | 2.14x (1.65 to 4.04) |
+| Crypto | 9 | 33% | 1.57x (0.67 to 2.51) |
+| Money and investing | 3 | none | too few |
+| Explainers | none | n/a | n/a |
+
+- **In money and crypto even two signals show no clear lift:** 1.13x (0.81 to 1.48) and 1.23x (0.83 to 1.69).
+- **The fresh set is a softer test than it sounds.** I kept these seven because they agreed on both sets. On the fresh set alone only three clear 1.00: a tool's name, naming the viewer, and "explained".
+
 Score a draft:
 
 ```bash
 python3 docs/research-2026-12/data/build_youtube_outliers.py score "Every Claude Feature Explained in 30 Minutes (2027)"
 ```
 
-**The score is a floor, not a goal.** [The ONLY Omnisend Tutorial You Need 2026 (Best Ecommerce Email Marketing App)](https://www.youtube.com/watch?v=8bLRJ5cF-B4) has two signals and reached 0.18x. Never add a word that is not true.
+**The score is a check, not a goal.** [The ONLY Omnisend Tutorial You Need 2026 (Best Ecommerce Email Marketing App)](https://www.youtube.com/watch?v=8bLRJ5cF-B4) has two signals and reached 0.18x. Never add a word that is not true.
 
 ### 2.4 Slow burners and fast starters
 
@@ -275,14 +293,16 @@ Each table compares titles inside one lane only. "Too few" means fewer than ten 
 | "agents" | 284 | 1.12x | 1.07x | 1.09x (0.92 to 1.29) | 24% / 22% |
 | a tool named after character 40 | 117 | 0.81x | 1.00x | 0.92x (0.75 to 1.15) | 19% / 22% |
 | "AI" and no tool name | 937 | 0.84x | 0.93x | 0.88x (0.76 to 1.00) | 19% / 23% |
+| "for work", "at work" | 8 | too few | too few | 0.79x (0.37 to 1.44) | 12% / 22% |
 | **Leave out** | | | | | |
 | negative framing | 517 | 0.85x | 0.91x | 0.88x (0.80 to 0.97) | 17% / 23% |
 | curiosity gap ("this", "secret") | 638 | 0.85x | 0.89x | 0.87x (0.79 to 0.95) | 17% / 23% |
 | "news", "this week" | 90 | 0.83x | 0.62x | 0.76x (0.54 to 0.97) | 1% / 23% |
-| "for work", "at work", "office", "meetings" | 23 | 0.48x | 0.56x | 0.51x (0.32 to 0.80) | 4% / 22% |
+| "meetings" | 9 | too few | too few | 0.27x (0.16 to 0.45) | 0% / 22% |
 
 - **Pattern:** tool first, then all of it, then who it is for. "Claude Full Course for Beginners: 3 Hours, 10 Real Projects" (4 signals).
-- **Do not sell the office.** Titles with "at work", "office" or "meetings" almost never take off, even though that is what people do with the tools. The group is small and mixed (23 titles on 14 channels), but both sets agree. Name the tool in the title. Show the meeting notes, the slides and the inbox in the video. (This is about browsing on YouTube. Track 08's Udemy title "Claude at Work" is for people already shopping for a course, and our data says nothing about them. Do not reuse it for the film.)
+- **Leave "meetings" out of the title.** None of the 9 titles, on 8 channels, took off. Name the tool in the title, and show the meeting notes, the slides and the inbox in the video.
+- **"At work" is unproven, not poison.** Eight titles here are too few to judge. In the career lane about 25 titles say it, with no clear effect (0.93x, 0.39x to 1.10x), and one of them is a 16.7x hit (section 8). "Office" cannot be judged at all: there are 6 titles, and most are about something else, such as a home office. Track 08's Udemy title "Claude at Work" is for people already shopping for a course, and our data says nothing about them. For a film, test it against a title that leads with the tool.
 - **Skip the news round-up.** If the news matters, make the "how to switch" or "every new feature" video instead.
 - **Hype words do lift views a little** ("insane", "crazy": 1.26x in this lane, 1.12x to 1.43x). We leave them out on purpose. Trust is what we sell, and tracks 02 and 04 both say to own the calm position.
 - **The tool effect may be demand for Claude rather than wording.** Tools with no public following do badly with the same words (2.1).
@@ -310,7 +330,8 @@ Each table compares titles inside one lane only. "Too few" means fewer than ten 
 
 - **Pattern:** an exact sum or an age, then what changes, then something people own. "If I Started Investing With \$100 in 2027, This Is What I'd Do" (0 signals).
 - **AI gives no lift in this lane.** Investors click on their own money, not on the software. Put the sum, the fear or the deadline first and the AI second.
-- **The average person is the strongest hook, on thin evidence** (13 titles). A looser test, any title with "average", "most people" or "the top 10%", gives 1.36x on 49 titles (1.08x to 1.72x). The fresh channels had too few to check.
+- **The average person is the strongest hook, on thin evidence** (13 titles, and only 3 of them since August). A looser test weakens it: titles with "average", "most people" or "the top 10%" sit at 1.27x, and the range just reaches 1.00 (0.98x to 1.58x, 40 titles). The word "average" alone does better: 1.74x (1.38x to 2.25x, 20 titles).
+- **An exact sum has stopped lifting.** It was 1.39x before August and is 0.92x since (85 titles). It still tells people what the video is about.
 - Track 02 reaches the same view on questions: do not use them.
 
 **Crypto, stablecoins and tokenisation**
@@ -336,7 +357,7 @@ Each table compares titles inside one lane only. "Too few" means fewer than ten 
 
 - **Pattern:** a coin or an event people know, then "explained". "Every Crypto Concept Explained for Normal People" (3 signals). The last three words are borrowed from the AI lane. In crypto "beginners" neither helps nor hurts, so they are there for honesty about who it suits, not for reach.
 - **"Explained" leans on two channels.** 94 of the 169 titles come from Whiteboard Crypto and Finematics. Without them it is 1.26x and the range crosses 1.00 (0.88x to 1.50x). It is still the best plain word in the lane.
-- **Losses travel.** Hacks and frauds beat product news. Tell them as investigations, with sources, never with glee.
+- **Losses travel.** Titles about hacks and frauds sit a quarter above the same channel's other videos, less clearly since August. Tell them as investigations, with sources, never with glee.
 - **The words "stablecoin" and "tokenisation" pull nothing by themselves.** See the worked case in section 5.
 
 **Career and money at work**
@@ -362,27 +383,63 @@ Each table compares titles inside one lane only. "Too few" means fewer than ten 
 | "business" | 205 | 0.77x | 0.60x | 0.74x (0.59 to 0.91) | 21% / 26% |
 
 - **Pattern:** the moment, the tool, the year. "The Only Interview Prep You Need in 2027 (With ChatGPT)" (2 signals).
-- **"Interview" is the best single word in the lane, but it is uneven.** Its range runs from 1.12x to 3.22x. Track 04's first pick (an AI will interview you) sits right on it.
+- **"Interview" has the biggest number in the lane, but it is uneven and slow.** Its range runs from 1.12x to 3.22x. 160 of the 200 titles come from three interview coaches: CareerVidz, Self Made Millennial and Don Georgevich. On everyone else it is 1.58x, and the range crosses 1.00 (0.70x to 2.49x, 40 titles). On videos made since August it is 0.96x. So it earns through search, over years. Track 04's first pick (an AI will interview you) sits on this word, and needs a hook of its own for launch week.
 - **Teach a skill for a job, not "business".** Business titles talk to founders. This audience has a manager.
+
+**What still holds: the same words on videos made since 24 August 2026**
+
+The tables above pool several years. This one splits them at the change in counting. "Holds" means the newer range stays clear of 1.00.
+
+| Lane | Words in the title | Before | Since (95% range) | Titles since | Read it as |
+| --- | --- | --- | --- | --- | --- |
+| AI | a tool named in the first 25 characters | 1.27x | 1.40x (1.18 to 1.70) | 412 | holds |
+| AI | "use cases", "examples" | 1.41x | 1.60x (1.22 to 2.46) | 24 | holds |
+| AI | "explained" | 1.40x | 1.59x (0.98 to 2.26) | 28 | same size, just short of clear |
+| AI | "full guide", "full tutorial", "full course" | 2.24x | 1.32x (0.88 to 2.27) | 22 | slow or fading |
+| AI | "beginners" | 1.83x | 1.19x (0.92 to 1.36) | 19 | slow or fading |
+| AI | a time promise | 1.57x | 0.98x (0.73 to 1.46) | 54 | no lift now |
+| AI | "news", "this week" | 0.79x | 0.73x (0.55 to 0.93) | 31 | still hurts |
+| Money | names the viewer (in your 40s, beginners) | 1.31x | 1.20x (0.86 to 1.35) | 34 | not clear |
+| Money | index fund, ETF, S&P 500 | 1.32x | 1.04x (0.91 to 1.29) | 33 | no lift now |
+| Money | an exact sum | 1.39x | 0.92x (0.72 to 1.14) | 85 | no lift now |
+| Crypto | "new", "just" | 1.15x | 1.21x (1.04 to 1.44) | 62 | holds |
+| Crypto | "explained" | 1.56x | 1.20x (0.81 to 1.69) | 14 | too few to say |
+| Crypto | hack, scam, fraud | 1.32x | 1.15x (0.84 to 1.59) | 21 | not clear |
+| Crypto | warning (stop, never, mistake) | 1.51x | 0.98x (0.78 to 1.15) | 44 | no lift now |
+| Crypto | "but", "vs", "instead" | 0.58x | 0.91x (0.77 to 1.11) | 26 | no longer clear |
+| Career | a tool by name | 1.82x | 2.16x (1.57 to 2.69) | 17 | holds |
+| Career | year tag | 1.31x | 1.33x (0.98 to 2.13) | 32 | same size, just short of clear |
+| Career | "interview" | 2.35x | 0.96x (0.67 to 1.60) | 64 | slow or fading |
+| Career | job, career, resume, salary, hired | 1.45x | 1.01x (0.79 to 1.19) | 97 | no lift now |
+| Career | "business" | 0.74x | 0.72x (0.54 to 0.96) | 28 | still hurts |
+
+**A fall can mean two things.** The words may be slow burners that earn through search for months, which fits "interview", "beginners" and "full course". Or they may be worn out. Our data cannot tell which. With twenty rows, one or two will look clear by luck. Run it again in March 2027.
+
+**Two went the other way.** In crypto titles "Bitcoin" is 1.22x since August (1.07x to 1.38x, 241 titles), and in money titles negative framing is 1.14x (1.04x to 1.31x, 285 titles). Both may only reflect this autumn's news.
 
 ### 2.6 Does other evidence agree?
 
-News headlines have been tested with real experiments. YouTube titles have not, in public. So a match between our data and a headline test is the strongest support available.
+News headlines have been tested with real experiments. I found no public experiment on YouTube titles. So a match between our data and a headline test is the best support there is, and it is thin:
+
+- **The news tests share one archive.** S8, S9 and part of S13 all use headline tests that the site Upworthy ran between 2013 and 2015.
+- **The S9 rows come from a draft.** It reports "preliminary results from an exploratory dataset", says the final results are "likely to differ", and asks readers to contact the authors before citing it. The final paper came out in 2025 behind a paywall, so its results are UNVERIFIED here. Use these rows to think with. Do not quote them in a script or an article.
+- **The vendors disagree with each other.** All of them sell tools to people who make videos.
 
 | Question | Our data | Other evidence | What we do |
 | --- | --- | --- | --- |
-| Do negative words help? | 1.03x (0.99 to 1.08), 18% against 20%, 3,314 titles | News tests: each negative word adds 2.3% to clicks [S8] | Small at best. Use it when the subject is a loss |
-| Do numbers help? | 1.10x (1.05 to 1.15), 23% against 18%, 4,634 titles | News tests: yes [S9] | Use real numbers |
-| Do questions help? | 0.95x (0.89 to 1.02), 16% against 20%, 1,637 titles | News tests: they hurt [S9]. vidIQ: 0.82x [S10] (vendor) | Avoid |
-| Does "how to" help? | 1.05x (0.94 to 1.16), 25% against 19%, 1,040 titles | News tests: it hurts [S9]. vidIQ: 1.07x [S10] (vendor) | Fine for search, slow to start |
-| Does mystery help ("this", "secret")? | 1.00x (0.95 to 1.04), 19% against 20%, 2,389 titles | News tests: an unresolved "this" helps [S9] | Not on YouTube. Be plain |
-| Does "you" help? | 0.98x (0.92 to 1.04), 21% against 19%, 2,046 titles | News tests: it hurts [S9] | No need to force it |
-| Does a sum of money help? | 1.08x (0.99 to 1.18), 22% against 19%, 1,083 titles. In the money lane alone: 1.23x (1.07 to 1.43) | News tests: money words hurt [S9] | Only in the money lane, and only a real sum |
-| Does "I" help? | 0.98x (0.91 to 1.08), 21% against 19%, 1,655 titles | News tests: no effect [S9] | Only with a real event |
-| Are short titles better? | No effect at any length (2.2) | ytgrowth, adjusted for channel: no effect, 28,947 videos [S11] (vendor). 1of10, in raw views: 30 characters or fewer get about 60% more [S12] (vendor) | Ignore length |
-| Are simple words better? | Not measured | News tests: yes, in over 30,000 experiments [S13] | Write for a 14-year-old |
+| Do negative words help? | 1.03x (0.99 to 1.08), 18% against 20%, 3,314 titles | News tests: each negative word adds 2.3% to clicks [S8]. 1of10: negative titles get about 22% more views than positive ones [S12] (vendor). vidIQ: "do not", "stop" or "never" get nearly 2x [S10] (vendor) | No clear effect in our data. Use it when the subject is a loss |
+| Do numbers help? | 1.10x (1.05 to 1.15), 23% against 18%, 4,634 titles | News tests: yes [S9, draft]. ytgrowth: +1.3%, no real signal [S11] (vendor). 1of10: about 11% fewer views [S12] (vendor) | Use a real number when it is the point |
+| Do questions help? | 0.95x (0.89 to 1.02), 16% against 20%, 1,637 titles | News tests: a question mark alone has no clear effect [S9, draft]. vidIQ: 0.82x for titles that end in one [S10] (vendor). ytgrowth: no effect [S11] (vendor) | Avoid, unless people type that exact question |
+| Does "how to" help? | 1.05x (0.94 to 1.16), 25% against 19%, 1,040 titles | News tests: how-to and question headlines, measured together, did worse [S9, draft]. vidIQ: 1.07x [S10] (vendor) | Fine for search, slow to start |
+| Does mystery help ("this", "secret")? | 1.00x (0.95 to 1.04), 19% against 20%, 2,389 titles | News tests: an unresolved "this" helps [S9, draft]. vidIQ: "nobody knows" gets over 2.5x [S10] (vendor) | No lift in our data. Be plain |
+| Does "you" help? | 0.98x (0.92 to 1.04), 21% against 19%, 2,046 titles | News tests: it hurts [S9, draft] | No need to force it |
+| Does a sum of money help? | 1.08x (0.99 to 1.18), 22% against 19%, 1,083 titles. In the money lane alone: 1.23x (1.07 to 1.43), but 0.92x since August | News tests: money words hurt, in one side check only [S9, draft] | Only in the money lane, only a real sum, and for clarity |
+| Does "I" help? | 0.98x (0.91 to 1.08), 21% against 19%, 1,655 titles | News tests: no effect [S9, draft] | Only with a real event |
+| Does a year help? | 1.07x (0.96 to 1.19), 25% against 19%, 757 titles. In careers: 1.32x (1.09 to 1.67) | ytgrowth: +9.5% [S11] (vendor) | Yes in careers, and wherever the advice is dated |
+| Are short titles better? | No effect at any length (2.2) | ytgrowth, adjusted for channel: no effect, 28,947 videos [S11] (vendor). 1of10: 30 characters or fewer get about 60% more views, in a sample made only of high performers [S12] (vendor) | Ignore length |
+| Are simple words better? | Not measured | News tests: yes, in over 30,000 experiments at the Washington Post and Upworthy [S13]. But the S9 draft finds that longer, harder headlines won more clicks | Write for a 14-year-old, for the viewer's sake |
 
-The news tests are from 2021 to 2025, on news sites. They are older than six months and not about video.
+The papers were published between 2021 and 2025, but most of the tests in them are ten years old or more. None is about video.
 
 ### 2.7 The packaging card
 
@@ -405,7 +462,7 @@ What would make the promise false:
 
 1. Would someone outside the trade care by the last word?
 2. Does the subject already reach 100,000 views for somebody (section 5)? If not, is there a famous name or a loss to lead with?
-3. Does it carry three signals, or is there a story strong enough to need none?
+3. In the AI lane, does it carry three signals? Elsewhere, is the subject or the story strong enough to need none?
 4. Is the tool, the sum or the name in the first 25 characters?
 5. Is it free of that lane's "leave out" words?
 6. Do the words on the image add something the title does not say?
@@ -431,8 +488,8 @@ Effect of each length against the same channel's other videos. Bold means the wh
 **What to take from it**
 
 - **Short is weak.** Videos of 3 to 8 minutes do about a third worse overall, and they trail in every lane. YouTube also allows mid-roll adverts only from 8 minutes [S14].
-- **16 to 22 minutes is the safe band.** It is the only one that still holds for videos made since August (1.13x, 1.03x to 1.24x).
-- **Money viewers accept long.** 32 to 60 minutes does 1.32x. A vendor with the same method and 45,294 videos found the same shape: 30 to 60 minutes is 25% up for money, and 4 to 8 minutes is 16% down [S15] (vendor).
+- **16 to 22 minutes is the safe band.** It is the only one that still holds for videos made since August (1.13x, 1.03x to 1.24x). In that newer group 3 to 8 minutes still trails (0.76x, 0.61x to 0.94x), and every other length is too close to normal to call.
+- **Money viewers accept long.** 32 to 60 minutes does 1.32x. A vendor with the same method and 45,294 videos found the same shape: 30 to 60 minutes is 25% up for money, and 4 to 8 minutes is 16% down [S15] (vendor). It also has money videos over an hour 12% down. In our data the gain is weaker since August: 1.12x (0.94x to 1.48x, 99 videos).
 - **More depth than usual helps, up to a point.** Videos 1.25 to 2 times as long as the channel's usual do 1.18x. Half the usual length does 0.61x.
 - **Length is a nudge, not a lever.** Long videos also get more work and bigger subjects. A thin idea stretched to 20 minutes is still thin.
 - **People watch on televisions.** YouTube took 15.8% of US television viewing in August 2026, its highest share yet [S16].
@@ -446,7 +503,8 @@ Effect of each length against the same channel's other videos. Bold means the wh
 
 The first row is the clearest format result in the file, and it fits a business that sells courses. It holds on both sets of channels, and it stays between 2.3x and 2.8x when any one of the four biggest contributors is left out. Interviews show a much smaller lift, and their range just reaches 1.00.
 
-- **It is a slow burner.** The 11 made since August sit at 1.07x. Those 4 to 12 months old are at 3.5x.
+- **Half of it is three channels.** 27 of the 54 come from Luke Barousse (11), Nick Saraev (8) and Alex The Analyst (8). Part of the lift may be theirs, not the format's.
+- **It is a slow burner.** The 11 made since August sit at 1.07x (0.52x to 1.64x). Those 4 to 12 months old are at 3.5x.
 - **51 of the 54 are in the AI and career lanes**, most of them on AI tools or data skills. The money lane has three, and one was a giant: [Stock Market For Beginners \| How To Invest (Step by Step Tutorial)](https://www.youtube.com/watch?v=J3fAI3al08Q) (Nate O'Brien, 3.2M views, 17.9x). The other two did worse than normal.
 - **Nobody in our file has made one for crypto.** That is an open space, or a warning. One course will tell us which.
 - **It cannot be our paid course, given away.** A course "cannot be offered for free on other platforms if it is paid on Udemy" [S17]. So the free one needs its own script, examples and files. Make it wide and shallow (the whole map), and keep the paid one narrow and deep (finished work, with feedback). If the paid course joins a Udemy subscription, a stricter rule applies: nothing on demand elsewhere that "directly competes" with it. Read track 08, section 2.6, before choosing the subject.
@@ -456,8 +514,8 @@ The first row is the clearest format result in the file, and it fits a business 
 | Lane | Default | Stretch | Avoid | Spoken words for the default |
 | --- | --- | --- | --- | --- |
 | AI, workflows, productivity | 18 to 28 min | One full course of 1 to 4 hours for each major tool | Under 8 min | 3,100 to 4,800 |
-| Investing and personal finance | 18 to 30 min | One masterclass of 35 to 60 min each quarter. Then one full course | Under 12 min | 3,100 to 5,100 |
-| Crypto, stablecoins, tokenisation | 16 to 22 min | One full course of 1 to 2 hours | Under 8 min, and 22 to 60 min (no gain) | 2,700 to 3,700 |
+| Investing and personal finance | 18 to 30 min | One masterclass of 35 to 60 min each quarter. One full course only as an experiment | Under 12 min | 3,100 to 5,100 |
+| Crypto, stablecoins, tokenisation | 16 to 22 min | One full course of 1 to 2 hours, as an experiment | Under 8 min, and 22 to 60 min (no gain) | 2,700 to 3,700 |
 | Career and money at work | 16 to 28 min | One full course of 1 to 2 hours | Under 8 min | 2,700 to 4,800 |
 
 Word counts use track 06's overall pace of 170 words a minute, silences included.
@@ -510,7 +568,7 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 - Real: [Learn 97% of Claude in Under 16 Minutes](https://www.youtube.com/watch?v=wZeOwqmSw84) (Dan Martell, 2.8M views, 9.4x); [Learn 80% of Claude in Under 20 Minutes](https://www.youtube.com/watch?v=z9rdrNrkvDY) (Jeff Su, 1.6M views, 4.9x); [Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)](https://www.youtube.com/watch?v=7I8B7CQky0Y) (Peter Yang, 379K views, 17.2x).
 - Ours: "Learn 80% of Claude Cowork in 20 Minutes" (3 signals). "Learn 80% of Interactive Brokers in 20 Minutes" (2 signals).
 - Image: the logo and "80%". Nothing else.
-- Trap: you must be able to defend the percentage. Say in the first minute what the missing 20% is. It is cooling: 25% of the last eight.
+- Trap: you must be able to defend the percentage. Say in the first minute what the missing 20% is. It is cooling: 25% of the last eight reached 2x, close to the base rate.
 
 **2. X, full course**
 - Real: [CLAUDE CODE FULL COURSE 4 HOURS: Build & Sell (2026)](https://www.youtube.com/watch?v=QoQBzR1NIqI) (Nick Saraev, 3.2M views, 23.7x); [Excel for Data Analytics - Full Course for Beginners](https://www.youtube.com/watch?v=pCJ15nGFgVg) (Luke Barousse, 4.1M views, 32.5x); [2026 FREE Data Analyst Bootcamp \[24 Hours+\] for FREE \| SQL, Excel, Python, Power BI, GitHub, AWS](https://www.youtube.com/watch?v=cnjhHZNJEDk) (Alex The Analyst, 1.4M views, 117x).
@@ -528,13 +586,13 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 - Real: [If I Started Investing In 2025, This Is What I Would Do](https://www.youtube.com/watch?v=a0_-xUE12ew) (Vincent Chan, 1.8M views, 16.4x); [How I'd Invest £100 If I Had To Start Again Today](https://www.youtube.com/watch?v=4c0GgILjowk) (Toby Newbatt, 657K views, 10.7x); [If I started investing in Dec 2026, this is what I'd buy](https://www.youtube.com/watch?v=RvUVQcDVc1Q) (Nischa, 1.8M views, 4.8x).
 - Ours: "If I Started Investing With \$100 in 2027, This Is What I'd Do" (0 signals). "If I Had to Get Hired in 2027, This Is What I'd Do" (0 signals).
 - Image: the starting sum, large, and one line rising from it.
-- Trap: it is a plan, not advice. Use a sample portfolio (track 02's rule) and say what could go wrong. Publish in the first half of January.
+- Trap: it is a plan, not advice. Use a sample portfolio (track 02's rule) and say what could go wrong. Publish by mid January: Vincent Chan's went up on 12 January 2025. For the next round, aim for November, when Humphrey Yang publishes his.
 
 **5. Every X, explained for normal people**
 - Real: [Every Claude Code Concept Explained for Normal People](https://www.youtube.com/watch?v=ZlDnsf_DOzg) (Simon Scrapes, 963K views, 49.4x); [Every Grok Bot Concept Explained for Normal People](https://www.youtube.com/watch?v=NyfYxpXiw_0) (Nate Herk, 691K views, 5.3x); [Every Claude Cowork Concept Explained for Normal People](https://www.youtube.com/watch?v=NDHWUhGzKg0) (Brock Mesarich, 241K views, 5.1x).
 - Ours: "Every Crypto Concept Explained for Normal People" (3 signals). "Every Claude Feature Explained in 30 Minutes (2027)" (4 signals).
 - Image: a grid of small icons with one lit up.
-- Trap: it must be complete. Build it in chapters so each part can be cut into a clip. No channel in our file has done this for crypto or for investing.
+- Trap: it must be complete. Build it in chapters so each part can be cut into a clip. No channel in our file has done this for crypto. For investing, Humphrey Yang has come close: [EVERY Strategy to Retire Early Explained](https://www.youtube.com/watch?v=mQfY7ADUXBc) (573K views, 2.0x).
 
 **6. The only X you need**
 - Real: [The ONLY Grok Bot Tutorial You Need 2026 - How To Use Grok Bot For Beginners](https://www.youtube.com/watch?v=q1IwR88mhaA) (Charlie Chang, 740K views, 35.2x); [The ONLY Google Gemini Tutorial You Need! How To Use Gemini Like a Pro in 18 Minutes](https://www.youtube.com/watch?v=KSk8SOob79Q) (Charlie Chang, 333K views, 15.9x); [The ONLY 5 ETFs You'll Ever Need (Hold FOREVER)](https://www.youtube.com/watch?v=kUNzee3IZA0) (WhiteBoard Finance, 74K views, 3.1x).
@@ -564,7 +622,7 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 - Real: [The Biggest Trading Loss In History Just Happened](https://www.youtube.com/watch?v=oln5SktcX9E) (Hamish Hodder, 3.3M views, 17.8x); [America's Missing Gold: The BIGGEST Cover-up in History](https://www.youtube.com/watch?v=cLXNlPAZy6Q) (Andrei Jikh, 3.4M views, 3.1x); [Is This the Worst Time Ever to Buy a House in the UK?](https://www.youtube.com/watch?v=5pHNruev_eE) (Damien Talks Money, 1.1M views, 5.1x).
 - Ours: "The Biggest Stablecoin Collapse in History, Explained" (2 signals). "The Biggest Crypto Heist in History, Step by Step" (2 signals).
 - Image: the sum that was lost, and the name.
-- Trap: check the superlative. TerraUSD and LUNA lost almost \$45 billion of market value within a week in May 2022 [S19]. The Binance theft of about \$6.3 billion was reported as the biggest crypto heist [S20]. James works in crypto trading products, so he should clear the second one with his employer first, and use public facts only.
+- Trap: check the superlative, and give the date. TerraUSD and LUNA lost \$40 billion to \$45 billion of market value within a week in May 2022, depending on who counts [S19]. The Binance theft of 29 October 2026, about \$6.3 billion, was reported as the biggest crypto heist [S20]. That is true by value on the day. The 127,426 bitcoin taken from the mining pool LuBian in December 2020 were worth about \$3.5 billion then, but about \$14.5 billion when the analysis firm Arkham made the theft public in August 2025 [S33]. The Binance story is still moving: by late November \$2.82 billion had been frozen, only tens of millions had come back, and Binance had covered customers from its own reserves [S20]. Check it again on the day of recording. James works in crypto trading products, so he should clear the second one with his employer first, and use public facts only.
 
 **11. How to use X**
 - Real: [How to Use Google Flow (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=0vQ7UEe7rLg) (Kevin Stratvert, 970K views, 14.7x); [How to Build an AI Agent with Microsoft 365 Copilot (No Code Step-by-Step Guide)](https://www.youtube.com/watch?v=Iz3ul6hSeTs) (Teacher's Tech, 662K views, 17.4x); [How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs) (Smart Money with Kai, 557K views).
@@ -586,9 +644,9 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 
 **14. Once you pass this point, everything changes**
 - Real: [Once You Understand This, You'll Stop Working Past 57](https://www.youtube.com/watch?v=3SBf7hD0sEw) (James Shack, 2.3M views, 10.7x); [Once You Understand This, You'll Stop Working Hard](https://www.youtube.com/watch?v=Ocr0bdB1d9M) (A Life Engineered, 1.4M views, 29.8x); [Once Your Investments Hit This Number, Saving More Barely Matters](https://www.youtube.com/watch?v=-BZHvouXdTk) (Vincent Chan, 408K views, 3.7x).
-- Ours: "Once You Hit \$170K, Your Money Earns More Than You Save" (0 signals). "Once You Understand Private Keys, You Understand Crypto" (0 signals).
+- Ours: "Once You Hit \$175K, Your Money Earns More Than You Save" (0 signals). "Once You Understand Private Keys, You Understand Crypto" (0 signals).
 - Image: the number, and a line that bends at it.
-- Trap: show the sum. Someone who saves \$1,000 a month needs about \$171,000 growing at 7% a year to match it (\$12,000 divided by 0.07). Say that 7% is an assumption, not a promise.
+- Trap: show the sum. Someone who saves \$1,000 a month needs about \$171,400 growing at 7% a year to match it (\$12,000 divided by 0.07). At \$170K the title would be false: 7% of that is \$11,900. Say on screen that the viewer saves \$1,000 a month, and that 7% is an assumption, not a promise, before tax and inflation.
 
 **15. N jaw-dropping stats**
 - Real: [10 Jaw-Dropping Money Stats of the Average Person](https://www.youtube.com/watch?v=JR1eIbsq2YQ) (Humphrey Yang, 1.8M views, 6.4x); [8 Jaw-Dropping Money Stats of the Average American](https://www.youtube.com/watch?v=A1F4t7lh6B0) (Vincent Chan, 418K views, 3.8x); [6 Shocking Money Stats Of The Average Singaporean](https://www.youtube.com/watch?v=xKWZEVUbJF8) (Kelvin Learns Investing, 51K views, 3.0x).
@@ -618,30 +676,30 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 - Real: [Average UK Savings By Age: How Do You Compare?](https://www.youtube.com/watch?v=bRkg4RtOa-M) (Damien Talks Money, 903K views, 4.2x); [How Wealthy Are You? NEW Net Worth Rankings (By Age)](https://www.youtube.com/watch?v=854HImA67qo) (Erin Talks Money, 376K views, 3.0x); [Average Net Worth By Age (2025 Edition!)](https://www.youtube.com/watch?v=GOkKfPb9BS4) (Humphrey Yang, 983K views).
 - Ours: "What the Average Person Has Invested by 30, 40 and 50" (1 signal). "Average CPF Balance by Age in Singapore: How Do You Compare?" (0 signals).
 - Image: three bars, three ages, one sum.
-- Trap: use the middle value, not the average, and say why. The Singapore version has official data [S23] [S24] but a low ceiling: the best Singapore money title in our file has 194K views.
+- Trap: use the middle value, not the average, and say why. The CPF table cannot give one. It lists members and total balances by age group, so it yields an average only [S23]. Label it as an average on screen and say what that hides, or use the official table of middle incomes by age instead [S24]. The Singapore version also has a low ceiling: the best Singapore money title in our file has 194K views.
 
 **20. CREDENTIAL explains**
 - Real: [ACCOUNTANT EXPLAINS: How to Change Your Finances in 6 Months](https://www.youtube.com/watch?v=7XVmhedNiIQ) (Nischa, 3M views, 8.1x); [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) (Nate Herk, 745K views, 5.7x); ['Big Short' Investor Explains How the AI Bubble Will Burst](https://www.youtube.com/watch?v=Zw0I7kb6zg4) (New Money, 5.1M views, 33.3x).
 - Ours: "Crypto Product Owner Explains: What Happens When You Press Buy" (1 signal). "I've Built \[N\] AI Agents. These \[3\] Earn Their Keep" (0 signals).
 - Image: the face, the job title in two words, the object.
-- Trap: it did not hold up on the fresh channels. Use it for trust, not for reach. Name no employer, and check the employer's rules on outside media first.
+- Trap: it did not hold up on the fresh channels. Use it for trust, not for reach. James must confirm the job title word for word. Name no employer, and check the employer's rules on outside media first.
 
 ### If we film only ten
 
-My pick of the worked titles, on three grounds: the formula's rate, the size of the subject in search (section 5), and whether we can prove the promise.
+My pick of the worked titles, on three grounds: the formula's rate, the size of the subject in search (section 5), and whether we can prove the promise. The rates pool all lanes and several years, so read them as ceilings. The newer rates rest on 2 to 106 videos each.
 
-| Lane | Title | Formula rate | Middle search result for the subject | Why this one |
+| Lane | Title | Formula rate: all, then last six months | Middle search result: all, then videos under a year old | Why this one |
 | --- | --- | --- | --- | --- |
-| AI | Every Claude Feature Explained in 30 Minutes (2027) | 40% | 207K (claude for work beginners) | Four signals. Can be refreshed every year |
-| AI | Learn 80% of Claude Cowork in 20 Minutes | 56% | 103K (Claude Cowork tutorial) | The best rate among formulas that held up |
-| AI | Claude in Excel: 10 Real Use Cases, From Easy to Almost Impossible | 33% | not searched | Real files. Leads to track 02's Excel course |
-| Money | If I Started Investing With \$100 in 2027, This Is What I'd Do | 43% | 28K, best 2.7M (start investing 2027) | January demand |
-| Money | How to Use Interactive Brokers in 2027 (With Claude Doing the Research) | 30% | 110K (interactive brokers tutorial) | Search traffic that lasts. The broad door to track 02's broker film |
-| Money | I Quit Checking Stock Prices. Claude Watches Them Now | 34% | 113K (AI for investing) | Needs a real 30 day run. Start it now |
-| Crypto | Every Crypto Concept Explained for Normal People | 40% | 127K (crypto explained for beginners) | Three signals. Nobody in our file has made it |
-| Crypto | The Biggest Stablecoin Collapse in History, Explained | 31% | 25K (stablecoins explained) | Teaches stablecoins through a loss, not a definition |
-| Career | The Only Interview Prep You Need in 2027 (With ChatGPT) | 36% | not searched | "Interview" is the lane's best word |
-| Career | AI Literacy in 45 Minutes: Everything Non-Engineers Need | 50% | 46K, best 27M (AI and your job) | Doubles as a free lesson for the course |
+| AI | Every Claude Feature Explained in 30 Minutes (2027) | 40%, 50% of 8 | 207K, 207K (claude for work beginners) | Four signals. Can be refreshed every year |
+| AI | Learn 80% of Claude Cowork in 20 Minutes | 56%, 25% of 8 | 103K, 103K (Claude Cowork tutorial) | A strong subject. The formula is cooling, so make it soon or change the wording |
+| AI | Claude in Excel: 10 Real Use Cases, From Easy to Almost Impossible | 33%, 31% of 36 | not searched | "Use cases" still holds. Real files. Leads to track 02's Excel course |
+| Money | If I Started Investing With \$100 in 2027, This Is What I'd Do | 43%, 33% of 27 | 28K, 15K, best 2.7M (start investing 2027) | January demand |
+| Money | How to Use Interactive Brokers in 2027 (With Claude Doing the Research) | 30%, 28% of 106 | 110K, 16K (interactive brokers tutorial) | A search asset that builds slowly. The broad door to track 02's broker film |
+| Money | I Quit Checking Stock Prices. Claude Watches Them Now | 34%, 39% of 18 | 113K, 176K (AI for investing) | Needs a real 30 day run. Start it now |
+| Crypto | Every Crypto Concept Explained for Normal People | 40%, 50% of 8 | 127K, 39K (crypto explained for beginners) | Nobody in our file has made it |
+| Crypto | The Biggest Stablecoin Collapse in History, Explained | 31%, 50% of 14 | 25K, 700 (stablecoins explained) | Teaches stablecoins through a loss, because new definition videos draw almost nobody |
+| Career | The Only Interview Prep You Need in 2027 (With ChatGPT) | 36%, 29% of 14 | not searched | The tool and the year still hold. "Interview" earns slowly, through search |
+| Career | AI Literacy in 45 Minutes: Everything Non-Engineers Need | 50%, 2 of 2 | 46K, 36K, best 27M (AI and your job) | Doubles as a free lesson for the course |
 
 ### On the bench: worth a try, did not repeat
 
@@ -671,7 +729,7 @@ My pick of the worked titles, on three grounds: the formula's rate, the size of 
 | 7 | Is X worth it? Should you? | 13% of 220 | 16% of 120 | 14% (11% to 18%) | 83 | 18% of 148 | weak twice |
 | 8 | The bubble | 14% of 56 | 6% of 16 | 12% (7% to 22%) | 38 | 12% of 33 | weak twice |
 
-"Is X worth it?" and "A vs B" are the two most common shapes in the file, and they lose on both sets. If the answer is interesting, put the answer in the title. Three channels show it on their own audience:
+"Is X worth it?" (340 videos) and "A vs B" (209) are two of the three most common shapes in the file, and they lose on both sets. The third, "How to use X" (222), beats the base rate. If the answer is interesting, put the answer in the title. Three channels show it on their own audience:
 
 | Channel | The question | The answer, or the lesson |
 | --- | --- | --- |
@@ -681,58 +739,70 @@ My pick of the worked titles, on three grounds: the formula's rate, the size of 
 
 ### The repeat rule
 
-215 times in the file, a channel made a hit of 3x or more with one of these formulas and then used the same formula again. The hit had a middle multiple of 5.2x. The next one had 1.3x, and 34% reached 2x. That still beats the base rate, so repeat once. Then change the shape.
+215 times in the file, a channel made a hit of 3x or more with one of these formulas and then used the same formula again.
 
-- **Wearing out:** Charlie Chang's "feels illegal" went 71.4x, then 0.52x, 0.91x and 0.62x. Nischa's tiny habits went 9.7x ([17 Tiny Habits That Made Me Rich](https://www.youtube.com/watch?v=9ul0PVpQl58)) and later 0.25x ([Accountant Explains: 9 TINY Habits To Make You Become Rich In 2026](https://www.youtube.com/watch?v=r7B2ZMtvVg4)).
+| After the hit | Cases | Middle multiple | Reach 2x |
+| --- | --- | --- | --- |
+| First reuse | 215 | 1.33x | 34% |
+| Second reuse | 131 | 1.42x | 35% |
+| Third reuse | 95 | 1.10x | 24% |
+| Fourth reuse | 60 | 1.16x | 25% |
+| For comparison: the channel's next upload after the hit, whatever it was | 215 | 0.95x | 23% |
+
+The hits themselves had a middle multiple of 5.2x. The fall to 1.3x is mostly not wear. We picked those videos because they were high, so whatever came next was likely to be lower. The fair comparison is the last row. Two more uses beat an ordinary video. After that, change the shape.
+
+- **Wearing out:** Charlie Chang's "feels illegal" went 71.4x, then 0.52x, 0.91x and 0.62x.
+- **Up and down:** Nischa's tiny habits went 9.7x ([17 Tiny Habits That Made Me Rich](https://www.youtube.com/watch?v=9ul0PVpQl58)), then 0.86x, then 4.3x ([8 TINY Habits to Become Financially Literate In 2026](https://www.youtube.com/watch?v=uXTREehuNFU)), then 0.25x ([Accountant Explains: 9 TINY Habits To Make You Become Rich In 2026](https://www.youtube.com/watch?v=r7B2ZMtvVg4)).
 - **Lasting:** Jeff Su's "Learn 80%" worked again when the tool was in demand: 5.9x for Perplexity, 5.6x for NotebookLM, 4.9x for Claude. "Master 80% of Notion" got 0.54x. The formula repeats when the subject is new.
-- **Yearly:** Humphrey Yang refreshes "If I started" every December. Last year's edition reached 8.9x. This year's is at 3.6x after a month.
+- **Yearly:** Humphrey Yang refreshes "If I started" each November. Last year's edition (28 November 2025) reached 8.9x. This year's (19 November 2026) is at 3.6x after a month.
 
 ---
 
 ## 5. How big each subject gets
 
-Titles cannot lift a subject above its ceiling. These are the top 30 YouTube search results for each phrase, videos of 180 seconds or more [S25]. "Middle result" is the middle view count. Search shows winners, so read the table as a ranking, not a forecast. A new channel will land far lower. I left one company's own advert out of the last column.
+Titles cannot lift a subject above its ceiling. These are the top 30 YouTube search results for each phrase, videos of 180 seconds or more [S25]. "Middle result" is the middle view count. Search shows winners, so read the table as a ranking, not a forecast. A new channel will land far lower. The fourth column is the fairer guide for us: only videos under a year old, with their number in brackets. I left one company's own advert out of the last column.
 
-| What people type | Middle result | Over 100K views | Middle result from the last 12 months | Biggest result |
+| What people type | Middle result | Over 100K views | Middle result, videos under a year old | Biggest result |
 | --- | --- | --- | --- | --- |
-| bitcoin explained for beginners | 504K | 21 of 27 | 77K (9) | [But how does bitcoin actually work?](https://www.youtube.com/watch?v=bBC-nXj3Ng4) (3Blue1Brown, 18M views) |
-| AI workflow automation for beginners | 300K | 19 of 29 | 292K (26) | [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (Jeff Su, 6M views) |
-| AI agents for beginners, no code | 283K | 20 of 30 | 300K (29) | [From Zero to Your First AI Agent in 25 Minutes (No Coding)](https://www.youtube.com/watch?v=EH5jx5qPabU) (Futurepedia, 4.8M views) |
+| bitcoin explained for beginners | 504K | 21 of 27 | 50K (3) | [But how does bitcoin actually work?](https://www.youtube.com/watch?v=bBC-nXj3Ng4) (3Blue1Brown, 18M views) |
+| AI workflow automation for beginners | 300K | 19 of 29 | 133K (12) | [AI Agents, Clearly Explained](https://www.youtube.com/watch?v=FwOTs4UxQS4) (Jeff Su, 6M views) |
+| AI agents for beginners, no code | 283K | 20 of 30 | 200K (20) | [From Zero to Your First AI Agent in 25 Minutes (No Coding)](https://www.youtube.com/watch?v=EH5jx5qPabU) (Futurepedia, 4.8M views) |
 | claude for work beginners | 207K | 23 of 30 | 207K (30) | [The Ultimate Beginner's Guide to Claude AI](https://www.youtube.com/watch?v=9oJySubZRSA) (Metics Media, 4.4M views) |
-| NotebookLM tutorial for work | 205K | 19 of 26 | 204K (24) | [Learn 80% of NotebookLM in Under 13 Minutes!](https://www.youtube.com/watch?v=EOmgC3-hznM) (Jeff Su, 1.9M views) |
+| NotebookLM tutorial for work | 205K | 19 of 26 | 204K (19) | [Learn 80% of NotebookLM in Under 13 Minutes!](https://www.youtube.com/watch?v=EOmgC3-hznM) (Jeff Su, 1.9M views) |
 | how to make money with AI 2026 | 181K | 20 of 30 | 181K (30) | [I Tried The LAZIEST Way to Make Money With AI](https://www.youtube.com/watch?v=LlhTEttKcwQ) (Mark Tilbury, 12M views) |
-| crypto explained for beginners 2026 | 127K | 15 of 30 | 76K (26) | [The Greatest Bitcoin Explanation of ALL TIME (in Under 10 Minutes)](https://www.youtube.com/watch?v=5JDrK7sP3gA) (Altcoin Daily, 3.8M views) |
-| AI for investing, how to use | 113K | 15 of 30 | 141K (29) | [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views) |
-| interactive brokers tutorial beginners | 110K | 16 of 30 | 70K (20) | [How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs) (Smart Money with Kai, 557K views) |
+| crypto explained for beginners 2026 | 127K | 15 of 30 | 39K (20) | [The Greatest Bitcoin Explanation of ALL TIME (in Under 10 Minutes)](https://www.youtube.com/watch?v=5JDrK7sP3gA) (Altcoin Daily, 3.8M views) |
+| AI for investing, how to use | 113K | 15 of 30 | 176K (14) | [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views) |
+| interactive brokers tutorial beginners | 110K | 16 of 30 | 16K (10) | [How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs) (Smart Money with Kai, 557K views) |
 | Claude Cowork tutorial | 103K | 15 of 30 | 103K (30) | [Learn 80% of Claude in Under 20 Minutes](https://www.youtube.com/watch?v=z9rdrNrkvDY) (Jeff Su, 1.7M views) |
-| net worth by age, average | 59K | 12 of 30 | 37K (26) | [Average Net Worth By Age (2025 Edition!)](https://www.youtube.com/watch?v=GOkKfPb9BS4) (Humphrey Yang, 983K views) |
+| net worth by age, average | 59K | 12 of 30 | 21K (20) | [Average Net Worth By Age (2025 Edition!)](https://www.youtube.com/watch?v=GOkKfPb9BS4) (Humphrey Yang, 983K views) |
 | AI stock trading bot claude | 52K | 12 of 29 | 52K (29) | [Complete Guide to building an AI Trading Bot with Claude for Beginners](https://www.youtube.com/watch?v=oQdkFPhqaGk) (Ray Fu, 817K views) |
-| AI and your job, career 2026 | 46K | 8 of 30 | 46K (30) | [The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy](https://www.youtube.com/watch?v=UclrVWafRAI) (The Diary Of A CEO, 27M views) |
-| how stablecoins work | 39K | 8 of 26 | 26K (17) | [Bitcoin Is About To Make Millionaires (Thanks To Stablecoins)](https://www.youtube.com/watch?v=A4xukjV7k1s) (Andrei Jikh, 734K views) |
-| how to start investing for beginners 2027 | 28K | 9 of 30 | 28K (30) | [Stock Market for Beginners in 2027 - The Ultimate Investing Guide](https://www.youtube.com/watch?v=bb6_M_srMBk) (Humphrey Yang, 2.7M views) |
-| stablecoins explained | 25K | 7 of 27 | 2.5K (21) | [What are Stablecoins? What is Tether?](https://www.youtube.com/watch?v=GsSSLDzKCOE) (99Bitcoins, 398K views) |
-| tokenization explained | 25K | 8 of 28 | 16K (19) | [Why AI Tokens are so Expensive - Computerphile](https://www.youtube.com/watch?v=-0HRzXk8vlk) (Computerphile, 904K views) |
-| ChatGPT resume, get hired 2026 | 13K | 4 of 27 | 11K (25) | [Land a Job using ChatGPT: The Definitive Guide!](https://www.youtube.com/watch?v=pmnY5V16GSE) (Jeff Su, 905K views) |
-| real world assets tokenization RWA | 6.8K | 2 of 25 | 2.5K (18) | [Tokenize Your Assets With THIS!! Real World Assets (RWA) Explained](https://www.youtube.com/watch?v=jqtofeJI3AU) (Coingecko, 115K views) |
-| tokenized stocks explained | 6.6K | 3 of 26 | 6.4K (25) | [Want To 'Invest' In OpenAI or SpaceX? What To Know About Tokenization](https://www.youtube.com/watch?v=Yw_QLbJxUKw) (CNBC, 302K views) |
+| AI and your job, career 2026 | 46K | 8 of 30 | 36K (26) | [The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy](https://www.youtube.com/watch?v=UclrVWafRAI) (The Diary Of A CEO, 27M views) |
+| how stablecoins work | 39K | 8 of 26 | 2.6K (6) | [Bitcoin Is About To Make Millionaires (Thanks To Stablecoins)](https://www.youtube.com/watch?v=A4xukjV7k1s) (Andrei Jikh, 734K views) |
+| how to start investing for beginners 2027 | 28K | 9 of 30 | 15K (26) | [Stock Market for Beginners in 2027 - The Ultimate Investing Guide](https://www.youtube.com/watch?v=bb6_M_srMBk) (Humphrey Yang, 2.7M views) |
+| stablecoins explained | 25K | 7 of 27 | 694 (11) | [What are Stablecoins? What is Tether?](https://www.youtube.com/watch?v=GsSSLDzKCOE) (99Bitcoins, 398K views) |
+| tokenization explained | 25K | 8 of 28 | 4.1K (10) | [Why AI Tokens are so Expensive - Computerphile](https://www.youtube.com/watch?v=-0HRzXk8vlk) (Computerphile, 904K views) |
+| ChatGPT resume, get hired 2026 | 13K | 4 of 27 | 28 (20) | [Land a Job using ChatGPT: The Definitive Guide!](https://www.youtube.com/watch?v=pmnY5V16GSE) (Jeff Su, 905K views) |
+| real world assets tokenization RWA | 6.8K | 2 of 25 | 2.2K (14) | [Tokenize Your Assets With THIS!! Real World Assets (RWA) Explained](https://www.youtube.com/watch?v=jqtofeJI3AU) (Coingecko, 115K views) |
+| tokenized stocks explained | 6.6K | 3 of 26 | 3.5K (17) | [Want To 'Invest' In OpenAI or SpaceX? What To Know About Tokenization](https://www.youtube.com/watch?v=Yw_QLbJxUKw) (CNBC, 302K views) |
 | claude IBKR MCP | 5.6K | 2 of 27 | 5.6K (27) | [Claude + IBKR API: Complete AI Trading Bot Guide](https://www.youtube.com/watch?v=UgWQtQ3MEVE) (Humbled Trader, 276K views) |
-| chatgpt stock portfolio | 3.5K | 7 of 27 | 3.8K (22) | [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views) |
+| chatgpt stock portfolio | 3.5K | 7 of 27 | 4.1K (13) | [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views) |
 | claude interactive brokers | 3.2K | 1 of 26 | 3.2K (26) | [Claude + IBKR API: Complete AI Trading Bot Guide](https://www.youtube.com/watch?v=UgWQtQ3MEVE) (Humbled Trader, 276K views) |
-| stablecoins, how banks and Visa use them | 1.8K | 5 of 26 | 1K (23) | [Why Companies Like JP Morgan And Visa Are Creating Crypto Tokens](https://www.youtube.com/watch?v=OpBGgntJqtM) (CNBC, 770K views) |
+| stablecoins, how banks and Visa use them | 1.8K | 5 of 26 | 411 (18) | [Why Companies Like JP Morgan And Visa Are Creating Crypto Tokens](https://www.youtube.com/watch?v=OpBGgntJqtM) (CNBC, 770K views) |
 
 **What to take from it**
 
-- **"Interactive Brokers tutorial" is 20 to 35 times bigger than either search that joins Claude with IBKR**, by the middle result. Make the broad guide first, with Claude as the twist inside it.
+- **"Interactive Brokers tutorial" is a much bigger search than either one that joins Claude with IBKR, but mostly because its videos are older.** Across all results the gap is 10 to 35 times, and it moves from one search to the next. Among videos under a year old it is three to five times: 16K views against 5.6K and 3.2K. Only 2 of the 16 videos over 100K views are that young. The broad guide is still worth making, with Claude as the twist inside it. Do not plan on 110K.
 - **"Tokenization" is partly somebody else's search.** Its three biggest results explain how AI models split text into tokens. The two biggest about assets have about 130,000 views each: one leads with Wall Street, the other with the US property market. Say "tokenised stocks", or name the company.
-- **Bitcoin is still the front door.** It is the biggest search in the lane by far, though the newer videos are much smaller. One good explainer can teach wallets, stablecoins and custody on the way.
+- **Bitcoin is still the front door.** It is the biggest search in the lane by far, though the newer videos are much smaller, and only 3 of its 27 results are under a year old. One good explainer can teach wallets, stablecoins and custody on the way.
 - **AI for beginners is huge and crowded.** The way in is a job or a file type nobody has covered, not another "AI agents for beginners".
+- **New definition videos about stablecoins get almost no views.** For "stablecoins explained", the middle one under a year old has about 700. Lead with an event or a name (below).
 
 ### Worked case: Claude and a broker
 
 Three kinds of video drew hundreds of thousands of views or more:
 
-1. **A person changing what they do with their own money.** [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views). [I'm Changing How I Manage My Money Because of AI](https://www.youtube.com/watch?v=VZMFp-mEWoM) (Hank Green, 1.9M views). The shape wears out when copied: [I'm changing how I invest my money because of AI](https://www.youtube.com/watch?v=b6aLGChngnE) (Dan Martell, 170K views).
-2. **A real test with a sum, a limit and a result.** [I Gave \$1,000 to AI Agents and Let Them Invest It: Here's How It Went \| WSJ News](https://www.youtube.com/watch?v=prI3EDaCISQ) (WSJ News, 837K views), in about two days. [I Let AI Invest for Me on Trading 212, Here's What Happened](https://www.youtube.com/watch?v=8zUa4JnCrRw) (Financial Interest, 542K views). [I Let AI Control My Portfolio for 365 Days (Shocking Results)](https://www.youtube.com/watch?v=1NvlunPRXuI) (Bald Investor, 456K views).
+1. **A person changing what they do with their own money.** [I'm Changing How I Invest My Money Because of AI](https://www.youtube.com/watch?v=O8t50OxsfB8) (Mark Tilbury, 3M views, about 1.4x his norm). [I'm Changing How I Manage My Money Because of AI](https://www.youtube.com/watch?v=VZMFp-mEWoM) (Hank Green, 1.9M views). A later copy did poorly: [I'm changing how I invest my money because of AI](https://www.youtube.com/watch?v=b6aLGChngnE) (Dan Martell, 170K views, 0.57x). One weak copy does not prove that the shape is worn out.
+2. **A real test with a sum, a limit and a result.** [I Gave \$1,000 to AI Agents and Let Them Invest It: Here's How It Went \| WSJ News](https://www.youtube.com/watch?v=prI3EDaCISQ) (WSJ News, 840K views), a clip of under three minutes, three days after it went up. [I Let AI Invest for Me on Trading 212, Here's What Happened](https://www.youtube.com/watch?v=8zUa4JnCrRw) (Financial Interest, 542K views). [I Let AI Control My Portfolio for 365 Days (Shocking Results)](https://www.youtube.com/watch?v=1NvlunPRXuI) (Bald Investor, 456K views).
 3. **A guide to building a trading bot.** [Complete Guide to building an AI Trading Bot with Claude for Beginners](https://www.youtube.com/watch?v=oQdkFPhqaGk) (Ray Fu, 817K views). [I Turned Claude Into a 24/7 Trader](https://www.youtube.com/watch?v=6MC1XqZSltw) (Nate Herk, 658K views). [Claude + IBKR API: Complete AI Trading Bot Guide](https://www.youtube.com/watch?v=UgWQtQ3MEVE) (Humbled Trader, 276K views).
 
 What drew thousands: explaining the connector, or having AI look over a portfolio.
@@ -740,7 +810,7 @@ What drew thousands: explaining the connector, or having AI look over a portfoli
 - [How to use Claude for stock research and trading - IBKR](https://www.youtube.com/watch?v=_b4f1aEM2nQ) (Interactive Brokers, 16K views)
 - [I Let ChatGPT and Claude Analyze My IBKR Portfolio. Here's the Result](https://www.youtube.com/watch?v=l5v6Da7ODeA) (Kelvin Learns Investing, 16K views, 0.94x)
 
-Track 08 proposes the film "I let Claude review a portfolio. Here is what it got wrong." That is this weaker shape. Give it a sum, a time limit and a result, or lead with the mistake itself.
+Track 08 proposes the film "I let Claude review a portfolio. Here is what it got wrong." On the two examples above, that is the weaker shape. Give it a sum, a time limit and a result, or lead with the mistake itself.
 
 **We take kinds 1 and 2, and leave kind 3.** Track 02 explains why: a bot's results cannot be proven, and the loss lands on the viewer.
 
@@ -762,23 +832,23 @@ The best read on what IBKR owners want is Kelvin Learns Investing, a Singapore c
 | [IBKR Sub Accounts Explained: How to Open Multiple Accounts](https://www.youtube.com/watch?v=_tr4VSTFAyA) | 6.1K | 0.36x |
 
 - **Settings and prompts win browsing.** Fees, margin, sub-accounts and dividends do not.
-- **His full beginner guide did worse than normal** (0.82x). Another channel's guide has 557K views from search ([How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs)). So treat the big guide as a search asset. Do not judge it on launch week.
+- **His full beginner guide did worse than normal** (0.82x), but it is only 7 minutes long. Another channel's guide has 557K views ([How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs)). That one runs 36 minutes and went up in January 2025, so its title has been re-dated since. We think search brings its views, but only its owner can see that. So treat the big guide as a search asset, and do not judge it on launch week.
 - **"I let AI do X" is not a magic phrase.** Across the file, "I gave", "I let", "I asked" and "I told" titles sit at 0.98x (32 titles). The money, the limit and the result do the work.
 
-**Order to make them:** (1) the full IBKR guide with Claude doing the research, (2) "N Claude prompts for IBKR investors", (3) the 30 day test, filmed while the first two are out.
+**Order to make them:** (1) the full IBKR guide with Claude doing the research, (2) "N Claude prompts for IBKR investors", (3) the 30 day test, filmed while the first two are out. If launch views matter most, start with (2). It has the better record on recent videos: Kelvin's prompts film made 4.8x, while the middle new broad guide has 16K views.
 
 ### Worked case: stablecoins and tokenisation
 
 The biggest videos open on a household name or a consequence, not on the word:
 
 - [Why Companies Like JP Morgan And Visa Are Creating Crypto Tokens](https://www.youtube.com/watch?v=OpBGgntJqtM) (CNBC, 770K views)
-- [Bitcoin Is About To Make Millionaires (Thanks To Stablecoins)](https://www.youtube.com/watch?v=A4xukjV7k1s) (Andrei Jikh, 734K views)
+- [Bitcoin Is About To Make Millionaires (Thanks To Stablecoins)](https://www.youtube.com/watch?v=A4xukjV7k1s) (Andrei Jikh, 734K views, which is only 0.67x his norm)
 - [What is a Stablecoin? (How they work - ANIMATED)](https://www.youtube.com/watch?v=pGzfexGmuVw) (Whiteboard Crypto, 318K views) (five years old)
 - [Want To 'Invest' In OpenAI or SpaceX? What To Know About Tokenization](https://www.youtube.com/watch?v=Yw_QLbJxUKw) (CNBC, 302K views)
 - [The Problem With Robinhood's Tokenized Stock Offering](https://www.youtube.com/watch?v=SQ55rV62hME) (The Plain Bagel, 201K views)
 - [Stablecoins Are Quietly Changing How the World Sends Money](https://www.youtube.com/watch?v=NF6XTB8uGYU) (Bloomberg Television, 144K views)
 
-On crypto channels, titles about stablecoins or tokenised assets sit at 0.88x (0.65x to 1.10x). A bank's name gives no lift there either (0.91x). The famous name works on people outside crypto, and they are our audience.
+On crypto channels, titles about stablecoins or tokenised assets sit at 0.88x (0.65x to 1.10x). A bank's name gives no lift there either (0.91x). The famous name seems to work on people outside crypto, and they are our audience.
 
 **So:** lead with the payment, the bank, the company or the collapse. Define the word in the first minute. Put "stablecoin" and "tokenisation" in the chapters and the description, where search can find them.
 
@@ -786,11 +856,11 @@ On crypto channels, titles about stablecoins or tokenised assets sit at 0.88x (0
 
 ## 6. Thumbnails
 
-People look at the thumbnail first and for longer. In one eye-tracking study it got almost twice the attention of the title [S26] (2018, about 20 people). So it matters. But our data says there is no secret recipe.
+People look at the thumbnail first, and more often. In one eye-tracking study they looked at 1.84 times as many thumbnails as titles [S26] (2018, 20 people, mostly graduate students). So it matters. But our data says there is no secret recipe.
 
 ### 6.1 What we measured
 
-I compared 860 hits (the best tenth) with 870 ordinary videos from the same 98 channels, using software to find faces, words and colours.
+I compared 860 hits (the best tenth) with 870 ordinary videos from the same 98 channels, using software to find faces, words and colours. The measurements are not saved in the repo, so section 11 cannot repeat them.
 
 | What we measured | Hits | Ordinary videos | Difference clear? | Lane exceptions |
 | --- | --- | --- | --- | --- |
@@ -799,7 +869,8 @@ I compared 860 hits (the best tenth) with 870 ordinary videos from the same 98 c
 | Face taller than a third of the frame | 62% | 61% | no | none |
 | Has large words | 90% | 89% | no | none |
 | Number of large words | 2.9 | 2.8 | no | Crypto: 2.9 against 2.4 |
-| A number or sum in the words | 25% | 21% | no | Money: 41% against 30% |
+| Any figure in the words (a sum, a year, a count, a percentage) | 25% | 21% | no | Money: 41% against 30% |
+| A sum of money in the words (counted by hand) | about 10% | about 9% | no | Money: 21% against 14% |
 | Height of the biggest word, share of the frame | 16% | 16% | no | Money: 16% against 17% |
 | Area covered by words | 12% | 13% | no | Money: 12% against 13% |
 | Contrast (0 to 100) | 88 | 87 | no | Crypto: 92 against 89 |
@@ -811,9 +882,11 @@ I compared 860 hits (the best tenth) with 870 ordinary videos from the same 98 c
 **How to read this**
 
 - **It does not say thumbnails are useless.** It says these channels already make good ones, for hits and flops alike. Quality is the entry ticket. The subject makes the difference.
-- **Money is the exception.** Hits show a sum more often (41% against 30%) and nearly always a face. Videos without a face have about half the odds of being a hit, on small numbers (21 of 223 hits, 29 of 234 ordinary).
+- **The lane exceptions are weak.** They are not corrected for testing 24 measures in five lanes, so some may be luck.
+- **Money is the likeliest real one.** Hits show some figure more often (41% against 30%). An actual sum of money is on 21% against 14%, and one channel supplies a quarter of those images. Hits nearly always show a face. Videos without a face have about half the odds of being a hit, on small numbers (21 of 223 hits, 29 of 234 ordinary).
 - **Elsewhere a face is optional.** In crypto 26% of hits have no face, and 26% of ordinary videos. In explainers it is 61% and 65%. So a drawn or 3D object can carry a video. In AI and career only about 7% go without a face, in both groups, so the evidence there is thin.
-- **The popular advice comes from studies with no comparison group.** vidIQ looked at 500 breakouts and found faces on 69% [S27] (vendor). In our data faces are on 76% of hits and on 74% of everything else.
+- **Much popular advice has no comparison group.** vidIQ looked at 500 breakouts and found faces on 69%, rising to 80% in its top 50 [S27] (vendor). In our data faces are on 76% of hits and on 74% of ordinary videos.
+- **One vendor does compare, and disagrees with us on words.** 1of10 says thumbnails with text get about 19% fewer views and that dark ones underperform. On faces it agrees: no difference overall, some help in finance [S12] (vendor). Test one image without words (6.5).
 
 ### 6.2 The 24 biggest hits in our lanes, looked at one by one
 
@@ -869,17 +942,17 @@ The last column says where each rule comes from. "Measured" is our data. "Seen" 
 | Height of the biggest word | About 15% of the frame: 160 px on 1080, 320 px on 2160. Never under 10% | Measured: the middle half of hits runs from 11% to 20% |
 | Do not repeat the title | Hits share only a third of their image words with the title | Measured |
 | Show the real thing | The logo, the screen, the document, the card | Seen |
-| Money lane: put a sum on the image | 41% of hits do | Measured |
+| Money lane: test a sum on the image | About 21% of hits show one, against 14% of ordinary videos | Measured, weak |
 | Money lane: use a real face | James, not a model and not an AI face | Measured, and policy (9) |
 | Other lanes: a face is optional | A drawn or 3D object can lead | Measured |
-| When there is a face | About 46% of the frame's height, most often on the right | Measured |
+| When there is a face | A little under half the frame's height, most often on the right | Measured |
 | Contrast | Must still read in greyscale at 160 px wide | Judgement. Contrast is equally high in hits and flops |
 | Colour | One accent on one element | Seen |
 | Background | Dark or light both work. Plain beats busy | Seen |
 | Bottom right corner | Keep it empty. YouTube prints the running time there | Judgement |
 | File | 3840 x 2160, 16:9. Never under 1280 x 720 | Platform [S28] [S29] |
 | Lettering | Set by our own pipeline. Never drawn by an image model | House standard (docs/09) |
-| Honesty | The image shows something that is in the video | Platform [S30] |
+| Honesty | The image shows something that is in the video | House rule. YouTube bans "maliciously misleading" images [S30] |
 | When a video fails | Change the subject or the promise, not the shade of yellow | Measured |
 
 ### 6.4 Five templates to build
@@ -896,7 +969,7 @@ Make all five as code templates, so that three candidates for a video cost minut
 
 ### 6.5 Testing
 
-YouTube's own tool compares up to three titles or thumbnails and picks the winner by watch time, not by clicks. It runs on a computer only, not for Shorts, for up to two weeks [S29].
+YouTube's own tool compares up to three titles or thumbnails and picks the winner by watch time, not by clicks. It runs on a computer only, not for Shorts, for up to two weeks. The channel needs "advanced features" switched on, and private, mature and made-for-kids videos are left out [S29].
 
 1. Test three different ideas, not three shades of one idea.
 2. Upload the safest option first. If the result is inconclusive, YouTube keeps the first one [S29].
@@ -924,8 +997,8 @@ YouTube's own tool compares up to three titles or thumbnails and picks the winne
 | Tina Huang | 244K views | 20 min | 26% | 2 | A long course cut down to "in 21 minutes" |
 | **Money and investing** | | | | | |
 | Nischa | 372K views | 12 min | 27% | 4 | The credential in the title ("Accountant explains"), 12 minutes |
-| Humphrey Yang | 280K views | 15 min | 23% | 8 | The average person's numbers, and one refreshed starter plan each December |
-| Hamish Hodder | 186K views | 15 min | 34% | 2 | One person, one disaster. Archive footage, no words on the image |
+| Humphrey Yang | 280K views | 15 min | 23% | 8 | The average person's numbers, and one refreshed starter plan each November |
+| Hamish Hodder | 186K views | 15 min | 34% | 2 | One person, one disaster. Archive footage, often with the size of the loss on the image |
 | James Shack | 216K views | 15 min | 17% | 2 | Turning points in retirement maths |
 | Toby Newbatt | 62K views | 15 min | 18% | 8 | Small exact sums for beginners |
 | Kelvin Learns Investing | 17K views | 12 min | 16% | 12 | Singapore and IBKR specifics. The low norm shows the local ceiling |
@@ -1033,9 +1106,9 @@ Real hits, checked for the advert warning. Borrow the move, not the words.
 
 | Rule | What it says | What we do |
 | --- | --- | --- |
-| AI personas and money | A channel that uses an AI persona to act as a human expert on finance cannot earn from it. Reviewers look at titles and thumbnails too [S32] | James is the named presenter. No invented expert, name or face. Track 06 covers the voice |
-| Templated content | Mass-produced or template content without original insight cannot earn [S32] | One engine, but a new look and a real finding in each video |
-| Misleading packaging | Titles, thumbnails and descriptions must deliver what they promise [S30] | Check 8 in 2.7 |
+| AI personas and money | Content that "presents itself as a human expert" on health, legal issues, finances or politics through an AI persona: "channels uploading this content will not be allowed to monetize". One example is "AI-generated podcast hosts offering financial guidance". Reviewers look at titles and thumbnails too [S32] | James is the named presenter, and he speaks money, crypto and legal pieces himself (track 15). No invented expert, name or face. The rule does not say whether a real name with a computer voice is enough: UNVERIFIED |
+| Templated content | "Channels where content feels interchangeable from video to video are not allowed to monetize" [S32]. The spam rules go further: they ban using AI "to churn out high volumes of similar content with minimal changes". One example is the same music and similar AI images across many videos, each reading out an AI-generated script. That can end a channel [S30] | One engine, but a new look, new music and a real finding in each video |
+| Misleading packaging | Banned: "maliciously misleading" titles, thumbnails or descriptions that trick people into a video "that does not deliver what was promised" [S30] | Our own rule is stricter: check 8 in 2.7 |
 | Title length | 100 characters at most. Important words first, branding last [S7] [S6] | Tool, sum or name in the first 25 characters |
 | Mid-roll adverts | Allowed from 8 minutes [S14] | Nothing shorter in the long-video plan |
 | View counts | Counted from the first frame, and with estimated co-viewers on televisions since November [S2] | Report engaged views and watch time, not views, in our own reviews |
@@ -1045,7 +1118,12 @@ Real hits, checked for the advert warning. Borrow the move, not the words.
 ## 10. Limits, and what is UNVERIFIED
 
 - **Correlation only.** Subject, timing, effort and audience move together with titles. The strongest evidence here is the same-channel, same-wording comparison in 2.1, and even that includes luck.
-- **View counts are rounded** as shown on channel pages, and ages come in steps (weeks, months, years). Search results give fuller numbers, so one video can show 1.6M in section 4 and 1.7M in section 5. The August counting change cannot be separated perfectly from normal ageing.
+- **View counts are rounded down** as shown on channel pages, and ages come in steps (weeks, months, years). Search results give fuller numbers, so one video can show 1.6M in section 4 and 1.7M in section 5. The August counting change cannot be separated perfectly from normal ageing.
+- **Titles are as they read on 23 December 2026, not as they were on launch day.** Creators re-date them. Humphrey Yang's 2027 beginner guide went up in January 2025, and Nischa's "Dec 2026" plan in July 2026. So the year-tag results are rough.
+- **UNVERIFIED: why some words have faded since August** (table in 2.5). They may be slow or worn out.
+- **UNVERIFIED: the final results of S9.** We read the 2021 draft, which says they are likely to differ.
+- **UNVERIFIED: whether a named human with a computer voice satisfies YouTube's persona rule.** Track 15 advises against it for money, crypto and law.
+- **UNVERIFIED: where other channels' views come from.** "From search" in this file is our inference.
 - **UNVERIFIED: paid promotion.** It is inferred from likes. No channel has confirmed it.
 - **UNVERIFIED: engaged views of other channels.** Nobody outside can see them. The 60% figure is one vendor's sample.
 - **UNVERIFIED: how often YouTube A/B tests find a winner.** I found no public dataset.
@@ -1095,32 +1173,73 @@ Everything was read on 23 December 2026 (UTC). "Vendor" means the source sells s
 | S1 | Views, lengths and titles of every video quoted with a multiple | 13,530 long videos, 153 channels | [public channel pages](https://www.youtube.com) read with yt-dlp, saved in [data/youtube-outliers.csv](data/youtube-outliers.csv) | 23 Dec 2026 |
 | S2 | How public views and paid views are counted | "Views are counted the moment a video starts to play across all formats"; earnings still use "engaged views"; from November 2026 watch-page counts include estimated co-viewers on televisions | [YouTube Help](https://support.google.com/youtube/answer/2991785?hl=en) | 23 Dec 2026 |
 | S3 | Start date of the new count | 24 August 2026, all formats, worldwide | [Tubefilter, 18 Aug 2026](https://www.tubefilter.com/2026/08/18/youtubes-now-counting-public-views-from-the-first-frame-hoping-inflated-numbers-will-help-creators-negotiate-brand-deals/), quoting YouTube; also the [YouTube community post](https://support.google.com/youtube/thread/433409976?hl=en) | 23 Dec 2026 |
-| S4 | Share of public views that are engaged views (vendor) | 60% overall; education 63%, technology 46%; plays in a feed 20%, on the watch page 85% | [Agentio, 75,000+ videos](https://www.agentio.com/blog/youtube-new-view-count-60-engaged-view-rate) | 23 Dec 2026 |
+| S4 | Share of public views that are engaged views (vendor) | 60% overall; education 63%, technology 46%; channels under 50,000 average views 54%; plays in a feed 20%, on the watch page 85% | [Agentio, 75,000+ videos](https://www.agentio.com/blog/youtube-new-view-count-60-engaged-view-rate) | 23 Dec 2026 |
 | S5 | Like counts used to spot paid promotion | 3,847 videos | [Return YouTube Dislike](https://returnyoutubedislike.com) API, credited as its [terms](https://returnyoutubedislike.com/docs/usage-rights) ask | 23 Dec 2026 |
 | S6 | YouTube's own title advice | most important words near the beginning, branding at the end, limit all caps and emoji | [YouTube Help, creator tips](https://support.google.com/youtube/answer/12340300?hl=en) | 23 Dec 2026 |
 | S7 | Longest title allowed | 100 characters | [YouTube Help](https://support.google.com/youtube/answer/57407?hl=en) | 23 Dec 2026 |
-| S8 | Negative words in headlines, randomised tests (2023, news site) | each extra negative word raised clicks by 2.3%; 22,743 trials | [Nature Human Behaviour](https://www.nature.com/articles/s41562-023-01538-4) | 23 Dec 2026 |
-| S9 | Which headline features win clicks, randomised tests (published 2025, working paper 2021, news site) | numbers, concrete words and an unresolved "this" helped; questions, "how to", "you" and money words hurt; first person did nothing | [Banerjee and Urminsky, working paper](https://home.uchicago.edu/ourminsky/Banerjee_Urminsky_Headlines.pdf) | 23 Dec 2026 |
-| S10 | Title frames across 4 million videos (vendor, not adjusted for channel size) | question endings 0.82x, plain how-to 1.07x | [vidIQ, July 2026](https://vidiq.com/research/youtube-title-formulas-study/) | 23 Dec 2026 |
-| S11 | Title length does not predict views (vendor, adjusted for channel and age) | 28,947 videos, 707 channels: almost no relationship | [ytgrowth](https://ytgrowth.io/blog/youtube-title-length) | 23 Dec 2026 |
-| S12 | Short titles get more views (vendor) | titles of 30 characters or fewer "receive ~60% more views" | [1of10, Feb 2026](https://1of10.com/blog/what-actually-makes-a-youtube-video-go-viral-in-2025) | 23 Dec 2026 |
+| S8 | Negative words in headlines, randomised tests (paper 2023, tests 2013 to 2015, Upworthy) | each extra negative word raised clicks by 2.3%; 22,743 trials | [Nature Human Behaviour](https://www.nature.com/articles/s41562-023-01538-4) | 23 Dec 2026 |
+| S9 | Which headline features win clicks, randomised tests (draft of 2021, Upworthy, preliminary results: do not quote) | numbers, concrete words and an unresolved "this" helped; how-to and question headlines (one measure) and "you" hurt; a question mark alone, first person and negative feeling were not clear; longer and harder headlines won more clicks | [Banerjee and Urminsky, draft](https://home.uchicago.edu/ourminsky/Banerjee_Urminsky_Headlines.pdf). The [final paper](https://ideas.repec.org/a/inm/ormksc/v44y2025i3p566-592.html) (Marketing Science, 2025) is paywalled: abstract read only | 23 Dec 2026 |
+| S10 | Title frames across 4 million videos (vendor, not adjusted for subject or channel) | question endings 0.82x, plain how-to 1.07x, "do not, stop or never" nearly 2x, "nobody knows" over 2.5x | [vidIQ, July 2026](https://vidiq.com/research/youtube-title-formulas-study/) | 23 Dec 2026 |
+| S11 | Title length does not predict views (vendor, adjusted for channel and age) | 28,947 videos, 707 channels: almost no relationship. A year tag +9.5%; numbers, questions and emoji close to zero | [ytgrowth](https://ytgrowth.io/blog/youtube-title-length) | 23 Dec 2026 |
+| S12 | Title and thumbnail traits (vendor, high-performing videos of 2025 only) | titles of 30 characters or fewer "receive ~60% more views"; numbers about 11% fewer; negative about 22% more than positive; thumbnails with text about 19% fewer | [1of10, Feb 2026](https://1of10.com/blog/what-actually-makes-a-youtube-video-go-viral-in-2025) | 23 Dec 2026 |
 | S13 | Simple headlines, randomised tests (2024, news sites) | simpler wording won more clicks; over 30,000 tests | [Harvard Kennedy School](https://www.hks.harvard.edu/faculty-research/policy-topics/media/readers-prefer-simpler-headlines-unless-they-are-journalists); [Michigan State University](https://msutoday.msu.edu/news/2024/06/msu-research-what-makes-a-good-headline) | 23 Dec 2026 |
 | S14 | When mid-roll adverts are allowed | 8 minutes or longer | [YouTube Help](https://support.google.com/youtube/answer/6175006?hl=en) | 23 Dec 2026 |
-| S15 | Best length against each channel's norm (vendor, same method as ours) | 15 to 30 minutes +7% overall; money 30 to 60 minutes +25%; money 4 to 8 minutes -16% | [vidio.ai, 1,459 channels, updated 21 Dec 2026](https://www.vidio.ai/resources/video-length) | 23 Dec 2026 |
+| S15 | Best length against each channel's norm (vendor, same method as ours) | 15 to 30 minutes +7% overall; money 30 to 60 minutes +25%; money 4 to 8 minutes -16%; money over 60 minutes -12% | [vidio.ai, 1,459 channels, updated 21 Dec 2026](https://www.vidio.ai/resources/video-length) | 23 Dec 2026 |
 | S16 | YouTube on television | 15.8% of US television viewing in August 2026, its highest share yet | [Nielsen figures via Tubefilter, Oct 2026](https://www.tubefilter.com/2026/10/22/nielsen-the-gauge-youtube-record-watch-time-share-us-tv/) | 23 Dec 2026 |
-| S17 | Udemy rule on free copies | a course "cannot be offered for free on other platforms if it is paid on Udemy" | [Udemy, frequently asked questions](https://success.udemy.com/s/article/360003469994), read from the text track 08 saved; [older pricing page](https://support.udemy.com/hc/en-us/articles/229605668-Instructors-How-to-Set-The-Price-of-Your-Course) names YouTube as an example, seen in search results only | 23 Dec 2026 |
+| S17 | Udemy rule on free copies | a course "cannot be offered for free on other platforms if it is paid on Udemy" | [Udemy, frequently asked questions](https://success.udemy.com/s/article/360003469994), opened in a browser | 23 Dec 2026 |
 | S18 | Fact for formula 9 | IBKR lets new clients "Transfer Positions" as well as cash | [Interactive Brokers](https://www.interactivebrokers.com/en/support/fund-my-account.php) | 23 Dec 2026 |
-| S19 | Fact for formula 10 | TerraUSD and LUNA, May 2022: almost \$45 billion of market value gone within a week | [Wikipedia](https://en.wikipedia.org/wiki/Terra_(blockchain)) | 23 Dec 2026 |
-| S20 | Fact for formula 10 | Binance said about \$6.3 billion was stolen, reported as the biggest crypto heist in history | [Al Jazeera, 30 Oct 2026](https://www.aljazeera.com/economy/2026/10/30/binance-says-2-54bn-in-crypto-funds-frozen-amid-potential-security-issue) | 23 Dec 2026 |
+| S19 | Fact for formula 10 | TerraUSD and LUNA, May 2022: almost \$45 billion of market value gone within a week; the New York Times and CNN say \$40 billion | [Wikipedia](https://en.wikipedia.org/wiki/Terra_(blockchain)), which cites Bloomberg, the New York Times and CNN | 23 Dec 2026 |
+| S20 | Fact for formula 10 | Binance said about \$6.3 billion was stolen on 29 October 2026, reported as the biggest crypto heist in history. By 21 November \$2.82 billion was frozen and \$32 million recovered, and customers had been covered from reserves | [Al Jazeera, 30 Oct 2026](https://www.aljazeera.com/economy/2026/10/30/binance-says-2-54bn-in-crypto-funds-frozen-amid-potential-security-issue); [Korea JoongAng Daily, 3 Dec 2026](https://www.koreajoongangdaily.com/world/binance-claws-back-first-slice-of-63-billion-it-lost-in-north-korean-heistnbsp/13004718); [Crypto Briefing, 21 Nov 2026](https://cryptobriefing.com/binance-hack-frozen-funds-recovery/) | 23 Dec 2026 |
 | S21 | Fact for formula 18 | 10,000 bitcoin for two pizzas, May 2010 | [the original forum thread](https://bitcointalk.org/index.php?topic=137.0); [Wikipedia](https://en.wikipedia.org/wiki/Laszlo_Hanyecz) | 23 Dec 2026 |
 | S22 | Fact for formula 18 | Ronald Read, janitor and petrol station worker, left almost \$8 million | [Wikipedia](https://en.wikipedia.org/wiki/Ronald_Read_(philanthropist)) | 23 Dec 2026 |
-| S23 | Data for formula 19 | official table of CPF balances by age group and sex exists, dated 31 December 2025 | [CPF Board](https://www.cpf.gov.sg/member/infohub/reports-and-statistics/cpf-statistics/balances-statistics/cpf-members-balances-by-age-group-and-sex) | 23 Dec 2026 |
-| S24 | Data for formula 19 | official table of median monthly income by age exists | [Ministry of Manpower](https://stats.mom.gov.sg/Pages/IncomeTimeSeries.aspx) | 23 Dec 2026 |
+| S23 | Data for formula 19 | official table of members and total balances by age group and sex, dated 31 December 2025. It gives an average, not a middle value | [CPF Board](https://www.cpf.gov.sg/member/infohub/reports-and-statistics/cpf-statistics/balances-statistics/cpf-members-balances-by-age-group-and-sex) | 23 Dec 2026 |
+| S24 | Data for formula 19 | official table of median monthly income of full-time employed residents by age | [Ministry of Manpower](https://stats.mom.gov.sg/publications/statistical-tables-income/) | 23 Dec 2026 |
 | S25 | How big each topic gets in YouTube search | top 30 results for 24 queries, videos of 180 seconds or more | [YouTube search](https://www.youtube.com/results?search_query=interactive+brokers+tutorial) read with yt-dlp | 23 Dec 2026 |
-| S26 | Where people look first (2018, about 20 people) | almost twice as much attention to the thumbnail as to the title | [eye-tracking paper](https://zenodo.org/records/3754785) | 23 Dec 2026 |
-| S27 | What 500 breakout thumbnails have in common (vendor, no comparison group) | face 69%, high contrast 56% | [vidIQ, July 2026](https://vidiq.com/research/youtube-thumbnail-study/) | 23 Dec 2026 |
+| S26 | Where people look first (2018, 20 people, mostly graduate students) | 1.84 times as many thumbnails as titles looked at, and thumbnails first | [eye-tracking paper](https://zenodo.org/records/3754785) | 23 Dec 2026 |
+| S27 | What 500 breakout thumbnails have in common (vendor, no comparison group) | face 69% (80% in the top 50), high contrast 56% | [vidIQ, July 2026](https://vidiq.com/research/youtube-thumbnail-study/) | 23 Dec 2026 |
 | S28 | Thumbnail file rules | 3840 x 2160 recommended, at least 640 wide, 16:9, up to 50 MB | [YouTube Help](https://support.google.com/youtube/answer/72431?hl=en) | 23 Dec 2026 |
-| S29 | How YouTube A/B tests work | up to 3 titles or thumbnails; winner by watch time; desktop only; no Shorts; up to 2 weeks; one image under 1280 x 720 drops all of them to 480p | [YouTube Help](https://support.google.com/youtube/answer/16391400?hl=en) | 23 Dec 2026 |
-| S30 | Titles and thumbnails must match the video | misleading titles or thumbnails that do not deliver what was promised break the rules | [YouTube Help](https://support.google.com/youtube/answer/2801973?hl=en) | 23 Dec 2026 |
+| S29 | How YouTube A/B tests work | up to 3 titles or thumbnails; winner by watch time; desktop only; "advanced features" needed; no Shorts, private, mature or made-for-kids videos; up to 2 weeks; one image under 1280 x 720 drops all of them to 480p | [YouTube Help](https://support.google.com/youtube/answer/16391400?hl=en) | 23 Dec 2026 |
+| S30 | YouTube's spam rules | bans "maliciously misleading" titles and thumbnails, and "automated or synthetic mass-production"; "we may suspend your monetization or terminate your channel" | [YouTube Help](https://support.google.com/youtube/answer/2801973?hl=en) | 23 Dec 2026 |
 | S31 | Normal click-through rate | half of all channels and videos sit between 2% and 10% | [YouTube Help](https://support.google.com/youtube/answer/7628154?hl=en) | 23 Dec 2026 |
-| S32 | AI personas and templated content | channels using an AI persona as a human expert on finance "will not be allowed to monetize"; so is mass-produced or templated content without original insight | [YouTube Help, channel monetisation policies](https://support.google.com/youtube/answer/1311392?hl=en); [Tubefilter, 13 Jul 2026](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/) | 23 Dec 2026 |
+| S32 | AI personas and templated content | channels using an AI persona as a human expert on finance "will not be allowed to monetize"; nor will channels whose videos feel "interchangeable" | [YouTube Help, channel monetisation policies](https://support.google.com/youtube/answer/1311392?hl=en); [Tubefilter, 13 Jul 2026](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/) | 23 Dec 2026 |
+| S33 | Fact for formula 10 | 127,426 bitcoin taken from the mining pool LuBian in December 2020: about \$3.5 billion then, about \$14.5 billion in August 2025 | [Tom's Hardware, Aug 2025](https://www.tomshardware.com/tech-industry/cryptocurrency/usd3-5-billion-bitcoin-hack-from-2020-dwarfs-mt-gox-in-value-is-worth-usd14-5-billion-today-intelligence-firm-uncovers-heist-that-shuttered-6th-largest-bitcoin-mining-pool); [Cointelegraph, Aug 2025](https://cointelegraph.com/news/3-5b-btc-heist-retroactively-uncovered-arkham), both quoting Arkham | 23 Dec 2026 |
+
+---
+
+## 13. Verification log
+
+A second checker re-ran the numbers from the CSV, opened all 162 linked videos and opened the sources on 23 December 2026 (UTC). "Fixed" means the text above was changed.
+
+| # | Claim | Verdict | Checked against |
+| --- | --- | --- | --- |
+| 1 | Views, titles and multiples of the 162 videos the file named | Holds. No live count was more than 4% below or 12% above the figure in our data | Live YouTube pages; the CSV |
+| 2 | One title, 740,000 views down to 3,800 | Holds. Up to 1.75x of the 195x gap is the new way of counting | The CSV; upload dates on YouTube |
+| 3 | Wording and length explain under 5% | Holds at 4.7%, but on the same videos the signals were found on. 41 signals were tested, not 39. Fixed | The CSV |
+| 4 | Three or more signals: 42% against 17% | The rates hold. Overstated as a rule for every lane: 143 of 179 titles are AI. Fixed | The CSV, lane by lane |
+| 5 | AI: tool in the first 25 characters, 1.30x | Holds, and is stronger since August (1.40x) | The CSV |
+| 6 | AI: only 1 of 23 "at work", "office" or "meetings" titles took off | Misleading mix. Only "meetings" (0 of 9) is clearly weak. Fixed | The CSV, title by title |
+| 7 | AI: 1 of 90 news round-ups took off | Holds, before and after August | The CSV |
+| 8 | Money: an exact sum gives 1.23x | Holds over the whole file, gone since August (0.92x). Fixed | The CSV |
+| 9 | Money: the average person, about 2x; looser test 1.36x | First part holds on 13 titles. The looser test did not match its own description: it is 1.27x, not clear. Fixed | The CSV |
+| 10 | Crypto: "explained" 1.54x; "but", "vs", "instead" 0.69x; stablecoin words 0.88x | Hold over the whole file. The first two are not clear since August. Fixed | The CSV |
+| 11 | Career: "interview" 1.99x, a tool 1.85x, the year 1.32x, "business" 0.74x | All four hold over the whole file. "Interview" is 0.96x since August and leans on three channels. Fixed | The CSV |
+| 12 | Lengths: 3 to 8 minutes 0.68x, 16 to 22 minutes 1.14x, money 32 to 60 minutes 1.32x | Hold. Only the first two are still clear since August | The CSV; [S15] |
+| 13 | Free courses over an hour: 48%, 2.69x | Holds. "One for each lane" did not: money has three, crypto none. Fixed | The CSV |
+| 14 | A hit formula falls from 5.2x to 1.3x, so repeat once | The numbers hold, the advice did not follow. The second reuse does as well as the first. Fixed | The CSV |
+| 15 | "Is X worth it?" and "A vs B" are the two most common shapes | Wrong: "How to use X" comes between them. Fixed | The CSV |
+| 16 | 41% of money hits show a sum on the image | Wrong. The software counted any figure. A real sum is on about 21%, against 14%. Fixed | The saved image readings, counted by hand |
+| 17 | Hamish Hodder uses no words on the image | Wrong: 38 of the 42 images measured have large words. Fixed | The saved image readings |
+| 18 | "Interactive Brokers tutorial" is 20 to 35 times bigger than the Claude searches | Overstated. 10 to 35 times across all results, three to five among videos under a year old. Fixed | The saved search results; four searches repeated |
+| 19 | Search table, column for "the last 12 months" | Wrong. It counted videos up to two years old. All 24 values recomputed | The saved search results |
+| 20 | WSJ clip, 837,000 views in about two days | Three days, and under three minutes long. Fixed | Live YouTube page |
+| 21 | A view counts from the first frame since 24 August 2026; our step is 1.75x | Holds (1.54x to 2.01x, 77 channels). Earnings still use engaged views | [S2], [S3]; the CSV |
+| 22 | 15 of 255 very big hits look like paid promotion | The count holds. The cause stays UNVERIFIED | The CSV; [S5]; live like counts |
+| 23 | News tests of headline features | Overstated. The source is a preliminary draft that asks not to be cited, and questions alone were not clear. Fixed, final results UNVERIFIED | [S8], [S9], [S13] |
+| 24 | YouTube will not let a channel earn from an AI persona acting as a finance expert | Holds, and covers the whole channel. Nothing in the rule settles the case of a named human with a computer voice: UNVERIFIED | [S32], read in full |
+| 25 | Udemy bans a free copy of a paid course | Holds, word for word | [S17], opened in a browser |
+| 26 | Biggest crypto heist, and the TerraUSD loss | Hold by value on the day. An older theft is worth more at later prices, and the Terra figure runs from \$40 billion to \$45 billion. Fixed | [S19], [S20], [S33] |
+| 27 | Official CPF data gives a middle balance by age | Wrong. It gives totals and head counts, so only an average. The income link had moved. Fixed | [S23], [S24] |
+| 28 | \$170K earns more than \$12,000 a year at 7% | Wrong by \$100. The title is now \$175K | Arithmetic |
+| 29 | Platform facts: 60% engaged views, mid-rolls from 8 minutes, 100-character titles, 15.8% of US television viewing, the A/B test's limits, a 2% to 10% click rate | Hold. One limit was missing: the test needs "advanced features". Added | [S4], [S7], [S14], [S16], [S28], [S29], [S31] |
+
+**Could not be opened:** the final paper behind S9 (paywall) and the Wikipedia page in S21 (blocked, so the original forum thread was read instead). **Not re-checked:** the running times of the scripts in section 11. The thumbnails in 6.2 were looked at once, on one sheet.

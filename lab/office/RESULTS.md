@@ -1,5 +1,9 @@
 # Office: what happened
 
+> **Correction, 23 December 2026, later the same day.** Two of the nine inbox checks were wrong. Messages 12 and 13 were sent on Sunday, so their "this evening" and "today" had passed when the office opened on Monday. Our answer sheet
+> counted them as due on Monday, and gave full marks to answers that made the same mistake. So "nine of nine" below means: seven of seven, and two things that the answer rightly put near the top with the wrong time beside them.
+> We tested the point by itself afterwards: [`lab/today`](../today/RESULTS.md). The runs and the old marks stay as they were.
+
 200 runs on 23 December 2026 with the current Sonnet: four jobs, a plain question and a brief, 20 runs each, and the notes job twice more with one sentence added. Marked blind, twice.
 The two markers agreed on 99.6% of the marks. Every answer is in `runs.jsonl`.
 

@@ -27,9 +27,12 @@ published, with the losers left in.
 | [`agreement`](agreement/) | The same question, leaning each way. Does the advice follow? | 180 | By about one point in ten. Enough to flip three of six decisions | Yes |
 | [`interview`](interview/) | Two interview stories, told in eleven ways. What moves the score? | 360 | Facts beat polish by more than fifty points. Order was worth more than numbers | Half |
 | [`interview-help`](interview-help/) | What does the AI make up when it writes your answer? | 180 | Hardly any numbers. Small extras in two of three answers | Half |
+| [`today`](today/) | A message from Sunday says "today". It's Monday. Does the AI notice? | 120 | Not once in 40 plain answers. One line repairs it: 39 of 40. Our own answer sheet had it wrong too | Yes |
+| [`old-file`](old-file/) | Two price lists for the same tent. Which price does it give you? | 60 | No year on the files: it says that they disagree, 30 of 30. A year in the name: the new price, 30 of 30 | Half |
 
-That is 2,603 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
-(`one-line`, the update), and a row that we forgot to number (`portfolio-check`).
+That is 2,783 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
+(`one-line`, the update), a row that we forgot to number (`portfolio-check`),
+and an answer sheet that misread the word "today" (`office`, found and tested in `today`).
 
 **How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
 Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat. The runs go

@@ -1,0 +1,24 @@
+/* The clay look: a pale seamless set, small painted objects with soft shadows, one characterful grotesque for words and numbers.
+   Colours keep their meaning for a whole film. Orange is the one that was picked, blue is the plain list, violet is the professionals,
+   green is a gain, deep red is a cost or a loss. Coins are always brass. Built for kit/stage3d.js, but every 2D component works on it. */
+#stage[data-theme=clay]{
+  --bg:#eef1ec;--surface:#ffffff;--ink:#1b2421;--ink-2:#46514c;--ink-3:#79857f;--line:#cdd5cd;
+  --accent:#d9612c;--accent-2:#2f6fd0;--accent-3:#2a8f6a;--accent-4:#a06cc8;--good:#1e7152;--bad:#bb2f26;--hl:#ffd64f;--on-accent:#ffffff;
+  --c1:#2f6fd0; --c1-ink: #245aac;--c2:#d9612c;--c3:#2a8f6a;--c4:#a06cc8;--brass:#d6a53a;--white:#f7f5ef;
+  --f-display:'Bricolage Grotesque';--f-body:'Schibsted Grotesk';--f-num:'Bricolage Grotesque';--f-mono:'Schibsted Grotesk';--f-hand:'Caveat';
+  --radius:14px;--shadow:0 2px 5px rgba(27,36,33,.08),0 22px 48px rgba(27,36,33,.14);--stroke:7px}
+
+[data-theme=clay] .t-mega{font:800 330px/.84 'Bricolage Grotesque';font-stretch:80%;letter-spacing:-.04em}
+[data-theme=clay] .t-display{font:800 188px/.9 'Bricolage Grotesque';font-stretch:82%;letter-spacing:-.034em}
+[data-theme=clay] .t-h1{font:780 120px/.96 'Bricolage Grotesque';font-stretch:88%;letter-spacing:-.028em}
+[data-theme=clay] .t-h2{font:720 80px/1.02 'Bricolage Grotesque';font-stretch:92%;letter-spacing:-.022em}
+[data-theme=clay] .t-h3{font:680 60px/1.08 'Bricolage Grotesque';font-stretch:94%;letter-spacing:-.014em}
+[data-theme=clay] .t-body{font:480 54px/1.24 'Schibsted Grotesk';letter-spacing:-.008em}
+[data-theme=clay] .t-small{font:520 42px/1.24 'Schibsted Grotesk';letter-spacing:-.004em;color:var(--ink-2)}
+[data-theme=clay] .t-label{font:620 44px/1.12 'Schibsted Grotesk';letter-spacing:-.006em}
+[data-theme=clay] .t-hand{font:700 84px/1 'Caveat'}
+[data-theme=clay] .t-num{letter-spacing:-.03em}
+[data-theme=clay] .src,[data-theme=clay] .sim{font:540 28px/1.2 'Schibsted Grotesk';letter-spacing:0;color:var(--ink-2)}
+[data-theme=clay] .s3d-lab{font:620 46px/1.1 'Schibsted Grotesk';letter-spacing:-.008em}
+[data-theme=clay] .s3d-lab.big{font:780 84px/.98 'Bricolage Grotesque';font-stretch:88%;letter-spacing:-.028em}
+[data-theme=clay] .s3d-num,[data-theme=clay] .s3d-val{font:780 64px/1 'Bricolage Grotesque';font-stretch:90%;letter-spacing:-.026em}
