@@ -1,0 +1,17 @@
+# Who answers for what we publish: one place for the lines that stand under every film, article and course page.
+# Only James can fill in the slots. While a slot is open, every piece that needs it stays blocked. That is on purpose.
+# The wordings are from docs/research-2026-12/15-policy-licensing-and-compliance.md, section 4 (the law behind each is there). Don't shorten them to make a page look nicer.
+
+name: "[INSTRUCTOR-INPUT: the name you publish under]"
+contact: "[INSTRUCTOR-INPUT: an address that readers may see, for corrections]"
+sources_page: "[INSTRUCTOR-INPUT: where the full list of sources and files will be, or delete this line]"
+
+# Name the thing you own, or say that you own none of it. "I may have an interest in some of these" is not enough. One line a lane.
+interests:
+  money: "[INSTRUCTOR-INPUT: for example: I own two index funds. Nobody paid for this.]"
+  crypto: "[INSTRUCTOR-INPUT: what you hold, and the employer line in the form that your employer approves. Nobody paid for this.]"
+  ai: "[INSTRUCTOR-INPUT: confirm or change: We use Claude to help make these pieces, and we pay for it like anybody else. Nobody paid for this.]"
+  career: "[INSTRUCTOR-INPUT: confirm or change: We use Claude to help make these pieces, and we pay for it like anybody else. Nobody paid for this.]"
+
+# True only if you confirm them (section 6.1, row 4).
+licences: "[INSTRUCTOR-INPUT: confirm: I am not a licensed financial adviser and do not give personal advice.]"

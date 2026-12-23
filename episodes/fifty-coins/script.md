@@ -8,6 +8,22 @@ titles:
 promise: "After this you will know what an index fund is, why it beats most of the people paid to beat it, and the one question to ask before you trust any track record."
 verified: false
 duration_target: 9
+chapters:
+  coin: "The coin that made 44%"
+  yearone: "Year one: fifty trading accounts"
+  yeartwo: "Year two: what the winner did next"
+  people: "Do fund managers beat coins?"
+  list: "The S&P 500 against the professionals"
+  bet: "Warren Buffett's ten-year bet"
+  why: "Why the average fund has to lose"
+  jar: "What an index fund is"
+  folly: "Bogle's Folly, 1976"
+  sum: "What the gap costs: 10,000 over 20 years"
+  skill: "Skill or luck?"
+  but: "What an index fund does not do"
+  label: "Four lines to read on a fact sheet"
+  more: "The question to ask: how many did you try?"
+  whole: "The whole thing in half a minute"
 lane: money
 fps: 30
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }

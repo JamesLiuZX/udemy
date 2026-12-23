@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""The words around a piece: who made it, what we own, what it is not, chapters, sources. One source for all of them: studio/channel.yaml.
+
+    python3 studio/tools/publish.py episodes/<slug> [more]     writes build/upload.md: titles, description, chapters, pinned comment, what to tick on YouTube
+    from publish import opening, closing, slots                article.py uses these for the lines at the start and the end of an article
+
+A film's chapters are in its script's front matter:   chapters: {coin: "A coin that made 44%", rule: "Fifty accounts"}   (scene id: title; the first must start at 0:00)
+"""
+from __future__ import annotations
+
+import json, re, sys
+from datetime import date
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+CHANNEL = yaml.safe_load((ROOT / "studio/channel.yaml").read_text(encoding="utf-8"))
+SLOT = re.compile(r"\[INSTRUCTOR-INPUT[^\]]*\]")
+LANES = {"money": "money", "investing": "money", "crypto": "crypto", "career": "career"}
+INDEPENDENT = "Independent: not made, sponsored or approved by any company named here."
+
+WHAT_IT_IS = {   # section 4.3 to 4.6: (one line, whole paragraph)
+    "money": ("General education, not financial advice. It does not take your situation into account, and it is not a recommendation to buy, sell or hold anything. Investments can fall in value.",
+              "This is general education. It does not take your situation into account, and it is not a recommendation to buy, sell or hold anything. Investments can fall in value, and you can lose money. Past results do not predict the future. AI tools make mistakes: check every number at the source. {licences} Facts were checked in {checked} and may have changed."),
+    "crypto": ("General education about how digital assets work. It is not an offer, and not an invitation to buy, sell or trade. You can lose everything you put in.",
+               "This is general education about how digital assets work. It is not an offer, an advertisement for any service, or an invitation to buy, sell or trade. Prices can fall to zero. If a firm that holds your assets fails, there may be no scheme that pays you back. Rules differ by country: check your regulator's own list before you deal with any firm. Nobody named here paid for this, saw it first or approved it. {licences}"),
+    "career": ("The candidates are invented. The scores come from our own test. No result is promised.",
+               "The people in this film are invented. The scores come from our own test, and the method is linked below. No company named here took part, paid or approved. We can't promise a job, an interview or a pay rise."),
+    "ai": ("Invented company, invented people. Our own test, and the method is linked below.", "The company and the people in this film are invented. The answers are real, from our own test, and the method is linked below. AI tools change quickly and make mistakes: check before you send."),
+    "law": ("General information, not legal advice. Laws differ by country and by contract, and rulings can be changed on appeal.",
+            "This is general information, checked in {checked}. It is not legal advice. Laws differ by country and by contract, and rulings can be changed on appeal. The rulings are linked, so that you can read them yourself."),
+}
+
+
+def kind(meta): return LANES.get(str(meta.get("lane", "")).lower(), "ai")
+def checked(meta): return str(meta.get("checked") or "December 2026")
+def tidy(t): return t.replace("..", ".")
+def lines(meta):
+    k = kind(meta); own = [WHAT_IT_IS[k]] if k in ("money", "crypto") else []
+    return k, own + ([WHAT_IT_IS["law"]] if meta.get("law") else [])
+
+
+def opening(meta):
+    """What we own stands near the start of anything about money. After the first paragraphs, so that the first line stays the story's."""
+    k = kind(meta); return f"*{CHANNEL['interests'][k]} {'Education, not advice.' if k == 'money' else 'I won’t tell you to buy any of it.'}*" if k in ("money", "crypto") else ""
+
+
+def closing(meta):
+    """The last lines of an article."""
+    k, own = lines(meta); n, out = CHANNEL["name"], []
+    out.append(f"**Who answers for this.** {n} is responsible for this article. Claude, an AI model, helped with the research and the draft. {n} read every line, opened every source, and answers for what it says. If you find a mistake, write to {CHANNEL['contact']}. We correct in public and say what changed.")
+    out.append(tidy(" ".join([*([CHANNEL["interests"][k]] if k in ("ai", "career") else []), INDEPENDENT, *(a for a, _ in own), f"Facts checked in {checked(meta)}."])))
+    return out
+
+
+def slots(text): return sorted(set(SLOT.findall(text)))
+
+
+def stamp(s): return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{int(s % 60):02d}" if s >= 3600 else f"{int(s // 60)}:{int(s % 60):02d}"
+
+
+def describe(d: Path):
+    raw = (d / "script.md").read_text(encoding="utf-8"); meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.S).group(1)); n = CHANNEL["name"]; t = d / "build/timing.json"
+    voice = meta.get("voice") or {}; own = voice.get("engine") == "recorded"; k = kind(meta); what = [WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
+    made = (f"{n} read this film himself and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
+            f"The voice in this film is computer generated. {n} is responsible for the film and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model.")
+    if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")
+    ch = []
+    if t.exists() and meta.get("chapters"):
+        tm = json.loads(t.read_text()); at = {s["id"]: s["start"] for s in tm["scenes"]}
+        for i, (sid, title) in enumerate(meta["chapters"].items()):
+            if sid not in at: problems.append(f"chapter for a scene that isn't there: {sid}"); continue
+            ch.append((0 if i == 0 else at[sid], title))
+        short = [b for (a, _), (c, b) in zip(ch, ch[1:]) if c - a < 10]
+        if len(ch) < 3: problems.append("YouTube shows chapters from three on")
+        if short: problems.append(f"chapters closer than ten seconds: {', '.join(short)}")
+        if tm.get("estimated"): problems.append("the times are estimates: record the narration first")
+    else: problems.append("no chapters: add chapters: {scene: title} to the front matter")
+    fill = lambda s: tidy(s.format(licences=CHANNEL["licences"], checked=checked(meta)))
+    src = "\n".join(f"{i}. {v['what']}" + (f"\n   {v['url']}" if v.get("url") else "") for i, v in enumerate((meta.get("sources") or {}).values(), 1))
+    desc = "\n\n".join(x for x in [meta.get("promise", ""), "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
+                                   f"CORRECTIONS\nNone so far. Found one? {CHANNEL['contact']}", INDEPENDENT + " Product names belong to their owners. We use them only to say which product we mean.", "I never message viewers first, I have no trading group, and I never sell a coin. Anybody who says so is not me." if k in ("money", "crypto") else ""] if x)
+    pinned = ("Two things. I never message anybody first, and I don't sell signals, coins or places in a group: anybody who does is not me. And I don't answer questions about your own money here, because I don't know you. General questions are welcome."
+              if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell me: we correct in public and say what changed."))
+    if len(desc) > 5000: problems.append(f"the description has {len(desc)} characters; YouTube stops at 5,000. Shorten the sources' texts")
+    for b in ("<", ">"):
+        if b in desc: problems.append(f"YouTube refuses the character {b} in a description")
+    open_ = slots(desc)
+    out = [f"# {meta['title']}\n", "## Titles to test\n", *(f"- {x} ({len(x)} characters)" for x in meta.get("titles") or [meta["title"]]), "\n## Description\n\n```", desc, "```\n", "## Pinned comment\n\n```", pinned, "```\n", "## On YouTube's upload page\n",
+           "- [ ] Altered or synthetic content: **yes**. (The studio's rule: always tick it. It costs no reach.)", "- [ ] Paid promotion: no", "- [ ] Not made for children", "- [ ] Captions: upload build/captions.srt, language English", "- [ ] Thumbnails: put all three from build/thumbs into Test and compare", "- [ ] Do not register the music with Content ID", "- [ ] The highest quality that was rendered (4K if there is one)"]
+    if open_: out += ["\n## Still open: only James can fill these in (studio/channel.yaml)\n", *(f"- {x}" for x in open_)]
+    if problems: out += ["\n## To fix\n", *(f"- {x}" for x in problems)]
+    (d / "build").mkdir(exist_ok=True); (d / "build/upload.md").write_text("\n".join(out) + "\n", encoding="utf-8"); print(f"{d.name}: {len(desc)} characters, {len(ch)} chapters, {len(open_)} open slots" + "".join(f"\n  fix: {p}" for p in problems))
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2: sys.exit(__doc__)
+    for x in sys.argv[1:]: describe(Path(x).resolve())

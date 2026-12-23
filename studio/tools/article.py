@@ -12,8 +12,9 @@ articles/<slug>/article.md has front matter (what works on X, with the evidence:
     quotes: [{kind, text, picture}]   the five follow-ups: proof, idea, news, limit, praise
     allow: [words], sources: {S1: {what, url, accessed}}
 Body: ## and ### headings (X has two levels), short paragraphs, - lists, 1. lists, > quotes, **bold**, *italic*, [words](S3) links a claim to a source,
-      ![caption](fig-name) places pictures/fig-name.png (figures.js, text 72 px or more), ``` blocks are things to copy.
+      ![caption](fig-name) places pictures/fig-name.png (figures.js 16:9 or figures-tall.js 4:5, text 72 px or more), ``` blocks are things to copy.
       Tables do not survive on X: draw them as a picture.
+The lines about who answers for the piece, what we own and what it is not come from studio/channel.yaml (publish.py): don't write them into the article.
 A paragraph with a number needs a link to a source, or the word "example", "made up", "simulated" or "our run" in it. linkedin.md, if present, is shown next to it.
 """
 from __future__ import annotations
@@ -28,6 +29,7 @@ sys.path[:0] = [str(ROOT / "studio/tools"), str(ROOT / "pipeline"), str(ROOT / "
 import importlib.util                                                # noqa: E402
 _s = importlib.util.spec_from_file_location("studio_qc", ROOT / "studio/tools/qc.py"); sq = importlib.util.module_from_spec(_s); _s.loader.exec_module(sq)
 old, cap = sq.old, sq.cap
+import publish                                                       # noqa: E402
 
 
 def load(d: Path):
@@ -159,7 +161,7 @@ table{{border-collapse:collapse;width:100%;font-size:16px;margin:0 0 24px}}th,td
 .kit{{border-top:3px solid #0f1419;margin-top:60px;padding-top:22px}}.kit h2{{margin-top:20px;font-size:22px}}.post{{white-space:pre-wrap;border:1px solid #dfe5e8;padding:14px 16px;margin:0 0 12px;font-size:16px;line-height:1.45}}.covers{{display:grid;grid-template-columns:1fr;gap:12px}}.covers img{{width:100%;border:1px solid #e3e8eb}}</style>
 <div class="bar"><div><button onclick="cp('paste',this)">Copy the article for X</button><button onclick="cpt({title_js},this)">Copy the title</button><span>{words} words, {mins} min read. Pictures are uploaded by hand where the copy says so.</span></div></div>
 {cover}<main><h1>{title}</h1><p class="dek">{dek}</p>{body}<hr><h3>Sources</h3><ol class="src">{sources}</ol>
-<section class="kit"><h2>Posting kit</h2><p>Launch: Tuesday or Wednesday, about 21:00 in Singapore. The launch post is the bare card. Then quote it the next morning, at 24 hours and at 48 hours.</p><h3>Other titles</h3><ul>{titles}</ul><h3>Three hours before</h3>{teaser}<h3>Follow-up quotes</h3>{quotes}<h3>Other covers</h3><div class="covers">{covers}</div>{linkedin}</section></main>
+<section class="kit"><h2>Posting kit</h2><p>Launch: Tuesday or Wednesday, about 21:00 in Singapore. The launch post is the bare card. Then quote it the next morning, at 24 hours and at 48 hours.</p><h3>Other titles</h3><ul>{titles}</ul><h3>Three hours before</h3>{teaser}<h3>Follow-up quotes</h3>{quotes}{covers}{linkedin}</section></main>
 <div id="paste" hidden>{paste}</div>
 <script>
 async function cp(id,b){{const n=document.getElementById(id),h=n.innerHTML,t=n.textContent;try{{await navigator.clipboard.write([new ClipboardItem({{'text/html':new Blob([h],{{type:'text/html'}}),'text/plain':new Blob([t],{{type:'text/plain'}})}})])}}catch(e){{n.hidden=false;const r=document.createRange();r.selectNodeContents(n);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();n.hidden=true}}flash(b)}}
@@ -172,9 +174,11 @@ def build(d: Path, a, rep):
     meta, body, _ = load(d); src = meta.get("sources") or {}; out = d; (d / "pictures").mkdir(parents=True, exist_ok=True); (d / "build").mkdir(exist_ok=True); bs = blocks(body)
     covers = [c for c in [meta.get("cover"), *(meta.get("covers") or [])] if c]
     if a.pictures:
-        for f, args in (("figures.js", ["--png", "--scale", "1.25"]), ("covers.js", ["--format", "5:2", "--png", "--scale", "1.5"])):
+        for f, args in (("figures.js", ["--png", "--scale", "1.25"]), ("figures-tall.js", ["--format", "4:5", "--png", "--width", "2000"]), ("covers.js", ["--format", "5:2", "--png", "--scale", "1.5"])):
             if (d / f).exists(): subprocess.run(["node", "studio/tools/stills.mjs", d, "--scenes", f, *args, "--out", out / "pictures", *(["--sheet"] if a.sheet else [])], cwd=ROOT, check=True)
-    n = check(d, meta, body, bs, rep)
+    n = check(d, meta, body, bs, rep); first = next((i for i, (k, _) in enumerate(bs) if k == "h2"), 1); begin, end = publish.opening(meta), publish.closing(meta)
+    for x in publish.slots(" ".join([begin, *end])): rep.fail(f"[{d.name}] open slot in studio/channel.yaml: {x}")
+    bs = [*bs[:first], *([("p", begin)] if begin else []), *bs[first:], ("rule", ""), *(("p", x) for x in end)]
     if a.check: return dict(slug=d.name, title=meta["title"], words=n, lane=meta.get("lane", ""), dek=meta.get("dek", ""), cover=meta.get("cover"))
     used = [k for k in src if f"]({k})" in body] + [k for k in src if f"]({k})" not in body]
     sources = "".join(f'<li><a href="{html.escape(src[k]["url"])}">{html.escape(src[k]["what"])}</a></li>' for k in used)
@@ -184,8 +188,9 @@ def build(d: Path, a, rep):
     paste = to_html(bs, src, "slot") + "<h3>Sources</h3><ul>" + sources + "</ul>"
     (out / "index.html").write_text(PAGE.format(title=html.escape(meta["title"]), title_js=html.escape(json.dumps(meta["title"])), words=f"{n:,}", mins=max(1, round(n / 230)), dek=html.escape(str(meta.get("dek", ""))), cover=f'<img class="cover" src="pictures/{covers[0]}.png" alt="">' if covers else "",
         body=to_html(bs, src), sources=sources, titles="".join(f"<li>{html.escape(str(t))}</li>" for t in meta.get("titles") or []), teaser=post(meta.get("teaser", "")), quotes="".join(quote(q) for q in meta.get("quotes") or []),
-        linkedin=f"<h3>LinkedIn version (two or three days later, link in the first comment)</h3>{post(li)}" if li else "", covers="".join(f'<img src="pictures/{c}.png" alt="">' for c in covers[1:]), paste=paste), encoding="utf-8")
+        linkedin=f"<h3>LinkedIn version (two or three days later, link in the first comment)</h3>{post(li)}" if li else "", covers='<h3>Other covers</h3><div class="covers">' + "".join(f'<img src="pictures/{c}.png" alt="">' for c in covers[1:]) + "</div>" if covers[1:] else "", paste=paste), encoding="utf-8")
     clean = re.sub(r"\]\((S\d+)\)", lambda m: f"]({src[m.group(1)]['url']})", body); clean = re.sub(r"!\[(.*?)\]\(([\w-]+)\)", r"![\1](pictures/\2.png)", clean)
+    at = clean.find("\n## "); clean = f"{clean[:at]}\n{begin}\n{clean[at:]}" if begin and at > 0 else clean; clean = clean.rstrip() + "\n\n---\n\n" + "\n\n".join(end)
     (out / "build/article.md").write_text(f"# {meta['title']}\n\n*{meta.get('dek', '')}*\n\n{clean.strip()}\n\n### Sources\n\n" + "\n".join(f"{i}. [{src[k]['what']}]({src[k]['url']})" for i, k in enumerate(used, 1)) + "\n", encoding="utf-8")
     print(f"  {d.name}: {n} words, {sum(k == 'pic' for k, _ in bs)} pictures, {len(src)} sources -> {(out / 'index.html').relative_to(ROOT)}")
     return dict(slug=d.name, title=meta["title"], words=n, lane=meta.get("lane", ""), dek=meta.get("dek", ""), cover=covers[0] if covers else None)
