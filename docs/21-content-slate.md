@@ -44,9 +44,9 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 | --- | --- | --- | --- | --- | --- |
 | **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 9 to 10 min | Script done |
 | **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | Script done. Employer approval first |
-| **F3** | **AI interviews, scored** | A scorecard | 280 scored answers. The same facts, told five ways | 11 to 13 min | Test done, script next |
-| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four real office jobs, 160 runs, every miss shown | 14 to 16 min | Test done, script next |
-| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 13 to 15 min | Test running, script next |
+| **F3** | **AI interviews, scored** | A scorecard | 360 scored answers. The same facts, told five ways | 10 to 12 min | Script done |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four real office jobs, 200 runs, every miss shown | 12 to 14 min | Test done, script next |
+| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 10 to 12 min | Script done |
 
 **Reserves:** a stablecoin followed for one dollar's life. The five workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
 
@@ -59,9 +59,9 @@ YouTube lets a channel test three titles or thumbnails against each other. We me
 | --- | --- | --- | --- |
 | F1 | Index Funds for Beginners: The Only Guide You Need (With 50 Coins) · 3 | Why Index Funds Beat Almost Everyone, Explained With 50 Coins · 2 | Index Funds Explained in 10 Minutes (With 50 Coins) · 2 |
 | F2 | Tokenized Stocks Explained: What You Really Own When You Buy Apple · 1 | Your Name Isn't on Your Apple Shares. Here's Whose Is · 0 | Who Really Owns Your Apple Stock? Tokenised Shares, Explained · 1 |
-| F3 | The Only AI Interview Guide You Need in 2027 (We Scored 280 Answers) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | HireVue and AI Interviews Explained: 280 Answers, Scored · 1 |
-| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 160 Tests · 3 | I Gave Claude 4 Office Jobs 160 Times. Full Beginner's Guide · 2 | Claude for Work: Full Beginner's Guide (4 Real Jobs, 160 Tests) · 2 |
-| F5 | Interactive Brokers Tutorial for Beginners 2027 (With Claude AI) · 3 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | Interactive Brokers + Claude AI: Full Beginner's Guide 2027 · 2 |
+| F3 | The Only AI Interview Guide You Need in 2027 (We Scored 360 Answers) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | HireVue and AI Interviews Explained: 360 Answers, Scored · 1 |
+| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | I Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude for Work: Full Beginner's Guide (4 Real Jobs, 200 Tests) · 2 |
+| F5 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | Claude + Interactive Brokers: Full Beginner's Guide to Both Doors · 4 |
 
 **Leave out:** question titles in the money lane, "at work" as the main hook, and "but" or "vs" in the crypto lane. In our sample they run below average. And no promise of income, ever.
 
@@ -89,7 +89,7 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 | **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 5 h | Outline |
 | **C4** | **Microsoft Copilot for Real Office Work** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
 
-**Why C1 first.** It has the largest demand, the rivals tour buttons, and we have the test results. Every workflow in it was run twenty times before filming,
+**Why C1 first.** It has the largest demand, the rivals tour buttons, and we have the test results. The first four jobs were run 200 times before filming,
 and the course shows the score and the misses. No rival does.
 
 **The rule that keeps us honest with Udemy:** a film on YouTube and a lecture in the course are separate works. The film uses the office of Tolliver Tents for one story. The course teaches each
@@ -109,7 +109,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A4** | Your AI agrees with you too much. Here is the line that helps | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
 | **A6** | Fired for using AI: what five courts said | AI and work | Five rulings in four countries, side by side | Reserve film |
-| **A7** | Same person, same job: 90 points or 36 | Career | 280 scored interview answers | F3 |
+| **A7** | Same person, same job: 90 points or 36 | Career | 360 scored interview answers | F3 |
 | **A8** | We planted eight mistakes in a report and asked AI to find them | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
 | **A10** | Your diversified portfolio may be one big bet | Investing | The 12% that is really 15.8%, and who noticed | C2 |

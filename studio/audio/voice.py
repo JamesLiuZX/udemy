@@ -75,6 +75,15 @@ def synth(texts, eng, cache):
     return out
 
 
+def cast(segs, eng, meta, cache):
+    """One wav per segment: the narrator's voice, or the guest named in `@guest:`."""
+    out = [None] * len(segs)
+    for who in dict.fromkeys(g.who for g in segs):
+        ix = [i for i, g in enumerate(segs) if g.who == who]; e = {**eng, **((meta.get("voices") or {}).get(who) or {})} if who else eng
+        for i, w in zip(ix, synth([segs[i].say for i in ix], e, cache)): out[i] = w
+    return out
+
+
 class Aligner:
     def __init__(self):
         import torch, torchaudio
@@ -147,15 +156,16 @@ def main():
     own = a.recorded or ([ep / "recordings"] if (ep / "recordings").is_dir() and not a.tag else None); standin = []
     if own and not a.silent:
         import recorded
-        clips, report = recorded.passages(segs, own, build / "voice"); wavs = [None if c is None else trim(c, -42) for c in clips]
-        todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo})
-        for i, w in zip(todo, synth([segs[i][1].say for i in todo], eng, build / "voice") if todo else []): wavs[i] = w
+        mine = [i for i, (_, g) in enumerate(segs) if not g.who]; clips, report = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)
+        for i, c in zip(mine, clips): wavs[i] = None if c is None else trim(c, -42)
+        todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo if i in mine})
+        for i, w in zip(todo, cast([segs[i][1] for i in todo], eng, meta, build / "voice") if todo else []): wavs[i] = w
         eng = {"engine": "recorded", "files": [Path(x).name for x in own]}
         for kind, scene, text in report: print(f"  {'NOT READ YET' if kind == 'missing' else 'READ DIFFERENTLY'} [{scene}] {text}")
     elif a.silent:
         wavs = [np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32) for _, g in segs]
     else:
-        wavs = synth([g.say for _, g in segs], eng, ep / "build" / "voice")
+        wavs = cast([g for _, g in segs], eng, meta, ep / "build" / "voice")
     align = None if a.silent else Aligner()
     it, track, t, out = iter(wavs), [], 0.0, []
     def put(x):

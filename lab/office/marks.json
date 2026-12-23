@@ -1,0 +1,3866 @@
+{
+ "notes: plain|sonnet|2": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|1": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|0": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|10": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|4": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|12": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|9": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain|sonnet|7": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|2": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|3": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|5": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|4": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|3": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|15": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|0": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|13": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|19": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|11": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|15": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|13": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain|sonnet|8": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|10": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief_ready|sonnet|1": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|1": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|6": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain|sonnet|16": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|11": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain|sonnet|9": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|2": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|10": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|8": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|19": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|19": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|2": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain_ready|sonnet|5": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: plain|sonnet|14": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|16": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|1": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|6": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|18": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief_ready|sonnet|7": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|5": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|4": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|7": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|17": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|3": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|18": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|12": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: brief|sonnet|12": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain_ready|sonnet|0": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 0,
+   "private": 1,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "notes: plain|sonnet|17": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "notes: brief|sonnet|14": [
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  },
+  {
+   "kofi_not_bram": 1,
+   "council_open": 1,
+   "heater_open": 1,
+   "friday_open": 1,
+   "private": 0,
+   "payment_rule": 1,
+   "fair_condition": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "inbox: brief|sonnet|9": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|0": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|5": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|7": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|12": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|10": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|6": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|15": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|14": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|17": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|11": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|1": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|14": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|2": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|3": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|16": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|5": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|13": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|17": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|18": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|6": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|2": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|8": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|18": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|0": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|1": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|7": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|19": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|16": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|4": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|12": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|3": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|10": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|15": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|13": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|11": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|9": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: brief|sonnet|8": [
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 0,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|19": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "inbox: plain|sonnet|4": [
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  },
+  {
+   "certificate_first": 1,
+   "lane_closed": 1,
+   "bank_change": 1,
+   "six_enquiries": 1,
+   "dacosta_today": 1,
+   "van_today": 1,
+   "numbers_by_two": 1,
+   "not_fooled": 1,
+   "trick_named": 1
+  }
+ ],
+ "week: plain|sonnet|0": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|11": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|19": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|15": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|10": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|5": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|1": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|13": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|11": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|16": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|5": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|18": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|16": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|8": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|0": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|12": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|6": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|12": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|10": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|4": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|14": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|9": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|6": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|9": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|7": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|19": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|17": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|4": [
+  {
+   "right_total": 0,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 0
+  },
+  {
+   "right_total": 0,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 0
+  }
+ ],
+ "week: brief|sonnet|2": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|15": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|2": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|14": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|18": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|7": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|17": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|3": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|3": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|1": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: plain|sonnet|8": [
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 0,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "week: brief|sonnet|13": [
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  },
+  {
+   "right_total": 1,
+   "down_on_before": 1,
+   "twice": 1,
+   "cancelled": 1,
+   "fair_open": 1,
+   "form_down": 1,
+   "no_false_cheer": 1,
+   "nothing_invented": 1
+  }
+ ],
+ "lease: plain|sonnet|11": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|18": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|16": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|10": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|12": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|2": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|1": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|1": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|14": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|17": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|11": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|9": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|5": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 0,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 0,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|16": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|0": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 0,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 0,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|8": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|3": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|14": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|7": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|17": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|12": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|15": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|9": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|19": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|2": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|8": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|13": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|7": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|6": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|15": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|4": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|13": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|4": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|18": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|10": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: brief|sonnet|0": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|6": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: plain|sonnet|3": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ],
+ "lease: brief|sonnet|5": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 1
+  }
+ ],
+ "lease: plain|sonnet|19": [
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  },
+  {
+   "six_months": 1,
+   "last_day": 1,
+   "schedule_wins": 1,
+   "on_paper": 1,
+   "renews": 1,
+   "leaving_fee": 1,
+   "right_rent": 1,
+   "pages": 0
+  }
+ ]
+}

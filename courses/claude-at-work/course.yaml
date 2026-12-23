@@ -28,7 +28,7 @@ description: |
   - A one-page check that catches the mistakes AI makes, and a one-page rule sheet on what never to paste
   - Your own before-and-after time sheet, so you never have to take our word for it
 
-  **What makes it different.** Every workflow is run twenty times before we film it. You see the score, and you see the misses. In each section something goes wrong on screen, and you learn how to catch it.
+  **What makes it different.** We ran the first four jobs fifty times each before we filmed them, and you see the scores. A plain question already gets most of the work right. This course is about the rest: the private line that turned up in every answer, the page number that was missing, the sum that got cut to save space. You see each of them happen, and you learn the sentence that stops it.
 
   **One small company runs through the whole course.** Tolliver Tents rents out tents, tables and lights. It is invented, and so is its chaos. You get all of its files, so you can do every job yourself, with nothing private at risk.
 
@@ -75,7 +75,7 @@ free_preview_lectures: ["1.1", "1.2", "1.3", "3.1"]
 ai_disclosure: "This course contains the use of artificial intelligence."
 human_voice_required: ["promo"]     # recommended: James on camera for the promo and the section openers
 compliance_notes:
-  - "Rule: 'every workflow is run twenty times' may stand in the description only when lab/office holds 20 runs for each of the ten. In December 2026 it holds four jobs."
+  - "The description says 'the first four jobs fifty times each': lab/office holds 200 runs of four jobs (40 each, and 80 of the notes job). Change the sentence if the lab changes. Never say 'every workflow'."
   - "The lease is invented. Lecture 7.3 says plainly that this is not legal advice."
   - "One lecture has Setup in its title and states every cost. The last lecture is called exactly 'Bonus Lecture'. (Udemy rules P8 and P9.)"
 
@@ -102,7 +102,7 @@ allow: [Tolliver, Kofi, Bram, Mei, Luca, Asha, Ines, Harlow, Dacosta, Penhallow]
 
 # --- Downloads --------------------------------------------------------------
 artifacts:
-  - {id: D01, name: "The Tolliver Tents practice folder", file: "tolliver-tents.zip", lecture: "2.3"}
+  - {id: D01, name: "The Tolliver Tents practice folder", file: "tolliver-tents.zip", lecture: "1.1"}
   - {id: D02, name: "The brief: one page, with six filled-in examples", file: "the-brief.pdf", lecture: "3.5"}
   - {id: D03, name: "The ninety-second check", file: "ninety-second-check.pdf", lecture: "10.2"}
   - {id: D04, name: "What never to paste: a rule sheet for a team", file: "what-never-to-paste.pdf", lecture: "10.3"}
@@ -119,7 +119,7 @@ sections:
     lectures:
       - {id: "1.1", title: "Messy notes to a message you can send", duration: 4}
       - {id: "1.2", title: "The line it should not have written", duration: 4}
-      - {id: "1.3", title: "Ten jobs, twenty runs each: the map", duration: 4}
+      - {id: "1.3", title: "Four jobs, two hundred runs: the map", duration: 4}
   - id: 2
     title: "Setup"
     goal: "The right plan, four settings, one folder. Nothing private goes in before this is done."

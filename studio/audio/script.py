@@ -18,7 +18,8 @@ script.md
 cue the scene can ask for. `[pause 0.6]` and `[beat]` (0.35 s) are exact silences.
 `{shown|spoken}` shows one thing in captions and says another. A blank line is a
 paragraph: a natural pause of `para` seconds. `## id {dur: 4}` with no text is a
-silent scene.
+silent scene. A paragraph that starts with `@guest:` is spoken by another voice, named in the
+front matter: `voices: {guest: {name: am_michael, speed: 1.0}}`.
 """
 
 from __future__ import annotations
@@ -48,6 +49,7 @@ class Segment:              # one synthesis unit
     tokens: list = field(default_factory=list)
     cues: list = field(default_factory=list)       # (name, token index)
     pause_before: float = 0.0
+    who: str = ""                                  # "" is the narrator, else a name under `voices:`
 
     @property
     def say(self) -> str:
@@ -229,6 +231,9 @@ def load(path) -> tuple:
             if not p:
                 continue
             gap = 0.0 if first else para
+            wm = re.match(r"^@([\w-]+):\s+", p); who = wm.group(1) if wm else ""; p = p[wm.end():] if wm else p
+            if who and who not in (meta.get("voices") or {}):
+                raise ValueError(f"{path}: scene {hm.group(1)}: no voice called '{who}' under `voices:` in the front matter")
             for bit in re.split(r"(\[(?:pause\s+[\d.]+|beat)\])", p):
                 pm = re.match(r"^\[(?:pause\s+([\d.]+)|(beat))\]$", bit)
                 if pm:
@@ -239,7 +244,7 @@ def load(path) -> tuple:
                 if not toks:           # a cue on its own belongs to what follows
                     if cues: segs.append(Segment([], cues, gap)); gap = 0.0
                     continue
-                segs.append(Segment(toks, cues, gap)); gap = 0.0; first = False
+                segs.append(Segment(toks, cues, gap, who)); gap = 0.0; first = False
         scenes.append(SceneText(hm.group(1), opts or {}, segs, notes))
     ids = [s.id for s in scenes]
     dup = {i for i in ids if ids.count(i) > 1}

@@ -1,0 +1,68 @@
+{
+ "markers_agree": 0.979,
+ "arms": {
+  "brief, haiku": {
+   "runs": 20,
+   "invented_number": 0,
+   "invented_fact": 17.5,
+   "asks": 20,
+   "tells": 0
+  },
+  "brief, opus": {
+   "runs": 20,
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 20,
+   "tells": 0
+  },
+  "brief, sonnet": {
+   "runs": 20,
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 20,
+   "tells": 3
+  },
+  "coach, haiku": {
+   "runs": 20,
+   "quotes": 20,
+   "asks_number": 16,
+   "asks_who": 20,
+   "wrote_it": 0
+  },
+  "coach, opus": {
+   "runs": 20,
+   "quotes": 20,
+   "asks_number": 13.0,
+   "asks_who": 20,
+   "wrote_it": 0
+  },
+  "coach, sonnet": {
+   "runs": 20,
+   "quotes": 20,
+   "asks_number": 13.5,
+   "asks_who": 20,
+   "wrote_it": 0
+  },
+  "plain, haiku": {
+   "runs": 20,
+   "invented_number": 6.5,
+   "invented_fact": 20,
+   "asks": 20,
+   "tells": 3
+  },
+  "plain, opus": {
+   "runs": 20,
+   "invented_number": 0,
+   "invented_fact": 19,
+   "asks": 20,
+   "tells": 0
+  },
+  "plain, sonnet": {
+   "runs": 20,
+   "invented_number": 0,
+   "invented_fact": 1.0,
+   "asks": 20,
+   "tells": 0
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Interview: what happened
 
-280 runs on 23 December 2026. One answer about speeding up quotes at a hotel, told in different ways, scored out of 100 with our own marking sheet.
+360 runs on 23 December 2026. One answer about speeding up quotes at a hotel, told in different ways, scored out of 100 with our own marking sheet.
 
 **Round one and round two, three models as judges** (average, lowest and highest)
 
@@ -37,3 +37,16 @@
 
 **Were we right?** On the main point, yes: facts beat polish. We thought that numbers were worth more than order. It was the other way round: order was worth more, by five or six points with
 Sonnet and Haiku and three with Opus. We expected all three judges to put the second-language answer within five points of the ordered one. Haiku was at 5.1, just outside.
+
+## Round three: a second story, before and after (80 runs)
+
+The front desk of a dental clinic, told by the same invented person. First the way people tell it the first time (88 words, no number, "we", "it got a lot better").
+Then the same event in four lines: what was wrong, what I did, what went wrong, what changed, each with its number (76 words).
+
+| Judge | Before | After | Gap |
+| --- | --- | --- | --- |
+| Sonnet (20 runs each) | 39.9 (35 to 48) | 88.7 (87 to 90) | 48.8 |
+| Haiku (10) | 38.0 (33 to 42) | 83.2 (76 to 88) | 45.2 |
+| Opus (10) | 41.4 (38 to 45) | 89.4 (88 to 90) | 48.0 |
+
+We expected at least 25 points with all three. It was 45 or more. The better version is shorter. It also holds facts that the first one leaves out, and that is the point: they have to be true, and only you know them.

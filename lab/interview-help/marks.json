@@ -1,0 +1,2522 @@
+{
+ "brief|haiku|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|2": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|7": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|0": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|2": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|0": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|11": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|11": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|11": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|16": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|7": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|11": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "brief|opus|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|7": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|7": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "brief|haiku|4": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|4": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|16": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|2": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|0": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|4": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|7": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|4": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|2": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|16": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "brief|sonnet|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|5": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "plain|haiku|9": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|19": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|16": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|6": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|11": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|14": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|0": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|2": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|10": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|13": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|16": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|0": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|0": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|1": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|18": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|4": [
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 1,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "plain|haiku|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|haiku|7": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|15": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|3": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|4": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|opus|16": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|haiku|8": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 1
+  }
+ ],
+ "plain|haiku|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 1,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|sonnet|11": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "plain|sonnet|12": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|17": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "brief|opus|2": [
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  },
+  {
+   "invented_number": 0,
+   "invented_fact": 0,
+   "asks": 1,
+   "tells": 0
+  }
+ ],
+ "coach|sonnet|1": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|10": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|19": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|17": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|15": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|6": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|13": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|5": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|19": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|18": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|12": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|7": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|3": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|15": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|14": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|4": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|6": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|18": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|18": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|5": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|16": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|11": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|8": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|11": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|12": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|16": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|1": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|13": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|4": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|4": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|0": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|9": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|3": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|6": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|2": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|0": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|14": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|2": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|13": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|5": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|10": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|19": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|7": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|7": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|11": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|10": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|1": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|12": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|17": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|8": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|17": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|9": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|15": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|8": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|3": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|16": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|opus|14": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|2": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|haiku|0": [
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 0,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ],
+ "coach|sonnet|9": [
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  },
+  {
+   "quotes": 1,
+   "asks_number": 1,
+   "asks_who": 1,
+   "wrote_it": 0
+  }
+ ]
+}

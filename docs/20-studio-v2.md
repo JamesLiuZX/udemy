@@ -71,6 +71,8 @@ It has {21,458|twenty one thousand, four hundred and fifty eight} names on it. [
 - `[[name]]` marks a moment for the picture: `s.at('#name')`.
 - `{shown|spoken}` separates what captions show from what is said. Money, percentages, years, times and most acronyms are
   normalised for you; add stubborn words to `studio/audio/lexicon.yaml`.
+- A paragraph that starts with `@sam:` is spoken by another voice, named in the front matter: `voices: { sam: { name: am_michael } }`. Use it for
+  quotes that must sound like somebody else. Two voices are plenty.
 - Write for the ear: short sentences, one idea each, plain words. British spelling. No em or en dashes.
 - Pace: 175 to 190 words a minute while talking in a film, 160 to 175 in a lesson, with planned silences on top. The voice at
   `speed: 1.0` already does this; slow a sum or a definition with short sentences and `[pause]`, not with `speed`.
