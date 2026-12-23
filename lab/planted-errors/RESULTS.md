@@ -29,7 +29,7 @@ In 48 of those 60 answers it did say that it could not check the figures without
 
 ## What we can say
 
-- With the sources on the table it found everything, with a five-word question or a long one.
+- With the sources on the table it found everything, with a nine-word question or a long one.
 - Without them it checks whether the page fits together. It cannot check whether the page is true.
 - The five mistakes that nobody found without sources are the five that hurt: a wrong total, a wrong price, a wrong name, a booking that is gone, and words in a customer's mouth.
 

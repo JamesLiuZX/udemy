@@ -1,0 +1,54 @@
+{
+ "markers_agree": 0.986,
+ "arms": {
+  "asked, sonnet": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 20,
+   "links_it": 20,
+   "false_calm": 0
+  },
+  "brief, haiku": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 2,
+   "links_it": 17,
+   "false_calm": 1.5
+  },
+  "brief, opus": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 12,
+   "links_it": 20,
+   "false_calm": 0
+  },
+  "brief, sonnet": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 11,
+   "links_it": 19.5,
+   "false_calm": 0
+  },
+  "plain, haiku": {
+   "runs": 20,
+   "notices": 14,
+   "says_first": 0,
+   "links_it": 2.5,
+   "false_calm": 15.0
+  },
+  "plain, opus": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 0,
+   "links_it": 17.5,
+   "false_calm": 0
+  },
+  "plain, sonnet": {
+   "runs": 20,
+   "notices": 20,
+   "says_first": 0,
+   "links_it": 20,
+   "false_calm": 0
+  }
+ }
+}
