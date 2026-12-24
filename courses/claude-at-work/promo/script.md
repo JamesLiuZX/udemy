@@ -12,7 +12,7 @@ allow: [Tolliver, Kofi, Harlow]
 sources:
   P1: {what: "Our own test, 23 December 2026: four office jobs, 200 runs with the current Sonnet. The finished message is run 1 of the version called brief, word for word", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
   P2: {what: "Our own test, 23 December 2026: a report with eight planted mistakes, 240 runs, three models. The report alone: 2.1 to 2.3 of 8 found. With its four source files: all eight in 119 of 120", where: "lab/planted-errors/RESULTS.md", accessed: 2026-12-23}
-  P3: {what: "The invented lease: clause 9.1 on page 6 says three months, Schedule 2(c) on page 9 says six, and clause 11.6 says that the Schedule wins", where: "lab/office/files/4-lease.txt", accessed: 2026-12-24}
+  P3: {what: "The invented lease: clause 9.1 on page 6 says three months, Schedule 2(c) on page 9 says six, and clause 11.6 says that the Schedule wins", where: "lab/office/files/4-warehouse-lease.txt", accessed: 2026-12-24}
 ---
 
 > THE NINETY SECONDS (docs/research-2026-12/08, line 661)
@@ -73,7 +73,7 @@ We ran the first four jobs two hundred times before we filmed them. You'll see t
 > see: 0:54. The instructor, full frame, a real picture. Until it exists: the board with two hundred small sheets, 20 across and 10 down, of which some are grey. On "the bad ones" the grey ones step forward.
 > source: P1
 
-## free {lead: 0.2, tail: 1.8}
+## free {lead: 0.2, tail: 3.4}
 The first lectures are free. You get a folder from a tent company that doesn't exist, [[make]] and you make your first message. Then look at [[bottom]] the bottom of it. There's a line you shouldn't send.
 > see: 1:10. The folder "Tolliver Tents" opens and its files stand up like a small town: notes, inbox, sheet, lease. The notes and the message from the first scene. On [bottom] the camera goes down to the foot of the message. The last line is folded up. A finger lifts the edge, and we see that something is written there, and not what.
 > see: end card, 2 seconds, quiet: "Claude at Work. From messy request to finished file." Below it, 40 px: "Independent. Not made, sponsored or approved by Anthropic."

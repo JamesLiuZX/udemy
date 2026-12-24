@@ -6,10 +6,10 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [Tolliver, Kofi, Bram, Luca]
+allow: [Tolliver, Kofi, Bram, Luca, Asha, "Asha's", Ines, Mei, Harlow, Harlows, mon, thurs, fri, friday, january, june, mrs, txt, abou, ren]   # names and short forms from the invented notes on screen; abou and ren are words that the screen list cuts off
 downloads: ["1-meeting-notes.txt", "request-1.txt"]
 sources:
-  T1: {what: "Our own test, 23 December 2026: the notes job, 80 runs with the current Sonnet. The answer on screen is run 1 of the version called brief, word for word", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
+  T1: {what: "Our own test, 23 December 2026: the notes job, 80 runs with the current Sonnet. The answer on screen is run 1 of the version called brief, word for word. The 20 runs of that version took 16 to 27 seconds, 20 on average, through the command line, not the app. All 20 say Kofi, ask who talks to the council, and ask which Friday", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
 ---
 
 ## page {lead: 0.3, tail: 0.9}
@@ -28,7 +28,7 @@ By the end of this lecture, you'll be able to make one. But this one has a line 
 > source: T1
 
 ## open {lead: 0.3, tail: 0.8}
-The notes are from Tolliver Tents. It's a company we made up. They rent out tents for weddings and fairs. You run the office.
+The notes are from Tolliver Tents. It's a company we made up: they rent out tents for weddings and fairs, and you run the office.
 
 For now, just watch. Your turn comes at the end. You'll need Claude in a browser, and the free plan will do.
 > james: [INSTRUCTOR-INPUT: optional, 20 seconds on camera: who you are, and one true sentence about the first office job you handed to an AI]
@@ -42,7 +42,7 @@ You paste the whole page in, typos and all. Then you click above it, because tha
 
 [[gaps]] And then, what to do when something's missing. If nobody was named, don't guess. Ask. And leave out anything private.
 
-[pause 0.4] You press Enter. It takes about twenty seconds.
+[pause 0.4] You press Enter. Ours took about twenty seconds.
 > see: the notes drop into the box, typos and all. The cursor goes to the top. The request types itself, and five parts of it are marked as they are named: you and the day, the readers, the order, the gaps, the private part. Enter. A quiet progress line for the twenty seconds, cut to three. Label: recreated for teaching.
 > sound: paste, soft typing, one key.
 > source: T1
@@ -50,7 +50,7 @@ You paste the whole page in, typos and all. Then you click above it, because tha
 ## read {lead: 0.4, tail: 0.9}
 Here's a real answer, word for word. We gave Claude these notes eighty times, because once could be luck.
 
-[[kofi]] Look at who goes to the field on Thursday. In your notes, the first name is Bram. Halfway through the line, Bram remembers that he's busy, and Kofi takes it. The list says Kofi. [pause 0.3] Good.
+[[kofi]] Look at who goes to the field on Thursday. In your notes, the first name is Bram, but halfway through the line he remembers that he's busy, and Kofi takes it. The list says Kofi. [pause 0.3] Good.
 
 [[open]] And look at "Still open". Somebody has to ask the council about parking. Who? Somebody has to hire a heater. Who? And Luca will sort out the lanterns by next Friday. [pause 0.4] Is that this Friday, or the one after?
 
