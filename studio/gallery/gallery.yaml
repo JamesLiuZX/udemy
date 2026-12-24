@@ -130,9 +130,9 @@ sheets:
   - {id: before-after, name: "Lecture 6.3 before and after: eight old slides, and pictures from the new film", img: episodes/agent-maths/build/before-and-after.jpg}
 
 decks:
-  - {id: workshop, name: "One line that fixes the answer", note: "A workshop of 55 minutes in real PowerPoint: 20 slides you can edit, charts with our own numbers, three exercises, notes with timings", file: decks/claude-at-work/one-line-workshop.pptx}
-  - {id: three-lines, name: "Learn anything with AI: three lines and an orange", note: "A team session of 30 minutes in real PowerPoint: 18 slides you can edit, and a real orange, a skewer and a torch in your hands. The room works for 14 of the 30 minutes. Notes with a running clock. Needs nobody's permission", file: decks/learn-with-ai/three-lines-and-an-orange.pptx}
-  - {id: token-owner, name: "You bought a token. What do you own?", note: "A talk of 30 minutes in real PowerPoint: 18 slides you can edit, a sorting game with five cards for the room, notes with timings. Needs clearance before anybody outside sees it", file: decks/token-owner/what-do-you-own.pptx}
+  - {id: workshop, name: "One line that fixes the answer", note: "A workshop of 55 minutes: 20 slides, charts with our own numbers, three exercises", file: decks/claude-at-work/one-line-workshop.pptx}
+  - {id: three-lines, name: "Learn anything with AI: three lines and an orange", note: "A team session of 30 minutes: 18 slides, and a real orange, a skewer and a torch in your hands. The room works for 14 of the 30 minutes. It needs nobody's permission", file: decks/learn-with-ai/three-lines-and-an-orange.pptx}
+  - {id: token-owner, name: "You bought a token. What do you own?", note: "A talk of 30 minutes: 18 slides and a sorting game with five cards for the room. It needs clearance before anybody outside sees it", file: decks/token-owner/what-do-you-own.pptx}
 
 articles: [ten-sentences, take-the-longest-answer, fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
 

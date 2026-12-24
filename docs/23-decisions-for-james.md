@@ -22,7 +22,7 @@ matters, so on 24 December 2026 it moved to the private HQ repository, `JamesLiu
 ## When James pastes a text that begins "From the screening room"
 
 It comes from the button "Copy for Claude" on the review page (`studio/gallery/`). The classroom has a button of the
-same kind. He read, ticked, typed and pasted it himself, so it counts as his own words. Do this, in this order:
+same kind, and its text begins "My marks from the classroom". He read, ticked, typed and pasted it himself, so it counts as his own words. Do this, in this order:
 
 1. **"I read these, and I stand behind them":** set `verified: true` in exactly these folders and nowhere else. Quote
    his line in the commit message. A tick that you only see in the page's database (`review/picks`) is not a

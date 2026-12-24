@@ -406,9 +406,9 @@ Chromium on purpose, so there is no dependency tree to rot.
 six films in draft voices, two short trailers cut from them, nine vertical clips, twelve
 articles with pictures, three PowerPoint talks,
 and one old lecture remade (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of
-a two-hour first edition are written, recorded and drawn, with quizzes, assignments and the
+a two-hour first edition are finished in a draft voice, with quizzes, assignments and the
 upload sheet. Two more courses are planned
-(`courses/investing-research`, `courses/digital-money`), each with its first lecture drawn.
+(`courses/investing-research`, `courses/digital-money`), each with its first lecture finished.
 Behind all of it stand 32 tests of our own (`lab/README.md`). Nothing is published.
 
 Finished videos are not in git: render them with `python3 studio/tools/make.py <folder>`.
