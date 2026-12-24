@@ -44,6 +44,15 @@ try {
     }
     return { sfx, music, blur, live3d, errors: [...new Set(errs)] };
   };
+  /** What on a drawn board would look like a flash (Board.glimpses in kit/looks/marker.js), scene by scene. The board of a lesson is seen through the camera of its scenes, so each scene is run through once, without a picture. */
+  window.__glimpses = async () => {
+    const out = [], N = Math.floor(ep.duration * ep.fps); if (!ep.boards?.length) return out;
+    for (const b of ep.boards) {
+      const V = []; if (!b.cams.length) for (const s of ep.scenes) { await ep.prepare(s.start + 0.02, s.start + 0.02); for (let f = Math.ceil(s.start * ep.fps - 1e-6); f < Math.min(N, Math.ceil(s.end * ep.fps - 1e-6)); f++) { s.tl.time(f / ep.fps - s.start, true); const c = s.cam, d = s.driftV, z = c.zoom * d.z, a = c.rot * Math.PI / 180, C = Math.cos(a) * z, n = Math.sin(a) * z, x = c.x + d.x, y = c.y + d.y; V[f] = [C, n, -n, C, ep.W / 2 - C * x + n * y, ep.H / 2 - n * x - C * y]; } }
+      for (const g of b.glimpses(V, ep.fps)) { const s = ep.scenes.filter(q => q.start <= g.t + 1e-6).at(-1); out.push({ ...g, scene: s.id, at: +(g.t - s.start).toFixed(2) }); }
+    }
+    return out;
+  };
   window.__sceneErrors = () => ep.scenes.flatMap(s => s.errors);
   window.__ready = true;
   if (!navigator.webdriver && !q.has('bare')) (await import('/studio/engine/preview.js')).start(ep, dir);

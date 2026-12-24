@@ -183,7 +183,7 @@ function scroller(s, w) {
 // ------------------------------------------------------------------ the wrapper
 /** Everything a lecture needs: see the top of this file. Any other key goes to the episode as it is (voiceLabel, format ...). */
 export function lesson({ board, scenes, dots = 64, ...rest }) {
-  let made; const wall = ep => (made ||= (() => { reseed(1); const b = new Sheet(ep, { dots, solid: true }); board?.(b, b.at, ep); return b; })()), out = {};
+  let made; const wall = ep => (made ||= (() => { reseed(1); const b = new Sheet(ep, { dots, solid: true }); board?.(b, b.at, ep); (ep.boards ||= []).push(b); return b; })()), out = {};
   for (const [id, fn] of Object.entries(scenes)) out[id] = async (s, ep) => { if (!document.getElementById('lesson-css')) { const c = document.createElement('style'); c.id = 'lesson-css'; c.textContent = CSS; document.head.appendChild(c); } const b = wall(ep); b.lay(s, s.back); const L = desk(s, ep, b); await fn(s, L); L.done(); };
   return { theme: 'marker', ...rest, scenes: out };
 }

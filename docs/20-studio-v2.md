@@ -160,6 +160,10 @@ is seeded while the scene is built; do not call it inside `onFrame` (use `noise(
 dash offset runs from 1 to 0 therefore isn't drawn, it jumps in halfway. Write `autoRound: false` into such a tween.
 - **A `//` in the middle of a long line switches off everything behind it.** That is how every pencil mark of film six went silent for forty minutes, and lint said nothing, because a missing sound
   is no error. In a dense one-line function a comment gets a line of its own. After a repair in a shared file, compare the number of sounds that lint counts before and after.
+- **A cut and a change never share a moment.** All pictures of a drawn lesson hang side by side on one board. A neighbour's arm that sets off 0.06 s before the camera leaves stands in the
+  picture for two frames; a pose that changes with the first word stands there for one frame in its old state, because the cut comes 0.1 s before the word. Nobody sees that on a contact sheet,
+  and everybody feels it. On 24 December there were 19 of them in 14 lectures. So: whatever belongs to the next picture comes with the cut or after it (use the camera's own time), and
+  whatever changes across a cut changes 0.12 s before it. Lint names every such flash with its line of code; `.quick()` on the group tells it that a glimpse is meant.
 
 Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `iris`, `blocks`, `tear`. A cut is right most of the time.
 
@@ -325,7 +329,9 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 - **Which finished videos are out of date?** When the kit has changed since a video was rendered, `python3 studio/tools/stale.py <folder>` draws its frames again, compares them with the
   finished file and names the scenes that differ, with the `--redo` command for only those. In the first five lectures and the promo it named 5 of 56 scenes.
 - **Watch it by machine first.** `python3 studio/tools/watch.py <folders or videos>` checks what makes a video look broken: a frame off its time, a sound longer than the picture, the wrong
-  loudness, a board that stands empty. It can't tell you whether a film is good. That takes a person with headphones.
+  loudness, a board that stands empty. It can't tell you whether a film is good. That takes a person with headphones. With `--motion` (about as long as the film itself) it also lists the places
+  where something is there for one or two frames, or where the first picture after a cut is a wrong one. Most of them turn out to be ordinary movement; look at five frames in a row before you touch
+  anything. It found that all nine clips showed two captions side by side for one frame at every change of caption.
 - **Can every word be understood?** `/home/user/.venvs/audio/bin/python studio/audio/clear.py <folders>` measures it word by word (Speech Intelligibility Index, against music
   and effects) and names the words that something covers. On 24 December: five films, two trailers, 9,062 words, none covered. `two-doors` and the
   trailer came closest: one word in twenty there is under 0.95. It also counts the effects that nobody can hear. Whether a sound is pleasant takes a person with headphones.

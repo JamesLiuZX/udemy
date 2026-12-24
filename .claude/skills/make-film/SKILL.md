@@ -63,7 +63,7 @@ reviewer watches and repairs. Its arguments are explained at the top of
 `.claude/workflows/studio-film.js`. By hand: write `scenes.js` act by act, never the whole film at once.
 
 ```bash
-node studio/engine/lint.mjs episodes/<slug> --scene a,b      # 0 errors before you look
+node studio/engine/lint.mjs episodes/<slug> --scene a,b      # 0 errors before you look, and no "a flash" among the warnings (a drawing that is seen for a frame or two at a cut)
 node studio/engine/render.mjs episodes/<slug> --sheet --step 3 --scene a,b
 node studio/tools/look.mjs episodes/<slug> --step 2.5      # the whole film, with the spoken words under every picture
 node studio/tools/transcript.mjs episodes/<slug>           # build/transcript.md: all that is heard, read and drawn, for a fact check by fresh eyes

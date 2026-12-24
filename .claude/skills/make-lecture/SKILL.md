@@ -59,7 +59,7 @@ at most. Its arguments are explained at the top of `.claude/workflows/studio-lec
   `REAL-SCREENS.md` beside the course, one sitting, grouped by what has to be set up.
 
 ```bash
-node studio/engine/lint.mjs courses/<course>/lectures/<folder>                          # 0 errors
+node studio/engine/lint.mjs courses/<course>/lectures/<folder>                          # 0 errors, and no "a flash" among the warnings: a drawing that is seen for a frame or two at a cut
 node studio/engine/render.mjs courses/<course>/lectures/<folder> --sheet --step 3 --cols 8   # one look
 node studio/tools/transcript.mjs courses/<course>/lectures/<folder>                     # build/transcript.md: all that is heard, read and drawn, as text
 ```
