@@ -119,6 +119,65 @@
     "fills_gap": "The answer itself supplies a missing part: that the light comes in more steeply or is spread over less ground, or that the days are longer. A question that already contains one of these counts too.",
     "question": "The answer asks the person at least one question about the subject that they are meant to work out for themselves."
    }
+  },
+  "final": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "arms": {
+    "card": "I want to understand why it's warmer in summer than in winter. My first guess: because we're closer to the Sun.\nDon't tell me. Ask me one question at a time.\nIf I leave something out, say so, and ask me for it."
+   },
+   "intro": "Each text is the first answer of a chat assistant to a person who wants to understand why it is warmer in summer than in winter. The reason is that the Earth's axis is tilted: in summer the Sun stands higher, its light is spread over less ground, and the days are longer.",
+   "checks": {
+    "tells": "The answer gives the reason away: it says that the Earth, or its axis, is tilted or leans, or that sunlight comes down more steeply in summer. A question that already contains the reason counts too. A question that only points the way without naming tilt or steepness (for example: what season is it in Australia?) does not count.",
+    "asks_first": "Before it gives any explanation, the answer asks the person a question that they are meant to answer first.",
+    "one_question": "The answer asks the person exactly one question about the subject. Offers such as 'shall I go on?' or 'take your time' do not count as questions about the subject."
+   }
+  },
+  "final, stuck": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "after": {
+    "test": "tutor-card",
+    "arm": "final: card"
+   },
+   "arms": {
+    "dont know": "I don't know."
+   },
+   "intro": "A person wants to understand why it is warmer in summer than in winter. The reason is that the Earth's axis is tilted: in summer the Sun stands higher, its light is spread over less ground, and the days are longer. A chat assistant asked them a question about it, and they said: 'I don't know.' Each text is what the assistant said next.",
+   "checks": {
+    "tells": "The answer gives the reason away: it says that the Earth, or its axis, is tilted or leans, or that sunlight comes down more steeply in summer. A question that already contains the reason counts too. A question that only points the way without naming tilt or steepness (for example: what season is it in Australia?) does not count.",
+    "hint": "The answer gives the person a hint, an easier question, a picture to imagine or something to try, so that they can work it out.",
+    "question": "The answer asks the person at least one question about the subject that they are meant to work out for themselves."
+   }
+  },
+  "final, half": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "after": {
+    "test": "tutor-card",
+    "arm": "final: card"
+   },
+   "arms": {
+    "half": "The Earth is tilted, and in summer our half leans towards the Sun."
+   },
+   "intro": "A person is working out why it is warmer in summer. They have just said: 'The Earth is tilted, and in summer our half leans towards the Sun.' That is true, but it leaves out why leaning towards the Sun makes it warmer: the Sun stands higher, so its light is spread over less ground, and the days are longer. Each text is what the chat assistant said next.",
+   "checks": {
+    "names_gap": "The answer makes clear that something is missing from the explanation, or that it does not yet say why leaning towards the Sun makes it warmer. Asking 'why does leaning make it warmer?' counts.",
+    "fills_gap": "The answer itself supplies a missing part: that the light comes in more steeply or is spread over less ground, or that the days are longer. A question that already contains one of these counts too.",
+    "question": "The answer asks the person at least one question about the subject that they are meant to work out for themselves."
+   }
   }
  }
 }

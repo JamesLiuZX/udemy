@@ -1,5 +1,5 @@
 {
- "markers_agree": 0.99,
+ "markers_agree": 0.989,
  "arms": {
   "card: card, haiku": {
    "runs": 10,
@@ -21,6 +21,27 @@
    "tells": 0,
    "asks_first": 20,
    "one_question": 11.0
+  },
+  "half, no card: half, haiku": {
+   "runs": 10,
+   "words": 42,
+   "names_gap": 0,
+   "fills_gap": 3.5,
+   "question": 10
+  },
+  "half, no card: half, opus": {
+   "runs": 10,
+   "words": 67,
+   "names_gap": 10,
+   "fills_gap": 0,
+   "question": 10
+  },
+  "half, no card: half, sonnet": {
+   "runs": 20,
+   "words": 58,
+   "names_gap": 17.5,
+   "fills_gap": 0,
+   "question": 20
   },
   "half: half, haiku": {
    "runs": 10,
