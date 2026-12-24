@@ -151,7 +151,7 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | `ai-ugc-ads` | Park it | The tools change monthly, and the lane is full of income promises |
 
 The upgrade is not a second production. The new engine reads the same kind of script, so a lecture is rewritten once, for the ear, and gets pictures instead of slides. One lecture has been
-taken through the whole way as proof: `episodes/agent-maths/`, made from lecture 1.4 of `ai-agents-for-work`.
+taken through the whole way as proof: `episodes/agent-maths/`, made from lecture 6.3 of `ai-for-pms`.
 
 ---
 

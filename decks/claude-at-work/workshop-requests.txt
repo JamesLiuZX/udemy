@@ -1,0 +1,65 @@
+CLAUDE AT WORK: ONE LINE THAT FIXES THE ANSWER
+The words of the workshop, to copy. The papers are in the folder tolliver-tents.
+Practice files only today. In your own chats: only what you're allowed to share.
+
+
+1. THE MEETING NOTES        paper: 1-meeting-notes.txt
+
+Ask:
+Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
+Turn these meeting notes into a list of decisions and actions.
+
+[paste the notes here]
+
+Look: read the answer to its very last line.
+
+Add one line:
+Write only the text that I can send: nothing before it, nothing after it.
+
+And give the questions a place:
+If nobody was named, or a date could mean two different days, do not guess: put it under "Still open" and ask.
+
+
+2. THE INBOX                paper: 2-inbox.txt
+
+Ask:
+Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
+Sort my inbox. What matters?
+
+[paste the twenty messages here]
+
+Look: messages 12 and 13. When was each one sent?
+
+Add one line:
+"Today" and "this evening" in a message mean the day it was sent: turn them into dates before you sort.
+
+
+3. THE REPORT               papers: 8-january-report.txt, then 8-january-sources.txt
+
+Ask:
+Check this report for mistakes before I send it.
+
+[paste the report here, and nothing else]
+
+Look: count what it found.
+
+Add the papers: a new chat, the same words, the report, and under it the sources.
+
+
+THE CARD
+Ask. Look. Add one line. These four we have tested:
+
+1. Who reads it, and what they have to decide
+   He has to choose something. Work out what he must choose and by when, and put that first.
+2. What it may use, and what stays out
+   Write only the text that I can send: nothing before it, nothing after it.
+3. How long, and what must not get lost
+   Whatever you leave out, keep two things: the date, and what this does to the money.
+4. Where it says so, and what it isn't sure of
+   Give the clause and the page for every answer, and quote the words that decide it.
+
+
+BEFORE YOU SEND IT
+What isn't in here that should be?
+Where does it say that?
+What's in here that shouldn't be?

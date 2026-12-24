@@ -1,0 +1,84 @@
+/* The page look: a page of a well-set school book that moves. It is the identity of the three first courses (theme/deck.css), carried over
+   to film: white paper, printed ink, a schoolbook serif for headings and numbers, a plain sans for text, a typewriter face for data.
+   Ink blue is the thing we are talking about, and what is right. Red is what is wrong. Ochre is a check, a warning or a cost. Green is a tick.
+   Never a tint without a line, never a shadow without hatching: this is print, not software. Helpers live in kit/looks/page.js. */
+/* The schoolbook face with a tighter box round every line. The files ask for 1.55 em of height, the letters need 1.2. Ascent minus descent
+   stays the same, so no letter moves: only the empty box shrinks, and a number may stand close to its label. */
+@font-face{font-family:'Page Schola';src:url('../assets/fonts/texgyreschola-regular.otf');font-weight:400;font-style:normal;ascent-override:100%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:'Page Schola';src:url('../assets/fonts/texgyreschola-italic.otf');font-weight:400;font-style:italic;ascent-override:100%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:'Page Schola';src:url('../assets/fonts/texgyreschola-bold.otf');font-weight:700;font-style:normal;ascent-override:100%;descent-override:20%;line-gap-override:0%}
+@font-face{font-family:'Page Schola';src:url('../assets/fonts/texgyreschola-bolditalic.otf');font-weight:700;font-style:italic;ascent-override:100%;descent-override:20%;line-gap-override:0%}
+/* The same face for figures alone. They stand on the line and have no tails, so their box is smaller still. */
+@font-face{font-family:'Page Figures';src:url('../assets/fonts/texgyreschola-regular.otf');font-weight:400;ascent-override:86%;descent-override:6%;line-gap-override:0%}
+@font-face{font-family:'Page Figures';src:url('../assets/fonts/texgyreschola-bold.otf');font-weight:700;ascent-override:86%;descent-override:6%;line-gap-override:0%}
+#stage[data-theme=page]{
+  --bg:#ffffff;--surface:#f5f7f9;--ink:#14181d;--ink-2:#45505e;--ink-3:#65717f;--line:#dae0e7;--firm:#b7c1cc;
+  --accent:#1b4f8f;--accent-2:#a63229;--accent-3:#1c6b4c;--accent-4:#8a5a08;--good:#1c6b4c;--bad:#a63229;--warn:#8a5a08;--hl:#f6dc8c;--on-accent:#ffffff;
+  --blue-tint:#e9f0f9;--red-tint:#faebe9;--green-tint:#e7f2ec;--ochre-tint:#fbf1de;
+  --c1:#2e6db4;--c2:#c1741a;--c3:#1c6b4c;--c4:#a63229;
+  --f-display:'Page Schola';--f-body:'IBM Plex Sans';--f-num:'Page Figures';--f-mono:'IBM Plex Mono';--f-hand:'Caveat';
+  --radius:3px;--shadow:none;--stroke:3px}
+
+/* Headings and numbers are set in the schoolbook face, everything that explains them in the sans, everything that is data in the mono. */
+[data-theme=page] .t-mega{font:700 330px/.84 'Page Schola';letter-spacing:-.035em}
+[data-theme=page] .t-display{font:700 156px/.98 'Page Schola';letter-spacing:-.022em}
+[data-theme=page] .t-h1{font:700 108px/1.03 'Page Schola';letter-spacing:-.016em}
+[data-theme=page] .t-h2{font:700 78px/1.08 'Page Schola';letter-spacing:-.012em}
+[data-theme=page] .t-h3{font:700 60px/1.12 'Page Schola';letter-spacing:-.008em}
+[data-theme=page] .t-body{font:400 54px/1.26 'IBM Plex Sans';letter-spacing:-.006em}
+[data-theme=page] .t-small{font:500 42px/1.24 'IBM Plex Sans';letter-spacing:-.003em;color:var(--ink-2)}
+[data-theme=page] .t-label{font:600 42px/1.16 'IBM Plex Sans';letter-spacing:-.004em}
+[data-theme=page] .t-num{font-family:'Page Figures','Page Schola';font-weight:700;letter-spacing:-.02em}
+[data-theme=page] .t-mono{font-family:'IBM Plex Mono';font-weight:500;letter-spacing:-.01em}
+[data-theme=page] .t-hand{font:700 78px/1 'Caveat'}
+[data-theme=page] .t-lead{font:italic 400 58px/1.24 'Page Schola';letter-spacing:-.004em;color:var(--ink-2)}
+
+/* ---- the furniture of the page. It holds still from cut to cut, so that only the picture changes. */
+/* Running head: number and title of the lecture over a hairline. The hairline fills with ink, one scene at a time. */
+[data-theme=page] .pg-head{position:absolute;left:0;top:0;width:100%;height:84px;background:var(--bg)}
+[data-theme=page] .pg-head b{position:absolute;left:96px;top:29px;font:700 31px/1 'Page Schola';color:var(--accent)}
+[data-theme=page] .pg-head span{position:absolute;left:156px;top:29px;font:italic 400 31px/1 'Page Schola';color:var(--ink-2)}
+[data-theme=page] .pg-head i{position:absolute;left:96px;bottom:0;height:2px;width:1728px;background:var(--line)}
+[data-theme=page] .pg-head u{position:absolute;left:96px;bottom:-1px;height:4px;width:1728px;background:var(--accent);transform-origin:0 50%}
+/* The line under a figure: its number, what it shows, where the numbers come from. */
+[data-theme=page] .src{left:96px;bottom:44px;max-width:1728px;font:400 30px/1.2 'IBM Plex Sans';letter-spacing:0;color:var(--ink-2)}
+[data-theme=page] .src b{font:700 30px/1.2 'Page Schola';color:var(--accent);margin-right:.5em}
+[data-theme=page] .sim{right:96px;bottom:44px;font:400 30px/1.2 'IBM Plex Sans';color:var(--ink-2)}
+[data-theme=page] .voice-label{border-radius:0!important;border:0!important;background:none!important;color:var(--ink-2)!important;padding:0!important}
+[data-theme=page][data-format="16:9"] .voice-label{right:96px!important;top:20px!important;font:500 29px/46px 'IBM Plex Sans'!important}
+
+/* ---- the devices of a textbook. All of them are drawn, none is a card. */
+/* Definition: a ruled box whose label breaks the line. */
+[data-theme=page] .pg-def{position:absolute;border:3px solid var(--accent);background:var(--bg);padding:50px 54px 44px}
+[data-theme=page] .pg-def>em{position:absolute;left:44px;top:-.62em;padding:0 16px;background:var(--bg);font:600 34px/1.24 'IBM Plex Mono';color:var(--accent);white-space:nowrap}
+[data-theme=page] .pg-def b{font:italic 700 1em/1.1 'Page Schola'}
+/* Worked example and note in the margin: a rule on the left, nothing else. */
+[data-theme=page] .pg-ex{position:absolute;border-left:7px solid var(--firm);padding:6px 0 8px 40px}
+[data-theme=page] .pg-gloss{position:absolute;border-left:3px solid var(--line);padding:2px 0 4px 28px;font:500 40px/1.26 'IBM Plex Sans';color:var(--ink-2)}
+[data-theme=page] .pg-gloss b{display:block;font:italic 700 42px/1.2 'Page Schola';color:var(--accent);margin-bottom:8px}
+/* Quotation: large italic with a rule in ink blue. */
+[data-theme=page] .pg-quote{position:absolute;border-left:7px solid var(--accent);padding-left:52px;font:italic 400 84px/1.16 'Page Schola';letter-spacing:-.01em}
+/* Table: one heavy rule under the head, hairlines between the rows, numbers in a column that lines up. */
+[data-theme=page] .pg-table{position:absolute;border-collapse:collapse;font:400 40px/1.22 'IBM Plex Sans';font-variant-numeric:tabular-nums lining-nums}
+[data-theme=page] .pg-table th{text-align:left;font:600 34px/1.2 'IBM Plex Sans';color:var(--ink-2);padding:0 28px 16px 0;border-bottom:4px solid var(--ink)}
+[data-theme=page] .pg-table td{padding:22px 28px 22px 0;border-bottom:2px solid var(--line);vertical-align:top}
+[data-theme=page] .pg-table td:first-child{font-weight:500}
+/* A page of a document that lies on the page: ruled border, no shadow of its own (page.js hatches one). */
+[data-theme=page] .pg-sheet{position:absolute;background:#fff;border:3px solid var(--ink)}
+
+/* ---- parts of the kit, set in the same type and with their corners taken off. */
+[data-theme=page] .node{border-radius:0;background:var(--bg);box-shadow:inset 0 0 0 3px var(--ink)}
+[data-theme=page] .node.hot{background:var(--accent);box-shadow:none}[data-theme=page] .node.bad{background:var(--bad);box-shadow:none}[data-theme=page] .node.good{background:var(--good);box-shadow:none}
+[data-theme=page] .node-t{font:600 44px/1.1 'IBM Plex Sans'}
+[data-theme=page] .link-t{border-radius:0;font:500 40px/1.12 'IBM Plex Sans'}
+[data-theme=page] .win,[data-theme=page] .phone{box-shadow:0 0 0 3px var(--ink)}
+[data-theme=page] .win{border-radius:6px}
+[data-theme=page] .evidence{box-shadow:0 0 0 3px var(--ink)}
+[data-theme=page] .docpage{background:#fff;color:var(--ink);box-shadow:0 0 0 3px var(--ink);font-family:'Page Schola'}
+[data-theme=page] .docpage h2{font:700 1.4em/1.16 'Page Schola'}
+[data-theme=page] .toast{border-radius:3px;box-shadow:0 0 0 3px var(--ink)}
+[data-theme=page] .nm-sum-l,[data-theme=page] .nm-ga-name{font-weight:500}
+[data-theme=page] .nm-sum-v,[data-theme=page] .nm-sum-tint,[data-theme=page] .nm-sum-bar i{border-radius:0}
+[data-theme=page] .nm-score-slot,[data-theme=page] .nm-score-s{border-radius:0}
+[data-theme=page] .s3d-lab{font:600 46px/1.1 'IBM Plex Sans'}
+[data-theme=page] .s3d-lab.big,[data-theme=page] .s3d-num,[data-theme=page] .s3d-val{font:700 76px/1 'Page Schola';letter-spacing:-.016em}
