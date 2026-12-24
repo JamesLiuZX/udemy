@@ -1,0 +1,15 @@
+HOW TO READ A BALANCE SHEET
+
+A balance sheet is a photograph. It shows what a company owns and what it owes on one single day, usually the last day of its financial year. It does not show what happened during the year. For that there is another page, the income statement.
+
+It has two sides. On one side stand the assets: everything the company owns or is owed. On the other side stand the liabilities, which is what the company owes to others, and the equity, which is what belongs to the owners. The two sides are always equal. That is no miracle. Equity is worked out as whatever is left when you take the liabilities away from the assets.
+
+Assets come in two kinds. Current assets should turn into cash within a year: money in the bank, stock on the shelves, and invoices that customers have not paid yet. Fixed assets stay longer: buildings, machines, vans.
+
+Liabilities are sorted in the same way. Current liabilities have to be paid within a year: suppliers' bills, wages, tax. Long-term liabilities, such as a bank loan over ten years, come later.
+
+This gives you a first test. Divide the current assets by the current liabilities. If the answer is below one, the bills of the next twelve months are bigger than the cash that is expected to come in. A company can make a profit and still run out of money that way.
+
+Two lines deserve a second look. The first is unpaid invoices. If they grow faster than sales, customers may be paying late, or not at all. The second is goodwill. It appears when a company buys another one for more than its parts are worth. You cannot sell goodwill, and it can be written off in one stroke.
+
+Machines and vans lose value every year. The balance sheet shows them at what they cost, less that loss, which is called depreciation. It is not what they would bring if you sold them today.

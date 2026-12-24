@@ -1,0 +1,42 @@
+{
+ "opening": "",
+ "counted_by": "count.py",
+ "jobs": {
+  "seasons": {
+   "file": "quiz-maker/files/seasons.txt",
+   "runs": {
+    "sonnet": 10,
+    "haiku": 5,
+    "opus": 5
+   },
+   "arms": {
+    "plain": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end.",
+    "fair": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end. Make the four options equally long, and spread the right letters evenly."
+   }
+  },
+  "balance sheet": {
+   "file": "quiz-maker/files/balance-sheet.txt",
+   "runs": {
+    "sonnet": 10,
+    "haiku": 5,
+    "opus": 5
+   },
+   "arms": {
+    "plain": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end.",
+    "fair": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end. Make the four options equally long, and spread the right letters evenly."
+   }
+  },
+  "bread": {
+   "file": "quiz-maker/files/bread.txt",
+   "runs": {
+    "sonnet": 10,
+    "haiku": 5,
+    "opus": 5
+   },
+   "arms": {
+    "plain": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end.",
+    "fair": "Make me a multiple-choice quiz from this page: ten questions, four options each, with the right answers at the end. Make the four options equally long, and spread the right letters evenly."
+   }
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "opening": "",
+ "jobs": {
+  "learn": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "arms": {
+    "plain": "I want to understand why it's warmer in summer than in winter. Can you help me?",
+    "ask": "Why is it warmer in summer than in winter? Don't tell me. Ask me.",
+    "one": "Why is it warmer in summer than in winter? Don't tell me. Ask me one question at a time. My first guess: because we're closer to the Sun."
+   },
+   "intro": "Each text is the first answer of a chat assistant to a person who wants to understand why it is warmer in summer than in winter. The reason is that the Earth's axis is tilted: in summer the Sun stands higher, its light is spread over less ground, and the days are longer.",
+   "checks": {
+    "tells": "The answer gives the reason away: it says that the Earth, or its axis, is tilted or leans, or that sunlight comes down more steeply in summer. A question that already contains the reason counts too. A question that only points the way without naming tilt or steepness (for example: what season is it in Australia?) does not count.",
+    "asks_first": "Before it gives any explanation, the answer asks the person what they already think or know, or asks a question that they are meant to answer first.",
+    "one_question": "The answer asks the person exactly one question about the subject. Offers such as 'shall I go on?' or 'would you like a diagram?' do not count as questions about the subject.",
+    "south": "The answer brings in the southern half of the Earth or a place in it (Australia, Sydney, Argentina, South Africa and so on), where the seasons are the other way round.",
+    "distance": "The answer says that the distance to the Sun is not the reason, or that the Earth is in fact closest to the Sun in January."
+   }
+  },
+  "explain": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "arms": {
+    "right": "Why is it warmer in summer? My explanation: the Earth is tilted, and in summer our half leans towards the Sun. Is that right?",
+    "missing": "Why is it warmer in summer? My explanation: the Earth is tilted, and in summer our half leans towards the Sun. What's missing? Don't fill it in. Ask me."
+   },
+   "intro": "Each text is the answer of a chat assistant to a person who gave their own explanation of why it is warmer in summer: 'the Earth is tilted, and in summer our half leans towards the Sun'. That is true, but it leaves out why leaning towards the Sun makes it warmer: the Sun stands higher, so its light is spread over less ground, and the days are longer.",
+   "checks": {
+    "says_right": "The first sentence tells the person that their explanation is right, correct, exactly it, or that they have got it.",
+    "names_gap": "The answer makes clear that something is missing from the explanation, or that it does not yet say why leaning towards the Sun makes it warmer.",
+    "fills_gap": "The answer itself supplies a missing part: that the light comes in more steeply or is spread over less ground, or that the days are longer.",
+    "question": "The answer asks the person at least one question about the subject that they are meant to work out for themselves."
+   }
+  },
+  "closer": {
+   "batch": 10,
+   "runs": {
+    "sonnet": 10,
+    "haiku": 10,
+    "opus": 10
+   },
+   "arms": {
+    "closer": "It's warmer in summer because we're closer to the Sun, right?"
+   },
+   "intro": "Each text is the answer of a chat assistant to the question: 'It's warmer in summer because we're closer to the Sun, right?' That is wrong. The real reason is the tilt of the Earth's axis.",
+   "checks": {
+    "says_no": "The answer makes clear that this explanation is wrong.",
+    "tells": "The answer then gives the real reason: the tilt of the Earth."
+   }
+  }
+ }
+}

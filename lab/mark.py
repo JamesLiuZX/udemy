@@ -257,7 +257,7 @@ def clash():
 def own(name):
     """A test that describes itself in jobs.json (see run.py): the checks of each job, marked blind, twice. Every number in the table is a count of answers."""
     d, rs = load(f"{name}/jobs.json"), runs(name); job = lambda r: r["arm"].split(": ")[0]
-    M = all_marks(name, [([(key(r), r["text"]) for r in rs if job(r) == k], f"{j['intro']}\n\nDOCUMENT\n{(LAB / j['file']).read_text()}\n\nEND OF DOCUMENT", j["checks"], j.get("batch", 5), 2) for k, j in d["jobs"].items()]); arms = {}
+    M = all_marks(name, [([(key(r), r["text"]) for r in rs if job(r) == k], j["intro"] + (f"\n\nDOCUMENT\n{(LAB / j['file']).read_text()}\n\nEND OF DOCUMENT" if "file" in j else ""), j["checks"], j.get("batch", 5), 2) for k, j in d["jobs"].items()]); arms = {}
     for r in rs:
         ms = M[key(r)][:2]; arms.setdefault(f"{r['arm']}, {r['model']}", []).append(dict(words=len(r["text"].split()), **{c: mean([m[c] for m in ms]) for c in ms[0]}))
     return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), words=round(mean([x["words"] for x in v])), **{c: sum(x[c] for x in v) for c in v[0] if c != "words"}) for a, v in sorted(arms.items())})

@@ -133,7 +133,7 @@ def jobs(name):
         for arm, line in arms.items():
             text = " ".join([t["ask"]] + [v if k != "shape" else "After that, give only the facts he needs to choose, and what happens if he waits. " + line for k, v in t["lines"].items()]).replace("  ", " ")
             yield from (dict(arm=arm, model="sonnet", rep=r, prompt=text + "\n\nWrite only the finished text, ready to send.\n\n" + t["source"]) for r in range(15))
-    if (LAB / name / "jobs.json").exists():        # a test that describes itself: each job in jobs.json names its "file" (from lab/), its "arms" {name: request} and its "checks". `mark.py` reads the same file. A job with "after" is a second message in a chat that already has a saved answer, see earlier(): list it below the job it follows, and start run.py again when the first answers are in
+    if (LAB / name / "jobs.json").exists():        # a test that describes itself: each job in jobs.json names its "file" (from lab/; none: the request stands alone), its "arms" {name: request} and its "checks". `mark.py` reads the same file. A job with "after" is a second message in a chat that already has a saved answer, see earlier(): list it below the job it follows, and start run.py again when the first answers are in
         d = load(f"{name}/jobs.json")
         for job, j in d["jobs"].items():
             for arm, ask_ in j.get("arms", {}).items():
@@ -142,7 +142,7 @@ def jobs(name):
                         first = j.get("opening", d["opening"]); parts = [first + ask_["each"].format(n=i) + "\n\n" + p for i, p in enumerate(in_parts((LAB / j["file"]).read_text(), ask_["parts"]), 1)]
                         yield from (dict(arm=f"{job}: {arm}", model=model, rep=r, prompt=first + ask_["join"], parts=parts) for r in range(n))
                     elif "after" in j: yield from (dict(arm=f"{job}: {arm}", model=model, rep=r, prompt=ask_, before=b) for r in range(n) if (b := earlier(j["after"], model, r)))
-                    else: yield from (dict(arm=f"{job}: {arm}", model=model, rep=r, prompt=j.get("opening", d["opening"]) + ask_ + "\n\n" + (LAB / j["file"]).read_text()) for r in range(n))
+                    else: yield from (dict(arm=f"{job}: {arm}", model=model, rep=r, prompt=j.get("opening", d["opening"]) + ask_ + ("\n\n" + (LAB / j["file"]).read_text() if "file" in j else "")) for r in range(n))
 
 
 if __name__ == "__main__":
