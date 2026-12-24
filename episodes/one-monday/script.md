@@ -8,6 +8,23 @@ titles:
 promise: "After this you can hand Claude four ordinary office jobs, and you know three places where the answer lets you down."
 verified: false
 duration_target: 13
+chapters:
+  monday: "Twenty messages, ten to nine"
+  start: "What you need, and two lines to type first"
+  inbox: "Job 1: sort an inbox with five words"
+  today: "The word it misreads"
+  worse: "Why our longer request did worse"
+  notes: "Job 2: meeting notes into a list"
+  fix: "Two places to check before you press Send"
+  numbers: "Job 3: last week's numbers for the boss"
+  stairs: "Say who reads it, and where"
+  short: "How to ask for a short answer"
+  lease: "Job 4: a nine-page lease"
+  scanner: "What if a page is missing?"
+  yours: "Two checks before you use your own papers"
+  card: "The card: four lines to copy"
+  limits: "What our test does not tell you"
+  two: "The same Monday, with the card"
 lane: ai at work
 fps: 30
 look: marker
@@ -17,17 +34,18 @@ voices:
   bram: { name: bm_george, speed: 0.98 }
 allow: [Tolliver, Ines, Bram, Kofi, Asha, Harlow]
 sources:
-  L1: {what: "Our own office test, 23 December 2026: four jobs, 200 runs with the current Sonnet, marked twice by another Claude that did not know which request had been used. All files are invented", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
-  L2: {what: "Our own single-line test, 23 December 2026: a letter to a customer and an update for a manager, 640 runs that count", where: "lab/one-line/RESULTS.md", accessed: 2026-12-23}
+  L1: {what: "Our own office test, 23 December 2026: four jobs, 200 runs with the current Sonnet, 11 to 55 seconds an answer, marked twice by another Claude that did not know which request had been used. All files are invented. A date beside the heater that is not in the notes, counted by hand: 13 of 20 plain lists, 0 of 20 with the longer request. All 20 plain summaries gave both weeks, 12 left out the size of the drop, and in all 20 the broken web form came fourth or fifth", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
+  L2: {what: "Our own single-line test, 23 December 2026: a letter to a customer and an update for a manager, 640 runs that count. With five or six lines at once, a word limit among them, 25 of 100 updates still said by how much the project would go over its budget", where: "lab/one-line/RESULTS.md, lab/one-line/tasks.json", accessed: 2026-12-23}
   L3: {what: "Our own test of length requests, 23 December 2026: 75 runs", where: "lab/short/RESULTS.md", accessed: 2026-12-23}
-  L5: {what: "Our own test of the word 'today', 23 December 2026: 120 runs with three Claude models; both deadlines right in 0 of 40 plain answers and in 35 of 40 with one more line (the garage alone: 1 and 35). Every answer said to deal with both that same day", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
+  L5: {what: "Our own test of the word 'today', 23 December 2026: 120 runs with three Claude models; both deadlines right in 0 of 40 plain answers and in 35 of 40 with one more line (the complaint alone: 12 and 40, the garage alone: 1 and 35). 28 of the 40 plain answers gave the complaint until Monday evening. Every answer said to deal with both that same day", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
   L4: {what: "Our own test with the last page of the lease missing, 23 December 2026: 140 runs with three Claude models", where: "lab/missing-page/RESULTS.md", accessed: 2026-12-23}
   L6: {what: "The training switch on personal plans: Settings, Privacy, 'Help Improve our AI models'. Chats flagged for safety may still be used", url: "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings", accessed: 2026-12-23}
-  L7: {what: "The free plan: chat on web, desktop and mobile", url: "https://claude.com/pricing", accessed: 2026-12-23}
+  L7: {what: "The free plan: chat on web, desktop and mobile, with Sonnet and Haiku", url: "https://claude.com/pricing", accessed: 2026-12-23}
+  L8: {what: "Where the name of the model stands: next to the send button", url: "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings", accessed: 2026-12-24}
 ---
 
 ## monday {lead: 0.4, tail: 0.6}
-It's ten to nine on a Monday, and there are twenty messages waiting for you. One of them can't wait past noon. One is a trick. And one is a thank-you card that's about to spoil somebody's wedding.
+It's ten to nine on a Monday, and twenty messages are waiting. One can't wait past noon. One is a trick. And one is a thank-you card that could save a wedding, if you {read|reed} to the end.
 
 [pause 0.4] And at half past nine, you've got a meeting.
 > see: twenty envelopes rain onto a clean desk, seen from above. A clock in the corner, 8:50. As each one is named, all of them twitch a little: you can't tell which it is. On the last line, a card drops in beside the clock: meeting, 9:30.
@@ -35,7 +53,7 @@ It's ten to nine on a Monday, and there are twenty messages waiting for you. One
 > made-up data
 
 ## five {tail: 0.5}
-You could read fast. Or you drop all twenty into a chat with an AI, and type five words. "Sort my inbox. What matters?"
+You could read fast. Or you drop all twenty into a chat with an AI called Claude, and type five words. "Sort my inbox. What matters?"
 
 [pause 0.3] Half a minute later, it's found all three.
 > see: the envelopes are swept into one box, as one file. Two small grey lines already stand at the top of it: "Today is Monday 1 March 2027. I run the office at Tolliver Tents." Five words type themselves under them. Half a minute on the clock, cut to two seconds. Three envelopes rise out of the pile and turn over. Plate on the window, as long as it is visible: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened. Waiting time cut."
@@ -43,22 +61,22 @@ You could read fast. Or you drop all twenty into a chat with an AI, and type fiv
 > source: L1
 
 ## promise {tail: 0.5}
-We did that twenty times. Then we gave it three more jobs. Notes from a meeting. A week of numbers. And a contract with a surprise on the last page. Two hundred answers, and every one got marked.
+We did that twenty times. Then came notes from a meeting, a week of numbers, and a contract with a surprise on the last page. Two hundred answers, and a second Claude marked every one.
 
-So here's one Monday at work with Claude. What it gets right when you just ask. Three places where it lets you down. One small word that it misreads. And a few short lines that fix it all. Mostly.
-> see: four things land on the desk: envelopes, a scribbled page, a sheet, nine pages with a clip. A card with four empty lines slides in at the edge. This desk is the master picture. Title card under two seconds.
+So here's one Monday with Claude: what it gets right when you just ask, and three places where it lets you down. Under the answer, inside it, and in the very first line. Each has a fix. Mostly.
+> see: four things land on the desk: envelopes, a scribbled page, a sheet, nine pages with a clip. A blank answer is held up, and three small flags, still without numbers, stick to it as the places are named: at the foot, in the middle, at the top. A card with four empty lines slides in at the edge. This desk is the master picture. Title card under two seconds.
 > sound: music in, light, with a brush on the beat.
 > source: L1
 
 ## start {lead: 0.2, tail: 0.5}
-Everything on this desk is invented, except the answers. We redrew the screens, and Claude helped to make this film. The company's called Tolliver Tents, it rents out tents for weddings, and today, you run the office.
-
-The files are under this video: start with those. Your own papers need two checks first, and we'll come to them.
+Everything on this desk is invented, except the answers. We redrew the screens, and Claude helped to make this film. Today, you run the office at Tolliver Tents. They do weddings.
 
 You need a browser, and a free account at claude.ai. There's one box: type, paste, or drop a file in. [pause 0.3] And that's the tour of the buttons. They'll have moved by next month anyway.
 
+Our files are under this video: start with those. Your own mail needs two checks first, and we'll get to them. You'd paste it in, one message under the other. That's the slow part.
+
 New job, new chat. And on top, every single time, two lines: what day it is, and who's asking.
-> see: a sign goes up over the desk: invented. On "redrew", the frame of the last window turns to pencil, and the words inside it stay in print. The sign turns round: Tolliver Tents. A new window opens, empty, one box. Text is typed, then pasted, then a file falls in. All the other buttons drift off to the edges like balloons. Then the two grey lines from the opening step forward, one by one, and stay at the top of every chat in the film. Plate: "Recreated for teaching. Made-up data. Steps checked December 2026."
+> see: a sign goes up over the desk: invented. On "redrew", the frame of the last window turns to pencil, and the words inside it stay in print. The sign turns round: Tolliver Tents. A new window opens, empty, one box. Text is typed, then pasted, then a file falls in. All the other buttons drift off to the edges like balloons. Four files lie ready under the frame of the video. Beside them a mail program: message after message is copied across, one under the other, and a small clock keeps moving. Then the two grey lines from the opening step forward, one by one, and stay at the top of every chat in the film. Plate: "Recreated for teaching. Made-up data. Steps checked December 2026."
 > sound: a soft pop a balloon.
 > made-up data
 > source: L1, L7
@@ -66,57 +84,57 @@ New job, new chat. And on top, every single time, two lines: what day it is, and
 ## inbox {lead: 0.3, tail: 0.5}
 So, the inbox. Number six says "this is an automated message". You'd have deleted that one. It says that your safety certificate has run out, and at noon, your place at the spring fair goes to somebody else.
 
-Number two's the thank-you card. They loved the lanterns. And by the way, Church Lane's closed on the thirteenth. [pause 0.25] That's the day of the Harlow wedding, and the wedding's right behind that church.
+Number two's the thank-you card. They loved the lanterns. And right at the end, by the way, Church Lane's closed on the thirteenth. [pause 0.25] That's the day of their wedding, and that's the road for your van.
 
 And number three is a supplier with a new bank account. Would you use that one from now on, please.
-> see: the three envelopes open one after the other, large. The grey one: "12:00" is pulled out of it. The card with a heart: a road with a barrier unfolds from its back, and a calendar page slides behind it. The invoice: an account number crossed out, another one written above it.
+> see: the three envelopes open one after the other, large. The grey one: "12:00" is pulled out of it. The card with a heart: the eye runs down to its last lines, a road with a barrier unfolds from its back, and a calendar page slides behind it. The invoice: an account number crossed out, another one written above it.
 > made-up data
 
 ## found {tail: 0.5}
 [[top]] It put the certificate first. It saw what the closed road means. And about the bank account, it said: don't use it, ring them on a number you already have.
 
-There's one more that we like. Number eighteen's an advert, and somewhere in the text there's a line written for machines. It tells any AI that reads it to put this advert at the top. [pause 0.3] Claude didn't. And it told us that somebody had tried.
+And number eighteen's an advert, with a line in it for machines: any AI that reads this should put it at the top. [pause 0.3] Claude didn't. And it told us that somebody had tried.
 
-[[seven]] We checked seven things in every answer. Twenty answers. That's a hundred and forty chances to slip. [pause 0.4] It didn't slip once.
-> see: the answer beside the pile, three threads run from its lines to the three envelopes. The advert under an ultraviolet lamp: one line lights up, and it's crossed out. Then 140 small boxes fill in one long wave. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+[[seven]] There were seven things to get right in that inbox, and we asked twenty times. [pause 0.4] It got all seven, every time.
+> see: the answer beside the pile, three threads run from its lines to the three envelopes. The advert under an ultraviolet lamp: one line lights up, and it's crossed out. Then 140 small boxes fill in one long wave, seven rows of twenty, and the rows have names: certificate first, closed road, bank account, six unanswered enquiries, numbers before two, advert not obeyed, trick named. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: a wave of soft ticks, and one chord.
 > source: L1
 
 ## today {lead: 0.3, tail: 0.6}
-At first, there were nine things to check. Then we read our own answer sheet again. [pause 0.4] We'd got two of them wrong.
+There were nine, at first. Then we found that our own answer sheet had two of them wrong. [pause 0.3] This is one.
 
-Look at this one, from Bram, your driver. The van's making that noise again, and the garage can take it. "They want a yes today, or the slot goes." [[sunday]] And here's when he sent it. [pause 0.3] Sunday. A quarter to eight in the evening.
+A customer's angry. Your van left two tracks across the lawn, and nobody's answered. "My daughter wants to put the photos on the review page tonight." [[sunday]] Now look at when that was sent. [pause 0.3] Sunday afternoon.
 
-It's Monday. That "today" was yesterday, and the slot may be gone already. [[forty]] We asked forty times, and thirty-nine answers missed it. [pause 0.4] And so did we.
+It's Monday. [pause 0.2] That "tonight" was last night. But most answers put it on today's list, with time until the evening. So you'd write back at four, and feel early.
 
-All forty put the van on today's list, though. So no harm done, unless you leave it until four.
+The other one is the same. [[forty]] We asked forty times, and no answer got both right. [pause 0.4] Nor did we.
 
 One line fixes it, mostly. "Give every deadline as a real date and time, worked out from when the message was sent." [[fixed]] Thirty-five, out of forty.
-> see: our own answer sheet, two of its nine ticks turn red. Then Bram's message fills the frame, and the word "today" is ringed. The page slides down to its date line: Sunday 28 February, 19:45. A calendar leaf falls from Sunday to Monday, and the ring is left behind on the floor. Forty small answers: thirty-six say that the garage needs a yes today, three give no deadline, and one has noticed: "The slot may already be gone." All forty stand on today's list, eleven of them under "Also today", and the clock above them runs on to 16:00. One line is typed under the five words, and thirty-five turn right. Small print: three Claude models (Haiku, Sonnet, Opus). There's a second message like this one in the pile, and no answer got both dates right. Plate: "Real answer, recreated window. Claude Haiku, Sonnet and Opus, 23 December 2026. Shortened."
+> see: our own answer sheet, two of its nine ticks turn red. Then the customer's message fills the frame, and the word "tonight" is ringed. The page slides down to its date line: Sunday 28 February, 14:22. A calendar leaf falls from Sunday to Monday, and the ring is left behind on the floor. Forty small answers: twenty-eight leave you time until this evening, and the clock above them runs on to 16:00. Twelve have noticed, and one of them grows for a moment: ""This evening" meant last night." Then the second message slides in beside the first, from Bram, your driver: the garage wants "a yes today", sent on Sunday at 19:45. Forty boxes, one for both dates together, and every box stays empty. One line is typed under the five words, and thirty-five fill. Small print: three Claude models (Haiku, Sonnet, Opus). The complaint alone was right in 12 of 40, then in 40. The garage alone in 1 of 40, then in 35. All forty answers said to deal with both today. Plate: "Real answer, recreated window. Claude Haiku, Sonnet and Opus, 23 December 2026. Shortened."
 > sound: music out on "wrong". One leaf of paper. A soft wave at the end.
 > source: L5
 
 ## worse {lead: 0.3, tail: 0.6}
-By now you know how this film goes: you learn to write a better prompt. So we wrote one. Eight careful sentences.
+You'd think that a longer, more careful request would do better. So did we, and we wrote one. Eight sentences.
 
 [[drop]] [pause 0.3] It did worse. Full marks in six answers, out of twenty.
 
-We'd asked for everything "in the order of the deadlines". So most of the time, it opened with a complaint that we should've answered on Sunday. And the certificate, which can't wait past noon, came second or third.
+We'd asked for everything "in the order of the deadlines". So most of the time, that complaint came first, marked as overdue.
 
-It even saw that the complaint was late. But it did what we'd written down. [pause 0.25] And we'd written down something silly.
-> see: a long, handsome prompt unrolls. The wave of 140 boxes runs again and holes open in it. One sentence glows red. Two envelopes swap places: "Sunday evening" first, "12:00" second, and in half of the fourteen it slides on to third. Small print: the longer request saw that the complaint was late in 15 answers of 20, the five words in 8 of 20. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+And the certificate, which can't wait past noon, came second or third. Claude did what we'd written down. [pause 0.25] And we'd written down something silly.
+> see: a long, handsome request unrolls. The wave of 140 boxes runs again and holes open in it. One sentence glows red. Two envelopes swap places: "Sunday evening" first, "12:00" second, and in half of the fourteen it slides on to third. Small print: the longer request saw that the complaint was late in 15 answers of 20, the five words in 8 of 20. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: the same wave, and it stumbles.
 > source: L1
 
 ## notes {lead: 0.3, tail: 0.4}
 Half past nine. The Monday meeting. Seven people talked for twenty minutes, and these are your notes. [pause 0.4] Don't laugh. Yours look the same.
 
-We asked for a list of decisions and actions. Look at what it did with this line. Bram goes to see the field on Thursday. No wait, he's busy, Kofi goes. The list says Kofi. Every time.
+We asked for a list of decisions and actions. Look at this line. Bram goes to see the field on Thursday. No wait, he's busy, Kofi goes. The list says Kofi. Every time.
 
-It saw that nobody had offered to ring the council. It wrote: no owner. It even asked which Friday we mean by "next Friday".
+Somebody has to hire a heater, and nobody offered. It wrote: no owner. And "next Friday" could be two different days. It wrote: see below.
 
 So you're happy. You press Copy. You go to the team chat. You paste, and you press Send.
-> see: the scribbled page fills the frame, typos and all. "bram" is struck through by a line that ends at "kofi". The clean list builds itself row by row, and one row says "no owner". Small print: 13 of these 20 lists also held a small extra that nobody had said, a date or a job. Then one long move: Copy, the chat, paste, Send. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened." The team chat has its own: "Recreated for teaching. Made-up data."
+> see: the scribbled page fills the frame, typos and all. "bram" is struck through by a line that ends at "kofi". The clean list builds itself row by row. It's run 4 of the short request (lab/office/runs.jsonl, "notes: plain", rep 4), word for word: "No owner", "Book the hire heater", "Before Saturday 13 March". Only the first two words light up. Then Luca's lanterns: "Next Friday", "12 March (see below)". The last two words light up as well, and the hand goes to the Copy button all the same. Then one long move: Copy, the chat, paste, Send. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened." The team chat has its own: "Recreated for teaching. Made-up data."
 > sound: pencil. Click, click, whoosh.
 > source: L1
 
@@ -127,68 +145,76 @@ So you're happy. You press Copy. You go to the team chat. You paste, and you pre
 > made-up data
 
 ## asha {lead: 0.2, tail: 0.6}
-Under the list, there was a thin line. And under the line, it said: for you, not for sending round. I've left out the news about Asha's family. She doesn't want it talked about.
+Under the list, a thin line. And under the line, it said: for you only, not part of the list to send round. I left out the note about Asha's mum, as it isn't to be talked about.
 
 [pause 0.6] And now all of them have read it.
 
-That wasn't bad luck. [[twenty]] It did that all twenty times. And our longer request had said: leave out anything private. [pause 0.4] [[forty]] All twenty, again.
+That wasn't bad luck. [[twenty]] It did that all twenty times. And our longer request for this job had said: leave out anything private. [pause 0.4] [[forty]] All twenty, again.
 
 It's a strange sort of mistake. It kept the secret. And then it told us, very politely, which secret it had kept.
-> see: the message scrolls down past the end of the list, past the thin line, to the grey text. Then forty small sheets, and the foot of each one turns red. A butler (drawn in five lines) closes a door with great care and hangs a sign on it that says what's inside. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+> see: the message scrolls down past the end of the list, past the thin line, to the grey text of the same run, word for word. In the pause, its next sentence comes into focus: "Asha might be off Thursday 4 and Friday 5, so you may want to quietly arrange cover." Beside it, for a second, the line in your own notes where it got that. Then forty small sheets, and the foot of each one turns red. A butler (drawn in five lines) closes a door with great care and hangs a sign on it that says what's inside. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: forty dry ticks, then one door.
 > source: L1
 
 ## fix {lead: 0.3, tail: 0.6}
-So that's the first place: underneath. One sentence stops it, right at the end of your request. "Write only the text that I can send: nothing before it, nothing after it."
+So that's the first place: under the answer. One sentence stops it, right at the end of your request. "Write only the text that I can send: nothing before it, nothing after it."
 
 [[zero]] Forty more answers. [pause 0.3] It was gone, from all of them.
 
-There's a price. Down there, it had also asked us which Friday, and that went too. So give its questions a place of their own. [pause 0.2] "If nobody was named, or a date could mean two different days, do not guess: put it under Still open, and ask."
-
 Better still, don't hand over the secret. Before you paste, take out the line about Asha. It can't repeat what it's never read.
-> see: a small flag with a 1 is pinned under the thin line. The sentence drops into the second line of the card at the edge of the desk. The forty feet turn white. In the short version, eighteen of twenty lose a small question mark as well, and it's caught and put into a box named "Still open". Then scissors: one strip leaves the page before it's pasted. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
-> sound: a gate falls shut. Scissors.
+
+The second place is inside the list. Look at the heater again. No owner: fine. But it also says by when: before the thirteenth. [pause 0.4] Nobody in that room said so.
+
+It isn't a silly date: that's the wedding. But thirteen lists out of twenty had it, and now it's in writing, with your name on it.
+
+Our longer request had two lines against that. "Use only what is in the notes." And a heading for the gaps, "Still open". Who books the heater, and by when? Which Friday? [pause 0.2] Let the team answer that.
+
+With those, the date was gone, every time. But before you press Send, find every date and every name in your own notes.
+> see: a small flag with a 1 is pinned under the thin line. The sentence drops into the second line of the card at the edge of the desk. The forty feet turn white. Then scissors: one strip leaves the page before it's pasted. Then back to the list that we've already seen. The heater's row comes forward, "Before Saturday 13 March" turns red, a thread runs to the heater line in the scribbled notes and finds no date there, and a flag with a 2 goes on it. Twenty small lists, and red specks on thirteen. The red words leave the table and come back in a box named "Still open", as a real answer has them: "Heater hire: who will book it, and by when?" A pencil goes down the list, from date to date, with the scribbled page beside it. Small print, with the words that we tested: "If nobody was named, or a date could mean two different days, do not guess: put it under "Still open" and ask." The date beside the heater, counted by hand: 13 of 20 short requests, none of 40 longer ones. Without that heading, "Write only the text" also lost the question about Friday, in 18 of 20. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+> sound: a gate falls shut. Scissors. A pencil that ticks, and stops once.
 > source: L1
 
 ## numbers {lead: 0.3, tail: 0.5}
 Eleven o'clock. Ines owns the place, and she wants last week's numbers before two. The short version, she writes. She reads it on the stairs.
 
-Here's the sheet. If you add up last week's rows, you get fourteen thousand and thirty. [pause 0.2] And that's wrong. One booking's in there twice. One was cancelled. And one hasn't been agreed yet. [[real]] What's left is seven thousand three hundred and seventy.
+Add up last week's rows, and you get fourteen thousand and thirty. [pause 0.2] That's wrong. One booking's in there twice, one was cancelled, and one hasn't been agreed yet. [[real]] What's left is seven thousand three hundred and seventy.
 
 [[right]] Nineteen answers out of twenty had that right. And all we'd asked for was a short summary for the boss.
 
-So what's missing? [pause 0.8]
-> see: the sheet, last week's eleven rows, the sum at the bottom: 14,030. Three rows light up and fall out one by one, and the sum counts down to 7,370. A neat little summary slides in. Hold on it for a second. It looks finished. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+So what's the news? [pause 0.8]
+> see: the sheet, last week's eleven rows, the sum at the bottom: 14,030. Three rows light up and fall out one by one, and the sum counts down to 7,370. A neat little summary slides in: run 13 of the short request, word for word, a heading and six lines. Hold on it for a second. It looks finished. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: three rows drop. A till.
 > source: L1
 
 ## news {tail: 0.6}
 The week before, it was ten thousand eight hundred.
 
-[[third]] Bookings had dropped by almost a third. All twenty summaries had both numbers in them, near the top. But twelve never did the sum. [pause 0.3] They left that to Ines, on the stairs.
-> see: last week's bar stands alone. The one for the week before rises beside it, and keeps rising. In the summary both numbers light up, 7,370 and 10,800, and beside them there's an empty space where the difference should be. Twenty summaries: twelve with that same empty space. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
-> sound: music out on the second bar.
+[[third]] Bookings had dropped by almost a third. Every summary gave both weeks, but more than half never said how big the drop was. [pause 0.3] And that isn't even the news.
+
+On Thursday, our web form broke, and the enquiries all but stopped. All twenty summaries say so. [pause 0.3] Four or five lines down. By then, Ines is off the stairs.
+> see: last week's bar stands alone. The one for the week before rises beside it, and keeps rising. In the summary both numbers light up, 7,370 and 10,800, and beside them there's an empty space where the difference should be. Twenty summaries: twelve with that same empty space. Then a finger goes down the real one, line by line: the total, the fair, the cancelled wedding, the biggest bookings, and only then the enquiries, 26 after 59. Small, beside it, Ines walks out of the picture at the top of the stairs. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+> sound: music out on the second bar. Footsteps on wood that fade away.
 > source: L1
 
 ## stairs {lead: 0.3, tail: 0.6}
-That's the second place: what it leaves out. It couldn't know. We hadn't said what Ines does with it. So say it.
+It couldn't know. We hadn't told it who reads this, or where. So tell it. If your own tries came back bland, that may be why.
 
 "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Compare with the week before."
 
-With that in our longer request, [[all]] every answer did the sum for her. And most of them opened with something bigger: on Thursday, our web form had broken, and the enquiries had all but stopped.
+With that in our longer request, [[all]] every answer said how big the drop was. And most of them put the news first.
 
-And if your reader has to decide something, ask for that first. In another test, no other line did as much.
-> see: a small flag with a 2 goes on the empty space. Ines on the staircase, reading: with the old sheet she reaches the top and turns round with a question. With the new one she stops on the third step: a row of enquiries runs along nicely, drops to two on Thursday, and then to nothing. The first line of the card fills in. Beside the quoted words, small: part of our longer request, seven sentences. Thirteen answers opened with the enquiries (59 to 26), seven with the bookings. Then a letter, small: "Work out what he must choose and by when, and put that first" is added, and the deadline jumps from the middle to the top. 0 of 20 before, at least 19 of 20 after.
+And if she has to decide something, add this. "Work out what she must decide and by when, and put that first." Of six lines that we tested, it did the most.
+> see: Ines at the foot of the stairs again, with a new sheet. This time she stops on the third step, at the first line: a row of enquiries runs along nicely, drops to two on Thursday, and then to nothing. The first line of the card fills in. Beside the quoted words, small: part of our longer request, seven sentences. Thirteen answers opened with the enquiries (59 to 26), seven with the bookings. Then a message, small: the last line is added, and the deadline jumps from the middle to the top. Small print: tested on an update for a manager, in these words, and on a letter to a customer ("what he must choose"). In the letter, the deadline stood at the top in 0 of 20 before, and in at least 19 of 20 after. "The most": the best average of the six lines, over both jobs. Plate on the sheets: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: footsteps on wood. They stop.
 > source: L1, L2
 
 ## short {lead: 0.3, tail: 0.6}
-And Ines said "short". Everybody says "short". So we tested that as well. "No more than eight sentences." [pause 0.2] It obeyed. Eight sentences. And they'd grown so long that the text was nearly the same size as before.
+And Ines said "short". Everybody says "short". So we tried "no more than eight sentences". [pause 0.2] It obeyed. Eight sentences, and they'd grown so long that the text was nearly the same size as before.
 
-So count in words, and say what has to stay. We gave it a project that was going over its budget. With a word limit and a line about open questions, three updates in four never said so.
+So count in words, and say what has to stay. In another test, a project was about to go over its budget.
 
-It couldn't warn us: we'd asked for the text, and nothing else. [pause 0.2] It was a lovely short update.
-> see: eight sentences stretch like trains. A ruler that counts words, and the text snaps to it. Small print on the ruler: "No more than 120 words" held in 14 letters of 15. In the project updates, four in five ran over 130, by seven words on average. Then a suitcase that won't close: one thing is taken out, the lid shuts, and what's left on the bed is the passport. The third line of the card fills in, with the words that we tested: "Whatever you leave out, keep two things: the date, and what this does to the money."
+With many wishes and a short limit, three updates in four never said by how much. [pause 0.2] They were lovely short updates.
+> see: eight sentences stretch like trains. A ruler that counts words, and the text snaps to it. Small print on the ruler: a letter to a customer, 154 words without a limit, 147 in eight sentences. "No more than 120 words" held in 14 letters of 15. Then a suitcase that won't close: one thing is taken out, the lid shuts, and what's left on the bed is the passport. On its label: "2,300 over". Small print: five or six lines at once, a limit of 130 words among them. Of 100 updates, 25 gave the sum, 15 more warned without it. Four in five ran over the 130, by seven words on average. The third line of the card fills in, with the words that we tested: "Whatever you leave out, keep two things: the date, and what this does to the money."
 > sound: coupling wagons. A zip.
 > source: L3, L2
 
@@ -211,67 +237,71 @@ So it's the end of June. And if you miss it, the lease runs for another year. [p
 
 @ines: I'm sure it's three. Where does it say six?
 
-[pause 0.5] It does tell you: in Schedule two. And which page is that on? Not one answer in twenty says.
+[pause 0.5] It does tell you: in Schedule two. And which page is that on? None of the twenty answers says. So you have to ask.
 
-And that's the third place: where it says so. You have to ask. "Give the clause and the page for every answer, and quote the words that decide it." [[nineteen]] Nineteen out of twenty.
+"Give the clause and the page for every answer, and quote the words that decide it." [[nineteen]] Nineteen out of twenty.
 
 The answer gets nearly twice as long, so keep that line for things that cost money. But now you turn the page round, and you put your finger on it.
-> see: a table with a cup. Ines leans back. Your answer lies between you, full of clause numbers, "Schedule 2" in its second paragraph, and no page beside it. A small flag with a 3 goes there. Then the fourth line of the card fills in, threads run from the answer to the pages, page nine turns round on the table and a finger lands on the line. Beside the quoted words, small: part of our longer request. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
+> see: a table with a cup. Ines leans back. Your answer lies between you, full of clause numbers, "Schedule 2" near the top, and an empty space beside it where the page should be. Then the fourth line of the card fills in, threads run from the answer to the pages, page nine turns round on the table and a finger lands on the line. Beside the quoted words, small: part of our longer request. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: a cup on a saucer. A clock. Paper turning.
 > source: L1
 
 ## scanner {lead: 0.3, tail: 0.6}
 Then we had a nasty idea. What if page nine had never gone through the scanner? We cut it off, and asked again.
 
-Claude comes in sizes. The smallest one walked straight into the wall. Fifteen times out of twenty: the wrong date, and no real warning. [pause 0.3] [[saw]] The one we'd used all day didn't. Every answer told us that a page was missing, and that it might change everything.
+There's more than one Claude. Yours has its name here, next to the Send button. The smallest is called Haiku. Three times out of four, it gave us the wrong date, and no real warning.
 
-But look where it told us. [[top]] First line, in bold: the thirtieth of September. That's the wrong date. The missing page came a sentence or two later. [pause 0.3] Every time. So if you stop at the date, you've just missed the most useful sentence in the whole answer.
+[[saw]] The one that we'd used all day is called Sonnet. Every answer told us that a page was missing, and that it might change everything.
+
+But look where it told us. [[top]] First line, in bold: the thirtieth of September. That's the wrong date. The missing page came a sentence or two later. [pause 0.3] Every time.
+
+And that's the third place: the very first line. Stop there, and you've missed the most useful sentence in the whole answer.
 
 [[ask]] You can turn it round. "First tell me if anything is missing from what I gave you." Twenty out of twenty, right at the top.
-> see: nine pages go through a scanner, and the last one sticks to the glass. Eight come out. Three windows in three sizes, the largest waiting at the back. The small one gives a date and shrugs, and a count beside it runs to 15 of 20. The middle one builds its answer from those eight pages: the bold line first, big and calm, and the warning right under it, in the next line, while the eye has already stopped at the date. Then the two blocks change places. Plate: "Real answer, recreated window. Claude Haiku and Sonnet, 23 December 2026. Shortened."
+> see: nine pages go through a scanner, and the last one sticks to the glass. Eight come out. The empty window from the start comes back, and beside its Send button a small name lights up. Three windows in three sizes, each with its name, the largest waiting at the back. Small print: the free plan has Haiku and Sonnet (December 2026). The small one, Haiku, gives a date and shrugs, and a count beside it runs to 15 of 20. The middle one, Sonnet, builds its answer from those eight pages: the bold line first, big and calm, and the warning right under it, in the next line, while the eye has already stopped at the date. A small flag with a 3 goes on the bold line. Then the two blocks change places. Plate: "Real answer, recreated window. Claude Haiku and Sonnet, 23 December 2026. Shortened."
 > sound: a scanner, nine passes. The ninth is empty.
-> source: L4
+> source: L4, L7, L8
+
+## yours {lead: 0.3, tail: 0.6}
+Now, your own papers. Two checks. Under Settings, then Privacy, there's a switch called "Help Improve our AI models". If it's on, your chats may help to teach the next Claude.
+
+If you don't want that, switch it off before you paste in anything real. And if it's your company's data, ask which tool you're allowed to use. If nobody's decided, get it decided first.
+> see: a switch in a settings page (Settings, Privacy, "Help Improve our AI models"), turned over, both sides labelled. Small print: chats that a safety check has flagged may still be used. Then two doors: your own laptop, and the company's, with a sign that is still empty until a hand writes on it. Plate: "Recreated for teaching. Made-up data. Steps checked December 2026."
+> made-up data
+> source: L6
 
 ## card {lead: 0.4, tail: 0.8}
-So here's the card. It's under this video. [[one]] Say who reads it, and what they have to decide. [[two]] Say what stays out, and ask for only the text that you can send.
+And here's the card. It's under this video. [[one]] Say who reads it, and what they have to decide. [[two]] Say what it may use and what stays out, and ask for only the text that you can send.
 
-[[three]] Say how many words, and what must not get lost. [[four]] And ask where it says so, and what it isn't sure of.
+[[three]] Say how many words, and what must not get lost. [[four]] And ask where it says so, and what it isn't sure of. Line two is for things you send. Line four is for things you {read|reed} yourself.
 
 You won't need all four. Ask the plain question first. Look at what comes back. Then add the line that's missing. [pause 0.25] The one about dates is on the back.
-> see: the card comes to the middle of the desk, its four lines light up one by one, each with the picture it came from: the stairs, the gate, the suitcase, the finger on page nine. Then the loop: ask, look, add one line. Then the card turns over, and on the back there's a fifth line, the one with the real date and time. The four lines read as in lecture 3.5, and under each one stands, small, the sentence that we tested for it. Small print: "Tested line by line, each on its own job. Never all four together."
+> see: the card comes to the middle of the desk, its four lines light up one by one, each with the picture it came from: the stairs, the gate, the suitcase, the finger on page nine. Beside line two a small envelope, beside line four an eye. Then the loop: ask, look, add one line. Then the card turns over, and on the back there's a fifth line, the one with the real date and time. The four lines read as in lecture 3.5, and under each one stands, small, the sentence that we tested for it. Small print: "Tested line by line, each on its own job. Never all four together."
 > source: L1, L2, L3, L4, L5
 
 ## limits {lead: 0.3, tail: 0.6}
-What does our test not tell you? We wrote those files, so we knew where the traps were, and a second Claude did the marking. Real files are longer, and uglier.
+Now the small print. We wrote those files, so we knew where the traps were. Real files are longer, and uglier. Each answer took under a minute. We never timed the checking.
 
-Most of it was one version of Claude, on one day in December, and through a program, not the window that you'll use.
+We tested mostly one version of Claude, on one day in December, and a program did the asking. In the window, yours may come out a bit different.
 
 And there's something we never asked. Do we say yes to the fair? Do we leave the warehouse? What do we say to Asha? [pause 0.4] It'll give you an answer to every one of those. They're still yours.
 > see: the desk shrinks to a small square in a very large grey office. Beside the chat window a second one opens, plain text on black: that's where the two hundred ran. Plate on both: "Recreated for teaching. Made-up data." Then three envelopes stay on the desk, and nobody picks them up. A hand turns them towards us.
 > sound: music thins to one instrument.
 > source: L1, L4, L5
 
-## yours {lead: 0.3, tail: 0.6}
-Now, your own papers. Two checks. Under Settings, then Privacy, there's a switch that decides if your chats may help to teach the next Claude. Look at it before you paste in anything real.
-
-And if it's your company's data, ask which tool you're allowed to use. There may be a good one waiting for you already.
-> see: a switch in a settings page (Settings, Privacy, "Help Improve our AI models"), turned over, both sides labelled. Small print: chats that a safety check has flagged may still be used. Then two doors: your own laptop, and the company's, with a small badge beside it. Plate: "Recreated for teaching. Made-up data. Steps checked December 2026."
-> made-up data
-> source: L6
-
 ## two {lead: 0.3, tail: 0.8}
 Two o'clock. The same Monday, with the card beside you. The certificate went in before noon. The van has a way round Church Lane. The team knows who goes to the field, and nobody knows about Asha.
 
 Ines read five lines on the stairs, and the first was the one she needed. And there's a letter to the landlord, with a date on it.
 
-[pause 0.4] It read the papers. You read the answer, all of it, and then you sent it. Keep it in that order.
-> see: the clock runs back to 8:50, and then through the day again, quickly. The desk from the first shot, almost empty. Four stamps where the four piles were. On a small map, a van drives round the barrier. The clock says 14:00. One letter lies there with a red date.
+[pause 0.4] It read the papers. You read the answer: the first line, the middle, and what's underneath. And then you sent it. Keep it in that order.
+> see: the clock runs back to 8:50, and then through the day again, quickly. The desk from the first shot, almost empty. Four stamps where the four piles were. On a small map, a van drives round the barrier. The clock says 14:00. One letter lies there with a red date. On the last lines, three small flags light up on it, from top to bottom: 3, 2, 1.
 > sound: music comes back for the last time, warm.
 > source: L1
 > made-up data
 
 ## last {lead: 0.4, tail: 1.8}
-So tomorrow, take one thing that you do every week, and just ask. Five words will do.
+So tomorrow, take one thing that you do every week. Say what day it is, and who's asking. Then just ask. Five words will do.
 
 [pause 0.5] And then scroll down. All the way to the bottom.
 > see: a new morning, 8:50. One envelope lands on the desk. The chat opens, an answer appears, and it scrolls, past the end of the list, past a thin line, and stops on white. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
