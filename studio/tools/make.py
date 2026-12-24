@@ -5,6 +5,7 @@
     python3 studio/tools/make.py --course courses/<slug> [--only 1.2,1.3]    every lecture of a studio course
     options: --draft (fast picture)  --until voice|lint|mix|render  --force (render although the lint complains)
              --lufs -14 (courses use -16)  --again (ignore the record of what is already done)  --upload (course: write the upload sheet)
+             --redo a,b (one folder: draw only these scenes again, the rest stays as it is; studio/tools/stale.py names them)
 
 Heavy steps wait in one queue for the whole machine, so several people can call this at the same time.
 """
@@ -99,7 +100,11 @@ def make(ep: Path, a, lufs):
     if a.until == "mix": return "ok"
 
     out = b / (ep.name + ("-draft" if a.draft else "") + ".mp4"); film = pic + ("draft" if a.draft else "")
-    if done.get("film") != film or not out.exists():
+    if a.redo and out.exists():                                                  # the other scenes are taken to be as they should: see stale.py
+        with Queue():
+            if run(["node", "studio/engine/render.mjs", rel, "--redo", a.redo]): return "render failed"
+        save("film", film); save("film_sound", snd)
+    elif done.get("film") != film or not out.exists():
         with Queue():
             if run(["node", "studio/engine/render.mjs", rel, *(["--draft"] if a.draft else []), *(["--force"] if a.force else [])]): return "render failed"
         save("film", film); save("film_sound", snd)
@@ -127,7 +132,7 @@ def upload_sheet(path: Path, course):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folders", nargs="*"); ap.add_argument("--course"); ap.add_argument("--only"); ap.add_argument("--draft", action="store_true"); ap.add_argument("--force", action="store_true")
-    ap.add_argument("--again", action="store_true"); ap.add_argument("--until", default="render", choices=["voice", "lint", "mix", "render"]); ap.add_argument("--lufs", type=float); ap.add_argument("--upload", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--again", action="store_true"); ap.add_argument("--redo", default=""); ap.add_argument("--until", default="render", choices=["voice", "lint", "mix", "render"]); ap.add_argument("--lufs", type=float); ap.add_argument("--upload", action="store_true"); a = ap.parse_args()
     jobs, course = [Path(f) for f in a.folders], None
     if a.course:
         course = yaml.safe_load((Path(a.course) / "course.yaml").read_text(encoding="utf-8")); pick = set(a.only.split(",")) if a.only else None

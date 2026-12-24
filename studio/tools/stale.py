@@ -7,7 +7,7 @@ It draws one frame every --step seconds with today's kit, takes the same frames 
 every block a little, a lost stroke or a moved word changes one block a lot. Moments in which the video itself is moving are left out, because there the finished video
 has motion blur and a single frame has none. It prints the scenes that differ and the command that repairs them:
 
-    node studio/engine/render.mjs <folder> --redo scene,scene --audio build/mix.wav
+    python3 studio/tools/make.py <folder> --redo scene,scene        (lectures: --lufs -16)
 
 Run it after a change in the kit, before rendering forty lectures again. (Needs numpy and Pillow in the Python that runs it.)
 """
@@ -56,5 +56,5 @@ for sid, n in shots:
 bad = [k for k, q in worst.items() if q[3]]
 for k, q in worst.items(): print(f'{"CHANGED" if q[3] else "same   "} {k:<14} worst block {q[0]:5.1f} at {q[1]:7.2f} s, {q[2]} blocks, {q[3]} moments')
 print(f'{len(bad)} of {len(worst)} scenes differ ({len(shots)} moments looked at, {moving} of them left out because the picture was moving)'); (B / 'stale.json').write_text(json.dumps(dict(changed=bad, worst=worst), indent=1))
-if bad: print(f'node studio/engine/render.mjs {F.relative_to(ROOT)} --redo {",".join(bad)} --audio build/mix.wav')
+if bad: print(f'python3 studio/tools/make.py {F.relative_to(ROOT)} --redo {",".join(bad)}' + (' --lufs -16' if str(F.relative_to(ROOT)).startswith('courses/') else ''))
 if not o.keep: shutil.rmtree(out, ignore_errors=True)
