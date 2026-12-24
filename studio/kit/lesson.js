@@ -20,6 +20,7 @@ import { interpolateZoom } from 'd3';
 import { Board, INK, reseed } from './looks/marker.js';
 import { box, clamp, lerp, place } from './core.js';
 import { win, chat, cursor } from './ui.js';
+import { screens, settle } from './screen.js';
 
 const el = (css, html = '', parent, cls = '') => { const e = document.createElement('div'); e.style.cssText = css; e.innerHTML = html; if (cls) e.className = cls; parent?.appendChild(e); return e; };
 const UI = "'Schibsted Grotesk'";
@@ -81,11 +82,9 @@ export function md(src) {
     else { const p = []; while (i < L.length && L[i].trim() && !/^\s*([-*] |\d+[.)] |\||#{1,4} |-{3,}\s*$)/.test(L[i])) p.push(inl(L[i++])); if (!p.length) p.push(inl(L[i++])); out.push(`<p>${p.join('<br>')}</p>`); } }
   return out.join('');
 }
-/** A move that starts fast, settles slowly and never overshoots. t90: seconds until nine tenths are done. */
-export const settle = (t90 = 0.45) => { const w = 3.89 / t90, d = 7.6 / w, f = u => 1 - (1 + u) * Math.exp(-u); return { dur: d, ease: p => f(w * p * d) / f(w * d) }; };
+export { settle } from './screen.js';
 
 // ------------------------------------------------------------------ the desk of one scene
-const KINDS = { real: ['Real screen', '#1f7a4d'], answer: ['Real answer, recreated window', '#b06f00'], teaching: ['Recreated for teaching', '#5b5f66'], money: ['Made-up account', '#a02c2c'] };
 const DIR = { right: [1, 0], left: [-1, 0], top: [0, -1], bottom: [0, 1] };
 const edge = (b, side, gap) => side === 'right' ? [b.x + b.w + gap, b.cy] : side === 'left' ? [b.x - gap, b.cy] : side === 'top' ? [b.cx, b.y - gap] : [b.cx, b.y + b.h + gap];
 
@@ -151,14 +150,13 @@ function desk(s, ep, wall) {
 
     // ---------------------------------------------------------------- honest labels and signs
     /** What this screen is: 'real' | 'answer' | 'teaching' | 'money', plus product, plan, date. A zoom cannot hide it. */
-    label: (kind, more = '', { at = 0, until } = {}) => { if (!KINDS[kind]) s.fail(`label: no kind "${kind}"`); const [word, c] = KINDS[kind] ?? KINDS.teaching, a = s.at(at), b = until === undefined ? Infinity : s.at(until), e = el('', `<i style="background:${c}"></i><b>${word}</b>${more ? `<span>${more}</span>` : ''}`, s.hud, 'llabel'); s.onFrame(t => show(e, t >= a && t < b)); return e; },
-    /** Where are we: "Step 2 of 4 · Paste". Top right, changes on the cut. */
-    step: (k, of, name, { at = 0, until } = {}) => { const a = s.at(at), b = until === undefined ? Infinity : s.at(until), e = el('', `<b>Step ${k} of ${of}</b><span>${name}</span>`, s.hud, 'llabel lstep'); s.onFrame(t => show(e, t >= a && t < b)); return e; },
+    label: (...a) => screens.label(s, ...a),
+    /** Where are we: "Step 2 of 4 Paste". Top right, changes on the cut. */
+    step: (...a) => screens.step(s, ...a),
     /** A shortcut, pressed at `at`: L.keys('Ctrl V', at, { label: 'paste' }) */
-    keys: (combo, at, { x = s.W / 2, y = 800, hold = 1.3, label = '', sfx = 'key-enter' } = {}) => { const t = s.at(at), row = el(`left:${x}px;top:${y}px`, '', s.hud, 'lkeys'), caps = combo.split(' ').map(c => el('', c, row, 'cap')); if (label) el('', label, row, 'say'); const first = t - 0.28 - 0.065 * (caps.length - 1), out = t + hold; if (sfx) s.sfx(sfx, t);
-      s.onFrame(u => { show(row, u >= first && u < out + 0.15); row.style.opacity = 1 - clamp((u - out) / 0.15); caps.forEach((e, i) => { const up = 1 - (1 - clamp((u - first - i * 0.065) / 0.18)) ** 3, d = u - t, down = d < -0.08 || d > 0.3 ? 0 : d < 0 ? 1 + d / 0.08 : d < 0.08 ? 1 : 1 - (d - 0.08) / 0.22; e.style.opacity = up; e.style.transform = `translateY(${(1 - up) * 26 + down * 8}px)`; }); }); return row; },
+    keys: (...a) => screens.keys(s, ...a),
     /** Waiting, honestly: the clock runs to the real number in 0.6 s. L.wait('Press enter', 16) */
-    wait: (at, real, { unit = 's', x = s.W / 2, y = 470, hold = 0.9, dur = 0.6 } = {}) => { const t = s.at(at), e = el(`left:${x}px;top:${y}px`, `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><path/></svg><b></b>`, s.hud, 'lwait'), p = e.querySelector('path'), b = e.querySelector('b'); s.sfx('tick', t + dur, { gain: -6 }); s.onFrame(u => { const on = u >= t - 0.15 && u < t + dur + hold; show(e, on); if (!on) return; const q = clamp((u - t) / dur), a = q * 2 * Math.PI * 0.9999; b.textContent = `${Math.round(q * real)} ${unit}`; p.setAttribute('d', `M50,50 L50,8 A42,42 0 ${a > Math.PI ? 1 : 0} 1 ${50 + 42 * Math.sin(a)},${50 - 42 * Math.cos(a)} Z`); }); return t + dur; },
+    wait: (...a) => screens.wait(s, ...a),
     /** Words fly from one place to another and arrive as other words: rough note to clean line. */
     carry: (a, b, at, { dur = 0.62, arc = 60, sfx, gain, z = 45, color = '#17191e' } = {}) => { const A = when(find(a), at), Z = when(find(b), at), t = s.at(at), from = getComputedStyle(A.node), to = getComputedStyle(Z.node), txt = t => Array.isArray(t) ? t[1] : node(t).textContent, r0 = A.rects[0], r1 = Z.rects[0], fly = el(`position:absolute;left:0;top:0;transform-origin:0 0;white-space:pre;z-index:${z};visibility:hidden;color:${color}`, '', s.world), one = el(`position:absolute;left:0;top:0;font:${from.font};background:#ffe45c;border-radius:6px;padding:0 6px`, txt(a), fly), two = el(`position:absolute;left:0;top:0;font:${to.font};background:#ffe45c;border-radius:6px;padding:0 6px;opacity:0`, txt(b), fly); one.dataset.lint = two.dataset.lint = 'off'; const S = parseFloat(to.fontSize) / parseFloat(from.fontSize); if (sfx) s.sfx(sfx, t, { gain: gain ?? -8 });
       s.onFrame(u => { const p = clamp((u - t) / dur), q = p * p * (3 - 2 * p); show(fly, p > 0 && p < 1); if (p <= 0 || p >= 1) return; const k = lerp(1, S, q); fly.style.transform = `translate(${lerp(r0.x - 6, r1.x - 6, q)}px,${lerp(r0.y, r1.y, q) - Math.sin(q * Math.PI) * arc}px)`; one.style.transformOrigin = two.style.transformOrigin = '0 0'; one.style.transform = `scale(${k})`; two.style.transform = `scale(${k / S})`; const m = clamp((p - 0.55) / 0.3); one.style.opacity = 1 - m; two.style.opacity = m; }); return t + dur; },
@@ -201,12 +199,6 @@ const CSS = `
 [data-theme=marker] .msg.reply table{font:450 1em/1.28 ${UI}}[data-theme=marker] .msg.reply th{font-size:.86em;color:#565d66;border-bottom:3px solid #17191e;padding:8px 14px 8px 0}[data-theme=marker] .msg.reply td{border-bottom:2px solid #dfe3e8;padding:13px 14px 13px 0;vertical-align:top}
 [data-theme=marker] .msg.reply hr{border:0;border-top:3px solid #b9c0c8;margin:30px 0}
 [data-theme=marker] .orb{background:conic-gradient(from 0deg,#1d62c9 0 12%,transparent 12% 25%,#1d62c9 25% 37%,transparent 37% 50%,#1d62c9 50% 62%,transparent 62% 75%,#1d62c9 75% 87%,transparent 87%)}
-.llabel{position:absolute;left:56px;top:14px;height:46px;display:flex;align-items:center;gap:14px;padding:0 20px 0 16px;border-radius:12px;background:#fff;color:#16171a;box-shadow:0 0 0 2px rgba(20,22,26,.16);font:500 28px/1 ${UI};font-variation-settings:normal;z-index:75;white-space:nowrap}
-.llabel i{width:16px;height:16px;border-radius:50%}.llabel b{font-weight:700}
 .lstep{left:auto;right:56px;padding:0 18px}.lstep b{color:#1d62c9}
-.lkeys{position:absolute;display:flex;gap:16px;align-items:center;transform:translateX(-50%);z-index:62;font-variation-settings:normal}
-.lkeys .cap{min-width:104px;height:104px;padding:0 30px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-radius:20px;background:#fff;color:#16171a;font:650 50px/1 ${UI};box-shadow:0 0 0 3px #17191e,0 8px 0 #17191e}
-.lkeys .say{font:600 42px/1 ${UI};color:#fff;background:#17191e;border-radius:16px;padding:22px 28px;margin-left:12px}
-.lwait{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:26px;background:#fff;border-radius:22px;padding:20px 38px 20px 24px;box-shadow:0 0 0 3px #17191e;z-index:61;font-variation-settings:normal}.lwait svg{width:110px;height:110px}.lwait circle{fill:none;stroke:#17191e;stroke-width:7}.lwait path{fill:#1d62c9}.lwait b{font:700 84px/1 ${UI};min-width:190px;font-variant-numeric:tabular-nums}
 .ltext .ln{min-height:1em}
 `;

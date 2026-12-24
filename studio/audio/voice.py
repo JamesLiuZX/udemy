@@ -199,7 +199,7 @@ def main():
         for i, c in zip(mine, clips): wavs[i] = None if c is None else (trim(c, -42), None, 0.0)
         todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo if i in mine})
         for i, w in zip(todo, cast([segs[i][1] for i in todo], eng, meta, build / "voice") if todo else []): wavs[i] = w
-        eng = {"engine": "recorded", "files": [Path(x).name for x in own]}
+        eng = {"engine": "recorded", "files": [Path(x).name for x in own], "chain": {"air": False, "room": 0.0, **(eng.get("chain") or {})}}
         for kind, scene, text in report: print(f"  {'NOT READ YET' if kind == 'missing' else 'READ DIFFERENTLY'} [{scene}] {text}")
     elif a.silent:
         wavs = [(np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32), None, 0.0) for _, g in segs]

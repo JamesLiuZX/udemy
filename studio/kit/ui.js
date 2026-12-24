@@ -2,13 +2,13 @@
 // Everything is laid out once and then revealed by time, so any frame can be rendered alone and
 // text can be marked, zoomed and pointed at like any other element.
 //
-//   const c = chat(s, { x: 240, y: 90, w: 1440, h: 900, app: 'Claude' });
+//   const c = chat(s, { x: 240, y: 90, w: 1440, h: 900 });                  // looks like nobody's product; write "Claude" only over Claude's own words
 //   c.type('What am I paying in fees?', 'ask it', { dur: 1.4 });            // typed into the box, then sent
 //   c.tool({ app: 'Interactive Brokers', name: 'get_account_positions', result: '14 positions' }, 'it looks');
 //   const a = c.say('<p>You pay <b id="fee">$412</b> a year.</p>', 'you pay', { until: 'a year' });
 //   focus(s, '#fee', 'a year', { zoom: 2 }); mark(s, '#fee', 'a year', { kind: 'circle' });
 //
-// Re-created screens must be labelled as such on the frame: sim(s) adds the small label.
+// Re-created screens must be labelled as such on the frame: screens.label(s, 'teaching', '...') from kit/screen.js. sim(s) is the older, plain note.
 import { place, px, col, clamp, noise, box, svg } from './core.js';
 import { icon } from './icons.js';
 
@@ -61,18 +61,20 @@ const HAND = '<svg viewBox="0 0 32 36" width="62" height="70"><path d="M11.5 17V
 const BEAM = '<svg viewBox="0 0 20 34" width="40" height="68"><path d="M5 3q5 0 5 4v20q0 4-5 4M15 3q-5 0-5 4v20q0 4 5 4" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M5 3q5 0 5 4v20q0 4-5 4M15 3q-5 0-5 4v20q0 4 5 4" fill="none" stroke="#16171a" stroke-width="2.4" stroke-linecap="round"/></svg>';
 
 /** A mouse pointer. to() moves along a slightly bent path with a hand-like speed curve; click() presses with a ripple. */
-export function cursor(s, { x = 1500, y = 900, size = 1, at = 0 } = {}) {
+export function cursor(s, { x = 1500, y = 900, size = 1, at = 0, idle = 2 } = {}) {
   const el = div('cursor', '', s.world); el.style.zIndex = 80; const skins = { arrow: ARROW, hand: HAND, beam: BEAM }, off = { arrow: [-6, -4], hand: [-26, -8], beam: [-20, -34] }, moves = [], clicks = [], skin = [[-1, 'arrow']]; let P = [x, y], show = s.at(at), gone = Infinity, now = '';
   const e = p => { const q = p * p * p * (10 - 15 * p + 6 * p * p); return 0.82 * q + 0.18 * (1 - (1 - p) ** 3); };
   s.onFrame(t => {
     let a = [x, y]; for (const m of moves) { if (t < m.t) break; const p = clamp((t - m.t) / m.d), q = e(p), nx = -(m.b[1] - m.a[1]), ny = m.b[0] - m.a[0], k = Math.sin(Math.PI * q) * m.bow; a = [m.a[0] + (m.b[0] - m.a[0]) * q + nx * k, m.a[1] + (m.b[1] - m.a[1]) * q + ny * k]; }
-    const sk = skin.filter(([v]) => v <= t).at(-1)[1]; if (sk !== now) { el.innerHTML = skins[sk]; now = sk; } let press = 0; for (const c of clicks) { const d = t - c; if (d > -0.07 && d < 0.16) press = d < 0 ? 1 + d / 0.07 : 1 - d / 0.16; }
-    el.style.opacity = t >= show && t < gone ? 1 : 0; const z = 1 / (s.cam.zoom ** 0.55); el.style.transform = `translate(${a[0] + off[sk][0] * size * z}px,${a[1] + off[sk][1] * size * z}px) scale(${size * z * (1 - 0.14 * press)})`;
+    const sk = skin.filter(([v]) => v <= t).at(-1)[1]; if (sk !== now) { el.innerHTML = skins[sk]; now = sk; } let press = 0; for (const c of clicks) { const d = t - c; if (d > -0.13 && d < 0.13) press = 1 - Math.abs(d) / 0.13; }
+    // still for `idle` seconds: fade out, and come back a quarter second before the next move
+    let last = show, next = Infinity; for (const m of moves) { if (m.t + m.d <= t) last = Math.max(last, m.t + m.d); else { next = Math.min(next, m.t); if (m.t <= t) last = t; } } for (const c of clicks) { if (c <= t) last = Math.max(last, c); else next = Math.min(next, c); }
+    const rest = idle ? Math.max(1 - clamp((t - last - idle) / 0.4), clamp((t - next + 0.25) / 0.25)) : 1; el.style.opacity = t >= show && t < gone ? rest : 0; const z = 1 / (s.cam.zoom ** 0.55); el.style.transform = `translate(${a[0] + off[sk][0] * size * z}px,${a[1] + off[sk][1] * size * z}px) scale(${size * z * (1 - 0.2 * press)})`;
   });
   const c = { el, moves,
-    to: (target, t, { dur, dx = 0, dy = 0, skin: sk, fx = 0.5, fy = 0.5 } = {}) => { const b = Array.isArray(target) ? { x: target[0], y: target[1], w: 0, h: 0 } : box(s, target), Q = [b.x + b.w * fx + dx, b.y + b.h * fy + dy], L = Math.hypot(Q[0] - P[0], Q[1] - P[1]), d = dur ?? clamp(0.38 + L / 2300, 0.4, 1.15), end = s.at(t); moves.push({ t: end - d, d, a: P, b: Q, bow: (noise(moves.length, 7) - 0.5) * 0.16 }); P = Q; if (sk) { if (!['arrow', sk].includes(skin.at(-1)[1])) skin.push([end - d * 0.85, 'arrow']); skin.push([end - 0.05, sk]); } else if (skin.at(-1)[1] !== 'arrow') skin.push([end - d + 0.05, 'arrow']); return c; },   // `t` is when it arrives
+    to: (target, t, { dur, dx = 0, dy = 0, skin: sk, fx = 0.5, fy = 0.5 } = {}) => { const b = Array.isArray(target) ? { x: target[0], y: target[1], w: 0, h: 0 } : box(s, target), Q = [b.x + b.w * fx + dx, b.y + b.h * fy + dy], L = Math.hypot(Q[0] - P[0], Q[1] - P[1]), d = dur ?? 0.18 + 0.016 * Math.sqrt(L), end = s.at(t); moves.push({ t: end - d, d, a: P, b: Q, bow: L < 80 ? 0 : (noise(moves.length, 7) - 0.5) * 0.16 }); P = Q; if (sk) { if (!['arrow', sk].includes(skin.at(-1)[1])) skin.push([end - d * 0.85, 'arrow']); skin.push([end - 0.05, sk]); } else if (skin.at(-1)[1] !== 'arrow') skin.push([end - d + 0.05, 'arrow']); return c; },   // `t` is when it arrives
     click: (t, { sfx = 'click', ring = true } = {}) => { const k = s.at(t), at2 = [...P]; clicks.push(k); if (sfx) s.sfx(sfx, k); if (ring) { const r = div('ring', '', s.world); r.style.cssText = `left:${at2[0]}px;top:${at2[1]}px;z-index:79`; const v = { p: 0 }; s.tl.to(v, { p: 1, duration: 0.5, ease: 'out' }, k); s.onFrame(() => { r.style.opacity = v.p > 0 && v.p < 1 ? 0.75 * (1 - v.p) : 0; r.style.transform = `scale(${0.2 + 0.8 * v.p})`; }); } return c; },
-    press: (target, t, o = {}) => c.to(target, s.at(t) - 0.12, { skin: 'hand', ...o }).click(t, o), hide: t => { gone = s.at(t); return c; } };
+    press: (target, t, o = {}) => c.to(target, s.at(t) - 0.2, { skin: 'hand', ...o }).click(t, o), hide: t => { gone = s.at(t); return c; } };
   return c;
 }
 
@@ -89,7 +91,7 @@ export function spotlight(s, target, at, { until, pad = 18, radius = 18, opacity
 
 // ------------------------------------------------------------------ chat assistant
 /** An AI assistant window. Items appear in order; the thread scrolls by itself. */
-export function chat(s, { x = 240, y = 80, w = 1440, h = 920, app = 'Claude', title = '', kind = 'app', at, col: cw, place: ph = 'How can I help you today?', cls = '', greeting, model = '', from } = {}) {
+export function chat(s, { x = 240, y = 80, w = 1440, h = 920, app = 'Assistant', title = '', kind = 'app', at, col: cw, place: ph = 'Ask anything', cls = '', greeting, model = '', from } = {}) {
   const W = win(s, { x, y, w, h, title: title || app, kind, at, cls: 'chat ' + cls, from }), view = div('chat-view', '', W.body), th = div('chat-thread', '', view), comp = div('composer', `<div class="ph">${ph}</div><div class="cbox"></div><div class="crow"><span class="plus">+</span><span class="model">${model}</span><span class="send">${'<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>'}</span></div>`, W.body);
   const inner = cw || Math.min(1120, w - 150); th.style.width = comp.style.width = inner + 'px'; const phE = comp.querySelector('.ph'), cb = comp.querySelector('.cbox'), send = comp.querySelector('.send'), keys = [], drafts = []; let hero;
   if (greeting) { hero = div('chat-hero', greeting, W.body); }

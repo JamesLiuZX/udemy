@@ -32,6 +32,11 @@ node studio/tools/record.mjs episodes/<slug>/recordings/app.mjs             # re
 node studio/tools/shot.mjs https://... --find "exact words" --out ...       # a real page with the position of each quoted phrase
 ```
 
+One command does all of it and only repeats what changed: `python3 studio/tools/make.py episodes/<slug>` (or `--course courses/<slug> --only 1.2,1.3`,
+with `--draft`, `--until voice|lint|mix|render`). The script gate is `python3 studio/tools/qc.py <folder>`: spelling, dashes, reading speed, open slots,
+sources, the sign-off. `python3 studio/tools/publish.py episodes/<slug>` writes `build/upload.md`: title options, description, chapters, sources and a list of
+what is still missing. `python3 studio/tools/article.py articles/<slug> --check` is the gate for articles, `--pictures` draws their figures and covers.
+
 Fast camera moves and the `push` and `zoom` transitions get motion blur by themselves in a full render (not in drafts or stills).
 For anything else that flies across the frame, ask for it: `s.blur('spoken phrase', 0.5)`.
 
@@ -125,16 +130,66 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Charts from data | `lineChart` (`draw`, `drawTo`, `domain`, `focus`, `point`, `band`, `ref`), `barChart` (`grow`, `focus`, `scale`, `order`, `value`), `units`, `splitBar`, `timeline` |
 | Diagrams | `flow({nodes, links})` with `node`, `link`, `send`, `tone`, `dim` |
 | Simulated software | `chat` (`type`, `user`, `think`, `tool`, `ask`, `say`, `card`), `terminal`, `code`, `sheet`, `table`, `inbox`, `calendar`, `phone`, `win`, `toast`, `typeInto` |
-| Pointer and camera | `cursor` (`to`, `click`, `press`), `focus(s, el, at, {zoom})`, `wide`, `spotlight` |
-| Real software | `tools/record.mjs` drives the real app and saves each state; `recording(s, path)` plays the states on the spoken words: `play('step', at)`, `zoom('step', at)`, `wide(at)` |
+| Pointer and camera | `cursor` (`to`, `click`, `press`; it fades after two idle seconds), `focus(s, el, at, {zoom})`, `wide`, `spotlight` |
+| Honest software on screen | `screens.label(s, 'real' or 'answer' or 'teaching' or 'money', 'what, version, date')` on every scene with a screen, `screens.step`, `screens.keys`, `screens.wait` (the real seconds), `screens.cam` (never leaves the window), `screens.lift` (an enlarged copy floats forward), `screens.terminal` |
+| Whole work tools | `teamChat`, `docEditor`, `meeting`, `agentRun`, `agentCard`, `agentBoard`, `broker`, `browser`, `files`, `dashboard` (`kit/apps.js`): they find words, check their own sums and move the hand by themselves |
+| Numbers that must be felt | `sum` (a worked sum, line by line), `scorecard`, `gauge`, `trueScale`, `moneyFlow`, `multiples`, `dots` (`kit/numbers.js`) |
+| Explaining | `rules`, `beforeAfter`, `panel`, `cutaway`, `slot`, `layers` (`kit/explain.js`), `chain` (`kit/explain-chain.js`), `figure`, `cast` (`kit/explain-cast.js`) |
+| Places and papers | `desk`, `headlines` (needs a real address for each), `map`, `calendarPages`, `timelineWall`, `queue`, `quoteCard` (`kit/places.js`) |
+| Real software | `tools/record.mjs` drives the real app and saves each state; `tools/hand.mjs` makes the same thing from screenshots that a person took (the only way for Claude, ChatGPT, Excel and brokers); `tools/terminal.py` and `tools/snap.mjs` record a real terminal; `recording(s, path)` plays the states on the spoken words: `play('step', at)`, `zoom('step', at)`, `wide(at)` |
 | Pictures | `picture`, `sprite` (Blender objects in assets/sprites), `flipbook`, `parallax`, `evidence` (a real page photographed with tools/shot.mjs), `doc` (quoted text set as a page) |
 | Vertical clips | `overlay: ep => captions(ep, { y: 1330 })` burns in captions word by word |
 | Icons | `await icons(s, ['bank'])` then `icon('bank', 64)` (Phosphor, MIT) |
-| Credit a fact | `source(s, 'who, date', at)`; label re-created screens with `sim(s)` |
+| Credit a fact | `source(s, 'who, date', at)` |
 | Geometry | `box(s, el)`, `phrase(s, el, 'words')`, `ink(s)`, `place`, `wobble`, `noise`, `lerp`, `clamp` |
 
 Read the file for exact options; each is short and commented. `d3`, `three`, `gsap`, `rough`, `topojson`, `freehand` are importable by name.
 If the kit lacks something, build it inside the episode first. Move it to the kit only when a second scene needs it.
+
+## Five looks, and what each is for
+
+| Look | Import | Ground | Use it for | A finished example |
+| --- | --- | --- | --- | --- |
+| **clay** | `film` from `kit/film.js` | strong flat colours | things you could hold: coins, jars, people, machines in real 3D | `episodes/fifty-coins/scenes.js` |
+| **marker** | `film` from `kit/looks/marker.js`, drawings in `marker-art.js` and `marker-office.js` (the people of Tolliver Tents) | whiteboard | explaining step by step; the whole course "Claude at Work" | `episodes/looks/marker.js` |
+| **swiss** | `kit/looks/swiss.js` | one colour field, huge type | numbers, rules, comparisons | `episodes/looks/swiss.js` |
+| **ledger** | `kit/looks/ledger.js`, `ledger-art.js` | an investigator's desk, paper, stamps, string | documents, court cases, history | `episodes/looks/ledger.js` |
+| **miniature** | `kit/looks/miniature.js` with `assets/sprites` | coloured table, long lens | short openers, covers, thumbnails | `episodes/looks/miniature.js` |
+
+One film, one look. Read the header of the look's file and its example before you write a line. The older `base` theme is for benches only.
+
+**Real 3D** (`kit/stage3d.js`, through `kit/film.js`): `st.add('coin' or 'person' or 'jar' or ..., {pos, size, color})`, `st.instances` for crowds,
+`st.camera.shot('hero' or 'wide' or 'close' or ..., at, {dur})` (a `dur` of 0 is a cut), `st.label`, `st.measure`, `st.focus`, `st.mount` for a page on a phone.
+A frame costs about 0.6 s here, so 3D belongs to films, not to sixty lectures.
+
+## Lectures (`kit/lesson.js`)
+
+A lecture is one long whiteboard with windows and paper on it, one camera and one pen. `board` is drawn once; each scene gets a desk `L`:
+
+```js
+import { lesson, md } from 'kit/lesson.js'; import * as A from 'kit/looks/marker-art.js'; import * as O from 'kit/looks/marker-office.js';
+export default lesson({ board: (b, T, ep) => { ... }, scenes: {
+  paste: (s, L) => {
+    const f = L.file({ x: 44, y: 84, w: 896, h: 912, title: 'notes.txt', text }), c = L.chat({ x: 980, y: 84, w: 896, h: 912 });
+    L.label('teaching'); L.step(1, 3, 'Paste');
+    L.to([f.el, 'Harlow deposit'], 'the deposit', { zoom: 2 }); L.under([f.el, 'before we load'], 'before you load', { c: 'red' });
+  } } });
+```
+
+Marks: `ring, under, hl, strike, frame, tick, cross, brace, num, note, link, arrow, draw`. Camera: `start, fly, to, wide`. Windows: `file, page, chat, win, cursor`.
+Red is you, checking. Blue is what the text says. Yellow marks the words to look at. Real answers are copied letter for letter with
+`python3 lab/pick.py <test> "<arm>" <run> <out.json>`, and `lab/pick.py --check courses episodes` proves that nobody changed them.
+The pattern to copy is `courses/claude-at-work/lectures/1.1-messy-notes/`.
+
+## Sound by meaning
+
+`s.sfx(name, t)`: what `t` means depends on the sound. A **strike** lands at t (click, key, thump, hit, stamp, coin, knock, cash). A **run** starts at t
+(slide, count, scroll, pencil, marker, page, paper-slide, coins). A **pass** is loudest at t (whoosh, swipe, send). A **climb** ends at t (riser, reverse, swell).
+Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 65. Music beds: `curious` (the default),
+`pulse` (tools), `warm` (money in real life), `lift` (the turn), `tension`, `minimal` (one quiet sentence), `lofi` (long tutorials), `archive` (history).
+Each bed is six stems, so `s.musicStems(at, { drums: 0 })` can take a layer away. The mixer lays quiet room tone under everything.
+
+A computer voice is named on screen in the first ten seconds by itself (`voiceLabel` in the film sets its text and place).
 
 ## What good looks like
 

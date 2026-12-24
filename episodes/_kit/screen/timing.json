@@ -1,0 +1,1 @@
+{"fps": 30, "duration": 27, "title": "Bench: software on screen", "voice": {"engine": "silent"}, "scenes": [{"id": "hand", "start": 0, "end": 10, "words": [], "cues": {}}, {"id": "chat", "start": 10, "end": 18, "words": [], "cues": {}}, {"id": "term", "start": 18, "end": 27, "words": [], "cues": {}}]}

@@ -54,7 +54,7 @@ export default {
       const w = track(700).to(-120, cut, 0.3); s.blur(cut, 0.3); s.onFrame(t => { a.lay.style.clipPath = t < cut + 0.32 ? `inset(-3000px -3000px -3000px ${w(t)}px)` : ''; });
       lens(s, flight(NEAR, [MID, cut + 0.2, 0.85, 'grid']));
       // sound: a cue is the moment a thing lands. The knock belongs to the yellow square, from here to the end
-      s.sfx('whoosh-long', 1.3, { gain: -1 }); s.sfx('thump-deep', 2.36, { gain: -3 }); s.sfx('swipe', s.at('if you') + 0.2); s.sfx('knock', s.at('one') + 0.16, { gain: -5 }); s.sfx('slide', s.at('next to your name') + 0.27, { gain: -2 });
+      s.sfx('whoosh-long', 1.3, { gain: -1 }); s.sfx('thump-deep', 2.36, { gain: -3 }); s.sfx('swipe', s.at('if you') + 0.2); s.sfx('knock', s.at('one') + 0.16, { gain: -5 }); s.sfx('slide', s.at('next to your name') - 0.13, { gain: -2 });
     },
     // ---------------------------------------------------------------- 2 register
     register(s) {
@@ -83,7 +83,7 @@ export default {
       const tag = block(s, { x: 1920, y: 652, w: 0, h: 213, color: 'yellow', z: 6, parent: s.hud }).go({ x: 0, w: 1920 }, yours, 0.4, { ease: 'land' }), nm = elastic(s, 'Your name', { x: 512, y: 712, h: 94, S: 86, z: 7, parent: s.hud }); nm.T.x = track(2432).to(512, yours, 0.4, 'land'); nm.show(yours);
       const rule = block(s, { x: 0, y: END, w: 0, h: 28, color: 'ink', z: 8, parent: s.hud }).go({ w: 1920 }, no - 0.07, 0.12, { ease: 'none', lag: 0 }); tag.go({ y: 712 }, no, 0.16, { ease: 'land', lag: 0 }); nm.go({ y: 772 }, no, 0.16, { ease: 'land' });
       rule.go({ y: END - 1180 }, gone, 0.42, { ease: 'leave', lag: 0 }); nm.sink(gone + 0.02, 0.16); tag.go(STOP, gone + 0.06, 0.42);
-      s.sfx('slide', but + 0.4, { gain: 1 }); [0, 1, 2, 3, 4].forEach(k => s.sfx('tick', s.at('keeps') - 0.05 + k * 0.139, { gain: -5 })); s.sfx('knock', open + 0.42, { gain: -5 }); s.sfx('whoosh-long', out + 0.7, { gain: -2 });
+      s.sfx('slide', but, { gain: 1 }); [0, 1, 2, 3, 4].forEach(k => s.sfx('tick', s.at('keeps') - 0.05 + k * 0.139, { gain: -5 })); s.sfx('knock', open + 0.42, { gain: -5 }); s.sfx('whoosh-long', out + 0.7, { gain: -2 });
       s.sfx('thump-deep', s.on('21,458')); s.sfx('blip', at + 0.2, { gain: -5 }); s.sfx('thump', s.on('21,458') + 1.74, { gain: -2 }); s.sfx('whoosh', dive + 0.26, { gain: -4 }); s.sfx('stamp', no, { gain: 1 }); s.musicStop(no, { fade: 0.12 });
     },
     // ---------------------------------------------------------------- 3 cede
@@ -119,7 +119,7 @@ export default {
       // not debt: paper
       const D = elastic(s, 'debt', { x: 60, y: 66, w: 1800, h: 830, ref: 'asc', z: 22 }).rise(debt, 0.34); flood(s, [{ at: inp - 0.05, dur: 0.16, to: 1200, ease: 'none' }], { z: 24, seed: 9, solid: t => clamp((t - inp - 0.26) / 0.1) }); D.hide(inp + 0.4);
       const P = elastic(s, 'paper.', { ...WORD, ref: 'x', hollow: [5], z: 26 }).rise(s.at('paper') + 0.02, 0.4), dot = P.dot(5, 9), sq = block(s, { x: 1920, y: dot.y, w: 0, h: dot.h, color: 'yellow', z: 27 }).go(dot, s.at('paper') + 0.3, 0.34, { ease: 'land' });
-      s.sfx('count', roll + 1.12, { gain: 1 }); s.sfx('stamp', shut, { gain: -6 }); [['paper-slide', 0.2, 2], ['paper-flip', 0.42, -4], ['paper-slide', 0.64, 1], ['paper-stack', 0.88, -1]].forEach(([n, d, gain]) => s.sfx(n, drown + d, { gain })); s.sfx('paper-slide', inp + 0.16, { gain: 4 }); s.sfx('knock', s.at('paper') + 0.42, { gain: -5 });
+      s.sfx('count', roll, { gain: 1 }); s.sfx('stamp', shut, { gain: -6 }); [['paper-slide', 0.2, 2], ['paper-flip', 0.42, -4], ['paper-slide', 0.64, 1], ['paper-stack', 0.88, -1]].forEach(([n, d, gain]) => s.sfx(n, drown + d, { gain })); s.sfx('paper-slide', inp + 0.16, { gain: 4 }); s.sfx('knock', s.at('paper') + 0.42, { gain: -5 });
       s.musicStems(not, { drums: 0, bass: 0 }, 0.12); s.musicStems(s.on('paper'), { drums: 1, bass: 1 }, 0.05);
     },
     // ---------------------------------------------------------------- 5 token
@@ -155,8 +155,8 @@ export default {
       const text1 = s.html('<b class="sw-ty"></b>', row.el); s.css(`.sw-ty{position:absolute;left:512px;top:39.8px;font:800 ${(CH / 0.688).toFixed(1)}px/1 Archivo;font-variation-settings:'wdth' 86;letter-spacing:-.012em;white-space:pre;color:${HUE.paper}}`);
       const caretX = t => { const q = typed(t).trimEnd(); return 512 + (q ? natural(q, CH, 86) + 18 : 0); }; let was = null; s.onFrame(t => { const q = typed(t); if (q !== was) text1.textContent = was = q; });
       you.round(0, open, 0.3).go({ x: 512, y: END + 44, w: 22, h: 126 }, open, 0.32, { lag: 0 }).follow(t => ({ x: caretX(t), y: END + 44, w: 22, h: 126 }), open + 0.33, 0); you.hide(empty + 0.62); you.T.o.set(1, empty + 1.0);
-      s.sfx('knock', oct + 0.26, { gain: -5 }); s.sfx('swipe', wall1 + 0.36); s.sfx('slide', move + 0.36, { gain: 1 }); s.sfx('latch', T(3) + 0.34, { gain: -5 }); s.sfx('latch', T(4) + 0.42, { gain: -3 }); s.musicStop(s.at('so'), { fade: 0.5 });
-      s.sfx('stamp', slam); s.sfx('coin', tok + 0.06, { gain: 1 }); s.sfx('slide', open + 0.24, { gain: -5 }); tries.forEach(([str, a, d, hold]) => { for (let k = 0; k < str.length; k += 2) s.sfx('key', a + k * d, { gain: -4 }); s.sfx('key', a + str.length * d + hold, { gain: -2 }); }); s.sfx('tick', empty + 1.0, { gain: 2 });
+      s.sfx('knock', oct + 0.26, { gain: -5 }); s.sfx('swipe', wall1 + 0.36); s.sfx('slide', move - 0.04, { gain: 1 }); s.sfx('latch', T(3) + 0.34, { gain: -5 }); s.sfx('latch', T(4) + 0.42, { gain: -3 }); s.musicStop(s.at('so'), { fade: 0.5 });
+      s.sfx('stamp', slam); s.sfx('coin', tok + 0.06, { gain: 1 }); s.sfx('slide', open - 0.16, { gain: -5 }); tries.forEach(([str, a, d, hold]) => { for (let k = 0; k < str.length; k += 2) s.sfx('key', a + k * d, { gain: -4 }); s.sfx('key', a + str.length * d + hold, { gain: -2 }); }); s.sfx('tick', empty + 1.0, { gain: 2 });
     },
   },
 };

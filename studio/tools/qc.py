@@ -111,6 +111,12 @@ def check_film(e, rep, lo=-17.0, hi=-13.0):
     timing = json.loads((b / "timing.json").read_text()) if (b / "timing.json").exists() else {}
     if timing.get("standin"): rep.fail(f"{tag} the recording misses {len(timing['standin'])} passage(s), read by the stand-in voice: {', '.join(map(str, timing['standin'][:8]))}.")
     if not (b / "mix.wav").exists(): rep.warn(f"{tag} rendered without a mixed soundtrack.")
+    c = json.loads((b / "check.json").read_text()) if (b / "check.json").exists() else None; low, high = (150, 195) if hi == -14.0 else (165, 210)
+    if c is None: rep.warn(f"{tag} the voice was never checked. Run voice.py --check.")
+    else:
+        if c["word_error"] > 0.04: rep.warn(f"{tag} the recogniser disagrees with {c['word_error']:.1%} of the words. Read its list.")
+        if c["pitch_spread"] < 2.4: rep.warn(f"{tag} the pitch moves only {c['pitch_spread']} semitones: listen for a flat reading.")
+        if not low <= c["wpm_talking"] <= high: rep.warn(f"{tag} {c['wpm_talking']} words a minute while talking, wanted {low} to {high}.")
     return float(i.get("duration") or 0)
 
 

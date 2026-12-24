@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // Record real software as a set of states instead of a video. A script drives the real page; every action is
-// photographed at 2x before and after, with the pointer position and the rectangle it touched. The scene
+// photographed at 3x before and after, with the pointer position and the rectangle it touched. The scene
 // component recording() then plays the states back in time with the narration, with its own pointer and camera.
 // So a real app is always sharp, never waits for a loading spinner, and re-times itself when the voice changes.
 //
 //   node studio/tools/record.mjs episodes/<slug>/recordings/n8n.mjs --out episodes/<slug>/assets/rec/n8n
 //
-//   export default { url: 'http://localhost:5678', viewport: [1440, 900], css: '.ad{display:none}',
+//   export default { url: 'http://localhost:5678', css: '.ad{display:none}',          // 1120 x 580 at 3x unless you say viewport: [w, h], scale
+//     patience: 120000, async stage(page) { ... },                     // close tours, fold panels, load data: runs before the first picture
 //     async run(r, page) {
 //       await r.snap('start');                                   // a picture of what is there now
 //       await r.click('text=Create workflow', 'new');            // hover, press, wait until it settles, picture
@@ -20,11 +21,11 @@ import { createRequire } from 'node:module'; import { execFileSync } from 'node:
 import { args } from '../engine/render.mjs';
 const require = createRequire(import.meta.url), { chromium } = require(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright'));
 const o = args(process.argv.slice(2)), def = (await import(pathToFileURL(path.resolve(o._[0])))).default, out = path.resolve(o.out || o._[0].replace(/\.mjs$/, '')); fs.mkdirSync(out, { recursive: true });
-const [W, H] = def.viewport || [1440, 900], scale = +(o.scale || def.scale || 2), b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: scale, locale: 'en-GB', ...(def.context || {}) }), page = await ctx.newPage(), steps = [], seen = new Map(); let n = 0, at = [W / 2, H * 0.6];
+const [W, H] = def.viewport || [1120, 580], scale = +(o.scale || def.scale || 3), b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: scale, locale: 'en-GB', ...(def.context || {}) }), page = await ctx.newPage(), steps = [], seen = new Map(); let n = 0, at = [W / 2, H * 0.6];
 const settle = async (max = 4000) => { let last = ''; for (let t = 0; t < max; t += 180) { await page.waitForTimeout(180); const h = crypto.createHash('md5').update(await page.screenshot({ type: 'jpeg', quality: 40, animations: 'disabled', caret: 'hide' })).digest('hex'); if (h === last) return; last = h; } };
 const shoot = async () => { const buf = await page.screenshot({ animations: 'disabled', caret: 'initial' }), h = crypto.createHash('md5').update(buf).digest('hex'); if (seen.has(h)) return seen.get(h); const f = String(n++).padStart(3, '0') + '.webp', tmp = path.join(out, '.t.png'); fs.writeFileSync(tmp, buf); execFileSync('convert', [tmp, '-quality', '90', path.join(out, f)]); fs.unlinkSync(tmp); seen.set(h, f); return f; };
 const rectOf = async sel => { const l = typeof sel === 'string' ? page.locator(sel).first() : sel; await l.scrollIntoViewIfNeeded().catch(() => {}); const q = await l.boundingBox(); if (!q) throw new Error('not on the page: ' + sel); return { x: q.x, y: q.y, w: q.width, h: q.height }; };
-const add = s => { steps.push(s); console.log(`  ${String(steps.length).padStart(2)} ${s.kind.padEnd(6)} ${s.name || ''}  ${s.frames.length} picture${s.frames.length > 1 ? 's' : ''}`); return s; };
+const add = s => { s.url = page.url(); steps.push(s); console.log(`  ${String(steps.length).padStart(2)} ${s.kind.padEnd(6)} ${s.name || ''}  ${s.frames.length} picture${s.frames.length > 1 ? 's' : ''}`); return s; };
 const r = {
   page, settle,
   async snap(name) { await settle(); return add({ name, kind: 'snap', x: at[0], y: at[1], frames: [await shoot()] }); },
@@ -39,5 +40,7 @@ const r = {
   async mark(sel, name) { const q = await rectOf(sel); return add({ name, kind: 'mark', x: at[0], y: at[1], rect: q, frames: [await shoot()] }); },
 };
 if (def.url) { await page.goto(def.url, { waitUntil: 'domcontentloaded', timeout: 60000 }); if (def.css) await page.addStyleTag({ content: def.css }); await settle(8000); }
+if (def.patience) page.setDefaultTimeout(def.patience);
+if (def.stage) { await def.stage(page); await settle(8000); }
 try { await def.run(r, page); } catch (e) { console.log('STOPPED: ' + e.message.split('\n')[0]); await page.screenshot({ path: path.join(out, 'stopped.png') }); process.exitCode = 1; }
 fs.writeFileSync(path.join(out, 'states.json'), JSON.stringify({ url: def.url, title: def.title || await page.title(), taken: new Date().toISOString().slice(0, 10), w: W, h: H, scale, steps }, null, 1)); await b.close(); console.log(`${out}  ${steps.length} steps, ${n} pictures`);

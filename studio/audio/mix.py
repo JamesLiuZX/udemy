@@ -22,6 +22,7 @@ import pyloudnorm as pyln
 import soundfile as sf
 from scipy.signal import butter, resample_poly, sosfilt, sosfiltfilt
 import pedalboard as pb
+from numba import njit
 
 SR = 48000
 HERE = Path(__file__).resolve().parent
@@ -133,7 +134,7 @@ def music_bus(events, n, voice):
     act = np.abs(voice).max(1); hop = 240; fr = act[: len(act) // hop * hop].reshape(-1, hop).max(1); on = (fr > 0.02).astype(np.float32)
     e, y = 0.0, np.zeros_like(on); up, down = 1 - np.exp(-1 / (0.05 * SR / hop)), 1 - np.exp(-1 / (0.38 * SR / hop))
     look = int(0.08 * SR / hop); on = np.maximum.reduceat(np.concatenate([on, np.zeros(look)]), np.arange(len(on))) if look < 1 else np.array([on[i: i + look + 1].max() for i in range(len(on))])
-    for i, v in enumerate(on): e += (v - e) * (up if v > e else down); y[i] = e
+    y = _follow(on.astype(np.float64), up, down)
     duck = np.interp(np.arange(n), np.arange(len(y)) * hop, y)[:, None]
     lo = sosfiltfilt(butter(2, 220, fs=SR, output="sos"), bus, axis=0); hi = sosfiltfilt(butter(2, 5200, "high", fs=SR, output="sos"), bus, axis=0); mid = bus - lo - hi
     return (lo * db(-3.0 * duck) + mid * db(-8.0 * duck) + hi * db(-4.5 * duck)).astype(np.float32)
@@ -159,6 +160,25 @@ def sfx_bus(events, n):
 
 
 # ------------------------------------------------------------------ master
+@njit(cache=True)
+def _release(g, rel):
+    """Gain may fall at once, but it only climbs back slowly."""
+    out = g.copy(); cur = 1.0; going = False
+    for i in range(len(g)):
+        if not going and g[i] >= 0.999: continue
+        going = True
+        cur = min(g[i], 1 - (1 - cur) * rel) if (g[i] < 0.9999 or cur < 0.9999) else 1.0
+        out[i] = cur
+    return out
+
+
+@njit(cache=True)
+def _follow(on, up, down):
+    e = 0.0; y = np.zeros_like(on)
+    for i in range(len(on)): e += (on[i] - e) * (up if on[i] > e else down); y[i] = e
+    return y
+
+
 def true_peak(x): return 20 * np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max() + 1e-9)
 
 
@@ -171,13 +191,7 @@ def master(x, target, ceiling=-1.0):
         up = np.abs(resample_poly(x, 4, 1, axis=0)).max(1); pk = up[: len(up) // 4 * 4].reshape(-1, 4).max(1); pk = np.pad(pk, (0, len(x) - len(pk)), mode="edge")
         need = np.minimum(1, db(ceiling - 0.15) / np.maximum(pk, 1e-9)); w = int(0.004 * SR)
         from scipy.ndimage import minimum_filter1d, uniform_filter1d
-        g = uniform_filter1d(minimum_filter1d(need, 2 * w + 1), w); rel = np.exp(-1 / (0.09 * SR)); held = g.copy()
-        # release: gain may only climb back slowly
-        idx = np.where(g < 0.999)[0]
-        if len(idx):
-            cur = 1.0
-            for i in range(idx[0], len(g)):
-                cur = min(g[i], 1 - (1 - cur) * rel) if g[i] < 0.9999 or cur < 0.9999 else 1.0; held[i] = cur
+        g = uniform_filter1d(minimum_filter1d(need, 2 * w + 1), w); held = _release(g.astype(np.float64), np.exp(-1 / (0.09 * SR)))
         x = x * held[:, None]
     return x.astype(np.float32)
 
@@ -193,11 +207,16 @@ def main():
     v = read(b / f"{pre}narration.wav", stereo=False)
     has_voice = np.abs(v).max() > 1e-4
     if has_voice:
+        v = v * float(db(-20.0 - meter.integrated_loudness(v.astype(np.float64))))       # one level in, so the compressors always see the same voice
         voice = voice_chain(v, timing.get("voice", {}).get("chain", {})); voice = voice * float(db(-17.0 - meter.integrated_loudness(voice.astype(np.float64))))
         voice = np.pad(voice, ((0, max(0, n - len(voice))), (0, 0)))[:n].astype(np.float32)
     else: voice = np.zeros((n, 2), np.float32)
     mus = np.zeros((n, 2), np.float32) if a.no_music else music_bus(sorted(ev["music"], key=lambda e: e["t"]), n, voice) * float(db(a.music_gain))
     fx = np.zeros((n, 2), np.float32) if a.no_sfx else sfx_bus(ev["sfx"], n) * float(db(a.sfx_gain))
+    if has_voice and (HERE / "sfx" / "amb-room-1.ogg").exists():       # room tone, so that a pause is never digital nothing
+        r = read(HERE / "sfx" / "amb-room-1.ogg"); air = np.zeros((n, 2), np.float32)
+        for i in range(0, n, 12 * SR): m = min(len(r), n - i); air[i: i + m] += r[:m]
+        fx = fx + air * float(db(json.loads((HERE / "sfx" / "index.json").read_text())["amb-room"]["gain"] - 19))
     x = voice + mus + fx; f = int(0.25 * SR); x[-f:] *= np.linspace(1, 0, f)[:, None] ** 0.5
     y = master(x, a.lufs); sf.write(b / f"{pre}{a.out}", y, SR, subtype="PCM_24")
     if a.stems:

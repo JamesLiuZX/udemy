@@ -1,0 +1,52 @@
+{
+ "url": "app.example",
+ "title": "Made-up app",
+ "taken": "2026-12-24",
+ "by": "hand",
+ "w": 1120,
+ "h": 580,
+ "scale": 3,
+ "steps": [
+  {
+   "name": "start",
+   "kind": "snap",
+   "x": 560,
+   "y": 348,
+   "frames": [
+    "01.webp"
+   ]
+  },
+  {
+   "name": "connectors",
+   "url": "app.example/settings",
+   "kind": "click",
+   "x": 741,
+   "y": 429,
+   "rect": {
+    "x": 690,
+    "y": 411,
+    "w": 103,
+    "h": 36
+   },
+   "before": "01.webp",
+   "frames": [
+    "02.webp"
+   ]
+  },
+  {
+   "name": "result",
+   "kind": "mark",
+   "x": 741,
+   "y": 429,
+   "rect": {
+    "x": 100,
+    "y": 120,
+    "w": 420,
+    "h": 60
+   },
+   "frames": [
+    "03.webp"
+   ]
+  }
+ ]
+}
