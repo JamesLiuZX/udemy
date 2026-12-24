@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/office/runs.jsonl",
+ "test": "office",
+ "arm": "week: plain",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 22.9,
+ "text": "**Bookings, week of 22 February**\n\n**8 confirmed bookings worth 7,370**, down from 10 worth 10,800 the week before.\n\n- **Largest:** Okafor wedding (2,150), Hollis wedding (1,890) and Marsh End Primary School open day (980).\n- **Decision needed:** Marsh End Spring Fair (3 days, 3,100) is waiting for our yes. It isn't in the total above.\n- **Cancelled:** Lindqvist wedding (1,670), also not in the total.\n- **Enquiries:** 26, against 59 the week before. The web form was down Thursday to Saturday (Owen says a plug-in broke it). Monday to Wednesday was slightly up, 24 against 21.\n- **Also:** The van had a new clutch on Wednesday (640), and two of the crew were off sick on Friday.\n\n---\n\n**For you, before you send it**\n\n- **Duplicate entry:** T-3121 (Hollis, 1,890) appears on both 24 and 25 February. I counted it once; please check the booking system so it isn't invoiced or scheduled twice.\n- **Web form:** Sunday shows no enquiries either, although the outage note only covers Thursday to Saturday. Send a test enquiry today to make sure it's working."
+}

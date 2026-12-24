@@ -6,7 +6,7 @@ duration_target: 4.5
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [Tolliver, Ines]
+allow: [Tolliver, Ines, Asha, Bram, Kofi, Luca, Mei, Harlow, Harlows, mon, tues, thurs, friday, january, mrs, txt, acc, accordi, chang, ren]   # names and short forms from the invented files on screen; the last four are words that the screen list cuts off
 downloads: ["2-inbox.txt", "3-week.csv", "4-warehouse-lease.txt"]
 sources:
   T2: {what: "Our own test of the word 'today', 23 December 2026", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
