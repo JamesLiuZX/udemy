@@ -1,0 +1,21 @@
+/* The riso look: a two-colour print on bright paper. Coral is a person and a voice, blue is the machine, yellow is the mark; both inks together are the "black".
+   The cut-outs, dots and big printed words live in kit/looks/riso.js. Words that must be read at small sizes are ordinary type in the overprint colour. */
+#stage[data-theme=riso]{
+  --bg:#fbfbf9;--surface:#ffffff;--ink:#2c2139;--ink-2:#554a63;--ink-3:#81778c;--line:#d9d6de;
+  --accent:#d93c27;--accent-2:#2c62d6;--accent-3:#2c2139;--accent-4:#ffd02e;--good:#2c62d6;--bad:#d93c27;--hl:#ffd02e;--on-accent:#ffffff;
+  --c1:#2c62d6;--c2:#e2452f;--c3:#2c2139;--c4:#a97a00;
+  --a:#ff5b45;--b:#2c62d6;--y:#ffd02e;
+  --f-display:'Archivo';--f-body:'Schibsted Grotesk';--f-num:'Archivo';--f-mono:'Courier Prime';--f-hand:'Courier Prime';
+  --radius:0px;--shadow:none;--stroke:9px}
+
+[data-theme=riso] .t-mega{font:900 330px/.86 Archivo;font-stretch:125%;letter-spacing:-.05em}
+[data-theme=riso] .t-display{font:900 180px/.92 Archivo;font-stretch:125%;letter-spacing:-.045em}
+[data-theme=riso] .t-h1{font:900 112px/.98 Archivo;font-stretch:122%;letter-spacing:-.04em}
+[data-theme=riso] .t-h2{font:850 78px/1.02 Archivo;font-stretch:118%;letter-spacing:-.032em}
+[data-theme=riso] .t-h3{font:800 60px/1.08 Archivo;font-stretch:112%;letter-spacing:-.022em}
+[data-theme=riso] .t-body{font:520 54px/1.24 'Schibsted Grotesk';letter-spacing:-.008em}
+[data-theme=riso] .t-small{font:560 42px/1.24 'Schibsted Grotesk';letter-spacing:-.004em;color:var(--ink-2)}
+[data-theme=riso] .t-label{font:700 44px/1.14 'Schibsted Grotesk';letter-spacing:-.006em}
+/* What somebody really said: the transcript. */
+[data-theme=riso] .said{font:700 60px/1.24 'Courier Prime';letter-spacing:-.02em;color:var(--ink)}
+[data-theme=riso] .src,[data-theme=riso] .sim{font:560 29px/1.22 'Schibsted Grotesk';letter-spacing:0;color:var(--ink-2)}

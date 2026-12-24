@@ -69,7 +69,7 @@ export function scrawl(g, x, y, w, { h = 40, seed = 1, pen = 'ink', wt = 5 } = {
   const r = dice(seed * 31 + 7); let X = x; const words = 2 + (r() > 0.6 ? 1 : 0), W = [0.42, 0.5, 0.36].map(q => q * (0.8 + r() * 0.35)); const sum = W.slice(0, words).reduce((a, b) => a + b, 0) + 0.09 * (words - 1);
   for (let k = 0; k < words; k++) { const L = W[k] / sum * w, n = Math.max(3, Math.round(L / (h * 0.42))), st = L / n; let d = `M${X},${y - h * (0.7 + r() * 0.5)} C${X + st * 0.1},${y - h * 1.5} ${X + st * 0.9},${y - h * 1.3} ${X + st * 0.35},${y}`, cx = X + st * 0.35; // capital
     for (let i = 1; i < n; i++) { const t = r(), nx = X + st * (i + 0.35), up = t < 0.2 ? 1.25 : t < 0.35 ? 0.95 : 0.52, dn = t > 0.86 ? h * 0.62 : 0, bx = nx - st * (0.05 + r() * 0.2); d += ` C${cx + st * 0.45},${y - h * 0.05} ${bx + st * 0.1},${y - h * up * 1.05} ${bx},${y - h * up} C${bx - st * 0.32},${y - h * up * 0.8} ${nx - st * 0.2 + dn * 0.1},${y + dn} ${nx},${y + dn * 0.8}`; cx = nx; if (dn) { d += ` C${nx + st * 0.1},${y + dn * 0.4} ${nx - st * 0.1},${y - h * 0.1} ${nx + st * 0.2},${y - h * 0.1}`; cx = nx + st * 0.2; } }
-    g.pen(d, wt, { phase: 1 }); X += L + 0.09 / sum * w; } return g;
+    g.pen(d, wt, { phase: 1, ...(pen !== 'ink' && { c: pen }) }); X += L + 0.09 / sum * w; } return g;
 }
 
 // ------------------------------------------------------------------ Cede & Co.: a suit with nobody in it
