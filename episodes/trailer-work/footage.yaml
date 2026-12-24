@@ -1,0 +1,12 @@
+# Which seconds of which piece stand in the trailer. The words of the trailer decide where they land (scenes.js).
+thirtysix: { src: ../ai-interview/build/ai-interview.mp4, from: 11.6, to: 16.55 }
+ninety:   { src: ../ai-interview/build/ai-interview.mp4, from: 325.6, to: 329.9 }
+person:   { src: ../ai-interview/build/ai-interview.mp4, from: 16.62, to: 17.75 }
+job:      { src: ../ai-interview/build/ai-interview.mp4, from: 17.8, to: 18.45 }
+polished: { src: ../ai-interview/build/ai-interview.mp4, from: 260.65, to: 262.2 }
+blocked:  { src: ../ai-interview/build/ai-interview.mp4, from: 274.0, to: 276.8 }
+marks:    { src: ../ai-interview/build/ai-interview.mp4, from: 28.9, to: 33.9 }
+eye:      { src: ../ai-interview/build/ai-interview.mp4, from: 36.0, to: 39.0, width: 1280 }
+long:     { src: ../one-monday/build/one-monday.mp4, from: 189.1, to: 195.9 }
+five:     { src: ../one-monday/build/one-monday.mp4, from: 19.0, to: 26.3 }
+post:     { src: ../one-monday/build/one-monday.mp4, from: 2.0, to: 8.0, width: 1280 }

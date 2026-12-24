@@ -32,12 +32,19 @@ course_pictures:
   - {id: check, name: "One line is wrong", img: courses/claude-at-work/promo/thumbs/image-check.png}
   - {id: early, name: "Done by three", img: courses/claude-at-work/promo/thumbs/image-early.png}
 
-trailer:                                  # one minute, first on the channel's page. Needs two films that wait for clearance
+trailer:                                  # one minute, first on the channel's page
+  - id: trailer-work
+    name: "From the pieces about work"
+    script: episodes/trailer-work/script.md
+    video: episodes/trailer-work/build/trailer-work.mp4
+    poster: 3
+    when: "On the day the channel opens"
   - id: trailer
+    name: "From all five films"
     script: episodes/trailer/script.md
     video: episodes/trailer/build/trailer.mp4
     poster: 7
-    when: "With the channel, once the two money films are cleared"
+    when: "Once the money films are cleared. Then it takes the place of the first one"
 
 films:
   - id: fifty-coins
