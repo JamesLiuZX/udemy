@@ -1,0 +1,18 @@
+{
+ "answers": 20,
+ "words_before": 859,
+ "words_after": 391,
+ "shortest": 328,
+ "longest": 448,
+ "under_400": 12,
+ "pairs_right": 356,
+ "pairs_wrong": 1,
+ "wrong": [
+  [
+   3,
+   "3.5",
+   "1",
+   2
+  ]
+ ]
+}

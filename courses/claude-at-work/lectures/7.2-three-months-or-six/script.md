@@ -7,6 +7,7 @@ fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Ines, Penhallow, Tolliver]
+reads: [letter]
 downloads: ["4-warehouse-lease.txt", "4-warehouse-lease-eight-pages.txt"]
 sources:
   T1: {what: "Our own test, 23 December 2026: two sentences asking for every pair of clauses that disagree, above an invented lease, 60 runs on three Claude models (Haiku, Sonnet, Opus). All four pairs in 60 of 60. 44 of 60 also pointed at a loose end that we had not planted: at four percent, 72 a month. More than half also had pairs that are no clash, such as rent in full (4.5) against no rent after a fire or flood (8.5)", where: "lab/clash/RESULTS.md, lab/clash/runs.jsonl", accessed: 2026-12-23}
@@ -22,7 +23,7 @@ A week later the landlord writes back. [pause 0.4] [[another]] "Thank you. We lo
 > made-up data
 
 ## why {lead: 0.3, tail: 0.9}
-Page six isn't lying. It was true on the day they signed it, in 2019. [[changed]] Then, five years later, both sides agreed on four changes.
+Page six isn't lying. It was true on the day they signed it, in 2019. [[changed]] Then, nearly five years later, both sides agreed on four changes.
 
 And nobody types a whole contract again for four changes. They sign one more page, and it goes on at the back.
 
@@ -72,7 +73,7 @@ So read it as two lists. [[facts]] Where it names both pages and says who wins, 
 ## eight {lead: 0.4, tail: 1.0}
 Now the other way to lose a year. [pause 0.3] The scanner jams on the last sheet, and you never notice. You paste eight pages. You may want to leave, so you ask what you need to know.
 
-[[wrong]] The thirtieth of September. Page six. It sounds as sure as ever. We did that sixty times too, and every single answer gave that date first.
+[[wrong]] The thirtieth of September. Three months' notice. It sounds as sure as ever. We did that sixty times too, and every single answer gave that date first.
 > see: a scanner pulls in sheet after sheet, and the ninth stays in the slot, folded. On the screen the date appears, big and calm. Behind it, the real one, 30 June, goes grey. Label: real answer, recreated window, 23 December 2026. Invented lease.
 > sound: scanner, then a soft click.
 > source: T2

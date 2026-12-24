@@ -6,7 +6,8 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [Tolliver, Gemini, Copilot, ChatGPT, NotebookLM]
+allow: [Tolliver, Gemini, Copilot, ChatGPT, NotebookLM, arXiv, doi]
+reads: [chatgpt]
 downloads: []
 sources:
   T1: {what: "Tasks in ChatGPT, and the sentence that a task made in a project cannot open the project's files", where: "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt", accessed: 2026-12-23}

@@ -10,6 +10,7 @@ allow: [Ines, Penhallow, Tolliver]
 downloads: ["4-warehouse-lease.txt", "request-7.txt"]
 sources:
   T1: {what: "Our own test, 23 December 2026: an invented lease of nine pages, the current Sonnet, 20 runs a version, eight checks. Plain question 6.95 of 8, with the longer request 7.95 of 8. In all 40 answers the last day stood in the first sentence, and the day, the letter, the rent and the sum of the leaving fee were right. All 40 also named the price of staying on after the end. Every page number given and right: none of 20 after the plain question (counted by hand; the markers had credited one), 19 of 20 after the longer one. An answer took 31 seconds on average after the plain question and 44 after the longer one, through the command line and not in the app. Average length 515 and 911 words. The fifth question, about what else could cost money, was not part of the test", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
+  T2: {what: "Our own test, 24 December 2026: the second request of this lecture, word for word, after each of the 20 long answers about the lease, the current Sonnet. All 20 pages keep the four answers and the doubts (one of the two markers did not accept the amount of the leaving fee in one of them). 859 words became 391 on average. 357 page numbers stand beside a clause number, 356 of them are right: run 3 puts clause 3.5 on page 1, it is on page 2", where: "lab/one-page/RESULTS.md", accessed: 2026-12-24}
   C1: {what: "Our sums from the invented lease, at the smallest rise of 4 percent each January: 1,800 in 2025, 1,872 in 2026, 1,946.88 in 2027. Two months are 3,893.76. Twelve months in 2028 are 24,297. One and a half months, for staying on after 31 December 2027, are 2,920.32", where: "lab/office/files/4-warehouse-lease.txt, clauses 3.5, 4.2 and 9.2, Schedule 2", accessed: 2026-12-24}
   S1: {what: "Claude's help page on uploading files: in a PDF of 100 pages or fewer it analyses the text and the pictures, in longer ones only the text. A scan is nothing but pictures of pages. For page numbers, it says to use those of the PDF viewer, not those printed on the paper", url: "https://support.claude.com/en/articles/8241126-upload-files-to-claude", accessed: 2026-12-24}
 ---
@@ -80,8 +81,12 @@ Where does it go wrong? Not where you'd look for it. The facts were right every 
 What goes wrong is what you do next. The answer's two pages long, you're in a hurry, and you forward all of it to Ines.
 
 She needs one page. So ask once more: "Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else."
-> see: twenty small answers to the plain question. The four facts are ticked in every one, and the boxes for the page numbers are empty. Then a long answer rolls out of the frame. A hand folds it, and folds it again, and the four blocks from the start of the lecture are left.
-> source: T1
+
+Here's what came back. The four answers, with their pages. And at the bottom, what it isn't sure of.
+
+We asked for it twenty times. The four answers were there every time, and so were the doubts. [pause 0.3] We looked up three hundred and fifty-seven page numbers. One was wrong.
+> see: twenty small answers to the plain question. The four facts are ticked in every one, and the boxes for the page numbers are empty. Then a long answer rolls out of the frame. A hand folds it, and folds it again, and the four blocks from the start of the lecture are left. Then the real short page, rolled from its title to its last block. Twenty of them, with four ticks and a question mark each. And 357 small squares, one of them red.
+> source: T1, T2
 
 ## lawyer {lead: 0.3, tail: 0.8}
 And none of this is legal advice. You're not asking it if you should sign, or leave. You're asking where it says what.
@@ -95,7 +100,7 @@ Your turn. The lease, and the four questions. Find the thirtieth of June, and th
 
 The harder one: write your own four questions for a contract you've really signed. A phone, a flat, a gym.
 
-Can you paste it? If it's yours to share, yes, once the names and account numbers are out. If it says "confidential", no. Section ten has the whole list.
+Can you paste it? If it's yours to share, yes, once the names and account numbers are out. If it says "confidential", no. The lecture on what never to paste has the whole list.
 > see: a card with the task and the harder one. Below it a phone contract: black bars go over the name and the account number, and then it may pass. A second paper says "confidential", and it's turned back.
 > made-up data
 

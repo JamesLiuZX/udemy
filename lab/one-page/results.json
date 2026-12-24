@@ -1,0 +1,18 @@
+{
+ "markers_agree": 0.989,
+ "arms": {
+  "owner: one page, sonnet": {
+   "runs": 20,
+   "words": 413,
+   "date": 20,
+   "how": 20,
+   "fee": 19.5,
+   "keys": 20,
+   "pages": 19,
+   "doubts": 20,
+   "clash": 19,
+   "wrong": 0.5,
+   "to_sender": 0
+  }
+ }
+}

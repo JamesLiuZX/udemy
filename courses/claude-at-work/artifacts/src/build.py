@@ -22,16 +22,16 @@ The company, the people, the shop on Mill Street and the clinic are invented. An
 It is Monday 1 March 2027, a little before nine. Some papers are from later in the month, and say so at the top.
 
 THE PAPERS
-1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3, 4.1, 4.7, 5.1, 12.2
-2-inbox.txt                         Twenty messages from the weekend. Lectures 1.3, 3.1, 4.4, 5.3, 10.3
-3-week.csv                          Bookings and enquiries, 15 to 28 February. Lectures 1.3, 3.2, 5.1, 5.2, 5.3, 10.2
-4-warehouse-lease.txt               Nine pages of contract. Lectures 1.3, 3.5, 7.1, 7.2
-4-warehouse-lease-eight-pages.txt   The same contract without its last page. Lecture 7.2
+1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3, 4.1, 4.7, 5.1, and the last one
+2-inbox.txt                         Twenty messages from the weekend. Lectures 1.3, 3.1, 4.4, 5.3, and "What never to paste"
+3-week.csv                          Bookings and enquiries, 15 to 28 February. Lectures 1.3, 3.2, 5.1, 5.2, 5.3, and "The ninety-second check"
+4-warehouse-lease.txt               Nine pages of contract. Lectures 1.3, 3.5, and the two about a contract
+4-warehouse-lease-eight-pages.txt   The same contract without its last page. "Page 6 says three months"
 5-coffee-machine.txt                Another invented firm: a shop on Mill Street. Lectures 3.2, 3.4
 6-project-chat.txt                  And another: a clinic that is changing its software. Lecture 3.4
-7-spring-fair.txt                   A decision for you. Lecture 7.7
-8-january-report.txt                One page with eight mistakes in it. We put them there. Lecture 10.1
-8-january-sources.txt               The papers that the report was made from. Lecture 10.1
+7-spring-fair.txt                   A decision for you. "Make it argue the other side"
+8-january-report.txt                One page with eight mistakes in it. We put them there. "Eight planted mistakes"
+8-january-sources.txt               The papers that the report was made from. The same lecture
 9-planning-day.txt                  A planning day, recorded: forty-two pages, Friday 26 March. Lecture 4.2
 10-tuesday-inbox.txt                Fourteen messages from the next day, with four traps. Lecture 4.7
 10-tuesday-answers.txt              One good answer to them, and why. Open it when you have your own. Lecture 4.7
@@ -40,8 +40,8 @@ THE PAPERS
 13-monday-meeting.txt               A Monday meeting, recorded, every word: 8 March. Lecture 4.3
 
 THE REQUESTS
-request-1.txt                The meeting notes. Lectures 1.1, 11.3
-request-2.txt                The same, with the sentence that keeps private lines out. Lectures 1.2, 4.1, 12.2
+request-1.txt                The meeting notes. Lecture 1.1, and "Monday morning"
+request-2.txt                The same, with the sentence that keeps private lines out. Lectures 1.2, 4.1, and the last one
 request-3.txt                The short update for Dana, with the two things that must stay. Lecture 3.4
 request-4-planning-day.txt   The planning day, with the time stamps and the changes. Lecture 4.2
 request-4-who-said-yes.txt   The Monday meeting, with the words in which somebody agreed. Lecture 4.3
@@ -51,8 +51,8 @@ request-5-report.txt         The weekly report for the stairs, in one go. Lectur
 request-5-numbers.txt        The same in two steps: first the numbers, as a table. Lecture 5.2
 request-5-words.txt          The second message, in the same chat: the words. Lecture 5.2
 request-5-why.txt            Why did bookings fall? With the line that lets it say when the file can't tell. Lecture 5.3
-request-7.txt                The lease, in four parts. Lecture 7.1
-request-10.txt               The check of the report. Lecture 10.1
+request-7.txt                The lease, in four parts. "Nine pages, four answers"
+request-10.txt               The check of the report. "Eight planted mistakes"
 The words from the lectures, so that you don't have to type them.
 
 TWO WARNINGS

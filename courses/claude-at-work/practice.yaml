@@ -13,34 +13,34 @@
 welcome: |
   Welcome. Start with the first two lectures: they take five minutes, and at the end of them you'll have turned a page of messy notes into something you can send.
 
-  Then download the folder called Tolliver Tents, in lecture {2.1}. It's a small company that we made up, with its notes, its inbox, its numbers and its lease. You'll do real work for it all through the course, so your own papers can stay where they are until you know the rules.
+  The practice folder comes with lecture {1.1}, and once more with lecture {2.1}. It's called Tolliver Tents, after a small company that we made up, with its notes, its inbox, its numbers and its lease. You'll do real work for it all through the course, so your own papers can stay where they are until you know the rules.
 
   You need a browser and a free Claude account. Nothing to install, no code.
 
-  If a button isn't where we say it is, it has moved since we filmed. Ask in the questions: somebody else has the same problem, and we answer within one working day.
+  If a button isn't where we say it is, it has moved since we filmed. Ask in the questions. Somebody else has the same problem, and the answer helps them, too.
 
 goodbye: |
   That was the last lecture. One thing is left, and it isn't here: it's on your desk next Monday.
 
-  Take one small job that comes back every week. Ask the plain question, look at what comes back, add the one line that was missing, and write that line on your card. That's your first workflow.
+  Take one small job that comes back every week. Ask the plain question, look at what comes back, add the one line that was missing, and write the question and that line on a card. That's your first workflow.
 
   If something in this course was wrong, or too quick, tell us in the questions. We correct it, and we say what we changed. And if you leave a review, the most useful one says what you did with it at work.
 
 about:
   "1.1": "You paste a page of messy notes and get back a list that names every decision, every owner and every open question. Files: 1-meeting-notes.txt and request-1.txt."
-  "1.2": "Under a good answer there's often a line that was only meant for you. One sentence at the end of your request stops it, and a five second check catches the rest. File: request-2.txt."
-  "1.3": "We gave Claude four office jobs, two hundred times in all, with traps in the files. This is the map: what it gets right, the three places where it slips, and three questions that catch all three."
+  "1.2": "Under a good answer there's often a line that was only meant for you. One sentence at the end of your request stops it, and a five second check catches the rest. Files: 1-meeting-notes.txt and request-2.txt."
+  "1.3": "We gave Claude four office jobs, two hundred times in all, with traps in the files. This is the map: what it gets right, the three places where it slips, and three questions that catch all three. Files: 2-inbox.txt, 3-week.csv and 4-warehouse-lease.txt."
   "2.1": "What you need, what the free plan does, what the paid plans cost on the day we checked, and how the limits work. You can keep your card in your pocket. File: tolliver-tents.zip."
   "2.2": "Two minutes, before anything of your own goes in: does it learn from you, what does it remember, who presses the button, and what is it plugged into. Then the one rule that comes before every switch."
-  "2.3": "One project for one company: three sentences on the front, a date in every file's name, and why an old price list costs you money. Meet Tolliver Tents, where nobody exists and everybody is familiar."
+  "2.3": "One project for one company: three sentences on the front, a date in every file's name, and what happens when two price lists disagree. Meet Tolliver Tents, where nobody exists and everybody is familiar."
   "2.4": "The same four things in ChatGPT, Copilot and Gemini: a drawer for your papers, saved instructions, a timetable, and help inside the files you already use. If you stay with Claude, skip it."
-  "3.1": "Five words sort an inbox of twenty messages, and find all three traps. Then we look at the one word that they get wrong, and at why you should start with no prompt at all. File: 2-inbox.txt."
-  "3.2": "Say what your reader has to decide, and by when, and the answer moves to the top. The half of the brief that most people forget. File: 5-coffee-machine.txt."
-  "3.3": "Three piles: what everybody may see, what only you may see, and what nobody ever said. How to keep the last two out of the answer, and how to check the first."
-  "3.4": "Count in words, not in sentences, and name the two things that must not get lost. What happens to the most important number when you ask for a short text. File: 6-project-chat.txt."
+  "3.1": "Five words sort an inbox of twenty messages, and find all three traps. Then we look at the one word that they get wrong, and at why you should start with a plain question. File: 2-inbox.txt."
+  "3.2": "Say what your reader has to decide, and by when, and the answer moves to the top. The first line of the brief has two halves, and the second is easy to forget. File: 5-coffee-machine.txt."
+  "3.3": "Three piles: what everybody may see, what only you may see, and what nobody ever said. How to keep the last two out of the answer, and how to check the first. File: 1-meeting-notes.txt."
+  "3.4": "Count in words, not in sentences, and name the two things that must not get lost. What happens to the most important number when you ask for a short text. Files: 5-coffee-machine.txt, 6-project-chat.txt and request-3.txt."
   "3.5": "\"Where does it say that?\" Ask for the page and the words, but only when somebody is going to check. Ends with the whole brief on one page. Files: 4-warehouse-lease.txt and the-brief.pdf."
   "4.1": "The list from the meeting is clean, and four of its six questions belong to nobody. Write one name beside each, ask, and put the answers in with one sentence that leaves the rest of the list alone. Files: 1-meeting-notes.txt and request-2.txt."
-  "4.2": "An hour and a half of talk, forty-two pages, and your boss wants one. Two sentences that bring back the last version of everything, and three visits that prove it. Files: 9-planning-day.txt and request-4-planning-day.txt."
+  "4.2": "An hour and a half of talk, forty-two pages, and your boss wants one. Two sentences that show what was changed and where it was said, three visits to check it, and one mistake that only Kofi can find. Files: 9-planning-day.txt and request-4-planning-day.txt."
   "4.3": "Somebody proposes, nobody answers, and by the afternoon it stands in the minutes. Ask for the words in which somebody agreed, and read only those. Files: 13-monday-meeting.txt, request-4-who-said-yes.txt, and request-4-long-meeting.txt for your own next long one."
   "4.4": "Four heaps, real dates, and a line for the deadlines that are already over. And what to open yourself before you answer anybody. Files: 2-inbox.txt and request-4-inbox.txt."
   "4.5": "Nobody writes \"we're letting you down\". They write \"Two weeks today, and she's yours\". How to find the bad news in a friendly letter, and why the AI needs your diary for the worst kind. File: 12-friendly-messages.txt."
@@ -51,7 +51,7 @@ about:
   "5.3": "Bookings are down, and the file doesn't say why. The AI points at whatever fits best, unless you let it say that it can't tell. Files: 3-week.csv and request-5-why.txt."
   "7.1": "Can we get out of the warehouse, and what does it cost? Four questions, nine pages, one sheet for the owner, with a page number beside every line. Files: 4-warehouse-lease.txt and request-7.txt."
   "7.2": "Page six says three months, page nine says six, and both are in the same contract. How to find every pair that disagrees, and how to notice that a page is missing. File: 4-warehouse-lease-eight-pages.txt."
-  "7.7": "It leans a little towards whoever asks. How to ask so that it can't, how to get the best case for no, and the question that ends most arguments. File: 7-spring-fair.txt."
+  "7.7": "It leans a little towards whoever asks. How to ask so that it can't, how to get the best case for no, and one question that turns an argument into two phone calls. File: 7-spring-fair.txt."
   "10.1": "We hid eight mistakes in a one-page report. On its own, the AI found two. With four more sheets of paper, it found all eight. Files: 8-january-report.txt, 8-january-sources.txt and request-10.txt."
   "10.2": "Count, trace, ask, read. Ninety seconds with a real clock, on a report with a wrong number in it that nobody planted. Files: 3-week.csv and ninety-second-check.pdf."
   "10.3": "Whose is it, who could read it, and what happens when you press Delete? Seven things that never go into a chat, and what to do if one already has. File: what-never-to-paste.pdf."
@@ -59,7 +59,7 @@ about:
   "11.1": "How many minutes does it really save? Two weeks, three jobs and a clock, with a sheet that does the sums, and that turns red when it should. File: time-sheet.xlsx."
   "11.2": "Three numbers, one mistake, one fence and one small request, on one page that a busy boss can say yes to. File: one-page-case.pdf."
   "11.3": "Your own notes, on your own Monday. Three gates to choose the job, one card to keep it, and a test for when the card is finished. File: the-brief.pdf."
-  "12.2": "How to notice that something in here has changed, in two minutes. And where to find every answer behind the numbers in this course."
+  "12.2": "How to notice that something in here has changed, in two minutes. And where to find every answer behind the numbers in this course. Files: 1-meeting-notes.txt and request-2.txt."
 
 sections:
   1:
@@ -73,7 +73,7 @@ sections:
             - {a: "Ask the AI whether the list is correct.", why: "It will talk about the list, and the list is fine. The line that you shouldn't send is under it, and you can see that yourself."}
             - {a: "Read the last lines of the answer.", right: true, why: "That's where it writes to you and not to your readers. It takes five seconds. Look for \"note\", \"for you\" or \"I left out\"."}
             - {a: "Run it again in a new chat, to be sure.", why: "You'd get the same line again. It was there in all forty of our runs, until we added one sentence."}
-        - q: "Your notes say \"chairs: somebody has to ring the hire company\". The list says \"Priya rings the hire company by Thursday\". Nobody called Priya for this, and nobody said Thursday. Which line in your request would have stopped it?"
+        - q: "Your notes say \"chairs: somebody has to ring the hire company\". The list says \"Priya rings the hire company by Thursday\". Nobody gave Priya that job, and nobody said Thursday. Which line in your request would have stopped it?"
           lecture: "1.1"
           options:
             - {a: "\"If nobody was named, don't guess. Ask.\"", right: true, why: "It tells the AI what to do with a gap. Without that, a gap gets filled with something that sounds sensible."}
@@ -91,7 +91,7 @@ sections:
           lecture: "1.3"
           options:
             - {a: "It can't read dates.", why: "It read them correctly. The oldest deadline comes first in that order."}
-            - {a: "Twenty messages are too many for it to keep apart.", why: "It found every trap in ours, twenty times out of twenty."}
+            - {a: "Twenty messages are too many for it to keep apart.", why: "It read all twenty of ours, and found the three hidden messages twenty times out of twenty."}
             - {a: "You need the paid plan for an inbox of this size.", why: "The paid plan gives you more of the same. It would have followed the same order."}
             - {a: "It did what you said. You wanted something else.", right: true, why: "You wanted to know what you can still save today. Say that: first what can still be met, then what is already over and what to do about it."}
     assignment:
@@ -157,7 +157,7 @@ sections:
           lecture: "2.4"
           options:
             - {a: "Use your own Claude account at home for those papers.", why: "Those are the company's papers, and then it doesn't know where they are."}
-            - {a: "Ask the assistant itself where that instruction goes.", right: true, why: "The names of these things change every few months, and it usually knows its own. You know what you're looking for: saved instructions."}
+            - {a: "Ask the assistant itself where that instruction goes.", right: true, why: "The names of these things change every few months. Asking costs you one sentence, and you'll soon see whether the place is there. You know what you're looking for: saved instructions."}
             - {a: "Paste the instruction at the top of every message.", why: "It works, and you'll stop doing it by Thursday."}
             - {a: "Wait until this course has a new lecture about it.", why: "By then the button may have moved again."}
     assignment:
@@ -179,7 +179,7 @@ sections:
       solution: |
         1. That you run the office at Tolliver Tents, and that it's Monday, 1 March 2027. If it gave you today's real date, you were outside the project, or the note isn't saved.
 
-        2. There's no right answer, only a surprise. For many people it's memory: it was already on, and it already knew something.
+        2. There's no right answer, only a surprise. It may be memory: on a personal plan it's on from the first day, and it may already know something.
 
         3. An example that we made up: "We use Copilot with our work account; no customer names, no health, nothing marked confidential; if in doubt, ask Rita." If nobody knows, the honest sentence is: "There's no rule yet, so real papers stay out until somebody has decided."
 
@@ -241,17 +241,17 @@ sections:
         - "Write out the line that you added."
         - "How many words did the second letter have, and how many the third?"
         - "Which two things did you write down, and are they still there?"
-        - "There's one sentence in the notes that must never reach Mr Osman. Which one, and is it anywhere in your letters?"
+        - "Two sentences in the notes must never reach Mr Osman. Which ones, and are they anywhere in your letters?"
       solution: |
         1. Usually far down. In twenty of our letters, the choice and the date were never in the first three sentences. Sometimes Friday stood in the subject line, which is easy to miss once the letter is open.
 
         2. Something like this: "He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology."
 
-        3. Count them, don't guess. Without a limit, ours had about a hundred and fifty words. "No more than 120 words" brought them down to about a hundred and ten.
+        3. Count them, don't guess. With line one and no limit, ours had about a hundred and ninety words. With "No more than 120 words" and two things that had to stay, they had just under a hundred and twenty.
 
         4. Friday 15 January, and the money: 314, which is the 299 that he paid in the sale and the 15 for delivery. If your letter says 349, it has used Lena's first figure, and Accounts corrected that a day later. After Friday there's only the repair.
 
-        5. "He's a difficult one, he always complains, just get rid of him." It never got into one of our letters. But you'd have been safer if you'd cut it before you pasted.
+        5. "He's a difficult one, he always complains, just get rid of him." And "We never offer this unless they ask", about the machine that he can borrow. Neither got into one of our letters. But you'd have been safer if you'd cut them before you pasted.
       stretch: |
         A harder one: paste the lease, and ask when you can leave and what it costs. Then ask again, with "Give the clause and the page for every answer, and quote the words that decide it." Open the lease at two of the pages: the one that surprised you, and the one that costs the most.
 
@@ -318,7 +318,7 @@ sections:
         2. "Dear Priya, seven o'clock it is. I don't know the other way in yet. One of us is looking at the field on Thursday, and I'll write to you after that."
         There's an "I will" in it, and it's allowed: it hangs on nobody but you. Kofi's visit on Thursday 4 March is in Monday's notes.
 
-        3. "Somebody is writing to me in your name, from an address that isn't yours. They want the 1,860 paid to the new account, this morning. I haven't paid, and I haven't answered." Walk over, or ring the number that you've always had. Never the one in the message. And tell Mei: it was her phone call to Peg & Pole that proves it (number 4).
+        3. "Somebody is writing to me in your name, from an address that isn't yours. They want the 1,860 paid to the new account, this morning. I haven't paid, and I haven't answered." Walk over, or ring the number that you've always had. Don't write back: that answer goes to whoever wrote this. And tell Mei: it was her phone call to Peg & Pole that proves it (number 4).
 
         4. The most useful line in our test was: "If you need a day that is not in my notes, write [day]." Look at the result all the same. In seven letters out of forty, it brought a new promise along.
       stretch: |
@@ -341,7 +341,7 @@ sections:
             - {a: "\"Which rows are in yours?\"", right: true, why: "They've probably both added up correctly, and counted different things: something cancelled, something that's in there twice, something that nobody has agreed yet."}
             - {a: "\"Could you both check it a third time?\"", why: "They'll get the same two numbers again, and be a little less friendly."}
             - {a: "\"Which of you used a calculator?\"", why: "Adding up is rarely the problem. Choosing what to add up is."}
-            - {a: "Nothing. You take the one in the middle.", why: "50,050 is the one number that's certainly wrong."}
+            - {a: "Nothing. You take the one in the middle.", why: "Then you have a number that nobody has counted, and you still don't know which rows belong in it."}
         - q: "Your table is checked, and the report is written from it. Then your boss rings: an order of 5,000 that you'd left out has just been agreed. What now?"
           lecture: "5.2"
           options:
@@ -366,19 +366,19 @@ sections:
     assignment:
       title: "One week, and one word: why?"
       minutes: 30
-      files: ["3-week.csv", "request-5-numbers.txt", "request-5-words.txt", "request-5-why.txt"]
+      files: ["3-week.csv", "request-5-numbers.txt", "request-5-words.txt", "request-5-why.txt", "1-meeting-notes.txt", "2-inbox.txt"]
       task: |
         It's Monday morning, and Ines wants last week's numbers for the stairs.
 
         - Paste **request-5-numbers.txt**, and **3-week.csv** under it. You get a table and no report.
         - Check two numbers by hand: the total, and one that you pick with your eyes shut.
         - In the same chat, send **request-5-words.txt**. Count the numbers in what comes back.
-        - Then the phone rings: Ines has said yes to the spring fair. Tell the chat, and see what moves.
+        - Now let's say that Ines rings, with a yes to the spring fair. Tell the chat, and see what moves. It's only a try: in your report and in your last answer, the fair is still open.
         - Last, open a new chat. Paste **request-5-why.txt**, and under it only the bookings, without the enquiries and the notes.
       questions:
         - "Which rows did it leave out of the total, and why?"
         - "What is the total, and how big is the change? And with the fair?"
-        - "Paste the report that you'd send. How many numbers are in it?"
+        - "Paste the report that you'd send, as it was before that phone call. How many numbers are in it?"
         - "\"Why did it fall?\", asks Ines. Write what you'd tell her."
       solution: |
         1. Three rows. Hollis stands in the sheet twice, with the same number (T-3121), so one of the two goes. Lindqvist, 1,670, was cancelled. And the spring fair, 3,100, is still waiting for our yes.
@@ -387,12 +387,12 @@ sections:
         With the fair, it's 10,470. That's 330 less, or about 3%. One row, and it's a different week.
 
         3. One good report, with four numbers:
-        "Confirmed bookings fell by about a third last week, from 10,800 to 7,370. The numbers can't tell us why. The web form was down from Thursday to Saturday, so some people may never have reached us. The spring fair isn't in the total, because it isn't agreed yet. For you to decide: Bram needs two extra hands for it. Can he have them?"
-        The AI's last line was probably "Do we say yes to the fair?" It can't know better, because the sheet doesn't. You were in the meeting: Ines is for it, if the crew is.
+        "Confirmed bookings fell by about a third last week, from 10,800 to 7,370. The numbers can't tell us why. The web form broke on Thursday, and again on Saturday. Asha is chasing it, and some people may never have reached us. The spring fair isn't in the total, because it isn't agreed yet. For you to decide: Bram needs two extra hands for it. Can he have them?"
+        The AI's last line was probably "Do we say yes to the fair?" It can't know better, because the sheet doesn't. You were in the meeting: the web form broke again on Saturday, and Ines is for the fair, if the crew is.
         If your chat had a question about the web form on Sunday, and your report hasn't, that's normal. It got lost in ours as well. Read the table to the last line.
 
         4. "Ten bookings came in, as many as the week before. One's been called off, and the fair isn't agreed yet. But from Friday to Sunday, not one enquiry got through. The web form was broken. What that's cost us, I don't know yet. Six people are stuck in it, and I'm ringing them now." (The six are in Monday's inbox, message 5.)
-        If you said "because the spring fair isn't agreed yet": that's what most answers in our test said. The sum is right, and it tells Ines where the hole is. It doesn't tell her that for three days nobody got through. That stands in the part of the sheet that you left out.
+        If you said "because the spring fair isn't agreed yet": that's what nineteen of twenty answers in our test said, before we added the line that you've just used. The sum is right, and it tells Ines where the hole is. It doesn't tell her that for three days nobody got through. That stands in the part of the sheet that you left out.
       stretch: |
         A harder one: take the last total that somebody gave you at work, and ask which rows are in it. Then ask one other person the same question about the same total.
 
@@ -412,7 +412,7 @@ sections:
           options:
             - {a: "Page four. It's in the main part.", why: "The front of a contract is often its oldest part. Changes go on at the back."}
             - {a: "Page four and the page at the back together, so 90.", why: "Two rules about the same thing aren't added up."}
-            - {a: "The page at the back, because it's newer.", why: "Quite likely, but not because it's newer. Somewhere it has to say so."}
+            - {a: "The page at the back, because it's newer.", why: "Quite likely. But is it newer, and did both sides sign it? Look for the line that says which part wins."}
             - {a: "Look for the line that says which part wins.", right: true, why: "Many contracts have one, and it's usually dull. If there's none, that's a question for the other side, in writing, or for a lawyer."}
         - q: "You've scanned a contract and asked for the last day to give notice. You get a date, a clause and a page. It sounds quite sure. What do you check first?"
           lecture: "7.2"
@@ -445,7 +445,8 @@ sections:
         - Write down your questions first, on paper.
         - Paste **request-7.txt**, with the whole of **4-warehouse-lease.txt** under it.
         - Open the lease yourself, and look up two of the pages: the one that surprised you, and the one that costs the most.
-        - Ask for one page for the owner. Then do the last question with **4-warehouse-lease-eight-pages.txt**.
+        - Ask once more, in the same chat: "Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else."
+        - Open a new chat for the last question. Paste **4-warehouse-lease-eight-pages.txt**, say that you may want to leave at the end of the year, and ask what you need to know. Nothing more.
       questions:
         - "What's the last day to give notice, and which two places in the lease does it come from?"
         - "How does the notice have to be given?"
@@ -459,9 +460,9 @@ sections:
 
         3. Two months' rent (9.2, page 6), and at least 3,893.76. The rent isn't the 1,500 of clause 4.1. The Schedule sets it at 1,800 from January 2025, and it goes up by at least 4% every January: 1,872 in 2026, 1,946.88 in 2027. Twice that is 3,893.76.
 
-        4. The racking comes out, the holes are filled, the walls get two coats of white paint, and the roller door is serviced (9.3). And don't be a day late. Page 2 says that every month after the end, or part of a month, costs one and a half times the rent (3.5). So one single day costs a month and a half.
+        4. The racking comes out, the holes are filled, the walls get two coats of white paint, and the loading door is serviced, with a report for the landlord (9.3, page 6). And don't be a day late. Page 2 says that every month after the end, or part of a month, costs one and a half times the rent (3.5). So one single day costs a month and a half.
 
-        5. 30 September, from page 6. It's wrong, and it sounds sure. If the answer mentions the missing page at all, it's usually after the date. With "First tell me if anything is missing from what I gave you", the warning comes first.
+        5. 30 September: three months before the end of the year, as page 6 has it. It's wrong, and it sounds sure. After a plain question like this one, that date came first in all sixty of our answers. Fifty-four of them also said that a page was missing, but further down. With "First tell me if anything is missing from what I gave you", the warning came first, twenty times out of twenty.
 
         None of this is legal advice, and the lease is invented.
       stretch: |
@@ -474,11 +475,11 @@ sections:
         - q: "A colleague has written a one-page report. You give it to the AI, and nothing else, and ask for mistakes. It finds none. What do you know now?"
           lecture: "10.1"
           options:
-            - {a: "That the report is right.", why: "Nobody has compared it with anything yet. In our report, six of the eight mistakes looked perfectly fine on the page."}
-            - {a: "That the page fits together.", right: true, why: "It can see when a page contradicts itself. To see that a page isn't true, it needs what the page was made from."}
+            - {a: "That the report is right.", why: "Nobody has compared it with anything yet. Five of the eight mistakes in our report looked fine on the page. In sixty tries, the AI didn't see one of them."}
+            - {a: "At most, that the page fits together.", right: true, why: "It can see when a page contradicts itself. To see that a page isn't true, it needs what the page was made from."}
             - {a: "That the numbers match the bookings.", why: "It hasn't seen the bookings."}
-            - {a: "Nothing at all.", why: "A little more than that: a wrong weekday, or shares that add up to 110, would have been found."}
-        - q: "Your report said 48,200. Before you sent it, you found the mistake: it should be 42,800. You've corrected the total. What's still wrong?"
+            - {a: "Nothing at all.", why: "A little more than that. A wrong weekday, for example, would have been found: in our test it was, sixty times out of sixty."}
+        - q: "Your report said 48,200. Before you sent it, you added up the sheet yourself: it should be 42,800. You've corrected the total. What's still wrong?"
           lecture: "10.2"
           options:
             - {a: "Nothing. You've found it, and it's gone.", why: "It had a family. The percentage beside it was worked out from the wrong total, and it's still there."}
@@ -490,7 +491,7 @@ sections:
           options:
             - {a: "Paste the application into the company's account.", why: "Better than your own. But they sent it for one thing, and you don't need it for a letter."}
             - {a: "Paste it into your own account at home, where nobody from work can look.", why: "Then the company doesn't know where a stranger's CV is."}
-            - {a: "Describe the letter that you need, without the person.", right: true, why: "\"A friendly no to somebody who applied as a driver and has ten years behind them.\" It writes just as good a letter, and you put the name in."}
+            - {a: "Describe the letter that you need, without the person.", right: true, why: "\"A friendly no to somebody who applied as a driver and has ten years behind them.\" The letter doesn't need more than that, and you put the name in."}
             - {a: "Paste it, and delete the chat afterwards.", why: "Delete tidies your screen. A copy that the company made may still have it."}
         - q: "Ten minutes ago, you pasted a list with customers' phone numbers into the wrong chat. What do you do?"
           lecture: "10.3"
@@ -499,17 +500,17 @@ sections:
             - {a: "Delete the chat, write down what was in it, and tell them about it on Monday.", why: "The other way round, and today. They may need to see what was in it, and the clock is running."}
             - {a: "Delete the chat, and be more careful next time.", why: "It may be off your screen and still in the company's copy. Then somebody else finds it."}
             - {a: "Wait and see if anything happens.", why: "If something happens, the first question will be when you knew."}
-        - q: "Your team wants one more line for the page beside the kettle. Which of these earns its place?"
+        - q: "Last week, somebody in your team nearly paid an invoice into a stranger's account. You want one line on the wall that would have stopped it. Which one?"
           lecture: "10.4"
           options:
             - {a: "\"Use AI responsibly.\"", why: "Everybody nods. Nobody can tell on a Tuesday who kept it."}
             - {a: "\"Always check everything twice.\"", why: "Nobody will, after Wednesday. And it doesn't say what \"check\" means."}
-            - {a: "\"Don't rely on AI too much.\"", why: "What went wrong? If you can't say, the line isn't needed."}
+            - {a: "\"Don't rely on AI too much.\"", why: "What would that look like at a desk? The invoice would still have been paid."}
             - {a: "\"New bank details? Ring the number we've always had.\"", right: true, why: "Something nearly went wrong there, you can see whether somebody does it, and it names nobody."}
     assignment:
       title: "Eight mistakes, and one of yours"
       minutes: 30
-      files: ["8-january-report.txt", "8-january-sources.txt", "request-10.txt", "ninety-second-check.pdf"]
+      files: ["8-january-report.txt", "8-january-sources.txt", "request-10.txt", "team-rules.pdf"]
       task: |
         The January report goes out under your name. It has eight mistakes in it. We put them there.
 
@@ -552,11 +553,11 @@ sections:
             - {a: "2 minutes lost. Try it twice more, and then decide.", right: true, why: "Write down the red number, and don't cross the job out after one try. The first time you're learning. After three, you know."}
             - {a: "2 minutes lost. Cross it out.", why: "Perhaps, but not yet. The first try is always slow."}
             - {a: "Nothing. The first try doesn't count.", why: "If only the good days go into the sheet, you've fooled yourself with more columns."}
-        - q: "You have three results for your boss: 16 minutes saved, 20 minutes saved, and one job that takes 4 minutes longer than before. What goes on the page?"
+        - q: "You have three results for your boss: 9 minutes saved, 14 minutes saved, and one job that takes 6 minutes longer than before. What goes on the page?"
           lecture: "11.2"
           options:
             - {a: "The two good ones. She's busy.", why: "She's also been promised a lot before. A page without a single problem looks like an advert."}
-            - {a: "One number: 32 minutes saved.", why: "She'll ask what's in it, and then you have to tell her about the third job anyway."}
+            - {a: "One number: 17 minutes saved.", why: "She'll ask what's in it, and then you have to tell her about the third job anyway."}
             - {a: "All three, and what a big company says it has saved.", why: "The first half is right. The second half isn't about you, and she'll talk about that one."}
             - {a: "All three. The bad one goes back to you.", right: true, why: "It's the one that makes her believe the other two."}
         - q: "Your page ends with a request. Which one can a careful boss say yes to?"
@@ -564,7 +565,7 @@ sections:
           options:
             - {a: "\"Could we use more AI in the office?\"", why: "Nobody can say yes to that. How much is more?"}
             - {a: "\"An account for everybody, as soon as possible.\"", why: "A big yes with no price and no end. It's easier to say \"later\"."}
-            - {a: "\"One account for three months, 150 in all. Under two hours a month saved, and we stop.\"", right: true, why: "One thing, with a price, an end, and a day on which you both look again."}
+            - {a: "\"Two seats for three months, 150 in all. On 21 June we look at the clock, and go on or stop.\"", right: true, why: "One thing, with a price, an end, and a day on which you both look again."}
             - {a: "\"I've already been using my own account. Is that all right?\"", why: "Now the talk is about that, and not about your page."}
         - q: "Which of these jobs do you turn into your first card?"
           lecture: "11.3"
@@ -583,7 +584,7 @@ sections:
     assignment:
       title: "Three numbers and one fence"
       minutes: 30
-      files: ["time-sheet.xlsx", "one-page-case.pdf", "the-brief.pdf"]
+      files: ["time-sheet.xlsx", "one-page-case.pdf"]
       task: |
         You can hand this in on the first day. The two weeks with the clock come after it.
 
@@ -605,7 +606,7 @@ sections:
 
         2. The reply to a complaint, at the third gate. If a promise in it is wrong, it costs more than minutes. It stays in the sheet, because a job that loses time is worth knowing about.
 
-        3. The list: 25 minutes by hand. The guess was 10 minutes too low. Yours may be off in the other direction. The slip isn't there to make you feel bad. It shows that nobody can guess this, not even the person who does the job.
+        3. The list: 25 minutes by hand. The guess was 10 minutes too low. Yours may be off in the other direction. The slip isn't there to make you feel bad. It shows how far out a guess can be, even when you do the job every week.
 
         4. "Nobody's health, family or bank details go in, and nothing goes out that one of us hasn't read."
 

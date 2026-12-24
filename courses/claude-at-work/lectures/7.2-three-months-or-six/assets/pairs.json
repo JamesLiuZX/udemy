@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/clash/runs.jsonl",
+ "test": "clash",
+ "arm": "clash",
+ "run": 14,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 27.8,
+ "text": "There are **four disagreements**, all between an original clause and Schedule 2. **Schedule 2 wins every time**, under clause 11.6 (page 8): \"Where a Schedule and a clause do not agree, the Schedule wins.\" Clause 1.5 (page 1) makes the Schedules part of the lease.\n\n| Subject | Original clause | Schedule 2 (page 9) | What applies |\n|---|---|---|---|\n| Rent | 4.1 (page 2): 1,500 a month | (a): 1,800 a month from 1 January 2025 | **1,800**, still subject to the yearly rise in 4.2 |\n| Parking | 6.6 (page 3): three bays, 14, 15 and 16 | (b): two bays, 14 and 15 | **Two bays** |\n| Notice to end | 9.1 (page 6): at least three months | (c): six months | **Six months**, so by 30 June for a 31 December ending |\n| Public liability cover | 8.6 (page 5): at least 5,000,000 | (d): 10,000,000 | **10,000,000** |\n\n**One point the lease leaves unclear**\n\nThis isn't a clash between two passages, but it affects money. Schedule 2(a) sets the Rent at 1,800 \"with effect from 1 January 2025\" and says clause 4.2 goes on applying. Clause 4.2 raises the Rent on 1 January each year. It doesn't say whether there is a rise on 1 January 2025 itself:\n\n- If 1,800 already is the 2025 figure, the first rise on it is in January 2026.\n- If the rise applies on top that same day, the 2025 Rent is at least 1,872.\n\nThe first reading seems more natural to me, since the parties named a figure for that date. Clause 11.6 doesn't settle it, because the Schedule and clause 4.2 can be read together."
+}

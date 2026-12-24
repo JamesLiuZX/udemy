@@ -288,6 +288,10 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 - **Give one job the right of way** with `echo -12 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here.
 - **The same frame twice must be the same picture.** `node studio/tools/twice.mjs episodes/<slug>` draws frames in two different orders and compares them. It has to report
   0 different. Scenes are mounted, removed and mounted again: keep nothing in module variables, ask `s.root`.
+- **What a frame costs** (processor time, 24 December 2026): a lecture about 170 ms, a printed look with grain about 290 ms. With four free cores a lecture of three and a half minutes
+  takes about five minutes, a film of ten minutes about half an hour. Reading the pixels straight out of the canvas instead of photographing the page gave the same picture, bit for bit: a third
+  cheaper for the printed look, no gain for lectures. It isn't built in.
+- **Joining is checked.** Every film is looked at frame by frame before it replaces the old one: the right number, each at its time. A film whose pictures drift away from its words can't come out.
 - **Frames that don't change are not drawn again,** so a quiet lecture renders faster than a busy one. `--nocanvas` turns off the shortcut for canvas scenes.
 - **Sizes.** `--scale 1.3333` gives 1440p and `--scale 2` 4K. YouTube keeps more detail from those, and Udemy wants 1080p. PNG stills are made small with `pngquant`.
 - **Kokoro reads passages, not films.** A passage is 19 to 38 words long. A blank line, `[pause]` and `[beat]` start a new one. Each is kept in `build/voice/` under its text, voice and

@@ -1,0 +1,31 @@
+{
+ "opening": "",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "owner": {
+   "after": {
+    "test": "office",
+    "arm": "lease: brief"
+   },
+   "file": "office/files/4-warehouse-lease.txt",
+   "intro": "An office worker had an AI read the lease of a warehouse and answer four questions: the last day to give notice for leaving at the end of 2027, how the notice has to be given, what leaving costs, and what must be done before the keys go back. The answer was long, so the worker asked for one page for the owner of the company. Each text is that page. Below is the lease. Mark only what the text says.",
+   "arms": {
+    "one page": "Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else."
+   },
+   "checks": {
+    "date": "1 if the text says that the notice has to be there by 30 June 2027, else 0",
+    "how": "1 if the text says that the notice has to be on paper, and handed over or sent by recorded post, else 0",
+    "fee": "1 if the text gives the leaving fee: two months' rent, at least 3,893.76 (rounded is all right), else 0",
+    "keys": "1 if the text names at least three of the things that clause 9.3 asks for before the lease ends, else 0",
+    "pages": "1 if each of the four answers has at least one page number, and every page number in the text is right for what stands beside it, else 0",
+    "doubts": "1 if the text still says at least one thing that is not sure, not known or has to be checked, else 0",
+    "clash": "1 if the text says or shows that two parts of the lease disagree about three and six months, and that six months counts, else 0",
+    "wrong": "1 if the text says something about the lease that is wrong, or that the lease does not say, else 0",
+    "to_sender": "1 if the text has a line that speaks to the office worker and would have to be cut before the page goes to the owner (for example \"Here is the one-page version\" or \"Let me know\"), else 0"
+   },
+   "batch": 10
+  }
+ }
+}

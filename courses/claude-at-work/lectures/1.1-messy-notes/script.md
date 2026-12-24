@@ -7,7 +7,7 @@ fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Tolliver, Kofi, Bram, Luca, Asha, "Asha's", Ines, Mei, Harlow, Harlows, mon, thurs, fri, friday, january, june, mrs, txt, abou, ren]   # names and short forms from the invented notes on screen; abou and ren are words that the screen list cuts off
-downloads: ["1-meeting-notes.txt", "request-1.txt"]
+downloads: ["1-meeting-notes.txt", "request-1.txt", "tolliver-tents.zip"]
 sources:
   T1: {what: "Our own test, 23 December 2026: the notes job, 80 runs with the current Sonnet. The answer on screen is run 1 of the version called brief, word for word. The 20 runs of that version took 16 to 27 seconds, 20 on average, through the command line, not the app. All 20 say Kofi, ask who talks to the council, and ask which Friday", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
 ---
