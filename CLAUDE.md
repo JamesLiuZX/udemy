@@ -364,6 +364,7 @@ courses/<slug>/pictures/<id>.yaml Extra pictures for such a lecture, written as 
 studio/gallery/                   The page on which James compares versions and picks
 studio/tools/kit.py               One numbered folder and zip per piece for the day of release; dates and clearances in studio/release.yaml
 studio/tools/watch.py             Finished videos, checked by machine: clock, sound, loudness, empty moments
+studio/audio/clear.py             Can every spoken word be understood over the music and the sounds? Names the words that something covers
 studio/tools/stale.py             Which scenes of a finished video look different with today's kit, and how to redo only those
 studio/classroom/                 The course as a learner meets it, with a sign-off and a note beside each piece (studio/tools/classroom.py)
 studio/kit/footage.js             Pieces of finished films, or a person's own phone video, inside a scene (studio/tools/footage.py)

@@ -11,7 +11,7 @@ with the effects that sound at that moment. The last line turns the question rou
 heard at all beside the voice and the music (three bands above -4 dB; closer than that a sound disappears).
 
 Tested on 24 December 2026 by making the effects louder: 10 dB more is still fine nearly everywhere, 20 dB more covers
-one word in twenty-five of the film with the most effects. A machine doesn't hear whether a sound is ugly: this is no
+one word in twenty-six of the film about the fifty coins. A machine doesn't hear whether a sound is ugly: this is no
 replacement for one person with headphones, it only tells that person where to listen first.
 """
 from __future__ import annotations
@@ -67,6 +67,8 @@ def spoken(timing):
 
 
 def check(folder, below, show):
+    missing = [n for n in ("timing.json", "events.json", "narration.wav") if not (Path(folder) / "build" / n).exists()]
+    if missing: print(f"{folder}: not checked, {' and '.join(missing)} missing. First: python3 studio/tools/make.py {folder} --until mix"); return 0
     timing, voice, mus, fx, events = buses(folder); V, N, F = bands(voice), bands(mus), bands(fx)
     loud = V.sum(1) > V.sum(1).max() * 1e-4; speech = V[loud].mean(0); both, only = index(speech, N + F), index(speech, N); words = []
     for scene, w, a, e in spoken(timing):
