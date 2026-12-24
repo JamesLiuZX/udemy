@@ -8,6 +8,8 @@ description: Write a long X article (1,500 to 2,500 words) with drawn figures, t
 An article stands on its own. It shares a test or a story with a film, never the film's text.
 The bar is `articles/fifty-coins/`. Read it before you write.
 
+On a fresh machine: `bash studio/setup.sh pictures` first.
+
 ## 1. What makes people save it
 
 The measure is saves per 1,000 views; five is good (`docs/research-2026-12/07-x-articles.md`, sections 6, 8, 9).

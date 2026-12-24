@@ -19,7 +19,7 @@ the time belongs to the room. Then one message for each slide, as a sentence tha
 cut out by `studio/decks/cutout.py`.
 
 ```bash
-cd studio && npm ci && cd ..                                  # once
+bash studio/setup.sh pictures                                 # once on a fresh machine
 node decks/<name>/build.mjs
 python3 studio/decks/lint.py decks/<name>/<file>.pptx         # text that does not fit, small type, missing notes
 ```

@@ -8,6 +8,8 @@ description: Make one YouTube film in the studio, from a row of the slate to a f
 One finished film beats three half ones. Take the slug from the user, or the first
 row of the film table in `docs/21-content-slate.md` that is not finished.
 
+On a fresh machine: `bash studio/setup.sh` first (about two minutes; `check` only looks).
+
 Read before the first edit: `docs/20-studio-v2.md` (engine, kit, looks), `docs/22-script-craft.md`
 (how we write), and for money, crypto or law `docs/research-2026-12/15-policy-and-compliance.md`.
 The model of a finished film is `episodes/fifty-coins/`.

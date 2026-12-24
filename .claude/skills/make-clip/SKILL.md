@@ -8,6 +8,8 @@ description: Make a vertical clip (9:16, 30 to 50 seconds) in the studio, for Yo
 A clip is its own small film. It is never a film cropped to 9:16. The pattern is
 `episodes/short-eight-mistakes/`: copy its shape, not its look.
 
+On a fresh machine: `bash studio/setup.sh` first (about two minutes; `check` only looks).
+
 ## 1. One strange, true thing
 
 - One idea, 75 to 130 words, 30 to 50 seconds. If it needs a "first, some background", it is not a clip.

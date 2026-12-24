@@ -85,6 +85,7 @@ Since December 2026 this repo holds two production systems.
 | Makes | films, the lectures of `claude-at-work`, article pictures, thumbnails, decks | the slides and videos of the three older courses |
 | How | pictures timed to spoken words, drawn frame by frame, with sound | slides with narration |
 | Read first | `docs/20-studio-v2.md`, `docs/22-script-craft.md` | sections 2 to 8 below |
+| On a fresh machine | `bash studio/setup.sh` (about two minutes; `check` only looks) | nothing to do |
 | Use it for | **everything new** | small corrections to the three older courses |
 
 What to make, in which order and with which title: `docs/21-content-slate.md`.
@@ -336,6 +337,8 @@ Report honestly. If a lecture is written but not visually checked, say so.
 
 ```
 CLAUDE.md                  This file
+README.md                  The front page: what is here, and how a film is made
+pipeline/README.md         The front page of the older lecture pipeline
 docs/00-strategy.md        Research: policy, pitfalls, positioning
 docs/01-compliance-checklist.md   Pre-submission checklist
 docs/02-production-playbook.md    Format reference, writing rules, troubleshooting
@@ -353,6 +356,7 @@ docs/22-script-craft.md           How the scripts are written, with the numbers 
 docs/23-decisions-for-james.md    Where the private list of James's decisions lives, and the privacy rules
 docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
 studio/                           The film engine, kit, looks, sound, voice, decks and tools
+studio/setup.sh                   Everything the studio needs on a fresh machine, and a short film as a proof
 studio/channel.yaml               Lines only James can fill in: name, contact, interests
 studio/tools/lift.py              Turns a lecture of the three older courses into a page that moves with the voice
 studio/tools/udemy.py             The upload sheet of a course: every field of Udemy's form with a copy button, files in order
@@ -436,10 +440,11 @@ final render's manifests; the 7.3, 3.4 and 5.4 h in `docs/PRODUCTION-REPORT.md`
 are the earlier `bf_emma` build.
 
 **The final rendered MP4s and SRTs (Kokoro `af_heart`, all three courses, 259
-lectures, about 4 GB) live at git tag `mp4/af_heart-2026-09-02`, formerly
-branch `claude/mp4-builds`. They are deliberately kept out of `main`: video is
-regenerable, and merging it would put 4 GB into every future clone. Never
-merge that tag or branch into `main`.**
+lectures, about 4 GB) live on the branch `claude/mp4-builds`. They are
+deliberately kept out of `main`: video is regenerable, and merging it would put
+4 GB into every future clone. Never merge that branch into `main`, and don't
+delete it:** the tag `mp4/af_heart-2026-09-02` that was meant to replace it does
+not exist on GitHub (looked up on 24 December 2026). James makes it, as a release.
 
 Sibling system `books/` (own CLAUDE.md, own pipeline) has seven KDP titles,
 English and Simplified Chinese, with proofs built. Its gate is
@@ -460,7 +465,7 @@ English and Simplified Chinese, with proofs built. Its gate is
    67. Keep the AI-disclosure sentence as the last line of every description.
 5. James re-checks Udemy's current policy on AI narration (flagged in each
    `course.yaml`), decides whether `ai-agents-for-work` ships at about 3.6 h,
-   and uploads the MP4 and SRT files from the tag above.
+   and uploads the MP4 and SRT files from the branch above.
 
 After any script edit, wipe `build/` and re-run the build for that course
 (section 7 explains why); the narration cache makes that cheap.
@@ -475,5 +480,10 @@ three-chapter manuscripts are worth less than one finished book.
 `main` is the only long-lived branch; "Branching: one trunk" at the top of this
 file says how to start, land and clean up. The repo holds three courses and the
 `books/` system, and all of it lands on `main`. Do not commit `build/`, and
-never merge the `mp4/af_heart-2026-09-02` tag (formerly branch
-`claude/mp4-builds`) into `main`.
+never merge the branch `claude/mp4-builds` into `main`.
+
+**Fetch by name:** `git fetch origin main`. A bare `git fetch origin` also
+downloads that branch, 4 GB of old videos, and can fill the disk of a cloud
+machine. To see which branches exist, ask without downloading:
+`git ls-remote --heads origin`. (The hook `.claude/hooks/branch-check.sh` named
+at the top isn't in this repository.)

@@ -68,6 +68,7 @@ def synth(texts, eng, cache):
         job = cache / "job.json"; job.write_text(json.dumps({"cfg": eng, "items": todo}))
         reg = json.loads((ENGINES / "registry.json").read_text())[eng["engine"]]
         py = os.path.expandvars(reg["python"])
+        if not Path(py).exists(): py = sys.executable          # another machine: the engine lives where this program runs
         print(f"  synthesising {len(todo)}/{len(texts)} passages with {eng['engine']}:{eng.get('name')}", flush=True)
         r = subprocess.run([py, str(ENGINES / reg["worker"]), str(job)], env={**os.environ, "PYTHONWARNINGS": "ignore"})
         if r.returncode:

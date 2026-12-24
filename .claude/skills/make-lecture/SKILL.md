@@ -8,6 +8,8 @@ description: Make one or more lectures of a studio course (claude-at-work, inves
 Take the id from the user, or the first lecture in `courses/<course>/course.yaml` with
 `status: planned` in the section that is being worked on. Finish a section before you start another.
 
+On a fresh machine: `bash studio/setup.sh` first (about two minutes; `check` only looks).
+
 Read first: the parts "Lectures" and "Sound by meaning" in `docs/20-studio-v2.md`, the lecture table in
 `docs/22-script-craft.md`, and the finished pattern: script and scenes of
 `courses/claude-at-work/lectures/1.3-four-jobs-two-hundred-runs/`.

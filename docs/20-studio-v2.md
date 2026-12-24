@@ -12,6 +12,18 @@ episodes/<slug>/
   build/           generated, never committed
 ```
 
+## On a fresh machine
+
+```bash
+bash studio/setup.sh          # installs what is missing: programs, browser packages, the voice. Then it makes a film of fifteen seconds as a proof
+bash studio/setup.sh check    # only says what is there
+```
+
+A cloud session starts on an empty machine, so run this first when you want to draw or speak. Tested on 24 December 2026 with a clean copy of this repository and a new voice
+environment: 80 seconds, plus the time to fetch the two models (about 800 MB) if they aren't there yet. In that clean copy every film and lecture opened with all its pictures: the
+repository holds everything except the finished videos. Only the two trailers need the finished films first. For articles, slides and the gates, `bash studio/setup.sh pictures` is enough.
+If James wants every new session to start ready, the way is a cloud environment of its own with this script as its setup script. Propose it, and let him decide.
+
 ## Ask for it in one line
 
 The way of working is written down as skills. Type the name, or just say what you want:
@@ -31,7 +43,7 @@ cold reader work apart, an editor applies what holds up), `studio-film` (a direc
 ## The loop
 
 ```bash
-PY=/home/user/.venvs/audio/bin/python
+PY=/home/user/.venvs/audio/bin/python                                 # studio/setup.sh makes it
 HF_HUB_OFFLINE=1 $PY studio/audio/voice.py episodes/<slug> --check    # narration.wav, timing.json, captions.srt, word error rate
 $PY studio/audio/voice.py episodes/<slug> --silent                    # or: estimated timing, no voice, while writing
 node studio/engine/lint.mjs episodes/<slug>                           # find problems without looking (--scene id, --step 0.5)

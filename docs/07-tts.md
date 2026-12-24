@@ -74,8 +74,8 @@ scaffold. `kokoro` is a production voice and passes.
   API voice instead, set `production.tts.provider: openai` (about $8 a course),
   wipe `build/` and rebuild.
 - 2026-09-01: voice `bf_emma`, then `af_sarah`, then `af_heart`, James's choice.
-- 2026-09-02: all three courses re-rendered with `af_heart`; the MP4s are
-  archived at git tag `mp4/af_heart-2026-09-02`.
+- 2026-09-02: all three courses re-rendered with `af_heart`; the MP4s
+  are kept on the branch `claude/mp4-builds`.
 
 ## 3. Books: audiobooks without paying per character
 

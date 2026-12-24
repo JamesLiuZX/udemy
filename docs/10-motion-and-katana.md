@@ -245,7 +245,7 @@ costs, so that decisions 1 and 2 in §7 rest on evidence.
 - set `verified: true`
 - change the narration wording
 - switch voice or provider
-- touch the `mp4/af_heart-2026-09-02` tag
+- touch the branch `claude/mp4-builds`
 - bring back a rejected style (§3 and CLAUDE.md §5)
 
 **If one run is not enough:**
