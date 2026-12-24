@@ -302,6 +302,7 @@ def moving(kind, x):
         out.setdefault("titles", m.get("titles") or [])
         out.setdefault("promise", m.get("promise"))
         out["words"] = words(x["script"], f"{kind}-{x['id']}")
+        out["folder"] = str(Path(x["script"]).parent)      # what a signature on the page stands for
     if x.get("thumbs"):
         out["thumbs"] = [{"id": Path(p).stem.replace("thumb-", ""), "img": q} for p in x["thumbs"] if (q := picture(p, f"{x['id']}-{Path(p).stem}", 1100))]
     out["video"] = v
@@ -332,7 +333,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     old = json.loads((OUT / "data.json").read_text(encoding="utf-8")) if (OUT / "data.json").exists() else {}
     do = lambda k: not o.only or o.only == k
-    data = {k: v for k, v in G.items() if k in ("date", "todo", "money")}
+    data = {k: v for k, v in G.items() if k in ("date", "todo", "money", "first")}
     data["looks"] = [y for x in G.get("looks", []) if (y := moving("look", x))["video"]] if do("looks") else old.get("looks", [])
     data["voices"] = [{**{k: v for k, v in x.items() if k != "sound"}, "sound": s} for x in G.get("voices", []) if (s := sound(x["sound"], f"voice-{x['id']}", 30))] if do("voices") else old.get("voices", [])
     data["films"] = [moving("film", x) for x in G.get("films", [])] if do("films") else old.get("films", [])

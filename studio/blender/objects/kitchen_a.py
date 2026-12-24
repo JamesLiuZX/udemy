@@ -1,8 +1,9 @@
 """The kitchen table, first part, what the film needs most: the egg timer in two pieces, the phone, one slice of toast in three states, the table knife, the biscuit cutter, the tea towel, the cup,
 the pan, the scale, the jam jar empty and full, the school book, the scissors. No letters and no numbers on anything: slot() names the place for a word, anchor() the middle of a dial.
 
-First come the helpers: Paint (a material out of noise), card (something bright for steel to mirror), cloud and tint (chance and colour on arrays), land (a relief from arrays, for bread, butter,
-cloth and blades), wrap (bends it round a jar), stroke (one pull of a knife), sweep (a profile led round a closed path)."""
+First come the helpers: Paint (a material out of noise), card (something bright for steel to mirror), room and deep (space for the long shade of a tall thing), cloud and tint (chance and colour
+on arrays), land (a relief from arrays, for bread, butter, cloth and blades), wrap (bends it round a jar), stroke (one pull of a knife), sweep (a profile led round a closed path), evenly (a light
+from all sides, for what a scene will turn)."""
 import kit
 from kit import *
 from table import prop
@@ -166,9 +167,9 @@ SCRAPES = [([(-1.28, 1.02), (-.40, 1.12), (.45, .95), (1.28, .55)], .25), ([(-1.
 
 def film(x, y):
     """The same butter scraped out: how much is left at every place, 0 to 1. Each pull of the knife starts with some butter and runs out of it, leaves streaks along its way and, here and there, a thin line at its side."""
-    k = .20 + .20 * cloud(x, y, .42, 41, 2)
+    k = .17 + .20 * cloud(x, y, .42, 41, 2)
     for i, (pts, w) in enumerate(SCRAPES):
-        D, s, g = stroke(x, y, pts); q = D / (w * (1 + .20 * cloud(s * 2.6, s * 0 + i, 1, 91 + i))); ends = ease(s / .05) * ease((1 - s) / .16); mid = (1 - ease((q - .74) / .34)) * ends; k = k * (1 - mid) + (.66 - .50 * s + .27 * cloud(s * .23, g * D, .042, 101 + i, 3) + .16 * cloud(x, y, .30, 111 + i, 2)) * mid + .34 * np.exp(-((q - .97) / .10) ** 2) * (g == (-1) ** (i // 2)) * ease(.35 + 1.5 * cloud(s * 6, s * 0 + i, 1, 121 + i)) * ends
+        D, s, g = stroke(x, y, pts); q = D / (w * (1 + .20 * cloud(s * 2.6, s * 0 + i, 1, 91 + i))); ends = ease(s / .05) * ease((1 - s) / .16); mid = (1 - ease((q - .74) / .34)) * ends; k = k * (1 - mid) + (.70 - .50 * s + .38 * cloud(s * .23, g * D, .042, 101 + i, 3) + .18 * cloud(x, y, .30, 111 + i, 2)) * mid + .34 * np.exp(-((q - .97) / .10) ** 2) * (g == (-1) ** (i // 2)) * ease(.35 + 1.5 * cloud(s * 6, s * 0 + i, 1, 121 + i)) * ends
     return k
 
 
@@ -196,7 +197,7 @@ def toast(state='dry'):
         fine = cloud(x, y, .055, 5, 3); z = H - .13 * (1 - bead(d / .13)) + (1 - crumb) * (.012 + .005 * cloud(x, y, .06, 8, 2)) + crumb * (.0062 * fine + .016 * cloud(x, y, .75, 6)) - pit * crumb
         T = .56 + .19 * cloud(x, y, .95, 21) + .12 * cloud(x, y, .33, 22, 2) + .10 * cloud(x, y, .034, 23, 2) + .07 * rim + .06 * fine - 3.0 * pit - .20 * np.exp(-((d - cw) / .20) ** 2); c = tint(T, (0, '#F8E7C2'), (.28, '#EECB8E'), (.52, '#DDA459'), (.76, '#B97631'), (1.05, '#7C4517')); k = tint(.5 + .42 * cloud(x, y, .22, 31, 3) - 2.2 * (d - .05), (0, '#B87A3C'), (.5, '#95571F'), (1, '#6B3710')); c = over(k, c, crumb); wet = .22 * (1 - crumb)
         if state == 'thick': soak = ease((butter_on(x, y)[1] + .085) / .085) * crumb; c = over(c, c * np.array([.93, .80, .52]), soak); wet = np.maximum(wet, soak * .75)
-        if state == 'thin': k = np.clip(film(x, y) + 7 * np.minimum(pit, .03) - .07 * fine - .05 * rim, 0, 1) * ease((d - cw - .02 - .06 * cloud(x, y, .30, 44, 2)) / .11); c = over(c * np.array([.97, .88, .66]), tint(k, (0, '#F0C25E'), (.6, '#FADF90'), (1, '#FDEBB0')), k ** .9 * .92); z = z + (.75 * pit * k - .0040 * fine * k + .018 * k) * crumb; wet = np.maximum(wet, (.30 + .70 * k) * crumb)
+        if state == 'thin': k = np.clip(film(x, y) + 7 * np.minimum(pit, .03) - .07 * fine - .05 * rim, 0, 1) * ease((d - cw - .02 - .06 * cloud(x, y, .30, 44, 2)) / .11); c = over(c * np.array([.97, .88, .66]), tint(k, (0, '#F0C25E'), (.6, '#FADF90'), (1, '#FDEBB0')), (.35 * k + .65 * ease(k * 1.08)) * .95); z = z + (.75 * pit * k - .0040 * fine * k + .018 * k) * crumb; wet = np.maximum(wet, (.30 + .70 * k) * crumb)
         return z, d, np.concatenate([c, np.broadcast_to(wet, x.shape)[..., None]], -1)
     p = Paint(Specular_IOR_Level=.38, Subsurface_Weight=.10, Subsurface_Radius=(1, .55, .25), Subsurface_Scale=.05); p['Base Color'] = p.drawn(); p['Roughness'] = p.calc('MULTIPLY_ADD', p.drawn(1), -.52, .82); p.bump(p.noise(75, 3, .7), .28, .010); o = [land(S, S, .0058, bread, p.m), slab(kit._inset(CRUST, .035), .30, .06, m=mat('#95571F', 'plaster'))]
     if state == 'thick': o.append(land(2.8, 2.8, .008, lambda x, y: (lambda h, d: (H + .003 + h, d, None))(*butter_on(x, y)), butter()))

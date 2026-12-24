@@ -18,3 +18,20 @@ matters, so on 24 December 2026 it moved to the private HQ repository, `JamesLiu
 3. What stays here: open `[INSTRUCTOR-INPUT: ...]` slots, `verified: false`, and the empty lines of
    `studio/channel.yaml`. They say that something is missing, and never why.
 4. A session that cannot reach HQ says so, and hands its points over in its last message.
+
+## When James pastes a text that begins "From the screening room"
+
+It comes from the button "Copy for Claude" on the review page (`studio/gallery/`). The classroom has a button of the
+same kind. He read, ticked, typed and pasted it himself, so it counts as his own words. Do this, in this order:
+
+1. **"I read these, and I stand behind them":** set `verified: true` in exactly these folders and nowhere else. Quote
+   his line in the commit message. A tick that you only see in the page's database (`review/picks`) is not a
+   signature. He has to send it.
+2. **"My lines for studio/channel.yaml":** put them there word for word. The file is public, and so are the pieces
+   under which the lines stand. If a line says something that rule 1 above forbids, ask him before you write it.
+3. **"My picks":** titles and thumbnails go to the top of the script, covers into the article's front matter, the
+   look, the voice, the name and the banner into `docs/21-content-slate.md`.
+4. Run the gate (`studio/tools/qc.py` or `article.py --check`) and `studio/tools/sources.py`. What still stops the
+   piece, tell him in one line.
+5. `python3 studio/tools/kit.py <folder>` makes the folder for the day of release: page, pictures, texts to paste.
+   Send it to him. Nothing is posted for him without a yes in the chat.

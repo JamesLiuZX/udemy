@@ -1,0 +1,150 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://info.nbme.org/rs/552-QHC-046/images/NBME_Item-Writing-Guide.pdf?version=0",
+   "status": 200,
+   "words": 27434
+  },
+  "S2": {
+   "url": "https://files.eric.ed.gov/fulltext/ED240928.pdf",
+   "status": 200,
+   "words": 3525
+  },
+  "S3": {
+   "url": "https://doras.dcu.ie/22780/1/s41239-018-0124-z.pdf",
+   "status": 200,
+   "words": 8055
+  },
+  "S4": {
+   "url": "https://zenodo.org/records/1487858",
+   "status": 200,
+   "words": 391
+  },
+  "S5": {
+   "url": "https://files.eric.ed.gov/fulltext/EJ1167417.pdf",
+   "status": 200,
+   "words": 8631
+  },
+  "S6": {
+   "url": "https://eric.ed.gov/?id=EJ859957",
+   "status": 200,
+   "words": 368
+  },
+  "S7": {
+   "url": "https://eric.ed.gov/?id=EJ1393374",
+   "status": 200,
+   "words": 404
+  },
+  "S8": {
+   "url": "https://learninglab.psych.purdue.edu/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+   "status": 200,
+   "words": 3283
+  },
+  "S9": {
+   "url": "https://learninglab.psych.purdue.edu/downloads/2014/2014_Smith_Karpicke_Memory.pdf",
+   "status": 200,
+   "words": 12825
+  },
+  "S10": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10711986/",
+   "status": 200,
+   "words": 23
+  },
+  "S11": {
+   "url": "https://doi.org/10.3352/jeehp.2026.23.36",
+   "status": 200,
+   "words": 11126
+  }
+ },
+ "lines": [
+  {
+   "line": "What does a current ratio below one mean?",
+   "stands": "our own test"
+  },
+  {
+   "line": "Why does slowly risen dough taste better?",
+   "stands": "our own test"
+  },
+  {
+   "line": "The yeast makes more gas",
+   "stands": "our own test"
+  },
+  {
+   "line": "Bacteria and enzymes have more time to make flavour compounds",
+   "stands": "our own test"
+  },
+  {
+   "line": "will construct long correct answers that include additional instructional material, parenthetical information, caveats, and so on",
+   "stands": "S1"
+  },
+  {
+   "line": "If I leave something out, say so, and ask me for it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Can you help me?",
+   "stands": "our own test"
+  },
+  {
+   "line": "What happens to the yeast above about 55 degrees Celsius?",
+   "stands": "our own test"
+  },
+  {
+   "line": "It goes dormant until the bread cools",
+   "stands": "our own test"
+  },
+  {
+   "line": "United States Medical Licensing Examination",
+   "stands": "S1"
+  },
+  {
+   "line": "The longest alternative is usually correct",
+   "stands": "S2"
+  },
+  {
+   "line": "The longest option was found to be correct significantly more often than would be expected by chance",
+   "stands": "S3"
+  },
+  {
+   "line": "204 questions were evaluated by two evaluators",
+   "stands": "S4"
+  },
+  {
+   "line": "correct answer being the longest alternative",
+   "stands": "S5"
+  },
+  {
+   "line": "Posttest performance was better in the test condition than in the extended study condition in all experiments",
+   "stands": "S6"
+  },
+  {
+   "line": "can benefit learning if there is an opportunity to study the correct answers afterwards",
+   "stands": "S7"
+  },
+  {
+   "line": "all conditions predicted they would recall about 50% of the pairs in 1 week",
+   "stands": "S8"
+  },
+  {
+   "line": "students correctly recalled about 80% of the pairs on the final test",
+   "stands": "S8"
+  },
+  {
+   "line": "there were little or no advantages of answering short-answer or hybrid format questions over multiple-choice questions in three experiments",
+   "stands": "S9"
+  },
+  {
+   "line": "our results support the prevailing hypothesis that this flaw has a positive impact on student performance",
+   "stands": "S10 would not open"
+  },
+  {
+   "line": "more than 25% longer than every distractor in 10.9% of items",
+   "stands": "S11"
+  },
+  {
+   "line": "2.9% had a longest-option key",
+   "stands": "S11"
+  }
+ ]
+}
