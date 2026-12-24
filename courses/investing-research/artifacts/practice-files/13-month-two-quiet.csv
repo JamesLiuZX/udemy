@@ -1,0 +1,8 @@
+holding,type,value_usd,trading_currency,yearly_fee_pct,share_in_company_n_pct,share_in_tech_pct,priced_on
+Fund A World Shares,ETF,20200,USD,0.20,5,27,29 Jan 2027
+Fund B US Technology,ETF,9100,USD,0.60,10,100,29 Jan 2027
+Company N Chips,Share,6100,USD,,100,100,29 Jan 2027
+Company S Singapore Bank,Share,5000,SGD,,0,0,29 Jan 2027
+Fund C Active Asia,Fund,4050,USD,1.75,0,30,29 Jan 2027
+Fund D Short Bonds,ETF,3500,USD,0.15,0,0,29 Jan 2027
+Cash,Cash,2500,SGD,,0,0,29 Jan 2027

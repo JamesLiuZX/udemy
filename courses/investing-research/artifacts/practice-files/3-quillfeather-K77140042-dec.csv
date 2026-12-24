@@ -1,0 +1,15 @@
+Account holder,Ms T. Quillfeather
+Address,"14 Saltmarsh Row, Port Ellery"
+Account number,K-7714-0042
+Tax number,TQ 550 142 K
+E-mail,t.quillfeather@example.com
+Printed,31 Dec 2026
+
+Holding,Units,Price,Currency,Value USD,Note
+Fund A World Shares,200,100.00,USD,20000.00,
+Fund B US Technology,50,180.00,USD,9000.00,ask Dana on 555 0142
+Company N Chips,40,150.00,USD,6000.00,
+Company S Singapore Bank,130,50.00,SGD,5000.00,my brother Piet has the login
+Fund C Active Asia,160,25.00,USD,4000.00,
+Fund D Short Bonds,35,100.00,USD,3500.00,moved here from K-7714-0042
+Cash,3250,1.00,SGD,2500.00,

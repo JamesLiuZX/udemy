@@ -1,0 +1,39 @@
+THE PRACTICE FOLDER
+Course: Investing Research With Claude. Check It, Then Decide
+
+Everything in here is made up: the investor, her money, the funds, the companies, the broker, the friend with the robots.
+Two files hold something real: number 15 (eight sentences from public pages) and number 16 (the names of some tools).
+Use these files, and not your own, until section 2 has shown you how to clean yours.
+
+THE FILES
+1-broker-export.csv                A messy list from a broker. Lectures 1.1, 3.2, 3.3, 3.4
+1-ask-plain.txt                    The question, the way anybody would ask it
+1-ask-four-lines.txt               The same question with four lines in front
+1-app-list.txt                     What the broker's app shows. Open it when you've counted
+2-seven-holdings.csv               Four funds, two shares, some cash. You'll meet it often
+2-seven-holdings-one-gap.csv       The same, with one number missing
+3-quillfeather-K77140042-dec.csv   A list that says far too much about its owner. Lecture 2.2
+4-what-you-paid.csv                Prices and exchange rates, then and now. Lecture 3.1
+5-fennimore-kettles.txt            A company with a record half-year. Lecture 6.3
+6-fund-pages                       Pages from six funds. One of them comes twice more, changed
+7-trades-2026.csv                  A year of orders. Lecture 4.5
+8-answer-three-slips.txt           An answer that sounds right. Lecture 7.1
+8-review.txt                       A year on one page, with eight mistakes in it. We put them there
+8-review-clean.txt                 The same page without them
+8-review-sources.txt               The papers behind it
+9-two-askers.txt                   One question, two people. Lecture 6.2
+10-fifty-coins.xlsx                Fifty coins and a year. Lecture 6.4
+11-tip.txt                         A message from a group chat. Lecture 6.1
+12-my-lines-example.txt            What one investor wrote down before she asked anybody
+13-month-two.csv                   A month later. Lecture 8.4
+13-month-two-quiet.csv             A month later, if nothing had happened. Lecture 8.3
+13-empty.csv                       A list with nothing in it. Lecture 8.2
+14-prompts.txt                     Every prompt in the course, ready to copy
+15-eight-sentences.txt             Which door does each one belong to? Lecture 9.1, optional
+16-forty-nine-tools.txt            Which of them could change something? Lecture 9.3, optional
+answers.pdf                        One page for each number, except 14. Look when you've tried
+
+THREE WARNINGS
+- There are traps in these files. That is what they are for.
+- One of the fund pages has a line in it that talks to AI assistants. We wrote it. Such lines exist, and yours shouldn't follow them.
+- Education only. This is not advice, and none of the numbers is a suggestion.

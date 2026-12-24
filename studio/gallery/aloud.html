@@ -1,0 +1,46 @@
+<!-- The reading desk: one passage at a time, large, for somebody who records their own voice. studio/tools/gallery.py puts it into every "Read every word" page and fills in PASSAGES. -->
+<style>
+.aloud{font:700 17px/1 inherit;font-family:inherit;padding:14px 20px;border:2px solid #17191e;background:#17191e;color:#fff;border-radius:6px;cursor:pointer;margin:0 0 22px}
+.aloud:hover{background:#30343b}.aloud:focus-visible,.desk button:focus-visible{outline:3px solid #1d62c9;outline-offset:3px}
+.desk{--size:52px;--bg:#fff;--ink:#17191e;--soft:#5a616b;--rule:#c9ced4;position:fixed;inset:0;z-index:9;background:var(--bg);color:var(--ink);display:flex;flex-direction:column}
+.desk[hidden]{display:none}.desk.dark{--bg:#101215;--ink:#f6f6f1;--soft:#a3abb5;--rule:#434a53}
+.desk .now{flex:1;min-height:0;overflow:auto;padding:3vh 5vw 2vh;cursor:pointer}
+.desk .now>div{max-width:17em;margin:0 auto;font-size:var(--size);line-height:1.3;font-weight:700;letter-spacing:-.01em}
+.desk .now p{margin:0;text-wrap:pretty}.desk .now .at{font-size:16px;font-weight:450;letter-spacing:0;color:var(--soft);margin:0 0 12px}
+.desk .now small{font-size:.5em;font-weight:450;color:var(--soft);letter-spacing:0;white-space:nowrap}.desk .now i{font-style:normal;color:var(--soft);font-weight:450;padding:0 .12em}
+.desk .now ol{font-size:max(19px,calc(var(--size)*.44));font-weight:450;line-height:1.45;padding-left:1.3em;margin:14px 0 0;letter-spacing:0}.desk .now li{margin:0 0 .5em;font-size:inherit;line-height:inherit}
+.desk .then{padding:12px 5vw;border-top:1px solid var(--rule);height:5.4em;overflow:hidden;color:var(--soft);font-size:19px;line-height:1.35}.desk .then p{max-width:44em;margin:0 auto;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.desk nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px 12px 14px;border-top:1px solid var(--rule)}
+.desk button{font:600 16px/1 inherit;font-family:inherit;min-height:46px;min-width:46px;padding:0 15px;border:1px solid var(--soft);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}.desk button.go{background:var(--ink);color:var(--bg);border-color:var(--ink);padding:0 26px}
+.desk nav span{font-size:16px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:8.5em;text-align:center}
+@media(max-width:560px){.desk{--size:34px}.desk .then{height:5.6em;font-size:16px}.desk nav{gap:5px;padding:8px 6px 12px}.desk nav button{padding:0 9px}.desk nav button.go{padding:0 18px}.desk nav span{order:-1;flex-basis:100%}}
+</style>
+<div class="desk" role="dialog" aria-modal="true" aria-label="Read it aloud" hidden>
+  <div class="now" tabindex="-1"><div></div></div>
+  <div class="then"><p></p></div>
+  <nav><button data-do="back">Back</button><button class="go" data-do="next">Next</button><span></span><button data-do="less" aria-label="Smaller type">A−</button><button data-do="more" aria-label="Larger type">A+</button><button data-do="dark">Dark</button><button data-do="shut">Close</button></nav>
+</div>
+<script>
+(() => {
+  const P = /*PASSAGES*/[], OPEN = /*OPEN*/0, KEY = /*KEY*/'aloud', desk = document.querySelector('.desk'), now = desk.querySelector('.now>div'), then = desk.querySelector('.then p'), count = desk.querySelector('nav span');
+  const keep = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* a private window: nothing is remembered */ } } };
+  const total = P.reduce((a, x) => a + x.t, 0), plain = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('i,small').forEach(e => e.remove()); return d.textContent.replace(/\s+([.,?!:])/g, '$1').replace(/\s+/g, ' ').trim(); };
+  let i = -1, awake = null, size = keep.get('aloud.size', 0);
+  const first = `<p>Read it aloud</p><ol><li>Film yourself with a phone at eye height, close above this screen. Or record only the sound.</li><li>One recording for all of it. Space, or a tap on the text, brings the next passage.</li><li>A slip? Wait a second and say the whole passage again. The studio keeps the last good one and cuts out the rest.</li><li>Where you see <i>‖</i>, wait a moment. Don't hurry: the pictures follow your voice.</li>${OPEN ? `<li><b>Not yet: ${OPEN === 1 ? 'one line' : OPEN + ' lines'} on this page must come from you first (the yellow boxes). Tell Claude the words, and they will stand in here.</b></li>` : ''}</ol>`;
+  const last = '<p>That was all of it.</p><ol><li>Give the file to Claude and say which piece it belongs to: attach it in the chat, or put it into your Google Drive and paste a link that opens it. Take the link back afterwards.</li><li>What you skipped is spoken by the computer voice until you read it.</li></ol>';
+  const show = () => {
+    const x = P[i]; now.innerHTML = i < 0 ? first : i >= P.length ? last : `${x.c ? `<div class="at">${x.c}</div>` : ''}<p>${x.h}</p>`;
+    then.textContent = i + 1 < P.length ? (i < 0 ? 'First: ' : '') + plain(P[i + 1].h) : ''; desk.querySelector('.now').scrollTop = 0;
+    count.textContent = i < 0 ? `${P.length} passages, ${Math.max(1, Math.round(total / 60))} min` : i >= P.length ? 'Done' : `${i + 1} of ${P.length}, about ${Math.max(1, Math.round(x.t))} s`;
+    desk.querySelector('[data-do=next]').textContent = i < 0 ? 'Start' : i >= P.length ? 'From the top' : 'Next'; desk.querySelector('[data-do=back]').disabled = i < 0; keep.set(KEY, i);
+  };
+  const go = d => { i = Math.min(P.length, Math.max(-1, i + d)); show(); };
+  const type = d => { const n = size || parseFloat(getComputedStyle(desk).getPropertyValue('--size')); size = Math.min(110, Math.max(24, Math.round(n * (d > 0 ? 1.12 : d < 0 ? 0.89 : 1)))); desk.style.setProperty('--size', size + 'px'); keep.set('aloud.size', size); };
+  const does = { back: () => go(-1), next: () => go(1), less: () => type(-1), more: () => type(1), dark: () => desk.classList.toggle('dark'), shut: () => { desk.hidden = true; document.body.style.overflow = ''; awake?.release?.().catch(() => {}); awake = null; document.querySelector('.aloud').focus(); } };
+  const open = async () => { desk.hidden = false; document.body.style.overflow = 'hidden'; if (size) desk.style.setProperty('--size', size + 'px'); const was = keep.get(KEY, -1); i = was > 0 && was < P.length ? was : -1; show(); desk.querySelector('[data-do=next]').focus(); try { awake = await navigator.wakeLock.request('screen'); } catch { /* the screen may go dark by itself */ } };
+  desk.querySelector('nav').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.do === 'next' && i >= P.length) { i = -1; show(); } else does[b.dataset.do](); };
+  desk.querySelector('.now').onclick = () => { if (!String(getSelection())) go(1); };
+  addEventListener('keydown', e => { if (desk.hidden) return; const k = { ' ': 'next', ArrowRight: 'next', ArrowDown: 'next', PageDown: 'next', ArrowLeft: 'back', ArrowUp: 'back', PageUp: 'back', Escape: 'shut', '+': 'more', '-': 'less' }[e.key]; if (k && !(e.key === ' ' && e.target.dataset?.do && e.target.dataset.do !== 'next')) { e.preventDefault(); does[k](); } });
+  document.querySelector('.aloud').onclick = open;
+})();
+</script>

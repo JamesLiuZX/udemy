@@ -105,13 +105,13 @@ Put your finger on the left edge, and read the numbers down with me. Eight one t
 ## sixty {lead: 0.3, tail: 0.9}
 The mistake's ours, by the way. We skipped a number when we made the list, and saw it too late. Then we went back through sixty answers to the plain question. [[five]] Five had seen it. The other fifty-five gave a perfect total, and left it there.
 
-So we put four lines in front of the question. They're in your folder. The first one says: [[line]] "Read every row first and tell me what looks odd." Not one of the four mentions a missing row. [[fortyfour]] And still, forty-four answers out of sixty pointed at the hole.
+So we put four lines in front of the question. They're in your folder. The first one begins: [[line]] "Read every row first and tell me what looks odd." Not one of the four mentions a missing row. [[fortyfour]] And still, forty-four answers out of sixty pointed at the hole.
 
 Ask for a number, and you get a number. [[look]] Ask it to look, and it looks.
 > see: on "skipped a number" a second hand, black, counts on its fingers and leaves one out. On "sixty answers" sixty hollow squares stand on the desk, 20 across and 3 down, one row for each size of Claude. On [five] five of them, all in the middle row, get a black dot. Label: "plain question: 5 of 60 saw it". One of the five opens for two seconds and shows its line, word for word: "Possible missing row: the references skip C-40816. Ask your broker whether a holding was left out."
 > see: on "four lines" a slip of paper lands above the squares, with four numbered lines, small and grey: 1 Read every row. 2 One line per holding. 3 Add it up twice. 4 Say what you could not see. On [line] the first one turns yellow and grows to 54 px, in the words that are spoken. On "missing row" the finger runs down the four lines and finds nothing.
 > see: on [fortyfour] sixty more squares roll in under the first sixty and take their dots: four in the first row, twenty in the second, twenty in the third. Label: "with the four lines: 44 of 60". The five dots still stand above them, for comparison. On [look] a small eye opens on the slip, beside line 1.
-> see: slip at the bottom left, for the whole scene: "Our own test, 23 December 2026. One page, rates given, in Claude Code, not in the app. We asked for two more sums as well."
+> see: slip at the bottom left, for the whole scene: "Our own test, 23 December 2026. One page, rates given, in Claude Code, not in the app. We asked for two more sums as well. Five of the names were others then."
 > source: T1
 
 ## count {lead: 0.3, tail: 1.2}
@@ -119,7 +119,7 @@ Mostly. Sixteen of those sixty still missed it. And no answer can tell you what 
 
 [[count]] Count. Without the double, this list has ten lines. Now open your broker's app, and count there.
 
-[[eleven]] Eleven? Then you've found what no sum could have shown you, and all it took was counting to eleven. [[ten]] Ten? Then look up that June price, and sign.
+[[eleven]] Eleven? Then you've found what no sum could have shown you, and all it took was counting to eleven. [[ten]] Ten? Then look up that June price. If it still holds, sign.
 
 Behind our gap there was nothing. We just can't count. Behind yours, it might be the fund you'd forgotten about. And if your broker doesn't number its rows, the count is all you have.
 > see: on "sixteen" the sixteen empty squares in the first row of the lower block turn yellow. On "it isn't there" the light goes to the empty slot on the sheet. On "yours" the desk is cleared, and the red pen is back.

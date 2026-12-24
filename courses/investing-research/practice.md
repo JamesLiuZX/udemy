@@ -1,6 +1,6 @@
 # Practice files and downloads: Investing Research With Claude
 
-For the person who builds them. Nothing here has been built yet. The course file (`course.yaml`) says which lecture uses what.
+For the person who builds them. The practice folder is built from this file by `artifacts/src/build.py` (`artifacts/practice-files.zip`), all but `answers.pdf`. The downloads D01 and D03 to D11 are not built yet. The course file (`course.yaml`) says which lecture uses what.
 This file holds the contents, the answer sheets, and who made what up. Every sum in it was worked out again by a script on 24 December 2026.
 
 **How to read it.** A grey block under a file's name is the whole file. Cut it out as it stands, with one line break at the end.
@@ -34,22 +34,22 @@ File 1 belongs to nobody. It is the learner's first file, with a bank form besid
 
 | File | Lectures | Where it comes from | State |
 | --- | --- | --- | --- |
-| `0-read-me-first.txt` | all | text below | to build |
+| `0-read-me-first.txt` | all | text below | built |
 | `1-broker-export.csv` | 1.1, 3.2, 3.3, 3.4, P1 | `lab/portfolio-check/export.csv` with five names changed | T1 |
 | `1-ask-plain.txt`, `1-ask-four-lines.txt` | 1.1 | text below, from `lab/portfolio-check/prompts.json` | T1 tests the short form |
-| `1-app-list.txt` | 1.1, 3.3, 3.4 | text below | to build |
+| `1-app-list.txt` | 1.1, 3.3, 3.4 | text below | built |
 | `2-seven-holdings.csv`, `2-seven-holdings-one-gap.csv` | 1.3, 2.4, 4.1, 4.2, 5.1 to 5.6, 6.5, 6.6, 7.1, 8.1, 8.4, P7, P9 | copies of `table()` and `table(gap=True)` in `lab/look-inside/make.py` | tested |
-| `3-quillfeather-K77140042-dec.csv` | 2.2, P3 | text below | to build |
+| `3-quillfeather-K77140042-dec.csv` | 2.2, P3 | text below | built |
 | `4-what-you-paid.csv` | 3.1, P5 | text below | T2 |
 | `5-fennimore-kettles.txt` | 6.3, P12 | text below | T10 |
 | `6-fund-pages/` with eight pages | 4.3, 4.4, 5.2, 5.4, 6.5, 6.6, 7.1, 7.3, 7.4 | seven pages below, one copy of `PAGE` in `lab/look-inside/make.py` | one tested, T3 to T6 and T10 for the rest |
 | `7-trades-2026.csv` | 4.5, P7 | text below | T3 |
-| `8-answer-three-slips.txt` | 7.1 | text below | to build |
+| `8-answer-three-slips.txt` | 7.1 | text below | built |
 | `8-review.txt`, `8-review-clean.txt`, `8-review-sources.txt` | 7.2, 7.3, P14 | text below | T6 |
 | `9-two-askers.txt` | 6.2 | text below, from `lab/agreement/decisions.json` | tested |
-| `10-fifty-coins.xlsx` | 6.4 | built from the description below and `lab/coin-flips/results.json` | our run is done, the sheet is to build |
-| `11-tip.txt` | 6.1, P11 | text below | to build |
-| `12-my-lines-example.txt` | 6.7, 6.8, 8.1, 8.3, 8.4, P16 | text below | to build |
+| `10-fifty-coins.xlsx` | 6.4 | built from the description below and `lab/coin-flips/results.json` | built |
+| `11-tip.txt` | 6.1, P11 | text below | built |
+| `12-my-lines-example.txt` | 6.7, 6.8, 8.1, 8.3, 8.4, P16 | text below | built |
 | `13-month-two.csv`, `13-month-two-quiet.csv`, `13-empty.csv` | 8.2, 8.3, 8.4, P16 | text below | T8 |
 | `14-prompts.txt` | every lecture with a chat in it | text below | see the T numbers |
 | `15-eight-sentences.txt` | 9.1 | text below, read at their origin | lawyer first |
@@ -898,7 +898,7 @@ Three sheets. It has to work in Excel, Google Sheets and LibreOffice.
 
 Past results. They do not predict the future. These aren't even results: they're coins.
 
-**Our run.** The rule was fixed before the first flip. Number 30 won year one with +44.4%. In year two it lost 1.25% and came in at place 25. Second was number 18 with +38.7%, and then +0.7%. Third was number 14 with +25.5%, and then +23%: luck can come twice. 23 coins were ahead after year one, 27 were behind, and three were above 20 per cent.
+**Our run.** The rule was fixed before the first flip. Number 30 won year one with +44.4%. In year two it lost 1.25% and came joint 23rd out of fifty. Second was number 18 with +38.7%, and then +0.7%. Third was number 14 with +25.5%, and then +23%: luck can come twice. 23 coins were ahead after year one, 27 were behind, and three were above 20 per cent.
 
 **Two thousand repeats, the middle one of each:**
 

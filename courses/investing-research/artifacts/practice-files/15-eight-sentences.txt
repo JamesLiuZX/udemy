@@ -1,0 +1,25 @@
+EIGHT SENTENCES, TWO DOORS
+Real sentences, word for word, from public pages. Read on 24 December 2026.
+
+There are two ways to let an AI into an account at Interactive Brokers (IBKR).
+DOOR 1   The AI writes a draft. Nothing happens until you open it at the broker and send it yourself.
+DOOR 2   The AI trades by itself, with a part of the money that you have set aside for it.
+
+Which door does each sentence belong to? Write 1 or 2 in front of it.
+
+___  A. "Claude never submits orders directly to the market."
+___  B. "... AI can place orders for you without requiring confirmation."
+___  C. "An instruction is not an order."
+___  D. "IBKR will treat those orders as if you submitted them yourself."
+___  E. "IBKR will not warn you if something looks risky or unintended, or if there are losses in the AI Partition."
+___  F. "Instructions are never submitted to the market on their own, and they expire automatically after 7 days if you do not act on them."
+___  G. "If you leave a guardrail blank, no limit applies."
+___  H. "It does not cancel orders that are already pending or partially filled, so check your open orders afterward."
+
+THE HARDER ONE
+Two of the eight seem to say the opposite of each other. Which two? And why are both true?
+
+THE ONE WITHOUT AN ANSWER SHEET
+Where would you stop: in front of both doors, behind the first, or behind the second? One line, with your reason.
+
+Independent. Not made, sponsored or approved by any company named here.

@@ -1,0 +1,8 @@
+holding,type,value_usd,trading_currency,yearly_fee_pct,share_in_company_n_pct,share_in_tech_pct
+Fund A World Shares,ETF,20000,USD,0.20,5,
+Fund B US Technology,ETF,9000,USD,0.60,10,100
+Company N Chips,Share,6000,USD,,100,100
+Company S Singapore Bank,Share,5000,SGD,,0,0
+Fund C Active Asia,Fund,4000,USD,1.75,0,30
+Fund D Short Bonds,ETF,3500,USD,0.15,0,0
+Cash,Cash,2500,SGD,,0,0

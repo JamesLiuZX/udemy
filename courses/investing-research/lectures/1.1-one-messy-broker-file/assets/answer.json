@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/portfolio-check/runs.jsonl",
+ "test": "portfolio-check",
+ "arm": "plain",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 9.2,
+ "text": "**Your holdings are worth about S$126,066. About S$34,823 (27.6%) is in the six companies, and a 30% fall in them would cost you about S$10,447.**\n\n| Where the six-company money sits | S$ |\n|---|---|\n| World Index Fund (22.05% of the fund) | 8,744 |\n| US Index Fund (30.28%) | 7,950 |\n| US Tech 100 Fund (34.80%) | 6,555 |\n| Apple held directly | 11,573 |\n| **Total** | **34,823** |\n\n**Adjustments to the export**\n- **Duplicate row:** Asia Income Fund (C-40817) appears twice with the same reference, so I counted it once. Counting it twice would add S$10,140.\n- **Pence:** Harrow Lane is priced in GBp, so its 38,480 is £384.80 (about S$662), not £38,480.\n\n**Limits**\n- The fund weights are dated 30 September (Nasdaq-100) and 30 November, so today's exposure will differ somewhat.\n- Property Income Trust was last priced on 30 June (S$3,920), so check its current value.\n- I assumed the Asia Income Fund holds none of the six, as I have no fact sheet for it.\n- The loss assumes all other holdings and exchange rates stay unchanged.\n\nRESULT total=126066 share=27.6% loss=10447"
+}

@@ -66,7 +66,8 @@ and is often shared: prefix heavy commands with `nice -n 5`, use `--workers 2`, 
 Your own voice beats any synthetic one, and Udemy's reviewers and YouTube's rules both prefer it. You need a quiet room, a phone or a USB
 microphone, and no editing at all:
 
-1. Open the script and read it aloud, passage by passage. Fluffed a line? Pause, say it again, go on. Skip what you like and record it later.
+1. Open "Read every word" under the piece on the review page or in the classroom, and press **Read it aloud**: one passage at a time in large type, with the waits and the odd pronunciations
+   (`studio/gallery/aloud.html`; space or a tap goes on). Fluffed a line? Pause, say it again, go on. Skip what you like and record it later.
 2. Put the files in `episodes/<slug>/recordings/` (any names; wav, m4a, mp3, or a video: mp4, mov) and run the usual command:
    `$PY studio/audio/voice.py episodes/<slug> --check`. Or name them: `--recorded take1.m4a take2.m4a`.
 

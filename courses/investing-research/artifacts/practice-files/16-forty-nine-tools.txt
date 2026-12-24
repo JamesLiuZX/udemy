@@ -1,0 +1,31 @@
+FORTY-NINE TOOLS
+These are the names of everything that Claude can do through the link to Interactive Brokers.
+Counted on 24 December 2026. New ones arrive. You don't need an account for this.
+
+Mark every tool that could change something, or send something.
+
+create_alert                      get_flow_type                     list_saved_screeners
+create_order_instruction          get_option_data                   preview_screener
+create_saved_screener             get_option_parameters             provide_customer_feedback
+create_watchlist                  get_order_instructions            run_saved_screener
+delete_alert                      get_pa_allocation                 search_contracts
+delete_order_instruction          get_pa_performance_all_periods    search_earnings_insights
+delete_saved_screener             get_price_history                 search_futures
+delete_watchlist                  get_price_snapshot                search_investment_topics
+edit_watchlist                    get_saved_screener                set_alert_status
+get_account_balances              get_screener_asset_classes        update_alert
+get_account_orders                get_screener_capabilities         update_saved_screener
+get_account_positions             get_screener_industries           whats_new
+get_account_summary               get_screener_templates
+get_account_trades                get_screener_themes
+get_alert                         get_theme_details
+get_alerts                        get_watchlist
+get_combo_identifier              get_watchlists
+get_company_connections
+get_company_themes
+get_earnings_insight
+
+THE HARDER ONE
+Which of the others tells you which door is open?
+
+Independent. Not made, sponsored or approved by any company named here.

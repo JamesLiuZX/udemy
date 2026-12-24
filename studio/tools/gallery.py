@@ -234,14 +234,32 @@ section .soft{margin:0;line-height:1.4}.open{background:#ffe45c;padding:12px 14p
 @media(max-width:480px){section{grid-template-columns:minmax(0,1fr)}}"""
 
 
+def aloud(scenes, meta, timing, chapters):
+    """The passages for the reading desk (studio/gallery/aloud.html): what one person reads, in large type. Other voices (@who) and, with me: [...], the scenes of the computer voice stay out."""
+    out, e = [], lambda x: html.escape(str(x), quote=False)
+    said = {s["id"]: s["words"] for s in timing}
+    for s in scenes:
+        n, w = 0, said.get(s["id"], [])
+        for x in re.split(r"\n\s*\n", re.sub(r"\[\[[\w-]+\]\]", " ", "\n".join(s["text"]))):
+            shown = re.sub(r"\[pause [\d.]+\]|\[beat\]", " ", re.sub(r"\{([^|{}]*)\|[^{}]*\}", r"\1", x))
+            k = len(re.sub(r"^\s*@\w+:", "", shown).split())
+            if not k:
+                continue
+            a, b, n = n, n + k, n + k
+            if x.strip().startswith("@") or (meta.get("me") and s["id"] not in meta["me"]):
+                continue
+            h = re.sub(r"\s*(\[pause [\d.]+\]|\[beat\])\s*", " <i>‖</i> ", re.sub(r"\{([^|{}]*)\|([^{}]*)\}", r"\1 <small>(say: \2)</small>", " ".join(e(x).split())))
+            out.append({"c": e(chapters.get(s["id"], "")) if a == 0 else "", "h": h.strip(), "t": round(w[b - 1]["e"] - w[a]["s"], 1) if len(w) >= b else round(k / 2.9, 1)})
+    return out
+
+
 def words(path, name):
-    """What a film or a lecture says, word for word, as a page that can be read and signed off on a telephone."""
+    """What a film or a lecture says, word for word, as a page that can be read and signed off on a telephone, or read aloud into one."""
     f = ROOT / path
     raw, meta, scenes = gate.parse(f)
     e = lambda x: html.escape(str(x), quote=False)
-    at = {}
-    if (f.parent / "build/timing.json").exists():
-        at = {s["id"]: s["start"] for s in json.loads((f.parent / "build/timing.json").read_text(encoding="utf-8"))["scenes"]}
+    timing = json.loads((f.parent / "build/timing.json").read_text(encoding="utf-8"))["scenes"] if (f.parent / "build/timing.json").exists() else []
+    at = {s["id"]: s["start"] for s in timing}
     src, chapters = meta.get("sources") or {}, meta.get("chapters") or {}
     no, out, count = {k: i for i, k in enumerate(src, 1)}, [], 0
     slot = lambda x: re.sub(r"\[INSTRUCTOR-INPUT:\s*(.*?)\]", r"\1", x, flags=re.S)
@@ -260,10 +278,12 @@ def words(path, name):
     link = lambda v: f' <a href="{html.escape(v["url"])}" target="_blank" rel="noopener">{e(v["url"].split("//")[-1].split("/")[0])}</a>' if v.get("url") else ""
     rows = "".join(f"<li>{e(slot(v.get('what', '')) if isinstance(v, dict) else v)}{link(v) if isinstance(v, dict) else ''}</li>" for v in src.values())
     where = f"https://github.com/JamesLiuZX/udemy/blob/main/{path}"
+    say, yours = aloud(scenes, meta, timing, chapters), sum(n.startswith("james:") for s in scenes for n in s["notes"])
+    desk = (ROOT / "studio/gallery/aloud.html").read_text(encoding="utf-8").replace("/*PASSAGES*/[]", json.dumps(say, ensure_ascii=False).replace("</", "<\\/")).replace("/*OPEN*/0", str(yours)).replace("/*KEY*/'aloud'", json.dumps(f"aloud.{name}")) if say else ""
     page = (f'<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(meta.get("title", name))}</title>'
             f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@450;700;800&display=swap"><style>{WORDS_CSS}</style></head><body><main><h1>{e(meta.get("title", name))}</h1>'
-            f'<p class="soft">{count:,} words, every one that is spoken. {len(src)} sources stand at the end.</p>{"".join(out)}<section><b></b><div><h2>Sources</h2><ol>{rows}</ol></div></section>'
-            f'<section><b></b><div><h2>To sign it</h2><p>If every line is true and you stand behind it, change <b>verified: false</b> to <b>verified: true</b> at the top of <a href="{where}" target="_blank" rel="noopener">the script</a>. Nobody else may do that, Claude included.</p></div></section></main></body></html>')
+            f'<p class="soft">{count:,} words, every one that is spoken. {len(src)} sources stand at the end.</p>{f'<button class="aloud">Read it aloud</button>' if say else ""}{"".join(out)}<section><b></b><div><h2>Sources</h2><ol>{rows}</ol></div></section>'
+            f'<section><b></b><div><h2>To sign it</h2><p>If every line is true and you stand behind it, change <b>verified: false</b> to <b>verified: true</b> at the top of <a href="{where}" target="_blank" rel="noopener">the script</a>. Nobody else may do that, Claude included.</p></div></section></main>{desk}</body></html>')
     dst = OUT / "read" / f"words-{name}.html"
     dst.parent.mkdir(parents=True, exist_ok=True)
     if not dst.exists() or dst.read_text(encoding="utf-8") != page:
