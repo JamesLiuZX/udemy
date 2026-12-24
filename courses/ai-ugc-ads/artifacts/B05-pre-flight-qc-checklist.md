@@ -44,7 +44,7 @@ qualified advice where a claim or a rule is in doubt.
 
 | Category | What it looks like | Where you learned the fix |
 | --- | --- | --- |
-| Claims overreach | A number, an outcome or a medical claim nobody can defend | Lecture 6.2 |
+| Claims overreach | A number, an outcome or a medical claim nobody can defend, or a customer's story that no customer told | Lectures 6.2 and 4.2 |
 | Rights gap | An unlicensed voice, face or piece of music behind the ad | Lectures 4.1 and 6.4 |
 | Brand or product drift | The product on screen is not quite the real one | Lectures 3.3 and 4.4 |
 | Missing disclosure | AI-generated or AI-edited content shipped without a label a platform requires | Lecture 6.3 |

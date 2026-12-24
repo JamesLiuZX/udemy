@@ -15,6 +15,16 @@ stay open until a human closes them, plus the pipeline-side dictionary gap
 noted below. Nothing in this report is a defect the pipeline should have
 caught and didn't.
 
+**Changed on 24 December 2026, after a check of the law.** The course called its
+winning ad a "raw testimonial" and let an AI actor perform it. In the United
+States a business may not write a testimonial from a customer who doesn't exist
+(16 CFR 465.2, in force since 21 October 2024). The ad itself only says "your
+shift", so its words stay. New: the variant is called "the raw moment" (0.4),
+lecture 4.2 has a slide "Your shift, or my shift?" with the rule, the nurse in
+2.3's last hook has to be a real one, and B02 and B05 have a line each. The
+videos of 0.4, 2.3 and 4.2 at the tag `mp4/af_heart-2026-09-02` still say the old
+words: render these three again before anybody sees them.
+
 ---
 
 ## 1. Per-section status

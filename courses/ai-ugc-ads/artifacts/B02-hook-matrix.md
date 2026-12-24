@@ -88,6 +88,7 @@ attempt at a rung you carry traffic on, or for a pattern interrupt:
 | The moment test | Does it name a real moment a real customer recognises instantly (a specific hour, a specific situation)? |
 | The number test | If it contains a number, is that number in your product truth with its source? |
 | The one-rung test | Is it aimed at exactly one rung, or at everyone? |
+| The whose-voice test | Does anyone say what the product did for "me"? Then it needs a real customer, her own words and her permission in writing. An actor or an avatar may say "your shift", never "my shift" (lecture 4.2). |
 | The claims test | Does it stay inside your claims boundary, with no outcome promise, no endorsement you do not hold, and no invented statistic? |
 
 A line like "You deserve comfort" is true of almost every product ever sold, so it
