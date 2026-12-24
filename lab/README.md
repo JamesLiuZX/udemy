@@ -54,7 +54,7 @@ a column "something else is wrong" that was only a number until we had the sente
 
 **How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
 Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat.
-The exceptions are second messages (some runs in `bad-news`, `hard-replies`, `stairs`, `numbers-first` and `own-mistake`): there the chat goes on from a saved answer, word for word.
+The exceptions are second messages (some runs in `bad-news`, `hard-replies`, `stairs`, `numbers-first`, `own-mistake` and `tutor-card`): there the chat goes on from a saved answer, word for word.
 One test cuts a long text into parts (`forty-pages`): there, one answer is five messages. The runs go
 through the Claude Code command line at medium effort, not through the Claude app, so the app may behave a little differently.
 Models are the ones current on the day in the folder's plan. Repeat the tests later and you will get other numbers.

@@ -13,7 +13,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds almost 5,000 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds about 6,000 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 

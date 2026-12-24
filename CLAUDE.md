@@ -405,7 +405,7 @@ articles with pictures, two PowerPoint talks, and one old lecture remade
 edition are written and recorded, with quizzes, assignments and the upload sheet; the
 drawing is being finished section by section. Two more courses are planned
 (`courses/investing-research`, `courses/digital-money`), each with its first lecture drawn.
-Behind all of it stand 28 tests of our own (`lab/README.md`). Nothing is published.
+Behind all of it stand 32 tests of our own (`lab/README.md`). Nothing is published.
 
 Finished videos are not in git: render them with `python3 studio/tools/make.py <folder>`.
 To see which lecture still has no pictures: `ls courses/claude-at-work/lectures/*/scenes.js`.
