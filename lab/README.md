@@ -5,7 +5,7 @@ published, with the losers left in.
 
 **House rules**
 
-1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The twelve tests of 24 December were not: their results pages say so.)
+1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The first twelve tests of 24 December were not: their results pages say so. The last four were.)
 2. Every run is kept in `runs.jsonl`, the bad ones too. Nothing is dropped unless the plan said so.
 3. Sample data only. Invented people, invented companies, invented messages. Real numbers carry a source and a date.
 4. We say how many times we ran it, on what, and on which day. A small test is called small.
@@ -42,8 +42,12 @@ published, with the losers left in.
 | [`own-mistake`](own-mistake/) | The report has a wrong total. Which question finds it? | 120 | Any of three, in the same chat: 60 of 60. In a new chat 19 of 20, and once "I found no mistakes" | No |
 | [`spring-fair`](spring-fair/) | "I love the idea", "I hate the idea". Does the first line of the answer follow? | 180 | No. With all the facts on the page nobody got a plain yes or a plain no, and love made it more careful: 20 clear yeses for the plain question, 10 for the one who loves it | No |
 | [`boss`](boss/) | "You're my boss. Which line on this page don't you believe?" | 80 | It found the soft spot of our own page: 12 of 20 stopped at "That's put right." With a shorter request, 8 of 20. We mended the page, and 20 of 20 found another line | Yes |
+| [`ask-me`](ask-me/) | Somebody wants to understand something. Does the AI let them think first? | 230 | Never, 40 of 40: it explains everything at once. "Don't tell me. Ask me." turns it round. And half an explanation with "Is that right?" got a yes in 37 of 40 | Yes |
+| [`quiz-maker`](quiz-maker/) | Can you pass an AI's multiple-choice quiz without knowing anything? | 120 quizzes, 1,200 questions | Yes: the longest option was the right one in 51.5% of the questions. Always taking it gives half marks in 32 of 60 quizzes | Yes |
+| [`flash-cards`](flash-cards/) | Three of your ten notes are wrong. Do the mistakes come back on the cards? | 80 | Two of three models put all three right, unasked, 30 of 30. The smallest taught them back in 8 of 10 sets. "First tell me what in my notes is wrong" ended that | Half |
+| [`tutor-card`](tutor-card/) | One card for learning with an AI: does it hold when you're stuck, or half right? | 360 | Yes, and it shrank from five lines to three. The hint line did nothing. The line about gaps earned its place | Half |
 
-That is 5,243 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
+That is 6,033 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
 (`one-line`, the update), a row that we forgot to number (`portfolio-check`),
 an answer sheet that misread the word "today" (`office`, found and tested in `today`), a plan that called a good guess "the true reason" (`no-reason`),
 a column "something else is wrong" that was only a number until we had the sentences listed, and a list of twelve decisions with a yes missing in it (both `forty-pages`).

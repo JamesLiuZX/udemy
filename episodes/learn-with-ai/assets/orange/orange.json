@@ -1,0 +1,144 @@
+{
+ "el": 18.0,
+ "lean": 23.44,
+ "places": {
+  "london": [
+   51.5,
+   -90.0
+  ],
+  "sydney": [
+   -33.87,
+   61.29999999999999
+  ]
+ },
+ "stand-june": {
+  "src": "stand-june.webp",
+  "fw": 888,
+  "fh": 1140,
+  "spin": 0,
+  "R": 240,
+  "centre": [
+   544.8,
+   540.3
+  ],
+  "foot": [
+   334.8,
+   1053.9
+  ],
+  "light": [
+   1,
+   0,
+   0
+  ]
+ },
+ "stand-december": {
+  "src": "stand-december.webp",
+  "fw": 888,
+  "fh": 1140,
+  "spin": 0,
+  "R": 240,
+  "centre": [
+   544.8,
+   540.3
+  ],
+  "foot": [
+   334.8,
+   1053.9
+  ],
+  "light": [
+   -1,
+   0,
+   0
+  ]
+ },
+ "stand-day": {
+  "src": "stand-day.webp",
+  "fw": 888,
+  "fh": 1140,
+  "spin": 0,
+  "R": 240,
+  "centre": [
+   544.8,
+   540.3
+  ],
+  "foot": [
+   334.8,
+   1053.9
+  ],
+  "light": null
+ },
+ "hero": {
+  "src": "hero.webp",
+  "fw": 1221,
+  "fh": 1568,
+  "spin": 8,
+  "R": 330,
+  "centre": [
+   749.1,
+   743.2
+  ],
+  "foot": [
+   460.3,
+   1449.4
+  ],
+  "light": null
+ },
+ "hero-plain": {
+  "src": "hero-plain.webp",
+  "fw": 1221,
+  "fh": 1568,
+  "spin": 40,
+  "R": 330,
+  "centre": [
+   749.1,
+   743.2
+  ],
+  "foot": [
+   460.3,
+   1449.4
+  ],
+  "light": null
+ },
+ "lamp-on": {
+  "src": "lamp-on.webp",
+  "fw": 408,
+  "fh": 768,
+  "R": 240,
+  "bulb": [
+   204.0,
+   201.4
+  ],
+  "foot": [
+   204.0,
+   715.0
+  ]
+ },
+ "lamp-off": {
+  "src": "lamp-off.webp",
+  "fw": 408,
+  "fh": 768,
+  "R": 240,
+  "bulb": [
+   204.0,
+   201.4
+  ],
+  "foot": [
+   204.0,
+   715.0
+  ]
+ },
+ "torch": {
+  "src": "torch.webp",
+  "fw": 390,
+  "fh": 754,
+  "R": 260,
+  "bulb": [
+   195.0,
+   132.6
+  ],
+  "foot": [
+   195.0,
+   717.6
+  ]
+ }
+}
