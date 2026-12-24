@@ -8,11 +8,14 @@
 //   options: --fps 60  --scale 2 (4K)  --format 9:16  --theme name  --scenes file.js  --timing file.json
 //            --out file  --workers 4  --crf 17  --audio build/mix.wav | none  --draft (15 fps, fast encode)
 //            --blur 16 (moments per frame in fast moves; --blur 0 turns motion blur off)   --every (photograph every frame, even when nothing moved)
+//            --fresh (forget the finished pieces of a render that was cut off; without it they are used again when nothing they were made from has changed)
+//            --resume (use them again in any case)
+//            --redo a,b (only these scenes are made again; the rest is cut out of the finished film, frame for frame, without a new encoding)
 //            --nocanvas (average photographs in ffmpeg instead of moments in a canvas: slower, for an old browser)
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os';
 import { createRequire } from 'node:module';
-import { serve, ROOT } from './server.mjs';
+import { serve, mark, ROOT } from './server.mjs';
 
 const require = createRequire(import.meta.url);
 let chromium;
@@ -76,7 +79,7 @@ async function main() {
   const abs = path.join(ROOT, dir), build = path.join(abs, 'build'); fs.mkdirSync(build, { recursive: true });
   const slug = path.basename(dir);
   const timing = JSON.parse(fs.readFileSync(path.join(abs, o.timing && o.timing !== true ? o.timing : 'build/timing.json')));
-  const { server, url: base } = await serve();
+  const { server, seen, url: base } = await serve();
   const url = episodeUrl(base, dir, o);
   const scale = +(o.scale || 1), workers = +(o.workers || Math.min(4, os.cpus().length));
   const probe = await launch(scale);
@@ -139,33 +142,62 @@ async function main() {
   const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? (heavy(a) ? Math.min(N, 6) : N) : 1 })).filter(j => j.b > j.a), parts = [];
   const clampTo = (t, f) => { const s = info.scenes.find(x => f / fps >= x.start && f / fps < x.end); if (!s || soft.some(([a, b]) => f / fps >= a - 0.02 && f / fps <= b + 0.02)) return Math.max(0, t); return Math.min(s.end - 1e-4, Math.max(s.start, t)); };
   const tag = o.out && o.out !== true ? path.basename(o.out, '.mp4') : slug + (o.draft ? '-draft' : '');
-  const tmp = path.join(build, `chunks-${tag}`); fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
-  let done = 0; const total = f1 - f0, began = Date.now(), problems = new Set();
-  const next = [...jobs];
-  await Promise.all(Array.from({ length: Math.min(workers, jobs.length) }, async () => {
-    const browser = await launch(scale);
-    const page = await openPage(browser, url, W, H, scale), canvas = !o.nocanvas && await intoCanvas(page, scale), fmt = { format: 'png', optimizeForSpeed: true };
+  const tmp = path.join(build, `chunks-${tag}`), made = path.join(tmp, 'made.json');
+  // A render that was cut off goes on where it stopped: a finished piece counts when it has all its frames and every file that it was made from is still the same.
+  const deal = JSON.stringify([W, H, fps, scale, N, o.crf || 0, o.draft || 0, o.preset || 0, o.nocanvas || 0, jobs]), from = () => { try { return JSON.parse(fs.readFileSync(made)); } catch { return null; } }, old = from();
+  const same = !o.fresh && (o.resume || !!old && old.deal === deal && Object.entries(old.files).every(([p, m]) => { try { return mark(fs.readFileSync(p)) === m; } catch { return false; } }));
+  const piece = job => path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`), frames = f => { try { return +execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().replace(/,$/, ''); } catch { return 0; } };
+  const redo = typeof o.redo === 'string' && o.redo.split(','), film = path.join(build, tag + '.mp4');
+  if (redo) for (const id of redo) if (!info.scenes.some(s => s.id === id)) throw new Error('--redo: there is no scene ' + id);
+  if (redo ? !fs.existsSync(tmp) : !same) fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
+  // Every piece begins with a key frame, so the pieces that stay can be taken out of the finished film packet by packet.
+  if (redo) for (const j of jobs) {
+    if (redo.includes(info.scenes.find(s => (j.a + 0.5) / fps < s.end)?.id)) { if (!o.resume) fs.rmSync(piece(j), { force: true }); continue; } if (frames(piece(j)) === j.b - j.a) continue;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String((j.a + 0.4) / fps - t0), '-i', film, '-map', '0:v', '-frames:v', String(j.b - j.a), '-c:v', 'copy', '-video_track_timescale', '90000', piece(j)], { stdio: 'inherit' });
+    if (frames(piece(j)) !== j.b - j.a) throw new Error(`--redo: piece ${j.i} could not be cut out of ${film}`);
+  }
+  const next = jobs.filter(j => !((same || redo) && fs.existsSync(piece(j)) && frames(piece(j)) === j.b - j.a)); for (const j of jobs) parts[j.i] = piece(j);
+  const total = next.reduce((a, j) => a + j.b - j.a, 0), began = Date.now(), problems = new Set(); let done = 0, alive = Math.min(workers, next.length);
+  if (next.length < jobs.length) console.log(`  ${jobs.length - next.length} of ${jobs.length} pieces were finished before: ${total} frames to go`);
+  const nap = ms => new Promise(ok => setTimeout(ok, ms)), dead = /crash|closed|disconnect|timeout|timed out|ffmpeg exit null|ECONNRESET|Failed to launch/i;
+  await Promise.all(Array.from({ length: alive }, async () => {
+    let browser, page, canvas; const fmt = { format: 'png', optimizeForSpeed: true };
+    const open = async () => { browser = await launch(scale); page = await openPage(browser, url, W, H, scale); canvas = !o.nocanvas && await intoCanvas(page, scale); };
+    const shut = () => Promise.race([Promise.resolve(browser?.close()).catch(() => {}), nap(5000)]);
     const picture = async times => {                                            // one finished frame through the canvas
       if (!await page.evaluate(x => __blur(x), times) && page.last?.key === 'cv' && !o.every) { reused++; return page.last.buf; }
       const buf = Buffer.from((await page.cdp.send('Page.captureScreenshot', { captureBeyondViewport: false, ...fmt })).data, 'base64'); page.last = { key: 'cv', buf }; return buf;
     };
-    for (let job; (job = next.shift());) {
-      const file = path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`), many = canvas ? 1 : job.n; parts[job.i] = file;
+    const make = async job => {
+      const file = piece(job), many = canvas ? 1 : job.n; let mine = 0;
       await page.evaluate(([a, b]) => __prepare(a, b), [job.a / fps, job.b / fps]);
       const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'png', '-framerate', String(fps * many), '-i', '-', '-an',
         '-vf', (many > 1 ? `format=gbrp,tmix=frames=${many},select='eq(mod(n\\,${many})\\,${many - 1})',setpts=N/(${fps}*TB),` : '') + 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p', '-r', String(fps),
         '-c:v', 'libx264', '-preset', o.draft ? 'veryfast' : (o.preset || 'medium'), '-crf', String(o.crf || (o.draft ? 24 : 17)), '-tune', 'animation', '-threads', '2',
         '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-g', String(fps * 2), '-video_track_timescale', '90000', file], { stdio: ['pipe', 'inherit', 'inherit'] });
-      const closed = new Promise((ok, no) => ff.on('close', c => c ? no(new Error('ffmpeg exit ' + c)) : ok()));
-      for (let f = job.a; f < job.b; f++) {
-        const times = job.n === 1 ? [f / fps] : Array.from({ length: job.n }, (_, k) => clampTo((f + ((k + 0.5) / job.n - 0.5) * 0.5) / fps, f));
-        for (const one of canvas ? [times] : times.map(x => [x])) { const buf = canvas ? await picture(one) : await shot(page, one[0], fmt); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); }
-        if (++done % 300 === 0) console.log(`  ${done}/${total} frames  ${(done / ((Date.now() - began) / 1000)).toFixed(1)} fps`);
+      const closed = new Promise((ok, no) => ff.on('close', c => c === 0 ? ok() : no(new Error('ffmpeg exit ' + c)))); closed.catch(() => {}); ff.stdin.on('error', () => {});
+      try {
+        for (let f = job.a; f < job.b; f++) {
+          const times = job.n === 1 ? [f / fps] : Array.from({ length: job.n }, (_, k) => clampTo((f + ((k + 0.5) / job.n - 0.5) * 0.5) / fps, f));
+          for (const one of canvas ? [times] : times.map(x => [x])) { const buf = canvas ? await picture(one) : await shot(page, one[0], fmt); if (!ff.stdin.write(buf)) await Promise.race([new Promise(r => ff.stdin.once('drain', r)), closed]); }
+          mine++; if (++done % 300 === 0) console.log(`  ${done}/${total} frames  ${(done / ((Date.now() - began) / 1000)).toFixed(1)} fps`);
+        }
+        ff.stdin.end(); await closed;
+        for (const e of await page.evaluate(() => [...new Set([...__errors, ...__sceneErrors()])])) problems.add(e);
+      } catch (e) { done -= mine; ff.kill('SIGKILL'); throw e; }
+      fs.writeFileSync(made, JSON.stringify({ deal, files: Object.fromEntries(seen) }));
+    };
+    await open(); let count = 0;
+    for (let job; (job = next.shift());) {
+      if (count && count % 12 === 0) { await shut(); await open(); } count++;                    // a fresh browser now and then: 3D scenes leave memory behind
+      for (let go = 1; ; go++) {
+        try { await make(job); break; } catch (e) {                                              // a browser that dies (no memory left, for example) is replaced, and only its piece is made again
+          if (!dead.test(e.message)) throw e; await shut(); console.log(`  a browser was lost at piece ${job.i} (${e.message.split('\n')[0].slice(0, 80)}), attempt ${go}`);
+          if (go >= 4) { if (alive > 1) { alive--; next.unshift(job); return; } throw e; } await nap(4000 * go); try { await open(); } catch (x) { if (!dead.test(x.message)) throw x; await nap(8000); await open(); }
+        }
       }
-      ff.stdin.end(); await closed;
-      for (const e of await page.evaluate(() => [...new Set([...__errors, ...__sceneErrors()])])) problems.add(e);
     }
-    await browser.close();
+    await shut();
   }));
   server.close();
   const list = path.join(tmp, 'list.txt'); fs.writeFileSync(list, parts.filter(Boolean).map(p => `file '${p}'`).join('\n'));
