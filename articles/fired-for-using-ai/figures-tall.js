@@ -27,7 +27,7 @@ export default film({ theme: 'swiss', ground: { 'fig-cases': PAPER, 'fig-twins':
       ['Sydney*: at least 17 emails to managers', 'He kept refusing to accept the findings.'],
     ], all = [...won, ...lost], S = { bold: squeeze(all.map(q => q[0]), W, 46, { wt: 780 }), plain: squeeze(all.map(q => q[1]), W, 44, { wt: 480 }) };
 
-    headline(s, 'Eight fired after using AI.', L, 36, W, 52); headline(s, 'What decided it?', L, 118, undefined, 84, { S: 109 });
+    headline(s, 'Eight fired after using AI.', L, 36, W, 52); headline(s, 'What decided it?', L, 118, W, 84);
     verdict(g, 230, 520, BLUE, 'The worker won', won, S); verdict(g, 750, 520, DARK, 'The employer won', lost, S);
     { const f = '* From news reports. Found later: seven more, one won.'; line(g, f, L, 1325, 44, { S: squeeze([f], W, 44) }); }
   },

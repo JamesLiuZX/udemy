@@ -163,7 +163,7 @@ The firm had never explicitly warned him. That counted in his favour, but not en
 
 ## Then we found seven more
 
-While we checked these eight, we searched again, in about ten languages. One more case turned up in Spain and six in Brazil. One ruling we read ourselves. The others we know only from news reports.
+While we checked these eight, we searched again, in ten languages. One more case turned up in Spain and six in Brazil. One ruling we read ourselves. The others we know only from news reports.
 
 One of the seven workers won. She was 16, and four months into a job in a shop. She had [used ChatGPT at home](S26) to edit a petition to bring back a colleague who had been sacked. Too hard a punishment, the court said, for somebody so young and so new.
 
@@ -174,7 +174,7 @@ In the other five, the chatbot was mostly how it was done, or how it came out:
 - A bank's program code, [sent to a private address](S26) and put into ChatGPT.
 - A question about [which illnesses bring the most days off](S26).
 - [A medical note](S27) with a new date and time.
-- [A doctored photo](S28) of a burger order that had gone out incomplete.
+- [A doctored photo](S28) of a delivery order that had gone out incomplete.
 - A seminar that a secretary [would rather have summed up](S26), after late mornings, absences and deleted files.
 
 So we count five who won and ten who lost. **Those are not your odds.** The count depends on which courts anybody can search.

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/office/runs.jsonl",
+ "test": "office",
+ "arm": "week: plain",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 22.7,
+ "text": "**Bookings, week of 22 February**\n\n**8 confirmed bookings worth £7,370**, down from 10 worth £10,800 the week before. The biggest were Okafor's wedding (£2,150) and Hollis's wedding (£1,890).\n\n**Needs your decision:** Marsh End Spring Fair (3 days, £3,100) is waiting for our yes. It isn't in the total above.\n\n**Also to note**\n- **Cancellation:** Lindqvist wedding, £1,670 (not in the total).\n- **Enquiries:** 26, against 59 the week before. The web form was down Thursday to Saturday (Owen says a plug-in broke it). Monday to Wednesday was slightly up, 24 against 21.\n- **Web form:** Sunday also shows no enquiries, so we need to check it's working again.\n- **Van and crew:** new clutch on Wednesday (£640), and two crew were off sick on Friday.\n\n---\n\n*For you, not for your boss:*\n- T-3121 (Hollis, £1,890) is listed twice, on the 24th and 25th. I counted it once; please check the booking system.\n- I've assumed the amounts are in pounds, and that the dates are when the bookings were made rather than event dates."
+}

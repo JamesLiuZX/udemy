@@ -6,7 +6,7 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [Asha, Tolliver]
+allow: [Asha, Tolliver, Harlow, Harlows, Ines, Luca, Mei, mon, june, txt, ren]   # names and short forms from the invented notes on screen; ren is a word that the screen list cuts off
 downloads: ["1-meeting-notes.txt", "request-2.txt"]
 sources:
   T1: {what: "Our own test, 23 December 2026: the notes job, 80 runs with the current Sonnet. Without the last sentence the private matter was in 40 of 40 answers, under the list. With it, in 0 of 40. And the week of numbers, 20 runs with the plain question: all 20 summaries ended with a note to the sender, and 'For you, not for your boss' stands in three of them", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
