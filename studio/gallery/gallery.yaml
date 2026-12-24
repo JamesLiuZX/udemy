@@ -96,7 +96,7 @@ clips:
   - {id: page-nine, name: "The page we kept back", note: "Points to film 4", video: episodes/short-page-nine/build/short-page-nine.mp4, script: episodes/short-page-nine/script.md, poster: 2, height: 1200}
   - {id: your-boss, name: "Let the AI be your boss first", note: "Points to lecture 11.2 and to the article on the pay rise", video: episodes/short-your-boss/build/short-your-boss.mp4, script: episodes/short-your-boss/script.md, poster: 2, height: 1200}
 
-classroom:                                 # the address of the private page that studio/tools/classroom.py makes: the whole course stands there
+classroom: https://claude.ai/artifact/VWmeqobomsdHvNCTvm7Js4      # the private page that studio/tools/classroom.py makes: the whole course stands there
 lectures:
   - {id: promo, name: "The promo", note: "70 seconds. In the finished one, you say this on camera", video: courses/claude-at-work/promo/build/promo.mp4, script: courses/claude-at-work/promo/script.md, poster: 3}
 
