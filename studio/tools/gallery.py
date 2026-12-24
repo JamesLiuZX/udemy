@@ -62,24 +62,25 @@ def board(src, dst, rate):
     tmp.replace(dst)
 
 
-def film(src, name, height=720, tries=(23, 27), most=LIMIT, lesson=False):
-    """A small copy that every browser plays. Tries good quality first and only squeezes when the file would be too big."""
+def film(src, name, height=720, tries=(23, 27), most=LIMIT, lesson=False, mb=None):
+    """A small copy that every browser plays. Tries good quality first and only squeezes when the file would be too big.
+    mb: the size that this one may have (a row's own wish in gallery.yaml: the page holds 256 MiB in all)."""
     src = ROOT / src
     if not src.exists():
         missing.append(str(src.relative_to(ROOT)))
         return None
-    dst = OUT / "media" / f"{name}.mp4"
-    if not fresh(src, dst):
+    dst, most = OUT / "media" / f"{name}.mp4", mb * 1e6 if mb else most
+    if not fresh(src, dst) or (mb and dst.stat().st_size > most * 1.06):
         dst.parent.mkdir(parents=True, exist_ok=True)
         long, tmp = probe(src), dst.with_suffix(".part.mp4")
         rate = int(min(2600e3, (most * 8 / long - 112e3) * 0.96)); heavy = src.stat().st_size * 8 / long > 4e6
         if lesson:      # a white board
-            board(src, tmp2 := dst.with_suffix(".lesson.mp4"), 250e3); tmp2.replace(tmp); tries = ()
-        elif heavy:     # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
-            rate, log = int(min(1900e3, (most * 8 / long - 88e3) * 0.97)), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
+            board(src, tmp2 := dst.with_suffix(".lesson.mp4"), min(250e3, (most * 8 / long - 52e3) * 0.98)); tmp2.replace(tmp); tries = ()
+        elif heavy or mb:     # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
+            rate, log = int(min(1900e3, (most * 8 / long - 88e3) * 0.97)), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"{'hqdn3d=4:3:6:6,' if heavy else ''}scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
                 "-tune", "animation", "-b:v", rate, "-maxrate", max(rate * 5, 1500e3), "-bufsize", 6e6, "-pix_fmt", "yuv420p", "-passlogfile", log]
             run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null"); run(*head, "-pass", 2, "-c:a", "aac", "-b:a", "88k", "-movflags", "+faststart", tmp); [q.unlink() for q in dst.parent.glob(dst.stem + ".pass*")]
-        for crf in () if heavy else tries:
+        for crf in () if heavy or mb else tries:
             run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", crf,
                 "-maxrate", rate, "-bufsize", rate * 4, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", tmp)
             if tmp.stat().st_size <= most:
@@ -293,7 +294,7 @@ def words(path, name):
 
 def moving(kind, x):
     """A film, a lecture or an opener: the small copy, a still picture and what the list says about it."""
-    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), most=9e6 if kind == "look" else LIMIT, lesson=kind == "lecture")      # one page holds 256 MiB in all
+    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), most=9e6 if kind == "look" else LIMIT, lesson=kind == "lecture", mb=x.get("mb"))      # one page holds 256 MiB in all
     out = {k: v2 for k, v2 in x.items() if k not in ("video", "poster", "still", "script", "thumbs", "height")}
     if x.get("script") and (ROOT / x["script"]).exists():
         m = front(x["script"])

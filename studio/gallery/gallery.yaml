@@ -2,10 +2,10 @@
 date: "24 December 2026"
 
 looks:
-  - {id: marker, name: "Marker", video: episodes/looks/build/marker.mp4, colours: ["#fdfdfc", "#17191e", "#1d62c9", "#d64a2a"], good: "Explaining and teaching. Drawn by hand, quick to follow, and nobody else in finance looks like it.", cost: "The fastest to make. Used for the course and film 4."}
-  - {id: swiss, name: "Swiss", video: episodes/looks/build/swiss.mp4, colours: ["#f6f5f1", "#111318", "#2447d6", "#e4502a"], good: "Contracts, news and numbers. Large type, hard edges, quick cuts.", cost: "Fast to make. Used for film 5."}
-  - {id: ledger, name: "Ledger", video: episodes/looks/build/ledger.mp4, colours: ["#dce6db", "#16231b", "#1c5c8c", "#c0391f"], good: "Money, records and history. It looks like the inside of an old share register.", cost: "Slower: engraved objects and real old documents. Used for film 2."}
-  - {id: miniature, name: "Miniature", video: episodes/looks/build/miniature.mp4, colours: ["#dfe8ee", "#2a3440", "#2f6fd0", "#d9612c"], good: "Places and things. A small world on a table, filmed from above.", cost: "The slowest: every object is a 3D render."}
+  - {id: marker, name: "Marker", video: episodes/looks/build/marker.mp4, mb: 3.6, colours: ["#fdfdfc", "#17191e", "#1d62c9", "#d64a2a"], good: "Explaining and teaching. Drawn by hand, quick to follow, and nobody else in finance looks like it.", cost: "The fastest to make. Used for the course and film 4."}
+  - {id: swiss, name: "Swiss", video: episodes/looks/build/swiss.mp4, mb: 3.6, colours: ["#f6f5f1", "#111318", "#2447d6", "#e4502a"], good: "Contracts, news and numbers. Large type, hard edges, quick cuts.", cost: "Fast to make. Used for film 5."}
+  - {id: ledger, name: "Ledger", video: episodes/looks/build/ledger.mp4, mb: 3.6, colours: ["#dce6db", "#16231b", "#1c5c8c", "#c0391f"], good: "Money, records and history. It looks like the inside of an old share register.", cost: "Slower: engraved objects and real old documents. Used for film 2."}
+  - {id: miniature, name: "Miniature", video: episodes/looks/build/miniature.mp4, mb: 3.6, colours: ["#dfe8ee", "#2a3440", "#2f6fd0", "#d9612c"], good: "Places and things. A small world on a table, filmed from above.", cost: "The slowest: every object is a 3D render."}
 
 voices:
   - {id: af_heart, name: "Heart", note: "American, warm. Used in every draft so far", sound: episodes/looks/build/narration.wav}
@@ -37,12 +37,14 @@ trailer:                                  # one minute, first on the channel's p
     name: "From the pieces about work"
     script: episodes/trailer-work/script.md
     video: episodes/trailer-work/build/trailer-work.mp4
+    mb: 5.5
     poster: 3
     when: "On the day the channel opens"
   - id: trailer
     name: "From all five films"
     script: episodes/trailer/script.md
     video: episodes/trailer/build/trailer.mp4
+    mb: 5.5
     poster: 7
     when: "Once the money films are cleared. Then it takes the place of the first one"
 
@@ -59,14 +61,25 @@ films:
     lane: "Career"
     script: episodes/ai-interview/script.md
     video: episodes/ai-interview/build/ai-interview.mp4
+    mb: 27
     poster: 20
     thumbs: [episodes/ai-interview/build/thumbs/thumb-strip.jpg, episodes/ai-interview/build/thumbs/thumb-eye.jpg, episodes/ai-interview/build/thumbs/thumb-start.jpg]
     when: "Week of 4 January. Not before 1 January, because of one line on Colorado's law"
     made: "Printed in two inks. One story told nine ways and a second one twice, marked 360 times by three AI models."
+  - id: learn-with-ai
+    lane: "Learning with AI"
+    script: episodes/learn-with-ai/script.md
+    video: episodes/learn-with-ai/build/learn-with-ai.mp4
+    mb: 25
+    poster: 20
+    thumbs: [episodes/learn-with-ai/build/thumbs/thumb-tell.jpg, episodes/learn-with-ai/build/thumbs/thumb-plates.jpg, episodes/learn-with-ai/build/thumbs/thumb-longest.jpg]
+    when: "Week of 11 January. It needs nobody's permission"
+    made: "A kitchen table in stop motion, with an orange for the Earth. It asks you first, and it asks again at the end."
   - id: one-monday
     lane: "AI at work"
     script: episodes/one-monday/script.md
     video: episodes/one-monday/build/one-monday.mp4
+    mb: 27
     poster: 20
     thumbs: [episodes/one-monday/build/thumbs/thumb-send.jpg, episodes/one-monday/build/thumbs/thumb-words.jpg, episodes/one-monday/build/thumbs/thumb-right.jpg]
     when: "Week of 25 January"
@@ -83,30 +96,34 @@ films:
     lane: "Crypto"
     script: episodes/apple-register/script.md
     video: episodes/apple-register/build/apple-register.mp4
+    mb: 27
     poster: 20
     thumbs: [episodes/apple-register/build/thumbs/thumb-name.jpg, episodes/apple-register/build/thumbs/thumb-owner.jpg, episodes/apple-register/build/thumbs/thumb-boxes.jpg]
     when: "Week of 15 February, once it is cleared"
     made: "Engraved like an old share certificate. Ten thousand dots, and one name on the list."
 
 clips:
+  - {id: longest-answer, name: "Always take the longest answer", note: "Points to film 6 and to the article of the same name", video: episodes/short-longest-answer/build/short-longest-answer.mp4, script: episodes/short-longest-answer/script.md, poster: 4, height: 1200, mb: 3}
+  - {id: is-that-right, name: "Don't ask an AI: is that right?", note: "Points to film 6", video: episodes/short-is-that-right/build/short-is-that-right.mp4, script: episodes/short-is-that-right/script.md, poster: 7, height: 1200, mb: 3}
+  - {id: warmer, name: "Why is it warmer in summer? Four seconds", note: "Points to film 6", video: episodes/short-warmer/build/short-warmer.mp4, script: episodes/short-warmer/script.md, poster: 2, height: 1200, mb: 3}
   - {id: eight-mistakes, name: "Eight mistakes on one page", note: "Points to film 4 and to the article on hidden mistakes", video: episodes/short-eight-mistakes/build/short-eight-mistakes.mp4, script: episodes/short-eight-mistakes/script.md, poster: 9, height: 1200}
   - {id: sunday, name: "What today means on a Sunday", note: "Points to film 4", video: episodes/short-sunday/build/short-sunday.mp4, script: episodes/short-sunday/script.md, poster: 12, height: 1200}
-  - {id: hundred, name: "The answer that asked for a hundred", note: "Points to film 3 and to the article on two spoken answers", video: episodes/short-hundred/build/short-hundred.mp4, script: episodes/short-hundred/script.md, poster: 6, height: 1200}
-  - {id: for-you-only, name: "The line under the list", note: "Points to film 4", video: episodes/short-for-you-only/build/short-for-you-only.mp4, script: episodes/short-for-you-only/script.md, poster: 2, height: 1200}
-  - {id: page-nine, name: "The page we kept back", note: "Points to film 4", video: episodes/short-page-nine/build/short-page-nine.mp4, script: episodes/short-page-nine/script.md, poster: 2, height: 1200}
-  - {id: your-boss, name: "Let the AI be your boss first", note: "Points to lecture 11.2 and to the article on the pay rise", video: episodes/short-your-boss/build/short-your-boss.mp4, script: episodes/short-your-boss/script.md, poster: 2, height: 1200}
+  - {id: hundred, name: "The answer that asked for a hundred", note: "Points to film 3 and to the article on two spoken answers", video: episodes/short-hundred/build/short-hundred.mp4, script: episodes/short-hundred/script.md, poster: 6, height: 1200, mb: 3.2}
+  - {id: for-you-only, name: "The line under the list", note: "Points to film 4", video: episodes/short-for-you-only/build/short-for-you-only.mp4, script: episodes/short-for-you-only/script.md, poster: 2, height: 1200, mb: 3.2}
+  - {id: page-nine, name: "The page we kept back", note: "Points to film 4", video: episodes/short-page-nine/build/short-page-nine.mp4, script: episodes/short-page-nine/script.md, poster: 2, height: 1200, mb: 3.2}
+  - {id: your-boss, name: "Let the AI be your boss first", note: "Points to lecture 11.2 and to the article on the pay rise", video: episodes/short-your-boss/build/short-your-boss.mp4, script: episodes/short-your-boss/script.md, poster: 2, height: 1200, mb: 3.2}
 
 classroom: https://claude.ai/artifact/VWmeqobomsdHvNCTvm7Js4      # the private page that studio/tools/classroom.py makes: the whole course stands there
 lectures:
   - {id: promo, name: "The promo", note: "70 seconds. In the finished one, you say this on camera", video: courses/claude-at-work/promo/build/promo.mp4, script: courses/claude-at-work/promo/script.md, poster: 3}
 
 next:                                     # the first lecture of each planned course
-  - {id: investing-1-1, name: "Investing research, 1.1: this total is right. Don't sign it yet", note: "A draft. You read this one yourself, once it is cleared", video: courses/investing-research/lectures/1.1-one-messy-broker-file/build/1.1-one-messy-broker-file.mp4, script: courses/investing-research/lectures/1.1-one-messy-broker-file/script.md, poster: 6}
-  - {id: digital-1-1, name: "Digital money, 1.1: one real token, five answers", note: "A draft. You read this one yourself, once it is cleared", video: courses/digital-money/lectures/1.1-one-real-token-five-answers/build/1.1-one-real-token-five-answers.mp4, script: courses/digital-money/lectures/1.1-one-real-token-five-answers/script.md, poster: 6}
+  - {id: investing-1-1, name: "Investing research, 1.1: this total is right. Don't sign it yet", note: "A draft. You read this one yourself, once it is cleared", video: courses/investing-research/lectures/1.1-one-messy-broker-file/build/1.1-one-messy-broker-file.mp4, script: courses/investing-research/lectures/1.1-one-messy-broker-file/script.md, poster: 6, mb: 9}
+  - {id: digital-1-1, name: "Digital money, 1.1: one real token, five answers", note: "A draft. You read this one yourself, once it is cleared", video: courses/digital-money/lectures/1.1-one-real-token-five-answers/build/1.1-one-real-token-five-answers.mp4, script: courses/digital-money/lectures/1.1-one-real-token-five-answers/script.md, poster: 6, mb: 9}
 
 older:                                    # what can become of the three older courses
-  - {id: "agent-maths", name: "An old lecture, made again", note: "Lecture 6.3 of your product course, in that course's own look", video: episodes/agent-maths/build/agent-maths.mp4, script: episodes/agent-maths/script.md, poster: 40}
-  - {id: "lift-4-1", name: "An old lecture, lifted by a tool", note: "Lecture 4.1 of your product course. No drawing hand, only computer time", video: build/lift/ai-for-pms/lectures/4.1-the-eval-mindset/build/4.1-the-eval-mindset.mp4, poster: 30}
+  - {id: "agent-maths", name: "An old lecture, made again", note: "Lecture 6.3 of your product course, in that course's own look", video: episodes/agent-maths/build/agent-maths.mp4, script: episodes/agent-maths/script.md, poster: 40, mb: 8}
+  - {id: "lift-4-1", name: "An old lecture, lifted by a tool", note: "Lecture 4.1 of your product course. No drawing hand, only computer time", video: build/lift/ai-for-pms/lectures/4.1-the-eval-mindset/build/4.1-the-eval-mindset.mp4, poster: 30, mb: 7}
 
 sheets:
   - {id: before-after, name: "Lecture 6.3 before and after: eight old slides, and pictures from the new film", img: episodes/agent-maths/build/before-and-after.jpg}
@@ -115,7 +132,7 @@ decks:
   - {id: workshop, name: "One line that fixes the answer", note: "A workshop of 55 minutes in real PowerPoint: 20 slides you can edit, charts with our own numbers, three exercises, notes with timings", file: decks/claude-at-work/one-line-workshop.pptx}
   - {id: token-owner, name: "You bought a token. What do you own?", note: "A talk of 30 minutes in real PowerPoint: 18 slides you can edit, a sorting game with five cards for the room, notes with timings. Needs clearance before anybody outside sees it", file: decks/token-owner/what-do-you-own.pptx}
 
-articles: [fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
+articles: [take-the-longest-answer, fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
 
 todo:
   - {what: "Get the first article out", why: "Read “Eight hidden mistakes” on this page. Then tell Claude the name you publish under, an address for corrections, and that you stand behind it. Text and pictures are ready to paste. It needs no recording and no letter.", when: "Any day", time: "15 minutes"}
