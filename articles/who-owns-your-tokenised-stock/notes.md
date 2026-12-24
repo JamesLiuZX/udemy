@@ -91,7 +91,7 @@ Keep the object in the middle 80% of the width. No number on the ticket, no coin
 
 ## (c) What James must check or decide
 
-### Needs a yes from James's employer
+### Needs clearance
 
 The text names three financial firms: Bamboo, FTX and Lehman. All three have failed or are in administration, and nothing is said about them beyond the papers that are linked. The others are only behind a link, and the firms marked * also appear in the printed list of sources.
 
@@ -108,7 +108,7 @@ The text names three financial firms: Bamboo, FTX and Lehman. All three have fai
 
 Also named or linked: Apple, Lehman Brothers, Dole, DTCC and Cede & Co. Data from RWA.xyz.
 
-- **If your employer sells tokenised shares, or plans to, ask about the whole article and not only about the names.** It tells people how to read the terms of such products.
+- **Clear the whole article and not only the names in it.** It tells people how to read the terms of such products.
 - **If the answer on the three makers is no:** the opening on Lehman can stay. Cut the two paragraphs that start with "On 23 December", the section "Two of the three biggest sell you a debt" with its picture, the lines on "Certificate", and the mentions in the last section. Then change the teaser, the first quote and the LinkedIn post. The rest stands.
 
 ### Two minutes that could make the Bamboo section stronger
@@ -150,7 +150,7 @@ Open the oldest: https://web.archive.org/web/20211204200617/https://www.getbambo
 
 11. **The title** has nine words. If you want the finding in it: "We read the small print of the biggest stock tokens".
 12. **Tone.** The undertakers joke about Cede & Co. is ours. It is harmless, and it is easy to cut.
-13. **A line of your own.** We invented none, and none is needed. The best place is under "Only got ten minutes?": what the two words turned up in the terms of an app you use privately, if your employer allows it.
+13. **A line of your own.** We invented none, and none is needed. The best place is under "Only got ten minutes?": what the two words turned up in the terms of an app you use privately, once that is cleared.
 14. **An interest to declare?** If you hold any of these tokens, or shares in a company named here, say so in the last section.
 
 ### Left out on purpose (some would make good replies)

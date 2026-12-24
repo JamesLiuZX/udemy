@@ -91,7 +91,7 @@ passage, keeps the last good take, and re-times the film. It lists `NOT READ YET
 
 ## 8. Close it
 
-- Update the row in `docs/21-content-slate.md` and what waits for James in `docs/23-decisions-for-james.md`.
+- Update the row in `docs/21-content-slate.md` and what waits for James in the private HQ repository, `plans/2026-12-24-studio/decisions.md` (this repository is public: `docs/23-decisions-for-james.md`).
 - Put the film into `studio/gallery/gallery.yaml` and run `python3 studio/tools/gallery.py`.
 - Commit the script, scenes, data and thumbnails' source. Never `build/`. Land on `main` as CLAUDE.md says.
 - Never upload, post or send anything. James does that, with the "AI use" box ticked.

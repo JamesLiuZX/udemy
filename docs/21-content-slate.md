@@ -149,10 +149,10 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | 25 January | F4, Claude at work | A8, planted mistakes | The shop window for C1 |
 | 1 February | none | A7, interview scores | |
 | 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
-| 15 February | F2, Apple register | A3, tokenised stock | Only with a yes from James's employer |
+| 15 February | F2, Apple register | A3, tokenised stock | Only when it is cleared |
 | After that | Reserves | A4, A6, A10 | |
 
-**What must happen before the first upload** is in `docs/23-decisions-for-james.md`: voice, face, employer approval, the Udemy test video.
+**What must happen before the first upload** is in `docs/23-decisions-for-james.md`: voice, face, clearances, the Udemy test video.
 
 ---
 

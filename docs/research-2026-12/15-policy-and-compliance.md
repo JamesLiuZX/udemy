@@ -12,7 +12,7 @@ This is one researcher's careful reading of public rules. A second reader then c
 2. **We say "AI" early, and on every platform.** Name a computer voice in the first ten seconds and in the first lines of the description. Tick YouTube's "AI use" box. Put Udemy's sentence first [D2], and last as well until Udemy has answered us (7.4). YouTube says the label alone does not limit reach or earnings [Y3]. EU guidance wants it at the first moment a viewer meets it [E9].
 3. **We explain, compare and test. We never say buy, sell, hold, cheap, or "I would".** No disclaimer repairs such a line. Singapore [S1] and the EU's markets regulator [E1] both say so in writing. Calling it a course does not repair it either: "In certain contexts", says the EU regulator, "providing training or educational content might be regarded as advice or recommendations" [E1].
 4. **We take no money from anybody we explain.** No broker, exchange, token or fund links, codes, gifts or sponsors in lanes 2 and 3. That one choice keeps us clear of a good part of the law in this file. Plan on course sales first: from 1 February 2027 a new channel needs 1,000 subscribers, plus 8,000 watch hours in a year or 20 million Shorts views in 90 days, before YouTube shares advert money [Y10].
-5. **Employer first.** One letter, now, with every title on it (draft in 6.2). Paid work outside the job commonly needs a yes before it starts. Nothing on investing, crypto or tokenised shares goes out until that yes is in writing. **If he is in Singapore on a work pass, that yes is not enough.** The Ministry of Manpower says that pass holders "must not take on additional jobs or engage in activities to earn additional income in Singapore" [W10]. So nothing is sold until the ministry has answered in writing (11.4).
+5. **Clearance first.** Nothing on investing, crypto or tokenised shares goes out, and no course is sold, before the written clearances on James's own list are in. That list is personal, so it lives in `plans/2026-12-24-studio/` in the private HQ repository and not here.
 6. **General teaching only.** No portfolio reviews, paid calls or private groups. No personal answers in comments, messages or course questions. When MAS, Singapore's financial regulator, wrote to five creators in 2025, one-to-one coaching was the practice that it named [S6].
 7. **Names in plain letters, no logos, screens redrawn.** The slate already carries the safer titles (2.3). C1 and C2 still need a yes from Anthropic, or titles without "Claude" in them: its terms ask for written permission to use the name "in connection with products or services other than the Services" [B4] (9.3). And the numbers behind F1, A2 and A10 have owners: MSCI says its data "may not be used for commercial purposes without prior written permission" [I1]. Quote single figures with their source. Never redraw a whole table (10.3).
 8. **James reads, checks and signs every article, with a contact address, and it is posted by hand or through an official interface.** No AI agent clicks for him. X says that can end an account for good [X1] [X2]. LinkedIn's help page now names "AI agents" among the unauthorised tools that it does not permit [N4]. This changes how the sister repository posts today.
@@ -46,7 +46,7 @@ This is one researcher's careful reading of public rules. A second reader then c
 | The exact wording of a country's rule | 8 |
 | May I show this logo, screen or name? | 9 |
 | Music, pictures, quotations, court cases | 10 |
-| What a regulated employer usually asks for | 11 |
+| What to clear before a release | 11 (private) |
 | What was checked twice, and what changed | 15 |
 
 ---
@@ -60,9 +60,9 @@ This is one researcher's careful reading of public rules. A second reader then c
 | Lane | YouTube | X | LinkedIn | Udemy |
 | --- | --- | --- | --- | --- |
 | **1. AI, workflows, productivity** | **GREEN.** Label a computer voice. Make each film different | **GREEN.** Signed, and posted by hand | **GREEN.** Rewritten in James's own words. Generic AI text hardly travels [N1] | **AMBER.** James seen and heard. AI sentence first. Permission for the name in C1 |
-| **2. Investing and personal finance with AI** | **AMBER.** James's own voice, a sample portfolio, no paying links | **AMBER.** Each post must be safe on its own, without the Article | **AMBER.** Employer's yes first: the post sits next to his job title | **AMBER.** Lawyer's hour first. No returns on the sales page |
-| **3. Crypto, stablecoins, tokenisation** | **RED** until the employer says yes in writing. Then **AMBER**: no advert spend, no live price charts | **RED**, then **AMBER**: his first crypto post may lock the account for a check [X12] | **RED**, then **AMBER** | **RED**, then **AMBER**: nothing that teaches how to open an exchange account |
-| **4. Career and money** | **GREEN.** No promise of a job or an income | **GREEN.** Same | **GREEN.** Nothing from his own workplace | **GREEN.** No salary promise on the sales page |
+| **2. Investing and personal finance with AI** | **AMBER.** James's own voice, a sample portfolio, no paying links | **AMBER.** Each post must be safe on its own, without the Article | **AMBER.** Cleared first | **AMBER.** Lawyer's hour first. No returns on the sales page |
+| **3. Crypto, stablecoins, tokenisation** | **RED** until it is cleared in writing. Then **AMBER**: no advert spend, no live price charts | **RED**, then **AMBER**: his first crypto post may lock the account for a check [X12] | **RED**, then **AMBER** | **RED**, then **AMBER**: nothing that teaches how to open an exchange account |
+| **4. Career and money** | **GREEN.** No promise of a job or an income | **GREEN.** Same | **GREEN.** Nothing from anybody's workplace | **GREEN.** No salary promise on the sales page |
 
 ### 1.2 By lane
 
@@ -94,7 +94,7 @@ Read across. Each row is one subject.
 | Income for us | Course sales. YouTube's own adverts | Naming a broker we have no deal with | Referral links, codes, pay per account opened, free products |
 | James's own money | "I own [name]", said at the start | Any mention of where he keeps it | "I bought this, so" |
 
-**Lane 3. Crypto, stablecoins and tokenisation** (all of it waits for the employer's yes)
+**Lane 3. Crypto, stablecoins and tokenisation** (all of it waits for clearance)
 
 | Subject | Safe | Careful | Never |
 | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Read across. Each row is one subject.
 | Prices | Closed periods in the past | A chart that shows the good and the bad stretch, with dates | Forecasts, live charts, signals |
 | Who may buy it | What the product's own terms say, with the date | A list of countries: check it on the day (file 13, 9.9) | "You can buy it in Singapore". Not named in the terms is not the same as allowed |
 | Firms that failed | The administrators' own words, with the date | What customers may get back: "nobody knows yet" | A guess about which named firm fails next |
-| Rivals and partners of the employer | Only what the written yes covers | Comparing two of them | Anything learned at work |
+| Named exchanges and token makers | Only what the written clearance covers | Comparing two of them | Anything that is not public |
 | Paid promotion of our film | None | None | Paying Google to push it. Google might allow it (7.1). We don't, because MAS does not want the public encouraged to trade [S12] |
 | Betting markets | Public data, told as a story | None | A bet, a link, a code. Betting there from Singapore is an offence [S30] |
 
@@ -117,7 +117,7 @@ Read across. Each row is one subject.
 | Hiring tools | What the maker's own paper says | The maker's name in a title | Any hint that the maker took part or approved |
 | People in examples | Invented, and labelled invented | A real case from a public ruling | An invented customer or student quote used to sell [A6] |
 | Rights at work | "In Colorado, from 1 January 2027" | Comparing countries: a date for each | Advice on one viewer's dispute |
-| James's own job | What he may say in public | His employer's name: only with their yes | Hiring data, pay bands or colleagues |
+| The speaker's own job | What stands on his public profile | Anything more: only when it is cleared | Hiring data, pay bands or colleagues |
 
 ### 1.3 By platform
 
@@ -151,7 +151,7 @@ Read across. Each row is one subject.
 | --- | --- | --- | --- |
 | Words | His own view of the subject | An AI draft that he has rewritten | The X version pasted in |
 | Posting | By hand | An approved tool that uses LinkedIn's own interface [N4] | An AI agent, extension or script clicking for him [N4] |
-| His job | "These are my own views" | Naming the employer | Anything from inside |
+| His job | "These are my own views" | Naming a workplace | Anything from inside |
 | Paid work | None | If ever: the brand partnership label [N6] | A hidden benefit [N2] |
 | Pictures | His real photograph, drawn figures | Pictures with content credentials get a label by themselves [N5] | An invented face as his profile picture [N2] |
 
@@ -173,14 +173,14 @@ Read across. Each row is one subject.
 
 ## 2. The slate, checked
 
-Titles, scripts and articles as they stood on 24 December 2026, after the first corrections from this file went in. "Employer first" means that the piece waits for the employer's written yes (point 5 at the top). The other pieces still need the general yes to paid work outside the job, if his contract asks for one.
+Titles, scripts and articles as they stood on 24 December 2026, after the first corrections from this file went in. "Clearance first" means that the piece waits for the written clearance (point 5 at the top).
 
 ### 2.1 Films
 
-| Piece | Light | Employer first? | Keep | Change before release |
+| Piece | Light | Clearance first? | Keep | Change before release |
 | --- | --- | --- | --- | --- |
 | **F1** Index funds, with fifty coins | **GREEN** | Yes (investing) | The bad year of 2008. The scene on what is wrong with index funds | James's voice. "Past results. They do not predict the future." beside each return. The film makes a case for one kind of fund. MAS calls a general case like that "less likely" to be advice (8.1), which is not the same as safe, so the weak points stay as loud as the strong ones. "Buy all of them" stays inside its history scene: never a title, a Short or a quote post. Bogle, Buffett and Sharpe are drawn, and nobody imitates their voices. The "newspaper-style cuttings" must look drawn and carry no paper's name: a fake cutting is a fake document. S&P's and MSCI's numbers: one at a time, with the source, in our own picture (10.3) |
-| **F2** Your name isn't on your Apple shares | **AMBER** | Yes (tokenised shares, and a rival's venue) | "Apple hasn't said why in public." The administrators' own words. The app and the venue stay unnamed in the narration. The label "our reading" | James's voice: the film explains a court ruling, and says "I don't think this is a fight about technology". Real pages: the ruling and the law may be shown as they are. From Apple's page, the press release and the app's terms: one sentence each, in our own type, with source and date (10.2). The photograph of an office in the 1960s needs a licence in the asset list, or becomes a drawing. "Your shares aren't part of the wreck" is American law, with exceptions: that note must be as easy to read as the claim |
+| **F2** Your name isn't on your Apple shares | **AMBER** | Yes (tokenised shares, and a named venue) | "Apple hasn't said why in public." The administrators' own words. The app and the venue stay unnamed in the narration. The label "our reading" | James's voice: the film explains a court ruling, and says "I don't think this is a fight about technology". Real pages: the ruling and the law may be shown as they are. From Apple's page, the press release and the app's terms: one sentence each, in our own type, with source and date (10.2). The photograph of an office in the 1960s needs a licence in the asset list, or becomes a drawing. "Your shares aren't part of the wreck" is American law, with exceptions: that note must be as easy to read as the claim |
 | **F3** AI interviews, scored | **GREEN** | No | "A score isn't a job." The warning that the survey comes from a firm that sells hiring software | Label the candidates as invented and their voices as computer voices. HireVue's paper: the quoted words in our own type, with page and date, and not its whole scale (10.2). On the Colorado line, show the state and the date |
 | **F4** How to use Claude at work | **GREEN** | No | "Everything on this desk is invented." Every miss shown. "Ask which tool you're allowed to use" | The "recreated" label on every screen, not only in the settings scene. Say once that Claude also helped to make the film. A computer voice says "that I like": with a stock voice, write "we" |
 | **F5** Claude and Interactive Brokers | **AMBER**, the highest risk on the list | Yes (investing) | "You pick the numbers." The teaching line in the opening. "We've explained it. That's as far as we go." Practice account first | See 2.2 |
@@ -221,12 +221,12 @@ F5 joins three risky things: investing, a named broker and a named AI. What it n
 
 ### 2.4 Courses
 
-| Course | Light | Employer first? | Before release |
+| Course | Light | Clearance first? | Before release |
 | --- | --- | --- | --- |
-| **C1** Claude at Work | **AMBER** | No, but it earns money: outside-work yes | Ask Anthropic about the name (letter in 6.4). The two fallbacks drafted so far ("From Messy Request to Finished File: Office Work With Claude" and "Finished Files, Not Chat: Office Work With Claude") put our own words first, but they still use the name, and its terms want a written yes for that too [B4]. A title that needs nobody's permission is "From Messy Request to Finished File: Office Work With AI" (56 characters, and the limit is 60). James on camera. The lecture that reads a lease says it is not legal advice. Its sales page already has the AI sentence first and last: keep that until Udemy answers (6.6), and add the voice line and the independence line |
+| **C1** Claude at Work | **AMBER** | Yes, because it earns money | Ask Anthropic about the name (letter in 6.4). The two fallbacks drafted so far ("From Messy Request to Finished File: Office Work With Claude" and "Finished Files, Not Chat: Office Work With Claude") put our own words first, but they still use the name, and its terms want a written yes for that too [B4]. A title that needs nobody's permission is "From Messy Request to Finished File: Office Work With AI" (56 characters, and the limit is 60). James on camera. The lecture that reads a lease says it is not legal advice. Its sales page already has the AI sentence first and last: keep that until Udemy answers (6.6), and add the voice line and the independence line |
 | **C2** Investing Research With Claude: Check It, Then Decide | **AMBER** | Yes | Was "Claude for Investors". Anthropic sells "Claude for Financial Services" and "Claude for Financial Advisors" [B8], so that sounded like theirs. The name needs the same yes as C1's. Lawyer first. The sales page needs the risk line and the "not licensed" line in 4.3 [S23] |
 | **C3** Digital Money and Tokenisation, Without the Hype | **AMBER** | Yes | No "how to buy", no exchange links. Ask the lawyer about the digital token law (8.1) before it goes on sale worldwide. Ask the owners of its market data, or use public sources (10.3) |
-| **C4** Real Office Work With Microsoft Copilot | **GREEN** | No, outside-work yes | Was "Microsoft Copilot for Real Office Work". Microsoft does not allow its name as "the leading word or most prominent element" of such a title [B15]. Its rule speaks of "publications, seminars, and conferences": that it covers a course is our reading. Add its independence line (4.7). Whole, unaltered screens only. No splash screens, and nothing still in beta [B13] |
+| **C4** Real Office Work With Microsoft Copilot | **GREEN** | Yes, because it earns money | Was "Microsoft Copilot for Real Office Work". Microsoft does not allow its name as "the leading word or most prominent element" of such a title [B15]. Its rule speaks of "publications, seminars, and conferences": that it covers a course is our reading. Add its independence line (4.7). Whole, unaltered screens only. No splash screens, and nothing still in beta [B13] |
 | Old `ai-ugc-ads` | **RED** as it stands | No | It teaches adverts that the brand writes in a customer's voice (lecture 4.2, a "raw testimonial") and an AI actor performs. In the US a business may not write a testimonial by a customer who does not exist [A6]. In Singapore a telemedicine firm stopped an AI-made one after complaints [S25] |
 | All three old courses | **RED** as they stand | | File 08 explains why. Their descriptions still have the AI sentence last |
 
@@ -234,13 +234,13 @@ F5 joins three risky things: investing, a named broker and a named AI. What it n
 
 All ten say that Claude helped. **None has a name or a contact address yet.** Add the sign-off (4.2 E) to each. Lanes 2 and 3 also need the interests line (4.8).
 
-| Article | Light | Employer first? | Already good | Also change |
+| Article | Light | Clearance first? | Already good | Also change |
 | --- | --- | --- | --- | --- |
 | **A1** Connecting Claude to your broker | **AMBER** | Yes | "Keep the button." "We are not lawyers." Says that no real account was used | The independence line, and the general education line (4.3) |
 | **A2** Fifty coins | **GREEN** | Yes | "Nothing here tells you what to buy" | Link S&P's own page, not a copy on an adviser's site. Keep its numbers to single figures, not tables (10.3) |
-| **A3** What do you own? | **AMBER** | Yes | "It won't tell you what to buy." "We found no public reason from Apple, so we won't guess at one." "This isn't legal advice" | Tell the employer that it discusses three token makers' papers, and that the source list names them |
+| **A3** What do you own? | **AMBER** | Yes | "It won't tell you what to buy." "We found no public reason from Apple, so we won't guess at one." "This isn't legal advice" | The clearance has to cover the three token makers whose papers it discusses, and the source list that names them |
 | **A4** Your AI agrees with you | **GREEN** | No | Says that Claude was tested, wrote the code and helped with the draft | |
-| **A5** Can your boss see your AI chats? | **GREEN** | No | "These are help pages, not contracts." Invites corrections | "Tell us" needs somewhere to write. In replies, say nothing about the tools at any workplace of his |
+| **A5** Can your boss see your AI chats? | **GREEN** | No | "These are help pages, not contracts." Invites corrections | "Tell us" needs somewhere to write. In replies, say nothing about the tools at any real workplace |
 | **A6** Fired for using AI | **AMBER** | No | Names left out. Court, country and date for each ruling. "You do not get legal advice" | It now says that the translations from Dutch, Russian and Chinese are Claude's, and that no native speaker has checked them. That is honest, and it is not enough for his signature: have somebody who reads each language check the deciding sentences first |
 | **A7** 90 points or 36 | **GREEN** | No | "Our own marking sheet." "A score isn't a job" | "Most of its rivals tell you nothing" (in a quote post) needs a count, or goes |
 | **A8** Eight hidden mistakes | **GREEN** | No | Runs, models and day are stated. The consulting firm's case comes from the Associated Press, and "apparent" is kept | Keep "apparent" in the quote posts too |
@@ -498,14 +498,12 @@ This goes at the **start**: spoken in the first minute, on screen, and in the fi
 NOTHING HELD   I don't own any of the products named here, and nobody paid for this.
 SOMETHING HELD Before we start: I own [name of fund, share or coin]. Nobody paid for this.
 ACCOUNT HELD   I'm a customer of [broker], like anybody else. It didn't pay for this.
-EMPLOYER       Before we start: I work for a company in the crypto industry. These are my views, not my
-               employer's. I own [name / none of the things named here]. Nobody paid for this.
 WE USE CLAUDE  We use Claude to help make these films, and we pay for it like anybody else. I [own / don't own]
                shares in its maker.
 ON SCREEN      [Name] owns [name]. Nobody paid for this film.
 ```
 
-*Check:* the employer line is used only in the form that the employer approves. Some would rather not be mentioned at all.
+*Check:* a line about his work is used only in the form that was cleared (private list).
 
 ### 4.9 Whole descriptions
 
@@ -588,7 +586,7 @@ Our own test, [date]. Education, not advice.
 **LinkedIn post, last lines**
 
 ```
-These are my own views, not my employer's. [I own [name].]
+These are my own views. [I own [name].]
 Claude helped me with the draft. The view and the checking are mine.
 ```
 
@@ -646,13 +644,13 @@ Copy the part you need into the piece's own notes. A box that cannot be ticked s
 **Every piece**
 
 - [ ] Section 2 shows its light. If it is amber, the condition is met, in writing.
-- [ ] The employer's yes covers this work, and (lanes 2 and 3) this title.
-- [ ] If the piece can earn money and James is on a work pass, the Ministry of Manpower has said yes in writing (11.4).
+- [ ] The written clearance covers this work, and (lanes 2 and 3) this title.
+- [ ] If the piece can earn money: the private list says that it may.
 - [ ] The script has been read once only for these words: buy, sell, hold, cheap, best, safe, guaranteed, only, will, should, "I would". Each one is cut, or it is somebody else's marked quotation.
 - [ ] Every number has a source that a person has opened, with a date and a place.
 - [ ] Every line about a named company comes from its own paper or a court, and says nothing about its future.
 - [ ] Nobody real says anything they did not say. No imitated voice or face.
-- [ ] Nothing comes from James's job, and nobody could think that it does.
+- [ ] Nothing comes from anybody's workplace, and nobody could think that it does.
 - [ ] Our own test is on file: method, number of runs, model, day, and the misses.
 - [ ] It differs from our last three films in object, shape, look and music.
 
@@ -715,7 +713,7 @@ Copy the part you need into the piece's own notes. A box that cannot be ticked s
 ### 5.4 Afterwards
 
 - [ ] Stay for the first hour. Answer from 4.10. Delete scams and anybody's account details.
-- [ ] Log it: piece, date, who checked which facts, his interests that day, the employer's yes. Keep the log as long as the piece is online.
+- [ ] Log it: piece, date, who checked which facts, his interests that day, the clearance. Keep the log as long as the piece is online.
 - [ ] Put a date in the calendar to check the facts again: 90 days, or the day the product changes.
 - [ ] Mistake found? Use 4.11 the same day.
 
@@ -735,147 +733,8 @@ A proposal for whoever looks after `studio/tools/qc.py`. That gate already asks 
 
 ## 6. Decisions only James can make
 
-### 6.1 The list
-
-| # | Decision | Choices | I recommend | Needed before |
-| --- | --- | --- | --- | --- |
-| 1 | **Whose voice, and is he seen?** | (a) His own recording everywhere. (b) His own recording for money, crypto and law, and a copy of his voice elsewhere. (c) A stock voice in lanes 1 and 4 | (b), with his face in the opening of every film. The studio can already use his recordings, passage by passage. (c) is allowed, with its label, if he is not ready in January | F3, planned for the week of 4 January |
-| 2 | **Asking his employer** | Ask now, for everything. Ask piece by piece. Skip lanes 2 and 3 | Now, for everything, with 6.2. If the answer on crypto is no, drop F2, A3 and C3, and move A6, A8 and the "dismissed over AI" film up. The slate survives without lane 3 | The first paid upload (all). 11 January (F1, A2). 8 February (F5, A1). 15 February (F2, A3) |
-| 3 | **What he owns, and who pays him** | | One private page: funds, shares (Apple, his broker, Claude's maker), coins, any shares or tokens from his employer, broker and exchange accounts. The line in 4.8 comes from it. Also: does his broker have him down as a private or a professional user of prices (9.4)? | F1 and A2 |
-| 4 | **Two facts about himself** | | Is he, or was he ever, a licensed or appointed representative? Is his right to work in Singapore tied to his employer? The first decides the wording in 4.3. The second decides whether he may earn from this at all before the Ministry of Manpower says yes (11.4) | Any paid work |
-| 5 | **The lawyer** | Now. Later. Never | One hour in January, with 6.3 | F5, C2, C3 |
-| 6 | **Money from partners** | None. Only firms outside finance. Affiliate links | None in lanes 2 and 3, for good. Look at lanes 1 and 4 again after ten films | Now |
-| 7 | **The name "Claude" on a course** | Ask and wait. Ask, and use a title without the name meanwhile. Use it without asking, as many do | Ask today (6.4), for the courses and the films, and leave the name out of C1's title until there is a yes. Udemy lists hundreds of Claude courses (file 08), but common is not the same as allowed: the terms that every user of the Claude app accepts ask for written permission [B4] | C1's sales page |
-| 8 | **How posts go out** | An AI agent in his browser (the plan in the sister repository). By hand. The official interface | By hand for LinkedIn and for X Articles. X threads may go through the official interface, which that repository already has code for. Stop using the browser prompt on those two sites (7.2, 7.3) | The next posting session |
-| 9 | **The name and address that sign our work** | Legal name or publishing name | One name everywhere, and a mailbox made for this. Articles need both to be complete (8.4) | The first article |
-| 10 | **Udemy's GenAI Program** | Stay in, or leave in the yearly window | Read its policy first. It governs how Udemy's own AI may use the course (file 08, 2.4) | C1's upload |
-| 11 | **Countries and languages** | Block some countries. Translate | English, no blocking, no invitations to invest. No Chinese version of lanes 2 or 3 without a lawyer: China restricts who may present financial products online (8.5) | Any translation |
-| 12 | **The old advert course** | Fix, park or delete | Park | Any reuse |
-
-### 6.2 Letter to the employer (draft)
-
-```
-Subject: Request for approval: outside activity and public writing
-
-Hello [name],
-
-I would like to publish educational videos, articles and online courses in my own time and under my own name.
-Before I start, I would like the company's written approval, with any conditions.
-
-What it is
-- Videos and articles for ordinary working people, on YouTube, X, LinkedIn and my own site. Paid courses on Udemy.
-- Subjects: AI at work, careers, how investing works, and how digital money and tokenised assets work.
-- The planned titles are attached. New titles about investing or crypto would come to you before publication.
-
-What it is not
-- No recommendation to buy, sell or hold anything. No price forecasts, signals or personal advice.
-- No income from brokers, exchanges, token issuers or funds: no referral links, sponsorship or gifts.
-- Nothing from work: no internal information, customers, colleagues, plans or screenshots. Public sources only.
-- No use of the company's name, logo, equipment or time.
-
-What I would like to know
-1. Does the company approve the activity, including income from courses and from the platforms' own adverts?
-2. Which subjects do you want to see first, who reads them, and how long does that take?
-3. May I say that I work in the industry? May I name the company, or should I say nothing?
-4. Do the personal trading rules affect what I may write about, or when? May I say in public what I own?
-5. Some pieces quote public papers of other firms in the industry, including competitors and partners. Is that all right?
-6. Can you confirm that this is outside my job, so that the work belongs to me?
-
-I will not publish anything about investing or crypto until I have your answer in writing.
-
-[Name]
-```
-
-### 6.3 Seven questions for the lawyer
-
-Send the scripts of F5 and F2, the outlines of C2 and C3, and section 4 of this file.
-
-1. **Advice or education?** Does any line count as financial advice under the Financial Advisers Act, using the two steps in MAS guideline FAA-G17?
-2. **Paid for what?** MAS told Parliament in 2024 that anybody "remunerated for making a recommendation or expressing an opinion" on buying, selling or holding an investment product gives financial advice [S2]. We are paid by course buyers and, later, by YouTube's adverts. Are we paid for the opinion? (An older MAS example treats click adverts as different [S8].)
-3. **Digital tokens.** We make lane 3 in Singapore for the whole world. Could a regular channel, or a paid course, be a "digital token service" under paragraph 1(j) of the First Schedule to the Financial Services and Markets Act 2022 [S15]?
-4. **The practice account.** Does a lesson that drafts an order on a paper account come near "Help investors submit their buy/sell orders" [S1]?
-5. **The UK.** We sell investing courses, so the UK regulator would probably see a business [K1]. Is content with no invitation in it enough?
-6. **The sales pages.** What must the pages for C2 and C3 say under Appendix J of the advertising code [S23]?
-7. **The wording.** Are the lines in 4.3, 4.4 and 4.8 right for somebody employed at a regulated firm?
-
-### 6.4 Letter to Anthropic (its consumer terms give marketing@anthropic.com for this [B4])
-
-```
-Subject: Using "Claude" in the titles of independent courses and films
-
-Hello,
-
-I am making independent courses for ordinary people, planned for Udemy. May I have your written permission to use the
-word "Claude", in plain text, in their titles and descriptions? The titles would be:
-
-  Claude at Work: From Messy Request to Finished File
-  Investing Research With Claude: Check It, Then Decide
-
-- No logos, brand colours or altered marks.
-- Each page says: "Independent. Not made, sponsored or approved by any company named here."
-- Screens are redrawn for teaching, and labelled as redrawn.
-
-1. Are those titles acceptable? If not, would "Finished Files, Not Chat: Office Work With Claude" be?
-2. I also publish free films and articles that teach Claude and test it. May their titles name it in the same way?
-3. May videos that teach Claude show short recordings of the real app?
-
-Outline and a sample lecture: [link].
-
-[Name]
-```
-
-### 6.5 Letter to Interactive Brokers (through the contact form on its site)
-
-```
-Subject: Showing your app and form 4923 in an educational film
-
-Hello,
-
-I am making an independent educational film about connecting an AI assistant to a brokerage account. I am not part of
-your influencer or referral programmes, and the film has no link to open an account.
-
-1. May I show short recordings of your app, on a paper trading account with no personal data?
-2. May I show passages of form 4923 (AI Trading Supplement), quoted exactly, with the form number and date?
-3. Do you require any standard wording?
-
-Without your permission I will redraw the screens, label them as redrawn, and quote only short passages with their source.
-
-[Name]
-```
-
-### 6.6 Email to policy@udemy.com
-
-```
-Subject: Three questions before we submit a course
-
-1. Your description guidelines put the AI sentence at the beginning. An instructor wrote on your forum that Udemy had
-   told them to put it at the end. Where do you want it?
-2. We plan a general course on researching investments with an AI assistant. It recommends nothing, uses made-up
-   portfolios and sends no orders. Is any part of it restricted? The outline is attached.
-3. The instructor is on camera in the promo and at the start of each section. The lectures use a computer copy of his
-   own voice, which he approves. Does that count as enough instructor presence? We can send a test video.
-```
-
-### 6.7 Letter to the owners of numbers (MSCI, S&P, DefiLlama, RWA.xyz: see 10.3)
-
-```
-Subject: Permission to show figures from [report or page] in a free film and a paid course
-
-Hello,
-
-I make independent educational films, articles and courses for ordinary savers. I would like to show these figures from
-[report or page, date], redrawn in our own design:
-
-1. In a film and an article that are free: [the exact figures].
-2. In a paid course: [the exact figures], in [number] lectures.
-
-Each picture would say "Source: [name], [date]" and link to your page. We would not offer the data as a download, and we
-do not rank or recommend products.
-
-Is this allowed? If there is a form or a fee, please send it.
-
-[Name]
-```
+Moved on 24 December 2026 to `plans/2026-12-24-studio/` in the private HQ repository, file `clearances.md`, because this repository is public.
+The numbers are the same there: 6.1 the list, 6.2 and 6.4 to 6.7 the letters that are ready to send, 6.3 the seven questions for a lawyer.
 
 ---
 
@@ -1098,7 +957,7 @@ And four traps:
 
 - September 2025: MAS wrote to five creators, published its checklist, and issued new advertising guidelines for firms [S4]. The letters said that their "content and practices might have constituted provision of financial advice". The practice that MAS named was one-on-one coaching. No breach had been established [S6].
 - 25 March 2026: those guidelines came into force. They bind firms and "their appointed third parties, including online content creators" [S4]. A deal with a referral code counts as an advert, and re-sharing one spreads it [S9].
-- MAS's enforcement report for early 2026 names no finfluencer case [S28], and I found none by December 2026. Before 2025, complaints ran at fewer than five a year [S2]. The risk is less a raid than a letter, and an employer who reads it.
+- MAS's enforcement report for early 2026 names no finfluencer case [S28], and I found none by December 2026. Before 2025, complaints ran at fewer than five a year [S2]. The risk is less a raid than a letter.
 - November 2026: Singapore's money-education site gives the public four questions to ask about any creator: "Is it credible?", "Is it transparent?", "Is it responsible?", "Is it relevant to me?" It also says that "being unlicensed does not mean the finfluencer's content should be dismissed" [S3]. **Use those four as our own test.**
 
 **Betting markets.** "It is an offence to gamble with unlicensed remote gambling operators, including through remote gambling services such as prediction market platforms" [S30]. Showing their public data as a story is a different thing from sending people there. Never link.
@@ -1123,7 +982,7 @@ And four traps:
 | Do teachers need a licence? | The adviser law leaves out "the publisher of any bona fide newspaper, news magazine or business or financial publication of general and regular circulation" [A1]. The Supreme Court (1985) read that to cover writers whose communications "remain entirely impersonal and do not develop into the kind of fiduciary, person-to-person relationships" [A2] | Impersonal, regular, independent. No personal replies, no paid group. Whether films count as a "publication" has not been tested, as far as I found |
 | Paid to describe a security | You must disclose the payment "and the amount thereof" [A3] | Never paid |
 | Endorsements | A link to the seller "must be disclosed clearly and conspicuously" [A4], in the picture and in the sound, and the disclosure "should be unavoidable" [A4]. US law applies if US buyers are affected [A5] | Independence line. If an affiliate link ever appears, "paid link" goes right next to it |
-| His job | "Listing your employer on your profile page isn't enough" [A5] | If a piece touches his employer or its rivals, say it in the piece |
+| The speaker's job | "Listing your employer on your profile page isn't enough" [A5] | If a piece touches the firm he works for, say it in the piece |
 | Fake reviews and testimonials | No testimonial that misrepresents "That the reviewer or testimonialist exists" [A6] | Invented people never praise our course or anybody's product |
 | Earnings claims | The rule on business opportunities counts "Any chart, table, or mathematical calculation that demonstrates possible results", and words such as "earn a six-figure income" [A7]. A wider rule has been proposed, not passed | Lane 4 promises no income |
 | Stablecoins | "It shall be unlawful to represent that payment stablecoins are backed by the full faith and credit of the United States, guaranteed by the United States Government, or subject to Federal deposit insurance". The Act treats a breach like a false claim of deposit insurance. A second rule reserves a name: nobody may "market a product in the United States as a payment stablecoin" unless it is issued under the Act, on pain of up to 500,000 dollars for each knowing and wilful breach [A8]. Both start on 18 January 2027 | Never blur "holds American government debt" into "backed by the government". Never use "payment stablecoin" as a general word for these coins |
@@ -1196,7 +1055,7 @@ Fines go up to 15 million euros or 3% of a firm's worldwide turnover, whichever 
 | No imitation of a real person | YouTube [Y3], LinkedIn [N2], EU [E9], Anthropic [B5] |
 | "Not financial advice" is manners, not armour | Singapore [S1] [S8], EU [E1] |
 
-**If a regulator, a company or a lawyer writes to us** (my suggestion, not a rule): do not answer alone, and do not delete anything before a copy is saved. Take the piece offline if it could hurt somebody. Tell the employer if the piece needed its yes. Then call the lawyer (6.1, row 5).
+**If a regulator, a company or a lawyer writes to us** (my suggestion, not a rule): do not answer alone, and do not delete anything before a copy is saved. Take the piece offline if it could hurt somebody. Then call the lawyer (6.1, row 5).
 
 ---
 
@@ -1337,62 +1196,14 @@ Singapore's Defamation Act fully protects "fair and accurate and contemporaneous
 
 ### 10.6 Who owns what we make
 
-- **The employer may.** Work made "in the course of a contract of service" belongs to the employer first, unless a written agreement says otherwise [S31]. So: James's own time, his own computer, his own accounts, and question 6 in the letter (6.2).
+- **An employer may.** Work made "in the course of a contract of service" belongs to the employer first, unless a written agreement says otherwise [S31]. So: own time, own computer, own accounts.
 - **AI parts may belong to nobody.** The US Copyright Office: "Copyright does not extend to purely AI-generated material", and "prompts do not alone provide sufficient control". But "a film that includes AI-generated special effects or background artwork is copyrightable" as a whole [U7] (older). So James's choices, edits, recordings and tests are what make it ours. Keep the drafts. Singapore's position was not researched.
 
 ---
 
-## 11. If you work for a regulated firm
+## 11. What to clear before a release
 
-Written generally. It names no employer, and I do not know the rules of James's. Contracts and policies win over everything here.
-
-### 11.1 What such firms usually ask for
-
-| Subject | The usual rule | A public example | What it means for this project |
-| --- | --- | --- | --- |
-| **Paid work outside the job** | Written yes first | A listed crypto company allows outside pay only "where permitted by the Company" [W4]. American brokers' staff must give "prior written notice to the member". That is notice, not a request, but the firm may answer with conditions or a no [W1] | Courses and advert income count, in every lane. Ask before the first sale |
-| **Anything about finance or crypto** | Closer checks than for other hobbies | America's new rule for brokers' staff covers "securities, crypto assets, commodities", and drops "lower-risk" work such as "bartending on weekends" [W1]. It starts on 25 October 2027 | Lanes 2 and 3 get the real questions. Lanes 1 and 4 may pass quickly |
-| **Conflicts of interest** | Avoid even the look of one | "personal interests may conflict, or appear to conflict" [W4]. EU rules for crypto firms ask for checks on outside work by connected people [W2] | Rivals, partners and customers of the firm appear in F2, A3 and C3. Say so in the letter |
-| **Trading for yourself** | Report it. Sometimes ask first, and hold for a set time | EU crypto firms must watch staff's own crypto dealing, and that of close family [W2]. American fund advisers' staff report holdings within 10 days of joining, then yearly, and trades every quarter [W3] | Never write about something he has just bought or is about to sell. The interests page (6.1, row 3) comes first |
-| **Inside information** | Nothing from work, ever | EU law: nobody may "unlawfully disclose inside information" [E3]. Other markets have their own version | If he learned a fact in a meeting, it does not go in, even when it looks harmless |
-| **The firm's name and brand** | No use without a yes | Policies on social media and on speaking to the press or investors | He says nothing about the firm until the letter is answered |
-| **Sharing the firm's posts** | Allowed or not, but decided by the firm | MAS: "The act of re-posting or sharing content constitutes dissemination of an advertisement." Firms should say whether staff may do it [S9] | A like is not a share. A share of the firm's advert can be regulated |
-| **Being fit and proper** | A record that stays clean | MAS looks for people who are "competent, honest, to have integrity and to be of sound financial standing" [W6], and asks firms to "reinforce conduct standards among all employees" [W5] | One careless crypto post can follow him to his next job |
-
-### 11.2 What he may say about his work
-
-| Safe (once the yes is in) | Ask first | Never |
-| --- | --- | --- |
-| "I work in this industry" | The firm's name. His title. A photograph of the office | Numbers, plans, customers, code, prices, hiring or pay that are not public |
-| "These are my own views" | Comparing the firm's product with a rival's | "We" when he means his employer |
-| Public papers, laws and court rulings | A talk or podcast as an employee | Answers to "does your company do this?" |
-| How he uses AI at home | How his team uses AI | Screens, files or chats from work, even blurred |
-
-### 11.3 Three traps from public cases
-
-1. **The licence does not travel.** In Hong Kong a licensed man was fined and suspended for a paid Telegram group: his employer's licence did not cover it [O1]. James's employer may be licensed. His channel is not.
-2. **A profile is not a disclosure.** "Listing your employer on your profile page isn't enough", says America's consumer regulator [A5]. If he ever praises the firm's product, the link must be in the post itself. Better: he does not mention it.
-3. **Silence is read as a yes, and it is not one.** Many policies treat unreported work as the breach, even when it would have been allowed (my reading of [W1] and [W4]). Ask early.
-
-### 11.4 If he is in Singapore on a work pass
-
-I do not know whether he is. Permanent residents and citizens can skip this. If he is, **start from no**:
-
-- **The ministry's own answer:** "All work pass holders must only work for their designated employer. They must not take on additional jobs or engage in activities to earn additional income in Singapore" [W10] (older).
-- **The law behind it:** a pass "is valid only in respect of the employer and the foreign employee specified in the work pass". A foreigner who works for himself without a pass for that can be fined up to 20,000 dollars, jailed for up to two years, or both. The definition covers a trade or profession "whether for the purpose of gain or otherwise" [W9].
-- **A second directorship** needs "a Letter of Consent (LOC) from MOM" first [W8] (older).
-- **What is open:** whether course sales on an American website, or YouTube's adverts, count as income "in Singapore". **UNVERIFIED.** The ministry does say that somebody on a stay pass (a Dependant's Pass, for example) needs no work pass for customers abroad [W11]. That answer is not about people on an employment pass.
-
-So: ask the Ministry of Manpower in writing, and name the courses, the adverts and the free films. Sell nothing until it has answered.
-
-### 11.5 The order of steps
-
-1. Read the contract and the policies on outside work, social media, personal trading and inventions.
-2. Fill in the private interests page (6.1, row 3).
-3. Send the letter (6.2) with the list of titles.
-4. Lanes 1 and 4: wait for the yes to outside work. Lanes 2 and 3: wait for the yes to the titles as well.
-5. File the answer next to the publication log (5.4).
-6. Tell them again when a title, his role, his holdings or the law changes. Do it at least once a year.
+Moved on 24 December 2026 to `plans/2026-12-24-studio/` in the private HQ repository, file `clearances.md`, with the same numbers (11.1 to 11.5).
 
 ---
 
@@ -1418,11 +1229,8 @@ So: ask the Ministry of Manpower in writing, and name the courses, the adverts a
 | China's rules on money content | A law firm's summary [O1] | No Chinese version of lanes 2 and 3 |
 | Data owners and single figures | Their terms bar a lot. Nobody says what happens to a single quoted figure [I1] [I2] [I5] [I6] [I7] | Single figures with the source. Ask for more (6.7) |
 | The exchanges' full data contracts | Only one policy opened [I3] | No live prices |
-| Income from foreign websites on a work pass | The ministry bars extra income "in Singapore" [W10]. It does not say whether this counts | No sales until it has answered (11.4) |
 | How far Anthropic's terms reach into the title of a film or an article | "in connection with products or services other than the Services" is wide [B4] | Ask in letter 6.4 |
 | Drawing living people, and defamation beyond the Act | Not researched | 10.4 and 10.5 |
-| The UK rule on staff trading | The page would not open | The general table in 11.1 |
-| James himself | I do not know his licence history, holdings, pass, contract or employer's policies, and I did not look | Section 6 |
 
 ---
 
@@ -1439,7 +1247,7 @@ So: ask the Ministry of Manpower in writing, and name the courses, the adverts a
 | 18 January 2027 | America's stablecoin law starts, at the latest [A8] | Never suggest that a government stands behind a coin. Update C3 and the stablecoin film |
 | 31 January 2027 | Last day of the old entry numbers for YouTube's advert programme [Y9] [Y10] | We will not make it. Plan on the new ones |
 | No date yet | Singapore: the stablecoin law, and new advertising rules for finance firms [S19] [S10] | Check each quarter |
-| 25 October 2027 | The UK's full crypto regime [K4]. America's Rule 3290 on outside work [W1] | Review lane 3. A useful model of what employers will ask |
+| 25 October 2027 | The UK's full crypto regime [K4] | Review lane 3 |
 
 ### 13.2 Pages to open again every quarter (next: March 2027)
 
@@ -1674,22 +1482,9 @@ Every page was read on 24 December 2026, Singapore time. **Kind:** P is the owne
 | U10 | Licence of the word-timing model MMS_FA | "CC-BY-NC 4.0 License" | https://docs.pytorch.org/audio/2.11.0/generated/torchaudio.pipelines.MMS_FA.html | P | 24 Dec 2026 |
 | U9 | Feist v. Rural: facts have no copyright | 1991 | https://www.law.cornell.edu/supremecourt/text/499/340 | P, ruling | 24 Dec 2026 |
 
-### 14.11 Employers and work passes
+### 14.11
 
-| Tag | What it supports | Value | Link | Kind | Read |
-| --- | --- | --- | --- | --- | --- |
-| W1 | FINRA notice 26-20: outside activities | Rule 3290, from 25 October 2027 | https://www.finra.org/rules-guidance/notices/26-20 | P | 24 Dec 2026 |
-| W2 | EU rules on conflicts at crypto firms, 2025/1142 | June 2025 | https://lawplayer.com/eu/act/32025R1142 | Copy of the law, in force | 24 Dec 2026 |
-| W3 | American rule 204A-1: staff report holdings and trades | 10 days, yearly, quarterly | https://www.law.cornell.edu/cfr/text/17/275.204A-1 | P, law | 24 Dec 2026 |
-| W4 | A listed crypto company's public code of conduct. It has no link to James | November 2025 | https://s27.q4cdn.com/397450999/files/doc_governance/2025/Nov/14/Code-of-Business-Conduct-Ethics-f7d3ae.pdf | P, older | 24 Dec 2026 |
-| W5 | MAS on accountability and conduct in firms | 10 September 2020 | https://www.mas.gov.sg/regulation/guidelines/guidelines-on-individual-accountability-and-conduct | P, in force | 24 Dec 2026 |
-| W6 | MAS on fit and proper people | 30 May 2025 | https://www.mas.gov.sg/regulation/guidelines/guidelines-on-fit-and-proper-criteria | P, in force | 24 Dec 2026 |
-| W8 | Work pass: a second directorship | 14 March 2024 | https://www.mom.gov.sg/faq/employment-pass/can-ep-holders-be-registered-as-directors-in-another-company | P, older | 24 Dec 2026 |
-| W9 | Employment of Foreign Manpower Act 1990, sections 2, 10 and 12: a pass covers one employer. Working for oneself without a pass | Up to 20,000 dollars, two years, or both | https://sso.agc.gov.sg/Act/EFMA1990?ProvIds=P12-#pr5- | P, law | 24 Dec 2026 |
-| W10 | The Ministry of Manpower: no additional jobs or income for holders of a work pass | 14 March 2024 | https://www.mom.gov.sg/faq/work-pass-general/can-a-work-pass-holder-work-in-multiple-jobs | P, older | 24 Dec 2026 |
-| W11 | The ministry on customers abroad, for holders of a stay pass | 14 March 2024 | https://www.mom.gov.sg/faq/dependants-pass/do-i-need-a-work-pass-if-i-am-self-employed-or-working-for-an-overseas-based-employer | P, older | 24 Dec 2026 |
-
-**Other files in this folder that this one leans on:** 02 (Claude's maker is a listed company), 05 (thumbnails), 07 (X Articles), 08 (Udemy), 10 (screens and labels), 12 (Claude and the broker), 13 (tokens), 14 (AI at work).
+Moved with section 11.
 
 ---
 
@@ -1703,7 +1498,6 @@ A script then looked for every quotation of 14 characters or more that stands be
 
 | Claim | Verdict | Source checked |
 | --- | --- | --- |
-| Side income on a work pass is "not mentioned" in the conditions | **Corrected.** The ministry says no additional income in Singapore. The schedule that we had cited says nothing about other jobs: the rule sits in the Act | [W10] [W9] [W11] |
 | "Up to 500,000 dollars" for saying that a stablecoin has government backing | **Corrected.** That fine is for misusing the name "payment stablecoin" | [A8], section 4(e)(2) and (3) |
 | Google bars crypto teaching adverts aimed at Singapore | **Corrected.** The list of places is for exchanges, wallets and trusts. Staying away is our choice | [G1] |
 | A refused channel waits 90 days | **Corrected.** 30 days after a first refusal | [Y9] [Y8] |
@@ -1727,7 +1521,6 @@ A script then looked for every quotation of 14 characters or more that stands be
 | EU AI label rules since 2 August 2026 | Correct. Added: the guidelines are not binding, and small firms face the lower fine | [E8] [E9] |
 | Microsoft, Google, OpenAI, TradingView and the broker on names and screens | Correct. Added: no splash screens, nothing in beta | [B9] to [B21] |
 | MSCI, S&P, DefiLlama, RWA.xyz and Visa limit reuse of their numbers | Correct. The count of our own files is now 14 of 31 | [I1] [I2] [I5] [I6] [I7] |
-| American Rule 3290, from 25 October 2027 | Correct. It asks for notice, not for permission | [W1] |
 | "No commercial use" on our word-timing model | Correct. It now matters for James's own recordings | [U10], `studio/audio/voice.py` |
 | Creators who lost their income in November 2026. A ban on public crypto chart streams | **UNVERIFIED.** One source each | [Y18] [Y21] |
 | X locks an account at its first crypto post | Announced on 1 April 2026. Whether it runs is **UNVERIFIED** | [X12] |

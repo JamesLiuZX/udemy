@@ -622,7 +622,7 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 - Real: [The Biggest Trading Loss In History Just Happened](https://www.youtube.com/watch?v=oln5SktcX9E) (Hamish Hodder, 3.3M views, 17.8x); [America's Missing Gold: The BIGGEST Cover-up in History](https://www.youtube.com/watch?v=cLXNlPAZy6Q) (Andrei Jikh, 3.4M views, 3.1x); [Is This the Worst Time Ever to Buy a House in the UK?](https://www.youtube.com/watch?v=5pHNruev_eE) (Damien Talks Money, 1.1M views, 5.1x).
 - Ours: "The Biggest Stablecoin Collapse in History, Explained" (2 signals). "The Biggest Crypto Heist in History, Step by Step" (2 signals).
 - Image: the sum that was lost, and the name.
-- Trap: check the superlative, and give the date. TerraUSD and LUNA lost \$40 billion to \$45 billion of market value within a week in May 2022, depending on who counts [S19]. The Binance theft of 29 October 2026, about \$6.3 billion, was reported as the biggest crypto heist [S20]. That is true by value on the day. The 127,426 bitcoin taken from the mining pool LuBian in December 2020 were worth about \$3.5 billion then, but about \$14.5 billion when the analysis firm Arkham made the theft public in August 2025 [S33]. The Binance story is still moving: by late November \$2.82 billion had been frozen, only tens of millions had come back, and Binance had covered customers from its own reserves [S20]. Check it again on the day of recording. James works in crypto trading products, so he should clear the second one with his employer first, and use public facts only.
+- Trap: check the superlative, and give the date. TerraUSD and LUNA lost \$40 billion to \$45 billion of market value within a week in May 2022, depending on who counts [S19]. The Binance theft of 29 October 2026, about \$6.3 billion, was reported as the biggest crypto heist [S20]. That is true by value on the day. The 127,426 bitcoin taken from the mining pool LuBian in December 2020 were worth about \$3.5 billion then, but about \$14.5 billion when the analysis firm Arkham made the theft public in August 2025 [S33]. The Binance story is still moving: by late November \$2.82 billion had been frozen, only tens of millions had come back, and Binance had covered customers from its own reserves [S20]. Check it again on the day of recording. Clear the second one first, and use public facts only.
 
 **11. How to use X**
 - Real: [How to Use Google Flow (Step-by-Step Tutorial)](https://www.youtube.com/watch?v=0vQ7UEe7rLg) (Kevin Stratvert, 970K views, 14.7x); [How to Build an AI Agent with Microsoft 365 Copilot (No Code Step-by-Step Guide)](https://www.youtube.com/watch?v=Iz3ul6hSeTs) (Teacher's Tech, 662K views, 17.4x); [How to Use Interactive Brokers in 2026: Full Tutorial](https://www.youtube.com/watch?v=_UsXHar_yIs) (Smart Money with Kai, 557K views).
@@ -680,9 +680,9 @@ A formula is a whole sentence shape, not a word. The base rate to beat is 20%.
 
 **20. CREDENTIAL explains**
 - Real: [ACCOUNTANT EXPLAINS: How to Change Your Finances in 6 Months](https://www.youtube.com/watch?v=7XVmhedNiIQ) (Nischa, 3M views, 8.1x); [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) (Nate Herk, 745K views, 5.7x); ['Big Short' Investor Explains How the AI Bubble Will Burst](https://www.youtube.com/watch?v=Zw0I7kb6zg4) (New Money, 5.1M views, 33.3x).
-- Ours: "Crypto Product Owner Explains: What Happens When You Press Buy" (1 signal). "I've Built \[N\] AI Agents. These \[3\] Earn Their Keep" (0 signals).
+- Ours: "\[His job title\] Explains: What Happens When You Press Buy" (1 signal). "I've Built \[N\] AI Agents. These \[3\] Earn Their Keep" (0 signals).
 - Image: the face, the job title in two words, the object.
-- Trap: it did not hold up on the fresh channels. Use it for trust, not for reach. James must confirm the job title word for word. Name no employer, and check the employer's rules on outside media first.
+- Trap: it did not hold up on the fresh channels. Use it for trust, not for reach. The title must be cleared word for word first. Name no workplace.
 
 ### If we film only ten
 

@@ -7,7 +7,7 @@ titles:
   - "Tokenized Stocks Explained: What You Really Own When You Buy Apple"
 promise: "After this you will know who is on the list of owners, when that matters, and how to tell the four things sold as a stock token apart."
 verified: false
-clearance: "James's employer should see this one before it is published: it mentions a new trading venue for tokenised shares and a failed crypto app."
+clearance: "Needs clearance before it is published (file 15, point 5): it mentions a new trading venue for tokenised shares and a failed crypto app."
 duration_target: 9
 chapters:
   app: "Whose name is on your Apple shares?"

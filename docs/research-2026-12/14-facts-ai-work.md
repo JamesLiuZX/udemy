@@ -553,7 +553,7 @@ Ines, the owner. She reads it on her phone, two minutes before we talk. She has 
 
 ### 4.5 The fifteen, one by one
 
-Square brackets in a prompt mean "put yours here". "Ask James" is an empty slot for a true story. Do not fill it with an invented one, and keep his employers out of it.
+Square brackets in a prompt mean "put yours here". "Ask James" is an empty slot for a true story. Do not fill it with an invented one, and keep every workplace out of it.
 
 #### 1. The inbox: twenty messages, thirty minutes
 

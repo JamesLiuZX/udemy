@@ -921,7 +921,7 @@ Do not judge the lane on five Articles. Do not buy reach. The hollow pieces in s
 - **UNVERIFIED by the second check:** view counts on X posts that were read only through a search index [31, 33, 35, 39, 40, 41], and Medium's rules [58, 59]. Those pages block scripts, and the search budget ran out. X's help pages and X Business [1, 12, 25, 55] could only be read through the index, never directly.
 - **Not found:** an independent study of Article reach for accounts under 5,000 followers, a second X Article prize, and a general check of the tracker's counts against X's own analytics. Two counts fit outside figures closely (sections 2 and 7). The rest are untested.
 - **Thin evidence:** English career Articles by small accounts, and crypto Articles with strong saves.
-- **Not covered here:** Singapore's rules on financial advice and on promoting crypto to the public. The policy track must clear lanes 2 and 3 before anything goes live. This file assumes no personal advice, no buy or sell calls, no real account on screen, and no employer information.
+- **Not covered here:** Singapore's rules on financial advice and on promoting crypto to the public. The policy track must clear lanes 2 and 3 before anything goes live. This file assumes no personal advice, no buy or sell calls, no real account on screen, and nothing from any workplace.
 - **Gaps in the method:** the first-hand proof count has been read twice, and the size of the gap moved each time. The cover comparison is one person looking once at 38 covers. Most of the sample came out before the October ranking change.
 
 ## 16. Sources

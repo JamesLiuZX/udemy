@@ -20,14 +20,14 @@ films:
     video: episodes/fifty-coins/build/fifty-coins.mp4
     poster: 26
     thumbs: [episodes/fifty-coins/build/thumbs/thumb-suit.png, episodes/fifty-coins/build/thumbs/thumb-jar.png, episodes/fifty-coins/build/thumbs/thumb-line.png]
-    when: "Week of 11 January, once your employer has said yes"
+    when: "Week of 11 January, once it is cleared"
     made: "Real 3D, rendered frame by frame. The coin test is our own: fifty coins, two years, then 2,000 repeats."
   - id: ai-interview
     lane: "Career"
     script: episodes/ai-interview/script.md
     video: episodes/ai-interview/build/ai-interview.mp4
     poster: 20
-    thumbs: [episodes/ai-interview/build/thumbs/thumb-two.png, episodes/ai-interview/build/thumbs/thumb-three.png, episodes/ai-interview/build/thumbs/thumb-four.png]
+    thumbs: [episodes/ai-interview/build/thumbs/thumb-strip.jpg, episodes/ai-interview/build/thumbs/thumb-eye.jpg, episodes/ai-interview/build/thumbs/thumb-start.jpg]
     when: "Week of 4 January. Not before 1 January, because of one line on Colorado's law"
     made: "Printed in two inks. One story told nine ways and a second one twice, marked 360 times by three AI models."
   - id: one-monday
@@ -35,6 +35,7 @@ films:
     script: episodes/one-monday/script.md
     video: episodes/one-monday/build/one-monday.mp4
     poster: 20
+    thumbs: [episodes/one-monday/build/thumbs/thumb-send.jpg, episodes/one-monday/build/thumbs/thumb-words.jpg, episodes/one-monday/build/thumbs/thumb-right.jpg]
     when: "Week of 25 January"
     made: "The marker look with a cast of eight. Four office jobs, 200 answers, every miss shown."
   - id: two-doors
@@ -42,14 +43,16 @@ films:
     script: episodes/two-doors/script.md
     video: episodes/two-doors/build/two-doors.mp4
     poster: 20
-    when: "Week of 8 February, after your employer's yes and a lawyer's hour"
+    thumbs: [episodes/two-doors/build/thumbs/thumb-door.jpg, episodes/two-doors/build/thumbs/thumb-sign.jpg, episodes/two-doors/build/thumbs/thumb-doors.jpg]
+    when: "Week of 8 February, once it is cleared, and after a lawyer's hour"
     made: "Large type and hard edges. A made-up portfolio, and the pages that you sign."
   - id: apple-register
     lane: "Crypto"
     script: episodes/apple-register/script.md
     video: episodes/apple-register/build/apple-register.mp4
     poster: 20
-    when: "Week of 15 February, after your employer's yes"
+    thumbs: [episodes/apple-register/build/thumbs/thumb-name.jpg, episodes/apple-register/build/thumbs/thumb-owner.jpg, episodes/apple-register/build/thumbs/thumb-boxes.jpg]
+    when: "Week of 15 February, once it is cleared"
     made: "Engraved like an old share certificate. Ten thousand dots, and one name on the list."
 
 clips:
@@ -86,7 +89,7 @@ decks:
 articles: [fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
 
 todo:
-  - {what: "Ask your employer, in writing", why: "Films on investing and crypto name firms in your industry. The letter is ready.", when: "Before 11 January", time: "20 minutes"}
+  - {what: "Send the one letter", why: "Films on investing and crypto need a written yes first. The letter is ready, in your private list.", when: "Before 11 January", time: "20 minutes"}
   - {what: "Decide whose voice it is, and whether you are seen", why: "Views on money under your name should come in your own voice. It is also the biggest gain in quality that is left.", when: "Before the first film, week of 4 January", time: "30 minutes a film"}
   - {what: "Fill in one page about yourself", why: "The name you publish under, an address for corrections, and what you own. Every piece stays blocked until then.", when: "Before the first piece", time: "15 minutes"}
   - {what: "Read and sign every script", why: "Udemy turns away courses with no teacher in them. No person has read these yet.", when: "Before each piece", time: "10 minutes a script"}

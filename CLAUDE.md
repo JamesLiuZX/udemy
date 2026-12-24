@@ -87,9 +87,14 @@ Since December 2026 this repo holds two production systems.
 | Use it for | **everything new** | small corrections to the three older courses |
 
 What to make, in which order and with which title: `docs/21-content-slate.md`.
-What waits for James: `docs/23-decisions-for-james.md`. The research behind both:
+What waits for James is in the private HQ repository: `docs/23-decisions-for-james.md` says where. The research behind both:
 `docs/research-2026-12/` (start with its README). The rules for money, crypto and
 legal pieces: file 15 there. Read it before you touch one.
+
+**This repository is public.** Anybody can read it, every old version included. Nothing about James's job,
+workplace, permits, accounts, holdings or health goes in: not in a script note, a research file or a commit
+message. Write "needs clearance", and put the reason in the private HQ repository (`JamesLiuZX/command`,
+`plans/2026-12-24-studio/`), where the list of what only James can do now lives.
 
 The rules in section 1 hold for both systems. So do the writing rules in section 4
 and the rejected looks in section 5. Each film has its own look: never copy the
@@ -344,7 +349,7 @@ docs/10-motion-and-katana.md      Motion upgrade proposal (v2 after v1 ships), t
 docs/20-studio-v2.md              How to make a video in the studio: read before any studio work
 docs/21-content-slate.md          What we make, for whom, in which order, with titles and dates
 docs/22-script-craft.md           How the scripts are written, with the numbers behind the rules
-docs/23-decisions-for-james.md    Everything that only James can do or decide
+docs/23-decisions-for-james.md    Where the private list of James's decisions lives, and the privacy rules
 docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
 studio/                           The film engine, kit, looks, sound, voice, decks and tools
 studio/channel.yaml               Lines only James can fill in: name, contact, interests

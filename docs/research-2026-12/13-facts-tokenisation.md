@@ -13,7 +13,7 @@ Fact pack for films, lectures and articles. Retrieved 23 December 2026 (UTC) unl
 7. **Follow the interest.** $100 of USDC earns about $3.50 a year. About $2.19 goes out again, mostly to distributors. The other $1.31 stays with Circle, before its own running costs. The holder gets nothing from the issuer, and from 18 January US law forbids it.
 8. **Put a date on every legal line, and record those lines as scenes we can swap.** Check again on 4 January 2027 (new Congress) and on 18 January 2027 (the GENIUS Act starts).
 9. **Draw every chart from the 31 CSV files, with the retrieval date in the frame.** No chart from memory. None from a screenshot of somebody else's chart. Eleven of the files still carry a label that has to change first: section 25 lists them.
-10. **Teach, do not tip.** Say so when a number is a company claim. Call no product good or bad for the viewer. Any piece that names a rival exchange waits until James has cleared it with his employer.
+10. **Teach, do not tip.** Say so when a number is a company claim. Call no product good or bad for the viewer. Any piece that names an exchange waits until it is cleared (file 15, point 5).
 
 ---
 
@@ -1264,7 +1264,7 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 3. Does each company claim carry the words "the company says"?
 4. Does each second-hand number say so?
 5. Is any product named next to "buy", "sell" or "safe"? Take it out.
-6. Does the piece name a rival exchange? Then it waits until James has cleared it with his employer.
+6. Does the piece name an exchange? Then it waits until it is cleared.
 
 ---
 

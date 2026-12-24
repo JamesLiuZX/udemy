@@ -53,6 +53,6 @@ The workflow `studio-articles` does all four steps; its arguments are explained 
 
 ## 5. Close it
 
-Update `docs/21-content-slate.md` (row, date, state) and `docs/23-decisions-for-james.md` (his doubts),
+Update `docs/21-content-slate.md` (row, date, state) and, in the private HQ repository, `plans/2026-12-24-studio/decisions.md` (his doubts; `docs/23-decisions-for-james.md` says why),
 add it to `studio/gallery/gallery.yaml`, commit the text, the sources of the pictures and `pictures/`,
 and land on `main`. James reads, signs and posts it himself.

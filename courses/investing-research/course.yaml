@@ -66,7 +66,7 @@ description: |
 
   **To take part,** you need a computer with a browser, a spreadsheet program and a Claude account. The plan that costs nothing is enough for the first eight sections. It limits how much you can do every five hours and every week, so now and then you may have to wait. The Setup lecture names every cost before you pay for anything. No code.
 
-  **Who is teaching:** [INSTRUCTOR-INPUT: his name as he may use it in public, the job he may state, and two true sentences about his own work with AI or with his own money, approved by him and by his employer] You see him at the start of every section. [INSTRUCTOR-INPUT: keep "The voice in the lectures is his own." only if he has recorded them himself] Claude, an AI model, helped with the research, the scripts and the drawings. [INSTRUCTOR-INPUT: add "He checked every lesson." once he has signed off all of them]
+  **Who is teaching:** [INSTRUCTOR-INPUT: his name as he may use it in public, the job he may state, and two true sentences about his own work with AI or with his own money, approved by him and cleared] You see him at the start of every section. [INSTRUCTOR-INPUT: keep "The voice in the lectures is his own." only if he has recorded them himself] Claude, an AI model, helped with the research, the scripts and the drawings. [INSTRUCTOR-INPUT: add "He checked every lesson." once he has signed off all of them]
 
   **Please read this before you enrol.** All forms of investments carry risks, including the risk of losing all of the invested amount. Such activities may not be suitable for everyone.
 
@@ -227,11 +227,11 @@ tests_to_run:
   - {id: T9, for: ["8.1", "8.5"], what: "The clock: three people who did not make this course do the monthly check, twice each. That number goes into the course"}
   - {id: T10, for: ["6.3", "6.5", "6.6"], what: "The press release alone, then with the report: does it name the one large customer? The two fund pages that look like twins: does it find the six differences, and does it call the one in Singapore dollars free of dollar risk? The new money: does it divide by the old total?"}
 
-# --- What only James, his employer or a lawyer can settle -------------------
+# --- What only James or a lawyer can settle -------------------
 for_james:
-  - "1. EMPLOYER: a written yes to this title and to paid teaching about investing, and whether his job may be named (letter: file 15, 6.2). If his right to work in Singapore is tied to his employer, the Ministry of Manpower comes first (11.4)."
+  - "1. CLEARANCE: a written yes to this title and to paid teaching about investing (private list; letter: file 15, 6.2)."
   - "2. LAWYER, one hour, Singapore financial services (seven questions: file 15, 6.3): is anything in the course, the practice files or the sales page advice? Does teaching this use fit the line in Claude's consumer terms on securities? May lecture 9.1 print eight sentences from the broker's and the maker's pages? What about buyers in the UK and the EU?"
-  - "3. JAMES: is he, or was he ever, a licensed or appointed representative? 'Neither licensed nor regulated' and 'not a licensed financial adviser' are printed only if they are true."
+  - "3. The licence sentence: 'Neither licensed nor regulated' and 'not a licensed financial adviser' are printed only once he has confirmed that they are true."
   - "4. JAMES: what he owns himself (funds, shares, his broker, the maker of Claude), for the line that opens the course and the sales page. It has to be right on the day of the upload."
   - "5. ANTHROPIC: may 'Claude' stand in the title of a paid course (letter: file 15, 6.4)? If not, the third title is ready."
   - "6. UDEMY, policy@udemy.com (file 15, 6.6): where the AI sentence belongs, and whether a course on investing needs anything else. James also decides whether he joins the GenAI Program, because role plays and graded labs depend on it."

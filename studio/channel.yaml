@@ -9,7 +9,7 @@ sources_page: "[INSTRUCTOR-INPUT: where the full list of sources and files will 
 # Name the thing you own, or say that you own none of it. "I may have an interest in some of these" is not enough. One line a lane.
 interests:
   money: "[INSTRUCTOR-INPUT: for example: I own two index funds. Nobody paid for this.]"
-  crypto: "[INSTRUCTOR-INPUT: what you hold, and the employer line in the form that your employer approves. Nobody paid for this.]"
+  crypto: "[INSTRUCTOR-INPUT: what you hold, in the wording that was cleared. Nobody paid for this.]"
   ai: "[INSTRUCTOR-INPUT: confirm or change: We use Claude to help make these pieces, and we pay for it like anybody else. Nobody paid for this.]"
   career: "[INSTRUCTOR-INPUT: confirm or change: We use Claude to help make these pieces, and we pay for it like anybody else. Nobody paid for this.]"
 

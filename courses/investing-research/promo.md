@@ -95,12 +95,12 @@ And you'll read past a headline. [[up]] Sales up twenty per cent? [[one]] One cu
 
 This is education, not advice. The portfolio you will see is made up. I will not tell you what to buy, and your chatbot should not either.
 
-[INSTRUCTOR-INPUT: to camera, 8 seconds, about twenty words. One true sentence about himself, approved by his employer. And one sentence on how he checks what the machine tells him.]
+[INSTRUCTOR-INPUT: to camera, 8 seconds, about twenty words. One true sentence about himself, cleared. And one sentence on how he checks what the machine tells him.]
 > see: 0:56. The instructor, a real picture, the full frame. A table, a lamp, no office and no screens behind him. He holds the page with five boxes, printed and empty, and a red pen. No drawing runs beside him and no window sits in a corner.
 > see: 1:00. He says the line about advice, inside the first ninety seconds and before he says anything about himself. It's the ready line of file 15, section 4.3, and stays word for word.
 > see: 1:10. On his own sentence he puts the page down and writes in the last box. What he writes is up to him, as long as it's true.
 > see: slips, 40 px, one after the other: his name. Then what he owns himself, [INSTRUCTOR-INPUT: file 15, section 4.8, the line that is true on the day of the upload]. Then: "Read and checked by [Name]. Drawn by computer, with help from Claude, an AI model."
-> james: no job title unless your employer has agreed in writing. No result of your own investing, no client, no story about somebody who got rich.
+> james: no job title unless it is cleared in writing. No result of your own investing, no client, no story about somebody who got rich.
 > made-up data
 
 ## free {lead: 0.2, tail: 2.0}

@@ -515,7 +515,7 @@ Udemy blocks direct reading. Its figures come from search snapshots, so treat th
 
 - Lists of AI-proof or doomed jobs. Passive income from AI. "$10K a month" agencies.
 - Generic negotiation scripts and generic interview tips as videos.
-- "Insider recruiter secrets". James is not a recruiter. He can say: "I work in product, and I run AI agents in my own work."
+- "Insider recruiter secrets". James is not a recruiter. He can say only what is true, public and cleared about his own work.
 - Anything that uses employer information, or gives personal financial, legal or tax advice.
 - Narrow topics such as tokenmaxxing on its own. Fold them into topic 23.
 

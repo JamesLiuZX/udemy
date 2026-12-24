@@ -364,7 +364,7 @@ The marketplace showed 22 entries under Money and personal finance on 23 Decembe
 | **For professionals** | FactSet, S&P Global, LSEG, Moody's, PitchBook | UNVERIFIED: seen in the listing, not opened. Paid contracts |
 | **Money and tax apps** | Tiller, PocketSmith, Credit Karma, TurboTax | UNVERIFIED: not opened. Mostly US |
 
-**Conflict check.** Several crypto exchanges also have listings. If James has any tie to a company in this list, leave that company out or say so on screen.
+**Conflict check.** Several crypto exchanges also have listings. If the speaker has any tie to a company in this list, leave that company out or say so on screen.
 
 ## 9. Does AI help investors? The evidence
 
@@ -488,7 +488,7 @@ This is a reading of public guidance, not legal advice. Before the first release
 | Show the fictional portfolio and do the sums | Compare brokers. Facts and prices with dates. Never "best" | Predict a price, of anything |
 | Read an agreement or a fee page on screen | Run a live AI test with money. Publish rules, amounts, costs and losses | Review a viewer's holdings in comments, messages, Q&A or calls |
 | Show how to check whether an AI is right | Give a template that measures distance from a target the viewer chose | Give a template that chooses the target |
-| Quote a study with its date and its limits | Mention James's own holdings or employer | Broker referral links, signals, copy trading, "follow my agent" |
+| Quote a study with its date and its limits | Mention what the speaker owns, or where he works | Broker referral links, signals, copy trading, "follow my agent" |
 | Say what a tool does, from its own page | Teach door 2 as a concept | Tell anyone to switch door 2 on |
 
 ### 11.4 Say this, not that
@@ -510,7 +510,7 @@ This is a reading of public guidance, not legal advice. Before the first release
 - **Spoken, in the first minute:** "This is education, not advice. The portfolio you will see is made up. I will not tell you what to buy, and your chatbot should not either."
 - **On screen, whole demo:** "Fictional portfolio. Education only. Facts checked December 2026."
 - **On recreated screens:** "Recreated for teaching. Not a real account."
-- **Video description and article footer:** "This is general education. It does not take your situation into account and it is not a recommendation to buy, sell or hold anything. Investments can fall in value. AI tools make mistakes: check every number at the source. Facts were checked on [date] and may have changed. [Interests: James to confirm employer, holdings and any paid links.]"
+- **Video description and article footer:** "This is general education. It does not take your situation into account and it is not a recommendation to buy, sell or hold anything. Investments can fall in value. AI tools make mistakes: check every number at the source. Facts were checked on [date] and may have changed. [Interests: to be filled in by the speaker.]"
 - **Course page:** the same text, plus the line Udemy needs: "This course contains the use of artificial intelligence."
 
 None of these replaces the rules above. The best protection is that the script has nothing in it that needs a disclaimer.

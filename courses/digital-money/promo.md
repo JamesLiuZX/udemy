@@ -99,13 +99,13 @@ You'll pull a half-trillion headline down to the part that can move. [[move]] Fo
 
 I'll show you how it works. I won't tell you to buy any. [pause 0.3] You can lose everything you put in.
 
-[INSTRUCTOR-INPUT: to camera, 7 seconds, about 18 words. One true sentence about his own work, approved by his employer. And one on how he checks what the machine wrote.]
+[INSTRUCTOR-INPUT: to camera, 7 seconds, about 18 words. One true sentence about his own work, cleared. And one on how he checks what the machine wrote.]
 > see: 0:55. The instructor, a real picture, the full frame. A table, daylight, no office and no screens behind him. In front of him lies the five-answer sheet, printed and empty, and a stack of real paper. No drawing runs beside him, and no window sits in a corner.
 > see: 0:55 to 1:01. His interests line comes first, because it belongs in the first minute. It also stands on the screen, 40 px, bottom left: [INSTRUCTOR-INPUT: file 15, section 4.8, the line that is true on the day of the upload].
 > see: 1:01. The ready line of file 15, section 4.4, short form, word for word. He looks into the camera and puts his hand flat on the empty sheet.
 > see: 1:09. On his own sentence he opens the stack at a yellow marker and lays his finger on one line. No name on the page can be read.
 > see: 1:14. One more line, 40 px: "Read and checked by [Name]. Drawn by computer, with help from Claude, an AI model." Use it only if both halves are true.
-> james: no job title and no employer's name unless your employer has agreed in writing. No story about money made or lost.
+> james: no job title and no workplace unless it is cleared in writing. No story about money made or lost.
 > made-up data
 
 ## free {lead: 0.2, tail: 2.0}

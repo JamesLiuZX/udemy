@@ -13,7 +13,7 @@ Researched on 23 and 24 December 2026. The window is 24 March to 23 December 202
 7. **Package as stake plus result. Aim for 12 to 25 minutes, with a cut under five minutes.** No question titles (median 592 views against 4,208 overall). Never title anything "can AI beat the market" (median 67 views).
 8. **Udemy: one course for ordinary investors, 4 to 6 hours. Then Claude in Excel for finance staff.** The first has only small rivals: the biggest AI investing course I found has 5,111 students, and I found none on the broker link. The second has a proven buyer: a bestseller of about 4.5 hours with 4,707 students. File 08 advises against making the second one now, because it needs a teacher who builds financial models for a living.
 9. **Pair every video with an X Article that carries the evidence.** Lead with four: who pays when the agent is wrong, what your AI stock pick is not telling you, the permission ladder, and why a win on old prices proves little.
-10. **Stay inside the lines.** Sample portfolios only, never James's real account. No buy, sell or hold on a named product. Nothing about Anthropic's shares, which Nasdaq said would join the Nasdaq 100 on 21 December [G7]. No broker affiliate links until James has checked the MAS rules and his employer's policy.
+10. **Stay inside the lines.** Sample portfolios only, never a real account. No buy, sell or hold on a named product. Nothing about Anthropic's shares, which Nasdaq said would join the Nasdaq 100 on 21 December [G7]. No broker affiliate links.
 
 ## How far to trust this file
 
@@ -758,14 +758,14 @@ Every number here goes stale. Put the date on screen next to each one.
 
 ## 12. The rules on us
 
-This is a plain reading by a researcher, not legal advice. James should check it himself, and check his employer's policy on outside work and on talking about markets.
+This is a plain reading by a researcher, not legal advice. James should check it himself, and clear it first (file 15, point 5).
 
 **Singapore.** The regulator's checklist for people who post about money says you may need a licence when you "Recommend to buy, sell or hold specific investment products" or "Tailor the information to an individual's circumstances". It adds: "Simply disclaiming "this is not financial advice" does not absolve you from legal liabilities." It also tells creators to disclose any payment and not to exploit fear of missing out [F5]. The same checklist says you may also need a licence if you "Solicit or induce investors to buy/sell capital markets products", or if you help them submit orders [F5]. MAS Guidelines on digital advertising have been in effect since 25 March 2026. They cover financial institutions and the outside parties they appoint, online creators included. When it announced them, MAS also said it would send advisory letters to five creators who may have given financial advice without a licence [F4].
 
 **So, in every script:**
 
 1. No "buy", "sell" or "hold" next to a named product. Explain how to check, never what to pick.
-2. Invented sample portfolios only. Label them "sample". Never James's real account, holdings or screen.
+2. Invented sample portfolios only. Label them "sample". Never a real account, real holdings or a real screen.
 3. Use past, dated cases for stock research. State the date on screen.
 4. No answers to a viewer's personal situation in comments, email or course Q&A.
 5. No affiliate or referral links to brokers until James has checked both sets of rules. If one is ever used, say so at the start and in the description.

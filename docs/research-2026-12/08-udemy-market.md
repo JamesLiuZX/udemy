@@ -20,7 +20,7 @@ Tags such as [P1] point to the sources table in section 12. The other labels are
 ### Only James can do these
 
 - Decide voice and face (line 2). Options and their risks are in section 2.1.
-- Ask his employer's compliance team what he may teach in public about investing and crypto (section 2.5).
+- Get the written clearances for the investing and crypto courses (file 15, point 5).
 - Email policy@udemy.com with the outline of the investing course before we film it. Udemy invites policy questions at that address [P21].
 - Ask Anthropic whether the name "Claude" may go in the title of a paid course. Its guidelines ask for approval first [A2]. A draft letter is in `15-policy-and-compliance.md`, section 6.4.
 - Look up both flagship topics in Marketplace Insights. It needs his login. It reports "student demand, search volume, and revenue for a particular topic" [P12].
@@ -140,19 +140,19 @@ Two things to know:
 
 One warning case: a course called "Zero to Hero Crypto Trading 2024: The Complete Guide" was banned without warning in January 2025. The public thread does not say why. The lead instructor's account was suspended at the same time and an identity check was stuck, so the topic may not be the reason [C5].
 
-**Singapore (James's own exposure. This is not legal advice).**
+**Singapore (this is not legal advice).**
 
 - In a written reply to Parliament on 4 November 2025, the Monetary Authority of Singapore (MAS) explained its letters to five online creators who offered "one-on-one coaching". Such coaching "may breach MAS' regulations if they constituted recommendations to buy, sell or hold specific investment products or tailored financial advice relating to an individual's circumstances" [S1]. MAS sends such letters when it has not established a breach but sees a risk of one. The same two tests apply to a course (my reading). `15-policy-and-compliance.md` (section 8.1) has MAS's fuller test, with its own examples about courses.
 - Its checklist for creators says you may need a licence when you "Recommend to buy, sell or hold specific investment products" or "Tailor the information to an individual's circumstances". It adds: "Simply disclaiming "this is not financial advice" does not absolve you from legal liabilities." [S4]
-- **Two lines to put to compliance.** The same checklist says you may need a licence for dealing in capital markets products when you "Help investors submit their buy/sell orders for capital markets products to another person", or when you "Solicit or induce investors to buy/sell capital markets products from/to another person" [S4]. A lesson that walks a learner through sending a real order may come close to the first, and a paid referral link to a broker to the second (my reading). Teach orders on a paper account, take no referral money, and ask first.
+- **Two lines to ask a lawyer about.** The same checklist says you may need a licence for dealing in capital markets products when you "Help investors submit their buy/sell orders for capital markets products to another person", or when you "Solicit or induce investors to buy/sell capital markets products from/to another person" [S4]. A lesson that walks a learner through sending a real order may come close to the first, and a paid referral link to a broker to the second (my reading). Teach orders on a paper account, take no referral money, and ask first.
 - "Persons who continue to provide financial advice without a licence will face enforcement action." [S2]
 - MAS and the advertising standards body published a guide for creators on when a licence is needed and how to disclose payment [S2]. Its digital advertising guidelines apply to financial firms "and their appointed third parties, including online content creators", and took effect on 25 March 2026 [S2]. A paid deal with a broker would bring us under them (my reading).
-- Crypto firms should not promote their services to the Singapore public "through the engagement of third parties, such as social media influencers" [S3] (17 January 2022, older). On 24 December 2026 MAS still listed these guidelines under that date and showed no revision [S5]. So never name or promote his employer's service, and get compliance to confirm in writing.
+- Crypto firms should not promote their services to the Singapore public "through the engagement of third parties, such as social media influencers" [S3] (17 January 2022, older). On 24 December 2026 MAS still listed these guidelines under that date and showed no revision [S5]. So never name or promote any such service.
 
 | Safe to teach | Do not say or show |
 |---|---|
 | How to read a filing, check a claim, size a position by rule, write down a reason | "Buy", "sell" or "hold" with the name of a real product |
-| A demo account, or a made-up portfolio labelled as made up | James's real portfolio, or a learner's portfolio reviewed one to one |
+| A demo account, or a made-up portfolio labelled as made up | Anybody's real portfolio, or a learner's portfolio reviewed one to one |
 | "Here is how I test the answer" | "Here is what I would do in your position" |
 | Costs, taxes and index funds as the honest benchmark | Returns we or the software "achieved", win rates, countdowns |
 | Claude drafts, the learner approves and places the order | Trading without approval switched on, or any hint that Claude will make them money |
@@ -713,8 +713,8 @@ Mark each line **R** (Udemy's rule), **M** (what the market shows) or **J** (our
 | Lane | Crowded | Thin | What James could own | Watch out for |
 |---|---|---|---|---|
 | 1. AI, workflows, productivity | General ChatGPT, prompt and beginner AI courses (2,461 ChatGPT courses indexed, leaders at 66,000 to 175,000 ratings) | A short, current Claude course for office people that carries the same files from start to finish. Agents a non-coder can test, limit and switch off | He builds agents with approvals and logs. Large rivals give checking one lecture. We put a check in every workflow | Fast decay. Several strong Claude courses already exist, and "Claude for work" is filling up |
-| 2. Investing with AI | Stock basics, chart reading, trading bots | Claude plus a broker account, for research and monitoring, without code. Demand for a calm version is untested | He works on trading products, so he knows orders, alerts, limits and what goes wrong | MAS rules, employer approval, connector changes. No picks, ever |
-| 3. Crypto, stablecoins, tokenisation | Bitcoin basics, trading, and how to get rich from coins | One current, joined-up explanation of stablecoins, tokenised funds and custody, for people who need to understand it at work | He knows exchanges, custody and settlement from the inside | Small demand for the specialist words. Never use employer facts or promote its service |
+| 2. Investing with AI | Stock basics, chart reading, trading bots | Claude plus a broker account, for research and monitoring, without code. Demand for a calm version is untested | Our own tests, a made-up portfolio and the public documents | MAS rules, clearances, connector changes. No picks, ever |
+| 3. Crypto, stablecoins, tokenisation | Bitcoin basics, trading, and how to get rich from coins | One current, joined-up explanation of stablecoins, tokenised funds and custody, for people who need to understand it at work | Every claim traced to a public paper | Small demand for the specialist words. Public facts only |
 | 4. Career and money | CVs, interviews, the 2016 product manager course, and a 2020 AI product course with 8,794 ratings | AI product management that builds one feature and proves it works, in plain words. New courses now promise this, but none has more than a dozen ratings. That may also mean little demand | A working product owner who ships AI features | "Make money with AI" is a low-trust shelf. Promise skills, not income |
 
 Two topics to make for YouTube and X first, not for Udemy:
@@ -784,7 +784,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | **Total** | **390** | **62** | About 6.5 hours |
 
 - **Why it can beat the field:** I found no course that connects Claude to a broker without code. The AI investing courses that need no code peak at 2,313 ratings, and that one dates from the ChatGPT era. YouTube's two biggest films on Claude and investing build trading bots. We sell a calm weekly habit. Nobody has shown yet that people will pay for that, so test it with a film first. A learner on a rival course asked for exactly this: "actual investment, how to measure them" [R5].
-- **Risks:** Singapore's advice rules, employer approval, and a connector that will change. Use a paper account on screen (section 4.2 says what to test first). Never show James's own portfolio or name a product to buy. We use "Review & Approve" only. Trading without approval gets one lecture on its dangers, never a demo.
+- **Risks:** Singapore's advice rules, the clearances (file 15, point 5), and a connector that will change. Use a paper account on screen (section 4.2 says what to test first). Never show a real portfolio or name a product to buy. We use "Review & Approve" only. Trading without approval gets one lecture on its dangers, never a demo.
 - **Merge with Track 02.** It reached the same course from the demand side. Take three things from it: the permission levels as the spine of section 2, its portfolio check-up (which needs no connector at all) as section 3, and its fact sheet on the connector.
 - **Free siblings (different works):** a YouTube film, "I let Claude review a portfolio. Here is what it got wrong." An X article, "The 20-minute weekly review".
 
@@ -904,7 +904,7 @@ All minutes, lecture counts and claims of advantage here are **Judgement**. Each
 | **Total** | **455** | **74** | About 7.6 hours |
 
 - **Why it can beat the field:** the general leader proves demand (66,290 ratings) but began in 2016, and its raw average is 3.9 ([Comidoc](https://comidoc.com/udemy/become-a-product-manager-learn-the-skills-get-a-job)). The biggest AI version (365 Careers, 8,794 ratings) dates from 2020, before ChatGPT, and learners miss the hands-on projects it promised. The next two have 1,379 and 1,190. Akbar Khan's new course makes almost the same promise as ours and has no ratings yet, so ours must be visibly better. It follows one feature from idea to rollback, on screen, with a working prototype that fails and gets fixed. The learner leaves with a portfolio piece.
-- **Risks:** the word "evals" means nothing to newcomers, so show the failure first and name it second. No examples from James's employer.
+- **Risks:** the word "evals" means nothing to newcomers, so show the failure first and name it second. No examples from any workplace.
 - **What we can keep:** the twelve downloads and the checked scripts.
 - **Free siblings:** a YouTube film, "Would you ship this AI feature?" An X article, "The pass mark: how to decide an AI feature is good enough".
 

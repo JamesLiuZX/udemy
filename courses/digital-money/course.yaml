@@ -1,8 +1,8 @@
 # =============================================================================
 # Digital Money and Tokenisation, Without the Hype. Course C3 of docs/21-content-slate.md.
 # The market and Udemy's rules: docs/research-2026-12/08-udemy-market.md. What learners ask: file 03.
-# Facts: file 13. What we may say: file 15, lane 3 (crypto). Nothing here is released before the
-# employer's written yes covers this course by name.
+# Facts: file 13. What we may say: file 15, lane 3 (crypto). Nothing here is released before
+# the written clearance covers this course by name.
 # The made-up practice world, every file, answer sheet and quiz: practice.md. The promo: promo.md.
 # Every number in this file has its source under `sources`, at the end. Facts read on 23 and 24 December 2026.
 # =============================================================================
@@ -27,7 +27,7 @@ description: |
 
   **A euro token promises your money back within twenty-four hours. On 17 December 2026 the way out had been shut for 207 days.** Both stand in the company's own papers: the promise on page 4, for customers it has checked, and the stop in its notices. Page 28 had said, months before, that the way out could be shut. For how long, it didn't say.
 
-  [INSTRUCTOR-INPUT: your interests line, true on the day of the upload and in the wording that your employer has approved: what you own of the things named here, or nothing, and who pays you (file 15, 4.8)]
+  [INSTRUCTOR-INPUT: your interests line, true on the day of the upload and in the wording that was cleared: what you own of the things named here, or nothing, and who pays you (file 15, 4.8)]
 
   On Thursday somebody in the meeting says "token", everybody nods, and then they look at you. You don't need an opinion. You need the page. Five questions find it, for any product with the word token in it:
 
@@ -65,7 +65,7 @@ description: |
 
   No company in these lectures paid for them, saw them first or approved them. Product names belong to their owners, and we use them only to say which product we mean.
 
-  **Your teacher:** [INSTRUCTOR-INPUT: two true sentences about your own work, in the wording that your employer has approved. And, once it is true, that you read and checked every lecture yourself]. The research, the scripts and the drawings were made with help from Claude, an AI model.
+  **Your teacher:** [INSTRUCTOR-INPUT: two true sentences about your own work, in the wording that was cleared. And, once it is true, that you read and checked every lecture yourself]. The research, the scripts and the drawings were made with help from Claude, an AI model.
 
   Last checked: January 2027.
 
@@ -114,7 +114,7 @@ free_preview_lectures: ["1.1", "1.2", "1.3", "3.1"]      # 23 minutes: two finis
 ai_disclosure: "This course contains the use of artificial intelligence."
 human_voice_required: ["promo", "every lecture"]      # lane 3: his own recording at release, and his face in the promo and the section openers
 compliance_notes:
-  - "Lane 3 of file 15, amber until the employer's written yes covers this course by name, and also covers quoting the public papers of other firms in the industry, rivals and partners among them."
+  - "Lane 3 of file 15, amber until the written clearance covers this course by name, and also covers quoting the public papers of the firms in it."
   - "The computer voice (Kokoro) is a stand-in for drafts. Every released lecture is read by the instructor. His interests line is on camera in the first minute of lecture 1.1, and stands among the first lines of the sales page."
   - "No lecture opens an account, sends an order or moves a coin. Links go to legal papers, registers, rulings and data, never to a page where something can be bought. No referral links, no partner money."
   - "Beside the name of a product we never use: buy, sell, hold, cheap, best, safe, insured, guaranteed, risk-free, 'I would'. 'Backed' needs three more words: by what, held by whom, on what date. 'Regulated' needs two: by whom, for what."
@@ -138,8 +138,8 @@ compliance_notes:
 
 # What nobody in the studio can decide. Longer version of each point: file 15, sections 4 and 6.
 only_the_instructor_can_settle:
-  - "The employer's written yes: to this course by name, to money from it, and to quoting rivals and partners"
-  - "Whether his right to work allows income from courses, and what the Ministry of Manpower says"
+  - "The written clearance (private list): for this course by name, for money from it, and for quoting the firms in it"
+  - "Whether this course may earn money yet: the private list says so"
   - "The two true sentences about himself, and the interests line: what he owns of the things named here"
   - "The licence sentence on the sales page. It is true only if he confirms it"
   - "One hour with a lawyer: could a paid course on digital tokens count as a digital token service under the Financial Services and Markets Act 2022, first schedule, paragraph 1(j); does the sales page meet the advertising code; is the rights table in section 7 read correctly"
