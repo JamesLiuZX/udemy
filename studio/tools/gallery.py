@@ -3,7 +3,8 @@
 
     python3 studio/tools/gallery.py                 # everything that exists -> build/gallery/ (nothing is published)
     python3 studio/tools/gallery.py --check         # what would be in it, and what is still missing
-    python3 studio/tools/gallery.py --only films    # looks | voices | films | clips | course | deck | articles | channel
+    python3 studio/tools/gallery.py --only films    # looks | voices | films | clips | course | next | deck | articles | channel
+    python3 studio/tools/gallery.py --sharp         # full HD copies of the films in a newer format, for browsers that can play it (about an hour a film)
 
 What stands in it is listed in studio/gallery/gallery.yaml. A thing whose file does not exist yet is left out and named at the
 end, so the page can be built at any time. Films are made small (720p, under 30 MB each), pictures become WebP, and only what
@@ -69,7 +70,25 @@ def film(src, name, height=720, tries=(23, 27)):
         if tmp.stat().st_size > 32e6:
             sys.exit(f"{name}: {tmp.stat().st_size / 1e6:.0f} MB, more than one file may have")
         tmp.replace(dst)
-    return {"file": keep(dst), "seconds": round(probe(dst), 1), "mb": round(dst.stat().st_size / 1e6, 1)}
+    hd = OUT / "media" / f"{name}-hd.mp4"
+    return {"file": keep(dst), "seconds": round(probe(dst), 1), "mb": round(dst.stat().st_size / 1e6, 1), **({"hd": keep(hd)} if fresh(src, hd) else {})}
+
+
+def sharp(src, name):
+    """The same film in full HD, in a newer format (AV1) that keeps printed grain at a third of the size. Browsers that cannot play it take the small copy."""
+    src, dst = ROOT / src, OUT / "media" / f"{name}-hd.mp4"
+    if not src.exists() or fresh(src, dst):
+        return
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    long, tmp = probe(src), dst.with_suffix(".part.mp4")
+    grain = src.stat().st_size * 8 / long > 4e6
+    rate = int(min(1500e3, (LIMIT * 8 / long - 72e3) * 0.95))
+    run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c:v", "libsvtav1", "-preset", 6 if grain else 8, "-b:v", rate, "-g", 300, "-pix_fmt", "yuv420p10le", "-svtav1-params",
+        "tune=0:rc=1" + (":film-grain=10:film-grain-denoise=1" if grain else ""), "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", tmp)
+    if tmp.stat().st_size > 32e6:
+        return print(f"{name}: the sharp copy has {tmp.stat().st_size / 1e6:.0f} MB, too much for the page")
+    tmp.replace(dst)
+    print(f"{name}: sharp copy, {dst.stat().st_size / 1e6:.0f} MB")
 
 
 def sound(src, name, seconds=None):
@@ -256,7 +275,7 @@ def moving(kind, x):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--only"), p.add_argument("--check", action="store_true"), p.add_argument("--sent", action="store_true", help="after publishing: remember what the page now holds")
+    p.add_argument("--only"), p.add_argument("--check", action="store_true"), p.add_argument("--sent", action="store_true", help="after publishing: remember what the page now holds"), p.add_argument("--sharp", action="store_true", help="only make the full HD copies of the films (slow); the next run puts them on the page")
     o = p.parse_args()
     if o.sent:
         d = json.loads((OUT / "calls.json").read_text())["digest"]
@@ -267,6 +286,10 @@ def main():
         want = [x["video"] for k in ("trailer", "looks", "films", "clips", "lectures", "next", "older") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]
         for w in want:
             print("  there " if (ROOT / w).exists() else "  MISSING", w)
+        return
+    if o.sharp:
+        for x in G.get("trailer", []) + G.get("films", []):
+            sharp(x["video"], f"film-{x['id']}")
         return
     OUT.mkdir(parents=True, exist_ok=True)
     old = json.loads((OUT / "data.json").read_text(encoding="utf-8")) if (OUT / "data.json").exists() else {}

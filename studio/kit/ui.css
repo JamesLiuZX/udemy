@@ -17,7 +17,7 @@
 .win.chat{--u-bg:#fff;--u-2:#f3f4f6;--u-line:#dde0e4;--u-acc:var(--chat-accent,var(--accent,#2447d6))}
 .chat-view{position:absolute;left:0;right:0;top:0;bottom:212px;overflow:hidden;display:flex;justify-content:center}
 .chat-thread{position:relative;padding-top:44px;flex:none;height:max-content;display:flex;flex-direction:column;gap:30px;align-items:flex-start}
-.composer{position:absolute;left:50%;transform:translateX(-50%);bottom:34px;height:166px;background:#fff;border:2px solid #cfd4da;border-radius:26px;box-shadow:0 8px 24px rgba(20,24,32,.07)}
+.composer{position:absolute;left:0;right:0;margin-inline:auto;bottom:34px;height:166px;background:#fff;border:2px solid #cfd4da;border-radius:26px;box-shadow:0 8px 24px rgba(20,24,32,.07)}
 .composer .ph,.composer .cbox{position:absolute;left:36px;right:36px;top:24px;font-size:42px;line-height:1.26}.composer .ph{color:#6b7078}
 .crow{position:absolute;left:28px;right:24px;bottom:20px;display:flex;align-items:center;gap:20px;color:#6b7078}.plus{font-size:46px;line-height:44px;width:48px;text-align:center;font-weight:350}.model{margin-left:auto;font-size:30px;font-weight:550}.send{width:58px;height:58px;border-radius:18px;background:#c6ccd4;color:#fff;display:flex;align-items:center;justify-content:center}.send.on{background:var(--u-acc)}
 .chat-hero{position:absolute;left:0;right:0;top:27%;text-align:center;font:620 64px/1.1 'Schibsted Grotesk';color:#1b1c1f}

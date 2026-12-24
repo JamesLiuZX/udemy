@@ -48,7 +48,7 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:43 | Finished, in draft voices |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
 
-**The trailer** (`episodes/trailer`, one minute) says what the channel does, with pieces of all five films: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed.
+**The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (47 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (51 seconds, from all five films, once the money films are cleared).
 
 **Reserves:** a stablecoin followed for one dollar's life. The workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
 
