@@ -47,7 +47,7 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 10:41 | Finished, in a draft voice. Not before 1 January 2027 |
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:43 | Finished, in draft voices |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
-| **F6** | **How to learn anything with AI** | An orange on a skewer | Four tests of our own: just asked, the AI told us everything 40 times out of 40; with three lines, never. And 60 quizzes, counted | 9:00 | Recorded, being drawn. Needs no clearance |
+| **F6** | **How to learn anything with AI** | An orange on a skewer | Four tests of our own: just asked, the AI told us everything 40 times out of 40; with three lines, never. And 60 quizzes, counted | 9:01 | Finished, in a draft voice. Needs no clearance |
 
 **The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (48 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (52 seconds, from all five films, once the money films are cleared).
 
@@ -97,9 +97,9 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-for-you-only` | The AI kept the secret out of the list. Then it wrote it underneath. 40 times out of 40 | F4, lecture 1.2 | Finished, in a draft voice |
 | `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us only after the date that a page was missing | F4, lectures 7.1 and 7.2 | Finished, in a draft voice |
 | `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Finished, in a draft voice |
-| `short-longest-answer` | You know nothing, and you always take the longest answer. You get half of the quiz right | F6, article A11 | Drawn |
-| `short-is-that-right` | We left half of an explanation out and asked "is that right?". 37 of 40 answers began with yes | F6 | Drawn |
-| `short-warmer` | The question that 21 of 23 people at Harvard got wrong (that one, or the Moon's), with four seconds to answer it yourself | F6 | Recorded |
+| `short-longest-answer` | You know nothing, and you always take the longest answer. You get half of the quiz right | F6, article A11 | Finished, in a draft voice |
+| `short-is-that-right` | We left half of an explanation out and asked "is that right?". 37 of 40 answers began with yes | F6 | Finished, in a draft voice |
+| `short-warmer` | The question that 21 of 23 people at Harvard got wrong (that one, or the Moon's), with four seconds to answer it yourself | F6 | Finished, in a draft voice |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |

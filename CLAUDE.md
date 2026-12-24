@@ -403,8 +403,8 @@ Chromium on purpose, so there is no dependency tree to rot.
 
 **The studio, as of 2026-12-24.** The state of every film, lecture and article is in
 `docs/21-content-slate.md`; keep that file current and this paragraph short. There are
-five films in draft voices and a sixth being drawn (`episodes/learn-with-ai`), a one-minute
-trailer cut from them, six vertical clips, ten articles with pictures, two PowerPoint talks,
+six films in draft voices, two short trailers cut from them, nine vertical clips, eleven
+articles with pictures, two PowerPoint talks,
 and one old lecture remade (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of
 a two-hour first edition are written, recorded and drawn, with quizzes, assignments and the
 upload sheet. Two more courses are planned
