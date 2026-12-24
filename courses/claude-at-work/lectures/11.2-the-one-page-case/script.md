@@ -38,11 +38,11 @@ You'll want to leave that one out. Keep it in. It's the one that makes her belie
 > see: the page fills from your time sheet: three rows, 16, 20, and a red minus 4. A hand covers the red one with its thumb, thinks about it, and takes the thumb away. In the last column of the red row stands "by hand again", and on the sheet beside it the cell "times a month" is empty. Under a line the sum of the other two is written by hand: 2.4 hours a month. The number stands on the stone, too. Small print: invented example.
 > source: T2
 
-## where {lead: 0.3, tail: 1.0}
+## where {lead: 0.3, tail: 0.53000}
 In one of our tests, an AI played a finance director who's looking for a reason to say no. It got an email. Somebody wanted more pay, and AI was saving them about six hours a week. Ten times out of ten, it went for that line first. [[says]] "Six hours. Says who? And where did they go?"
 
-So say where they go. "Into complaints. In February, a customer wrote to us twice about tyre tracks on the lawn, and nobody answered. From now on, I answer within two days."
-> see: a desk lamp late in the evening, a pile of paper, and the reply types itself, one short question after the other. Label: real answer, recreated window, Claude Sonnet as a finance director, 23 December 2026. Then your page: beside the 2.4 an arrow is drawn to a sheet of writing paper and a pen. Behind it lie two unopened letters, and through the window you can see a lawn with two deep tracks across it. On "two days" the first letter is opened.
+So say where they go. "Into complaints. In February, a customer wrote to us twice about tyre tracks on the lawn, and nobody answered. From now on, I answer within two working days."
+> see: a desk lamp late in the evening, a pile of paper, and the reply types itself, one short question after the other. Label: real answer, recreated window, Claude Sonnet as a finance director, 23 December 2026. Then your page: beside the 2.4 an arrow is drawn to a sheet of writing paper and a pen. Behind it lie two unopened letters, and through the window you can see a lawn with two deep tracks across it. On "two working days" the first letter is opened.
 > source: T1, T3
 
 ## mistake {lead: 0.3, tail: 0.9}

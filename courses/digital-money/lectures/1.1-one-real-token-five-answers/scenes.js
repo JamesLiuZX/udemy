@@ -41,7 +41,7 @@ const scenes = {
     c.hopBox(5, 'one euro', 18); s.sfx('knock', s.on('one euro') + 0.12, { gain: -7, rate: 1.3 }); s.camTo({ x: 960, y: 540, zoom: 1 }, 'ask for', 0.9, 'grid');
     s.camTo({ x: 585, y: 446, zoom: 1.32 }, 'within', 1.1, 'inout'); c.card.turn(1, 'twenty-four'); s.sfx('paper-flip', 'twenty-four', { gain: 0 });
     // The shutter. The number and the strokes run at one speed and stop dead.
-    const L = s.on('#shut'); c.drop('#shut', { shake: 14 }).hang('#shut'); c.slip.hop(L + 0.02, 34, 5).hop(L + 0.3, 9, -2); s.sfx('slide', L - 0.33, { gain: 3, rate: 0.7 }).sfx('vault', L, { gain: 1 }).sfx('boom', L, { gain: -2 }).sfx('hit', L, { gain: 0, rate: 0.7 });
+    const L = s.on('#shut'); c.drop('#shut', { shake: 14 }).hang('#shut'); c.slip.hop(L + 0.02, 34, 5).hop(L + 0.3, 9, -2); s.sfx('slide', L - 0.33, { gain: -1, rate: 0.7 }).sfx('vault', L, { gain: -3 }).sfx('boom', L, { gain: -2 }).sfx('hit', L, { gain: 0, rate: 0.7 });
     const d = c.days(F.SHUT_DAYS, L + 0.75, 'seven days'); s.camTo({ x: 585, y: 502, zoom: 1.6 }, d.at, d.end - d.at, 'none'); for (let t = d.at; t < d.end - 0.05; t += 0.09) s.sfx('data', t, { gain: -3 }); s.sfx('thump-deep', d.end, { gain: 1 });
     c.jolt('promise', 6); s.sfx('paper-slide', 'promise', { gain: 1 }); c.jolt('shutter both', 11); s.sfx('latch', 'shutter both', { gain: -2 }); s.camTo({ x: 960, y: 540, zoom: 1 }, "company's own", 0.9, 'grid');
     // The sheet, already filled in.

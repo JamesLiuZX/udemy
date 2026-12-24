@@ -46,8 +46,8 @@ export default { ...lesson({
     count(s, L) {
       const t40 = s.at('forty times'), t36 = s.at('Thirty-six'), tY = s.at('you still have'); L.start(GRID + 540, 960); plate(L, 'teaching', 'Our own test');
       const g = tiles(s, 40, { x: GRID + 60, y: 640, w: 960, per: 8, gap: 18 }); g.in(0.08, t40 - 0.05).paint(0, 36, '#d64a2a', t36 - 0.05, 0.7); s.sfx('count', 0.1, { gain: -6 }); s.sfx('count', t36, { gain: -3 });
-      const q = slip(s, GRID + 60, 215, 960, 'What’s urgent, and what can wait?', { size: 72 }); come(s, q, 0.04, { y: -500 }, 'paper-slide'); s.tl.set(q, { autoAlpha: 0 }, t36 - 0.12);
-      L.draw(t36 - 0.1, h => h.write('36 of 40', { x: GRID + 540, y: 440, size: 215, align: 'center', pen: 'red' }), { dur: 0.45 }); L.note('“until tonight”', tY - 0.1, { x: GRID + 540, y: 590, size: 96, align: 'center', c: 'ink' });
+      const q = slip(s, GRID + 60, 215, 960, 'Sort my inbox. What matters?', { size: 72 }); come(s, q, 0.04, { y: -500 }, 'paper-slide'); s.tl.set(q, { autoAlpha: 0 }, t36 - 0.12);
+      L.draw(t36 - 0.1, h => h.write('36 of 40', { x: GRID + 540, y: 440, size: 215, align: 'center', pen: 'red' }), { dur: 0.45 }); L.note('still today', tY - 0.1, { x: GRID + 540, y: 590, size: 96, align: 'center', c: 'ink' });
     },
 
     // the line, to copy

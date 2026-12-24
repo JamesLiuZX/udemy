@@ -95,7 +95,7 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-sunday` | "I need this today", written on a Sunday. On Monday morning the AI still says: by tonight. 36 times out of 40 | F4, lecture 3.1 | Finished, in a draft voice |
 | `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A7. Not before 1 January 2027 | Finished, in a draft voice |
 | `short-for-you-only` | The AI kept the secret out of the list. Then it wrote it underneath. 40 times out of 40 | F4, lecture 1.2 | Finished, in a draft voice |
-| `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us last that a page was missing | F4, lectures 7.1 and 7.2 | Finished, in a draft voice |
+| `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us only after the date that a page was missing | F4, lectures 7.1 and 7.2 | Finished, in a draft voice |
 | `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Finished, in a draft voice |
 | `short-longest-answer` | You know nothing, and you always take the longest answer. You get half of the quiz right | F6, article A11 | Drawn |
 | `short-is-that-right` | We left half of an explanation out and asked "is that right?". 37 of 40 answers began with yes | F6 | Drawn |

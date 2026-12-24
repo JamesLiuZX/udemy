@@ -45,7 +45,7 @@ export default kitchen({
       const ph = phone(s, { x: 540, y: 1200, size: 2.35, px: 50, parent: A, z: 2 }); ph.ask(REQUEST); ph.answer(QUIZ.text.replace(/^# (.+)$/m, '<b>$1</b>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>'), 0.05, { dur: 1.9 }); leave(s, ph, t0 - 0.06, { to: 'up', dur: 0.36, sfx: 'whoosh', gain: -8 });
       // Each card is one real quiz, each line one of its ten questions. Orange: the longest option was the right one (where two were equally long it counts in part; together 309 of 600).
       D.quizzes.forEach((q, i) => {
-        const [x, y] = cells[i], n = Math.round(q.score), e = div(`position:absolute;left:${x}px;top:${y}px;width:${W}px;height:${H}px;z-index:3`, A, 'k-paper'), order = q.q.map((_, k) => k).sort((a, b) => q.q[b].hit - q.q[a].hit || a - b); e._r = 0;
+        const [x, y] = cells[i], n = q.score % 1 === 0.5 ? 2 * Math.round(q.score / 2) : Math.round(q.score), e = div(`position:absolute;left:${x}px;top:${y}px;width:${W}px;height:${H}px;z-index:3`, A, 'k-paper'), order = q.q.map((_, k) => k).sort((a, b) => q.q[b].hit - q.q[a].hit || a - b); e._r = 0;
         for (let k = 0; k < 10; k++) { const hot = order.indexOf(k) < n, css = c => `position:absolute;left:${k < 5 ? 16 : 82}px;top:${13 + (k % 5) * 15}px;width:52px;height:9px;background:${c}`; div(css('#b9c5dc'), e); if (hot) appear(s, div(css('#d9601a'), e), t1 + 0.06 + (i / 60) * 1.35 + k * 0.012); }
         come(s, e, t0 + 0.2 + ((i * 37) % 60) / 60 * 0.85, { from: 'drop', sfx: null });
         P.push(e);

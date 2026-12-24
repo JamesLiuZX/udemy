@@ -37,7 +37,7 @@ You're going to learn a short brief, four lines of plain English. Plain English 
 [[honest]] But the scores in this course are Claude's, because that's what we tested. Yours may do better, or worse.
 
 The others slip, too. In one study, a figure looked up with a small, older AI was wrong or invented about one time in four. In another, eleven AIs took the asker's side more often than people did.
-> see: one card with four lines is laid on four different machines, and lies flat on every one of them. A small tag on the score board: "measured on Claude, 23 December 2026". Then two sheets from other people's studies. On the first, four answers, one number ringed, and small print: GPT-4o mini, November 2024 to March 2025. On the second, eleven small machines that lean towards the person who asks.
+> see: one card with four lines is laid on four different machines, and lies flat on every one of them. A small tag on the score board: "measured on Claude, 23 and 24 December 2026". Then two sheets from other people's studies. On the first, four answers, one number ringed, and small print: GPT-4o mini, November 2024 to March 2025. On the second, eleven small machines that lean towards the person who asks.
 > source: T7, T8
 
 ## four {lead: 0.3, tail: 0.8}

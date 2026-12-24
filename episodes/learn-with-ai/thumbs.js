@@ -1,6 +1,7 @@
 // Three thumbnails, three ideas: an orange in half light and three words you can say to an AI; two plates that tell the whole story of the exam; four answers of which only one is long.
 // The title says "How to learn anything with AI: 3 lines and an orange", so the pictures say something else. Read them at 160 px wide.
 import { kitchen, shot, prop, card, scribble, dish, label, sheet, light, stand } from './world.js';
+document.head.append(Object.assign(document.createElement('style'), { textContent: "#stage[data-theme=kitchen] .k-label,#stage[data-theme=kitchen] .k-dish{font-feature-settings:'lnum'}" }));      // figures on one line, as in the film
 const big = (s, parent, html, x, y, px, css = '') => s.html(`<div style="position:absolute;left:${x}px;top:${y}px;font:400 ${px}px/.92 'Young Serif';letter-spacing:-.045em;white-space:nowrap;color:#16244a;${css}">${html}</div>`, parent);
 
 export default kitchen({ voiceLabel: false, scenes: {

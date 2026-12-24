@@ -19,8 +19,8 @@ sources:
   T8: {what: "Every new message is read together with the whole chat before it", where: "https://platform.claude.com/docs/en/build-with-claude/context-windows", accessed: 2026-12-24}
 ---
 
-## card {lead: 0.3, tail: 0.8}
-Put your card away. [pause 0.3] Nearly everything in this course works on the plan that costs nothing. The one thing that doesn't can wait.
+## card {lead: 0.3, tail: 1.32500}
+Put your card away. [pause 0.3] Everything we'll do here works on the plan that costs nothing. What the paid one adds can wait.
 > see: your bank card looks out of your pocket, and has to go back in. Then the course as a path of boxes, one for each section (the two-hour edition has eight, see SECTIONS in scenes.js). They fill in, one after the other. Beside the path stands one more box with a small sunrise on it, and behind that one the card comes up again.
 > source: T1, T4
 

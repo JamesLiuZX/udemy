@@ -366,6 +366,7 @@ studio/tools/kit.py               One numbered folder and zip per piece for the 
 studio/tools/watch.py             Finished videos, checked by machine: clock, sound, loudness, empty moments
 studio/audio/clear.py             Can every spoken word be understood over the music and the sounds? Names the words that something covers
 studio/tools/stale.py             Which scenes of a finished video look different with today's kit, and how to redo only those
+studio/tools/transcript.mjs        Everything a viewer hears, reads and could count, as text, for a fact check by fresh eyes; look.mjs makes contact sheets with the spoken words
 studio/classroom/                 The course as a learner meets it, with a sign-off and a note beside each piece (studio/tools/classroom.py)
 studio/kit/footage.js             Pieces of finished films, or a person's own phone video, inside a scene (studio/tools/footage.py)
 episodes/trailer/                 One minute about the channel, cut from the films; last to be rendered

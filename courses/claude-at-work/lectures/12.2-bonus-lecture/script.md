@@ -8,6 +8,7 @@ look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Kofi]
 downloads: ["1-meeting-notes.txt", "request-2.txt"]
+links: {sources_page: "Every answer of our tests, word for word"}      # the voice says "the address is in the resources of this lecture": the address is sources_page in studio/channel.yaml
 sources:
   T1: {what: "The meeting notes with the request from lecture 1.2 (file request-2.txt), 20 runs of 23 December 2026: all 20 say Kofi for Thursday, all 20 ask which Friday, and none of them holds the private matter or a remark under the list. An answer took about half a minute", where: "lab/office/RESULTS.md, lab/office/results.json (notes: brief_ready), lab/office/runs.jsonl", accessed: 2026-12-24}
   T2: {what: "Every answer of our tests is kept word for word (runs.jsonl), and the plan with our own guess stands beside it, also where the guess was wrong", where: "lab/README.md", accessed: 2026-12-24}

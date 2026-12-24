@@ -1,0 +1,42 @@
+THE PELLWORTH FOLDER
+
+Everything in this folder is made up: the people, the firms, the products and the Marram Islands. There is no such country.
+If a name sounds like a real one, that is an accident.
+
+You work in the finance team of Pellworth Coffee. The company buys coffee in dollars and sells it in pounds.
+It has 140 people and belongs to Saltmarsh Foods plc, a listed food group.
+
+Every Thursday at ten there is a meeting. The next one is on 14 January 2027.
+  Orla      finance director. Runs the meeting. Wants one page.
+  Samir     treasurer. Asks what happens on the bad day.
+  Tomasz    IT. Has tried it with play money.
+  Nneka     legal. Reads the last page first.
+  Piet      operations. Likes a good headline.
+  Hedda     people team. Has three questions from the staff.
+  Beatriz   sells us coffee, from Brazil.
+
+How it works
+  The number at the front of a file is the section of the course.
+  Do the task first. Then open the folder called answers.
+  You can search every paper: Control and F, or Command and F on a Mac.
+  "Not stated" is a full answer.
+
+Is your own meeting tomorrow?
+  Take the short road: lectures 1.1, 1.2, 9.4 and 9.5. That is 27 minutes.
+
+If it isn't, find your question first
+  "Is it money, or somebody's promise?"            2.1
+  "Is it the same as the digital euro?"            2.3
+  "Is it really backed?"                           3.1, 3.3
+  "Who gets the interest?"                         3.4, 3.5
+  "How do we get our money back, and when?"        4.1, 4.3
+  "What does it cost to pay somebody with it?"     4.4
+  "Can somebody stop it?"                          4.6
+  "Isn't it bigger than the card networks?"        5.1
+  "What does the token add to a fund?"             6.2
+  "Is a share token a share?"                      7.1, 7.2
+  "Doesn't instant settlement save us money?"      8.2
+  "Our bank has one too. Is that the same?"        8.3
+  "Do we need a token for this?"                   8.5
+  "But it's regulated, isn't it?"                  9.2
+  The question that somebody will ask me: ______________________   Lecture: ____

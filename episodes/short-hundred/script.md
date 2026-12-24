@@ -30,7 +30,7 @@ And then the machine wrote its note for the hiring manager. The answer ended wit
 > source: L1
 
 ## works {lead: 0.1, tail: 0.4}
-So what does move the score? What was wrong, what you did, what went wrong, what changed, each with its number. That took a weak answer from forty to eighty-nine.
+So what does work? Four lines. What was wrong, what you did, what went wrong, what changed, each with its number. Together, they took a weak answer from forty to eighty-nine.
 > see: four short strips, one under the other, each with one number in the second colour. The score climbs from 40 to 89.
 > source: L1
 

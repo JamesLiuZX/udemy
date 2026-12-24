@@ -53,7 +53,7 @@ const falls = (s, e, at, { y = -1050, dur = 0.3, sfx = 'paper-slide', gain = -4 
 const refuseAt = (h, a, d) => stir(h.bob, a, a + d, (t, q, u) => { q.x += 13 * Math.sin(t * 13) * Math.min(1, u * 6, (1 - u) * 6); });
 /** The large sheet that one of the two larger chats holds up: the same one twice. */
 const catchSheet = (s, L, X, { free = false } = {}) => {
-  const l = line(CATCH, '**Catch Luca'), cutDown = l.slice(0, l.indexOf('He means to ring')) + since(l, 'He also said'), sheet = paper(s, X + 500, 92, 1330, 470, `<div style="font:700 44px/1.2 ${UI};color:#565d66;margin-bottom:20px">${bold(line(CATCH, 'Before you send this round').replace(/\*\*/g, ''))}</div><div>${bold(cutDown)}</div>`, { px: 56, lead: 1.3, pad: 60 }), g = L.pen.add(X + 270, 992, { k: 1.86, z: 3 }), h = chatty(g); g.done();
+  const l = line(CATCH, '**Catch Luca'), cutDown = l, sheet = paper(s, X + 500, 92, 1330, 470, `<div style="font:700 44px/1.2 ${UI};color:#565d66;margin-bottom:20px">${bold(line(CATCH, 'Before you send this round').replace(/\*\*/g, ''))}</div><div>${bold(cutDown)}</div>`, { px: 47, lead: 1.3, pad: 56 }), g = L.pen.add(X + 270, 992, { k: 1.86, z: 3 }), h = chatty(g); g.done();
   const w = wire(L.pen, free ? [X + 480, 790] : [X + 496, 830], free ? { x: X + 640, y: 860, k: 1.12, forms: ['offer'], z: 5 } : { x: X + 560, y: 678, r: -84, k: 0.7, forms: ['hold'], z: 4, out: [0.35, 0], pull: 0.6 }); return { sheet, h, w };
 };
 /** The line that you typed, and the two holes in it. punch: the second at which they are punched, or none: then faces look through them, somebody who laughs and the boss. */

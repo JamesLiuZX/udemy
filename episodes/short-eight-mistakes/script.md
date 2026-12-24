@@ -47,10 +47,10 @@ On the page alone, a wrong number looks exactly like a right one. You'd miss it 
 > made-up data
 
 ## files {tail: 0.35}
-So we asked the same question sixty more times, and this time it also got the four files that the page was made from.
+So we asked the same question sixty more times, and this time it also got the four papers that the page was made from.
 
 [pause 0.3] All eight. [pause 0.2] In fifty-nine tries out of sixty.
-> see: four files land around the page and a line runs from each. The eight marks turn blue one after the other. Then sixty small squares, fifty-nine of them blue.
+> see: four papers land around the page and a line runs from each. The eight marks turn blue one after the other. Then sixty small squares, fifty-nine of them blue.
 > sound: four soft thumps, eight ticks, one clear note.
 > source: L1
 
@@ -58,5 +58,5 @@ So we asked the same question sixty more times, and this time it also got the fo
 Don't ask AI, is this right? Ask, does it match what it came from? And hand that over.
 
 Then look again at the last page you sent.
-> see: the first question struck out, the second one written large. The page comes back, with a paper clip and four files behind it. It is the first picture again, without the red.
+> see: the first question struck out, the second one written large. The page comes back, with a paper clip and four papers behind it. It is the first picture again, without the red.
 > sound: one pencil line, one page.

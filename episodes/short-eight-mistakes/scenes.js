@@ -68,9 +68,9 @@ export default { ...lesson({
       L.note('?', tY - 0.1, { x: TWIN + 540, y: 1320, size: 300, align: 'center', face: 'pen', sfx: 'pop-low', gain: -4 });
     },
 
-    // the four files
+    // the four papers
     files(s, L) {
-      const tF = s.at('four files'), t8 = s.at('All eight'), tT = s.at('In fifty-nine'), p = page(L); L.start(FAR.x, FAR.y, FAR.z); plate(L, 'teaching', 'Our own test, 60 more answers');
+      const tF = s.at('four papers'), t8 = s.at('All eight'), tT = s.at('In fifty-nine'), p = page(L); L.start(FAR.x, FAR.y, FAR.z); plate(L, 'teaching', 'Our own test, 60 more answers');
       const names = ['Bookings', 'Prices', 'Crew<br>notes', 'Her<br>email'], pos = i => [-158 + i * 352, 1446], file = names.map((n, i) => { const [x, y] = pos(i), e = s.html(`<div class="win" style="position:absolute;left:${x}px;top:${y}px;width:340px;height:236px;box-sizing:border-box;background:#fff;display:grid;place-content:center;text-align:center;font:720 66px/1.08 ${UI};letter-spacing:-.02em;color:#17191e">${n}</div>`); come(s, e, tF - 0.1 + i * 0.16, { y: 700, rotation: (i % 2 ? 9 : -9) }, 'paper-flip'); return e; });
       file.forEach((e, i) => { L.link([pos(i)[0] + 170, pos(i)[1] - 6], [Math.min(960, Math.max(120, pos(i)[0] + 170)), 1328], s.at('made from') - 0.1 + i * 0.08, { out: 'top', into: 'bottom', bow: 0, w: 13, head: 34, dur: 0.18, until: t8 + 0.2 }); s.tl.to(e, { y: 900, duration: 0.3, ease: 'in' }, t8 + 0.1 + i * 0.03).set(e, { autoAlpha: 0 }, t8 + 0.5); }); s.sfx('pencil', s.at('made from'), { gain: -6 });
       BAD.forEach((w, i) => { const at = t8 - 0.45 + i * 0.07; L.hl([p.page, w], at, { c: 'blue', dur: 0.12 }); s.sfx('tick', at, { gain: -3, rate: 1 + i * 0.04 }); }); s.sfx('ding', t8 + 0.34, { gain: -7 });

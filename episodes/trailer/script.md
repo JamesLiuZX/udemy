@@ -14,7 +14,7 @@ sources:
   F1: {what: "Film one: fifty simulated accounts, each tossing a fair coin every trading day. The best of the fifty made 44.4 percent in its first year", where: "episodes/fifty-coins/script.md, lab/coin-flips"}
   F2: {what: "Film two: Apple's register of shareholders, 21,458 names for fourteen and a half billion shares. Shares in an app usually stand there under one company's name", where: "episodes/apple-register/script.md"}
   F3: {what: "Film three: the same person's answers, marked 360 times by three Claude models with our own marking sheet. In order 90 of 100, polished by AI 36", where: "episodes/ai-interview/script.md, lab/interview/RESULTS.md"}
-  F4: {what: "Film four: the inbox job. The request with 78 words found 8.3 of 9 things, the one with five words all nine, 20 runs each", where: "episodes/one-monday/script.md, lab/office/RESULTS.md"}
+  F4: {what: "Film four: the inbox job. The request with 78 words got 6.3 of the 7 things right, the one with five words all seven, 20 runs each", where: "episodes/one-monday/script.md, lab/office/RESULTS.md"}
   F5: {what: "Film five: two sentences from two websites, both read on 23 December 2026", where: "episodes/two-doors/script.md"}
 ---
 

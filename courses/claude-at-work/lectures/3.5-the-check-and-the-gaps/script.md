@@ -46,7 +46,7 @@ It isn't free. The answer got almost twice as long. Five hundred words became ni
 ## gaps {lead: 0.3, tail: 0.9}
 The second half is shorter. "Tell me what you're not sure of."
 
-[pause 0.3] Without that line, it'll often tell you some of it anyway. With it, you get a list. For the lease, it said: I'm counting working days, and I don't know your public holidays. I'm assuming that the rent went up in 2026. Check your invoices.
+[pause 0.3] Without that line, it'll often tell you some of it anyway. With it, you get a list. For the lease, it said that public holidays near the end of June could move the posting date. And that it had put the first rent rise in 2026. "Check your January 2027 invoice."
 
 Those are the sentences you want. They're the ones that you can do something about.
 > see: the end of the answer, headed "What I'm not sure of". Three sentences step out of the page and turn into three small jobs with a tick box each: look up the holidays, find the invoices, ring the landlord. The same label as before.

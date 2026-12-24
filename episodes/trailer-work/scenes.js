@@ -8,7 +8,7 @@ const eight = Object.entries((await json('/lab/planted-errors/results.json')).ar
 const nine = Object.values((await json('/lab/missing-page/results.json')).arms).map(v => v.says_first).sort((a, b) => b - a);
 const INTERVIEW = CARDS[1], OFFICE = CARDS[4];
 const WORK = [
-  { ground: '#c6dbf2', title: 'Eight mistakes\non one page', rows: [['Answers', '300'], ['Found, page alone', '2 of 8'], ['Found, with the files', '8 of 8'], ['False alarms', '2 of 90']], right: 'Half\nIt checks better than we thought', take: 'Does it match\nthe files?', code: eight.map(e => e.x), hot: eight.flatMap((e, i) => e.alone ? [i] : []), codeNote: '150 checks' },
+  { ground: '#c6dbf2', title: 'Eight mistakes\non one page', rows: [['Answers', '300'], ['Found, page alone', '2 of 8'], ['Found, with the files', '8 of 8'], ['False alarms', '2 of 90']], right: 'Half\nIt checks better than we thought', take: 'Does it match\nthe files?', code: eight.map(e => e.x), hot: eight.flatMap((e, i) => e.alone ? [i] : []), codeNote: '210 checks' },
   INTERVIEW,
   { ground: '#b9d2c4', title: 'Page nine\nis missing', rows: [['Answers', '140'], ['Named the wrong day', '60 of 60'], ['Warned us first', '0 of 60'], ['With one sentence more', '20 of 20']], right: 'Mostly\nThe warning comes, but too late', take: 'First: is any-\nthing missing?', code: nine, hot: nine.flatMap((n, i) => n ? [] : [i]), codeNote: '7 rounds of 20' },
   { ground: '#2447d6', title: 'An AI plays\nyour boss', rows: [['Answers', '50'], ['Found a weak line', '50 of 50'], ['The same three words', '12 of 20'], ['Mended: other lines', '20 of 20']], right: 'Yes\nIt always finds something', take: 'Mend the first\none, then stop', code: [12, 5, 3, 5, 4, 1, 11, 9], hot: 0, codeNote: '50 answers' },

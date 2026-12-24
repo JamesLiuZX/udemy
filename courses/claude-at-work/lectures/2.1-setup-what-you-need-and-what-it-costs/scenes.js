@@ -60,7 +60,7 @@ function pawn(g) {
 }
 const SECTIONS = 8, ROW = SECTIONS / 2;                                                    // the two-hour edition has eight sections. The whole course has twelve: then change this, and look at the picture again
 const PATH = i => [S.BOXES.x - 730 + (i % ROW) * 268, i < ROW ? 418 : 748], HALF = 103;    // the sections: middle of box i, and half its height
-const EXTRA = () => [S.BOXES.x + 612, 640], BIG = 170;                                     // the one thing that needs the paid plan: a box beside the path
+const EXTRA = () => [S.BOXES.x + 612, 640], BIG = 170;                                     // what the paid plan adds: a box beside the path
 /** What is on that box: a sunrise, and a page that is already there. Origin: the middle of the box. */
 const sunrise = (g, fill) => { g.add().solid(disc(0, 44, 74), 9, { fill: fill || YELLOW }); const rays = g.add(); for (let i = 0; i < 7; i++) { const a = Math.PI * (1.06 + i * 0.147); rays.pen(`M${Math.cos(a) * 94},${44 + Math.sin(a) * 94} L${Math.cos(a) * 130},${44 + Math.sin(a) * 130}`, 9); } g.add().mask(box(-152, 46, 304, 104), { c: fill ? YELLOW : 'white' }).pen('M-140,46 L140,44', 11).solid(box(-46, 66, 92, 76), 7).pen('M-28,88 L22,87 M-28,108 L28,107 M-28,126 L10,125', 6); return g; };
 
@@ -142,7 +142,7 @@ export default lesson({
       const t3 = T('work'), to = T('work', 'your own') - 0.05, tk = T('work', 'ask at') - 0.36; g.move(t3 - 0.03, { r: -3 }, 0.02); up(t3 - 0.03, 402, 0.02); K.mood(t3 - 0.1, 'hope').look(t3 - 0.1, 0, -0.5).look(to, 0.95, 0).mood(to + 0.1, 'worry').blink(to + 0.05); up(tk, 170, 0.34, 'inout'); K.look(tk + 0.05, 1, 0.1); b.sfx(tk, 'paper-slide', { gain: 0 }); }
 
     // ================================================================ the sections of the course
-    { const p = S.BOXES, t1 = T('card', 'Nearly') - 0.02, tw = T('card', 'works on') - 0.08, tz = T('card', 'that costs') + 0.02, tO = T('card', 'The one') - 0.1, tp = T('card', "doesn't") - 0.14, tn = T('card', 'can wait') - 0.06, off = T('need') - 0.02, tt = T('when', 'Work through') - 0.12, ts = T('when', 'section three') - 0.15, t9 = T('when', 'And one') - 0.1, tq = T('when', 'only') - 0.08, tm = T('when', 'a morning'); let k = 0;
+    { const p = S.BOXES, t1 = T('card', 'Everything') - 0.02, tw = T('card', 'works on') - 0.08, tz = T('card', 'that costs') + 0.02, tO = T('card', 'What the') - 0.1, tp = T('card', 'paid') - 0.14, tn = T('card', 'can wait') - 0.06, off = T('need') - 0.02, tt = T('when', 'Work through') - 0.12, ts = T('when', 'section three') - 0.15, t9 = T('when', 'And one') - 0.1, tq = T('when', 'only') - 0.08, tm = T('when', 'a morning'); let k = 0;
       for (let i = 0; i < SECTIONS; i++) { const [X, Y] = PATH(i), g = b.add(X, Y, { z: 2 }), num = (q, o) => q.write(String(i + 1), { y: 46, size: 128, align: 'center', read: false, ...o }); g.solid(rect(222, 206), 9); num(g); g.done(); const f = b.add(X, Y, { z: 2.1 }), at = t1 + 0.12 + k++ * 0.2; f.solid(rect(222, 206), 9, { fill: BLUE }); num(f); f.done().only(at); f.base.k = 1.09; f.move(at, { k: 1 }, 0.14, 'out'); b.sfx(at, 'tick', { gain: 4, rate: 0.9 + k * 0.03 }); }
       const [X9, Y9] = EXTRA(); { const g = b.add(X9, Y9, { z: 2 }), f = b.add(X9, Y9, { z: 2.1 }); g.solid(rect(BIG * 2, BIG * 2), 10); sunrise(g, '#ffffff'); f.solid(rect(BIG * 2, BIG * 2), 10, { fill: YELLOW }); sunrise(f); for (const q of [g, f]) { q.done(); q.move(tO, { y: Y9 - 30 }, 0.12, 'power2.out').move(tO + 0.12, { y: Y9 }, 0.14, 'power2.in'); } f.only(tO + 0.02); }
       b.sfx(tO + 0.24, 'thump', { gain: -10 });
@@ -290,7 +290,7 @@ export default lesson({
       const hand = b.add(x - 330, 1500, { z: 5, r: 34 }); yours(hand, 'open', 2.7); hand.done(); hand.move(ta + 0.05, { x: x + 40, y: 806 }, 0.4, 'out'); H.look(ta + 0.3, -1, 0.3).mood(tu, 'smile').shake(tu, 0.7).look(tu + 0.7, 0.9, -0.8); hand.move(tu + 0.8, { x: x - 30, y: 900, r: 26 }, 0.5, 'inout'); } },
 
   scenes: {
-    card(s, L) { L.start(S.POCKET.x, 540, 1); L.cut(S.BOXES, s.at('Nearly') - 0.12); },
+    card(s, L) { L.start(S.POCKET.x, 540, 1); L.cut(S.BOXES, s.at('Everything') - 0.12); },
 
     need(s, L) {
       L.start(S.DESK.x, 540, 1); L.cut(desk(0), s.at('And a Claude') - 0.12); L.cut(S.DESK, s.at('#phone') - 0.12);

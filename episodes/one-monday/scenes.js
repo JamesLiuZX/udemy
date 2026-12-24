@@ -18,7 +18,7 @@ const bars = await (async () => {
   for (const [k, two] of Object.entries(marks)) { const [job, , rep] = k.split('|'), sum = [].concat(two).map(m => Object.values(m).reduce((a, v) => a + (+v || 0), 0)); (by[job] ||= []).push({ rep: +rep, v: sum.reduce((a, b) => a + b, 0) / sum.length / full[job.split(':')[0]] }); }
   return Object.entries(by).flatMap(([job, l]) => { l.sort((a, b) => a.rep - b.rep); return Array.from({ length: Math.ceil(l.length / 5) }, (_, i) => { const p = l.slice(i * 5, i * 5 + 5); return { job, v: p.reduce((a, q) => a + q.v, 0) / p.length }; }); });
 })();
-const receipt = s => endCard(s, { title: 'Four jobs\non a Monday', rows: [['Answers', '200'], ['Marked', 'twice, blind'], ['Inbox, five words', '9 of 9'], ['Private line left in', '40 of 40']], right: 'No, twice\nThe longer request did worse', take: 'Scroll down\nto the end', bed: 'lofi',
+const receipt = s => endCard(s, { title: 'Four jobs\non a Monday', rows: [['Answers', '200'], ['Marked', 'twice, blind'], ['Inbox, five words', '7 of 7'], ['Private line left in', '40 of 40']], right: 'No, twice\nThe longer request did worse', take: 'Scroll down\nto the end', bed: 'lofi',
   code: bars.map(b => b.v), hot: bars.flatMap((b, i) => b.job === 'notes: plain' || b.job === 'notes: brief' ? [i] : []), codeNote: '200 runs', foot: 'Our own test, 23 December 2026: made-up company, Claude Sonnet' });
 
 export default lesson({ dots: 0, voiceLabel: { text: 'Computer voices' }, board(b, T, ep) { const H = desk(b, T); for (const p of parts) p.board(b, T, H, ep); }, scenes: { ...scenes, receipt } });

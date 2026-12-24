@@ -253,12 +253,12 @@ So it's the end of June. And if you miss it, the lease runs for another year. [p
 > sound: pages. A low note on "June".
 > made-up data
 
-## where {tail: 0.5}
+## where {tail: 0.53000}
 [[found]] Every answer found that line, and worked out the right date. [pause 0.3] But listen.
 
 @ines: I'm sure it's three. Where does it say six?
 
-[pause 0.5] It does tell you: in Schedule two. And which page is that on? Not one page number in twenty answers. So you have to ask.
+[pause 0.5] It does tell you: in Schedule two. And which page is that on? Not one of the twenty gives you that number. So you have to ask.
 
 "Give the clause and the page for every answer, and quote the words that decide it." [[nineteen]] Nineteen out of twenty.
 

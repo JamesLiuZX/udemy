@@ -111,7 +111,7 @@ Ask for a number, and you get a number. [[look]] Ask it to look, and it looks.
 > see: on "skipped a number" a second hand, black, counts on its fingers and leaves one out. On "sixty answers" sixty hollow squares stand on the desk, 20 across and 3 down, one row for each size of Claude. On [five] five of them, all in the middle row, get a black dot. Label: "plain question: 5 of 60 saw it". One of the five opens for two seconds and shows its line, word for word: "Possible missing row: the references skip C-40816. Ask your broker whether a holding was left out."
 > see: on "four lines" a slip of paper lands above the squares, with four numbered lines, small and grey: 1 Read every row. 2 One line per holding. 3 Add it up twice. 4 Say what you could not see. On [line] the first one turns yellow and grows to 54 px, in the words that are spoken. On "missing row" the finger runs down the four lines and finds nothing.
 > see: on [fortyfour] sixty more squares roll in under the first sixty and take their dots: four in the first row, twenty in the second, twenty in the third. Label: "with the four lines: 44 of 60". The five dots still stand above them, for comparison. On [look] a small eye opens on the slip, beside line 1.
-> see: slip at the bottom left, for the whole scene: "Our own test, 23 December 2026. One page, rates given, in Claude Code, not in the app. We asked for two more sums as well. Five of the names were others then."
+> see: slip at the bottom left, for the whole scene: "Our own test, 23 December 2026. One page, rates given, in Claude Code, not in the app. Two more sums were asked for, the four lines stood last, and five names were others."
 > source: T1
 
 ## count {lead: 0.3, tail: 1.2}

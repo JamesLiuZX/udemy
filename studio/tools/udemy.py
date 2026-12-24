@@ -22,6 +22,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+CHANNEL = yaml.safe_load((ROOT / "studio/channel.yaml").read_text(encoding="utf-8")) or {}
 AI = "This course contains the use of artificial intelligence."
 SLOT = re.compile(r"\[(?:INSTRUCTOR-INPUT|SCREENSHOT-NEEDED)[^\]]*\]")
 esc = html.escape
@@ -126,6 +127,8 @@ def main():
             for f in files: link(shelf / f if (shelf / f).exists() else next(shelf.glob(f"*/{f}")), "downloads/" + f)
             if files: bits.append(f'<p class="file">Resources: {", ".join(f"<code>{esc(f)}</code>" for f in files)}</p>')
             for f in gone: bits.append(p.need(f"{lid}: the download {f} does not exist"))
+            for key, what in (m.get("links") or {}).items():                                      # an address, not a file: Udemy calls it an external resource. The address itself stands in studio/channel.yaml
+                bits.append(p.field("External resource, title", esc(what), len(what), 80)); bits.append(p.field("External resource, address", esc(str(CHANNEL.get(key) or f"[INSTRUCTOR-INPUT: {key} in studio/channel.yaml]"))))
             if lid in free: preview += t.get("duration", 0); bits.append('<p class="free"><label><input type="checkbox" data-k="free' + lid + '"> Free preview: on</label></p>')
             part.append(f'<div class="lec"><h4>{esc(say)}' + (f' <small>(our folder {esc(lid)})</small>' if number[lid] != lid else "") + f'</h4>{"".join(bits)}</div>')
         act = told((pr.get("sections") or {}).get(sec["id"]) or {})

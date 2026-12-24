@@ -12,7 +12,7 @@ look: five films
 voice: { engine: kokoro, name: af_heart, speed: 1.0, para: 0.36 }
 sources:
   F3: {what: "Film three: the same person's answers, marked 360 times by three Claude models with our own marking sheet. In order 90 of 100, polished by AI 36", where: "episodes/ai-interview/script.md, lab/interview/RESULTS.md"}
-  F4: {what: "Film four: the inbox job. The request with 78 words found 8.3 of 9 things, the one with five words all nine, 20 runs each. Meeting notes: a private line stood under the finished list in 40 of 40 answers", where: "episodes/one-monday/script.md, lab/office/RESULTS.md"}
+  F4: {what: "Film four: the inbox job. The request with 78 words got 6.3 of the 7 things right, the one with five words all seven, 20 runs each. Meeting notes: a private line stood under the finished list in 40 of 40 answers", where: "episodes/one-monday/script.md, lab/office/RESULTS.md"}
   T1: {what: "Our own test, 23 December 2026: eight mistakes in one report, 300 answers from three Claude models. The report alone: about two of the eight. With the files that it was made from: all eight in 149 of 150", where: "lab/planted-errors/RESULTS.md"}
   T2: {what: "Our own test, 23 December 2026: a contract without its last page, 140 answers. The last day to cancel was wrong in 60 of 60 plain answers", where: "lab/missing-page/RESULTS.md"}
   T3: {what: "Our own test, 24 December 2026: an AI plays the boss who reads our one page, 50 answers. Every one found a weak line, 12 of the first 20 the same three words", where: "lab/boss/RESULTS.md"}

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Draw it twice: a frame may depend on time only. Draws 16 frames forwards, then backwards, and compares them.
-//   node studio/tools/twice.mjs <episode folder> [--scenes file.js] [--timing file.json] [--n 16] [--keep folder]
+// Draw it twice: a frame may depend on time only. Draws one frame for every five seconds (16 at least) forwards, then backwards, and compares them.
+//   node studio/tools/twice.mjs <episode folder> [--scenes file.js] [--timing file.json] [--n 120] [--keep folder]
 import { createHash } from 'node:crypto'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { execFileSync } from 'node:child_process';
 import { serve } from '../engine/server.mjs'; import { openPage, episodeUrl, CHROME, args } from '../engine/render.mjs';
 const { chromium } = createRequire(import.meta.url)(path.join(execFileSync('npm', ['root', '-g']).toString().trim(), 'playwright'));
-const o = args(process.argv.slice(2)), dir = o._[0], n = +(o.n || 16); if (!dir) { console.log('usage: node studio/tools/twice.mjs <episode folder> [--scenes file.js]'); process.exit(1); }
-const { server, url } = await serve(), b = await chromium.launch({ args: [...CHROME, '--disable-partial-raster'] }), p = await openPage(b, episodeUrl(url, dir, o), 1920, 1080), info = await p.evaluate(() => ({ W: ep.W, H: ep.H, end: ep.duration })), seen = {};
+const o = args(process.argv.slice(2)), dir = o._[0]; if (!dir) { console.log('usage: node studio/tools/twice.mjs <episode folder> [--scenes file.js]'); process.exit(1); }
+const { server, url } = await serve(), b = await chromium.launch({ args: [...CHROME, '--disable-partial-raster'] }), p = await openPage(b, episodeUrl(url, dir, o), 1920, 1080), info = await p.evaluate(() => ({ W: ep.W, H: ep.H, end: ep.duration })), n = +(o.n || Math.max(16, Math.round(info.end / 5))), seen = {};
 await p.setViewportSize({ width: info.W, height: info.H });
 const times = Array.from({ length: n }, (_, i) => Math.round((i + 0.5) / n * info.end * 30) / 30), tmp = fs.mkdtempSync('/tmp/twice-'); let bad = 0, soft = 0;
 for (const list of [times, [...times].reverse()]) for (const t of list) {

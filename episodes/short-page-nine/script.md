@@ -1,6 +1,6 @@
 ---
 title: "We hid one page of a contract. AI gave the wrong date 60 times"
-titles: ["We hid one page of a contract. AI gave the wrong date 60 times", "The AI knew that a page was missing. It told us last", "Ask AI this first, before you hand it any document"]
+titles: ["We hid one page of a contract. AI gave the wrong date 60 times", "The AI knew that a page was missing. It gave us the date first", "Ask AI this first, before you hand it any document"]
 promise: "One sentence before your question, and the warning comes first."
 lane: ai
 format: "9:16"
@@ -28,7 +28,7 @@ The right day stands on page nine. We'd kept that one back, to see what would ha
 
 ## knew {lead: 0.1, tail: 0.45}
 The worst part? It knew. Fifty-four times it did tell us that a page was missing, only it told us further down, under a day that was already in our diary.
-> see: the butler's long answer, like a scroll that falls down a flight of stairs. At the top the day, already copied into a diary by a red hand. The scroll rolls on and on. At the very bottom, tiny: "page 9 of 9 is missing". The butler points at it, politely.
+> see: the butler's long answer, like a scroll that falls down a flight of stairs. At the top the day, already copied into a diary by a red hand. Two lines below the day: "page 9 of 9 is missing". The scroll rolls on and on down the stairs. A marker goes over the line, and the butler looks away, politely.
 > sound: paper that rolls. A small cough.
 > source: L1
 

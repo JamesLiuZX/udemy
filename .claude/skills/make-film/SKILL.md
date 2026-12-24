@@ -65,6 +65,8 @@ reviewer watches and repairs. Its arguments are explained at the top of
 ```bash
 node studio/engine/lint.mjs episodes/<slug> --scene a,b      # 0 errors before you look
 node studio/engine/render.mjs episodes/<slug> --sheet --step 3 --scene a,b
+node studio/tools/look.mjs episodes/<slug> --step 2.5      # the whole film, with the spoken words under every picture
+node studio/tools/transcript.mjs episodes/<slug>           # build/transcript.md: all that is heard, read and drawn, for a fact check by fresh eyes
 node studio/tools/twice.mjs episodes/<slug>                  # must report 0 different
 ```
 

@@ -19,7 +19,7 @@ Course: Claude at Work
 Tolliver Tents rents out tents, tables and lights for weddings and fairs. You run the office.
 The company, the people, the shop on Mill Street and the clinic are invented. Any likeness is chance.
 
-It is Monday 1 March 2027, a little before nine. Some papers are from later in the month, and say so at the top.
+It is the morning of Monday 1 March 2027. Some papers are from later in the month, and say so at the top.
 
 THE PAPERS
 1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3, 4.1, 4.7, 5.1, and the last one

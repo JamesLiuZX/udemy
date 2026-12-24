@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/stairs/runs.jsonl",
+ "test": "stairs",
+ "arm": "report: stairs, four numbers, decide, how big",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 11.0,
+ "text": "**Confirmed bookings fell 32% last week, to 7,370 from 10,800.** These figures can't tell us why.\n\nEnquiries all but stopped from Thursday. The web form was down Thursday to Saturday (Owen says a plug-in broke it), which is the likely cause. Sunday also shows no enquiries, so we need to check it's working. We can't tell whether this affected bookings.\n\nLeft out of the total:\n* Hollis's repeat listing (same booking number, counted once)\n* Lindqvist's wedding (cancelled)\n* Marsh End Spring Fair (waiting for our yes)\n\n**For you to decide:** do we say yes to the fair, worth 3,100?"
+}

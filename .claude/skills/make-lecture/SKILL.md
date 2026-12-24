@@ -61,7 +61,11 @@ at most. Its arguments are explained at the top of `.claude/workflows/studio-lec
 ```bash
 node studio/engine/lint.mjs courses/<course>/lectures/<folder>                          # 0 errors
 node studio/engine/render.mjs courses/<course>/lectures/<folder> --sheet --step 3 --cols 8   # one look
+node studio/tools/transcript.mjs courses/<course>/lectures/<folder>                     # build/transcript.md: all that is heard, read and drawn, as text
 ```
+
+Give the transcript, the script and its sources to a fresh helper who tries to prove a mistake: every number, every
+quotation, every drawn count against the number beside it. Whoever drew the picture does not see it any more.
 
 ## 5. Render, and keep the course file true
 

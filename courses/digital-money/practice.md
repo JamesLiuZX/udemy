@@ -1,7 +1,8 @@
 # Practice files, sheets and answers
 
 For the course "Digital Money and Tokenisation, Without the Hype" (`course.yaml` in this folder).
-This file describes every file that the course promises, exactly enough for somebody else to build it. Nothing is built yet.
+This file describes every file that the course promises, exactly enough for somebody else to build it.
+Built so far, by `artifacts/src/build.py`: the read-me, the two papers of section 1 with their answer sheet, the blank five-answer sheet and the one for a real euro token. That is all that lectures 1.1 and 1.2 hand out. The files of sections 2 to 9 are still only described here.
 
 - **Part A** The Pellworth folder: the made-up papers, section by section, each with its answer sheet
 - **Part B** The sheets and calculators that the learner keeps

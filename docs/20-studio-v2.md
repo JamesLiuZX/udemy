@@ -36,6 +36,8 @@ HF_HUB_OFFLINE=1 $PY studio/audio/voice.py episodes/<slug> --check    # narratio
 $PY studio/audio/voice.py episodes/<slug> --silent                    # or: estimated timing, no voice, while writing
 node studio/engine/lint.mjs episodes/<slug>                           # find problems without looking (--scene id, --step 0.5)
 node studio/engine/render.mjs episodes/<slug> --sheet --step 1.5      # one contact sheet: build/sheet.jpg (--scene a,b to limit)
+node studio/tools/look.mjs episodes/<slug> --step 2.5                  # the same with the spoken words under every picture: build/look-01.jpg and so on
+node studio/tools/transcript.mjs episodes/<slug>                       # all that a viewer hears, reads and could count, as text: build/transcript.md. For a fact check by fresh eyes
 node studio/engine/render.mjs episodes/<slug> --frames 4.2,18.0       # full-size stills
 node studio/engine/render.mjs episodes/<slug> --events                # sound cues -> build/events.json
 $PY studio/audio/mix.py episodes/<slug>                               # build/mix.wav, mastered to -14 LUFS (--lufs -16 for Udemy)

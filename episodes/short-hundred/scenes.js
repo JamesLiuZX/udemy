@@ -44,8 +44,8 @@ export default { ...film({ scenes: {
 
   // four sentences, each with its number
   works(s, p) {
-    plate(s, p); const cue = ['What was', 'what you', 'what went', 'what changed'].map(q => s.at(q)), tN = s.at('its number'), tF = s.at('That took');
-    p.shot(0, 'What was', 'a', g => { const d = W.dial(g.add(540, 760), { r: 430, v0: 40, show: '?', size: 430 }); d.set(0.5, 62, 0.25).set(0.8, 30, 0.25).set(1.1, 48, 0.25); }); s.sfx('pop-low', s.at('move the'), { gain: -4 });
+    plate(s, p); const cue = ['What was', 'what you', 'what went', 'what changed'].map(q => s.at(q)), tN = s.at('its number'), tF = s.at('Together');
+    p.shot(0, 'What was', 'a', g => { const d = W.dial(g.add(540, 760), { r: 430, v0: 40, show: '?', size: 430 }); d.set(0.5, 62, 0.25).set(0.8, 30, 0.25).set(1.1, 48, 0.25); }); s.sfx('pop-low', s.at('Four lines'), { gain: -4 });
     p.shot('What was', tF, 'y', g => STORY.forEach((w, i) => { const q = W.piece(g.add(60, 370 + i * 250, { r: i % 2 ? 1 : -1.2 }), w, { size: 58, h: 170, torn: 'right' }); q.g.enter(cue[i] - 0.06, 'left', { dist: 1200, dur: 0.22, ease: 'power2.out' }); const N = [/nine.*sixty/, /ten/, /six/, /four.*sixty/][i].exec(w)[0]; q.g.line(W.loop(q.box(N), i + 2, 10), 10, 'a', { draw: [tN - 0.25 + i * 0.1, 0.25] }); s.sfx('paper-slide', cue[i], { gain: -5, rate: 1 + i * 0.05 }); }));
     s.sfx('marker', tN - 0.2, { gain: -4 });
     p.shot(tF, null, 'b', g => { const d = W.dial(g.add(540, 740), { r: 440, v0: 0, show: 'live', size: 430 }); d.set(s.at('from forty') + 0.12, 40, 0.3).set(s.at('eighty-nine') - 0.25, 89, 0.5); g.text('average of 20', { x: 540, y: 1300, size: 62, face: 'plain', align: 'center', ink: 'w' }); }); s.sfx('count', s.at('eighty-nine') - 0.25, { gain: -5 }); s.sfx('ding', s.at('eighty-nine') + 0.28, { gain: -4 });

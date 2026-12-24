@@ -189,7 +189,7 @@ production:
 allow: [Pellworth, Orla, Samir, Tomasz, Nneka, Beatriz, Piet, Marram, Dunlin, Wigeon, Plover, Moorhen, Knotgrass, Whimbrel, Redshank, Curlew, StablR, stablecoin, stablecoins, blockchain, blockchains, tokenised, tokenise, suspen, insolven]
 
 # --- Downloads --------------------------------------------------------------
-# All of them are described in practice.md, exactly enough for somebody else to build. None is built yet.
+# All of them are described in practice.md, exactly enough for somebody else to build. Built so far: D02, D03 and the papers of section 1 in artifacts/pellworth-folder/ (artifacts/src/build.py).
 artifacts:
   - {id: D01, name: "The Pellworth folder: every made-up paper in the course, with nine answer sheets", file: "pellworth-folder.zip", lecture: "1.1"}
   - {id: D02, name: "The five-answer sheet, blank", file: "five-answer-sheet-blank.docx", lecture: "1.1"}
