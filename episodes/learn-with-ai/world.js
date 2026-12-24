@@ -79,10 +79,12 @@ export function patch(s, parent, { x, y, w, h, at }) {
 }
 
 // ------------------------------------------------------------------ how things move
-const appear = (s, e, at, until) => { s.tl.fromTo(e, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.001 }, Math.max(0.002, s.at(at))); if (until !== undefined) s.tl.to(e, { autoAlpha: 0, duration: 0.001 }, s.at(until)); return e; };
+// The next of the twelve pictures after t, a hair early: so a thing changes in the same picture as the cut that stands on the same word.
+const tick = t => (Math.ceil((t - 1e-4) * FPS) - 0.03) / FPS;
+const appear = (s, e, at, until) => { const t = s.at(at); if (t > 0.003) s.tl.fromTo(e, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.001 }, tick(t)); if (until !== undefined) gone(s, e, until); return e; };
 export { appear };
 /** Something is gone from one picture to the next. */
-export const gone = (s, e, at) => { s.tl.to(e, { autoAlpha: 0, duration: 0.001 }, s.at(at)); return e; };
+export const gone = (s, e, at) => { s.tl.to(e, { autoAlpha: 0, duration: 0.001 }, Math.max(0, tick(s.at(at)))); return e; };
 const shiver = (a, b, n, amp, seed) => Array.from({ length: n }, (_, i) => +(a + (b - a) * (i + 1) / n + (i === n - 1 ? 0 : (noise(i + 1, seed) - 0.5) * 2 * amp)).toFixed(2));      // the small wrong turns between two photographs
 /** A thing comes onto the table. from: 'left' 'right' 'up' 'down' slide in from outside | 'drop' lands from above | 'pop' is simply there, with a little hop | 'cut' there from one picture to the next. dist: how far it slides. sfx: a sound, or null. */
 export function come(s, e, at, { from = 'drop', dist = 1500, dur, turn = 7, sfx, gain = -7 } = {}) {
@@ -180,7 +182,8 @@ export function slip(s, html, { x, y, w = 1100, size = 50, rot = 0, torn = false
 }
 /** A big number or a word, served on a white plate. x, y: the middle. px: how tall the type is. */
 export function dish(s, html, { x = 960, y = 540, size = 0.9, px = 230, rot = 0, color, parent, z, at, until, from = 'up', sfx = 'china', gain = -8, ...how } = {}) {
-  const e = prop(s, 'plate', { x, y, size, parent, z }), t = div(`font-size:${px}px;${color ? `color:${color}` : ''}`, e, 'k-dish', html); t.style.left = -t.offsetWidth / 2 + 'px'; t.style.top = -t.offsetHeight / 2 - px * 0.02 + 'px'; e.text = t; turned(e, rot); if (at !== undefined) come(s, e, at, { from, sfx, gain, turn: 4, ...how }); if (until !== undefined) gone(s, e, until); return e;
+  const e = prop(s, 'plate', { x, y, size, parent, z }), t = div(`font-size:${px}px;${color ? `color:${color}` : ''}`, e, 'k-dish', html); t.style.left = -t.offsetWidth / 2 + 'px'; t.style.top = -t.offsetHeight / 2 - px * 0.02 + 'px'; e.text = t; turned(e, rot); const rests = sfx === 'china';      // china sounds when the plate comes to rest, not when it sets off
+  if (at !== undefined) { come(s, e, at, { from, sfx: rests ? null : sfx, gain, turn: 4, ...how }); if (rests) s.sfx(sfx, s.at(at) + (from === 'drop' ? 2 / FPS : (how.dur ?? 0.6) * 0.72), { gain }); } if (until !== undefined) gone(s, e, until); return e;
 }
 /** A tear-off calendar. days: [['Sunday', '3', 'January 2027'], ...], the first one lies on top. e.tear(at): the top leaf flies off and shows the next. A Sunday is orange. */
 export function calendar(s, { x, y, w = 380, h = 470, days, rot = 0, parent, z, at, until, ...how } = {}) {
