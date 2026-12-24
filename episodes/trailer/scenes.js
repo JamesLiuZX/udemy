@@ -52,7 +52,7 @@ export default { theme: 'swiss', transition: 'cut', voiceLabel: { at: 6.0, dur: 
   },
 
   async words(s) {
-    await shot(s, 'long', 0, 'This one'); await shot(s, 'five', 'This one', undefined);
+    await shot(s, 'long', 0, 'This one'); await shot(s, 'five', 'This one', undefined, 24.35, 'better');
   },
 
   async receipt(s) {

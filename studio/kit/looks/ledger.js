@@ -36,6 +36,9 @@ export const dice = seed => { let a = (seed * 2654435761 + 99) >>> 0; const f = 
 /** Stop motion: the time that a piece sees. n = 2 is 15 poses a second at 30 fps, 3 is 10, 0 is smooth.
  *  The half frame keeps a change of pose out of the open shutter when the camera has motion blur. */
 export const stepped = (t, n = 2, fps = 30) => (n ? Math.floor((t * fps + 0.5) / n) * n / fps : t);
+/** Paper takes 15 poses a second, the camera 30. A cut that falls between two poses would show one frame of the old papers from the new place,
+ *  which is an empty desk. So a cut waits for the next pose. Use it for anything else that is drawn on every frame. */
+export const onPose = t => 2 * Math.ceil((t * 30 - 3e-5) / 2) / 30 - 0.008;                  // a quarter of a frame early: the times of the scenes are rounded
 
 /** A value over time. const x = track(0).to(100, 1.2, 0.6); x(1.5) is a number. */
 export function track(v0) {
@@ -96,14 +99,14 @@ export function camera(s, first = {}, { push = 0 } = {}) {
   const at = t => { let v = f0; for (const q of legs) { if (t < q.t) break; const p = q.d > 0 ? clamp((t - q.t) / q.d) : 1; v = mix(v, { ...v, ...(typeof q.v === 'function' ? q.v(t) : q.v) }, p >= 1 ? 1 : q.e(p)); } return push ? { ...v, zoom: v.zoom * (1 + push * t) } : v; };
   let T = -1, now = f0; const read = () => { const t = s.tl.time(); if (t !== T) { T = t; now = at(t); } return now; }, cam = {};
   for (const k of ['x', 'y', 'zoom', 'rot']) Object.defineProperty(cam, k, { get: () => read()[k], set() {}, enumerable: true });
-  s.cam = cam; s.camAt = at; s.camCuts = () => legs.filter(q => q.d <= 0).map(q => q.t); const api = { at, to(v, t, d = 1.2, e = 'glide') { legs.push({ v, t: s.at(t), d, e: E(e) }); legs.sort((a, b) => a.t - b.t); T = -1; return api; }, cut(v, t) { return api.to(v, t, 0); } }; return api;
+  s.cam = cam; s.camAt = at; s.camCuts = () => legs.filter(q => q.d <= 0).map(q => q.t); const api = { at, to(v, t, d = 1.2, e = 'glide') { const u = s.at(t); legs.push({ v, t: d > 0 ? u : onPose(u), d, e: E(e) }); legs.sort((a, b) => a.t - b.t); T = -1; return api; }, cut(v, t) { return api.to(v, t, 0); } }; return api;
 }
 
 // ------------------------------------------------------------------ the desk
 let ORDER = 0;
 class Piece {
   constructor(d, a, o = {}) {
-    Object.assign(this, { d, s: d.s, a, n: ORDER++, z: o.z ?? 0, step: o.step ?? d.step, blend: o.blend, base: o.lift ?? 0, thick: o.thick ?? 0, dark: o.dark ?? 1, flat: o.flat ?? !!o.blend, fixed: o.fixed ?? false, kids: [], t0: o.from === undefined ? -1e9 : d.s.at(o.from), t1: o.to === undefined ? 1e9 : d.s.at(o.to), clip: o.clip, px: o.px ?? 0.5, py: o.py ?? 0.5 });
+    d.count = (d.count ?? 0) + 1; Object.assign(this, { d, s: d.s, a, n: ORDER++, i: d.count, z: o.z ?? 0, step: o.step ?? d.step, blend: o.blend, base: o.lift ?? 0, thick: o.thick ?? 0, dark: o.dark ?? 1, flat: o.flat ?? !!o.blend, fixed: o.fixed ?? false, kids: [], t0: o.from === undefined ? -1e9 : d.s.at(o.from), t1: o.to === undefined ? 1e9 : d.s.at(o.to), clip: o.clip, px: o.px ?? 0.5, py: o.py ?? 0.5 });
     for (const [k, v] of Object.entries({ x: 0, y: 0, r: 0, k: 1, kx: 1, ky: 1, h: 0, o: 1 })) this[k] = asTrack(o[k] ?? v);
   }
   /** Something that sticks to this piece: x, y in its own units from its top left corner. */
@@ -126,7 +129,7 @@ class Piece {
   /** A rubber stamp hits: on the word the ink is there, the paper under it jumps for one pose. tool: a piece that comes down with it. */
   stamp(t, { sfx = 'stamp', gain = 0, jump = 1 } = {}) { const u = this.s.on(t); this.t0 = u; const host = this.parent; if (host && jump) { const f = host.r, y = host.y; host.r = Object.assign(w => f(w) + (w >= u && w < u + 0.13 ? -0.5 * jump : 0), f); host.y = Object.assign(w => y(w) + (w >= u && w < u + 0.13 ? 5 * jump : 0), y); } if (sfx) this.s.sfx(sfx, u, { gain }); return this; }
   /** Restless hands: a pose now and then, for a cut-out that would otherwise stand dead. */
-  boil(amount = 1, every = 5) { const q = this.n * 7.7, f = this.r, y = this.y, w8 = t => Math.floor((t * 30 + 0.5) / (3 * every / 5)) + q, nz = i => { const x = Math.sin(i * 127.1 + q) * 43758.5; return (x - Math.floor(x)) * 2 - 1; }; this.r = Object.assign(t => f(t) + nz(Math.floor(w8(t) / every)) * 0.35 * amount, f); this.y = Object.assign(t => y(t) + nz(Math.floor(w8(t) / every) + 50) * 1.6 * amount, y); return this; }
+  boil(amount = 1, every = 5) { const q = this.i * 7.7, f = this.r, y = this.y, w8 = t => Math.floor((t * 30 + 0.5) / (3 * every / 5)) + q, nz = i => { const x = Math.sin(i * 127.1 + q) * 43758.5; return (x - Math.floor(x)) * 2 - 1; }; this.r = Object.assign(t => f(t) + nz(Math.floor(w8(t) / every)) * 0.35 * amount, f); this.y = Object.assign(t => y(t) + nz(Math.floor(w8(t) / every) + 50) * 1.6 * amount, y); return this; }
   /** Pose at scene time t, as numbers. */
   pose(t) { const T = stepped(t, this.step); return { x: this.x(T), y: this.y(T), r: this.r(T), k: this.k(T), kx: this.kx(T), ky: this.ky(T), h: this.h(T) + this.base, o: this.o(T) }; }
   live(t) { const T = stepped(t, this.step); return T >= this.t0 - 1e-6 && T < this.t1 - 1e-6; }
@@ -247,11 +250,12 @@ export function even(p, gap = 5, count) {
   const L = [0]; for (let i = 1; i < p.length; i++) L.push(L[i - 1] + Math.hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1])); const T = L.at(-1), n = count ? count - 1 : Math.max(1, Math.round(T / gap)), out = []; let j = 1;
   for (let i = 0; i <= n; i++) { const d = T * i / n; while (j < L.length - 1 && L[j] < d) j++; const u = (d - L[j - 1]) / Math.max(1e-6, L[j] - L[j - 1]); out.push([lerp(p[j - 1][0], p[j][0], u), lerp(p[j - 1][1], p[j][1], u)]); } out.len = T; return out;
 }
-/** Red cotton twine, two strands twisted. pts: an even polyline, w: thickness in desk units, h: height above the desk. */
+/** Cotton twine, two strands twisted. pts: an even polyline, w: thickness in desk units, h: height above the desk. hue: 'red', 'grey', 'blue', 'ochre' or 'ink'. */
+const TWINE = { red: ['#8d2410', '#cf3a1d', '#f2836a', '#7c1c0b'], grey: ['#3c4247', '#7d868b', '#c9d0d3', '#2a2f33'], blue: ['#123f63', '#1c5c8c', '#7fb0d3', '#0d2f4a'], ochre: ['#6f4a0e', '#b9811f', '#eac77f', '#573a0a'], ink: ['#0f1113', '#2b2f33', '#727a80', '#000000'] };
 export function twine(g, pts, { w = 9, h = 0, hue = 'red', shade = 1 } = {}) {
   const n = pts.length; if (n < 2) return; const P = new Path2D(); pts.forEach((q, i) => (i ? P.lineTo(q[0], q[1]) : P.moveTo(q[0], q[1])));
   g.lineCap = 'round'; g.lineJoin = 'round'; if (shade) { g.save(); g.translate(2 + h * 0.3, 4 + h * 0.6); g.strokeStyle = '#1b2b23'; for (const [q, a] of [[1.9, 0.07], [1.35, 0.12], [0.95, 0.2]]) { g.globalAlpha = a * shade; g.lineWidth = w * q + h * 0.05; g.stroke(P); } g.restore(); }
-  const C = hue === 'red' ? ['#8d2410', '#cf3a1d', '#f2836a', '#7c1c0b'] : ['#3c4247', '#7d868b', '#c9d0d3', '#2a2f33']; g.strokeStyle = C[0]; g.lineWidth = w; g.stroke(P); g.strokeStyle = C[1]; g.lineWidth = w * 0.76; g.stroke(P);
+  const C = TWINE[hue] || TWINE.grey; g.strokeStyle = C[0]; g.lineWidth = w; g.stroke(P); g.strokeStyle = C[1]; g.lineWidth = w * 0.76; g.stroke(P);
   const hi = new Path2D(), lo = new Path2D(), fz = new Path2D(), m = w * 0.92; let acc = 0, q = 0;
   for (let i = 1; i < n; i++) { const a = pts[i - 1], b = pts[i], dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy) || 1e-6, ux = dx / L, uy = dy / L; while (acc < L) { const x = a[0] + ux * acc, y = a[1] + uy * acc, X = w * 0.33, Y = w * 0.34; hi.moveTo(x - ux * X - uy * Y, y - uy * X + ux * Y); hi.lineTo(x + ux * X + uy * Y, y + uy * X - ux * Y); const o = m * 0.5; lo.moveTo(x + ux * (o - X) - uy * Y * 1.15, y + uy * (o - X) + ux * Y * 1.15); lo.lineTo(x + ux * (o + X) + uy * Y * 1.15, y + uy * (o + X) - ux * Y * 1.15); if (++q % 13 === 5) { const e = Math.sin(q * 9.7), f = e > 0 ? 1 : -1; fz.moveTo(x - uy * w * 0.4 * f, y + ux * w * 0.4 * f); fz.quadraticCurveTo(x - uy * w * 0.9 * f + ux * w * 0.4, y + ux * w * 0.9 * f + uy * w * 0.4, x - uy * w * (0.9 + 0.3 * e) * f + ux * w * 1.1, y + ux * w * (0.9 + 0.3 * e) * f + uy * w * 1.1); } acc += m; } acc -= L; }
   g.lineCap = 'butt'; g.strokeStyle = C[2]; g.globalAlpha *= 0.62; g.lineWidth = w * 0.2; g.stroke(hi); g.globalAlpha /= 0.62; g.strokeStyle = C[3]; g.globalAlpha *= 0.55; g.lineWidth = w * 0.17; g.stroke(lo); g.globalAlpha /= 0.55; g.strokeStyle = C[1]; g.lineWidth = Math.max(0.8, w * 0.07); g.globalAlpha *= 0.7; g.stroke(fz); g.globalAlpha /= 0.7;

@@ -17,6 +17,6 @@ never:    { src: ../two-doors/build/two-doors.mp4, from: 4.6, to: 8.2 }
 says:     { src: ../two-doors/build/two-doors.mp4, from: 9.2, to: 14.1 }
 both:     { src: ../two-doors/build/two-doors.mp4, from: 14.3, to: 18.3 }
 fence:    { src: ../two-doors/build/two-doors.mp4, from: 349.5, to: 355.0, width: 1280 }
-long:     { src: ../one-monday/build/one-monday.mp4, from: 189.0, to: 199.5 }
+long:     { src: ../one-monday/build/one-monday.mp4, from: 189.1, to: 195.9 }
 five:     { src: ../one-monday/build/one-monday.mp4, from: 19.0, to: 26.3 }
 post:     { src: ../one-monday/build/one-monday.mp4, from: 2.0, to: 8.0, width: 1280 }
