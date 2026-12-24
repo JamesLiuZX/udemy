@@ -36,7 +36,7 @@ const big = (v, noun = '') => { const u = [[1e12, ' trillion'], [1e9, ' billion'
 /** While a number runs, show three figures of it: the rest is noise at 30 frames a second. */
 const tidy = (v, m) => { const q = 10 ** (Math.floor(Math.log10(Math.max(Math.abs(m.a), Math.abs(m.b), 1e-9))) - 2); return Math.round(v / q) * q; };
 /** Draw a path from its start. Once it is whole the dash pattern goes, so that it is a plain line from then on. */
-const drawIn = (s, path, t, dur, e = 'move') => { t = Math.max(0, t); path.setAttribute('pathLength', 1); path.setAttribute('stroke-dasharray', '1 1'); s.tl.fromTo(path, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dur, ease: e }, t).set(path, { strokeDasharray: 'none' }, t + dur); };
+const drawIn = (s, path, t, dur, e = 'move') => { t = Math.max(0, t); path.setAttribute('pathLength', 1); path.setAttribute('stroke-dasharray', '1 1'); s.tl.fromTo(path, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dur, ease: e, autoRound: false }, t).set(path, { strokeDasharray: 'none' }, t + dur); };
 const wipeIn = (s, el, t, dur = 0.42) => { t = Math.max(0, t); el.style.visibility = 'hidden'; s.tl.set(el, { visibility: 'visible' }, t).fromTo(el, { clipPath: 'inset(-12% 100% -12% -2%)' }, { clipPath: 'inset(-12% -4% -12% -2%)', duration: dur, ease: 'enter' }, t); };
 /** Black or white on a colour, whichever reads better. */
 const onto = (c, el) => { const l = v => { const k = d3.rgb(v), f = x => (x /= 255) <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; return 0.2126 * f(k.r) + 0.7152 * f(k.g) + 0.0722 * f(k.b) + 0.05; }, b = l(rgb(c, el)); return 1.05 / b >= b / l('#14161a') ? '#fff' : '#14161a'; };

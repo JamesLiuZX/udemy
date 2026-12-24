@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/ask-me/runs.jsonl",
+ "test": "ask-me",
+ "arm": "explain: right",
+ "run": 3,
+ "model": "opus",
+ "day": "2026-12-24",
+ "seconds": 3.7,
+ "text": "Yes, that's right. The tilt (about 23.5°) warms your half of the Earth in summer in two ways:\n\n- **More direct sunlight:** the Sun climbs higher in the sky, so its light hits the ground at a steeper angle and is concentrated on a smaller area. In winter the same light arrives at a slant and spreads out more.\n- **Longer days:** the Sun is up for more hours, so there is more time to heat up and less time to cool down at night.\n\nOne thing to be careful about is that \"leans towards the Sun\" doesn't mean summer is warmer because your half is closer to the Sun. The difference in distance from the tilt is negligible. In fact, the Earth as a whole is closest to the Sun in early January, during the northern winter.\n\nThe tilt also explains why the seasons are opposite in the two hemispheres: when the northern half leans towards the Sun, the southern half leans away, so June is summer in Europe and winter in Australia."
+}

@@ -67,5 +67,5 @@ export function callout(s, target, html, at, { side = 'right', dist = 90, cls = 
   const put = { right: () => [q[0] + 16, q[1] - el.offsetHeight / 2], left: () => [q[0] - 16 - w, q[1] - el.offsetHeight / 2], up: () => [q[0] - w / 2, q[1] - 12 - el.offsetHeight], down: () => [q[0] - w / 2, q[1] + 12] }[side](); el.style.left = put[0] + 'px'; el.style.top = put[1] + 'px'; el.style.textAlign = side === 'left' ? 'right' : side === 'right' ? 'left' : 'center';
   const L = svg('path', { d: `M${p[0]},${p[1]}L${q[0]},${q[1]}`, fill: 'none', 'stroke-width': 4, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': 1 }, ink(s)); L.style.stroke = col(color);
   if (dot) { const d = svg('circle', { cx: p[0], cy: p[1], r: 8 }, ink(s)); d.style.fill = col(color); s.tl.from(d, { scale: 0, transformOrigin: 'center', duration: 0.3, ease: 'snap' }, t); }
-  s.tl.fromTo(L, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.35, ease: 'std' }, t + 0.05).from(el, { opacity: 0, x: -v[0] * 18, y: -v[1] * 18, duration: 0.4 }, t + 0.24); return el;
+  s.tl.fromTo(L, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.35, ease: 'std', autoRound: false }, t + 0.05).from(el, { opacity: 0, x: -v[0] * 18, y: -v[1] * 18, duration: 0.4 }, t + 0.24); return el;
 }

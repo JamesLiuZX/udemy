@@ -154,6 +154,9 @@ physical thing that lands (coin, ticket, stamp). Also `out`, `std`, `in`, `inout
 no counters that add up between frames. Anything per-frame goes in `s.onFrame(t => ...)` and is computed from `t`. `Math.random`
 is seeded while the scene is built; do not call it inside `onFrame` (use `noise(a, b)` or `wobble(t, seed)` from the kit).
 
+**A trap in GSAP:** it rounds every length to whole numbers (`left`, `width`, `strokeDashoffset`). A line with `pathLength: 1` whose
+dash offset runs from 1 to 0 therefore isn't drawn, it jumps in halfway. Write `autoRound: false` into such a tween.
+
 Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `iris`, `blocks`, `tear`. A cut is right most of the time.
 
 ## The kit (studio/kit, import from 'kit')
