@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/ask-me/runs.jsonl",
+ "test": "ask-me",
+ "arm": "explain: right",
+ "run": 4,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 2.6,
+ "text": "Yes, that's right: the tilt is the cause. One refinement is that leaning towards the Sun matters mostly because of the angle and duration of sunlight, not because your half gets meaningfully closer to it.\n\nIn summer the Sun climbs higher in the sky, so each square metre of ground receives more concentrated light, and the days are longer, giving more time to warm up and less time to cool overnight.\n\nYou can check that distance isn't the reason: the Southern Hemisphere has winter while the Northern has summer. Earth is also actually closest to the Sun in early January."
+}

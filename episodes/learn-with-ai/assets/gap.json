@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/tutor-card/runs.jsonl",
+ "test": "tutor-card",
+ "arm": "final, half: half",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 7.1,
+ "text": "Yes, the tilt is the key, but something is still missing: **how** leaning towards the Sun makes our half warmer. Someone could read your answer as \"our half gets closer to the Sun,\" but the difference in distance from tilting is tiny compared with how far away the Sun is.\n\nSo, apart from distance, **what changes about the way the Sun appears in your sky between winter and summer?**"
+}

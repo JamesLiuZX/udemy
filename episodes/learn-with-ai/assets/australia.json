@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/tutor-card/runs.jsonl",
+ "test": "tutor-card",
+ "arm": "final: card",
+ "run": 10,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 4.2,
+ "text": "Let's test your guess. **When it's July and summer in places like Europe or North America, what season is it in Australia?**"
+}

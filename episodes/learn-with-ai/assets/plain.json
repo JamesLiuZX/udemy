@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/ask-me/runs.jsonl",
+ "test": "ask-me",
+ "arm": "learn: plain",
+ "run": 5,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 4.1,
+ "text": "The main reason is that **Earth's axis is tilted**, about 23.5° from upright relative to its orbit around the Sun. The axis keeps pointing the same direction in space all year, so for part of the orbit your half of the planet leans toward the Sun, and six months later it leans away.\n\nWhen your hemisphere leans toward the Sun, two things happen:\n\n1. **Sunlight hits more directly.** The Sun climbs higher in the sky, so its energy is concentrated on a smaller area. Shine a flashlight straight down on a table and you get a small, bright circle. Tilt it and you get a larger, dimmer oval. A low winter Sun is like the tilted flashlight.\n\n2. **Days are longer.** There are more hours to absorb heat and fewer night hours to lose it.\n\n**It's not about distance.** Many people assume we're closer to the Sun in summer, but Earth is actually closest in early January, during northern winter. The distance varies by only about 3%, and the tilt matters much more. This is also why the seasons are opposite in the two hemispheres: as of late December, it's winter in the north and summer in the south.\n\n**There's also a delay.** The longest day in the north is around June 21, but the hottest weather usually comes weeks later. The ground and especially the oceans take time to warm up, much as a pot of water doesn't boil the moment you turn on the stove.\n\nTo check your understanding: what do you think seasons would be like if Earth's axis had no tilt at all?"
+}

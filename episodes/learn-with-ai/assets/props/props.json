@@ -1,0 +1,57 @@
+{
+ "orange-top": {
+  "src": "orange-top.webp",
+  "view": "top",
+  "fw": 1535,
+  "fh": 1460,
+  "R": 300,
+  "origin": [
+   711.2,
+   673.8
+  ]
+ },
+ "pencil-top": {
+  "src": "pencil-top.webp",
+  "view": "top",
+  "fw": 937,
+  "fh": 775,
+  "R": 200,
+  "origin": [
+   68.9,
+   678.3
+  ]
+ },
+ "plate": {
+  "src": "plate.webp",
+  "view": "top",
+  "fw": 1337,
+  "fh": 1337,
+  "R": 190,
+  "origin": [
+   648.5,
+   648.5
+  ]
+ },
+ "sugar": {
+  "src": "sugar.webp",
+  "view": "top",
+  "fw": 430,
+  "fh": 430,
+  "R": 300,
+  "origin": [
+   190.2,
+   190.2
+  ]
+ },
+ "sugar-side": {
+  "src": "sugar-side.webp",
+  "view": "side",
+  "fw": 430,
+  "fh": 447,
+  "R": 300,
+  "origin": [
+   190.2,
+   258.7
+  ]
+ }
+}
