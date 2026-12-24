@@ -4,7 +4,7 @@
 import { film as marker, reseed } from 'kit/looks/marker.js';
 import { scrawl, on } from 'kit/looks/marker-art.js';
 
-const SOFT = { blue: '#bcd4f8', red: '#f9c9bb', grey: '#e2e6eb' }, QUIET = '#555d67', RULE = '#b4bcc6', SHADE = '#d3d9e0', STILL = { dots: 64, drift: 0 };
+const SOFT = { blue: '#bcd4f8', red: '#f9c9bb', grey: '#e2e6eb' }, PALE = { blue: '#d3e2fb', red: '#fcdcd2', grey: '#eceff3' }, QUIET = '#555d67', RULE = '#b4bcc6', SHADE = '#d3d9e0', STILL = { dots: 64, drift: 0 };
 const rect = (x, y, w, h) => `M${x},${y} L${x + w},${y} L${x + w},${y + h} L${x},${y + h} Z`;
 /** Lettering. y is the line the words stand on. */
 const say = (g, str, x, y, size = 44, o = {}) => g.write(str, { x, y, size, w: size * 0.108, line: 1.06, ...o });
@@ -59,67 +59,73 @@ const lists = marker(b => {
 }, STILL);
 
 // ------------------------------------------------------------------ fig-four-tickets
-/** The ticket. Its row of random numbers starts at the same place every time, so all four are the same drawing, stroke for stroke. */
-const ticket = (b, x, y) => {
-  reseed(4242); const w = 214, h = 148, r = 17, d = `M${r},0 L${w - r},0 A${r},${r} 0 0 0 ${w},${r} L${w},${h - r} A${r},${r} 0 0 0 ${w - r},${h} L${r},${h} A${r},${r} 0 0 0 0,${h - r} L0,${r} A${r},${r} 0 0 0 ${r},0 Z`;
-  const g = b.add(x, y - h / 2, { r: -1.6 }); g.mask(rect(20, 14, w - 12, h - 6), { c: SHADE }).solid(d, 5.5, { fill: 'white' }); say(g, '1 share,\nFamous\nCompany', w / 2, 43, 44, { align: 'center', line: 0.98 });
+/** The ticket. Its row of random numbers starts at the same place every time, so all four are the same drawing, stroke for stroke. mid: its middle. */
+const ticket = (b, x, mid) => {
+  reseed(4242); const w = 230, h = 160, r = 18, d = `M${r},0 L${w - r},0 A${r},${r} 0 0 0 ${w},${r} L${w},${h - r} A${r},${r} 0 0 0 ${w - r},${h} L${r},${h} A${r},${r} 0 0 0 0,${h - r} L0,${r} A${r},${r} 0 0 0 ${r},0 Z`;
+  const g = b.add(x, mid - h / 2 + 3, { r: -1.6 }); g.mask(rect(18, 12, w - 10, h - 5), { c: SHADE }).solid(d, 5.5, { fill: 'white' }); say(g, '1 share,\nFamous\nCompany', w / 2, 49, 44, { align: 'center', line: 0.98 });
 };
-/** A hook on a small plate. Origin: the place where a loop hangs in it. */
-const hook = (g, c = 'white') => {
-  const J = 'M-18,-34 L-18,-18 C-18,-1 -10,6 0,6 C12,6 18,-3 18,-15';
-  g.add(0, 0, q => q.solid('M-28,-52 L-8,-52 C-4,-52 -2,-50 -2,-46 L-2,-14 C-2,-10 -4,-8 -8,-8 L-28,-8 C-32,-8 -34,-10 -34,-14 L-34,-46 C-34,-50 -32,-52 -28,-52 Z', 4.5, { fill: c === 'white' ? SOFT.grey : SOFT[c] }));
-  g.add(0, 0, q => q.pen(J, 15, { taper: [0, 0], flow: 0 }).pen(J, 6.5, { c, taper: [0, 0], flow: 0 })); g.add(18, -22, q => q.solid('M-9,0 A9,9 0 1 1 9,0 A9,9 0 1 1 -9,0 Z', 4.5, { fill: c }));
+const ring = (x, y, r) => `M${x - r},${y} A${r},${r} 0 1 1 ${x + r},${y} A${r},${r} 0 1 1 ${x - r},${y} Z`;
+/** A coat hook: a plate with two screws and an arm that curls up to a ball. A loop hangs in it at (28, 24). e: the weight of its edge. */
+const hook = (g, c, e = 5.5) => {
+  const J = 'M-24,-22 C-21,12 0,40 28,40 C54,40 66,20 66,-10', ends = { taper: [0, 0], flow: 0 };
+  g.add(0, 0, q => q.solid('M-46,-62 C-46,-92 -2,-92 -2,-62 L-2,40 C-2,70 -46,70 -46,40 Z', e, { fill: SOFT[c] || SOFT.grey }));
+  if (e < 8) for (const y of [-65, 45]) g.add(0, 0, q => q.solid(ring(-24, y, 8), 3.4, { fill: 'white' }).pen(`M-29,${y + 4} L-19,${y - 4}`, 3.2));
+  g.add(0, 0, q => q.pen(J, 22 + 2 * e, ends).pen(J, 22, { c, ...ends })); g.add(0, 0, q => q.solid(ring(66, -26, 17), e, { fill: c }));
 };
-const COAT = 'M-58,24 C-76,28 -92,34 -99,46 C-108,64 -113,104 -116,132 L-86,139 C-83,118 -77,100 -71,86 C-72,112 -74,136 -75,158 L75,158 C74,136 72,112 71,86 C77,100 83,118 86,139 L116,132 C113,104 108,64 99,46 C92,34 76,28 58,24 C58,56 44,86 0,90 C-44,86 -58,56 -58,24 Z';
-const NECK = 'M-58,24 C-40,9 40,9 58,24 C58,56 44,86 0,90 C-44,86 -58,56 -58,24 Z';
-/** A coat on that hook, seen from the front, with its collar open. Coat and hook are drawn at 0.88 of their size, the lettering on them is not. */
-const K = 0.88, coat = (g, c) => g.add(0, 0, { k: K }, h => {
-  h.add(0, 0, q => q.mask(COAT).mask(NECK, { c: SOFT[c] }).felt(COAT, c, { gap: 17, slop: 4 }).pen(COAT, 5.8).pen('M-58,24 C-40,9 40,9 58,24', 5.8)
-    .pen('M-58,25 C-66,37 -72,48 -75,58 L-58,63 L-64,74 C-50,88 -26,104 0,110 L3,157', 5).pen('M58,25 C66,37 72,48 75,58 L58,63 L64,74 C50,88 26,104 2,110', 5).dot(17, 126, 5).dot(18, 145, 5).pen('M-60,128 L-34,132', 5).pen('M40,132 L62,128', 5));
-  h.add(0, 0, q => q.pen('M-11,17 C-9,-5 9,-5 11,17', 5.4));
-});
+const NECK = 'M-55,23 C-38,8 38,8 55,23 C55,53 42,81 0,85 C-42,81 -55,53 -55,23 Z';
+const COAT = 'M-55,23 C-71,27 -84,32 -91,44 C-99,61 -102,99 -103,127 L-76,132 C-74,113 -70,97 -65,83 C-66,109 -68,131 -69,151 L69,151 C68,131 66,109 65,83 C70,97 74,113 76,132 L103,127 C102,99 99,61 91,44 C84,32 71,27 55,23 C55,53 42,81 0,85 C-42,81 -55,53 -55,23 Z';
+/** A coat on a small hook, seen from the front, with its collar open. Origin: where its loop hangs. */
+const coat = (g, c) => {
+  g.add(-28 * 0.34, -24 * 0.34, { k: 0.34 }, q => hook(q, 'white', 12));
+  g.add(0, 0, q => q.mask(COAT).mask(NECK, { c: SOFT[c] }).felt(COAT, c, { gap: 17, slop: 3 }).pen(COAT, 5.6).pen('M-55,23 C-38,8 38,8 55,23', 5.6)
+    .pen('M-55,24 C-63,35 -68,46 -71,55 L-55,60 L-61,71 C-48,84 -25,99 0,105 L3,150', 5).pen('M55,24 C63,35 68,46 71,55 L55,60 L61,71 C48,84 25,99 2,105', 5).dot(16, 120, 5).dot(17, 138, 5).pen('M-57,122 L-32,126', 5).pen('M38,126 L59,122', 5));
+  g.add(0, 0, q => q.pen('M-11,16 C-9,-5 9,-5 11,16', 5.4));
+};
 /** The name tape in the collar. */
-const tape = (g, str) => g.add(0, 0, q => { q.solid(rect(-45, 20, 90, 45), 4.4, { fill: 'white' }); say(q, str, 0, 58, 44, { align: 'center' }); });
-/** A paper tag on the same hook, in front of the coat. */
-const tag = (g, str, w, { x = 0, r = 0 } = {}) => g.add(x, 73, { r }, q => {
-  const a = w / 2; q.add(0, 0, k => k.solid(`M${-a + 15},0 L${a - 15},0 L${a},15 L${a},103 L${-a},103 L${-a},15 Z`, 5, { fill: 'white' }));
-  q.add(-a + 23, 21, k => k.solid('M-7,0 A7,7 0 1 1 7,0 A7,7 0 1 1 -7,0 Z', 4)); q.add(0, 0, k => k.pen(`M${-a + 23},18 C${-a + 34},-12 ${-x - 32},-52 ${-x - 2},-70`, 3.8)); say(q, str, 4, 42, 44, { align: 'center', line: 1.03 });
+const tape = (g, str) => g.add(0, 0, q => { q.solid(rect(-44, 18, 88, 45), 4.4, { fill: 'white' }); say(q, str, 0, 56, 44, { align: 'center' }); });
+/** A paper tag on the same hook, on a white cord, in front of the coat. y: how low it hangs. */
+const tag = (g, str, w, { x = 0, y = 90, r = 0, dx = 0 } = {}) => g.add(x, y, { r }, q => {
+  const a = w / 2, cord = `M${-a + 25},20 C${-a + 32},-16 ${-x - 34},${34 - y} ${-x},${3 - y}`;
+  q.add(0, 0, k => k.solid(`M${-a + 15},0 L${a - 15},0 L${a},15 L${a},104 L${-a},104 L${-a},15 Z`, 5, { fill: 'white' })); q.add(0, 0, k => k.solid(ring(-a + 25, 21, 7), 4));
+  q.add(0, 0, k => k.pen(cord, 9, { taper: [0, 0] }).pen(cord, 4, { c: 'white', taper: [0, 0] })); say(q, str, dx, 42, 44, { align: 'center', line: 1 });
 });
 const tickets = marker(b => {
-  head(b, 'Same ticket, four different\nthings behind it', 94, 70); b.pen('M54,197 L54,230', 12, { kind: 'mk', taper: [0, 0], rough: 0.5 }); say(b, 'If the firm in the middle fails', 74, 229, 46);
-  const X = 366, T = 532;
-  [      // middle of the row, height of the hook, colour, what hangs on it, what it is, what happens
-    [349, 302, 'blue', g => { coat(g, 'blue'); tape(g, 'You'); }, ['Your name is on the', "company's list"], ['You are still on the list']],
-    [576, 510, 'blue', g => { coat(g, 'blue'); tag(g, 'kept\nfor you', 172, { x: 6, r: -3 }); }, ['A claim on a share'], ['You queue for your coat']],
-    [824, 758, 'red', g => { coat(g, 'red'); tag(g, "the\ntheatre's", 206, { x: 10, r: 2 }); }, ['A debt'], ['You are paid from the', 'pledged shares, if there', 'are any. If not, you', 'queue for money']],
-    [1031, 1052, 'red', null, ['A bet on the price'], ['You queue for money']],
-  ].forEach(([mid, y, c, hang, what, then], i) => {
-    ticket(b, 36, mid); reseed(900 + i); b.add(X, y, g => { g.add(0, 0, { k: hang ? K : 1.25 }, q => hook(q, hang ? 'white' : 'red')); if (hang) hang(g); });
-    const n = what.length, m = then.length, top = mid - (35 + n * 52 + (m - 1) * 47) / 2, y1 = top + 34, y2 = y1 + n * 52 + 1;
-    say(b, String(i + 1), T - 12, y1, 48, { align: 'right', w: 5.6 }); say(b, what.join('\n'), T, y1, 48, { line: 52 / 48, w: 5.8 }); say(b, then.join('\n'), T, y2, 44, { line: 47 / 44 });
-    b.pen(`M${T - 23},${y2 - 32} L${T - 23},${y2 + (m - 1) * 47 + 2}`, 13, { c, kind: 'mk', taper: [0, 0], rough: 0.5 });
+  head(b, 'Same ticket, four different\nthings behind it', 86, 66); const X = 384, T = 530, bar = (x, y0, y1, c) => b.pen(`M${x},${y0} L${x},${y1}`, 13, { c, kind: 'mk', taper: [0, 0], rough: 0.5 });
+  say(b, 'Who owes you', 48, 216, 44, { w: 5.8 }); bar(393, 188, 216, 'ink'); say(b, 'If the firm in the middle fails', 416, 216);
+  [      // middle of the row, height of the hook, colour, what hangs on it, who owes you, what happens if the firm fails
+    [334, 278, 'blue', g => { coat(g, 'blue'); tape(g, 'You'); }, ['The company'], ['You are still on the list']],
+    [551, 475, 'blue', g => { coat(g, 'blue'); tag(g, 'kept\nfor you', 174, { x: 14, y: 86, r: -3, dx: 3 }); }, ['The keeper'], ['You queue for your coat']],
+    [794, 711, 'red', g => { coat(g, 'red'); tag(g, "the\ntheatre's", 210, { y: 101, r: 2 }); }, ['The maker'], ['You are paid from the', 'pledged shares, if there', 'are any. If not, you', 'queue for money']],
+    [1032, 1043, 'red', null, ['The other side', 'of the bet'], ['You queue for money']],
+  ].forEach(([mid, y, c, hang, who, then], i) => {
+    ticket(b, 28, mid); reseed(900 + i); hang ? b.add(X, y, hang) : b.add(X - 19, y, g => hook(g, c));
+    const n = who.length, m = then.length, y1 = mid - (96 + (n - 1) * 58 + (m - 1) * 46) / 2 + 39, y2 = y1 + (n - 1) * 58 + 53;
+    say(b, who.join('\n'), T, y1, 56, { line: 58 / 56, w: 6.8 }); say(b, then.join('\n'), T, y2, 44, { line: 46 / 44 }); bar(T - 24, y2 - 28, y2 + (m - 1) * 46, c);
   });
-  foot(b, 'Row 2 is how American law treats it, if the\nshares are kept apart. The four kinds: staff of\nthe American markets regulator, 28 January\n2026. The names and the queues are ours', 1165);
+  say(b, 'Row 2 is how American law treats it, if the\nshares are kept apart. The four kinds: staff of\nthe American markets regulator, 28 January\n2026. The names and the queues are ours', 48, 1175, 44, { pen: QUIET, w: 4.4, line: 45 / 44 });
 }, STILL);
 
 // ------------------------------------------------------------------ fig-papers
 const papers = marker(b => {
   head(b, 'The biggest holds shares\nin trust. The next two\nsell you a debt', 104, 78); under(b, 48, 320, 203, 'blue'); under(b, 362, 606, 287, 'red');
-  const X = 288, W = 492, Y = 414, H = 770; let y = Y; say(b, '3.64 billion dollars of tokenised\nstocks and funds', X, 344, 44);
+  const X = 300, W = 480, Y = 414, H = 770; let y = Y; say(b, '3.64 billion dollars of tokenised\nstocks and funds', X, 344, 44);
+  const fill = b.add(), edge = b.add();      // all the colour first, then all the outlines, so that no slice spills over the edge of its neighbour
   for (const [pct, usd, c, name, words, a, l] of [
     ['33.7%', '1.23 billion', 'blue', 'The largest maker', '\u201Con trust for the\nbenefit of the\nCertificate holders\u201D', 70, 58],
-    ['26.4%', '0.96 billion', 'red', 'The second', '\u201Ca structured note: a\ndebt instrument\u201D', 66, 56],
+    ['26.4%', '0.96 billion', 'red', 'The second', '\u201Ca structured note:\na debt instrument\u201D', 66, 56],
     ['20.8%', '0.76 billion', 'red', 'The third', '\u201Ca bearer debt\ninstrument\u201D', 48, 50],
     ['19.1%', '0.70 billion', 'grey', 'Everybody else', 'Smaller makers', 62, 54],
   ]) {
     const h = H * parseFloat(pct) / 100, d = rect(X, y, W, h), mid = y + h / 2;
-    b.add(0, 0, g => g.mask(d, { c: 'white' }).mask(rect(X, y, 20, h), { c }).felt(rect(X + 20, y, W - 20, h), SOFT[c], { gap: 27, a: -34, inset: 9, slop: 4 }).pen(d, 6.5).line(X + 20, y, X + 20, y + h, 4.5, { over: 0 }));
+    fill.mask(d, { c: PALE[c] }).felt(rect(X + 12, y + 2, W - 16, h - 4), SOFT[c], { gap: 27, a: -34, inset: 14, slop: 3 });      // the paler ground closes the small gaps between the strokes at the edge
+    edge.mask(rect(X, y, 20, h), { c }).pen(d, 6.5).line(X + 20, y, X + 20, y + h, 4.5, { over: 0 });
     say(b, pct, 270, mid - 4, 64, { align: 'right', w: 7.6 }); say(b, usd, 270, mid + 48, 44, { align: 'right' });
     say(b, name, X + 38, y + a, 46, { w: 5.6 }); say(b, words, X + 38, y + a + l, 44); y += h;
   }
   const t = Y + H * 0.337 + 12, e = Y + H * 0.809 - 12, m = (t + e) / 2;      // from the top of the second slice to the foot of the third
   b.pen(`M792,${t} C814,${t} 817,${t + 10} 817,${t + 32} L817,${m - 26} C817,${m - 8} 822,${m} 838,${m} C822,${m} 817,${m + 8} 817,${m + 26} L817,${e - 32} C817,${e - 10} 814,${e} 792,${e}`, 9, { c: 'red', taper: [0.2, 0.2] });
   say(b, '47%', 852, m - 90, 84, { w: 10 }); say(b, 'a debt,\nwith real\nshares\npledged\nbehind it', 852, m - 38, 44);
+  say(b, 'None of\nthe three\ngives you\na vote', 852, 470, 44);
   foot(b, "RWA.xyz (funds are counted too) and the\nmakers' own papers, 23 December 2026", 1254);
 }, STILL);
 

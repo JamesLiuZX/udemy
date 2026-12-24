@@ -5,6 +5,13 @@
 > magnitude more than everything else, and open-weight models now win blind
 > tests against it. Prices and policies below decay: re-check before a
 > production render, and note the check date here.
+>
+> **Update, December 2026.** The studio (`docs/20-studio-v2.md`) speaks with the same
+> Kokoro voices, and it can use James's own recording instead. For anything on money,
+> crypto or law his own voice is the rule (`docs/research-2026-12/15-policy-and-compliance.md`).
+> Newer open voice models exist and are listed, with licences, in
+> `docs/research-2026-12/11-tooling-audio.md`. None has been tried in our studio yet: that test
+> waits for James's yes (`docs/23-decisions-for-james.md`).
 
 ---
 

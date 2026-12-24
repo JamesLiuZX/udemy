@@ -1,5 +1,10 @@
 # Portfolio status
 
+> **New since December 2026: the studio.** Films, a new course, long articles and a
+> workshop deck. Their state is in `docs/21-content-slate.md`, and what they need from
+> James is in `docs/23-decisions-for-james.md`. This page covers the older courses and
+> the books only.
+
 > **Dated 2026-08-12.** The course rows below predate the narration expansion,
 > the voice change to `af_heart` and the final renders. For the current state of
 > the courses and what is left before Udemy submission, read `CLAUDE.md` §10 and

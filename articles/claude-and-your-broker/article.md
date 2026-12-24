@@ -179,18 +179,23 @@ why, and stop. Never fill a gap from memory. Do not search the web.
 Read every row of my positions, cash, open orders and waiting drafts.
 Then tell me only about these, and show the sum behind every number:
 1. Anything odd: a row that repeats, an old price, a total that is off.
-2. A single company above [15]% of the total.
+2. A single company above [15]% of the total, my funds counted in.
+   What they hold is at the end of this message. Say how old it is.
 3. Anything that moved more than [7]% this week.
 4. An order or a draft that is still waiting.
 5. Cash below [1,000 dollars].
 If there is nothing, write: Nothing to do this week.
 
 Change nothing. Never tell me to buy, sell or hold.
+
+My funds: [each fund's largest holdings, with the date on the page]
 ```
 
 Anybody can write "complete". So the line also says how many positions (things that you own) it read. If it says eleven and you own twelve, stop there. The mode says which door the link uses.
 
-The check asks what looks odd first, because that worked in our test. It cannot see inside your funds, though. Company N would have slipped past it.
+The check asks what looks odd first, because that worked in our test. It cannot see inside your funds, so the last line is yours to fill: copy each fund's largest holdings from its own page, and do it again every month.
+
+Without that line the check reads 12% for Company N and says nothing. With it, 15.8% is over the limit.
 
 Now the awkward part. Claude's own page says not to schedule tasks that [touch sensitive files](S7). If that makes you uneasy, run the check by hand, with a reminder in your calendar.
 

@@ -132,6 +132,8 @@ function desk(s, ep, wall) {
     // ---------------------------------------------------------------- camera
     /** Where the scene begins: a point and a zoom, or a target with { zoom, view }. */
     start: (a, b, z = 1) => { cam = typeof a === 'number' ? { x: a, y: b, zoom: z, rot: 0 } : aim(find(a), b); s.camSet(cam); return L; },
+    /** A hard cut to another place on the wall or in the window: L.cut({x, y, z}, at), or a target with { zoom, view }. The camera is there on the next frame. */
+    cut: (to, at, o = {}) => { const g = to.x !== undefined && to.w === undefined && !(to instanceof Element) ? { x: to.x, y: to.y ?? cam.y, zoom: to.z ?? cam.zoom, rot: to.r ?? 0 } : aim(when(find(to), at), { zoom: 1.8, ...o }); s.tl.set(s.cam, { x: g.x, y: g.y, zoom: g.zoom, rot: g.rot }, s.at(at)); cam = g; return L; },
     /** Travel far: out, across and in again. to: {x, y, z} or a target with fill (share of the frame) or zoom. */
     fly: (to, at, { dur, rho = 0.9, ease = 'inout', ...o } = {}) => { const goal = to.x !== undefined && to.w === undefined && !(to instanceof Element) ? { x: to.x, y: to.y ?? cam.y, zoom: to.z ?? cam.zoom, rot: to.r ?? 0 } : aim(when(find(to), at), o), from = { ...cam }, W = s.W, far = Math.hypot(goal.x - from.x, goal.y - from.y), i = interpolateZoom.rho(rho)([from.x, from.y, W / from.zoom], [goal.x, goal.y, W / goal.zoom]), key = 'p' + flights++; s.cam[key] = 0;
       s.tl.to(s.cam, { [key]: 1, duration: dur ?? clamp(0.55 + far / 3600, 0.6, 1.3), ease, onUpdate() { const p = s.cam[key], v = i(p); s.cam.x = v[0]; s.cam.y = v[1]; s.cam.zoom = W / v[2]; s.cam.rot = lerp(from.rot, goal.rot, p); } }, s.at(at)); cam = goal; return L; },

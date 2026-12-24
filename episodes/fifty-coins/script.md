@@ -62,7 +62,7 @@ We did that for a year, in less than a second. Nobody read the news. Nobody had 
 At the end of the year, we lined them up and picked the best one. Number thirty. [pause 0.3] Up forty-four percent.
 
 Now put it in a suit. Give it an office, a tasteful website, and that chart. People would queue up to hand it their savings.
-> see: the fifty slide into a ranking. Number 30 lifts out. A tie lands on it. A door plate, "Thirty Capital", a leaflet with the real chart, a queue of tiny people forms. Label on the leaflet: made-up firm.
+> see: the fifty slide into a ranking. Number 30 lifts out. A tie lands on it. A door plate, "Number 30", a leaflet with the real chart, a queue of tiny people forms. Label on the leaflet: made-up firm.
 > sound: small tick on the tie, a door bell.
 > source: L1
 

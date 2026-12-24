@@ -52,10 +52,10 @@ export default film({ theme: 'swiss', scenes: {
     poly(g, [[B[1], top], [1060, top - 34], [1060, foot + 34], [B[1], foot]], BLUE); poly(g, [[1060, top - 34], [1069, top - 31], [1069, foot + 31], [1060, foot + 34]], NIGHT);   // wide open
     svg('circle', { cx: 424, cy: 806, r: 19, fill: INK }, g); svg('ellipse', { cx: 1046, cy: 780, rx: 7, ry: 20, fill: INK }, g);
 
-    line(g, 'Review & Approve', 56, 309, 56, { ...BIG, c: PAPER, max: 392, S: 76 }); line(g, 'Autonomous Trading', 550, 309, 56, { ...BIG, max: 436, S: 76 });
+    line(g, 'Review & Approve', 56, 309, 56, { ...BIG, c: PAPER, max: 382, S: 76 }); line(g, 'Autonomous Trading', 550, 309, 56, { ...BIG, max: 436, S: 76 });
     const row = (y, q, left, right, { px = 44, wt = 600 } = {}) => {
-      box(g, A[0], y, B[1] - A[0], 5, PAPER); const w = px > 44 ? 58 : 52, t = line(g, q, 56, y + w / 2 + px * CAP / 2 + 1, px, { wt, max: 384, S: 66 }); g.insertBefore(box(g, A[0], y, 16 + t.getComputedTextLength() + 14, w, PAPER), t);
-      const n = left.length, y1 = y + 95; lines(g, left, 56, y1, 44, 48, { wt: 650, c: PAPER, max: 388, S: 66 }); lines(g, right, 550, y1 + (n - right.length) * 48, 44, 48, { wt: 650, max: 440, S: 66 });
+      box(g, A[0], y, B[1] - A[0], 5, PAPER); const w = px > 44 ? 58 : 52, t = line(g, q, 56, y + w / 2 + px * CAP / 2 + 1, px, { wt, max: 370, S: 66, ls: -0.018 }); g.insertBefore(box(g, A[0], y, 16 + t.getComputedTextLength() + 13, w, PAPER), t);
+      const n = left.length, y1 = y + 95; lines(g, left, 56, y1, 44, 48, { wt: 650, c: PAPER, max: 380, S: 66, ls: -0.018 }); lines(g, right, 550, y1 + (n - right.length) * 48, 44, 48, { wt: 650, max: 430, S: 66, ls: -0.018 });
     };
     row(332, 'Who presses the button', [], [], { px: 48, wt: 750 });
     line(g, 'You', 53, 549, 212, { ...BIG, c: PAPER, S: 64 }); line(g, 'The AI', 546, 549, 212, { ...BIG, S: 64, max: 440 });
@@ -67,8 +67,8 @@ export default film({ theme: 'swiss', scenes: {
     line(g, 'No', 55, 1216, 66, { ...BIG, c: PAPER, S: 80 }); line(g, 'No', 549, 1216, 66, { ...BIG, S: 80 });
 
     // The chain: a rail on the door, a plate on the frame, and slack in between.
-    const plate = (x, y, w, h) => { box(g, x, y, w, h, INK); box(g, x + 5, y + 5, w - 10, h - 10, YELLOW); }; plate(328, 432, 96, 34); box(g, 342, 446, 68, 6, INK); plate(502, 418, 36, 62);
-    chain(g, [404, 452], [520, 452], 77, 9, 1); for (const [x, y, r] of [[402, 449, 14], [520, 449, 10]]) { svg('circle', { cx: x, cy: y, r: r + 5, fill: INK }, g); svg('circle', { cx: x, cy: y, r, fill: YELLOW }, g); }
+    const plate = (x, y, w, h) => { box(g, x, y, w, h, INK); box(g, x + 5, y + 5, w - 10, h - 10, YELLOW); }; plate(328, 432, 96, 34); box(g, 342, 446, 68, 6, INK); plate(502, 444, 36, 62);
+    chain(g, [404, 452], [520, 478], 64, 9, 1); for (const [x, y, r] of [[402, 449, 14], [520, 475, 10]]) { svg('circle', { cx: x, cy: y, r: r + 5, fill: INK }, g); svg('circle', { cx: x, cy: y, r, fill: YELLOW }, g); }
     line(g, "Interactive Brokers' own pages, 23 December 2026", 28, 1316, 44, { wt: 550, S: 72 });
   },
 

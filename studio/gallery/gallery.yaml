@@ -1,0 +1,73 @@
+# What stands in the gallery (built by studio/tools/gallery.py). Paths are from the root of the repo.
+date: "24 December 2026"
+
+looks:
+  - {id: marker, name: "Marker", video: episodes/looks/build/marker.mp4, colours: ["#fdfdfc", "#17191e", "#1d62c9", "#d64a2a"], good: "Explaining and teaching. Drawn by hand, quick to follow, and nobody else in finance looks like it.", cost: "The fastest to make. Used for the course and film 4."}
+  - {id: swiss, name: "Swiss", video: episodes/looks/build/swiss.mp4, colours: ["#f6f5f1", "#111318", "#2447d6", "#e4502a"], good: "Contracts, news and numbers. Large type, hard edges, quick cuts.", cost: "Fast to make. Used for film 5."}
+  - {id: ledger, name: "Ledger", video: episodes/looks/build/ledger.mp4, colours: ["#dce6db", "#16231b", "#1c5c8c", "#c0391f"], good: "Money, records and history. It looks like the inside of an old share register.", cost: "Slower: engraved objects and real old documents. Used for film 2."}
+  - {id: miniature, name: "Miniature", video: episodes/looks/build/miniature.mp4, colours: ["#dfe8ee", "#2a3440", "#2f6fd0", "#d9612c"], good: "Places and things. A small world on a table, filmed from above.", cost: "The slowest: every object is a 3D render."}
+
+voices:
+  - {id: af_heart, name: "Heart", note: "American, warm. Used in every draft so far", sound: episodes/looks/build/narration.wav}
+  - {id: bf_emma, name: "Emma", note: "British, brisk", sound: episodes/looks/build/bf_emma-narration.wav}
+  - {id: am_michael, name: "Michael", note: "American, calm", sound: episodes/looks/build/am_michael-narration.wav}
+  - {id: bm_george, name: "George", note: "British, slow", sound: episodes/looks/build/bm_george-narration.wav}
+
+films:
+  - id: fifty-coins
+    lane: "Investing"
+    script: episodes/fifty-coins/script.md
+    video: episodes/fifty-coins/build/fifty-coins.mp4
+    poster: 26
+    thumbs: [episodes/fifty-coins/build/thumbs/thumb-suit.png, episodes/fifty-coins/build/thumbs/thumb-jar.png, episodes/fifty-coins/build/thumbs/thumb-line.png]
+    when: "Week of 11 January, once your employer has said yes"
+    made: "Real 3D, rendered frame by frame. The coin test is our own: fifty coins, two years, then 2,000 repeats."
+  - id: ai-interview
+    lane: "Career"
+    script: episodes/ai-interview/script.md
+    video: episodes/ai-interview/build/ai-interview.mp4
+    poster: 20
+    thumbs: [episodes/ai-interview/build/thumbs/thumb-two.png, episodes/ai-interview/build/thumbs/thumb-three.png, episodes/ai-interview/build/thumbs/thumb-four.png]
+    when: "Week of 4 January. Not before 1 January, because of one line on Colorado's law"
+    made: "Printed in two inks. One story told nine ways and a second one twice, marked 360 times by three AI models."
+  - id: one-monday
+    lane: "AI at work"
+    script: episodes/one-monday/script.md
+    video: episodes/one-monday/build/one-monday.mp4
+    poster: 20
+    when: "Week of 25 January"
+    made: "The marker look with a cast of eight. Four office jobs, 200 answers, every miss shown."
+  - id: two-doors
+    lane: "Investing"
+    script: episodes/two-doors/script.md
+    video: episodes/two-doors/build/two-doors.mp4
+    poster: 20
+    when: "Week of 8 February, after your employer's yes and a lawyer's hour"
+    made: "Large type and hard edges. A made-up portfolio, and the pages that you sign."
+  - id: apple-register
+    lane: "Crypto"
+    script: episodes/apple-register/script.md
+    video: episodes/apple-register/build/apple-register.mp4
+    poster: 20
+    when: "Week of 15 February, after your employer's yes"
+    made: "Engraved like an old share certificate. Ten thousand dots, and one name on the list."
+
+lectures:
+  - {id: promo, name: "The promo", note: "70 seconds. In the finished one, you say this on camera", video: courses/claude-at-work/promo/build/promo.mp4, script: courses/claude-at-work/promo/script.md, poster: 3}
+  - {id: "1-1", name: "1.1 Messy notes to a message you can send", note: "Free preview", video: courses/claude-at-work/lectures/1.1-messy-notes/build/1.1-messy-notes.mp4, script: courses/claude-at-work/lectures/1.1-messy-notes/script.md, poster: 18}
+  - {id: "agent-maths", name: "An old lecture, made again", note: "Lecture 6.3 of your product course, in that course's own look", video: episodes/agent-maths/build/agent-maths.mp4, script: episodes/agent-maths/script.md, poster: 40}
+
+sheets:
+  - {id: before-after, name: "Lecture 6.3 before and after: eight old slides, and pictures from the new film", img: episodes/agent-maths/build/before-and-after.jpg}
+
+decks:
+  - {id: workshop, name: "One line that fixes the answer", note: "A workshop of 55 minutes in real PowerPoint: 20 slides you can edit, charts with our own numbers, three exercises, notes with timings", file: decks/claude-at-work/one-line-workshop.pptx}
+
+articles: [fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
+
+todo:
+  - {what: "Ask your employer, in writing", why: "Films on investing and crypto name firms in your industry. The letter is ready.", when: "Before 11 January", time: "20 minutes"}
+  - {what: "Decide whose voice it is, and whether you are seen", why: "Views on money under your name should come in your own voice. It is also the biggest gain in quality that is left.", when: "Before the first film, week of 4 January", time: "30 minutes a film"}
+  - {what: "Fill in one page about yourself", why: "The name you publish under, an address for corrections, and what you own. Every piece stays blocked until then.", when: "Before the first piece", time: "15 minutes"}
+  - {what: "Read and sign every script", why: "Udemy turns away courses with no teacher in them. No person has read these yet.", when: "Before each piece", time: "10 minutes a script"}
+  - {what: "Put on headphones once", why: "The sound was measured. Nobody has heard it.", when: "Before the first film", time: "10 minutes"}

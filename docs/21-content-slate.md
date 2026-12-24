@@ -44,7 +44,7 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 | --- | --- | --- | --- | --- | --- |
 | **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8 min | Finished, in a draft voice |
 | **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | In production. Employer approval first |
-| **F3** | **AI interviews, scored** | A scorecard | 360 scored answers. One story, told nine ways | 12 to 13 min | In production |
+| **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 12 to 13 min | In production |
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 12 to 13 min | In production |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 11 to 12 min | In production |
 
@@ -58,9 +58,9 @@ YouTube lets a channel test three titles or thumbnails against each other. We me
 | Film | A: the search title | B: the curiosity title | C: the number title |
 | --- | --- | --- | --- |
 | F1 | Index Funds Explained in 10 Minutes (With 50 Coins) · 2 | Why Index Funds Beat Most Professionals, Explained With 50 Coins · 2 | This Flipped Coin Made 44% in a Year. Index Funds, Explained · 1 |
-| F2 | Tokenized Stocks Explained: What You Really Own When You Buy Apple · 1 | Your Name Isn't on Your Apple Shares. Here's Whose Is · 0 | Who Really Owns Your Apple Stock? Tokenised Shares, Explained · 1 |
-| F3 | How to Answer an AI Interview in 2027: Full Guide (360 Answers Scored) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | AI Interviews Explained: We Scored 360 Answers · 1 |
-| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude at Work: 4 Office Jobs, 200 Tests, Every Miss Shown · 1 |
+| F2 | Tokenized Stocks Explained: What You Really Own When You Buy Apple · 1 | Your Name Isn't on Your Apple Shares. Here's Whose Is · 0 | Who Really Owns Your Apple Stock? Tokenized Shares, Explained · 1 |
+| F3 | How to Answer an AI Interview in 2027: Full Guide (Tested 360 Times) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | AI Interviews Explained: 11 Answers, Scored 360 Times · 1 |
+| F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude at Work: 4 Office Jobs, 200 Tests, Misses Included · 1 |
 | F5 | Claude + Interactive Brokers Tutorial for Beginners: What You Sign, Explained · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 2 |
 
 The policy check (file 15, section 2.3) changed six of these: no "only", no "almost everyone", no "Claude for Work", because that is the name of a product, and nobody else's name in front of our scores.
@@ -114,7 +114,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A4** | Don't tell your AI what you're hoping for | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
 | **A6** | Fired for using AI: what eight cases show | AI and work | Eight rulings, read at the courts' own pages, side by side | Reserve film |
-| **A7** | Same person, same interview: 90 points or 36 | Career | 360 scored interview answers | F3 |
+| **A7** | Same person, same interview: 90 points or 36 | Career | Eleven interview answers, marked 360 times | F3 |
 | **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
 | **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |

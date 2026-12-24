@@ -147,7 +147,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 Read the file for exact options; each is short and commented. `d3`, `three`, `gsap`, `rough`, `topojson`, `freehand` are importable by name.
 If the kit lacks something, build it inside the episode first. Move it to the kit only when a second scene needs it.
 
-## Five looks, and what each is for
+## Seven looks, and what each is for
 
 | Look | Import | Ground | Use it for | A finished example |
 | --- | --- | --- | --- | --- |
@@ -155,13 +155,15 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 | **marker** | `film` from `kit/looks/marker.js`, drawings in `marker-art.js` and `marker-office.js` (the people of Tolliver Tents) | whiteboard | explaining step by step; the whole course "Claude at Work" | `episodes/looks/marker.js` |
 | **swiss** | `kit/looks/swiss.js` | one colour field, huge type | numbers, rules, comparisons | `episodes/looks/swiss.js` |
 | **ledger** | `kit/looks/ledger.js`, `ledger-art.js` | an investigator's desk, paper, stamps, string | documents, court cases, history | `episodes/looks/ledger.js` |
+| **riso** | `film` from `kit/looks/riso.js`, drawings in `riso-art.js` | white paper, two printed inks | people, voices, scores; faster and rougher than swiss | `episodes/ai-interview/` |
+| **page** | `kit/looks/page.js`, theme `page` | white paper, printed ink | an old course lecture made again, in that course's own look | `episodes/agent-maths/scenes.js` |
 | **miniature** | `kit/looks/miniature.js` with `assets/sprites` | coloured table, long lens | short openers, covers, thumbnails | `episodes/looks/miniature.js` |
 
 One film, one look. Read the header of the look's file and its example before you write a line. The older `base` theme is for benches only.
 
 **Real 3D** (`kit/stage3d.js`, through `kit/film.js`): `st.add('coin' or 'person' or 'jar' or ..., {pos, size, color})`, `st.instances` for crowds,
 `st.camera.shot('hero' or 'wide' or 'close' or ..., at, {dur})` (a `dur` of 0 is a cut), `st.label`, `st.measure`, `st.focus`, `st.mount` for a page on a phone.
-A frame costs about 0.6 s here, so 3D belongs to films, not to sixty lectures.
+A frame costs about 0.6 s here, so 3D belongs to films, not to sixty lectures. Its lights always add up to the colour of the page: a dark room has to be painted dark.
 
 ## Lectures (`kit/lesson.js`)
 
@@ -177,10 +179,38 @@ export default lesson({ board: (b, T, ep) => { ... }, scenes: {
   } } });
 ```
 
-Marks: `ring, under, hl, strike, frame, tick, cross, brace, num, note, link, arrow, draw`. Camera: `start, fly, to, wide`. Windows: `file, page, chat, win, cursor`.
+Marks: `ring, under, hl, strike, frame, tick, cross, brace, num, note, link, arrow, draw`. Camera: `start, cut, fly, to, wide` (prefer `cut` over a long flight: a flight makes the text tiny on the way). Windows: `file, page, chat, win, cursor`.
 Red is you, checking. Blue is what the text says. Yellow marks the words to look at. Real answers are copied letter for letter with
-`python3 lab/pick.py <test> "<arm>" <run> <out.json>`, and `lab/pick.py --check courses episodes` proves that nobody changed them.
+`python3 lab/pick.py <test> "<arm>" <run> <out.json> [model]`, and `lab/pick.py --check courses episodes` proves that nobody changed them.
 The pattern to copy is `courses/claude-at-work/lectures/1.1-messy-notes/`.
+
+## Slides (`studio/decks`)
+
+`decks/<course>/build.mjs` writes a real PowerPoint file with `studio/decks/kit.mjs`: native charts, text that can be edited, Morph between chosen slides,
+notes with timings. Drawings come out of the marker look and are cut out with `cutout.py`. `python3 studio/decks/lint.py <file.pptx>` finds text that does not
+fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/`.
+
+## Rendering, what to know
+
+- **A long render can stop and go on.** The film is made in pieces of 5 seconds that stay in `build/chunks-<name>/` until it is whole. `--resume` keeps the finished
+  ones (that is the default when nothing changed), `--fresh` starts over, and after a small correction `--redo a,b` makes only the scenes `a` and `b`
+  again and cuts the rest, frame for frame, out of the finished film.
+  A browser that dies is replaced and its piece is made again.
+- **Memory.** One browser needs about 1 GB in 3D. Use `--workers 3` there, and never run the voice at the same time as a 3D film. 16 GB is not much.
+- **No short time limits.** On a busy machine a still can take a minute. Send long jobs to the background with `nohup`, and never wrap one in `timeout 30`.
+- **Give one job the right of way** with `echo -12 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here.
+- **The same frame twice must be the same picture.** `node studio/tools/twice.mjs episodes/<slug>` draws frames in two different orders and compares them. It has to report
+  0 different. Scenes are mounted, removed and mounted again: keep nothing in module variables, ask `s.root`.
+- **Frames that don't change are not drawn again,** so a quiet lecture renders faster than a busy one. `--nocanvas` turns off the shortcut for canvas scenes.
+- **Sizes.** `--scale 1.3333` gives 1440p and `--scale 2` 4K. YouTube keeps more detail from those, and Udemy wants 1080p. PNG stills are made small with `pngquant`.
+- **Kokoro reads passages, not films.** A passage is 19 to 38 words long. A blank line, `[pause]` and `[beat]` start a new one. Each is kept in `build/voice/` under its text, voice and
+  speed, so a changed sentence costs one passage. `--check` listens to the result and prints the share of words that came out wrong.
+- `studio/channel.yaml` holds the lines that only James can fill in: name, contact address, interests. A piece that needs one of them fails its gate until it is there.
+
+## The gallery
+
+`python3 studio/tools/gallery.py` puts everything that exists on one page (`build/gallery/`): the same opener in each look on one player, films, lectures, slides, articles with
+their covers. James picks there, and the picks are kept. What stands in it is listed in `studio/gallery/gallery.yaml`.
 
 ## Sound by meaning
 

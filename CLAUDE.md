@@ -64,6 +64,37 @@ done
 If you touch `books/`, also run `python3 books/pipeline/qc.py --book <slug>` (a
 pass is its single `verified: false` fail).
 
+**The studio's own gate** (films, the new course, articles). A pass is the same
+idea: no FAIL other than the sign-off, open `[INSTRUCTOR-INPUT]` slots and the
+lines in `studio/channel.yaml` that only James can fill in, and no new WARN.
+
+```bash
+python3 studio/tools/qc.py episodes/<slug>             # or a lecture folder of a studio course
+python3 studio/tools/article.py articles/<slug> --check
+```
+
+---
+
+## 0. Two systems, and which one to use
+
+Since December 2026 this repo holds two production systems.
+
+| | The studio (`studio/`) | The lecture pipeline (`pipeline/`) |
+| --- | --- | --- |
+| Makes | films, the lectures of `claude-at-work`, article pictures, thumbnails, decks | the slides and videos of the three older courses |
+| How | pictures timed to spoken words, drawn frame by frame, with sound | slides with narration |
+| Read first | `docs/20-studio-v2.md`, `docs/22-script-craft.md` | sections 2 to 8 below |
+| Use it for | **everything new** | small corrections to the three older courses |
+
+What to make, in which order and with which title: `docs/21-content-slate.md`.
+What waits for James: `docs/23-decisions-for-james.md`. The research behind both:
+`docs/research-2026-12/` (start with its README). The rules for money, crypto and
+legal pieces: file 15 there. Read it before you touch one.
+
+The rules in section 1 hold for both systems. So do the writing rules in section 4
+and the rejected looks in section 5. Each film has its own look: never copy the
+last one.
+
 ---
 
 ## 1. The rule that protects the account
@@ -85,6 +116,9 @@ Three things are therefore load-bearing. Do not weaken them to make a build pass
    Leaving it blocking the build is correct behaviour.
 3. The description must end with exactly:
    `This course contains the use of artificial intelligence.`
+   Udemy's own page now asks for the sentence at the beginning (read on
+   23 December 2026). New courses carry it in both places. James decides about
+   the three older ones (`docs/23-decisions-for-james.md`).
 
 `qc.py` fails on all three. A QC run that reports only these is a **pass**, not a
 problem to fix.
@@ -307,6 +341,20 @@ docs/07-tts.md                    Voice decision: Kokoro default, costs, audiobo
 docs/08-channels.md               Channel map: Udemy, KDP, Spotify, YouTube; cuts and requirements
 docs/09-visual-standard.md        Screenshots, diagrams, AI-image lanes, the hook standard
 docs/10-motion-and-katana.md      Motion upgrade proposal (v2 after v1 ships), tooling, Katana verdict
+docs/20-studio-v2.md              How to make a video in the studio: read before any studio work
+docs/21-content-slate.md          What we make, for whom, in which order, with titles and dates
+docs/22-script-craft.md           How the scripts are written, with the numbers behind the rules
+docs/23-decisions-for-james.md    Everything that only James can do or decide
+docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
+studio/                           The film engine, kit, looks, sound, voice, decks and tools
+studio/channel.yaml               Lines only James can fill in: name, contact, interests
+studio/gallery/                   The page on which James compares versions and picks
+episodes/<slug>/                  One film: script.md, scenes.js, thumbs.js, data
+episodes/looks/                   The same opener in several art directions
+articles/<slug>/                  One long article: text, LinkedIn version, figures, covers
+decks/                            PowerPoint workshops, built by a script
+lab/                              Our own tests of AI answers: every run, every mark, RESULTS.md
+courses/claude-at-work/           The new course: a script and scenes per lecture, downloads
 growth/                           Paste-ready automation prompts (cron / Cowork)
 books/                            KDP publishing system (own CLAUDE.md; read it first)
 STATUS.md                         Portfolio status page (dated; CLAUDE.md §10 is current)
@@ -331,7 +379,16 @@ Chromium on purpose, so there is no dependency tree to rot.
 
 ## 10. Current state and what to do next
 
-As of 2026-10-20 everything is on `main`. Three courses are fully written,
+**The studio, as of 2026-12-24.** The state of every film, lecture and article is in
+`docs/21-content-slate.md`. In short: five films (one finished in a draft voice, four
+in production), sixteen lectures of `claude-at-work` written and recorded in a draft
+voice, ten articles with pictures, one PowerPoint workshop, one old lecture remade
+(`episodes/agent-maths`), two more courses planned (`courses/investing-research`,
+`courses/digital-money`). Nothing is published. Finished videos are not in git: they
+are rendered with `python3 studio/tools/make.py <folder>`. Next: James's answers in
+`docs/23-decisions-for-james.md`, then the rest of the lectures of `claude-at-work`.
+
+**The three older courses.** As of 2026-10-20 everything is on `main`. Three courses are fully written,
 rendered, visually inspected and checked against their story bibles (per
 `courses/<slug>/EDITORIAL-REPORT.md` and `docs/PRODUCTION-REPORT.md`):
 

@@ -6,9 +6,12 @@
         [--recorded take1.m4a take2.m4a | folder]   a person's own reading, see recorded.py
 
 Each paragraph (or piece between explicit pauses) is synthesised once and cached by
-its text, engine, voice and speed. Word times come from forced alignment of the
-finished audio, so they are right for any engine. --check transcribes the result and
-lists words the voice got wrong. --silent makes a timing file from an estimate (no
+its text, engine, voice and speed. Kokoro reports the time of every word it speaks, and
+those times are used. Only a passage without them (another engine, or a person's own
+recording) is measured afterwards with torchaudio's MMS_FA. That model is licensed for
+non-commercial use only (CC BY-NC 4.0): before a film with a person's own recording earns
+money, replace it (docs/23-decisions-for-james.md, question 2 of part 3). --check
+transcribes the result and lists words the voice got wrong. --silent makes a timing file from an estimate (no
 voice) so scenes can be built before the script is final.
 """
 from __future__ import annotations

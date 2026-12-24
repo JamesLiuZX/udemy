@@ -112,4 +112,4 @@ const queue = marker(b => {
     .hatch('M1018,328 L1038,328 L1040,660 L1020,660 Z', { a: 24, gap: 17, w: 4 }).hatch('M1040,140 C1060,128 1067,108 1062,82 C1056,114 1038,138 1008,156 Z', { a: 40, gap: 12, w: 4 }).hatch('M1050,204 L1078,204 L1078,288 L1050,288 Z', { a: 24, gap: 16, w: 4 }).hatch('M1092,688 L1168,714 L1182,740 L1108,740 Z', { a: 24, gap: 17, w: 4 }); });
 }, { dots: 64, drift: 0 });
 
-export default film({ theme: 'clay', ground: { 'cover-empty-hook': '#2f6d84', 'cover-collar': HUE.yellow, 'cover-rope': '#fdfdfc' }, scenes: { 'cover-empty-hook': hook, 'cover-collar': collar, 'cover-rope': s => queue(s, s.ep) } });
+export default film({ theme: 'clay', ground: { 'cover-empty-hook': '#7d2a35', 'cover-collar': HUE.yellow, 'cover-rope': '#fdfdfc' }, scenes: { 'cover-empty-hook': hook, 'cover-collar': collar, 'cover-rope': s => queue(s, s.ep) } });

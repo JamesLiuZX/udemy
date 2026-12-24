@@ -1,6 +1,6 @@
 # Who answers for what we publish: one place for the lines that stand under every film, article and course page.
 # Only James can fill in the slots. While a slot is open, every piece that needs it stays blocked. That is on purpose.
-# The wordings are from docs/research-2026-12/15-policy-licensing-and-compliance.md, section 4 (the law behind each is there). Don't shorten them to make a page look nicer.
+# The wordings are from docs/research-2026-12/15-policy-and-compliance.md, section 4 (the law behind each is there). Don't shorten them to make a page look nicer.
 
 name: "[INSTRUCTOR-INPUT: the name you publish under]"
 contact: "[INSTRUCTOR-INPUT: an address that readers may see, for corrections]"

@@ -52,7 +52,7 @@ const pen = whiteboard(b => {
 
   // the chain: from the end of the pen down to the counter, once round, and off to its plate
   const d = 'M842,112 C960,40 1062,150 1052,330 C1044,500 1096,646 1262,644 C1420,640 1452,520 1322,512 C1196,506 1168,606 1298,650 C1420,690 1560,650 1640,590';
-  const p = svg('path', { d }), L = p.getTotalLength(), n = Math.round(L / 33); b.add(0, 0, { z: 3 }, g => { g.pen(d, 5); }); b.add(0, 0, { z: 4 }, g => range(1, n).forEach(i => { const q = p.getPointAtLength(L * i / n); g.dot(q.x, q.y, 12.5, 'ink'); }));
+  const p = svg('path', { d }), L = p.getTotalLength(), n = Math.round(L / 40); b.add(0, 0, { z: 3 }, g => { g.pen(d, 7); }); b.add(0, 0, { z: 4 }, g => range(1, n).forEach(i => { const q = p.getPointAtLength(L * i / n); g.dot(q.x, q.y, 16, 'ink'); }));
   b.add(1654, 584, { z: 5 }, g => { g.solid('M-74,4 C-74,-28 74,-28 74,4 L74,16 C74,48 -74,48 -74,16 Z', 9).pen('M-74,6 C-74,38 74,38 74,6', 6).oval(0, 0, 26, 11, 8).dot(-8, -2, 8); });
 
   // the foot, the pen in it, and the cup that holds it
@@ -61,6 +61,9 @@ const pen = whiteboard(b => {
     g.solid('M70,-36 L486,-34 C520,-32 532,-18 532,0 C532,18 520,32 486,34 L70,36 Z', 12).felt('M70,-32 L400,-30 L400,30 L70,32 Z', 'blue', { gap: 21, a: 2 }).felt('M424,-31 L486,-30 C516,-28 526,-16 526,0 C526,16 516,28 486,30 L424,31 Z', 'ink', { gap: 17, a: 84 }).pen('M402,-34 L402,34', 9).pen('M422,-34 L422,34', 9).pen('M176,-17 L372,-16', 9, { c: 'white' }).oval(552, 0, 20, 17, 9);
     g.add(0, 0, q => q.solid('M-24,-46 L118,-66 C138,-66 138,66 118,66 L-24,46 C-40,40 -40,-40 -24,-46 Z', 13).felt('M-20,-40 L112,-59 L112,59 L-20,40 Z', 'ink', { gap: 19, a: 88 }).pen('M118,-66 C100,-60 100,60 118,66', 8, { c: 'white' }));
   });
+
+  // the wall and the front edge of the counter. They are drawn last and lie at the back, so the picture is not white at the top, where a light page would swallow it
+  const wall = `M-40,-40 L2040,-40 L2040,${top} L-40,${top} Z`; b.add(0, 0, { z: -1 }, g => { g.mask(wall, { c: '#cfe1fb' }).felt(wall, '#b7d1f7', { gap: 72, a: 4, slop: 8 }).mask(`M-40,${edge} L2040,${edge} L2040,840 L-40,840 Z`, { c: '#f2bd32' }); });
 }, { dots: 64, drift: 0 });
 
 // ------------------------------------------------------------------ 3. the ladder and the rope, flat
