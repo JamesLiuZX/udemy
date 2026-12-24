@@ -80,7 +80,7 @@ Or did you say something about a tilt? [pause 0.3] Hold on to that. There's a ho
 > source: S1, S8, S2
 
 ## promise {tail: 0.5}
-These days you can just ask an AI. Two seconds, and you've got the right answer, on your screen. [pause 0.35] On your screen. Not in your head.
+These days you can just ask an AI. A few seconds, and you've got the right answer, on your screen. [pause 0.35] On your screen. Not in your head.
 
 There's another way to ask. Three lines, and the AI asks you. We've tested that on Claude, a chat like ChatGPT. [pause 0.25] We haven't tested it on you.
 

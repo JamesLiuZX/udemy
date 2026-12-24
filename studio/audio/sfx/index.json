@@ -825,5 +825,146 @@
   "kind": "machine",
   "use": "a digital fault: a broken feed, a hack, a wrong number",
   "source": "synthesis"
+ },
+ "roll": {
+  "files": [
+   "roll-1",
+   "roll-2"
+  ],
+  "gain": -14.8,
+  "peak": 0.046,
+  "send": 0.08,
+  "kind": "kitchen",
+  "use": "an orange or a ball rolls over the table and comes to rest within a second; t is when it starts",
+  "source": "freesound 235605 by tcrocker68 (CC0)"
+ },
+ "china": {
+  "files": [
+   "china-1",
+   "china-2"
+  ],
+  "gain": -9.5,
+  "peak": 0.0272,
+  "send": 0.1,
+  "kind": "kitchen",
+  "use": "a plate, a bowl or a cup is set down on the table: the rim, then all of it; t is the first knock",
+  "source": "freesound 418523 by 14FPanskaKremenakova_Marie (CC0)"
+ },
+ "sugar": {
+  "files": [
+   "sugar-1",
+   "sugar-2",
+   "sugar-3",
+   "sugar-4"
+  ],
+  "gain": -12.0,
+  "peak": 0.0149,
+  "send": 0.05,
+  "kind": "kitchen",
+  "use": "a sugar lump is put on the pile or on the cloth; short enough for quick rows",
+  "source": "freesound 398491 by Anthousai (CC0)"
+ },
+ "timer": {
+  "files": [
+   "timer-1"
+  ],
+  "gain": -17.0,
+  "peak": 0.0563,
+  "send": 0.06,
+  "kind": "kitchen",
+  "use": "a wind-up egg timer for exactly one second, 4 ticks; t is the first tick, so use one every second",
+  "source": "freesound 142593 by timgormly (CC0)"
+ },
+ "timer-ring": {
+  "files": [
+   "timer-ring-1"
+  ],
+  "gain": -17.8,
+  "peak": 0.0087,
+  "send": 0.15,
+  "kind": "kitchen",
+  "use": "the egg timer rings: a small bell with a clapper, short and friendly; t is the first stroke",
+  "source": "freesound 188032 by AntumDeluge (CC0)"
+ },
+ "scrape": {
+  "files": [
+   "scrape-1"
+  ],
+  "gain": -24.5,
+  "peak": 0.048,
+  "send": 0.05,
+  "kind": "kitchen",
+  "use": "a table knife spreads butter on toast, one stroke there and one back; t is when it starts",
+  "source": "freesound 398396 by Caitlin_100 (CC0) + freesound 413720 by are_the (CC0)"
+ },
+ "scissors": {
+  "files": [
+   "scissors-1",
+   "scissors-2"
+  ],
+  "gain": -7.7,
+  "peak": 0.0974,
+  "send": 0.06,
+  "kind": "kitchen",
+  "use": "one snip of scissors through paper; t is when the blades close",
+  "source": "freesound 81119 by Josh Herman (CC0)"
+ },
+ "peel": {
+  "files": [
+   "peel-1"
+  ],
+  "gain": -15.8,
+  "peak": 0.1498,
+  "send": 0.06,
+  "kind": "kitchen",
+  "use": "an orange is peeled: the skin gives at t, then a long soft tear with a squeak in it",
+  "source": "freesound 365518 by Caitlin_100 (CC0) + freesound 330247 by Adam_N (CC0)"
+ },
+ "jar": {
+  "files": [
+   "jar-1",
+   "jar-2"
+  ],
+  "gain": -10.2,
+  "peak": 0.065,
+  "send": 0.1,
+  "kind": "kitchen",
+  "use": "a glass jar is set down on the table",
+  "source": "freesound 353105 by milpower (CC0)"
+ },
+ "towel": {
+  "files": [
+   "towel-1",
+   "towel-2"
+  ],
+  "gain": -15.1,
+  "peak": 0.137,
+  "send": 0.08,
+  "kind": "kitchen",
+  "use": "a tea towel is pulled off: a short soft rush of cloth, loudest at t",
+  "source": "freesound 389170 by akennedybrewer (CC0)"
+ },
+ "cutter": {
+  "files": [
+   "cutter-1"
+  ],
+  "gain": -10.6,
+  "peak": 0.198,
+  "send": 0.08,
+  "kind": "kitchen",
+  "use": "a pastry cutter goes through paper or dough: a small crunch, then a dull press; t is the press",
+  "source": "freesound 343098 by edsward (CC0) + freesound 337225 by Anthousai (CC0) + freesound 344149 by Brokenphono (CC0)"
+ },
+ "cork": {
+  "files": [
+   "cork-1",
+   "cork-2"
+  ],
+  "gain": -15.8,
+  "peak": 0.043,
+  "send": 0.1,
+  "kind": "kitchen",
+  "use": "a cork comes out, or a pin goes into one: a small soft pop",
+  "source": "freesound 381399 by BeeProductive (CC0)"
  }
 }

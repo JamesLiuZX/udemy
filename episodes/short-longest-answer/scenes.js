@@ -29,15 +29,15 @@ export default kitchen({
   overlay: ep => { const c = captions(ep, { y: 1392, size: 80, max: 4, chars: 19 }); c.el.style.fontFamily = "'Schibsted Grotesk'"; c.el.style.fontWeight = 760; },
   scenes: {
     cover(s) {
-      const A = shot(s, 0), { S, long } = first(s, A), T = towel(s, A, { at: "Don't", from: 'right', dist: 1300, dur: 0.42, sfx: 'whoosh-soft', gain: -4 }); plate(s, 'answer');
+      const A = shot(s, 0), { S, long } = first(s, A), T = towel(s, A, { at: "Don't", from: 'right', dist: 1300, dur: 0.42, sfx: 'towel', gain: -1 }); plate(s, 'answer');
       hop(s, long, 'longest', { by: 0.09, sfx: 'pop', gain: -3 }); S.filter(e => e !== long).forEach((e, i) => leave(s, e, 2.72 + i * 0.17, { to: 'left', dur: 0.34, gain: -8 }));
-      slide(s, long, { x: 60, y: 800, rot: 0 }, 3.34, { dur: 0.42 }); tick(s, long, 'Right'); leave(s, T, 'It was', { to: 'up', dur: 0.4, sfx: 'whoosh-soft', gain: -5 });
+      slide(s, long, { x: 60, y: 800, rot: 0 }, 3.34, { dur: 0.42 }); tick(s, long, 'Right'); leave(s, T, 'It was', { to: 'up', dur: 0.4, sfx: 'towel', gain: -3 });
       prop(s, 'toast', { x: 770, y: 1190, size: 0.62, rot: 12, parent: A, z: 8, at: 'bread', from: 'drop', sfx: 'thump' });
     },
     again(s) {
       const A = shot(s, 0), { S, long } = quiz(s, A, ASSET, { html: 'Which of these is a current asset?', size: 58, ys: [772, 902, 1032, 1232], breaks: { C: 'An invoice that a customer<br>has not paid yet' } }), T = towel(s, A, { rot: -4, y: 330 }); plate(s, 'answer');
       hop(s, long, 'longest', { by: 0.09, sfx: 'pop', gain: -3 }); S.filter(e => e !== long).forEach((e, i) => leave(s, e, 1.3 + i * 0.13, { to: 'right', dur: 0.3, gain: -8 }));
-      slide(s, long, { x: 76, y: 820, rot: 0 }, 1.78, { dur: 0.34 }); tick(s, long, 'Right'); leave(s, T, 'Right', { to: 'up', dur: 0.32, sfx: 'whoosh-soft', gain: -5 });
+      slide(s, long, { x: 76, y: 820, rot: 0 }, 1.78, { dur: 0.34 }); tick(s, long, 'Right'); leave(s, T, 'Right', { to: 'up', dur: 0.32, sfx: 'towel', gain: -3 });
     },
     count(s) {
       const A = shot(s, 0), W = 150, H = 96, G = 12, x0 = (s.W - 6 * W - 5 * G) / 2, y0 = 216, P = [], t0 = s.at('sixty', { offset: -0.25 }), t1 = s.at('half', { offset: -0.1 }), cells = D.quizzes.map((q, i) => [x0 + (i % 6) * (W + G), y0 + Math.floor(i / 6) * (H + G)]);
@@ -51,8 +51,8 @@ export default kitchen({
         P.push(e);
       });
       s.sfx('typewriter', 0.05, { gain: -10 }); for (let i = 0; i < 5; i++) s.sfx('paper-slide', t0 + 0.2 + i * 0.18, { gain: -8 }); for (let i = 0; i < 12; i++) s.sfx('tick', t1 + 0.1 + i * 0.115, { gain: -7 });
-      const big = dish(s, '51.5%', { x: 540, y: 700, size: 0.8, px: 236, parent: A, z: 20, color: '#d9601a', at: 'the right one', from: 'drop', sfx: 'glass', gain: -9 }); slide(s, big, { x: 470, y: 580 }, 'By pure', { dur: 0.4, sfx: null });
-      dish(s, '25%', { x: 800, y: 1130, size: 0.46, px: 150, parent: A, z: 21, at: 'a quarter', from: 'drop', sfx: 'glass', gain: -12 }); label(s, 'by luck', { cx: 800, y: 1296, size: 62, parent: A, z: 22, at: s.at('a quarter') + 0.12 });
+      const big = dish(s, '51.5%', { x: 540, y: 700, size: 0.8, px: 236, parent: A, z: 20, color: '#d9601a', at: 'the right one', from: 'drop', sfx: 'china', gain: -3 }); slide(s, big, { x: 470, y: 580 }, 'By pure', { dur: 0.4, sfx: null });
+      dish(s, '25%', { x: 800, y: 1130, size: 0.46, px: 150, parent: A, z: 21, at: 'a quarter', from: 'drop', sfx: 'china', gain: -5 }); label(s, 'by luck', { cx: 800, y: 1296, size: 62, parent: A, z: 22, at: s.at('a quarter') + 0.12 });
     },
     why(s) {
       const A = shot(s, 0), px = 83, lh = px * 1.22, pad = 46, rows = ['Bacteria and enzymes', 'have more time', 'to make', 'flavour compounds'], t = [0, s.at('takes'), s.at('more'), s.at('words')], h = n => pad * 2 + lh * n; plate(s, 'answer', 'Claude Haiku');

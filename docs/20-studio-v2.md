@@ -156,6 +156,8 @@ is seeded while the scene is built; do not call it inside `onFrame` (use `noise(
 
 **A trap in GSAP:** it rounds every length to whole numbers (`left`, `width`, `strokeDashoffset`). A line with `pathLength: 1` whose
 dash offset runs from 1 to 0 therefore isn't drawn, it jumps in halfway. Write `autoRound: false` into such a tween.
+- **A `//` in the middle of a long line switches off everything behind it.** That is how every pencil mark of film six went silent for forty minutes, and lint said nothing, because a missing sound
+  is no error. In a dense one-line function a comment gets a line of its own. After a repair in a shared file, compare the number of sounds that lint counts before and after.
 
 Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `iris`, `blocks`, `tear`. A cut is right most of the time.
 
@@ -360,7 +362,7 @@ A paper or a sheet becomes pictures there, and a folder opens as a list.
 
 `s.sfx(name, t)`: what `t` means depends on the sound. A **strike** lands at t (click, key, thump, hit, stamp, coin, knock, cash). A **run** starts at t
 (slide, count, scroll, pencil, marker, page, paper-slide, coins). A **pass** is loudest at t (whoosh, swipe, send). A **climb** ends at t (riser, reverse, swell).
-Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 65. Music beds: `curious` (the default),
+Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 77. Music beds: `curious` (the default),
 `pulse` (tools), `warm` (money in real life), `lift` (the turn), `tension`, `minimal` (one quiet sentence), `lofi` (long tutorials), `archive` (history).
 Each bed is six stems, so `s.musicStems(at, { drums: 0 })` can take a layer away. The mixer lays quiet room tone under everything.
 

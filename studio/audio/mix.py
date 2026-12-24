@@ -183,7 +183,7 @@ def music_bus(events, n, voice):
 
 
 # ------------------------------------------------------------------ effects
-SMALL = {"marker", "swipe", "tick", "pencil", "key", "key-space", "key-enter", "data", "click", "click-soft", "scroll", "pop", "pop-low", "switch", "latch", "toggle", "count", "typewriter", "typewriter-return"}
+SMALL = {"marker", "swipe", "tick", "pencil", "key", "key-space", "key-enter", "data", "click", "click-soft", "scroll", "pop", "pop-low", "switch", "latch", "toggle", "count", "typewriter", "typewriter-return", "sugar", "timer", "cork"}
 
 
 def calm(events, seconds, per_minute, lower=-10.0):

@@ -11,9 +11,9 @@ Run it with the Python that has numpy, scipy, soundfile and pyloudnorm. The same
 Output: sfx/<name>-<n>.flac (short) or .ogg (long), and sfx/index.json, which tells the mixer the level of each sound,
 its reverb send, and `peak`: how many seconds into the file the moment t of s.sfx(name, t) is. What t means:
 
-    a strike (click, stamp, thump, coin)            lands at t; a signal of several notes plays its first at t
+    a strike (click, stamp, thump, coin, china)     lands at t; a signal of several notes plays its first at t
     a run (slide, count, scroll, pencil, page)      starts at t, like the movement it belongs to
-    a pass (whoosh, swipe, send)                    is loudest at t
+    a pass (whoosh, swipe, send, towel)             is loudest at t
     a climb (riser, reverse, swell)                 ends at t
 
 Loops carry `loop`: play one again every `loop` seconds and the copies cross-fade into one steady bed.
@@ -118,6 +118,25 @@ CLIPS = {
     "perc_impact1": ("hullum", 415578),
     "perc_impact2": ("hullum", 415581),
 }
+# The kitchen table, added on 24 December 2026. CC0 1.0 too, by the clip list that comes with FSD50K (metadata/*_clips_info_FSD50K.json).
+# Their own pages are still to be looked at by a person: the site asks AI robots to stay away. Only 142593 was opened, and it agrees.
+KITCHEN = {
+    81119: ("Josh Herman", "19 scissors TLM_16-AIFF 48:24.aiff"),
+    142593: ("timgormly", "Ticking.aif"),
+    188032: ("AntumDeluge", "Rotating Bicycle Bell"),
+    235605: ("tcrocker68", "Small_GlassBottle_Roll_WoodFloor.wav"),
+    330247: ("Adam_N", "Rubber squeeze 8.wav"),
+    353105: ("milpower", "place glass object.wav"),
+    365518: ("Caitlin_100", "Picking up a banana, peeling & eating.mp3"),
+    381399: ("BeeProductive", "Wine.wav"),
+    389170: ("akennedybrewer", "Fabric Flap.wav"),
+    398396: ("Caitlin_100", "Knife scrape"),
+    398491: ("Anthousai", "writing - chalk - center 01.wav"),
+    413720: ("are_the", "Scrape - palette knife"),
+    418523: ("14FPanskaKremenakova_Marie", "put_down_a_plate.wav"),
+}
+CLIPS.update(KITCHEN)
+DULL = set(KITCHEN) - {142593, 235605}               # stored at half the rate, which nobody will miss; the ticks and the rolling would suffer
 
 amp = lambda x: 10 ** (np.asarray(x, float) / 20)
 rng = lambda s: np.random.default_rng(zlib.crc32(s.encode()))
@@ -909,6 +928,91 @@ def _(r):
         x = low(band(mix(*parts), 330, 7000, 1), 8000); yield place(warm(x, 2), wet=-16), 0.012
 
 
+# ------------------------------------------------------------------ the kitchen table
+@sound("roll", "kitchen", -30, 0.08, "an orange or a ball rolls over the table and comes to rest within a second; t is when it starts", foley=True)
+def _(r):
+    for a, f, turns in ((2.88, 0.7, 2.2), (2.65, 0.78, 2.6)):
+        x = low(speed(cut(235605, a, a + 0.92 * f, lo=60), f), 2600); n = len(x); left = 1 - sec(n) * SR / n        # time left, 1 to 0
+        x *= left ** 1.3 / (level(x[:, None], 250) + 1e-6)                     # evened out, then as loud as it is fast
+        x *= (1 + 0.3 * np.cos(2 * np.pi * turns * (1 - left ** 2.4))) * fade(n, (0, -25), (0.04, 0), (n / SR, 0))     # one wobble a turn
+        yield place(x + 0.6 * low(x, 250), wet=-18), start(x)
+
+
+@sound("china", "kitchen", -29, 0.1, "a plate, a bowl or a cup is set down on the table: the rim, then all of it; t is the first knock", foley=True)
+def _(r):
+    rim, rest = cut(418523, 2.165, 2.35, lo=110), cut(418523, 2.352, 2.64, lo=110)
+    for f, gap, second in ((1.0, 0.187, 0), (0.94, 0.13, -3)):
+        x = speed(mix((rim * fade(len(rim), (0, 0), (gap, 0), (gap + 0.03, -30)), 0, 0), (rest, gap, second)).mean(1), f)
+        x += 0.8 * high(x, 1500); n = len(x); x *= fade(n, (0, 0), (0.25, 0), (n / SR, -40)); yield place(low(x, 7000), wet=-14), start(x)
+
+
+@sound("sugar", "kitchen", -37, 0.05, "a sugar lump is put on the pile or on the cloth; short enough for quick rows", foley=True)
+def _(r):
+    for a, f in ((1.1819, 1.2), (1.5724, 1.3), (1.9399, 1.1), (2.5990, 1.25)):                 # chalk on a board, tap by tap
+        x = low(speed(cut(398491, a - 0.004, a + 0.036, lo=450), f), 8000); n = len(x)
+        yield x * fade(n, (0, 0), (0.008, 0), (0.02, -20), (n / SR, -65)), peak(x)
+
+
+@sound("timer", "kitchen", -37, 0.06, "a wind-up egg timer for exactly one second, 4 ticks; t is the first tick, so use one every second", foley=True)
+def _(r): yield place(speed(cut(142593, 0.029, 0.96, lo=200, hi=10000), 0.931), wet=-20), 0.045 / 0.931      # as recorded, 7 % slower
+
+
+@sound("timer-ring", "kitchen", -28, 0.15, "the egg timer rings: a small bell with a clapper, short and friendly; t is the first stroke", foley=True)
+def _(r):
+    x = low(speed(cut(188032, 0.305, 1.107, lo=300), hz("C7") / 2479), 2600); n = len(x)               # C, and its loud overtone is an E
+    yield place(x * fade(n, (0, 0), (0.55, 0), (0.9, -45), (n / SR, -60)), wet=-18), start(x)
+
+
+@sound("scrape", "kitchen", -32, 0.05, "a table knife spreads butter on toast, one stroke there and one back; t is when it starts", foley=True)
+def _(r):
+    there, back = speed(cut(398396, 0.30, 0.78, lo=300, hi=8000), 0.92), speed(cut(413720, 0.0, 0.35, lo=400, hi=8000), 0.82)
+    n = len(there); there *= fade(n, (0, -10), (0.02, 12), (0.12, 11), (0.22, 8), (0.3, 0), (n / SR, 0))          # the clip starts too softly
+    x = mix((unit(there), 0, 0), (unit(back), 0.43, -7)).mean(1); n = len(x)
+    yield tame(x * fade(n, (0, 0), (0.72, 0), (n / SR, -45)), 4), 0.04
+
+
+@sound("scissors", "kitchen", -31, 0.06, "one snip of scissors through paper; t is when the blades close", foley=True)
+def _(r):
+    for a, b in ((0.71, 0.90), (2.01, 2.19)):
+        x = warm(cut(81119, a, b, lo=300, hi=8000), 1.5); n = len(x)
+        yield x * fade(n, (0, -20), (0.02, 0), (n / SR - 0.08, 0), (n / SR, -45)), peak(x)
+
+
+@sound("peel", "kitchen", -31, 0.06, "an orange is peeled: the skin gives at t, then a long soft tear with a squeak in it", foley=True)
+def _(r):
+    x = speed(cut(365518, 4.53, 5.44, lo=300, hi=8000), 0.75); x *= fade(len(x), (0, -6), (0.22, -6), (0.3, 0), (len(x) / SR, 0))
+    squeak = cut(330247, 1.09, 1.22, lo=500, hi=5000)
+    x = mix((unit(x), 0, 0), (unit(speed(squeak, 0.75)), 0.42, -3), (unit(speed(squeak, 0.65)), 0.85, -6)).mean(1); n = len(x)
+    x *= fade(n, (0, -25), (0.02, 0), (n / SR - 0.2, 0), (n / SR, -40)); yield low(x, 6500), start(x)
+
+
+@sound("jar", "kitchen", -29, 0.1, "a glass jar is set down on the table", foley=True)
+def _(r):
+    for a, b in ((0.225, 0.52), (1.155, 1.50)):
+        x = low(cut(353105, a, b, lo=150), 7500); n = len(x); yield x * fade(n, (0, 0), (0.18, 0), (n / SR, -50)), peak(x)
+
+
+@sound("towel", "kitchen", -30, 0.08, "a tea towel is pulled off: a short soft rush of cloth, loudest at t", foley=True)
+def _(r):
+    for f in (1.0, 1.15):
+        x = cut(389170, 0.05, 0.55, lo=90); x = speed(x + 0.5 * high(x, 1200), f); n = len(x)
+        x *= fade(n, (0, -25), (0.06, 0), (n / SR - 0.15, 0), (n / SR, -40)); yield x, peak(x, 40)
+
+
+@sound("cutter", "kitchen", -27, 0.08, "a pastry cutter goes through paper or dough: a small crunch, then a dull press; t is the press", foley=True)
+def _(r):
+    crunch = cut(343098, 0.15, 0.45, lo=300, hi=8000); crunch *= fade(len(crunch), (0, -14), (0.15, 0), (0.21, -2), (0.3, -30))
+    metal = speed(cut(337225, 0.0, 0.4, lo=90), 0.6); metal *= fade(len(metal), (0, 0), (0.12, 0), (0.22, -30), (0.66, -60))
+    press = (unit(metal), 0), (unit(cut(344149, 0.06, 0.34, lo=60)), -10)
+    yield place(low(mix((unit(crunch), 0, -5), (land(0.1, *press), 0.09, 0)), 6000), wet=-16), 0.19
+
+
+@sound("cork", "kitchen", -30, 0.1, "a cork comes out, or a pin goes into one: a small soft pop", foley=True)
+def _(r):
+    for f in (1.0, 1.12):
+        x = low(speed(cut(381399, 12.53, 12.68, lo=140), f), 5500); n = len(x); yield x * fade(n, (0, 0), (0.05, 0), (n / SR, -45)), peak(x)
+
+
 # ================================================================== finishing and files
 def weigh(x):
     """The K-weighting filter of a loudness meter (ITU-R BS.1770, 48 kHz)."""
@@ -998,13 +1102,13 @@ def fetch(folder):
 
 def keep():
     """Write sfx/src: every recording at its own level, with the seconds no recipe reads blanked. Times stay
-    those of the original clip, and silence costs nothing. Long beds get by with half the rate and a lower quality."""
+    those of the original clip, and silence costs nothing. Long beds and DULL clips get by with half the rate and a lower quality."""
     SRC.mkdir(exist_ok=True)
     for p in SRC.glob("*"): p.unlink()
     for k, spans in USED.items():
         x, sr = sf.read(original(k), always_2d=True); x = x.mean(1); y = np.zeros(len(x)); end = 0
         for a, b in spans: i, j = max(0, int((a - 0.03) * sr)), int((b + 0.03) * sr); y[i: j] = x[i: j]; end = max(end, j)
-        if (y != 0).sum() < 8 * sr: vorbis(SRC / f"{k}.ogg", y[:end], sr, 0.5)
+        if (y != 0).sum() < 8 * sr and k not in DULL: vorbis(SRC / f"{k}.ogg", y[:end], sr, 0.2 if k in KITCHEN else 0.5)
         else: vorbis(SRC / f"{k}.ogg", resample_poly(y[:end], 1, 2), sr // 2, 0.2)
 
 

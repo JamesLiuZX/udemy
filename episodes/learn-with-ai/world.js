@@ -33,8 +33,14 @@ export const put = (e, k, v) => { const c = e._k ??= {}; if (c[k] !== v) { c[k] 
 export const kitchen = ({ scenes, ...rest }) => ({ theme: 'kitchen', transition: 'cut', ...rest, scenes: Object.fromEntries(Object.entries(scenes).map(([id, fn]) => [id, (s, ep) => { stopMotion(s); return fn(s, ep); }])) });
 
 function stopMotion(s) {
-  s.camTl?.kill(); const cam = s.camTl = gsap.timeline({ paused: true }); let first = true;
-  s.camTo = (to, at = 0, dur = 1.2, ease = 'inout') => { const t = Math.max(0, s.at(at)); if (dur) cam.to(s.cam, { ...to, duration: dur, ease }, t); else if (t < 1e-3) Object.assign(s.cam, to); else cam.set(s.cam, to, t); return s; };
+  s.camTl?.kill(); const cam = s.camTl = gsap.timeline({ paused: true }), jumps = []; let first = true;
+  // A jump waits for the next of the twelve pictures, because a new shot does too; otherwise the new camera sees the old shot for a moment. A glide that starts with the jump waits as well.
+  s.camTo = (to, at = 0, dur = 1.2, ease = 'inout') => {
+    let t = Math.max(0, s.at(at)); if (!dur && t < 1e-3) { Object.assign(s.cam, to); return s; }
+    if (!dur) { const q = (Math.ceil((t - 1e-4) * FPS) - 9e-4) / FPS; jumps.push([t, q]); cam.set(s.cam, to, q); return s; }
+    for (const [a, q] of jumps) if (t > a - 1e-3 && t < q) { dur = Math.max(0.05, dur - (q - t)); t = q; }
+    cam.to(s.cam, { ...to, duration: dur, ease }, t); return s;
+  };
   s.apply = tAbs => {
     const t = Math.max(0, tAbs - s.start), q = Math.floor(t * FPS + 1e-3) / FPS; if (first) { first = false; cam.time(cam.duration(), false); }
     s.tl.time(q, false); cam.time(t, false);
@@ -138,7 +144,7 @@ export function write(s, host, html, { row = 0, base, x = 64, size = 56, color, 
   eat(t.content); const probe = div('display:inline-block;width:0;height:0', e), y = base ?? host.base?.(row) ?? 100; e.style.top = `${y - size * 0.16 - probe.offsetTop - probe.offsetHeight}px`; probe.remove();
   e.word = w => words.find(i => i.textContent.replace(/[^\w']/g, '').toLowerCase() === w.toLowerCase()) ?? words[0]; e.words = words; e.host = host;
   const n = words.map(w => w.textContent.length + 1), sum = n.reduce((a, b) => a + b, 0); let T;
-  if (s.ep.timing.still) T = words.map(() => [0, 0.01]); else if (dur !== undefined) { let u = s.at(at); T = n.map(k => { const d = dur * k / sum, r = [u, d * 0.86]; u += d; return r; }); }
+  if (s.ep.timing.still) T = words.map(() => [0, 0.01]); else if (dur < 1 / FPS) T = words.map(() => [s.at(at), 1e-3]); else if (dur !== undefined) { let u = s.at(at); T = n.map(k => { const d = dur * k / sum, r = [u, d * 0.86]; u += d; return r; }); }
   else { const p = syncWords(s, words, at, until).map(([, v]) => Math.max(0, v - 0.1)); T = p.map((v, i) => [v, Math.min(0.09 * n[i], (p[i + 1] ?? v + 0.5) - v, 0.62)]); }
   e.t0 = T[0][0]; e.t1 = T.at(-1)[0] + T.at(-1)[1]; if (sfx) { let last = -9; for (const [a, d] of T) if (a - last > 0.42) { s.sfx(sfx, a, { gain }); last = a + d; } }
   const pen = pencil ? prop(s, 'pencil-top', { x: 0, y: 0, size: 0.95, parent: host, z: 30 }) : null, crew = host._writers ??= []; crew.push(e); let B;
@@ -155,7 +161,8 @@ export function scribble(s, host, kind, target, at, { color = '#d9601a', width =
   s.after(() => { let r = target; if (target instanceof Element) { let l = 0, t = 0; for (let n = target; n && n !== host; n = n.offsetParent) { l += n.offsetLeft; t += n.offsetTop; } r = { x: l, y: t, w: target.offsetWidth, h: target.offsetHeight }; } const { x, y, w, h } = r, m = y + h / 2, a = pad;
     const d = { strike: `M${x - a},${m + 5 + j(1, 5)} C${x + w * 0.3},${m - 9 + j(2, 6)} ${x + w * 0.7},${m + 9 + j(3, 6)} ${x + w + a},${m - 5 + j(4, 5)}`, under: `M${x - 2},${y + h - 2 + j(1, 4)} C${x + w * 0.35},${y + h + 7 + j(2, 4)} ${x + w * 0.7},${y + h - 5 + j(3, 4)} ${x + w + 4},${y + h + 1 + j(4, 4)}`, tick: `M${x},${y + h * 0.55} L${x + w * 0.36},${y + h * 0.95} L${x + w},${y + h * 0.05}`, cross: `M${x},${y} L${x + w},${y + h} M${x + w},${y + 2} L${x},${y + h - 2}`, box: `M${x - a},${y - a + j(1, 5)} L${x + w + a + j(2, 5)},${y - a} L${x + w + a},${y + h + a + j(3, 5)} L${x - a + j(4, 5)},${y + h + a} L${x - a},${y - a - 12}`,
       ring: (() => { const cx = x + w / 2, cy = m, rx = w / 2 + a * 1.9, ry = h / 2 + a * 0.9, q = []; for (let i = 0; i <= 26; i += 0.25) { const g = -2.3 + i / 26 * 6.75, f = 1 + 0.045 * Math.sin(i * 0.7 + seed) + i * 0.0022; q.push(`${(cx + Math.cos(g) * rx * f).toFixed(1)},${(cy + Math.sin(g) * ry * f).toFixed(1)}`); } return 'M' + q.join(' L'); })() }[kind]; if (!d) { s.fail(`scribble: no kind "${kind}"`); return; } p.setAttribute('d', d); });
-  const t = s.at(at); appear(s, p, t); s.tl.fromTo(p, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dur, ease: 'none', autoRound: false }, t);      // autoRound: GSAP rounds lengths to whole numbers, and the whole way here is 1 long if (sfx) s.sfx(sfx, t, { gain }); return v;
+  const t = s.at(at); appear(s, p, t); if (dur < 1 / FPS) p.removeAttribute('stroke-dasharray'); else s.tl.fromTo(p, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dur, ease: 'none', autoRound: false }, t);      // autoRound: GSAP rounds lengths to whole numbers, and the whole way here is 1 long
+  if (sfx) s.sfx(sfx, t, { gain }); return v;
 }
 /** A jam jar label with a name or a number, in the printed face; <small> is the quiet part. x, y: its upper left corner, or cx, cy: its middle. */
 export function label(s, html, { x, y, cx, cy, size = 52, rot = 0, parent, z, at, until, from = 'drop', sfx = 'pop-low', ...how } = {}) {
@@ -172,7 +179,7 @@ export function slip(s, html, { x, y, w = 1100, size = 50, rot = 0, torn = false
   turned(e, rot); if (at !== undefined) come(s, e, at, how); if (until !== undefined) gone(s, e, until); return e;
 }
 /** A big number or a word, served on a white plate. x, y: the middle. px: how tall the type is. */
-export function dish(s, html, { x = 960, y = 540, size = 0.9, px = 230, rot = 0, color, parent, z, at, until, from = 'up', sfx = 'glass', gain = -16, ...how } = {}) {
+export function dish(s, html, { x = 960, y = 540, size = 0.9, px = 230, rot = 0, color, parent, z, at, until, from = 'up', sfx = 'china', gain = -8, ...how } = {}) {
   const e = prop(s, 'plate', { x, y, size, parent, z }), t = div(`font-size:${px}px;${color ? `color:${color}` : ''}`, e, 'k-dish', html); t.style.left = -t.offsetWidth / 2 + 'px'; t.style.top = -t.offsetHeight / 2 - px * 0.02 + 'px'; e.text = t; turned(e, rot); if (at !== undefined) come(s, e, at, { from, sfx, gain, turn: 4, ...how }); if (until !== undefined) gone(s, e, until); return e;
 }
 /** A tear-off calendar. days: [['Sunday', '3', 'January 2027'], ...], the first one lies on top. e.tear(at): the top leaf flies off and shows the next. A Sunday is orange. */
@@ -188,8 +195,8 @@ export function calendar(s, { x, y, w = 380, h = 470, days, rot = 0, parent, z, 
 export function timer(s, { x, y, size = 1, rot = 0, parent, z, at, ...how } = {}) {
   const e = holder(s, x, y, parent, z); prop(s, 'timer-body', { x: 0, y: 0, size, parent: e }); const d = prop(s, 'timer-dial', { x: 0, y: 0, size, parent: e }), DEG = 40; e.dial = d; turned(e, rot); if (at !== undefined) come(s, e, at, how);
   e.wind = (t, sec, { dur = 0.5 } = {}) => { s.tl.to(d, { rotation: sec * DEG, duration: dur, ease: 'inout' }, s.at(t)); s.sfx('count', s.at(t), { gain: -12 }); return e; };
-  e.run = (t, sec) => { const a = s.at(t); s.tl.fromTo(d, { rotation: sec * DEG }, { rotation: 0, duration: sec, ease: 'none', immediateRender: false }, a); for (let i = 0; i < sec * 2; i++) s.sfx('tick', a + i * 0.5, { gain: i % 2 ? -13 : -10 }); return e; };
-  e.ring = (t, { gain = -7 } = {}) => { const a = s.at(t), n = 9; s.tl.to(e, { keyframes: { x: Array.from({ length: n }, (_, i) => i === n - 1 ? 0 : (i % 2 ? 7 : -7) * (1 - i / n)), rotation: Array.from({ length: n }, (_, i) => i === n - 1 ? e._r : e._r + (i % 2 ? 2.4 : -2.4) * (1 - i / n)), easeEach: 'none' }, duration: n / FPS, ease: 'none' }, a); s.sfx('ding', a, { gain }); return e; }; return e;
+  e.run = (t, sec) => { const a = s.at(t); s.tl.fromTo(d, { rotation: sec * DEG }, { rotation: 0, duration: sec, ease: 'none', immediateRender: false }, a); for (let i = 0; i + 1 < sec + 0.02; i++) s.sfx('timer', a + i, { gain: -2 }); for (let u = Math.floor(sec + 0.02); u < sec - 0.12; u += 0.25) s.sfx('tick', a + u, { gain: -13 }); return e; };
+  e.ring = (t, { gain = -7 } = {}) => { const a = s.at(t), n = 9; s.tl.to(e, { keyframes: { x: Array.from({ length: n }, (_, i) => i === n - 1 ? 0 : (i % 2 ? 7 : -7) * (1 - i / n)), rotation: Array.from({ length: n }, (_, i) => i === n - 1 ? e._r : e._r + (i % 2 ? 2.4 : -2.4) * (1 - i / n)), easeEach: 'none' }, duration: n / FPS, ease: 'none' }, a); s.sfx('timer-ring', a, { gain }); return e; }; return e;
 }
 /** The phone, flat on the table. Its screen is HTML: p.body is the element, p.w and p.h its size. size 2.2 makes the screen about 800 px wide, so that 44 px type can be read on it; it may run out of the frame.
  *  p.ask(html, at, {type: seconds}) puts the learner's message on it; p.answer(html, at, {dur}) lets the real answer stream in; p.scroll(px, at, dur). Always with the plate: screens.label(s, 'answer', 'Claude Sonnet, 24 December 2026', {at, until}) from 'kit'. */
