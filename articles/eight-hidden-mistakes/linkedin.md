@@ -2,19 +2,17 @@ We hid eight mistakes in a one-page report.
 
 Then we asked an AI: "Check this report for mistakes before I send it."
 
-It found two.
+It found two. (On average, in sixty tries. Never more than three.)
 
-It saw the wrong weekday. It asked who says that "most new customers come through friends". Then it was more or less done.
+It saw the wrong weekday. It asked who says that "most new customers come through friends". And in 48 of the sixty it said that it couldn't check the figures without the papers behind them.
 
 It never found the wrong total. Or the booking that had been cancelled. Or last year's price. Or the wrong name on a job. Or the complaint that somebody had turned into praise.
 
-Those are the five that get you into trouble.
+Those are the ones that get you into trouble.
 
-So we asked again. But this time we put four papers under the report: the list of bookings, the price list, the meeting notes, the customer's email.
+So we gave it the papers: the list of bookings, the price list, the meeting notes, the customer's email.
 
-All eight. 119 times out of 120.
-
-Half of the time we used the same nine words, and half of the time a long and careful request. The long one won by a single run.
+All eight. 119 times out of 120. The same nine words were enough.
 
 A report without its papers is an orphan page. You can check if it fits together. You can't check if it is true. That goes for AI, for your boss on the train, and for you on a Friday afternoon.
 

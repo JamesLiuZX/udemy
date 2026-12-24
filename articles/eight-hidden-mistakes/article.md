@@ -10,6 +10,7 @@ shape: test
 verified: false
 cover: cover-jigsaw
 covers: [cover-clip, cover-rings]
+portrait: fig-post
 teaser: "This one-page report goes out with your name on it in ten minutes. It has eight mistakes in it, and we put them there. In a few hours: which two an AI finds, which five nobody can find by reading, and the thing that made it find all eight."
 quotes:
   - {kind: proof, picture: fig-eight, text: "Eight planted mistakes, one page. With the report alone, AI found two of them on average. With the four papers it was written from, it found all eight, 119 times out of 120."}

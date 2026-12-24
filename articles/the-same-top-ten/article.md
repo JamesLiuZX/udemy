@@ -10,6 +10,7 @@ shape: steps
 verified: false
 cover: cover-drawers
 covers: [cover-twins, cover-iceberg]
+portrait: fig-post
 teaser: "One fund for the world. One fund for America. On 30 November, the two indexes behind funds like these had the same ten biggest names, in the same order. In a few hours: how to find out what you really own, with one sum, one prompt, and one question to ask your broker."
 quotes:
   - {kind: proof, picture: fig-open, text: "A made-up portfolio of seven holdings. The screen says 12% in Company N. Two of the funds hold it as well. Add them up, and it is 15.8%."}

@@ -286,6 +286,7 @@ Numbers from 34 winning videos we measured (`research-2026-12/06-creators-craft.
    Carry an object, a colour or a position across the cut.
 10. **A worked example with real numbers in the middle,** on an almost empty frame, one line per spoken number, the total alone.
 11. **Sound every action that matters, quietly.** Four to eight effects a minute in a film, one to three in a lesson. Music changes, drops a layer
-    or stops every 20 to 60 s; none under teaching in a lesson. Half a second of silence before the line that matters.
+    or stops every 20 to 60 s; none under teaching in a lesson. The mixer sees to it: in a lecture it leaves the four strongest moments a minute as they are and puts
+    every other sound 10 dB further back (`mix.py --calm 0` switches that off). Half a second of silence before the line that matters.
 12. **Every number and quote carries a source on screen,** and comes from the verified research files. Made-up data in a demonstration says so.
 13. **Colour means something.** One ground, one ink, one voice colour, one warning colour. The same entity keeps its colour for the whole film.

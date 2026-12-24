@@ -20,4 +20,4 @@ So the next time someone shows you a track record (a fund, a trading robot, a co
 
 What is the best track record anyone ever showed you?
 
-(The full piece, with the charts, the sources and a spreadsheet you can run yourself, is in the first comment.)
+(The full piece, with the charts, the sources and a spreadsheet you can run yourself, is in the first comment. Our coins were flipped on 23 December 2026.)

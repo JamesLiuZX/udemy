@@ -10,6 +10,7 @@ shape: test
 verified: false
 cover: cover-scale
 covers: [cover-chair, cover-strip]
+portrait: fig-post
 teaser: "We told one job interview story in nine ways and had AI mark each of them, over and over. The smooth, professional version got 36 out of 100. The one with the grammar slips got 89.5. In a few hours: what moved the score, and four lines that took a second story from 40 to 89."
 quotes:
   - {kind: proof, picture: fig-ladder, text: "One interview story, told five ways. In order, with the numbers: 90. With a second-language speaker's grammar slips: 89.5. With the facts taken out and business phrases put in: 36. (Our own test, marked by AI.)"}

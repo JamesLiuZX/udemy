@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mix and master one episode: voice + music + sound effects -> build/mix.wav
 
-    python studio/audio/mix.py episodes/<slug> [--lufs -14] [--no-music] [--no-sfx] [--stems] [--out mix.wav]
+    python studio/audio/mix.py episodes/<slug> [--lufs -14] [--no-music] [--no-sfx] [--stems] [--out mix.wav] [--calm 4]
 
 Reads build/narration.wav, build/timing.json and build/events.json. The events file is written by
 `node studio/engine/render.mjs <episode> --events` from the s.sfx() and s.music() calls in scenes.js,
@@ -141,6 +141,28 @@ def music_bus(events, n, voice):
 
 
 # ------------------------------------------------------------------ effects
+SMALL = {"marker", "swipe", "tick", "pencil", "key", "key-space", "key-enter", "data", "click", "click-soft", "scroll", "pop", "pop-low", "switch", "latch", "toggle", "count", "typewriter", "typewriter-return"}
+
+
+def calm(events, seconds, per_minute, lower=-10.0):
+    """A lesson keeps quiet under the words. The few strongest moments of every minute sound as directed, everything else (each stroke
+    of the pen, each key) stays, but far back, so that it reads as the room and not as an effect. Sounds within a third of a second are one moment."""
+    moments = []
+    for e in sorted((dict(e) for e in events if not e["name"].startswith("amb-")), key=lambda e: e["t"]):
+        if moments and e["t"] - moments[-1][-1]["t"] < 0.35: moments[-1].append(e)
+        else: moments.append([e])
+    strength = lambda m: max(e.get("gain", 0) - 8 * (e["name"] in SMALL) for e in m)
+    kept, room, gap = [], max(1, round(seconds / 60 * per_minute)), 60 / per_minute * 0.4
+    for m in sorted(moments, key=strength, reverse=True):
+        if len(kept) < room and all(abs(m[0]["t"] - k[0]["t"]) >= gap for k in kept): kept.append(m)
+    loud = {id(m) for m in kept}
+    for m in moments:
+        if id(m) not in loud:
+            for e in m: e["gain"] = e.get("gain", 0) + lower
+    print(f"  a lesson: {len(kept)} of {len(moments)} moments sound as directed, the others {-lower:.0f} dB lower")
+    return [e for e in events if e["name"].startswith("amb-")] + [e for m in moments for e in m]
+
+
 def sfx_bus(events, n):
     d = HERE / "sfx"; idx = json.loads((d / "index.json").read_text()) if (d / "index.json").exists() else {}
     bus, send, missing, cache = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32), set(), {}
@@ -199,11 +221,14 @@ def master(x, target, ceiling=-1.0):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode"); ap.add_argument("--lufs", type=float, default=-14.0); ap.add_argument("--no-music", action="store_true")
     ap.add_argument("--no-sfx", action="store_true"); ap.add_argument("--stems", action="store_true"); ap.add_argument("--out", default="mix.wav"); ap.add_argument("--tag", default="")
-    ap.add_argument("--music-gain", type=float, default=0.0); ap.add_argument("--sfx-gain", type=float, default=0.0); a = ap.parse_args()
+    ap.add_argument("--music-gain", type=float, default=0.0); ap.add_argument("--sfx-gain", type=float, default=0.0)
+    ap.add_argument("--calm", type=float, help="how many moments a minute keep their full sound; 0: all. Default: 4 in a lecture, all in a film"); a = ap.parse_args()
     b = Path(a.episode) / "build"; pre = a.tag + "-" if a.tag else ""
     timing = json.loads((b / f"{pre}timing.json").read_text()); n = int(round(timing["duration"] * SR)); meter = pyln.Meter(SR)
     ev = json.loads((b / "events.json").read_text()) if (b / "events.json").exists() else {"sfx": [], "music": []}
     if isinstance(ev, list): ev = {"sfx": ev, "music": []}
+    few = a.calm if a.calm is not None else 4 if "lectures" in Path(a.episode).resolve().parts else 0
+    if few and ev["sfx"]: ev["sfx"] = calm(ev["sfx"], timing["duration"], few)
     v = read(b / f"{pre}narration.wav", stereo=False)
     has_voice = np.abs(v).max() > 1e-4
     if has_voice:

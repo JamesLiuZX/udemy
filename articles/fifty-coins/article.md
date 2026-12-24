@@ -10,6 +10,7 @@ shape: test
 verified: false
 cover: cover-suit
 covers: [cover-jar, cover-line]
+portrait: fig-post
 teaser: "We gave fifty coins a trading account each, inside a computer. After a year of flips, the best one had made 44%. In a few hours: what it did in its second year, and why 93% of America's big-company funds fell behind a plain list over twenty years."
 quotes:
   - {kind: proof, picture: fig-year-two, text: "Coin number 30, flipped by a computer. Year one: up 44%, first of fifty. Year two: down 1%, joint twenty-third. We ran the whole thing 2,000 times to be sure it wasn't our coins."}
@@ -31,7 +32,7 @@ sources:
 
 Number 30 made 44% in one year. Number 30 is a coin.
 
-In our test, we gave fifty fair coins a trading account each, inside a computer. Once every working day, it flipped them all. Heads, the account went up 1%. Tails, it went down 1%.
+In our test, on 23 December 2026, we gave fifty fair coins a trading account each, inside a computer. Once every working day, it flipped them all. Heads, the account went up 1%. Tails, it went down 1%.
 
 A year of that took less than a second. Then we lined them up and picked the best one. Number 30.
 

@@ -2,7 +2,7 @@ A fund for the whole world. A fund for America.
 
 Two names. Two fact sheets. It feels spread out.
 
-On 30 November, the two indexes behind funds like these had the same ten biggest names. In the same order. (It's all in the MSCI World and MSCI USA fact sheets.)
+On 30 November, the two indexes behind funds like these had the same ten biggest names. In the same order. (Alphabet stands on both lists twice, with its two kinds of share. It's all in the MSCI World and MSCI USA fact sheets.)
 
 In the world index, those ten are 26% of the money. In the America index, they are 36%.
 
