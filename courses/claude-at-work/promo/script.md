@@ -6,7 +6,8 @@ duration_target: 1.5
 fps: 30
 look: marker
 lane: ai
-# Stand-in voice, for the draft only. In the finished promo the instructor stands in front of the camera and reads it himself.
+# The instructor speaks the scene `camera` himself, on camera; the computer voice reads the rest. Better still: he reads all of it. Then take the line `me` out.
+me: [camera]
 voice: { engine: kokoro, name: af_heart, speed: 0.98 }
 allow: [Tolliver, Kofi, Harlow]
 sources:
@@ -69,7 +70,7 @@ And you'll catch its mistakes. We hid eight of them in one report. [[alone]] Alo
 
 ## camera {lead: 0.4, tail: 0.4}
 We ran the first four jobs two hundred times before we filmed them. You'll see the scores. [pause 0.2] The bad ones, too.
-> james: [INSTRUCTOR-INPUT: to camera, 15 seconds. Your name, one true sentence about your own work with AI in an office, then the two sentences above in your own words. A table and a window behind you, no screens]
+> james: [INSTRUCTOR-INPUT: to camera, 15 seconds. Your name, one true sentence about your own work with AI in an office, then the two sentences above in your own words. A table, daylight from a window in front of you, no screens. Write your words into this scene first, film them, put the video into `courses/claude-at-work/promo/recordings/`: you then stand here in full frame]
 > see: 0:54. The instructor, full frame, a real picture. Until it exists: the board with two hundred small sheets, 20 across and 10 down, of which some are grey. On "the bad ones" the grey ones step forward.
 > source: P1
 

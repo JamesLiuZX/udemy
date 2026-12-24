@@ -212,7 +212,7 @@ export function watchChanges(root) {
 /** A computer voice is named on screen in the first ten seconds, in every film and clip, without anybody having to remember it
  *  (docs/research-2026-12/15, section 5.2). A person's own recording gets no label. def.voiceLabel can move it: {at, dur, x, y, text}. */
 function voiceLabel(ep) {
-  const v = ep.timing.voice; if (ep.timing.still || !v || !v.engine || ['recorded', 'silent', 'none'].includes(v.engine)) return;
+  const v = ep.timing.voice; if (ep.timing.still || !v || !v.engine || (v.engine === 'recorded' && !v.mixed) || ['silent', 'none'].includes(v.engine)) return;      // mixed: a person speaks only some scenes
   const tall = ep.H > ep.W, o = { at: 1, dur: 7.5, y: tall ? 170 : 14, text: v.copy_of ? `Computer copy of ${v.copy_of}'s voice` : ep.timing.scenes.some(s => (s.words || []).some(w => w.who)) ? 'Computer voices' : 'Computer voice', ...ep.def.voiceLabel };
   const el = document.createElement('div'); el.className = 'voice-label'; el.textContent = o.text;
   el.style.cssText = `position:absolute;${o.x === undefined ? 'right:56px' : `left:${o.x}px`};top:${o.y}px;padding:0 16px;height:${tall ? 60 : 46}px;line-height:${tall ? 58 : 44}px;font:600 ${tall ? 36 : 28}px/${tall ? 58 : 44}px var(--f-body);background:#fff;color:#14161a;border:2px solid rgba(20,22,26,.16);border-radius:6px;opacity:0`;

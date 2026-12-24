@@ -63,7 +63,7 @@ def stamp(s): return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{int(s % 60):0
 
 def describe(d: Path):
     raw = (d / "script.md").read_text(encoding="utf-8"); meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.S).group(1)); n = CHANNEL["name"]; t = d / "build/timing.json"
-    voice = meta.get("voice") or {}; own = voice.get("engine") == "recorded"; k = kind(meta); what = [WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
+    spoken = (json.loads(t.read_text()).get("voice") if t.exists() else None) or meta.get("voice") or {}; own = spoken.get("engine") == "recorded" and not spoken.get("mixed"); k = kind(meta); what = [WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
     made = (f"The voice in this film is {n}'s own, and {n} checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
             f"The voice in this film is computer generated. {n} is responsible for the film and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model.")
     if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")

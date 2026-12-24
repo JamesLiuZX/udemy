@@ -28,9 +28,9 @@ export function sign(parent, { size = 224, ground = 'accent', paper = PAPER, ink
   return g;
 }
 
-export function endCard(s, { title, rows = [], right, take, takeLabel = 'To take with you', code = [], hot = [], codeNote = '', files = 'Files and sources: below', foot = '', ground, field = 'accent-2', hotColor = 'accent', bed = 'lofi', gain = -15, at = 0.25 } = {}) {
-  if (ground) s.root.style.background = col(ground);
-  const own = s.ep?.timing?.voice?.engine === 'recorded', all = [...rows, ['Drawn and counted with', 'Claude'], ...(own ? [] : [['Read by', 'a computer voice']])], parts = [];
+/** The receipt alone: the paper, ready to be printed. -> { el, parts: [{ h }] (its lines), h (its height), w }. x, y: the upper left corner. */
+export function till(s, { title, rows = [], right, take, takeLabel = 'To take with you', code = [], hot = [], codeNote = '', files = 'Files and sources: below', hotColor = 'accent', x: left = 142, y: from = 0, parent } = {}) {
+  const v = s.ep?.timing?.voice, own = v?.engine === 'recorded' && !v.mixed, all = [...rows, ['Drawn and counted with', 'Claude'], ...(own ? [] : [['Read by', 'a computer voice']])], parts = [];
   const line = (html, h, style = '') => parts.push({ h, html: `<div style="height:${h}px;${style}">${html}</div>` });
   const big = (t, extra = '') => t.split('\n').forEach(l => line(`<span style="display:inline-block;transform:scaleY(1.5);transform-origin:0 58%;font:700 40px/${BIG}px ${MONO};letter-spacing:-.02em;${extra}">${esc(l)}</span>`, BIG));
   const rule = () => line(`<i style="display:block;border-top:4px dashed ${INK};opacity:.55;margin-top:16px"></i>`, 34), pair = ([a, b]) => line(`<span>${esc(a)}</span><b style="font-weight:600">${esc(b)}</b>`, ROW, 'display:flex;justify-content:space-between;white-space:pre');
@@ -43,10 +43,16 @@ export function endCard(s, { title, rows = [], right, take, takeLabel = 'To take
   }
   line(`<span>${esc(codeNote)}</span><span>${esc(files)}</span>`, 40, 'display:flex;justify-content:space-between;font-size:28px;white-space:pre');
 
-  const full = parts.reduce((a, p) => a + p.h, 0) + PAD + 44, top = Math.round((s.H - full) / 2), hold = s.H - full + 16;
+  const full = parts.reduce((a, p) => a + p.h, 0) + PAD + 44;
+  const el = s.html(`<div class="till ui" style="position:absolute;left:${left}px;top:${from}px;width:${W}px;height:${full}px;transform-origin:50% 100%"><div style="position:absolute;left:12px;top:14px;width:${W}px;height:${full}px;background:rgba(20,22,26,.17);clip-path:${teeth(W, full)}"></div>
+    <div style="position:absolute;inset:0;background:${PAPER};clip-path:${teeth(W, full)};padding:${PAD}px ${PAD}px 0;box-sizing:border-box;color:${INK};font:500 31px/${ROW}px ${MONO};letter-spacing:-.02em">${parts.map(p => p.html).join('')}</div></div>`, parent);
+  return { el, parts, h: full, w: W };
+}
+
+export function endCard(s, { foot = '', ground, field = 'accent-2', hotColor = 'accent', bed = 'lofi', gain = -15, at = 0.25, ...paper } = {}) {
+  if (ground) s.root.style.background = col(ground);
+  const { el: cast, parts, h: full } = till(s, { ...paper, hotColor }), top = Math.round((s.H - full) / 2), hold = s.H - full + 16;
   if (full > s.H - 40) s.fail(`the receipt is ${full} px long and the frame is ${s.H}: leave out a row`);
-  const cast = s.html(`<div class="till ui" style="position:absolute;left:142px;top:0;width:${W}px;height:${full}px;transform-origin:50% 100%"><div style="position:absolute;left:12px;top:14px;width:${W}px;height:${full}px;background:rgba(20,22,26,.17);clip-path:${teeth(W, full)}"></div>
-    <div style="position:absolute;inset:0;background:${PAPER};clip-path:${teeth(W, full)};padding:${PAD}px ${PAD}px 0;box-sizing:border-box;color:${INK};font:500 31px/${ROW}px ${MONO};letter-spacing:-.02em">${parts.map(p => p.html).join('')}</div></div>`);
   // it prints: the paper climbs out of the lower edge of the frame, one line at a time, then it is torn off
   const t0 = s.at(at), beat = 0.135; let y = s.H + 20, t = t0; s.tl.set(cast, { y, rotation: 0 }, 0);
   parts.forEach((p, i) => { y = Math.max(hold, y - p.h - (i ? 0 : PAD)); s.tl.to(cast, { y, duration: 0.075, ease: 'none' }, t); if (p.h > 15) s.sfx('data', t, { gain: -1 }), s.sfx('tick', t + 0.03, { gain: -5, rate: 0.8 }); t += beat; });

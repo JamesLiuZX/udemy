@@ -86,6 +86,7 @@ const me = await presenter(s, { x: 1130, y: 90, w: 700, h: 875, pos: [0.5, 0.35]
 - A phone on a shelf at eye height, turned sideways for a full picture and upright for a window beside the drawing. A window in front of you, not behind you. Look into the lens. The same clothes and the same place if you add a line later.
 - `pos` says where your face is in the picture (0 to 1), `zoom` comes closer, `mirror` turns the picture round. Bright phone colours (HDR) and uneven frame rates are straightened out by `studio/tools/footage.py`, which `make.py` runs by itself.
 - Where a scene only calls `presenter()` for its first sentences, cut to the drawing on a word, as between any two shots.
+- Only some scenes in your voice? `me: [camera]` in the front matter names them. The computer voice reads the others, and the label on the screen and the upload text say so.
 
 ## script.md
 

@@ -198,13 +198,13 @@ def main():
     own = a.recorded or ([ep / "recordings"] if (ep / "recordings").is_dir() and not a.tag else None); standin, stood, takes = [], {}, []      # stood, takes: where each passage of a person's own recording came from
     if own and not a.silent:
         import recorded
-        mine = [i for i, (_, g) in enumerate(segs) if not g.who]; clips, report, where = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)
+        only = set(meta.get("me") or []); mine = [i for i, (s, g) in enumerate(segs) if not g.who and (not only or s.id in only)]; clips, report, where = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)      # front matter `me: [camera]`: the person reads only these scenes, the others are meant for the computer voice
         for i, c, q in zip(mine, clips, where):
             if c is None: continue
             c, early = trim(c, -42, lead=True); wavs[i] = (c, None, 0.0); stood[i] = {**q, "from": q["from"] + early}
         todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo if i in mine})
         for i, w in zip(todo, cast([segs[i][1] for i in todo], eng, meta, build / "voice") if todo else []): wavs[i] = w
-        eng = {"engine": "recorded", "files": [Path(x).name for x in own], "chain": {"air": False, "room": 0.0, **(eng.get("chain") or {})}}
+        eng = {"engine": "recorded", "files": [Path(x).name for x in own], **({"mixed": True} if only else {}), "chain": {"air": False, "room": 0.0, **(eng.get("chain") or {})}}
         for kind, scene, text in report: print(f"  {'NOT READ YET' if kind == 'missing' else 'READ DIFFERENTLY'} [{scene}] {text}")
     elif a.silent:
         wavs = [(np.zeros(int(SR * max(0.4, len(g.say.split()) / 2.62)), np.float32), None, 0.0) for _, g in segs]

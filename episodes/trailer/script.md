@@ -26,10 +26,10 @@ This coin made forty-four percent last year.
 > source: F1
 
 ## interview {lead: 0.1, tail: 0.45}
-This job interview got ninety points. [pause 0.2] And this one got thirty-six. Same person, same job.
+This job interview got thirty-six points. [pause 0.2] And this one got ninety. Same person, same job.
 
 One of the two was polished by AI. [pause 0.45] It isn't the ninety.
-> see: the empty room from film three, the transcript that pours out, the two scores. On the last words the polished sheet, and its 36.
+> see: film three: the polished sentences pile up until the 36 lands on them. The yellow note with the 90. The face, the bell of the front desk. Then a star on the polished strip, and on the last words the same text with everything blocked out that says nothing.
 > source: F3
 
 ## owner {lead: 0.1, tail: 0.45}
@@ -51,7 +51,7 @@ This request has seventy-eight words. This one has five. [pause 0.4] The five di
 We don't ask an AI once and believe it. We ask it twenty times, mark the answers blind, and count.
 
 And then you get the receipt. What we asked. What came back. [pause 0.2] And what we got wrong.
-> see: the tests as pictures from the films: twenty sheets, tickets, squares that fill. Then the five receipts, each in the look of its film, printed one after the other, faster and faster. The last one stays: the line "Were we right?"
+> see: the 360 marks of film three fall into their grid. Then the five receipts print side by side, each on the colour of its film, and the camera goes down to one line on the last of them: Were we right? No, twice.
 > source: F1, F3, F4
 
 ## start {lead: 0.2, tail: 1.6}

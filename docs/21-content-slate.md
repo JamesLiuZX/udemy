@@ -38,15 +38,17 @@ side hustles, "can AI beat the market". Either only insiders care, or the piece 
 
 ## 3. The films
 
-One film, one object, one worked example in the middle. Nine to fifteen minutes. Each has its own look, so that none of them feels like a template.
+One film, one object, one worked example in the middle. Eight to twelve minutes. Each has its own look, so that none of them feels like a template.
 
 | # | Film | The object | What only we have | Length | State |
 | --- | --- | --- | --- | --- | --- |
-| **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8 min | Finished, in a draft voice |
-| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | In production. Needs clearance before it goes out |
-| **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 12 to 13 min | In production |
-| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 12 to 13 min | In production |
-| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 10 min | Finished, in a draft voice. Needs clearance before it goes out |
+| **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8:33 | Finished, in a draft voice |
+| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 8:48 | Finished, in a draft voice. Needs clearance before it goes out |
+| **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 10:41 | Finished, in a draft voice. Not before 1 January 2027 |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:40 | Drawn and recorded; the last check is running |
+| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
+
+**The trailer** (`episodes/trailer`, one minute) says what the channel does, with pieces of all five films: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed.
 
 **Reserves:** a stablecoin followed for one dollar's life. The workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
 
@@ -100,12 +102,12 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
-| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h. **First edition: 33 lectures, two hours** | All 33 scripts of the first edition written, 16 recorded, practice for every section, upload sheet ready. Pictures in production |
+| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h. **First edition: 33 lectures, two hours** | All 33 scripts of the first edition written, all recorded, practice for every section, upload sheet ready. Pictures in production |
 | **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
 | **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
 | **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
 
-**Names.** Anthropic asks people not to put its product names into the names of courses without asking. The letter to ask is ready in file 15, section 6.4. Until it answers, C1 can go out as
+**Names.** Anthropic asks people not to put its product names into the names of courses without asking. The letter to ask is ready in the private HQ repository (`clearances.md`, section 6.4). Until it answers, C1 can go out as
 "From Messy Request to Finished File: Office Work With Claude", which starts with our own words.
 
 **Why C1 first.** It has the largest demand, the rivals tour buttons, and we have the test results. The first four jobs were run 200 times before filming,
