@@ -20,3 +20,6 @@ __pycache__/
 
 # Studio (video engine) dependencies: `cd studio && npm ci` restores them.
 node_modules/
+
+# Contact sheets from `studio/tools/stills.mjs --sheet`: only for looking, made again in seconds.
+sheet-*.jpg
