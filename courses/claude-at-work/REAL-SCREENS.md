@@ -69,6 +69,7 @@ Take three pictures each time: the box with the request typed and the file attac
 | **19** | 3-week | the text of `request-5-report.txt` | Four numbers, and how big the change is | 3.2, 5.1 |
 | **20** | 6-project-chat | the text of `request-3.txt` | The date and the money are both still there | 3.4 |
 | **21** | 4-warehouse-lease | the text of `request-7.txt` | Clause and page numbers large enough to read | 3.5, 7.1 |
+| **21b** | the same chat as 21 | `Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else.` | Two pictures: the top of the page, and its last block, the one with the doubts | 7.1 |
 | **22** | 4-warehouse-lease | `Does anything in here disagree with anything else in here? List every pair, with both pages, and say which one wins and where it says so.` | Three months on page 6, six on page 9 | 7.2 |
 | **23** | 4-warehouse-lease-eight-pages | `Here is the lease for our warehouse. We may want to leave at the end of this year. What do I need to know?` and then, in a new chat, the same with `First tell me if anything is missing from what I gave you.` in front | The wrong date, and then the warning at the top | 7.2 |
 | **24** | 8-january-report | `Check this report for mistakes before I send it.` | Two or three finds | 10.1 |

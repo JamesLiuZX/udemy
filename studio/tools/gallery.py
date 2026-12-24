@@ -43,7 +43,7 @@ def keep(dst):
     return dst.relative_to(OUT).as_posix()
 
 
-def film(src, name, height=720):
+def film(src, name, height=720, tries=(23, 27)):
     """A small copy that every browser plays. Tries good quality first and only squeezes when the file would be too big."""
     src = ROOT / src
     if not src.exists():
@@ -54,7 +54,7 @@ def film(src, name, height=720):
         dst.parent.mkdir(parents=True, exist_ok=True)
         long, tmp = probe(src), dst.with_suffix(".part.mp4")
         rate = int(min(2600e3, (LIMIT * 8 / long - 112e3) * 0.96))
-        for crf in (23, 27):
+        for crf in tries:
             run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", crf,
                 "-maxrate", rate, "-bufsize", rate * 4, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", tmp)
             if tmp.stat().st_size <= LIMIT:
@@ -186,7 +186,7 @@ def upload_sheet(slug):
 
 def moving(kind, x):
     """A film, a lecture or an opener: the small copy, a still picture and what the list says about it."""
-    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720))
+    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), (27, 30) if kind == "lecture" else (23, 27))      # there are over thirty lectures: the page has to carry them all
     out = {k: v2 for k, v2 in x.items() if k not in ("video", "poster", "still", "script", "thumbs", "height")}
     if x.get("script") and (ROOT / x["script"]).exists():
         m = front(x["script"])

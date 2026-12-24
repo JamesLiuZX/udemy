@@ -217,6 +217,8 @@ the file list, the inbox) is in `courses/claude-at-work/shared.js`, so that it l
 - **Phrases are whole words as they are spoken:** `s.at("One booking's")`, not `s.at('One booking')`.
 - **The pen knows the letters and signs of an English keyboard.** It has no sign for multiply, euro or accents and writes a question mark. The checker says so: use a word or draw it.
 - **Tilted paper carries no marks.** A ring or highlight is measured on the straight page and lands beside the word.
+- **The message box is centred with a `transform`, and marks cannot see that.** Before you ring a word in `c.composer`, give it a plain place: `Object.assign(c.composer.style, { left: '60px', width: (w - 120) + 'px', transform: 'none' })`.
+- **Numbers of lectures.** Sections 1 to 5 keep their number in the short first edition, all later ones don't. So say "section three", but name the later ones: "the lecture on what never to paste". The last line of a lecture leads to the one that comes next in the edition that is on sale.
 
 ## An old lecture as a moving page (`studio/tools/lift.py`)
 

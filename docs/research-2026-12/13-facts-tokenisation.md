@@ -172,9 +172,10 @@ Read the middle column on screen, exact. Say the left column, rounded.
 | S&P stability score, 1 best to 5 weakest | 5 [SP] | 2 [SP] |
 | Interest paid to holders | None | None |
 
-**Read these three lines twice before you script Tether.**
+**Read these four lines twice before you script Tether.**
 
 - Its bitcoin ($8.37bn) is still a little larger than its cushion ($7.95bn). Bitcoin alone would have to lose about 95% to eat the cushion. But gold, loans and shares sit in the same pile, and bad days tend to come together. Our arithmetic on [TETHER-SPLIT].
+- First hand, from the accountant's own report for 30 September 2026: 191.45 billion dollars in all, of which 139.58 is cash and short-term deposits. The other 51.87, or 27%, is gold, secured loans, bitcoin, shares and other things (page 9; the percentage is our sum) [TETHER-BDO]. It confirms one moment, the evening of that day.
 - The clean audit is real news, and it is about 2025. KPMG confirmed the opinion to The Block [KPMG]. Tether did not release the audit itself, Bloomberg reported [BBG-AUDIT].
 - The past is on the record too: $18.5m paid to New York's attorney general and a $41m CFTC fine in 2021 over claims about its reserves [KPMG].
 
@@ -788,6 +789,10 @@ State of play on 23 December 2026. Data: `13-regulation-timeline.csv` and `13-st
 
 MiCA covers stablecoins. Holders "shall have a claim against the issuers", and may redeem "at any time and at par value" [MICA]. On 22 December 2026 the register had 26 issuers of e-money tokens and none of the other kind [ESMA-REG], [EMT-CSV]. Tether is not on it. The last transition period for crypto firms ended on 1 July 2026 [MICA-END]. MiCA does not cover tokens that are shares or bonds. Those fall under ordinary securities law.
 
+The same law plans for the day on which paying back stops. Every issuer needs a recovery plan, and the plan has to include "suspension of redemptions" (Articles 46 and 55) [MICA]. So "at any time" is the rule, and the exception is written into the rule. Say both in one breath.
+
+The digital euro is no stablecoin. It "would be central bank money, issued and guaranteed by the Eurosystem", with no interest and without distributed ledger technology. It isn't law yet, and a pilot of 12 months is planned from the second half of 2027 [ECB-FAQ].
+
 ### United Kingdom
 
 The Bank of England's final rules for large sterling coins came on 15 December 2026 [BOE]. An issuer that the Treasury treats as systemic from its first day could be allowed to hold up to 95% in government debt, falling to 70% as it grows. Each coin is capped at £40bn at first [BOE]. The government plans a digital gilt by the end of March 2027, and the wider crypto regime goes live on 25 October 2027 [UK-MAP].
@@ -1364,6 +1369,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [TETHER-Q3] | Treasury bills, direct and indirect | $132.4bn | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-Q3] | Reserves above the tokens | $7.95bn, 4.3% | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-Q3] | Net operating profit, its own measure | $1.5bn in the quarter, $4.5bn in nine months | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
+| [TETHER-BDO] | The accountant's report on the reserve | 191.45bn in all, 139.58bn of it cash and short-term deposits, on 30 September 2026 | <https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf> | 30 October 2026 | 24 Dec 2026 | P |
 | [TETHER-SPLIT] | Reserves by type (from the BDO report) | gold $19.08bn, secured loans $14.18bn, bitcoin $8.37bn, other $6.00bn, shares $4.18bn, of $191.45bn | <https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/> | after 30 October 2026 | 23 Dec 2026 | S |
 | [TETHER-SPLIT] | Cash at banks | $20,427,407 | <https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/> | after 30 October 2026 | 23 Dec 2026 | S |
 | [TETHER-BDO] | Financial result for nine months, in the accountant's report | $1,660m; the cushion went from $6,814m to $7,955m | <https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf> | 30 October 2026 | 23 Dec 2026 | C |
@@ -1629,6 +1635,8 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [MICA] | Redemption | at any time, at par, without a fee | <https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng> | June 2023 (older; the law) | 23 Dec 2026 | P |
 | [MICA] | Interest | forbidden for issuers and for crypto firms | <https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng> | June 2023 (older; the law) | 23 Dec 2026 | P |
 | [MICA] | Reserves | at least 30% in bank deposits | <https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng> | June 2023 (older; the law) | 23 Dec 2026 | P |
+| [MICA] | Paying back may stop | every issuer's recovery plan has to include "suspension of redemptions" (Articles 46 and 55) | <https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng> | June 2023 (older; the law) | 24 Dec 2026 | P |
+| [ECB-FAQ] | Digital euro | "central bank money, issued and guaranteed by the Eurosystem"; not law yet; pilot of 12 months from the second half of 2027 | <https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html> | read on the day | 24 Dec 2026 | P |
 | [ESMA-REG] | Register updated | 22 December 2026 | <https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica> | 22 December 2026 | 23 Dec 2026 | P |
 | [EMT-CSV] | Issuers of e-money tokens | 26, in 51 rows; StablR listed, Tether not | <https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv> | register file of 22 December 2026 | 23 Dec 2026 | P |
 | [MICA-END] | End of the last transition period | 1 July 2026 | <https://coinpaprika.com/news/mica-transitional-period-ends-1-july-2026/> | 2026 | 23 Dec 2026 | S |

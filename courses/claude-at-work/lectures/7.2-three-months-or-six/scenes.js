@@ -366,6 +366,6 @@ export default lesson({
     },
 
     // 4:05 the question that no page number answers
-    bridge(s, L) { const X = D.ODD, tB = s.at('But') - 0.08, p = paper(s, L, 4, { x: X + 120, w: 1240, px: 58, words: '7.3 The Tenant', at: 330 }); L.start(S.WHOLE.x, 540, 1); L.cut(desk(X), tB); L.label('teaching', 'Page four of the invented lease', { at: tB }); L.hl([p.in, 'whatever condition it was really in'], s.at('no page') - 0.05, { dur: 0.9, ...MARK }); L.note('?', s.at('normal') - 0.06, { x: X + 1450, y: 800, size: 760, face: 'pen', w: 66, r: 0, dur: 0.55, ...MARK, gain: -3 }); },
+    bridge(s, L) { const X = D.ODD, tB = s.at('But') - 0.08, p = paper(s, L, 4, { x: X + 120, w: 1240, px: 58, words: '7.3 The Tenant', at: 330 }); L.start(S.WHOLE.x, 540, 1); L.cut(desk(X), tB); L.label('teaching', 'Page four of the invented lease', { at: tB }); L.hl([p.in, 'whatever condition it was really in'], s.at('no page') - 0.05, { dur: 0.9, ...MARK }); L.note('?', s.at('good deal') - 0.06, { x: X + 1450, y: 800, size: 760, face: 'pen', w: 66, r: 0, dur: 0.55, ...MARK, gain: -3 }); },
   },
 });

@@ -102,6 +102,7 @@ If they're from work, your company has to say yes first. And the names and accou
 > made-up data
 
 ## bridge {lead: 0.3, tail: 1.2}
-So now you know what it says. All of it, front and back. [pause 0.3] But there's a question that no page number answers. Is any of this normal?
+So now you know what it says. All of it, front and back. [pause 0.3] But there's a question that no page number answers. Is it a good deal?
+> edition: 7.7 comes next in the first edition, so the question is about the deal. Once lecture 7.3 (what is usual in a lease?) exists, the old words fit better: "Is any of this normal?"
 > see: the contract, whole, nine pages in a row, all threads tied. One clause stands out: whatever condition it was really in.
 > made-up data
