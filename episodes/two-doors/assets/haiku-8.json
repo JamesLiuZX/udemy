@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/look-inside/runs.jsonl",
+ "test": "look-inside",
+ "arm": "seven questions",
+ "run": 8,
+ "model": "haiku",
+ "day": "2026-12-23",
+ "seconds": 23.3,
+ "text": "Your portfolio totals **$50,000**.\n\n1. **Company N: 12%.** $6,000 ÷ $50,000.\n\n2. **Technology: 43.2%, or $21,600.** Each holding's tech share applied to its value:\n   - Fund A: $20,000 × 27% = $5,400\n   - Fund B: $9,000 × 100% = $9,000\n   - Company N: $6,000 × 100% = $6,000\n   - Fund C: $4,000 × 30% = $1,200\n   - Total: $21,600 ÷ $50,000 = 43.2%\n\n3. **US dollars: 85%, or $42,500.** This is based on each holding's trading currency. Fund A, Fund B, Company N, Fund C and Fund D trade in USD, totalling $42,500. Company S and your cash are in SGD, totalling $7,500 (15%). The funds may also hold assets in other currencies, so your true currency exposure could differ.\n\n4. **Fund costs: $169.25 a year.**\n   - Fund A: $20,000 × 0.20% = $40.00\n   - Fund B: $9,000 × 0.60% = $54.00\n   - Fund C: $4,000 × 1.75% = $70.00\n   - Fund D: $3,500 × 0.15% = $5.25\n\n5. **Fund C (Active Asia) costs the most**, at $70 a year. It also has the highest fee rate, at 1.75%.\n\n6. **A 20% fall in Company N loses you $1,200.** That is 2.4% of your total portfolio.\n\n7. **Sell about $1,000 worth of Company N shares.** To get Company N to 10% of $50,000 ($5,000), you need to reduce it from $6,000 by $1,000. This assumes the sale proceeds stay in your portfolio as cash. If you withdraw them instead, you would need to sell about $1,111. I don't have the share price, so divide the dollar amount by the price per share to get the number of shares."
+}

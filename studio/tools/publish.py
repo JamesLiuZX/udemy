@@ -63,7 +63,7 @@ def stamp(s): return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{int(s % 60):0
 def describe(d: Path):
     raw = (d / "script.md").read_text(encoding="utf-8"); meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.S).group(1)); n = CHANNEL["name"]; t = d / "build/timing.json"
     voice = meta.get("voice") or {}; own = voice.get("engine") == "recorded"; k = kind(meta); what = [WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
-    made = (f"{n} read this film himself and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
+    made = (f"The voice in this film is {n}'s own, and {n} checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
             f"The voice in this film is computer generated. {n} is responsible for the film and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model.")
     if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")
     ch = []
@@ -79,7 +79,8 @@ def describe(d: Path):
     else: problems.append("no chapters: add chapters: {scene: title} to the front matter")
     fill = lambda s: tidy(s.format(licences=CHANNEL["licences"], checked=checked(meta)))
     src = "\n".join(f"{i}. {v['what']}" + (f"\n   {v['url']}" if v.get("url") else "") for i, v in enumerate((meta.get("sources") or {}).values(), 1))
-    desc = "\n\n".join(x for x in [meta.get("promise", ""), "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
+    copy = meta.get("copy") or {}      # words that the film shows and people want to paste: copy: {title: ..., text: ...}
+    desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
                                    f"CORRECTIONS\nNone so far. Found one? {CHANNEL['contact']}", INDEPENDENT + " Product names belong to their owners. We use them only to say which product we mean.", "I never message viewers first, I have no trading group, and I never sell a coin. Anybody who says so is not me." if k in ("money", "crypto") else ""] if x)
     pinned = ("Two things. I never message anybody first, and I don't sell signals, coins or places in a group: anybody who does is not me. And I don't answer questions about your own money here, because I don't know you. General questions are welcome."
               if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell me: we correct in public and say what changed."))
