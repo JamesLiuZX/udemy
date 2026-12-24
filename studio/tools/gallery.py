@@ -216,7 +216,7 @@ def main():
         return print(f"{len(d)} files marked as sent.")
     G = yaml.safe_load((SRC / "gallery.yaml").read_text(encoding="utf-8"))
     if o.check:
-        want = [x["video"] for k in ("looks", "films", "clips", "lectures") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]
+        want = [x["video"] for k in ("trailer", "looks", "films", "clips", "lectures", "next", "older") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]
         for w in want:
             print("  there " if (ROOT / w).exists() else "  MISSING", w)
         return
@@ -227,9 +227,12 @@ def main():
     data["looks"] = [y for x in G.get("looks", []) if (y := moving("look", x))["video"]] if do("looks") else old.get("looks", [])
     data["voices"] = [{**{k: v for k, v in x.items() if k != "sound"}, "sound": s} for x in G.get("voices", []) if (s := sound(x["sound"], f"voice-{x['id']}", 30))] if do("voices") else old.get("voices", [])
     data["films"] = [moving("film", x) for x in G.get("films", [])] if do("films") else old.get("films", [])
+    data["trailer"] = [y for x in G.get("trailer", []) if (y := moving("film", x))["video"]] if do("films") else old.get("trailer", [])
+    for k in ("next", "older"):       # the first lectures of the planned courses, and what can become of the older ones
+        data[k] = [y for x in G.get(k, []) if (y := moving("lecture", x))["video"]] if do("next") else old.get(k, [])
     data["clips"] = [y for x in G.get("clips", []) if (y := moving("clip", x))["video"]] if do("clips") else old.get("clips", [])
     data["lectures"] = [y for x in G.get("lectures", []) if (y := moving("lecture", x))["video"]] if do("course") else old.get("lectures", [])
-    data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("course") else old.get("sheets", [])
+    data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("next") else old.get("sheets", [])
     ch, first = G.get("channel") or {}, (yaml.safe_load((ROOT / "courses/claude-at-work/course.yaml").read_text(encoding="utf-8")).get("first_edition") or {}).get("lectures", [])
     data["channel"] = {"names": ch.get("names", []), "banners": choice(ch.get("banners", []), "banner", 2000), "signs": choice(ch.get("signs", []), "sign", 196)} if do("channel") else old.get("channel")
     data["pictures"] = choice(G.get("course_pictures", []), "course", 900) if do("course") else old.get("pictures", [])

@@ -32,6 +32,13 @@ course_pictures:
   - {id: check, name: "One line is wrong", img: courses/claude-at-work/promo/thumbs/image-check.png}
   - {id: early, name: "Done by three", img: courses/claude-at-work/promo/thumbs/image-early.png}
 
+trailer:                                  # one minute, first on the channel's page. Needs two films that wait for clearance
+  - id: trailer
+    script: episodes/trailer/script.md
+    video: episodes/trailer/build/trailer.mp4
+    poster: 7
+    when: "With the channel, once the two money films are cleared"
+
 films:
   - id: fifty-coins
     lane: "Investing"
@@ -78,6 +85,9 @@ clips:
   - {id: eight-mistakes, name: "Eight mistakes on one page", note: "Points to film 4 and to the article on hidden mistakes", video: episodes/short-eight-mistakes/build/short-eight-mistakes.mp4, script: episodes/short-eight-mistakes/script.md, poster: 9, height: 1200}
   - {id: sunday, name: "What today means on a Sunday", note: "Points to film 4", video: episodes/short-sunday/build/short-sunday.mp4, script: episodes/short-sunday/script.md, poster: 12, height: 1200}
   - {id: hundred, name: "The answer that asked for a hundred", note: "Points to film 3 and to the article on two spoken answers", video: episodes/short-hundred/build/short-hundred.mp4, script: episodes/short-hundred/script.md, poster: 6, height: 1200}
+  - {id: for-you-only, name: "The line under the list", note: "Points to film 4", video: episodes/short-for-you-only/build/short-for-you-only.mp4, script: episodes/short-for-you-only/script.md, poster: 2, height: 1200}
+  - {id: page-nine, name: "The page we kept back", note: "Points to film 4", video: episodes/short-page-nine/build/short-page-nine.mp4, script: episodes/short-page-nine/script.md, poster: 2, height: 1200}
+  - {id: your-boss, name: "Let the AI be your boss first", note: "Points to lecture 11.2 and to the article on the pay rise", video: episodes/short-your-boss/build/short-your-boss.mp4, script: episodes/short-your-boss/script.md, poster: 2, height: 1200}
 
 lectures:
   - {id: promo, name: "The promo", note: "70 seconds. In the finished one, you say this on camera", video: courses/claude-at-work/promo/build/promo.mp4, script: courses/claude-at-work/promo/script.md, poster: 3}
@@ -114,7 +124,14 @@ lectures:
   - {id: "11-2", name: "11.2 The one-page case", note: "Section 11", video: courses/claude-at-work/lectures/11.2-the-one-page-case/build/11.2-the-one-page-case.mp4, script: courses/claude-at-work/lectures/11.2-the-one-page-case/script.md, poster: 6}
   - {id: "11-3", name: "11.3 Monday morning", note: "Section 11", video: courses/claude-at-work/lectures/11.3-monday-morning/build/11.3-monday-morning.mp4, script: courses/claude-at-work/lectures/11.3-monday-morning/script.md, poster: 6}
   - {id: "12-2", name: "12.2 The last lecture", note: "Section 12", video: courses/claude-at-work/lectures/12.2-bonus-lecture/build/12.2-bonus-lecture.mp4, script: courses/claude-at-work/lectures/12.2-bonus-lecture/script.md, poster: 6}
+
+next:                                     # the first lecture of each planned course
+  - {id: investing-1-1, name: "Investing research, 1.1: this total is right. Don't sign it yet", note: "A draft. You read this one yourself, once it is cleared", video: courses/investing-research/lectures/1.1-one-messy-broker-file/build/1.1-one-messy-broker-file.mp4, script: courses/investing-research/lectures/1.1-one-messy-broker-file/script.md, poster: 6}
+  - {id: digital-1-1, name: "Digital money, 1.1: one real token, five answers", note: "A draft. You read this one yourself, once it is cleared", video: courses/digital-money/lectures/1.1-one-real-token-five-answers/build/1.1-one-real-token-five-answers.mp4, script: courses/digital-money/lectures/1.1-one-real-token-five-answers/script.md, poster: 6}
+
+older:                                    # what can become of the three older courses
   - {id: "agent-maths", name: "An old lecture, made again", note: "Lecture 6.3 of your product course, in that course's own look", video: episodes/agent-maths/build/agent-maths.mp4, script: episodes/agent-maths/script.md, poster: 40}
+  - {id: "lift-4-1", name: "An old lecture, lifted by a tool", note: "Lecture 4.1 of your product course. No drawing hand, only computer time", video: build/lift/ai-for-pms/lectures/4.1-the-eval-mindset/build/4.1-the-eval-mindset.mp4, poster: 30}
 
 sheets:
   - {id: before-after, name: "Lecture 6.3 before and after: eight old slides, and pictures from the new film", img: episodes/agent-maths/build/before-and-after.jpg}

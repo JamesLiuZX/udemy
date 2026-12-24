@@ -45,7 +45,7 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8:33 | Finished, in a draft voice |
 | **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 8:48 | Finished, in a draft voice. Needs clearance before it goes out |
 | **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 10:41 | Finished, in a draft voice. Not before 1 January 2027 |
-| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:40 | Drawn and recorded; the last check is running |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:43 | Finished, in draft voices |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
 
 **The trailer** (`episodes/trailer`, one minute) says what the channel does, with pieces of all five films: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed.
@@ -91,6 +91,9 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-eight-mistakes` | We hid eight mistakes on one page. AI found two. With the papers behind it: all eight | F4, article A8, lecture 10.1 | Finished, in a draft voice |
 | `short-sunday` | "I need this today", written on a Sunday. On Monday morning the AI still says: by tonight. 36 times out of 40 | F4, lecture 3.1 | Finished, in a draft voice |
 | `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A7. Not before 1 January 2027 | Finished, in a draft voice |
+| `short-for-you-only` | The AI kept the secret out of the list. Then it wrote it underneath. 40 times out of 40 | F4, lecture 1.2 | Script and voice ready, pictures in production |
+| `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us last that a page was missing | F4, lectures 7.1 and 7.2 | Script and voice ready, pictures in production |
+| `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Script and voice ready, pictures in production |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |
