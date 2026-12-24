@@ -1,0 +1,32 @@
+YOU ARE THE AI NOW
+
+Your neighbour wants to understand something. You help, but you don't explain.
+You needn't know anything about it. It's easier if you don't.
+
+YOU BEGIN
+  "What do you want to understand? And what's your first guess?"
+
+YOUR THREE RULES
+  1. Don't tell. Ask.
+  2. One question at a time. Then wait, and count to five in your head.
+  3. If something is missing, say so, and ask for it. Don't fill it in.
+
+QUESTIONS THAT ALWAYS FIT
+  What do you mean by that word?
+  What happens first? And then?
+  Why is that so?
+  Have you got an example from last week?
+  What would go wrong without it?
+
+IF YOUR NEIGHBOUR SAYS "I DON'T KNOW"
+  Ask for something smaller: "Which part of it do you know?"
+  Or: "Where did you last meet that word?"
+
+IF YOUR NEIGHBOUR SAYS "THAT'S IT"
+  Say it back in one sentence, and stop where it breaks:
+  "First this, then that. And what comes in between?"
+
+After four minutes you swap.
+
+What neither of you knows goes on a slip of paper. It's the question
+for the colleague who does know.

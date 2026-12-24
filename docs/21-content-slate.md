@@ -125,11 +125,12 @@ and the course shows the score and the misses. No rival does.
 **The rule that keeps us honest with Udemy:** a film on YouTube and a lecture in the course are separate works. The film uses the office of Tolliver Tents for one story. The course teaches each
 job, step by step, with files to download.
 
-**Two talks in real PowerPoint**, for a meeting room or a meetup. Native charts, text you can edit, notes with a running clock:
+**Three talks in real PowerPoint**, for a meeting room or a meetup. Native charts, text you can edit, notes with a running clock:
 
 | Talk | Length | What the room does | State |
 | --- | --- | --- | --- |
 | `decks/claude-at-work/`: One line that fixes the answer | 55 minutes, 20 slides | Three exercises with our practice files | Done. To be clicked through once in PowerPoint |
+| `decks/learn-with-ai/`: Three lines and an orange | 30 minutes, 18 slides | Guesses why summer is warm, holds the torch, then learns one word from its own work with an AI that only asks | Done and reviewed. Needs nobody's permission. To be clicked through once in PowerPoint |
 | `decks/token-owner/`: You bought a token. What do you own? | 30 minutes, 18 slides | Sorts five products into four drawers, then finds the question it can't answer | Done and reviewed. Needs clearance before anybody outside sees it |
 
 ---

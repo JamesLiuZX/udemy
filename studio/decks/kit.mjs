@@ -12,7 +12,7 @@
 // Text helpers: [[words]] puts a highlighter behind the words. Keep one message per slide; the story goes in notes.
 // Notes are text, or { min, say, ask, wrong, answers, own, numbers }: then every slide's notes start with its minutes and the running clock,
 // and save() prints the total. Themes: swiss, marker for the course "Claude at Work" (drawings: decks/claude-at-work/pictures.js,
-// cut out with studio/decks/cutout.py), and ledger for shares and tokens (drawings: decks/token-owner/pictures.js). Check a finished file without looking at it: python3 studio/decks/lint.py deck.pptx
+// cut out with studio/decks/cutout.py), ledger for shares and tokens (drawings: decks/token-owner/pictures.js), and kitchen for learning (drawings: decks/learn-with-ai/pictures.js). Check a finished file without looking at it: python3 studio/decks/lint.py deck.pptx
 import { createRequire } from 'node:module'; import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
 const require = createRequire(import.meta.url), Pptx = require('pptxgenjs'), JSZip = require('jszip');
 export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
@@ -24,6 +24,9 @@ export const THEMES = {
   // An old share register, engraved, on pale paper green, as in the film "apple-register" (studio/kit/looks/ledger.js). Blue: you. Green: the company's list. Ochre: a firm in between. Red: what is lost.
   // Three things only this theme sets: ground (all slides), turn (the exercise slides) and focus (a marked row of a table). Titles need Century Schoolbook, which comes with Office.
   ledger: { name: 'Share register', head: 'Century Schoolbook', body: 'Arial', colors: { dk1: '16231B', lt1: 'FFFFFF', dk2: '43534A', lt2: 'EEF4ED', accent1: '1C5C8C', accent2: 'C0391F', accent3: '2F7F55', accent4: 'A9761A', accent5: 'B9D2DC', accent6: '8FA398', hlink: '1C5C8C', folHlink: '43534A' }, mark: 'ECD98E', grid: 'B4C6BA', ground: 'DCE6DB', turn: 'C5DEE8', focus: 'ECD98E' },
+  // A kitchen table with a blue and white checked cloth, as in the film "learn-with-ai" (studio/themes/kitchen.css). White ground. Orange: the one thing to look at. Blue: ink, and what the AI does. Accent 4: lamp light.
+  // Accents 5 and 6 are the light and the dark squares of the cloth. The cloth is made of native shapes in decks/learn-with-ai/build.mjs, so that one square is one unit of a chart. Titles need Bookman Old Style, which comes with Office.
+  kitchen: { name: 'Kitchen table', head: 'Bookman Old Style', body: 'Arial', colors: { dk1: '16244A', lt1: 'FFFFFF', dk2: '3D4B74', lt2: 'EAF0FB', accent1: '1F56C8', accent2: 'D9601A', accent3: '6C789B', accent4: 'FFE3A1', accent5: 'D7E1F5', accent6: 'B6C8ED', hlink: '1F56C8', folHlink: '3D4B74' }, mark: 'FFE3A1', grid: 'D7E1F5', turn: 'EAF0FB' },
 };
 const W = 13.333, H = 7.5, M = 0.62, CW = W - 2 * M;
 

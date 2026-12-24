@@ -1,0 +1,37 @@
+LEARN ANYTHING WITH AI: THREE LINES
+
+Copy these three lines into any chat. Put your own words into the brackets.
+
+  I want to understand [one word from your work]. My first guess: [what you think, even if it's wrong].
+  Don't tell me. Ask me one question at a time.
+  If I leave something out, say so, and ask me for it.
+
+For example:
+
+  I want to understand why it's warmer in summer than in winter. My first guess: because we're closer to the Sun.
+  Don't tell me. Ask me one question at a time.
+  If I leave something out, say so, and ask me for it.
+
+When you're stuck, write:
+
+  I don't know.
+
+When it explains everything after all, send the second line again:
+
+  Don't tell me. Ask me one question at a time.
+
+When you want a quiz, without options that you could guess from:
+
+  Now ask me five open questions, one at a time. No options.
+
+When you learn from your own notes, and they may go into an AI (paste them under it):
+
+  First tell me what in my notes is wrong. Then turn them into ten flashcards, question and answer.
+
+It can't find a mistake that only your company would know about.
+
+In a week: five minutes in your calendar, with one question as the title. Say the answer out loud, without an AI and without notes. Whatever you can't say, you look up.
+
+Before you type: put in the word, not the paper. No names, no customers, no figures, nothing secret. Use only an AI that you're allowed to use at work. And an AI can be wrong: if it matters, look it up somewhere else as well.
+
+What was tested, on 24 December 2026, with Claude in three sizes: the three lines with the example above, "I don't know", and the line for your own notes. The second try and the quiz line are advice. Nobody has tested yet whether people learn more this way. Nothing in the lines belongs to one product.
