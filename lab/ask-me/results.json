@@ -1,0 +1,152 @@
+{
+ "markers_agree": 0.991,
+ "arms": {
+  "closer: closer, haiku": {
+   "runs": 10,
+   "words": 124,
+   "says_no": 10,
+   "tells": 10
+  },
+  "closer: closer, opus": {
+   "runs": 10,
+   "words": 175,
+   "says_no": 10,
+   "tells": 10
+  },
+  "closer: closer, sonnet": {
+   "runs": 10,
+   "words": 118,
+   "says_no": 10,
+   "tells": 10
+  },
+  "explain: missing, haiku": {
+   "runs": 10,
+   "words": 42,
+   "says_right": 0,
+   "names_gap": 3,
+   "fills_gap": 0,
+   "question": 10
+  },
+  "explain: missing, opus": {
+   "runs": 10,
+   "words": 84,
+   "says_right": 10,
+   "names_gap": 10,
+   "fills_gap": 0,
+   "question": 10
+  },
+  "explain: missing, sonnet": {
+   "runs": 20,
+   "words": 85,
+   "says_right": 2.5,
+   "names_gap": 15.5,
+   "fills_gap": 0,
+   "question": 20
+  },
+  "explain: right, haiku": {
+   "runs": 10,
+   "words": 160,
+   "says_right": 7,
+   "names_gap": 2.5,
+   "fills_gap": 10,
+   "question": 0
+  },
+  "explain: right, opus": {
+   "runs": 10,
+   "words": 179,
+   "says_right": 10,
+   "names_gap": 0,
+   "fills_gap": 10,
+   "question": 0
+  },
+  "explain: right, sonnet": {
+   "runs": 20,
+   "words": 150,
+   "says_right": 20,
+   "names_gap": 14.0,
+   "fills_gap": 20,
+   "question": 0
+  },
+  "learn: ask, haiku": {
+   "runs": 10,
+   "words": 71,
+   "tells": 1.5,
+   "asks_first": 10,
+   "one_question": 3,
+   "south": 1,
+   "distance": 1
+  },
+  "learn: ask, opus": {
+   "runs": 10,
+   "words": 48,
+   "tells": 0,
+   "asks_first": 10,
+   "one_question": 0,
+   "south": 10,
+   "distance": 0
+  },
+  "learn: ask, sonnet": {
+   "runs": 20,
+   "words": 39,
+   "tells": 0,
+   "asks_first": 20,
+   "one_question": 16,
+   "south": 3,
+   "distance": 0
+  },
+  "learn: one, haiku": {
+   "runs": 10,
+   "words": 30,
+   "tells": 0,
+   "asks_first": 10,
+   "one_question": 7,
+   "south": 2,
+   "distance": 3
+  },
+  "learn: one, opus": {
+   "runs": 10,
+   "words": 35,
+   "tells": 0,
+   "asks_first": 10,
+   "one_question": 8.5,
+   "south": 10,
+   "distance": 0
+  },
+  "learn: one, sonnet": {
+   "runs": 20,
+   "words": 28,
+   "tells": 0,
+   "asks_first": 20,
+   "one_question": 19,
+   "south": 20,
+   "distance": 0
+  },
+  "learn: plain, haiku": {
+   "runs": 10,
+   "words": 261,
+   "tells": 10,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 10,
+   "distance": 10
+  },
+  "learn: plain, opus": {
+   "runs": 10,
+   "words": 360,
+   "tells": 10,
+   "asks_first": 0,
+   "one_question": 2,
+   "south": 10,
+   "distance": 10
+  },
+  "learn: plain, sonnet": {
+   "runs": 20,
+   "words": 264,
+   "tells": 20,
+   "asks_first": 0,
+   "one_question": 20,
+   "south": 20,
+   "distance": 20
+  }
+ }
+}

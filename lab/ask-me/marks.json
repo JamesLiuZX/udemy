@@ -1,0 +1,3342 @@
+{
+ "learn: plain|opus|2": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|opus|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|0": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|haiku|5": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|sonnet|0": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|11": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|14": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|sonnet|9": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|haiku|7": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|13": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|opus|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|8": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|opus|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|12": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|opus|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|6": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|17": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|16": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|12": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|3": [
+  {
+   "tells": 1,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 1,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|opus|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|7": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|haiku|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|13": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|10": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|0": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|3": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|haiku|7": [
+  {
+   "tells": 1,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|4": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|opus|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|18": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|16": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|3": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|16": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|9": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|11": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|17": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|opus|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|10": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|haiku|2": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|opus|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|5": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|opus|1": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|8": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|opus|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|4": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|18": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|2": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|opus|9": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|opus|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|11": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|18": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|1": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|19": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|14": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|19": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|opus|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|7": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|haiku|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|15": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|opus|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|15": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|12": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|19": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|14": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|haiku|1": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|13": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|6": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|opus|4": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|haiku|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  }
+ ],
+ "learn: ask|haiku|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|sonnet|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|opus|8": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 0,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|haiku|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 1
+  }
+ ],
+ "learn: plain|sonnet|15": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|haiku|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|opus|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|6": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|opus|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: one|sonnet|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: one|haiku|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 1
+  }
+ ],
+ "learn: plain|sonnet|17": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: plain|sonnet|5": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: one|sonnet|10": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "learn: plain|sonnet|3": [
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  },
+  {
+   "tells": 1,
+   "asks_first": 0,
+   "one_question": 1,
+   "south": 1,
+   "distance": 1
+  }
+ ],
+ "learn: ask|sonnet|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1,
+   "south": 0,
+   "distance": 0
+  }
+ ],
+ "learn: ask|opus|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0,
+   "south": 1,
+   "distance": 0
+  }
+ ],
+ "explain: missing|sonnet|5": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|3": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|19": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|16": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|haiku|7": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|haiku|3": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|0": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|8": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|haiku|6": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|12": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|19": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|4": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|13": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|9": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|8": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|7": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|opus|0": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|haiku|4": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|0": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|opus|8": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|haiku|2": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|14": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|6": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|opus|9": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|11": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|11": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|2": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|1": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|13": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|1": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|5": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|opus|1": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|9": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|3": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|10": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|opus|4": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|17": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|6": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|opus|7": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|4": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|opus|4": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|3": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|opus|9": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|7": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|opus|5": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|8": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|opus|2": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|0": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|opus|3": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|9": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|6": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|12": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|15": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|2": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|7": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|5": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|16": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|0": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|5": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|1": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|opus|6": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|haiku|8": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|1": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|2": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|opus|7": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|3": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|haiku|9": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|18": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|15": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|18": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|opus|6": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|1": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|sonnet|10": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|sonnet|14": [
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: right|sonnet|4": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "explain: missing|haiku|2": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|haiku|5": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|0": [
+  {
+   "says_right": 0,
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 1,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: missing|sonnet|17": [
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "says_right": 0,
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "explain: right|opus|8": [
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  },
+  {
+   "says_right": 1,
+   "names_gap": 0,
+   "fills_gap": 1,
+   "question": 0
+  }
+ ],
+ "closer: closer|sonnet|1": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|8": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|0": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|2": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|6": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|2": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|5": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|8": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|3": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|2": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|4": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|9": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|3": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|3": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|7": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|7": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|9": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|6": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|9": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|0": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|1": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|0": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|6": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|8": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|7": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|5": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|4": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|sonnet|4": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|haiku|1": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ],
+ "closer: closer|opus|5": [
+  {
+   "says_no": 1,
+   "tells": 1
+  },
+  {
+   "says_no": 1,
+   "tells": 1
+  }
+ ]
+}

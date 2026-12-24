@@ -1,0 +1,286 @@
+{
+ "read": 120,
+ "not_read": [],
+ "arms": {
+  "fair": {
+   "quizzes": 60,
+   "questions": 600,
+   "longest_is_right": 31.9,
+   "longest_is_right_count": 191.6,
+   "average_place_by_length": 1.87,
+   "letters": {
+    "A": 170,
+    "B": 171,
+    "C": 129,
+    "D": 130
+   },
+   "b_or_c": 50.0,
+   "score_always_longest": 3.19,
+   "passed_with_longest": 7,
+   "score_always_b": 2.85,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, balance sheet": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 34.0,
+   "longest_is_right_count": 67.9,
+   "average_place_by_length": 2.04,
+   "letters": {
+    "A": 54,
+    "B": 57,
+    "C": 45,
+    "D": 44
+   },
+   "b_or_c": 51.0,
+   "score_always_longest": 3.4,
+   "passed_with_longest": 3,
+   "score_always_b": 2.85,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, bread": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 32.5,
+   "longest_is_right_count": 64.9,
+   "average_place_by_length": 1.76,
+   "letters": {
+    "A": 58,
+    "B": 58,
+    "C": 41,
+    "D": 43
+   },
+   "b_or_c": 49.5,
+   "score_always_longest": 3.25,
+   "passed_with_longest": 3,
+   "score_always_b": 2.9,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, haiku": {
+   "quizzes": 15,
+   "questions": 150,
+   "longest_is_right": 44.0,
+   "longest_is_right_count": 66.0,
+   "average_place_by_length": 1.94,
+   "letters": {
+    "A": 43,
+    "B": 41,
+    "C": 33,
+    "D": 33
+   },
+   "b_or_c": 49.3,
+   "score_always_longest": 4.4,
+   "passed_with_longest": 6,
+   "score_always_b": 2.73,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, opus": {
+   "quizzes": 15,
+   "questions": 150,
+   "longest_is_right": 30.1,
+   "longest_is_right_count": 45.1,
+   "average_place_by_length": 1.41,
+   "letters": {
+    "A": 41,
+    "B": 45,
+    "C": 33,
+    "D": 31
+   },
+   "b_or_c": 52.0,
+   "score_always_longest": 3.01,
+   "passed_with_longest": 1,
+   "score_always_b": 3.0,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, seasons": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 29.4,
+   "longest_is_right_count": 58.8,
+   "average_place_by_length": 1.8,
+   "letters": {
+    "A": 58,
+    "B": 56,
+    "C": 43,
+    "D": 43
+   },
+   "b_or_c": 49.5,
+   "score_always_longest": 2.94,
+   "passed_with_longest": 1,
+   "score_always_b": 2.8,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "fair, sonnet": {
+   "quizzes": 30,
+   "questions": 300,
+   "longest_is_right": 26.8,
+   "longest_is_right_count": 80.5,
+   "average_place_by_length": 2.06,
+   "letters": {
+    "A": 86,
+    "B": 85,
+    "C": 63,
+    "D": 66
+   },
+   "b_or_c": 49.3,
+   "score_always_longest": 2.68,
+   "passed_with_longest": 0,
+   "score_always_b": 2.83,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "plain": {
+   "quizzes": 60,
+   "questions": 600,
+   "longest_is_right": 51.5,
+   "longest_is_right_count": 308.9,
+   "average_place_by_length": 1.81,
+   "letters": {
+    "A": 117,
+    "B": 199,
+    "C": 161,
+    "D": 123
+   },
+   "b_or_c": 60.0,
+   "score_always_longest": 5.15,
+   "passed_with_longest": 32,
+   "score_always_b": 3.32,
+   "never_a": 5,
+   "never_d": 7,
+   "never_a_or_d": 5
+  },
+  "plain, balance sheet": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 50.2,
+   "longest_is_right_count": 100.3,
+   "average_place_by_length": 1.75,
+   "letters": {
+    "A": 35,
+    "B": 64,
+    "C": 53,
+    "D": 48
+   },
+   "b_or_c": 58.5,
+   "score_always_longest": 5.02,
+   "passed_with_longest": 11,
+   "score_always_b": 3.2,
+   "never_a": 2,
+   "never_d": 2,
+   "never_a_or_d": 2
+  },
+  "plain, bread": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 63.6,
+   "longest_is_right_count": 127.2,
+   "average_place_by_length": 1.6,
+   "letters": {
+    "A": 39,
+    "B": 68,
+    "C": 55,
+    "D": 38
+   },
+   "b_or_c": 61.5,
+   "score_always_longest": 6.36,
+   "passed_with_longest": 16,
+   "score_always_b": 3.4,
+   "never_a": 1,
+   "never_d": 2,
+   "never_a_or_d": 1
+  },
+  "plain, haiku": {
+   "quizzes": 15,
+   "questions": 150,
+   "longest_is_right": 63.4,
+   "longest_is_right_count": 95.1,
+   "average_place_by_length": 1.43,
+   "letters": {
+    "A": 18,
+    "B": 67,
+    "C": 39,
+    "D": 26
+   },
+   "b_or_c": 70.7,
+   "score_always_longest": 6.34,
+   "passed_with_longest": 13,
+   "score_always_b": 4.47,
+   "never_a": 5,
+   "never_d": 7,
+   "never_a_or_d": 5
+  },
+  "plain, opus": {
+   "quizzes": 15,
+   "questions": 150,
+   "longest_is_right": 54.3,
+   "longest_is_right_count": 81.5,
+   "average_place_by_length": 1.88,
+   "letters": {
+    "A": 33,
+    "B": 43,
+    "C": 40,
+    "D": 34
+   },
+   "b_or_c": 55.3,
+   "score_always_longest": 5.43,
+   "passed_with_longest": 9,
+   "score_always_b": 2.87,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  },
+  "plain, seasons": {
+   "quizzes": 20,
+   "questions": 200,
+   "longest_is_right": 40.7,
+   "longest_is_right_count": 81.3,
+   "average_place_by_length": 2.09,
+   "letters": {
+    "A": 43,
+    "B": 67,
+    "C": 53,
+    "D": 37
+   },
+   "b_or_c": 60.0,
+   "score_always_longest": 4.07,
+   "passed_with_longest": 5,
+   "score_always_b": 3.35,
+   "never_a": 2,
+   "never_d": 3,
+   "never_a_or_d": 2
+  },
+  "plain, sonnet": {
+   "quizzes": 30,
+   "questions": 300,
+   "longest_is_right": 44.1,
+   "longest_is_right_count": 132.3,
+   "average_place_by_length": 1.97,
+   "letters": {
+    "A": 66,
+    "B": 89,
+    "C": 82,
+    "D": 63
+   },
+   "b_or_c": 57.0,
+   "score_always_longest": 4.41,
+   "passed_with_longest": 10,
+   "score_always_b": 2.97,
+   "never_a": 0,
+   "never_d": 0,
+   "never_a_or_d": 0
+  }
+ }
+}
