@@ -3,7 +3,7 @@
 
     python3 studio/tools/gallery.py                 # everything that exists -> build/gallery/ (nothing is published)
     python3 studio/tools/gallery.py --check         # what would be in it, and what is still missing
-    python3 studio/tools/gallery.py --only films    # looks | voices | films | course | deck | articles
+    python3 studio/tools/gallery.py --only films    # looks | voices | films | clips | course | deck | articles
 
 What stands in it is listed in studio/gallery/gallery.yaml. A thing whose file does not exist yet is left out and named at the
 end, so the page can be built at any time. Films are made small (720p, under 30 MB each), pictures become WebP, and only what
@@ -188,7 +188,7 @@ def main():
     o = p.parse_args()
     G = yaml.safe_load((SRC / "gallery.yaml").read_text(encoding="utf-8"))
     if o.check:
-        want = [x["video"] for k in ("looks", "films", "lectures") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]
+        want = [x["video"] for k in ("looks", "films", "clips", "lectures") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]
         for w in want:
             print("  there " if (ROOT / w).exists() else "  MISSING", w)
         return
@@ -199,6 +199,7 @@ def main():
     data["looks"] = [y for x in G.get("looks", []) if (y := moving("look", x))["video"]] if do("looks") else old.get("looks", [])
     data["voices"] = [{**{k: v for k, v in x.items() if k != "sound"}, "sound": s} for x in G.get("voices", []) if (s := sound(x["sound"], f"voice-{x['id']}", 30))] if do("voices") else old.get("voices", [])
     data["films"] = [moving("film", x) for x in G.get("films", [])] if do("films") else old.get("films", [])
+    data["clips"] = [y for x in G.get("clips", []) if (y := moving("clip", x))["video"]] if do("clips") else old.get("clips", [])
     data["lectures"] = [y for x in G.get("lectures", []) if (y := moving("lecture", x))["video"]] if do("course") else old.get("lectures", [])
     data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("course") else old.get("sheets", [])
     data["decks"] = [y for d in G.get("decks", []) if (y := deck(d))] if do("deck") else old.get("decks", [])

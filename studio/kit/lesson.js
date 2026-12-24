@@ -24,6 +24,8 @@ import { screens, settle } from './screen.js';
 
 const el = (css, html = '', parent, cls = '') => { const e = document.createElement('div'); e.style.cssText = css; e.innerHTML = html; if (cls) e.className = cls; parent?.appendChild(e); return e; };
 const UI = "'Schibsted Grotesk'";
+/** Highlighter inks for L.hl: the pen's own blue, red and green are too dark to read words through. */
+const TINT = { blue: '#a9cbf8', red: '#f9bfb0', green: '#a8dfc2', ink: '#d3d8de' };
 
 // ------------------------------------------------------------------ boards that follow the scene's camera
 /** A marker board seen through s.cam. solid: the wall itself (white, dotted). Otherwise clear film laid over the windows.
@@ -105,7 +107,7 @@ function desk(s, ep, wall) {
     /** A line under the words, one for each line of text. */
     under: (t, at, { c = 'red', w = 8, dur, sfx, gain, drop = 2, ...o } = {}) => { const b = find(t), sum = b.rects.reduce((a, r) => a + r.w, 0); noise(at, sfx, gain); return mark(pen, b, g => b.rects.forEach(r => g.pen(`M${r.x - 6},${r.y + r.h + drop} C${r.x + r.w * 0.3},${r.y + r.h + drop + 5} ${r.x + r.w * 0.7},${r.y + r.h + drop - 3} ${r.x + r.w + 8},${r.y + r.h + drop + 1}`, w, { c })), o).draw(T(at), dur ?? clamp(sum / 1700, 0.25, 0.9), { hands: 1 }); },
     /** Yellow over the words. The text stays black. */
-    hl: (t, at, { c = 'hl', k = 0.84, dur, sfx, gain, ...o } = {}) => { const b = find(t), sum = b.rects.reduce((a, r) => a + r.w, 0); noise(at, sfx, gain); return mark(hl, b, g => b.rects.forEach(r => g.highlight(r.x - 6, r.y + r.h * 0.54, r.x + r.w + 6, { w: r.h * k, c, tilt: -1.5 })), o).draw(T(at), dur ?? clamp(sum / 1500, 0.25, 1.1), { hands: 1 }); },
+    hl: (t, at, { c: ink = 'hl', k = 0.84, dur, sfx, gain, ...o } = {}) => { const c = TINT[ink] ?? ink, b = find(t), sum = b.rects.reduce((a, r) => a + r.w, 0); noise(at, sfx, gain); return mark(hl, b, g => b.rects.forEach(r => g.highlight(r.x - 6, r.y + r.h * 0.54, r.x + r.w + 6, { w: r.h * k, c, tilt: -1.5 })), o).draw(T(at), dur ?? clamp(sum / 1500, 0.25, 1.1), { hands: 1 }); },
     /** Struck out. */
     strike: (t, at, { c = 'red', w = 8, dur = 0.3, sfx, gain, ...o } = {}) => { const b = find(t); noise(at, sfx, gain); return mark(pen, b, g => b.rects.forEach(r => g.pen(`M${r.x - 8},${r.cy ?? r.y + r.h * 0.58} C${r.x + r.w * 0.4},${r.y + r.h * 0.46} ${r.x + r.w * 0.7},${r.y + r.h * 0.6} ${r.x + r.w + 10},${r.y + r.h * 0.46}`, w, { c })), o).draw(T(at), dur, { hands: 1 }); },
     /** Hand-drawn frame around a block. */

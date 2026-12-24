@@ -86,10 +86,11 @@ def check_script(folder: Path, rep, course=None):
     if timing and timing.get("voice", {}).get("engine") in ("silent", None): rep.warn(f"{tag} timing is estimated, not spoken yet.")
     screen = json.loads((build / "screen.json").read_text()) if (build / "screen.json").exists() else {}
     texts = [t for v in screen.values() for t in v]
-    # pieces of one line are separate strings on screen, so join each scene before comparing it with the voice
+    # pieces of one line are separate strings on screen, so join each scene before comparing it with the voice.
+    # reads: [scene] in the front matter names the scenes in which a line to copy is read out on purpose
     for s in scenes:
         shown = " ".join(screen.get(s["id"], []))
-        if len(shown.split()) > 14 and old._overlap(s["say"], shown) > old.MAX_NARRATION_SLIDE_OVERLAP: rep.warn(f"{tag} scene '{s['id']}' puts its narration on screen ({old._overlap(s['say'], shown):.0%} of the phrases).")
+        if s["id"] not in (meta.get("reads") or []) and len(shown.split()) > 14 and old._overlap(s["say"], shown) > old.MAX_NARRATION_SLIDE_OVERLAP: rep.warn(f"{tag} scene '{s['id']}' puts its narration on screen ({old._overlap(s['say'], shown):.0%} of the phrases).")
     if any(DASH.search(t) for t in texts): rep.fail(f"{tag} long dash in on-screen text: {next(t for t in texts if DASH.search(t))!r}")
     bad = {w for w in old._spellcheck([say] + texts, "en_GB") if w.lower() not in allow and not w[:1].isupper()}
     if bad: rep.fail(f"{tag} spelling [en_GB] (fix, or list under allow:): {', '.join(sorted(bad)[:20])}")

@@ -87,8 +87,8 @@ week of their film. On YouTube itself, cuts of a long film did a third worse tha
 | Clip | The strange true thing | Points to | State |
 | --- | --- | --- | --- |
 | `short-eight-mistakes` | We hid eight mistakes on one page. AI found two. With the papers behind it: all eight | F4, article A8, lecture 10.1 | Finished, in a draft voice |
-| `short-sunday` | "I need this today", written on a Sunday. On Monday the AI still says: by tonight. Forty times out of forty | F4, lecture 3.1 | Planned |
-| `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him | F3, article A9 | Planned |
+| `short-sunday` | "I need this today", written on a Sunday. On Monday morning the AI still says: by tonight. 36 times out of 40 | F4, lecture 3.1 | Finished, in a draft voice |
+| `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A9. Not before 1 January 2027 | Finished, in a draft voice |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |

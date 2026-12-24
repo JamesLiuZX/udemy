@@ -42,11 +42,16 @@ join very short sentences to their neighbours.
 - Type at 80 px and up. Only a page that is shown as a page may be smaller, and then 32 px is the least.
 - One thing in a shot. Two things stand one above the other, never side by side.
 - A new picture every two to three seconds. The first frame is already full: no empty board, no build-up.
-- `export default { ...lesson({ board, scenes }), format: '9:16', overlay: ..., voiceLabel: { y: 112 } }`
-  for the marker look. The looks marker, riso, ledger and miniature measure the stage themselves;
-  swiss is still fixed to 16:9 in many places.
+- `studio/kit/clip.js` has the helpers. `export default { ...lesson({ board, scenes }), ...CLIP }` sets the
+  format, the captions and the place of "Computer voice". `plate()` is the label, `slip()` a sheet with
+  large words, `come()` its arrival, `tiles()` a grid of small things that can change colour.
+- Two patterns. Marker look: `episodes/short-sunday/scenes.js`. Two inks: `episodes/short-hundred/scenes.js`,
+  which borrows people, machine and dial from its film (`import * as W from '../ai-interview/world.js'`).
+  Marker, riso, ledger and miniature measure the stage themselves; swiss is still fixed to 16:9 in many places.
 - Paper that carries a mark is not tilted, and the words in a `.win` stand in one inner `<div>`,
   or each bold word drops to its own line.
+- A line that viewers should copy may be spoken word for word: name its scene in the front matter
+  (`reads: [scene]`), and the gate leaves it alone.
 
 ## 4. Check, render, hand over
 
