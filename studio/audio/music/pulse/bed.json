@@ -1,0 +1,26 @@
+{
+ "bpm": 112,
+ "beats": 4,
+ "key": "A minor",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 8.571429,
+  "B": 42.857143,
+  "C": 60.0,
+  "out": 85.714286
+ },
+ "loop": [
+  8.571429,
+  85.714286
+ ],
+ "mood": "modern, clean, moving; technology and tools",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. CC0 one-shots from sonic-pi-samples: perc_snap2, sn_dub."
+}

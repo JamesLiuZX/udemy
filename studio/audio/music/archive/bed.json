@@ -1,0 +1,25 @@
+{
+ "bpm": 126,
+ "beats": 4,
+ "key": "D minor",
+ "stems": [
+  "drums",
+  "bass",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 7.619048,
+  "B": 38.095238,
+  "C": 53.333333,
+  "out": 83.809524
+ },
+ "loop": [
+  7.619048,
+  83.809524
+ ],
+ "mood": "busy, dry, period; 1960s Wall Street back office",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:0, 0:11, 0:32, 128:40."
+}

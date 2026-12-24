@@ -96,7 +96,7 @@ export function camera(s, first = {}, { push = 0 } = {}) {
   const at = t => { let v = f0; for (const q of legs) { if (t < q.t) break; const p = q.d > 0 ? clamp((t - q.t) / q.d) : 1; v = mix(v, { ...v, ...(typeof q.v === 'function' ? q.v(t) : q.v) }, p >= 1 ? 1 : q.e(p)); } return push ? { ...v, zoom: v.zoom * (1 + push * t) } : v; };
   let T = -1, now = f0; const read = () => { const t = s.tl.time(); if (t !== T) { T = t; now = at(t); } return now; }, cam = {};
   for (const k of ['x', 'y', 'zoom', 'rot']) Object.defineProperty(cam, k, { get: () => read()[k], set() {}, enumerable: true });
-  s.cam = cam; const api = { at, to(v, t, d = 1.2, e = 'glide') { legs.push({ v, t: s.at(t), d, e: E(e) }); legs.sort((a, b) => a.t - b.t); T = -1; return api; }, cut(v, t) { return api.to(v, t, 0); } }; return api;
+  s.cam = cam; s.camAt = at; s.camCuts = () => legs.filter(q => q.d <= 0).map(q => q.t); const api = { at, to(v, t, d = 1.2, e = 'glide') { legs.push({ v, t: s.at(t), d, e: E(e) }); legs.sort((a, b) => a.t - b.t); T = -1; return api; }, cut(v, t) { return api.to(v, t, 0); } }; return api;
 }
 
 // ------------------------------------------------------------------ the desk
@@ -162,9 +162,13 @@ class Piece {
   }
 }
 
+const PLATE = []; let strokes = 0;
+/** Every photograph of a canvas leaves a copy behind that only the garbage collector frees, and our small script never makes it run.
+ *  A large request, dropped at once, does. Only while a film is rendered. */
+const breathe = () => { if (navigator.webdriver && ++strokes % 8 === 0) for (let i = 0; i < 3; i++) new ArrayBuffer(96 << 20); };
 /** One desk per scene. ground: 'desk' (blotter), 'cool' (register paper), 'news', 'white', a colour, or 'none'.
  *  rules: distance of the faint printed lines, 0 for none. lamp: how much the corners fall off. */
-export function desk(s, { ground = 'desk', rules = 96, columns = 0, step = 2, lamp = 1, tex = 1 } = {}) {
+export function desk(s, { ground = 'desk', rules = 96, columns = 0, step = 2, lamp = 1, tex = 1, fps = 30 } = {}) {
   const k = Math.max(1, Math.round((window.devicePixelRatio || 1) * 100) / 100), c = sheetOf(s.W * k, s.H * k); c.style.cssText = 'position:absolute;left:0;top:0;width:100%;height:100%'; s.back.appendChild(c); const g = c.getContext('2d', { alpha: false, willReadFrequently: true });
   const d = { s, W: s.W * k, H: s.H * k, step, items: [], ground, rules, canvas: c }; let last = null, pat = null;
   d.add = (a, o) => { const p = new Piece(d, a, o); d.items.push(p); return p; };
@@ -174,16 +178,39 @@ export function desk(s, { ground = 'desk', rules = 96, columns = 0, step = 2, la
   d.put = (it, { step: n = step, from, to } = {}) => d.draw((g, t, sc) => it.paint(g, t, sc, d.W, d.H), { z: it.z, step: n, from, to, sign: t => it.sign(t) });
   /** Paint something by hand, in desk units: d.draw((g, t, scale) => {...}, { z, step, sign: t => 'changes when the picture does' }) */
   d.draw = (fn, { z = 0, step: n = step, sign, from, to, fixed = false } = {}) => { const it = { z, fixed, n: ORDER++, t0: from === undefined ? -1e9 : s.at(from), t1: to === undefined ? 1e9 : s.at(to), paint(gg, t, sc) { const T = stepped(t, n); if (T < it.t0 - 1e-6 || T >= it.t1 - 1e-6) return; gg.save(); fn(gg, T, sc); gg.restore(); }, sign: t => { const T = stepped(t, n); return T < it.t0 - 1e-6 || T >= it.t1 - 1e-6 ? '' : it.n + '~' + (sign ? sign(T) : T.toFixed(3)); } }; d.items.push(it); return it; };
-  const paint = t => {
-    const v = s.cam, dr = s.driftV, z = v.zoom * dr.z, cx = v.x + dr.x, cy = v.y + dr.y, gr = typeof d.ground === 'function' ? d.ground(stepped(t, step)) : d.ground;
-    const sig = [cx.toFixed(2), cy.toFixed(2), z.toFixed(5), v.rot.toFixed(3), gr].join() + d.items.map(p => p.sign(t)).join('|'); if (sig === last) return; last = sig; tidy(s.start + t);
-    g.setTransform(k, 0, 0, k, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.imageSmoothingQuality = 'low';
-    g.translate(s.W / 2, s.H / 2); g.rotate(v.rot * Math.PI / 180); g.scale(z, z); g.translate(-cx, -cy); const R = Math.hypot(s.W, s.H) / 2 / z + 4;
+  // The desk and all that lies on it, as the camera sees it from v. ox, oy: how much further the picture reaches at the left and the top.
+  const lay = (g, v, t, gr, W = d.W, H = d.H, ox = 0, oy = 0) => {
+    const z = v.zoom, was = [d.W, d.H]; d.W = W; d.H = H; g.setTransform(k, 0, 0, k, ox, oy); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.imageSmoothingQuality = 'low';
+    g.translate(s.W / 2, s.H / 2); g.rotate(v.rot * Math.PI / 180); g.scale(z, z); g.translate(-v.x, -v.y); const cx = v.x, cy = v.y, R = Math.hypot(W, H) / 2 / k / z + 4 + (ox + oy) / k / z;
     if (gr !== 'none') { if (!pat || pat.name !== gr) { pat = { name: gr, p: g.createPattern(groundTile(gr), 'repeat') }; pat.p.setTransform(new DOMMatrix().scale(tex, tex)); } g.fillStyle = pat.p; g.fillRect(cx - R, cy - R, 2 * R, 2 * R);
       if (d.rules) { g.strokeStyle = HUE.line; g.globalAlpha = 0.42; g.lineWidth = Math.max(1.6, 1.4 / z); g.beginPath(); for (let y = Math.ceil((cy - R) / d.rules) * d.rules; y < cy + R; y += d.rules) { g.moveTo(cx - R, y); g.lineTo(cx + R, y); } g.stroke(); if (columns) { g.strokeStyle = '#cf5b45'; g.globalAlpha = 0.42; g.beginPath(); for (let x = Math.ceil((cx - R) / columns) * columns; x < cx + R; x += columns) for (const q of [0, 11]) { g.moveTo(x + q, cy - R); g.lineTo(x + q, cy + R); } g.stroke(); } g.globalAlpha = 1; } }
-    d.items.sort((a, b) => a.fixed - b.fixed || a.z - b.z || a.n - b.n); let held = false;
-    for (const p of d.items) { if (p.fixed && !held) { held = true; g.setTransform(k, 0, 0, k, 0, 0); } p.paint(g, t, p.fixed ? k : z * k); }
-    if (lamp) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'multiply'; g.globalAlpha = lamp; g.drawImage(lampTile(), 0, 0, d.W, d.H); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; }
+    for (const p of d.items) if (!p.fixed) p.paint(g, t, z * k); [d.W, d.H] = was;
+  };
+  // Motion blur. While the shutter is open (half a frame) paper does not change its pose, only the camera moves. So the desk is painted once,
+  // a little larger than the frame, and that plate is laid down along the way of the camera. The engine would paint everything 16 times.
+  // If there is anything but the desk in s.world (text or charts from the kit), the engine keeps the job, so that both blur alike.
+  const alone = () => s.camAt && ![...s.world.children].some(e => !e.classList.contains('lg-twin')), engine = s.fastMoves?.bind(s); s.fastMoves = (...a) => (alone() ? [] : engine(...a));
+  const seen = u => { const v = s.camAt(u), q = s.driftV; return { x: v.x + q.x, y: v.y + q.y, zoom: v.zoom * q.z, rot: v.rot }; };
+  const eyeOf = v => new DOMMatrix([k, 0, 0, k, 0, 0]).translate(s.W / 2, s.H / 2).rotate(v.rot).scale(v.zoom).translate(-v.x, -v.y), corners = [[0, 0], [1, 0], [0, 1], [1, 1]].map(([x, y]) => new DOMPoint(x * d.W, y * d.H));
+  const travel = t => {
+    if (!alone()) return null; let a = t - 0.25 / fps, b = t + 0.25 / fps; for (const c of s.camCuts()) { if (c <= t + 1e-6 && c > a) a = c; else if (c > t + 1e-6 && c <= b) b = c - 1e-5; }
+    const A = eyeOf(seen(a)), B = eyeOf(seen(b)), way = A.multiply(B.inverse()), far = Math.max(...corners.map(p => { const q = way.transformPoint(p); return Math.hypot(q.x - p.x, q.y - p.y); })) / k; if (far < 4.5) return null;
+    const all = Math.max(4, Math.ceil(far / 2.2)), m = all <= 14 ? 1 : Math.ceil(Math.sqrt(all / 1.6)); return { a, b, m, n: Math.ceil(all / m) };          // n copies, each of them already smeared by m small steps
+  };
+  const paint = t => {
+    const v = s.cam, dr = s.driftV, z = v.zoom * dr.z, cx = v.x + dr.x, cy = v.y + dr.y, gr = typeof d.ground === 'function' ? d.ground(stepped(t, step)) : d.ground;
+    const go = travel(t), sig = [cx.toFixed(2), cy.toFixed(2), z.toFixed(5), v.rot.toFixed(3), gr, go?.n, go?.m].join() + d.items.map(p => p.sign(t)).join('|'); if (sig === last) return; last = sig; tidy(s.start + t);
+    d.items.sort((a, b) => a.fixed - b.fixed || a.z - b.z || a.n - b.n);
+    if (!go) lay(g, { x: cx, y: cy, zoom: z, rot: v.rot }, t, gr); else {
+      const at = (i, n = go.n) => eyeOf(seen(lerp(go.a, go.b, (i + 0.5) / n))), mid = seen((go.a + go.b) / 2), M = eyeOf(mid), box = [0, 0, d.W, d.H]; for (const i of [0, go.n - 1]) { const back = M.multiply(at(i).inverse()); for (const p of corners) { const q = back.transformPoint(p); box[0] = Math.min(box[0], q.x); box[1] = Math.min(box[1], q.y); box[2] = Math.max(box[2], q.x); box[3] = Math.max(box[3], q.y); } }
+      const edge = go.m > 1 ? 14 : 2, ox = Math.ceil(-box[0]) + edge, oy = Math.ceil(-box[1]) + edge, W = Math.ceil(box[2]) + ox + edge, H = Math.ceil(box[3]) + oy + edge, plate = i => { const c = PLATE[i] ||= sheetOf(d.W + 160, d.H + 120); if (c.width < W || c.height < H) { const w = Math.max(W, c.width), h = Math.max(H, c.height); free(c); c.width = w; c.height = h; } return c; };
+      const smear = (to, from, n, way) => { to.imageSmoothingQuality = 'low'; to.globalCompositeOperation = 'source-over'; for (let i = 0; i < n; i++) { to.setTransform(way(i)); to.globalAlpha = 1 / (i + 1); to.drawImage(from, 0, 0, W, H, 0, 0, W, H); } to.globalAlpha = 1; };
+      let from = plate(0); const pg = pen(from); pg.save(); pg.setTransform(1, 0, 0, 1, 0, 0); pg.beginPath(); pg.rect(0, 0, W, H); pg.clip(); lay(pg, mid, t, gr, W, H, ox, oy); pg.restore();
+      if (go.m > 1) { const two = plate(1), all = go.n * go.m; smear(pen(two), from, go.m, j => new DOMMatrix().translate(ox, oy).multiply(at((all - go.m) / 2 + j, all)).multiply(M.inverse()).translate(-ox, -oy)); pen(two).setTransform(1, 0, 0, 1, 0, 0); from = two; }
+      smear(g, from, go.n, i => at(i).multiply(M.inverse()).translate(-ox, -oy));
+    }
+    g.globalAlpha = 1; g.setTransform(k, 0, 0, k, 0, 0); for (const p of d.items) if (p.fixed) p.paint(g, t, k);
+    if (lamp) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'multiply'; g.globalAlpha = lamp; g.drawImage(lampTile(), 0, 0, d.W, d.H); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; } breathe();
   };
   s.onFrame(paint); d.repaint = () => { last = null; }; return d;
 }

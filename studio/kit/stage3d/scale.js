@@ -34,6 +34,7 @@ export function measureUp({ of = 'gold', kg, tonnes, litres, m3, barrels, densit
   if (of === 'notes' || of === 'paper') {
     const S = { ...SHEET[of === 'notes' ? 'usd' : 'a4'], ...sheet }, count = Math.ceil(of === 'notes' ? amount / note : sheets ?? pages / sides),
       one = S.w * S.d * S.t / 1e9, high = count * S.t / 1000, f = { of, count, kg: count * S.g / 1000, m3: count * one, stack: high, sheet: S };
+    if (!(count > 0)) throw new Error(`trueScale3d: ${of} needs an amount above zero`);
     const what = of === 'notes' ? `${big(amount)} ${currency} in ${note} ${currency.replace(/s$/, '')} notes` : pages ? `${big(pages)} pages` : `${big(count)} sheets of paper`,
       basis = `${S.name} ${sig(S.w)} x ${sig(S.d)} mm, ${sig(S.t)} mm thick, about ${sig(S.g)} g`;
     if (of === 'paper' || high <= tall) return {

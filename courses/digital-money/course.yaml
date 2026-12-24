@@ -1,0 +1,825 @@
+# =============================================================================
+# Digital Money and Tokenisation, Without the Hype. Course C3 of docs/21-content-slate.md.
+# The market and Udemy's rules: docs/research-2026-12/08-udemy-market.md. What learners ask: file 03.
+# Facts: file 13. What we may say: file 15, lane 3 (crypto). Nothing here is released before the
+# employer's written yes covers this course by name.
+# The made-up practice world, every file, answer sheet and quiz: practice.md. The promo: promo.md.
+# Every number in this file has its source under `sources`, at the end. Facts read on 23 December 2026.
+# =============================================================================
+
+slug: digital-money
+title: "Digital Money and Tokenisation, Without the Hype"
+subtitle: "Stablecoins, tokenised funds, shares and deposits, read from their own papers. Five questions, one page, no wallet."
+
+# Three other titles to test. People type "tokenization" with a z, and "crypto" and "blockchain" sell (file 03, file 08).
+# The spelling on the sales page is the instructor's decision. Inside the course it is British.
+titles_to_test:
+  - "Stablecoins and Tokenization for Finance Professionals"
+  - "Tokenization Explained: Five Questions for Any Token"
+  - "Crypto and Blockchain at Work: Read the Paper First"
+
+# --- Landing page -----------------------------------------------------------
+# The AI sentence stands first and last until policy@udemy.com has answered (file 15, 5.3).
+# The text about risk is the ready block 4.4, with 4.3 inside it. Change neither without the lawyer.
+description: |
+  This course contains the use of artificial intelligence.
+
+  **Somebody in the meeting says "token", everybody nods, and then they look at you.** This course is for that Thursday.
+
+  Stablecoin. Tokenised fund. Tokenised share. Tokenised deposit. Behind each one there is a paper that says what you own, who owes you, and what happens on the day you want your money back. You will learn to open it, and to find five answers in ten minutes.
+
+  **By the end you will have:**
+
+  - One page with five questions that works for any product or press release with the word token in it
+  - That page filled in six times: for a real euro token, a coin, a fund, a gold token, a house, and a product you have never seen
+  - A reserve sheet, an exit page and a check for big numbers, each used on a case
+  - A way to sort any tokenised share into one of four boxes, by the words in its own paper
+  - Five sentences for your next meeting, and a calendar of the dates that will change them
+
+  **What you will build, section by section.** Section 1: two filled sheets. Section 2: a map of seven kinds of money. Sections 3 and 4: what stands behind a coin, and the way out. Section 5: a slide with numbers that you can defend. Sections 6 and 7: a fund, gold, a house and shares. Section 8: a yes, a no or a not yet for a token project. Section 9: ten minutes on the clock, and your page for Thursday.
+
+  **What makes it different.** It reads papers, not opinions. In the first lecture you open the public paper of a real euro token. Page 4 promises your money within twenty-four hours. On 17 December 2026 that counter had been shut for 207 days. Both facts come from the company's own pages, and you will see which page could have told you.
+
+  **One made-up company runs through the whole course.** Pellworth Coffee buys in dollars, sells in pounds and meets every Thursday at ten. You get its folder: a press release that promises too much, a reserve report that does not add up, an offer for a piece of a house. The people and the firms in it are invented, so nobody is hurt when something goes wrong. The real papers are real, with their dates and page numbers.
+
+  **What this course will not do.** It does not teach trading. You open no wallet, you pay for no token, and you get no price forecast. And it will not tell you that all of this is nonsense, because some of it works.
+
+  **What you need:** a computer, a PDF reader and a spreadsheet. Nothing else costs money. No card, no exchange account, no technical background. One lecture uses Claude to help you read a long paper. The plan that costs nothing will do, and you can also do that lecture by hand.
+
+  **Please read this.** This is general education about how digital assets work. It is not an offer, an advertisement for any service, or an invitation to buy, sell or trade. Prices can fall to zero. If a firm that holds your assets fails, there may be no scheme that pays you back. Rules differ by country: check your regulator's own list before you deal with any firm. All forms of investments carry risks, including the risk of losing all of the invested amount. Such activities may not be suitable for everyone. This is a course about how to research and check. It does not recommend any investment. [INSTRUCTOR-INPUT: the sentence about licences from file 15, block 4.3, once you have confirmed that it is true]
+
+  This course is independent. No company named in it made it, paid for it, saw it first or approved it.
+
+  **Who is teaching:** [INSTRUCTOR-INPUT: two true sentences about your own work, and your interests line, in the wording that your employer has approved]. Claude, an AI model, helped with the research, the scripts and the drawings.
+
+  Last checked: January 2027.
+
+  This course contains the use of artificial intelligence.
+
+big_idea: >-
+  A token tells you that you have one. It does not tell you what you have. That stands in the paper, and the paper answers
+  five questions: what do I own, who owes me, how do I get my money out, who can stop it, and what if the company fails.
+  The course teaches you to find the five answers in ten minutes, each with a page number, and to say them aloud in two.
+
+audience:
+  - "People in banks, finance, law, operations and technology who keep hearing stablecoin, tokenised fund and tokenised deposit in meetings, and have to say something sensible about them"
+  - "Treasurers, controllers, auditors, lawyers and project managers who are asked: do we need a token for this?"
+  - "Anyone who has nodded at the word token, and would like to have a page in front of them next time"
+
+not_for:
+  - "Traders. There is no strategy, no signal, no chart and no price forecast in this course"
+  - "People who want to issue a token or write a smart contract. This course teaches reading, not building"
+  - "Anyone who needs advice on their own money, tax or law. It is general education"
+
+prerequisites:
+  - "A computer with a PDF reader and a spreadsheet. Nothing else to pay for"
+  - "No wallet, no exchange account, no card and no sign-up. If somebody asks you to open one for this course, it was not us"
+  - "No technical background. Every term is explained the first time it is used"
+  - "Optional: a Claude account on the plan that costs nothing, for one lecture out of fifty. You can do that lecture by hand"
+
+outcomes:
+  - "Answer five questions about any product or press release with the word token in it, in ten minutes, from its own papers"
+  - "Tell a stablecoin, a deposit token, e-money and a fund unit apart with one sentence: who owes you"
+  - "Read a reserve report, and find what is missing, what is old and what the signature does not cover"
+  - "Work out the way out: who may ask for the money back, from what amount, for what fee and how fast"
+  - "Take a big market number apart before it reaches a slide"
+  - "Sort a tokenised share into one of four boxes by the words in its legal paper"
+  - "Say yes, no or not yet to a token project, and give the reason in one sentence"
+
+# --- Commercial -------------------------------------------------------------
+pricing:
+  launch: 19.99
+  standard: 19.99      # as in claude-at-work: growing courses list at 19.99 (file 08, section 3.2)
+primary_keywords: [tokenization, tokenisation, stablecoins, blockchain, digital assets, finance]
+free_preview_lectures: ["1.1", "1.2", "1.3", "4.2"]      # 22 minutes. The first finished sheet is there after five.
+
+# --- Compliance -------------------------------------------------------------
+ai_disclosure: "This course contains the use of artificial intelligence."
+human_voice_required: ["promo", "every lecture"]      # lane 3: his own recording at release, and his face in the promo and the section openers
+compliance_notes:
+  - "Lane 3 of file 15, amber until the employer's written yes covers this course by name, and also covers quoting the public papers of other firms in the industry, rivals and partners among them."
+  - "The computer voice (Kokoro) is a stand-in for drafts. Every released lecture is read by the instructor. His interests line is on camera in the first minute of lecture 1.1, and stands on the sales page."
+  - "No lecture opens an account, sends an order or moves a coin. Links go to legal papers, registers, rulings and data, never to a page where something can be bought. No referral links, no partner money."
+  - "Beside the name of a product we never use: buy, sell, hold, cheap, best, safe, insured, guaranteed, risk-free, 'I would'. 'Backed' needs three more words: by what, held by whom, on what date. 'Regulated' needs two: by whom, for what."
+  - "File 13, section 2 lists the lines we do not say. The ones that come up most: stablecoins beat Visa; a stock token is a share; all stock tokens are debt; a 500 billion market; instant settlement frees capital; you can always swap it for a dollar; regulated means that it cannot fail."
+  - "Until 18 January 2027 nobody says that the US law is in force. After that day every 'will' in 3.4, 4.3, 9.3 and 9.4 is read again."
+  - "Every screen that shows a product or a rule carries its date and its country. Every screen that we drew carries the plate: Drawn for teaching. Made-up papers carry: Made up for teaching. No real firm, person or product."
+  - "Company pages: one to three sentences, in our own type, with owner, title and date. Laws, rulings, public filings and central bank papers may be shown as pages, with only the lines we discuss lit. No logos. No copied charts."
+  - "StablR (1.1, 9.1, 9.3): only the company's own papers and the EU register, each with its date. No guess about the court, the money or the culprits. Write to the company a week before release and print its answer under the lecture. The sales page and the promo do not name it."
+  - "Private people appear by their role: the executive in 4.5, the founder in 9.1, the tenants in 6.4."
+  - "Visa's dashboard, RWA.xyz and DefiLlama: single figures, each with its source and date. Ask the three owners before a paid release. The data files 13-*.csv are not given to learners. EU register: 'drafted using material downloaded from ESMA's website'."
+  - "Any yield on screen (3.4, 3.5, 6.2) has its date, and beside it, in the same size: Past results. They do not predict the future."
+  - "6.5 needs its own lab run on the Moorhen prospectus before it is written. It may only say what those runs show. The results of the lease in claude-at-work must not be quoted here as if they were for this paper."
+  - "Real examples come in twos, from a period that closed at least 30 days before release (file 15, 5.1). 1.1 has one real token: its pair is in 3.2 and 4.2, and it does not go out before 17 January 2027."
+  - "bStocks and Coinbase certificates sit in the same box as in film F2 and article A3. Decide the reading once, and use it in all three."
+  - "One lecture has Setup in its title and states every cost. The last lecture is called exactly 'Bonus Lecture', and no other text describes it. If it promotes anything, the description gets the line: This course contains a promotion."
+
+# What nobody in the studio can decide. Longer version of each point: file 15, sections 4 and 6.
+only_the_instructor_can_settle:
+  - "The employer's written yes: to this course by name, to money from it, and to quoting rivals and partners"
+  - "Whether his right to work allows income from courses, and what the Ministry of Manpower says"
+  - "The two true sentences about himself, and the interests line: what he owns of the things named here"
+  - "The licence sentence on the sales page. It is true only if he confirms it"
+  - "One hour with a lawyer: could a paid course on digital tokens count as a digital token service under the Financial Services and Markets Act 2022, first schedule, paragraph 1(j); does the sales page meet the advertising code; is the rights table in section 7 read correctly"
+  - "His own voice for fifty lectures, and his face in the promo and nine openers"
+  - "Tokenisation or tokenization on the sales page, and which of the four titles goes first"
+  - "The letter to StablR, and what we do with the answer or the silence"
+  - "Permission from Visa, RWA.xyz and DefiLlama to show single figures in a paid course"
+  - "The box for bStocks and for Coinbase certificates: a debt with a pledge, or shares on trust"
+  - "Whether the gold behind the DBS token is allocated. Its page and its terms use different words. Ask the bank, or leave it out as 6.3 does now"
+  - "Udemy's GenAI Program, on which the role plays and the labs depend, and the question to policy@udemy.com about where the AI sentence goes"
+  - "A last check of every invented name against company registers. Only 'Dunlin' has been searched, once, on 23 December 2026, with no match"
+  - "What the Bonus Lecture holds, and whether it promotes anything"
+  - "Who updates the course in January: after 4 January, after 18 January, and after the first hearing in Malta"
+
+freshness_watch:
+  - {lecture: "1.1", why: "the newest notice, the day count, and whether a liquidator has been named"}
+  - {lecture: "1.4", why: "what the Claude plan that costs nothing allows"}
+  - {lecture: "3.2", why: "new quarterly figures from both companies"}
+  - {lecture: "3.4", why: "rates, the split and the rewards; the US ban on interest from 18 January 2027"}
+  - {lecture: "4.3", why: "the US clock starts on 18 January 2027, the British one on 25 October 2027; Singapore has no date"}
+  - {lecture: "5.1", why: "Visa changed its labels on 18 September 2026 and may do it again"}
+  - {lecture: "5.2", why: "the totals move every day"}
+  - {lecture: "6.2", why: "yield, smallest amounts and the list of funds"}
+  - {lecture: "6.3", why: "the DBS token has no physical redemption at launch; PAXG's fees change on 1 April 2027"}
+  - {lecture: "7.2", why: "new versions of the legal papers"}
+  - {lecture: "7.5", why: "opening hours of exchanges and platforms"}
+  - {lecture: "8.3", why: "the shared network of US banks is planned for the first half of 2027"}
+  - {lecture: "9.2", why: "four of the five contracts we read let their owner swap the code"}
+  - {lecture: "9.3", why: "the register is a living file"}
+  - {lecture: "9.4", why: "every date in it"}
+  - {lecture: "9.7", why: "replaced every month"}
+
+# --- Production -------------------------------------------------------------
+production:
+  engine: studio
+  look: swiss                       # flat colour, squares, blocks that travel. Blue is the firm, yellow is you, red is whatever can stop you.
+  master_picture: "One counter in a wall, and one sheet of paper beside it. Described in lecture 1.1. Every section lights another part of the counter."
+  section_openers: "The instructor on camera, 20 to 40 seconds, in the first lecture of each section. [INSTRUCTOR-INPUT: his own words]"
+  resolution: [1920, 1080]
+  fps: 30
+  target_lufs: -16.0
+  max_lecture_minutes: 10
+  spellcheck_lang: en_GB
+  voice: {engine: kokoro, name: af_heart, speed: 0.96}      # drafts only
+
+allow: [Pellworth, Orla, Samir, Tomasz, Nneka, Beatriz, Piet, Marram, Dunlin, Wigeon, Plover, Moorhen, Knotgrass, Whimbrel, Redshank, Curlew, StablR, stablecoin, stablecoins, blockchain, blockchains, tokenised, tokenise, suspen, insolven]
+
+# --- Downloads --------------------------------------------------------------
+# All of them are described in practice.md, exactly enough for somebody else to build. None is built yet.
+artifacts:
+  - {id: D01, name: "The Pellworth folder: every made-up paper in the course, with nine answer sheets", file: "pellworth-folder.zip", lecture: "1.1"}
+  - {id: D02, name: "The five-answer sheet, blank", file: "five-answer-sheet-blank.docx", lecture: "1.1"}
+  - {id: D03, name: "The five-answer sheet, filled in for a real euro token", file: "five-answer-sheet-real-token.pdf", lecture: "1.1"}
+  - {id: D04, name: "The real papers: 40 links, dates and pages to open", file: "real-papers-list.pdf", lecture: "1.4"}
+  - {id: D05, name: "The money map: seven kinds of money on one page", file: "money-map.docx", lecture: "2.5"}
+  - {id: D06, name: "The reserve sheet", file: "reserve-sheet.docx", lecture: "3.1"}
+  - {id: D07, name: "Five small calculators: interest, sending, dividend, pool, netting", file: "calculators.xlsx", lecture: "3.4"}
+  - {id: D08, name: "The exit page, with the five clocks on the back", file: "exit-page.docx", lecture: "4.6"}
+  - {id: D09, name: "The number check: five questions for a big number", file: "number-check.pdf", lecture: "5.3"}
+  - {id: D10, name: "Words to type: what to search for in any legal paper", file: "words-to-type.pdf", lecture: "7.2"}
+  - {id: D11, name: "Do we need a token for this? One page, seven questions", file: "do-we-need-a-token.docx", lecture: "8.5"}
+  - {id: D12, name: "The calendar: ten dates and the sentences they change", file: "calendar-of-dates.pdf", lecture: "9.4"}
+  - {id: D13, name: "The Thursday page: five sentences, two minutes", file: "thursday-page.docx", lecture: "9.6"}
+
+# --- Practice ---------------------------------------------------------------
+# Full text of every question, brief and answer: practice.md, parts C and D. A person reads each one before upload.
+# Role plays and labs sit behind Udemy's GenAI Program. If a lab cannot open our files, it becomes an assignment.
+practice:
+  quizzes: "30 scenario questions, three or four a section. Each one is a moment at work, never a definition."
+  assignments:
+    - {section: 1, lecture: "1.2", make: "The five-answer sheet for the Dunlin Dollar"}
+    - {section: 2, lecture: "2.5", make: "The money map"}
+    - {section: 3, lecture: "3.6", make: "The reserve sheet, and one sentence for the treasurer"}
+    - {section: 4, lecture: "4.6", make: "The exit page for a payment of 48,000 dollars, and the answer to the supplier"}
+    - {section: 5, lecture: "5.4", make: "One corrected slide"}
+    - {section: 6, lecture: "6.6", make: "The five-answer sheet for Turnstone House"}
+    - {section: 7, lecture: "7.6", make: "One page for the share plan committee"}
+    - {section: 8, lecture: "8.5", make: "The project page, with a yes, a no or a not yet"}
+    - {section: 9, lecture: "9.5", make: "The five-answer sheet for a product they have never seen, in ten minutes"}
+  role_plays:
+    - {id: RP1, section: 3, minutes: 5, with: "A finance director who thinks that attested means audited"}
+    - {id: RP2, section: 4, minutes: 5, with: "A supplier who wants her money in stablecoins tonight"}
+    - {id: RP3, section: 8, minutes: 5, with: "A bank's salesperson with a deposit token"}
+    - {id: RP4, section: 9, minutes: 3, with: "A director who has read one article"}
+  graded_labs:
+    - {id: L1, section: 1, task: "Fill five lines for the Dunlin Dollar, each with a page number, and upload the picture"}
+    - {id: L2, section: 8, task: "Net six trades between four firms, and upload the picture"}
+    - {id: L3, section: 9, task: "The Redshank sheet, with 'not stated' where the paper is silent, and upload the picture"}
+
+# =============================================================================
+# CURRICULUM: 9 sections, 50 lectures, 298 minutes.
+#   type      do = do it, break it, check it (36 of 50). case = one real day, step by step. explain, setup, update, bonus.
+#   does      what the learner does.   breaks   the mistake that we let happen on screen.   check   how it is caught.
+#   file      practice files (practice.md).   real   real papers, by their code under `sources`.
+#   makes     what is on the learner's desk at the end of the section.   not_when   the honest limit, said aloud in that section.
+# `planned` lectures have a plan and no script yet.
+# =============================================================================
+sections:
+  - id: 1
+    title: "One Token, Five Answers"
+    goal: "A real paper opened, five answers written down, and the first pretty sentence caught, all in the first eleven minutes."
+    makes: "Two filled five-answer sheets: one for a real euro token, one for the made-up Dunlin Dollar."
+    not_when: "The sheet shows what a paper promises. It cannot tell you whether a firm will keep its promise."
+    lectures:
+      - id: "1.1"
+        title: "One real token, five answers, one page"
+        type: do
+        duration: 5
+        does: "Searches the 58-page paper of a real euro token for five answers, and copies five sentences with their page numbers onto one sheet."
+        breaks: "Stops at page 4 (your money within 24 hours) and puts it on a slide. The counter had been shut for 207 days."
+        check: "Quote, page, date. 'Not stated' where the paper is silent. Then the newest notice, read last."
+        file: ["five-answer-sheet-blank.docx", "five-answer-sheet-real-token.pdf"]
+        real: [STABLR-WP, STABLR-MAY, STABLR-AUG, STABLR-OCT, STABLR-NOV, STABLR-DEC, EMT-CSV]
+      - id: "1.2"
+        title: "'Fully protected': the press release against the terms"
+        type: do
+        duration: 6
+        does: "Sets five claims from a press release beside four pages of terms, finds the sentence that stands where 'fully protected' should be, and finishes the second sheet."
+        breaks: "Copies 'redeem at any time' from the press release. Page 2 asks for a verified business and 100,000 dollars."
+        check: "Every line on the sheet comes from the terms. A press release may ask the question, never answer it."
+        file: ["1-dunlin-dollar-press-release.pdf", "1-dunlin-dollar-terms.pdf", "five-answer-sheet-blank.docx"]
+        status: planned
+      - id: "1.3"
+        title: "The map: five questions, nine sections, one folder"
+        type: explain
+        duration: 4
+        does: "Meets Pellworth Coffee and its Thursday meeting, sees which section answers which question, and marks the one that their own meeting needs first."
+        file: ["0-read-me-first.txt"]
+        status: planned
+      - id: "1.4"
+        title: "Setup: what you need and what it costs"
+        type: setup
+        duration: 3
+        does: "Unpacks the folder, opens one real paper and searches it. Cost: nothing. No wallet, no exchange account, no card. A Claude account is optional, for one lecture."
+        file: ["pellworth-folder.zip", "real-papers-list.pdf"]
+        status: planned
+
+  - id: 2
+    title: "What Is a Dollar on a Screen?"
+    goal: "Seven kinds of money that all say one dollar, sorted by the only thing that tells them apart: who owes it to you."
+    makes: "The money map: seven kinds of money on one page, with one empty row that section 6 fills."
+    not_when: "If you and the people you pay all sit in one country with instant bank payments, none of this is needed to pay anybody."
+    lectures:
+      - id: "2.1"
+        title: "Five dollars that look the same"
+        type: do
+        duration: 6
+        does: "Takes five made-up screens that all say 100.00, reads the small print under each, and sorts them by who owes the money."
+        breaks: "Puts the two tokens together because both are tokens. One is a deposit at a bank, the other a company's promise."
+        check: "Each row names somebody who owes, and the word in the small print that proves it."
+        file: ["2-five-dollars.pdf"]
+        status: planned
+      - id: "2.2"
+        title: "The life of one stablecoin: made, passed on, handed back, gone"
+        type: explain
+        duration: 5
+        does: "Follows one coin through four steps, and draws where the dollar sits while the coin is travelling."
+        real: [LLAMA, FSB, CIRCLE-Q3, BIS-1385]
+        status: planned
+      - id: "2.3"
+        title: "Stablecoin or deposit token? One sentence decides"
+        type: do
+        duration: 6
+        does: "Finds one sentence in a bank's two-page paper and one in Dunlin's terms, and writes the difference in ten words."
+        breaks: "Answers with the technology. Both use the same kind of list. The question in the room is who owes the money."
+        check: "Put the two sentences side by side: 'It is a deposit' and 'It is not a deposit'. Everything else follows from there."
+        file: ["2-wigeon-token-questions.pdf", "1-dunlin-dollar-terms.pdf"]
+        real: [FDIC, MICA]
+        status: planned
+      - id: "2.4"
+        title: "Who runs the list, and who can correct it?"
+        type: do
+        duration: 5
+        does: "Follows a payment through ten lines of a list in a spreadsheet, adds up who has what, and finds the line that went to an address with one wrong character."
+        breaks: "Asks for the list to be corrected. The list is right. The money went where somebody typed that it should go."
+        check: "All balances together must equal the 120,000 tokens that were made. The list balances, and one payment is still gone."
+        file: ["2-shared-list.xlsx"]
+        status: planned
+      - id: "2.5"
+        title: "Your turn: seven kinds of money on one page"
+        type: do
+        duration: 6
+        does: "Fills the money map from the folder: who owes it, what stands behind it, who keeps the interest, how you get out, what happens if they fail."
+        breaks: "Fills a box from memory. Two of the papers do not say who gets the interest."
+        check: "Every box has a file and a page behind it, or the words 'not stated'."
+        file: ["money-map.docx", "2-five-dollars.pdf", "2-wigeon-token-questions.pdf", "1-dunlin-dollar-terms.pdf"]
+        status: planned
+
+  - id: 3
+    title: "What Is Behind It, and Who Keeps the Interest?"
+    goal: "A reserve report read with a pencil, and the answer to the question that nobody asks aloud: who earns on my dollar?"
+    makes: "The reserve sheet for the Dunlin Dollar, one sentence for the treasurer, and an interest calculator with their own sum in it."
+    not_when: "A reserve report is about one day. Do not use it to speak about a week in which everybody asks for the money at once."
+    lectures:
+      - id: "3.1"
+        title: "Read a reserve report in eight minutes"
+        type: do
+        duration: 8
+        does: "Adds up a made-up reserve report. The items come to 409.9 million, not 415.9. A footnote leaves out 22.4 million tokens. 61 million is a loan to a sister company."
+        breaks: "Trusts the headline: 100.8 percent. With all the tokens and the right total it is 94.2."
+        check: "Four sums, always the same: add the list, count all the tokens, take out what cannot be paid out this week, and look at the date."
+        file: ["3-dunlin-reserve-report.pdf", "reserve-sheet.docx"]
+        status: planned
+      - id: "3.2"
+        title: "The two biggest coins, side by side"
+        type: case
+        duration: 6
+        does: "Fills one reserve sheet with two columns, USDT and USDC, from the companies' own figures of 30 September 2026: what stands behind each, what is not like cash, who checks it, who may ask for the money back."
+        file: ["reserve-sheet.docx"]
+        real: [TETHER-Q3, TETHER-SPLIT, TETHER-FEES, KPMG, CIRCLE-Q3, CIRCLE-MINT, CIRCLE-TR, USDXX]
+        status: planned
+      - id: "3.3"
+        title: "'Attested' is not 'audited'"
+        type: do
+        duration: 5
+        does: "Reads four short letters, underlines the verb in each, and puts them in order: who checked what, and for which days."
+        breaks: "Goes by the paper and the signatures. The letter with four signatures and a gold seal checked nothing at all."
+        check: "Three questions for any letter: which verb, which days, who asked for it?"
+        file: ["3-four-letters.pdf"]
+        real: [KPMG, TETHER-SPLIT]
+        status: planned
+      - id: "3.4"
+        title: "Where a hundred dollars' interest goes"
+        type: do
+        duration: 6
+        does: "Follows the interest on 100 dollars of a real coin for a year: 3.50 earned, 2.19 to the firms that spread the coin, 1.31 to the company, nothing from the issuer to the holder. Then puts in the sum that their own firm would leave there."
+        breaks: "Reads a percentage in an app as interest on the coin. It is the shop that pays, and the shop can stop."
+        check: "Ask who pays, out of what, and until when. If the answer is a partner, it is not the coin."
+        file: ["calculators.xlsx"]
+        real: [CIRCLE-Q3, COIN-Q3, GENIUS, MICA]
+        status: planned
+      - id: "3.5"
+        title: "Why a fund pays you and a coin does not"
+        type: explain
+        duration: 5
+        does: "Puts two sentences side by side, the law that forbids an issuer to pay interest and a fund paper that passes it on, and marks what the holder gives up in exchange: the open door."
+        real: [GENIUS, MICA, BUIDL, RWA-T, ICI]
+        status: planned
+      - id: "3.6"
+        title: "Your turn: a reserve sheet for the treasurer"
+        type: do
+        duration: 5
+        does: "Answers Samir's message about 400,000 Dunlin Dollars with one sheet and one sentence."
+        breaks: "Writes 'backed 94 percent' and stops. That was on 30 September, by the company's own figures, and nobody outside had tested them."
+        check: "The sentence has a number, a date and a name. If one is missing, it goes back."
+        file: ["3-message-from-samir.txt", "3-dunlin-reserve-report.pdf", "reserve-sheet.docx"]
+        status: planned
+
+  - id: 4
+    title: "The Way Out"
+    goal: "What happens on the day somebody wants the money back: at which counter, from what amount, how fast and at what price."
+    makes: "The exit page for a payment of 48,000 dollars, and an answer that the supplier can work with."
+    not_when: "If the supplier has a bank account and a day to spare, the bank may cost less. Do the sum before you decide."
+    lectures:
+      - id: "4.1"
+        title: "Two counters: the company's, and everybody else's"
+        type: do
+        duration: 6
+        does: "Finds in four redemption clauses who may stand at the company's counter, from what amount and for what fee, and where everybody else has to go."
+        breaks: "Reads 'one to one' and multiplies by 48,000. At Dunlin the counter starts at 100,000. Below that you need somebody who takes the coins, at his price."
+        check: "Three words before any sum: who, from, fee."
+        file: ["4-four-ways-out.pdf"]
+        real: [CIRCLE-MINT, TETHER-FEES]
+        status: planned
+      - id: "4.2"
+        title: "The weekend the counter was shut"
+        type: case
+        duration: 7
+        does: "Follows USDC from Friday 10 March 2023 to the Monday, hour by hour, and writes down at each step which of the two counters is open and at what price."
+        real: [FEDS, LLAMA]
+        status: planned
+      - id: "4.3"
+        title: "Five clocks: how long may they take?"
+        type: do
+        duration: 6
+        does: "Matches three clauses to the rules of five places, from one business day in Hong Kong to no number at all in the EU, and finds the clock that may stop when everybody asks on the same day."
+        breaks: "Quotes a rule that has not started. On 23 December 2026 two of the five were in force."
+        check: "Every rule gets three things: the place, the date it starts, and the paper it stands in."
+        file: ["4-four-ways-out.pdf", "exit-page.docx"]
+        real: [HK-GUIDE, BOE, UK-MAP, OCC, MAS-2023, MAS-2026, MICA]
+        status: planned
+      - id: "4.4"
+        title: "What it costs to send two hundred dollars"
+        type: do
+        duration: 7
+        does: "Adds up a central bank's own test from Italy to Brazil: five steps, 5.40 dollars, under twenty minutes. Then does the same sum for Pellworth's 48,000 dollars, by coin and by bank."
+        breaks: "Compares the network's 80 cents with the bank's whole price. The cost sits at the two ends."
+        check: "Count from bank account to bank account, both ways. If one end is missing, the sum is not finished."
+        file: ["calculators.xlsx", "4-message-from-beatriz.txt"]
+        real: [BDI, IMF-WP]
+        status: planned
+      - id: "4.5"
+        title: "One wrong character, one million dollars"
+        type: case
+        duration: 4
+        does: "Reads a US ruling of 7 December 2026 in four lines, and writes the two rules that a payments team needs before the first coin leaves: a small test first, and a second pair of eyes."
+        real: [TYPO]
+        status: planned
+      - id: "4.6"
+        title: "Your turn: the supplier wants to be paid in stablecoins"
+        type: do
+        duration: 6
+        does: "Writes the exit page for Beatriz's 48,000 dollars, and a friendly answer in five lines."
+        breaks: "The first draft says 'instant and free'. It is instant for the token, and it costs 336.80 at the prices in the folder."
+        check: "Read the page as Beatriz: on Monday, how many reais are in the bank account, and who said so?"
+        file: ["4-message-from-beatriz.txt", "calculators.xlsx", "exit-page.docx"]
+        status: planned
+
+  - id: 5
+    title: "Headline Numbers"
+    goal: "Three of the biggest numbers in the field, taken apart until something is left that can stand on a slide."
+    makes: "A corrected slide with four lines, each with a source and a date, and a check that works for the next big number."
+    not_when: "Do not use the small numbers to say that nothing is happening. What looks like payments grew by 83 percent in a year."
+    lectures:
+      - id: "5.1"
+        title: "Ninety trillion, three trillion, half a trillion"
+        type: do
+        duration: 7
+        does: "Peels one year of stablecoin movements down to payments: 89.98, then 3.25, then 0.49 trillion dollars, and writes the one line that may go on a slide."
+        breaks: "Puts the biggest number beside Visa's. On payments alone, Visa's own network is about 32 times as large."
+        check: "At every step ask what was taken out. In June 2026 the clean-up alone turned 1.79 trillion into 275 billion."
+        file: ["number-check.pdf"]
+        real: [VISA, VISA-AR, VISA-LOG, CT-JUNE]
+        status: planned
+      - id: "5.2"
+        title: "The half-trillion market that is mostly one machine"
+        type: do
+        duration: 6
+        does: "Splits a headline of 498.5 billion dollars into the 41.63 billion that can move and the rest that cannot, and finds the one platform that makes up 82 percent."
+        breaks: "Calls the rest fake. It is real business between large firms. It is just not a market that anybody can join."
+        check: "Two words tell you which number you are holding: 'distributed' can move, 'represented' cannot."
+        file: ["number-check.pdf"]
+        real: [RWA, BROADRIDGE]
+        status: planned
+      - id: "5.3"
+        title: "Five questions for any big number"
+        type: do
+        duration: 6
+        does: "Runs three made-up headlines through five questions: what was counted, what was counted twice, who counted, from when to when, compared with what."
+        breaks: "Admires 900 percent growth. It went from 2 million to 20, and one investor brought 17 of them."
+        check: "Write the number again without its biggest single item. If the story is gone, it was a story about one item."
+        file: ["5-three-headlines.pdf", "number-check.pdf"]
+        status: planned
+      - id: "5.4"
+        title: "Your turn: fix the slide before Thursday"
+        type: do
+        duration: 6
+        does: "Takes Piet's slide with four wrong lines, and gives each one a true number, a source and a date. It has to stay one slide."
+        breaks: "Repairs the numbers and keeps the title. 'Digital money is here' is still a claim without a source."
+        check: "Somebody else reads the slide and asks 'says who, and when?' at every line."
+        file: ["5-slide-to-fix.pptx", "5-three-headlines.pdf", "3-dunlin-reserve-report.pdf"]
+        status: planned
+
+  - id: 6
+    title: "A Token of a Thing"
+    goal: "Funds, gold and houses as tokens: which part is real, which record counts, and whether you can ever have the thing."
+    makes: "Three more filled sheets: a cash fund, a gold token and a house. The last row of the money map is filled too."
+    not_when: "Where a good public register exists, a token beside it is a second record, and somebody has to say which one counts."
+    lectures:
+      - id: "6.1"
+        title: "The record and the thing: which one wins?"
+        type: do
+        duration: 6
+        does: "Finds the sentence in three real papers and one made-up one that says which list counts when two lists disagree."
+        breaks: "Assumes that the blockchain wins. In all four, the other list does."
+        check: "Search for 'register', 'records' and 'prevail'. If nothing says which list counts, write 'not stated', and ask."
+        file: ["6-moorhen-cash-fund.pdf"]
+        real: [BENJI, DBS-TERMS, SEC-DRS]
+        status: planned
+      - id: "6.2"
+        title: "Tokenised cash funds: the part that works"
+        type: do
+        duration: 7
+        does: "Fills the sheet for one made-up fund that comes in two forms, with and without a token, and names what the token adds and which doors it closes."
+        breaks: "Says 'it pays 3.8 percent'. That was the average of seven days, on 23 December 2026, across 122 products. Past results. They do not predict the future."
+        check: "A yield goes on the page with its date, its fee and that line, or it stays off."
+        file: ["6-moorhen-cash-fund.pdf", "five-answer-sheet-blank.docx", "money-map.docx"]
+        real: [RWA-T, BUIDL, BENJI, IMF-CH3, ICI]
+        status: planned
+      - id: "6.3"
+        title: "Gold: 430 tokens to one bar"
+        type: do
+        duration: 6
+        does: "Reads the way out of three real gold tokens and one made-up one, and works out what it takes to stand there with a bar in both hands."
+        breaks: "Reads 'one token, one gram' as 'I can have my gram'. In the made-up terms the metal starts at 12,442 tokens."
+        check: "Ask for the thing itself: from what amount, where, and at what fee?"
+        file: ["6-whimbrel-gold-terms.pdf", "five-answer-sheet-blank.docx"]
+        real: [PAXG, PAXG-TC, XAUT, DBS-PGT]
+        status: planned
+      - id: "6.4"
+        title: "Thirty-nine houses"
+        type: case
+        duration: 6
+        does: "Puts a real token offer in Detroit beside the county's records, as reporters did, and finds whose name was on the deeds the whole time."
+        real: [WXYZ, MP-REALT]
+        status: planned
+      - id: "6.5"
+        title: "Thirty-six pages: Claude as a reading help"
+        type: do
+        duration: 8
+        does: "Lets Claude answer the five questions for a made-up prospectus of 36 pages, with word-for-word quotes and page numbers, and then checks every quote by hand in two minutes."
+        breaks: "Hands over the copy without page 31, the one that says who may close the way out. [To be written from the lab run, not before]"
+        check: "Search each quote yourself. What you cannot find in the paper does not go on the sheet. Then count the pages."
+        file: ["6-moorhen-prospectus.pdf", "6-moorhen-prospectus-short.pdf", "6-prompt-long-paper.txt"]
+        status: planned
+      - id: "6.6"
+        title: "Your turn: who owns Turnstone House?"
+        type: do
+        duration: 7
+        does: "Follows a made-up offer from the brochure to the land register, and fills the sheet: who owns the house, who lent on it, and what somebody with a token has."
+        breaks: "Finds the address in the register and stops. The house is real in the story. It belongs to somebody else."
+        check: "Three names have to match: the one in the brochure, the one on the register, the one that owes you."
+        file: ["6-turnstone-house-brochure.pdf", "6-turnstone-house-land-register.pdf", "five-answer-sheet-blank.docx"]
+        status: planned
+
+  - id: 7
+    title: "Tokenised Shares: Four Boxes"
+    goal: "Same company name, same price, four different things. The words in the paper sort them in five minutes."
+    makes: "A rights table for five made-up papers, and one page for the share plan committee."
+    not_when: "If you want a vote, or your own name on the company's list, most of what sits in these boxes cannot give it to you."
+    lectures:
+      - id: "7.1"
+        title: "Same name, same price, four different things"
+        type: explain
+        duration: 6
+        does: "Opens four boxes with the same company name on the lid, and writes on each one who owes, and whose name is on the company's own list."
+        real: [IOSCO, RH-DOCS, XS-DOCS, ONDO, DTCC-FAQ, SEC-DRS]
+        status: planned
+      - id: "7.2"
+        title: "Four words that sort the box"
+        type: do
+        duration: 7
+        does: "Types four words into five one-page papers, and puts each paper into its box: security entitlement, debt, on trust, derivative."
+        breaks: "Stops at the first hit of 'debt'. In one of the five the sentence reads 'do not constitute debt obligations'."
+        check: "Read the whole sentence around the hit. Then type 'voting' and 'insolven'."
+        file: ["7-five-papers.pdf", "words-to-type.pdf"]
+        real: [WORD-TEST]
+        status: planned
+      - id: "7.3"
+        title: "Votes, dividends and the thirty percent"
+        type: do
+        duration: 6
+        does: "Fills the rights table for the five papers, and works out what arrives from a dividend of 0.50: from 0.50 down to 0.325."
+        breaks: "Blames the token for the tax. A person in Singapore loses the same 30 percent on an ordinary US share. The 5 percent fee is the certificate's own."
+        check: "Two columns: what the tax office takes, and what the issuer takes."
+        file: ["7-five-papers.pdf", "calculators.xlsx"]
+        real: [CB-PROS, XS-KRAKEN, IRS-30, IRS-TREATY]
+        status: planned
+      - id: "7.4"
+        title: "If the issuer fails: two queues"
+        type: do
+        duration: 6
+        does: "Sends five holders to the right queue, the one for things that are theirs or the one for money that is owed, each with the sentence that sends them there."
+        breaks: "Puts everybody without a share into the back of the queue. A pledge and a trust stand further forward, on paper."
+        check: "One real case with an ending: at one broker that failed in 2008, customers got everything back and those it simply owed got 41.28 cents in the dollar."
+        file: ["7-five-papers.pdf"]
+        real: [SIPC-LBI, BSTOCKS, CB-PROS, UCC-8503]
+        status: planned
+      - id: "7.5"
+        title: "Open all night, with nobody there"
+        type: do
+        duration: 5
+        does: "Works out what 100 dollars of tokens bring in a pool that holds 92 dollars in all: 31.51. Then sets the promise 'day and night' against the exchanges' own hours."
+        breaks: "Trusts the price on the screen. It was right. There was just nobody on the other side."
+        check: "Before you quote a price at night, ask how much stands behind it."
+        file: ["calculators.xlsx"]
+        real: [CS-POOL, ML-23, SA-23]
+        status: planned
+      - id: "7.6"
+        title: "Your turn: one page for the share plan committee"
+        type: do
+        duration: 6
+        does: "Answers a message from the people team about 'share tokens' for staff with one page: which box, which rights, which queue, and what is not stated."
+        breaks: "Gives advice. The committee asked what it is, and not what the staff should do with their money."
+        check: "Read it aloud. If a sentence begins with 'you should', it comes out."
+        file: ["7-message-share-plan.txt", "7-five-papers.pdf"]
+        status: planned
+
+  - id: 8
+    title: "Settlement, and What the Banks Are Building"
+    goal: "Why a trade takes a day, what a faster one costs, and seven questions that tell you whether a project needs a token at all."
+    makes: "The project page for Project Estuary, with a yes, a no or a not yet, and the reason in one sentence."
+    not_when: "If one firm runs the list and everybody trusts that firm, an ordinary database does the job."
+    lectures:
+      - id: "8.1"
+        title: "Follow one share trade: thirty hours, two lanes"
+        type: explain
+        duration: 7
+        does: "Follows one US share trade from ten in the morning to half past four the next day, beside the same trade in tokens, and marks in both lanes where the money is waiting."
+        real: [DTC-CLOCK, DTCC-GUIDE, NOTICE, IMF-CH3]
+        status: planned
+      - id: "8.2"
+        title: "Instant is not free: the sum that banks do at night"
+        type: do
+        duration: 7
+        does: "Nets six made-up trades between four firms. Instead of 400 going round, 100 moves. Then settles the same six trades one by one, as they come."
+        breaks: "Promises that instant settlement frees money. In this sum it needs 130 in the luckiest order, and 400 if every payment has to be ready at once."
+        check: "Ask how much cash each firm needs in the morning, and not how fast it arrives."
+        file: ["8-six-trades.pdf", "calculators.xlsx"]
+        real: [DTCC-GUIDE, IMF-CH3, NOTICE]
+        status: planned
+      - id: "8.3"
+        title: "Deposit tokens: the banks' answer"
+        type: do
+        duration: 6
+        does: "Puts a stablecoin and a deposit token through the five questions side by side, and says in two sentences why a bank prefers one of them."
+        breaks: "Calls it a stablecoin from a bank. With a stablecoin the deposit leaves the bank. With a deposit token it stays there."
+        check: "Ask what the bank's balance sheet looks like afterwards."
+        file: ["2-wigeon-token-questions.pdf", "1-dunlin-dollar-terms.pdf"]
+        real: [FDIC, JPMC, TCH, DBS-CITI, DBS-JPM]
+        status: planned
+      - id: "8.4"
+        title: "Money that moves on a Saturday"
+        type: case
+        duration: 6
+        does: "Takes one real payment, made on Saturday 5 September 2026 between Singapore and the US, lists what had to be awake for it, and then asks where that helps most: with money that is pledged as security."
+        real: [DBS-CITI, IMF-CH3, BROADRIDGE, DTCC-FAQ]
+        status: planned
+      - id: "8.5"
+        title: "Do we need a token for this?"
+        type: do
+        duration: 7
+        does: "Runs Project Estuary, a made-up two-page proposal, through seven questions, and writes yes, no or not yet."
+        breaks: "Believes the five days. They are saved, and they come from a form that nobody signs, not from the ledger. A shared web page for 18,000 dollars saves the same five."
+        check: "Take the word token out of the proposal. Which benefits are still there?"
+        file: ["8-project-estuary.pdf", "do-we-need-a-token.docx"]
+        real: [IMF-CH3]
+        status: planned
+
+  - id: 9
+    title: "What Breaks, What the Rules Say, and Thursday"
+    goal: "The ways it goes wrong, the words 'regulated' and 'frozen' taken seriously, and then ten minutes on the clock."
+    makes: "A sheet for a product they have never seen, filled in ten minutes, and the Thursday page: five sentences, two minutes."
+    not_when: "Do not use the sheet to guess a price. There is no line for that on it."
+    lectures:
+      - id: "9.1"
+        title: "Three ways a coin loses its dollar"
+        type: case
+        duration: 7
+        does: "Follows three real cases to their end, then sorts twelve made-up warning cards into three piles: the money was never there, the money was stuck, the key was stolen."
+        file: ["9-twelve-cards.pdf"]
+        real: [SEC-TERRA, SEC-2023, FEDS, STABLR-AUG, STABLR-DEC, RESOLV]
+        status: planned
+      - id: "9.2"
+        title: "Who holds the switch?"
+        type: do
+        duration: 6
+        does: "Finds the sentence about freezing in Dunlin's terms, then one line in the public code of the largest stablecoin that needs no translation: destroyBlackFunds."
+        breaks: "Says 'nobody can touch it'. In all ten tokens that we checked on 23 December 2026, somebody can. It is just not the holder."
+        check: "Say 'can', never 'does'. Then ask what makes them press it: a court, a rule or their own judgement?"
+        file: ["1-dunlin-dollar-terms.pdf"]
+        real: [CODE-USDT, SWITCH-TEST, PAXG-TC, DTCC-FAQ, FROZE, GENIUS]
+        status: planned
+      - id: "9.3"
+        title: "'Regulated': by whom, and for what?"
+        type: do
+        duration: 6
+        does: "Looks up three names in the EU's public list: one that is on it, one that is made up, and one from their own work."
+        breaks: "Finds the name and stops. StablR was on the list on 22 December 2026, and its counter had been shut since May."
+        check: "Write four things: which list, which country, for which activity, on which day you looked."
+        file: ["9-three-names.txt"]
+        real: [ESMA-REG, EMT-CSV, STABLR-DEC, HK-LIC]
+        status: planned
+      - id: "9.4"
+        title: "The calendar: what changes on which date"
+        type: do
+        duration: 5
+        does: "Puts ten dates into their own calendar, each with the sentence that will be out of date on that day."
+        breaks: "Writes 'new US rules' on 18 January 2027. The interest ban and the two-day clock are due to start. Firms that already issue may ask to carry on while the regulator decides."
+        check: "Each entry has a place, a paper and a verb in the right tense."
+        file: ["calendar-of-dates.pdf"]
+        real: [OCC, OCC-APPLY, TSY, GENIUS, STABLR-DEC, EQUINITI, UK-MAP, PAXG, TCH, SEC-DRS, FCA-T1, MAS-2026]
+        status: planned
+      - id: "9.5"
+        title: "Ten minutes, five answers: a product you have never seen"
+        type: do
+        duration: 10
+        does: "Starts the clock and fills the sheet for Redshank, a made-up product. Its press release says 'tokenised deposit'. Then compares, line by line."
+        breaks: "Writes 'deposit' on line one, because the press release says so three times. Page 1 of the terms says 'profit participation note'."
+        check: "Five quotes, five pages, two dates, and the newest notice last. That one changes line three."
+        file: ["9-redshank-press-release.pdf", "9-redshank-terms.pdf", "9-redshank-notice.pdf", "five-answer-sheet-blank.docx"]
+        status: planned
+      - id: "9.6"
+        title: "Two minutes at the table"
+        type: do
+        duration: 6
+        does: "Turns one sheet into five sentences, says them aloud in under two minutes, and answers three hard questions from the table."
+        breaks: "Answers 'is it safe?' with yes or no. Nobody at the table can know that, and the page does not say it."
+        check: "Every sentence has a page behind it. What is not stated gets a name and a day: who asks, and by when."
+        file: ["thursday-page.docx"]
+        status: planned
+      - id: "9.7"
+        title: "What changed: January 2027"
+        type: update
+        duration: 5
+        does: "Opens five papers from the course again and corrects what has moved. One dated lecture, replaced every month."
+        file: ["calendar-of-dates.pdf"]
+        real: [OCC, STABLR-DEC, VISA, ESMA-REG, BOE]
+        status: planned
+      - id: "9.8"
+        title: "Bonus Lecture"
+        type: bonus
+        duration: 2
+        does: "[INSTRUCTOR-INPUT: what it holds, and whether it promotes anything]"
+        status: planned
+
+# =============================================================================
+# SOURCES. All read on 23 December 2026. Longer notes and trust grades: docs/research-2026-12/13-facts-tokenisation.md.
+# as_at is the date of the paper or of the figure. "company" = the firm says so itself. "second hand" = a news report.
+# =============================================================================
+sources:
+  # the token in lecture 1.1
+  STABLR-WP: {what: "White paper of StablR Euro, version 3.2, 58 pages: a claim on the issuer (p. 4), at par within 24 hours (p. 4), suspension case by case (p. 28), no guarantee scheme (p. 3), money kept in segregated accounts (p. 30), the company earns the interest (p. 14)", url: "https://stablr.com/whitepaper/StablR_EMI_Whitepaper_EURR_V3.2.pdf", as_at: "2 December 2025"}
+  STABLR-MAY: {what: "Notice: redemption stopped on Sunday 24 May 2026. To 17 December 2026 that is 207 days (our count)", url: "https://stablr.com/insights/stablr-discloses-cybersecurity-incident-affecting-usdr-and-eurr-token-operations", as_at: "25 May 2026"}
+  STABLR-AUG: {what: "Notice: about 6.41 million euro tokens and 14.33 million dollar tokens made without payment", url: "https://stablr.com/insights/notification-update-25-08-2026", as_at: "25 August 2026"}
+  STABLR-OCT: {what: "Notice: 'temporarily suspended'", url: "https://stablr.com/insights/notification-update-19-10-2026", as_at: "19 October 2026"}
+  STABLR-NOV: {what: "Notice: the shareholders applied to a court in Malta to wind the company up", url: "https://stablr.com/insights/notification-update-06-11-2026", as_at: "6 November 2026"}
+  STABLR-DEC: {what: "Notice: 'no redemptions, payments or token transfers are being made'", url: "https://stablr.com/insights/notification-update-17-12-2026", as_at: "17 December 2026"}
+  # registers and rules
+  ESMA-REG: {what: "The EU's page with the registers for crypto-assets", url: "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica", as_at: "22 December 2026"}
+  EMT-CSV: {what: "EU register of e-money token issuers: 26 issuers, StablR Ltd among them, Tether not. Drafted using material downloaded from ESMA's website", url: "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv", as_at: "22 December 2026"}
+  MICA: {what: "EU Regulation 2023/1114: a claim against the issuer, back 'at any time and at par value', no interest", url: "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng", as_at: "in force"}
+  GENIUS: {what: "US law on payment stablecoins: no interest from the issuer; must be able to block or burn on a lawful order; US platforms only with approved coins from 18 July 2028", url: "https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm", as_at: "signed 18 July 2025, starts 18 January 2027"}
+  OCC: {what: "US bank regulator's final rule: two business days to pay; notice to the regulator, and perhaps more time, if more than 10 percent is asked back within 24 hours; starts 18 January 2027", url: "https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm", as_at: "23 October 2026"}
+  OCC-APPLY: {what: "How firms that already issue may ask for a waiver while their application is decided", url: "https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-65.html", as_at: "14 December 2026"}
+  TSY: {what: "US Treasury rule on issuers under a state licence", url: "https://home.treasury.gov/news/press-releases/sb0721/", as_at: "23 December 2026"}
+  FDIC: {what: "US deposit insurer: a deposit in token form is treated as a deposit; cover on an issuer's reserves does not pass to coin holders", url: "https://public-inspection.federalregister.gov/2026-25361.pdf", as_at: "approved 10 December 2026"}
+  HK-GUIDE: {what: "Hong Kong guideline for licensed issuers: pay within one business day. In force since 1 August 2025", url: "https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Guideline_on_supervision_of_licensed_stablecoin_issuers_eng.pdf", as_at: "2025"}
+  HK-LIC: {what: "The first two licences in Hong Kong", url: "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/04/20260410-4/", as_at: "10 April 2026"}
+  BOE: {what: "Bank of England, large sterling stablecoins: pay within 24 hours of a complete request", url: "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice", as_at: "15 December 2026"}
+  UK-MAP: {what: "UK plan: the regime starts on 25 October 2027; first digital government bond by 31 March 2027", url: "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf", as_at: "December 2026"}
+  MAS-2023: {what: "Singapore's framework: pay within five business days. Not yet law", url: "https://www.mas.gov.sg/news/media-releases/2023/mas-finalises-stablecoin-regulatory-framework", as_at: "15 August 2023"}
+  MAS-2026: {what: "Singapore's draft law, out for comment from 1 September to 16 October 2026. No start date", url: "https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework", as_at: "1 September 2026"}
+  # coins, reserves, interest
+  LLAMA: {what: "All stablecoins: 280.94 billion dollars on 23 December 2026. USDC in March 2023: 43.2 billion, then 32.3 billion three weeks later. Ask before use in a paid course", url: "https://stablecoins.llama.fi/stablecoincharts/all", as_at: "23 December 2026"}
+  FSB: {what: "99 percent of stablecoins by value follow the US dollar", url: "https://www.fsb.org/uploads/P121026-2.pdf", as_at: "12 October 2026"}
+  CIRCLE-Q3: {what: "Third quarter of 2026: 658 million dollars of reserve income on an average of 73.3 billion coins, 412 million of it paid to distributors and other direct costs. For 100 dollars and a year: 3.50, 2.19, 1.31 (our sum)", url: "https://www.circle.com/pressroom/circle-reports-third-quarter-2026-results", as_at: "4 November 2026, company"}
+  CIRCLE-MINT: {what: "'Circle Mint is not available to individuals'", url: "https://www.circle.com/circle-mint", as_at: "23 December 2026, company"}
+  CIRCLE-TR: {what: "The part of the reserve outside the fund", url: "https://www.circle.com/transparency", as_at: "December 2026, company"}
+  USDXX: {what: "The fund behind most of USDC: 56.1 billion dollars, 71 percent overnight loans, 29 percent Treasury bills", url: "https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund", as_at: "22 December 2026"}
+  TETHER-Q3: {what: "183.5 billion dollars of tokens, 7.95 billion of cushion, 30 September 2026", url: "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/", as_at: "30 October 2026, company"}
+  TETHER-SPLIT: {what: "The reserve by type, from the BDO report: about 27 percent is not like cash", url: "https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/", as_at: "30 September 2026, second hand"}
+  TETHER-FEES: {what: "Redeeming with the company: from 100,000 dollars, fee 1,000 dollars or 0.1 percent, whichever is more", url: "https://tether.to/en/fees/", as_at: "23 December 2026, company"}
+  KPMG: {what: "The full 2025 accounts of Tether got a clean audit opinion", url: "https://www.theblock.co/news/business/2026-08-13-tether-kpmg-first-full-audit-usdt-clean-opinion-411760", as_at: "13 August 2026, second hand"}
+  COIN-Q3: {what: "Coinbase, third quarter of 2026: 306.9 million dollars of stablecoin revenue, 129.2 million of it passed to customers as rewards", url: "https://sec-api.io/insights/coinbase-coin-q3-2026-earnings-sec-filing-analysis", as_at: "1 November 2026, second hand"}
+  ICI: {what: "Ordinary US money market funds: 8.08 trillion dollars", url: "https://www.webull.com/news/16031733680317440", as_at: "2 December 2026, a copy of the release"}
+  FEDS: {what: "USDC in March 2023: 3.3 billion dollars stuck in a failed bank, 86 cents at the low, payments again on the Monday, 3.8 billion paid out by the Wednesday", url: "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html", as_at: "17 December 2025"}
+  # sending and volumes
+  BDI: {what: "Bank of Italy's test, 24 and 26 March 2026: 200 dollars from Italy to Brazil cost 5.40 (1.16, 1.28, 0.80, 2.16, 0.00) and took under twenty minutes", url: "https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf", as_at: "July 2026"}
+  IMF-WP: {what: "270 routes: 2.18 percent on average for 200 dollars by stablecoin. On about one route in three the old way still costs less", url: "https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf", as_at: "October 2026"}
+  BIS-1385: {what: "How the old rails work, and what Circle's own counter does", url: "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins.pdf", as_at: "October 2026"}
+  TYPO: {what: "One wrong character, one million dollars of USDC; a US appeals court sided with the issuer on 7 December 2026", url: "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619", as_at: "8 December 2026, second hand"}
+  VISA: {what: "Twelve months to November 2026: 89.98 trillion dollars moved, 3.25 adjusted, 0.49 labelled as payments. June 2026 now reads 275 billion. Payments per month from 32.0 to 58.6 billion in a year. Ask before use in a paid course", url: "https://visaonchainanalytics.com/transactions", as_at: "November 2026"}
+  VISA-LOG: {what: "Why the figures fell: new labels on 18 September 2026", url: "https://visaonchainanalytics.com/changelog", as_at: "18 September 2026"}
+  VISA-AR: {what: "Visa's own payments volume: 15.7 trillion dollars in its year to September 2026", url: "https://s29.q4cdn.com/385744025/files/doc_downloads/2026/AR/V_AR_2027_WO84_WR-85.pdf", as_at: "2026"}
+  CT-JUNE: {what: "June 2026 as it was first reported: 1.79 trillion dollars", url: "https://cointelegraph.com/news/stablecoin-transaction-volume-hits-record-179-trillion-in-june-visa", as_at: "6 July 2026, second hand"}
+  # tokens of things
+  RWA: {what: "41.63 billion dollars of tokens that can move, 456.88 billion of records that cannot, 408.46 billion of it on one platform (82 percent of the sum). Ask before use in a paid course", url: "https://app.rwa.xyz/", as_at: "23 December 2026"}
+  RWA-T: {what: "Tokenised US Treasury products: 122 products, 15.31 billion dollars, average seven-day yield 3.80 percent", url: "https://app.rwa.xyz/treasuries", as_at: "23 December 2026"}
+  BROADRIDGE: {what: "The one platform: overnight loans of 397 billion dollars a day in November 2026", url: "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november", as_at: "3 December 2026, company"}
+  BUIDL: {what: "BlackRock's tokenised fund: from 5 million dollars, 106 holders on 6 October 2026", url: "https://eco.com/support/en/articles/15483226-what-is-buidl-blackrock-s-tokenized-treasury-fund", as_at: "October 2026, second hand"}
+  BENJI: {what: "Franklin Templeton's tokenised fund: the transfer agent keeps the official record", url: "https://digitalassets.franklintempleton.com/benji/", as_at: "23 December 2026, company"}
+  PAXG: {what: "PAX Gold: fees, and what changes on 1 April 2027", url: "https://support.paxos.com/articles/5590384005-pax-gold-paxg-overview", as_at: "23 December 2026, company"}
+  PAXG-TC: {what: "PAX Gold, terms: a bar from 430 tokens plus a fee; the company can freeze tokens", url: "https://www.paxos.com/terms-and-conditions/pax-gold-terms-conditions", as_at: "23 December 2026"}
+  XAUT: {what: "Tether Gold, terms: steps of 430 tokens, delivery in Switzerland", url: "https://gold.tether.to/", as_at: "23 December 2026, company"}
+  DBS-PGT: {what: "DBS Physical Gold Token: 'Physical redemption is not available at launch.'", url: "https://www.dbs.com.sg/personal/support/wealth-invest-physical-gold-token.html", as_at: "8 December 2026, company"}
+  DBS-TERMS: {what: "The agreement behind it: 'off-chain records shall prevail over the records on the Blockchain'", url: "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf", as_at: "read 23 December 2026"}
+  WXYZ: {what: "39 homes in Detroit sold as tokens for more than 2.72 million dollars, with another owner on all the deeds", url: "https://www.wxyz.com/news/crypto-real-estate-company-realt-collected-millions-from-investors-for-detroit-properties-it-doesnt-own", as_at: "9 July 2025, second hand"}
+  MP-REALT: {what: "State of that company in March 2026: almost all weekly payouts stopped", url: "https://www.michiganpublic.org/social-justice/2026-03-20/the-model-no-longer-works-crypto-landlords-detroit-enterprise-is-crumbling", as_at: "20 March 2026, second hand"}
+  # shares
+  IOSCO: {what: "World body of market regulators on tokenised shares, and on what an ordinary account gives you", url: "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf", as_at: "November 2026"}
+  RH-DOCS: {what: "Robinhood Stock Tokens: 'tokenised debt securities'", url: "https://docs.robinhood.com/chain/stock-tokens/", as_at: "23 December 2026"}
+  XS-DOCS: {what: "xStocks: 'a bearer debt instrument classified as a tracker certificate'", url: "https://docs.xstocks.fi/docs/product-legal-overview", as_at: "23 December 2026"}
+  XS-KRAKEN: {what: "xStocks: 30 percent US tax before a dividend is reinvested", url: "https://support.kraken.com/articles/xstocks-faq", as_at: "23 December 2026, company"}
+  ONDO: {what: "Ondo: 'a structured note: a debt instrument'", url: "https://docs.ondo.finance/ondo-stocks/legal-and-regulatory", as_at: "23 December 2026"}
+  BSTOCKS: {what: "Prospectus of a certificate at Binance: shares held 'on trust for the benefit of the Certificate holders'", url: "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf", as_at: "23 June 2026"}
+  CB-PROS: {what: "Prospectus of a certificate at Coinbase: a 5 percent fee and 30 percent tax on dividends; 'do not constitute debt obligations'; a court may be asked to set the trust aside", url: "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf", as_at: "4 August 2026"}
+  DTCC-FAQ: {what: "The US vault's own tokens: same rights as today, with claw-back; no collateral value in its own system at launch", url: "https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf", as_at: "2026"}
+  SEC-DRS: {what: "The registered owner stays the vault's own name; a faster way into your own name must start by 30 June 2027", url: "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23743.pdf", as_at: "18 November 2026"}
+  EQUINITI: {what: "A registrar and a venue plan to switch registered shares to tokens and back, early 2027", url: "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203", as_at: "18 December 2026, second hand"}
+  WORD-TEST: {what: "Our own test: four words typed into ten legal papers. The right word landed on the sentence that matters", where: "docs/research-2026-12/data/13-word-test.csv", as_at: "23 December 2026"}
+  IRS-30: {what: "US tax of 30 percent on most US income of foreigners", url: "https://www.irs.gov/individuals/international-taxpayers/nra-withholding", as_at: "23 December 2026"}
+  IRS-TREATY: {what: "Singapore is not on the list of US income tax treaties", url: "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z", as_at: "15 December 2026"}
+  SIPC-LBI: {what: "Lehman's US broker: customers got 100 percent, those it simply owed got 41.28 percent", url: "https://www.sipc.org/news-and-media/news-releases/20220928", as_at: "28 September 2022"}
+  UCC-8503: {what: "US law: shares that a broker keeps for you are not its property", url: "https://www.law.cornell.edu/ucc/8/8-503", as_at: "23 December 2026"}
+  CS-POOL: {what: "The middle pool for stock tokens held 92 dollars on 31 August 2026. The 31.51 is our sum", url: "https://cryptoslate.com/nyse-backed-crypto-venture-faces-90-stock-rejection-as-92-liquidity-problem-threatens-tokenization-dream/", as_at: "6 November 2026, second hand"}
+  ML-23: {what: "Big US exchanges open longer from 6 December 2026: 115 of 168 hours a week (our count)", url: "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions", as_at: "4 December 2026"}
+  SA-23: {what: "How thin the night is: about 0.8 percent of the value traded, second quarter of 2026", url: "https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/", as_at: "7 December 2026, second hand"}
+  # settlement and banks
+  DTC-CLOCK: {what: "The end of the US settlement day: about 4:30 pm in New York", url: "https://www.dtcc.com/-/media/Files/Downloads/legal/service-guides/Settlement.pdf", as_at: "in force"}
+  DTCC-GUIDE: {what: "Netting cuts what has to be paid by 98 percent on average, 2025", url: "https://www.dtcc.com/products-and-services/clearing-settlement-services", as_at: "2025, company"}
+  NOTICE: {what: "A US token venue in its own words: 'no margin, no borrowing, and no netting of trades before settlement'", url: "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf", as_at: "20 November 2026"}
+  IMF-CH3: {what: "'Many claimed benefits of tokenization are the benefits of digitalization.' Collateral is 'among the most compelling early-use cases'. India settles some shares on the same day without any of it", url: "https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf", as_at: "October 2026"}
+  JPMC: {what: "JPMorgan's own figure: 7 billion dollars a day on its ledgers", url: "https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum", as_at: "19 October 2026, company"}
+  DBS-CITI: {what: "First dollar payment at a weekend with deposit tokens, Singapore to the US, 5 September 2026", url: "https://www.theblock.co/news/business/2026-09-07-dbs-citi-say-they-completed-first-weekend-usd-payment-between-singapore-and-us-via-tokenized-deposits-413689", as_at: "7 September 2026, second hand"}
+  DBS-JPM: {what: "Dollar deposit tokens between DBS and JPMorgan, live since 16 November 2026", url: "https://www.theblock.co/news/business/2026-11-16-dbs-jpmorgan-launch-tokenized-deposit-transfers-440854", as_at: "16 November 2026, second hand"}
+  TCH: {what: "Shared token network of large US banks, planned for the first half of 2027", url: "https://thedefiant.io/converge/tradfi-and-fintech/four-major-us-banks-and-the-clearing-house-plan-shared-tokenized-deposit-network", as_at: "2026, second hand"}
+  FCA-T1: {what: "One-day settlement in the EU, the UK and Switzerland from 11 October 2027", url: "https://www.fca.org.uk/markets/about-t1-settlement", as_at: "23 December 2026"}
+  # what breaks, and the switch
+  SEC-TERRA: {what: "TerraUSD: 40 billion dollars gone in May 2022; a jury found the company and its founder liable on 5 April 2024", url: "https://www.sec.gov/newsroom/press-releases/2024-73", as_at: "June 2024"}
+  SEC-2023: {what: "Interest of up to 20 percent was advertised", url: "https://www.sec.gov/newsroom/press-releases/2023-32", as_at: "February 2023"}
+  RESOLV: {what: "About 80 million tokens printed without backing, about 25 million dollars taken, 22 March 2026", url: "https://www.theblock.co/news/defi/2026-03-22-resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million-394582", as_at: "22 March 2026, second hand"}
+  CODE-USDT: {what: "Public code of USDT: addBlackList, pause, destroyBlackFunds", url: "https://repo.sourcify.dev/1/0xdAC17F958D2ee523a2206206994597C13D831ec7", as_at: "23 December 2026"}
+  SWITCH-TEST: {what: "Our own check of ten tokens: every one has a switch, and the holder does not hold it", where: "docs/research-2026-12/data/13-who-holds-the-switch.csv", as_at: "23 December 2026"}
+  FROZE: {what: "Tether's own count: more than 3.7 billion dollars frozen in 2026, about 1.2 billion returned to victims since it began", url: "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309", as_at: "14 December 2026, company"}

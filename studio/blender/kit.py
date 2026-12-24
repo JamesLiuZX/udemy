@@ -112,9 +112,9 @@ def mat(color='white', finish=None, shade=1.0, tex=None, vcol=False, bump=None, 
     if last: L.new(last.outputs['Normal'], I['Normal'])
     _mats[key] = m; return m
 
-def glass(tint=(.97, .99, 1), density=.06, edge=.55, shine=.55):
-    """Clear glass that stays transparent in the sprite: whatever is behind the sprite shows through it. density: haze in the middle, edge: extra haze where it curves away, shine: strength of the window reflection. Only haze and light, no real reflections: those would leave the alpha noisy."""
-    k = ('glass', tint, density, edge, shine)
+def glass(tint=(.97, .99, 1), density=.06, edge=.55, shine=.55, rim=None):
+    """Clear glass that stays transparent in the sprite: whatever is behind the sprite shows through it. density: haze in the middle, edge: extra haze where it curves away, shine: strength of the window reflection, rim: a darker colour where it curves away, for a large vessel that has to show on a pale ground. Only haze and light, no real reflections: those would leave the alpha noisy."""
+    k = ('glass', tint, density, edge, shine, rim)
     if k in _mats: return _mats[k]
     m = bpy.data.materials.new('glass'); m['glass'] = 1; m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); L = nt.links
     def f(op, a, b=None, c=None):
@@ -128,6 +128,8 @@ def glass(tint=(.97, .99, 1), density=.06, edge=.55, shine=.55):
     def dot(v): n = _node(nt, 'ShaderNodeVectorMath', operation='DOT_PRODUCT'); n.inputs[1].default_value = v; L.new(co.outputs['Reflection'], n.inputs[0]); return n.outputs['Value']
     far = f('MAXIMUM', f('DIVIDE', f('ABSOLUTE', dot(r)), .30), f('DIVIDE', f('ABSOLUTE', dot(u)), .36)); win = f('MULTIPLY', f('SUBTRACT', 1, f('SMOOTH_MIN', 1, f('MAXIMUM', f('MULTIPLY', f('SUBTRACT', far, .80), 4), 0), .05)), f('GREATER_THAN', dot(K), 0))
     tr = _node(nt, 'ShaderNodeBsdfTransparent'); em = _node(nt, 'ShaderNodeEmission', Color=(*tint, 1), Strength=.86); mx = _node(nt, 'ShaderNodeMixShader'); L.new(f('MINIMUM', f('MULTIPLY_ADD', win, shine, haze), .96), mx.inputs[0]); L.new(tr.outputs[0], mx.inputs[1]); L.new(em.outputs[0], mx.inputs[2]); out = _node(nt, 'ShaderNodeOutputMaterial'); L.new(mx.outputs[0], out.inputs[0])
+    if rim:
+        c = _node(nt, 'ShaderNodeMix'); c.data_type = 'RGBA'; c.inputs[6].default_value = (*tint, 1); c.inputs[7].default_value = (*rim, 1); L.new(f('MULTIPLY', f('SMOOTH_MIN', 1, f('MULTIPLY', f('POWER', lw.outputs['Facing'], 2.2), 1.5), .1), f('SUBTRACT', 1, win)), c.inputs[0]); L.new(c.outputs[2], em.inputs['Color'])
     _mats[k] = m; return m
 
 # ------------------------------------------------------------------ objects and transforms

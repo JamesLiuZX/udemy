@@ -1,0 +1,26 @@
+{
+ "bpm": 78,
+ "beats": 4,
+ "key": "F major",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 12.307692,
+  "B": 36.923077,
+  "C": 61.538462,
+  "out": 86.153846
+ },
+ "loop": [
+  12.307692,
+  86.153846
+ ],
+ "mood": "close, personal, unhurried; money in real life",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:49, 128:40, 8:0."
+}

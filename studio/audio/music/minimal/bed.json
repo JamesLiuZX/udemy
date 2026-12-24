@@ -1,0 +1,24 @@
+{
+ "bpm": 60,
+ "beats": 4,
+ "key": "D minor",
+ "stems": [
+  "bass",
+  "pad",
+  "keys",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 8.0,
+  "B": 40.0,
+  "C": 64.0,
+  "out": 88.0
+ },
+ "loop": [
+  8.0,
+  88.0
+ ],
+ "mood": "still, open, serious; one quiet sentence that matters",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:52, 8:0."
+}

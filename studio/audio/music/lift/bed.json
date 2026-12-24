@@ -1,0 +1,26 @@
+{
+ "bpm": 108,
+ "beats": 4,
+ "key": "D major",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 8.888889,
+  "B": 26.666667,
+  "C": 44.444444,
+  "out": 80.0
+ },
+ "loop": [
+  8.888889,
+  80.0
+ ],
+ "mood": "open, bright, steady; the turn and the payoff",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:49, 20:49, 30:49. CC0 one-shots from sonic-pi-samples: drum_cymbal_soft, drum_snare_soft, drum_splash_soft, drum_tom_mid_soft, perc_snap2."
+}

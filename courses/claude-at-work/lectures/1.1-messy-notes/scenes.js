@@ -1,7 +1,7 @@
 // Lecture 1.1. Master picture: a messy page on the left, a clean list on the right, and the same words crossing the gap.
 import { lesson, md } from 'kit/lesson.js';
 import * as A from 'kit/looks/marker-art.js';
-import * as O from './stub-office.js';
+import * as O from 'kit/looks/marker-office.js';
 
 const get = f => fetch(new URL('./assets/' + f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f + ' is missing'); return r; });
 const NOTES = (await (await get('notes.txt')).text()).trimEnd(), REQUEST = (await (await get('request.txt')).text()).trim(), ANSWER = await (await get('answer.json')).json();
@@ -17,9 +17,12 @@ const parts = (s, page, times) => { let now = null; for (const e of page.childre
 export default lesson({
   board(b, T) {
     // ---- half past nine, seven people
-    const room = O.meetingTable(b.add(ROOM.x, ROOM.y + 330, { k: 1 }), ['ines', 'kofi', 'bram', 'mei', 'luca', 'you', 'asha']), P = room.people; room.done?.();
-    const talk = [['ines', 0.3, 1.5], ['bram', 1.1, 2.6], ['kofi', 1.9, 3.0], ['mei', 2.4, 3.7], ['luca', 2.7, 4.4], ['asha', 3.3, 4.5]]; for (const [who, a, z] of talk) { P[who].talk?.(a, z); const q = b.add(room.bubbles[who].x, room.bubbles[who].y, { z: 4 }); O.bubble(q, null, { w: 250, side: 'down', lines: 2, seed: a * 10 }); q.draw(a, 0.45); q.only(a, 4.62); }
-    const clock = b.add(ROOM.x + 640, 210, { k: 0.8 }); O.wallClock(clock, { at: '09:30' }); clock.done();
+    const room = O.meetingTable(b.add(ROOM.x, ROOM.y + 210), ['ines', 'kofi', 'bram', 'mei', 'luca', 'you', 'asha']), P = room.people; for (const q of room.groups) q.done?.();
+    // What they say is in the notes: nobody has to read it, but whoever does will find it on the page a moment later. One bubble a place, never two neighbours at once.
+    const chat = [['ines', 'Now then', 0.2, 1.5], ['bram', 'The ground is soft', 0.75, 2.3, 1], ['luca', 'She wants 200', 1.35, 3.05], ['kofi', '60 pegs', 2.45, 4.0], ['mei', 'They still owe us', 3.1, 4.62], ['asha', 'Sorry! The website...', 1.9, 3.6, -1], ['you', 'Slower!', 3.75, 4.62]];
+    for (const [who, words, a, z, side = 0] of chat) { P[who].talk(a, Math.min(z, a + 1.2)); if (who !== 'you') P.you.look(a, who === 'asha' ? 12 : -12, 0); const q = room.bubbles[Object.keys(P).indexOf(who)].add(); O.bubble(q, words, { w: 330, size: 50, side, read: false }); q.draw(a, 0.4, { hands: 0 }); q.only(a, z); }
+    for (const who of ['ines', 'kofi', 'bram', 'mei', 'luca', 'asha']) P[who].idle(0, 4.6);
+    const clock = b.add(ROOM.x - 790, 210, { k: 0.95 }); O.wallClock(clock, { at: '09:30' }); clock.done();
     b.sfx(0.05, 'amb-room', { gain: -22 });
 
     // ---- the company
@@ -29,15 +32,15 @@ export default lesson({
     b.write('weddings', { x: f.x - 230, y: f.y + 420, size: 84, face: 'note', align: 'center' }).draw(T('open', 'weddings'), 0.4); b.write('and fairs', { x: f.x + 560, y: f.y + 420, size: 84, face: 'note', align: 'center' }).draw(T('open', 'and fairs'), 0.4);
 
     // ---- you run the office
-    const o = OFFICE, me = b.add(o.x, o.y + 250, { k: 1.45 }), tY = T('open', 'You run'); const you = O.cast(me, 'you', { pose: 'type' }); me.draw(tY - 0.35, 0.8, { hands: 6 }); const lap = b.add(o.x, o.y + 330, { k: 1.3, z: 2 }); O.laptop(lap, { view: 'back' }); lap.draw(tY + 0.1, 0.5, { hands: 5 });
-    b.write('You run the office', { x: o.x, y: o.y - 330, size: 130, align: 'center', pen: 'red' }).draw(tY + 0.1, 0.8); you.blink?.(tY + 0.9);
+    const o = OFFICE, me = b.add(o.x, o.y + 250, { k: 1.45 }), tY = T('open', 'You run'); const you = O.cast(me, 'you', { pose: 'type' }); me.draw(tY - 0.35, 0.8, { hands: 6 }); const lap = b.add(o.x, o.y + 330, { k: 1.3, z: 2 }); O.laptopBack(lap); lap.draw(tY + 0.1, 0.5, { hands: 5 });
+    b.write('You run the office', { x: o.x, y: o.y - 330, size: 130, align: 'center', pen: 'red' }).draw(tY + 0.1, 0.8); you.blink(tY + 0.9).tap(tY + 0.8, T('open', 'Open the file'));
 
     // ---- it asked
     const k = ASK, tD = T('read', "didn't guess"), tA = T('read', 'It asked'), tR = T('read', "And you'd rather");
     const day = (d, x, at) => { const q = b.add(x, k.y - 215, { k: 0.95, r: d === '5' ? -3 : 3 }); A.calendar(q, { month: 'FRI', day: d, year: 'MARCH' }); q.draw(at, 0.45, { hands: 6 }).only(-1e9, tR - 0.1); b.sfx(at, 'paper-flip', { gain: -8 }); }; day('5', k.x - 430, T('read', 'this Friday') - 0.3); day('12', k.x + 430, T('read', 'the one after') - 0.1); b.write('?', { x: k.x, y: k.y - 95, size: 320, align: 'center', pen: 'red' }).draw(T('read', 'the one after') + 0.4, 0.3).only(-1e9, tR - 0.1);
     b.write("It didn't guess.", { x: k.x, y: k.y + 150, size: 130, align: 'center' }).draw(tD - 0.1, 0.6).only(-1e9, tR - 0.1); b.write('It asked.', { x: k.x, y: k.y + 370, size: 210, align: 'center', pen: 'blue' }).draw(tA - 0.05, 0.5).only(-1e9, tR - 0.1);
-    const wed = b.add(k.x - 150, k.y + 330, { k: 1.15 }); O.bigTent(wed, { lights: 0.75 }); wed.draw(tR - 0.1, 1.2, { hands: 7 }).only(tR - 0.1); const mum = b.add(k.x + 610, k.y + 420, { k: 1.25 }), H = O.cast(mum, 'harlow'); mum.draw(tR + 0.9, 0.9, { hands: 6 }).only(tR + 0.9); H.mood?.(T('read', 'day of'), 'worry');
-    b.write('150 lanterns', { x: k.x - 330, y: k.y - 330, size: 92, face: 'note' }).draw(T('read', 'on Monday') + 0.2, 0.45).only(tR); b.write('she was promised 200', { x: k.x + 440, y: k.y - 330, size: 84, face: 'note', pen: 'red' }).draw(T('read', 'day of') - 0.1, 0.6).only(tR);
+    const wed = b.add(k.x - 150, k.y + 330, { k: 1.15 }); O.bigTent(wed); wed.draw(tR - 0.1, 1.2, { hands: 7 }).only(tR - 0.1); const mum = b.add(k.x + 610, k.y + 420, { k: 1.25 }), H = O.cast(mum, 'harlow'); mum.draw(tR + 0.9, 0.9, { hands: 6 }).only(tR + 0.9); H.mood(T('read', 'day of'), 'surprise');
+    b.write('150 lanterns', { x: k.x - 330, y: k.y - 330, size: 92, face: 'note' }).draw(T('read', 'on Monday') + 0.2, 0.45).only(tR); b.write('she was promised 200', { x: k.x + 470, y: k.y - 330, size: 72, face: 'note', pen: 'red', align: 'center' }).draw(T('read', 'day of') - 0.1, 0.6).only(tR);
 
     // ---- your turn
     const u = TURN, x = u.x - 760, row = i => u.y - 110 + i * 170, tT = T('turn', 'Your turn'); b.write('Your turn', { x, y: u.y - 330, size: 170, pen: 'red' }).draw(tT - 0.1, 0.6);
@@ -45,8 +48,8 @@ export default lesson({
     sheet(u.x - 560, u.y + 40, 'the same file', T('turn', 'The same file') - 0.1, { until: tC3 }); b.write('+', { x: u.x - 320, y: u.y + 90, size: 170, align: 'center' }).draw(T('turn', 'the same request') - 0.15, 0.2).only(-1e9, tC3); sheet(u.x - 80, u.y + 40, 'the same request', T('turn', 'the same request') - 0.1, { until: tC3, seed: 5, c: 'blue' });
     b.write('=', { x: u.x + 150, y: u.y + 90, size: 170, align: 'center' }).draw(T('turn', 'Yours') - 0.1, 0.2).only(-1e9, tC3); sheet(u.x + 380, u.y + 40, 'yours', T('turn', 'Yours'), { until: tC3, seed: 7 }); sheet(u.x + 720, u.y + 40, 'mine', T('turn', 'as mine') - 0.3, { until: tC3, seed: 11 }); b.write("other words: that's fine", { x: u.x + 550, y: u.y + 395, size: 84, face: 'note', align: 'center', pen: 'red' }).draw(T('turn', "that's fine") - 0.1, 0.6).only(-1e9, tC3);
     [['Is it Kofi?', 'Is it Kofi'], ['Is the parking open?', 'Is the parking'], ['Is there a question about Friday?', 'Is there a question']].forEach(([w, p], i) => { const at = T('turn', p) - 0.15; b.add(x + 44, row(i) - 34, g => g.pen('M-40,-42 L42,-40 L40,42 L-42,40 L-39,-48', 8)).draw(at, 0.3); b.write(w, { x: x + 130, y: row(i), size: 88 }).draw(at + 0.12, 0.7); });
-    const file = b.add(u.x + 690, u.y + 20, { k: 0.9 }), tU = T('turn', 'not your own'); O.folder(file, { label: 'yours' }); file.draw(tU - 0.3, 0.6, { hands: 5 }); const lock = b.add(u.x + 690, u.y - 50, { k: 0.7, z: 3 }); O.padlock(lock); lock.pop(T('turn', 'your own', { n: 1 }) + 0.35, { from: 1.6, dur: 0.25 }); b.sfx(T('turn', 'your own', { n: 1 }) + 0.4, 'latch', { gain: -6 });
-    b.write('after section 2', { x: u.x + 690, y: u.y + 180, size: 72, face: 'note', align: 'center', pen: 'red' }).draw(T('turn', "That's the next"), 0.6);
+    const file = b.add(u.x + 690, u.y + 20, { k: 0.9 }), tU = T('turn', 'not your own'); O.folder(file, 'yours'); file.draw(tU - 0.3, 0.6, { hands: 5 }); const lock = b.add(u.x + 690, u.y - 50, { k: 0.7, z: 3 }); O.padlock(lock); lock.pop(T('turn', 'your own', { n: 1 }) + 0.35, { from: 1.6, dur: 0.25 }); b.sfx(T('turn', 'your own', { n: 1 }) + 0.4, 'latch', { gain: -6 });
+    b.write('after section 2', { x: u.x + 690, y: u.y + 400, size: 72, face: 'note', align: 'center', pen: 'red' }).draw(T('turn', "That's the next"), 0.6);
   },
 
   scenes: {

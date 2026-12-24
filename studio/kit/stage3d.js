@@ -67,7 +67,9 @@ class Handle {
   /** Repaint. The shades that belong to the colour follow. */
   color(c, at, { dur = 0.35 } = {}) {
     const base = tone(c), t = this.s.at(at), wait = (this.prop || this).wait,
-      go = () => { for (const m of this.mats()) m.tones?.(base).forEach((q, i) => { if (q) this.s.tl.to(m.pal[i], { r: q.r, g: q.g, b: q.b, duration: dur, ease: 'none' }, t); }); };
+      go = () => {
+        for (const m of this.mats()) m.tones?.(base).forEach((q, i) => { if (q) this.s.tl.to(m.pal[i], { r: q.r, g: q.g, b: q.b, duration: dur, ease: 'none' }, t); });
+      };
     if (wait) wait.push(go); else go(); return this;      // a land is still being fetched when the scene is written
   }
   /** Fade into whatever stands behind: 0 is full paint, 0.8 is a ghost, 1 is gone. Works on a prop and on one of its parts. */
@@ -80,10 +82,12 @@ class Handle {
 class Prop extends Handle {
   constructor(st, name, o) {
     super(st, new THREE.Group()); this.name = name; this.root = this.obj; this.root.prop3d = this; this.rig = new THREE.Group(); this.root.add(this.rig); this.parts = {};
-    this.anchors = {}; this.shows = []; this.falls = []; this.slides = []; this.topples = []; this.updates = []; this.late = []; this.quiet = o.sfx === false;
+    this.anchors = {}; this.shows = []; this.falls = []; this.slides = []; this.rises = []; this.topples = []; this.updates = []; this.late = [];
+    this.quiet = o.sfx === false;
     this.thud = 'thump'; this.blast = [];
     Object.assign(this.v, { grow: 1, open: o.open === true ? 1 : 0, ex: 0 }); if (o.pos) this.position.copy(vec(o.pos));
-    if (o.rot !== undefined) { const r = Array.isArray(o.rot) ? o.rot : [0, o.rot, 0]; this.rotation.set(...r.map(rad)); } if (o.size && !PROPS[name]?.sized) this.scale.setScalar(o.size);
+    if (o.rot !== undefined) { const r = Array.isArray(o.rot) ? o.rot : [0, o.rot, 0]; this.rotation.set(...r.map(rad)); }
+    if (o.size && !PROPS[name]?.sized) this.scale.setScalar(o.size);
     st.view.scene.add(this.root);
   }
   // ---- for the builders in stage3d/props.js
@@ -111,9 +115,10 @@ class Prop extends Handle {
     if (!p) this.s.fail(`stage3d: ${this.name} has no part "${name}". It has: ${[...Object.keys(this.parts), ...Object.keys(this.anchors)].join(', ') || 'none'}`);
     return p || this;
   }
-  /** Visible from this moment. Anything that has an entrance is hidden until then. */
+  /** Visible from this moment. Anything that has an entrance is hidden until then; a thing that leaves with hide() may come back with show() or any other entrance. */
   show(at, { dur = 0.3 } = {}) {
-    const t = this.s.at(at); this.shows.push([t, 1]); if (dur) { this.v.dim = 1; this.s.tl.to(this.v, { dim: 0, duration: dur, ease: 'none' }, t); } return this;
+    const t = this.s.at(at); this.shows.push([t, 1, dur]);
+    if (dur) this.s.tl.fromTo(this.v, { dim: 1 }, { dim: 0, duration: dur, ease: 'none', immediateRender: false }, t); return this;
   }
   hide(at, { dur = 0.25 } = {}) {
     const t = this.s.at(at); if (dur) this.s.tl.to(this.v, { dim: 1, duration: dur, ease: 'none' }, t); this.shows.push([t + dur, 0]); return this;
@@ -128,7 +133,7 @@ class Prop extends Handle {
   }
   /** Grow out of the floor. */
   rise(at, { dur = 0.6, ease = 'enter', sfx = null } = {}) {
-    const t = this.s.at(at); this.shows.push([t, 1]); this.v.grow = 0; this.s.tl.to(this.v, { grow: 1, duration: dur, ease }, t); this.hit(sfx, t); return this;
+    const t = this.s.at(at); this.shows.push([t, 1]); this.rises.push([t, dur, ease]); this.hit(sfx, t); return this;
   }
   /** Fall over: degrees to the right (negative: left), or towards the viewer with axis: 'x'. */
   tip(deg = 90, at, { dur = 0.8, axis = 'z', sfx = this.thud } = {}) {
@@ -141,14 +146,13 @@ class Prop extends Handle {
     const t = this.s.at(at); this.s.tl.to(this.v, { open: 0, duration: dur, ease }, t); this.hit(sfx, t + dur * 0.92); return this;
   }
   /** Lift the layers apart. gap: units between neighbours. to: 0 puts them back. */
-  explode(at, { gap = 0.6, dur = 0.8, ease = 'move', to = 1, sfx = 'slide' } = {}) {
-    this.gap = gap; const t = this.s.at(at); this.s.tl.to(this.v, { ex: to, duration: dur, ease }, t); this.hit(sfx, t, -4); return this;
+  explode(at, { gap = this.gap ?? 0.6, dur = 0.8, ease = 'move', to = 1, sfx = 'slide' } = {}) {
+    const t = this.s.at(at); this.s.tl.to(this.v, { ex: to * gap, duration: dur, ease }, t); this.hit(sfx, t, -4); return this;
   }
 
-  visibleAt(t) {
-    let on = !this.shows.length || !this.shows.some(q => q[1]) ? 1 : 0; for (const [a, v] of [...this.shows].sort((p, q) => p[0] - q[0])) if (t >= a - 1e-4) on = v;
-    return !!on;
-  }
+  /** Comings and goings in order of time: [when, 1 or 0, seconds of fade]. */
+  get turns() { return [...this.shows].sort((p, q) => p[0] - q[0]); }
+  visibleAt(t) { const A = this.turns; let on = !A[0]?.[1]; for (const [a, v] of A) if (t >= a - 1e-4) on = !!v; return on; }
   /** Put everything where it is at time t. rest: ignore entrances (the camera frames things where they will stand). */
   apply(t, rest = false) {
     const v = this.v, r = this.rig; this.root.visible = rest || (this.visibleAt(t) && v.dim < 0.995); let y = 0; r.position.set(0, 0, 0); r.rotation.set(0, 0, 0);
@@ -159,13 +163,14 @@ class Prop extends Handle {
       }
       for (const q of this.slides) if (t >= q.t && t < q.t + q.dur && q.vec) r.position.addScaledVector(q.vec, 1 - easing(q.ease)((t - q.t) / q.dur));
     }
-    r.position.y += y; r.scale.set(1, Math.max(1e-3, rest ? 1 : v.grow), 1);
+    let g = v.grow; for (const [a, d, e] of this.rises) if (t >= a) g = easing(e)(clamp((t - a) / d));
+    r.position.y += y; r.scale.set(1, Math.max(1e-3, rest ? 1 : g), 1);
     for (const q of this.topples) if (t > q.t) {
       const p = (t - q.t) / q.dur, b = (p - 1) / 0.32, a = rad(q.deg) * (p < 1 ? p * p : 1 - (b < 1 ? 0.10 * b * (1 - b) : 0)), B = this.foot(),
         P = q.axis === 'z' ? new V(q.deg > 0 ? B.max.x : B.min.x, 0, 0) : new V(0, 0, q.deg > 0 ? B.max.z : B.min.z);
       r.rotation[q.axis] += q.axis === 'z' ? -a : a; r.position.add(P.clone().sub(P.clone().applyEuler(r.rotation)));
     }
-    this.blast.forEach(([o, home, i]) => o.position.y = home + v.ex * (this.gap || 0.6) * i); for (const f of this.updates) f(t, rest);
+    this.blast.forEach(([o, home, i]) => o.position.y = home + v.ex * i); for (const f of this.updates) f(t, rest);
     const paint = (m, d) => { m.uniforms.uDim.value = d; m.visible = rest || d < 0.995; };      // a part that has faded out is gone, with its shadow
     for (const m of this.all ||= this.mats()) paint(m, v.dim);
     for (const p of Object.values(this.parts)) if (p.v?.dim > v.dim) for (const m of p.all ||= p.mats()) paint(m, p.v.dim);
@@ -204,11 +209,11 @@ class Crowd extends Prop {
   constructor(st, kind, n, layout, o) {
     super(st, kind + 's', o); const make = KINDS[kind];
     if (!make) { this.s.fail(`stage3d: no instances of "${kind}". There are: ${Object.keys(KINDS).join(', ')}`); return; }
-    this.n = n; this.count = null; this.heap = layout === 'stack'; this.how = o.how || make.how || 'drop'; this.fallH = o.from ?? 0.7; this.thud = make.sound || 'tick';
-    const { geometry, low, size, color, tones, paint } = make({ ...o, n }), place = typeof layout === 'function' ? layout : (LAYOUTS[layout] || LAYOUTS.grid)(n, size, o);
-    this.at = Array.from({ length: n }, (_, i) => { const p = place(i, n, k => noise(i, k)); return Array.isArray(p) ? { pos: p } : p; });
+    n = Math.max(0, Math.round(n) || 0); const cap = Math.max(1, n); this.n = n; this.count = null; this.heap = layout === 'stack'; this.how = o.how || make.how || 'drop'; this.fallH = o.from ?? 0.7; this.thud = make.sound || 'tick';
+    const { geometry, low, size, color, tones, paint } = make({ ...o, n }), place = typeof layout === 'function' ? layout : (LAYOUTS[layout] || LAYOUTS.grid)(cap, size, o);
+    this.at = Array.from({ length: cap }, (_, i) => { const p = place(i, cap, k => noise(i, k)); return Array.isArray(p) ? { pos: p } : p; });
     const mat = st.view.paint({ pal: tones ? tones(tone(o.color || color)) : [tone(o.color || color)], ...paint }); mat.tones = tones || (c => [c]);
-    const m = this.im = new THREE.InstancedMesh(geometry, mat, n); m.low = low; m.crowd = true; if (n > 60) m.fine = () => make({ ...o, n: 61 }).geometry;
+    const m = this.im = new THREE.InstancedMesh(geometry, mat, cap); m.low = low; m.crowd = true; if (n > 60) m.fine = () => make({ ...o, n: 61 }).geometry;
     m.frustumCulled = false;
     this.rig.add(m);
     this.home = this.at.map((p, i) => new THREE.Matrix4().compose(vec(p.pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(...(p.rot || [0, 0, 0]).map(rad))), new V().setScalar(p.scale ?? 1)));
@@ -216,7 +221,9 @@ class Crowd extends Prop {
     for (const h of this.home) b.union(q.copy(geometry.boundingBox).applyMatrix4(h)); m.hull = boxes(this.home, geometry.boundingBox); this.events = []; this.tints = [];
     this.base = mat.pal[0]; this.lastK = null;
     this.updates.push(t => this.lay(t));
-    if (o.tint || o.colors) { for (let i = 0; i < n; i++) m.setColorAt(i, tone(o.colors ? o.colors[Math.floor(noise(i, 3.1) * o.colors.length)] : o.color || color)); }
+    if (o.tint || o.colors) {
+      const each = this.at.map((_, i) => tone(o.colors ? o.colors[Math.floor(noise(i, 3.1) * o.colors.length)] : o.color || color)); each.forEach((c, i) => m.setColorAt(i, c)); if (o.colors) this.own = each;
+    }
   }
   /** Bring the number on the set to k by this moment, one after another. The first call hides whatever is not there yet. */
   fill(k, at, { dur = 1.2, sfx = this.thud, gain = -6 } = {}) {
@@ -255,7 +262,7 @@ class Crowd extends Prop {
       if (key !== this.tinted) {
         this.tinted = key; const c = new THREE.Color();
         for (let i = 0; i < n; i++) {
-          c.copy(this.base); for (const q of this.tints) if (i >= q.a && i < q.b) c.lerp(q.c, clamp((t - q.t - q.each * (i - q.a)) / q.dur)); M.setColorAt(i, c);
+          c.copy(this.own ? this.own[i] : this.base); for (const q of this.tints) if (i >= q.a && i < q.b) c.lerp(q.c, clamp((t - q.t - q.each * (i - q.a)) / q.dur)); M.setColorAt(i, c);
         }
         M.instanceColor.needsUpdate = true; if (!M.material.defines.TINTED) { M.material.defines.TINTED = ''; M.material.needsUpdate = true; }
       }
@@ -462,7 +469,11 @@ export class Stage {
 
   // ---------------------------------------------------------------- engine
   begin() {
-    this.ready = true; const T = this.s.tl.time(); for (const p of this.props) { p.final?.(); for (const f of p.late) f(); } this.seek(0, true);
+    this.ready = true; const T = this.s.tl.time(); for (const p of this.props) { p.final?.(); for (const f of p.late) f(); }
+    for (const p of this.props) p.turns.forEach(([t, on, fade], i, A) => {
+      if (on && !fade && i && !A[i - 1][1]) this.s.tl.set(p.v, { dim: 0 }, t);
+    });      // it left by fading and comes back in full paint
+    this.seek(0, true);
     for (const p of this.props) { const b = new THREE.Box3(), pts = this.points(p); if (pts.length) b.setFromPoints(pts); p.tall = pts.length ? b.max.y - b.min.y : 1; }
     for (const c of this.claims) c.size(); this.camera.resolve(); for (const f of this.tags) f(); if (this.tags.length) this.camera.resolve();
     if (this.standOff()) this.camera.resolve(); for (const f of this.pins) f();
@@ -506,6 +517,7 @@ export class Stage {
         const at = e => [L.at[0] + (L.flat ? d * e : 0), L.at[1] + (L.flat ? 0 : d * e)];
         while (e <= most && lies(S, at(e)[0] - 16, at(e)[1] - 14, L.w + 32, L.h + 28)) e += 10;
         const [x, y] = at(e), { X0, X1, Y0, Y1 } = this.room;
+        if (e && e <= most && this.props.some(p => p !== P && p.visibleAt(t) && p.v.dim <= 0.9 && lies(this.silhouette(p), x - 8, y - 6, L.w + 16, L.h + 12))) e = 1e9;      // there it would cover something else
         if (e && this.camera.byHand(t) && (x < X0 - 8 || x + L.w > X1 + 8 || y < Y0 - 8 || y + L.h > Y1 + 8)) e = 1e9;       // no room there and the camera may not step back
         need = Math.max(need, e);
       }
@@ -626,7 +638,7 @@ export class Stage {
   /** A flat label of fixed size, joined to a thing by a thin line. target: a prop, a part, a named point or [x, y, z].
    *  { side: 'right' (left, top, bottom), dist: 90 (length of the line), dx: 0, dy: 0 (nudge the words), at3: [x, y, z] in the target's own space, x, y: fixed place in stage px,
    *    f: 0.5 (where along that edge of the thing the line ends), until: a phrase, color: 'ink', cls: '' ('big'; 'plate' puts a plain field behind the words, which happens by itself when they come to lie on a thing; 'bare' forbids it), pin: false (true: the words hold still, only the line follows),
-   *    clear: a prop that the words must stand clear of (pins on a globe do this by themselves), sfx: 'tick' }
+   *    clear: a prop that the words must stand clear of (without it, words that point at a part or a place step out beside the whole thing if that place is near and free; false lets them lie on it), sfx: 'tick' }
    *  html may be a function of t for numbers that run. Returns { el, hide(at) }. */
   label(target, html, at, { side = 'right', dist = 90, dx = 0, dy = 0, at3, x, y, until, color = 'ink', cls = '', clear, pin = false, dot = true, line = true, dur = 0.32, sfx = 'tick', f } = {}) {
     const s = this.s, live = typeof html === 'function', el = this.el.appendChild(Object.assign(document.createElement('div'), { className: `s3d-lab ${side} ${cls}` })),
@@ -791,7 +803,7 @@ export const stage3d = (s, o) => new Stage(s, o);
  *  Returns { st, thing, beside, facts, size(at, { side: 'left', 'right' or 'front' }) draws the measure, who(at) names the thing beside it }. thing takes drop, fill and so on.
  *  Heights are compared with a person of 1.75 m, a phone of 14.8 cm or a block of ten floors of 3 m; who() writes that on the frame. */
 export function trueScale3d(s, { color, beside, stage = {}, shot = 'hero', region, pad, ...what } = {}) {
-  const f = measureUp(what), D = Math.max(f.h, f.w * 0.7, f.d * 0.7), by = beside ?? (D < 0.2 ? 'phone' : D < 45 ? 'person' : 'block'),
+  const f = measureUp(what), D = Math.max(f.h, f.w * 0.7, f.d * 0.7), by = beside ?? (D < 0.25 ? 'phone' : D < 45 ? 'person' : 'block'),
     H = { person: PERSON, phone: 0.1476, block: 10 * FLOOR }[by], K = 2.4 / Math.max(f.h, H, f.w * 0.5), st = stage instanceof Stage ? stage : stage3d(s, stage),
     W = f.w * K, Z = f.d * K, T = f.h * K;
   let thing;
@@ -803,7 +815,7 @@ export function trueScale3d(s, { color, beside, stage = {}, shot = 'hero', regio
   else if (f.kind === 'stack') {
     const S = f.sheet, one = f.of === 'paper' ? 'ream' : f.count > 60000 ? 'brick' : 'strap', per = one === 'brick' ? 1000 : S.strap,
       n = Math.max(1, Math.round(f.count / per)), t = f.h / n;
-    thing = st.instances(one, n, i => ({ pos: [(noise(i, 1) - 0.5) * f.w * 0.05, i * t, (noise(i, 2) - 0.5) * f.w * 0.05], rot: [0, (noise(i, 3) - 0.5) * 5, 0] }), { w: f.w, d: f.d, h: t * 0.995, size: K, color });
+    thing = st.instances(one, n, i => ({ pos: [(noise(i, 1) - 0.5) * f.w * 0.05, i * t, (noise(i, 2) - 0.5) * f.w * 0.05], rot: [0, (noise(i, 3) - 0.5) * 5, 0] }), { w: f.w, d: f.d, h: t * 0.995, loose: f.count < S.strap, size: K, color });
   }
   else if (f.pallets <= 600) thing = st.instances('pallet', f.pallets, i => {
     const j = Math.floor(i / f.up), c = j % f.cols, r = Math.floor(j / f.cols), k = i % f.up;

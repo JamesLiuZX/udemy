@@ -5,6 +5,9 @@ verified: false
 duration_target: 5
 fps: 30
 look: swiss
+lane: crypto
+checked: 2026-12-23
+# The voice below is a stand-in for drafts. The instructor records this lecture himself: docs/research-2026-12/15-policy-and-compliance.md, 4.2.
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [stablecoin, blockchain, suspen]
 downloads: ["five-answer-sheet-blank.docx", "five-answer-sheet-real-token.pdf", "1-dunlin-dollar-press-release.pdf", "1-dunlin-dollar-terms.pdf"]
@@ -19,20 +22,20 @@ sources:
   T1: {what: "Our own count, 23 December 2026. Hits in the PDF: claim 5 (first on page 4), name of issuer 1 (page 8), suspen 3 (pages 27, 28, 28), guarantee 4 (first on page 3). From 24 May to 17 December 2026 is 207 days. The word 'temporary' or 'temporarily' is in every notice from July to November, and not in the one of December", where: "counted in S1 and in the eleven notices from 25 May to 17 December 2026", accessed: 2026-12-23}
 ---
 
-> picture: One counter in a wall, seen from the front. It fills the left half of the frame and never changes place. The same counter runs through the whole course.
-> picture: Its five parts are the five questions. 1: the slip on the ledge. 2: the name board over the window. 3: the card with the terms, hung on the outside of the glass. 4: the shutter, rolled up, with its cord on the inside, where only the company can reach it. 5: the back room behind the glass, eight boxes on shelves.
-> picture: The right half is one sheet of paper with five numbered lines, a box for the page number at the end of each, and a line at the foot for dates.
-> picture: The move that repeats five times. A page of the white paper comes up over the counter, all grey bars except for one real sentence. The search box at its top shows the word and the number of hits. The sentence lights up, travels to its line on the sheet, and the page drops. Then one part of the counter is in colour, and the rest is grey.
-> picture: Colours, for the whole course. Blue is the firm. Yellow is you. Red is whatever can stop you. Paper is paper, ink is type. No coins, no chains, no logos.
-> plate: small, bottom right, in every scene up to `check`: "Drawn for teaching. Words: StablR Ltd's own papers, read 23 December 2026."
-> james: In the released version you read this yourself. The computer voice is only there for the timing. Your interests line goes on camera in a clip of its own right before this lecture, in the wording your employer has approved, so that it can change without touching the film.
-> james: Open the newest notice on the day you record. If the counter has opened, or a liquidator has been named, `shut` and `word` need a new line and a new date. Write to the company a week before release, and print any answer in the notes under the lecture.
+> THE MASTER PICTURE. One counter in a wall, and one sheet of paper beside it. They never change places, and the same counter runs through the whole course. The look works on squares of 150 px: 12 across, 6 down.
+> 1. THE COUNTER, columns 1 to 7, all six rows. A flat blue wall with one window in it. Its five parts are the five questions. One: the yellow slip on the ledge. Two: the name board over the window. Three: the paper card with the terms, hung on the outside of the glass. Four: the red shutter, rolled up under the board, with its cord on the inside, where only the company can reach it. Five: the back room behind the glass, with eight boxes on a shelf.
+> 2. THE SHEET, columns 8 to 12, white, ink type at 40 px. Five lines, one square high each: the question small, the answer large, and a box for the page number at the right end. The sixth square is the foot: two places for a date.
+> 3. THE PAGE. The move that repeats five times. A page of the white paper comes up over the counter, all grey bars except for one real sentence at 52 px. A search box across its top shows the word and the number of hits. The sentence lights up, travels to its line on the sheet, and the page drops. After that, one part of the counter is in colour, and the rest is grey.
+> Colours, for the whole course. Blue is the firm. Yellow is you. Red is whatever can stop you. Paper is paper, ink is type. No coins, no chains, no logos.
+> ALWAYS THERE, 29 px, in the strip under the squares, from `shut` to `check`: "Drawn for teaching. Words: StablR Ltd's own papers, read 23 December 2026."
+> james: In the released version you read this yourself. The computer voice is only there for the timing. Two things come from you on camera, in one short clip between `thursday` and `line`, so inside the first minute: your interests line in the wording your employer has approved, and "I won't tell you to buy any of it. You can lose everything you put in, and there may be nobody who has to pay you back." A clip of its own can change without touching the film.
+> james: Open the newest notice on the day you record. If the counter has opened, or a liquidator has been named, `shut` and `word` need a new line and a new date. Write to the company a week before release, and print any answer in the notes under the lecture. Our checklist wants real examples from a period that closed 30 days earlier, so nothing goes out before 17 January 2027. It wants them in pairs too: the pair to this token is in 3.2 and 4.2.
 
 ## shut {lead: 0.3, tail: 0.9}
 One token, one euro. Ask for your euro back, and you'll have it within twenty-four hours, says page four. [pause 0.5] [[shut]] On the seventeenth of December, that counter had been shut for two hundred and seven days.
 
 Both things are true, and both are in the company's own papers. [[sheet]] Here they are on one sheet, with three more answers and a page number beside each. You'll make that sheet now.
-> see: The counter, open, in full colour. On "One token" a yellow slip slides onto the ledge: "1 EURR". On "twenty-four hours" the card on the glass flips over: "24 hours, p. 4". On [[shut]] the red shutter drops in one move. It catches the card, and only the last line still sticks out below: "24 hours". On the shutter a number runs up from 1 and stops dead: 207 days.
+> see: The counter, open, in full colour. The right half is empty paper. On "One token" a yellow slip slides onto the ledge: "1 EURR". On "twenty-four hours" the card on the glass flips over: "24 hours, p. 4". On [[shut]] the red shutter drops in one move. It catches the card, and only the last line still sticks out below: "24 hours". On the shutter a number runs up from 1 and stops dead: 207 days.
 > see: On [[sheet]] the paper slides in from the right, already filled in. Line 3 and line 4 are in ink, the others grey: "24 hours, p. 4" and "case by case, p. 28". The five page numbers stand in one straight column.
 > sound: paper on wood. A steel shutter, all the way down. Then only the room.
 > source: S1, S7, T1
@@ -41,7 +44,7 @@ Both things are true, and both are in the company's own papers. [[sheet]] Here t
 You'll want it on Thursday, when somebody says "token", everybody nods, and then they all look at you. [pause 0.3] You don't need a wallet for this, or an opinion. You need five questions, and the product's own paper.
 > see: Six round heads at a long table, from above, grey. The word "token" sits on the table as a small block. On "nods" five heads dip, one after the other. The sixth is yellow. On "look at you" all five turn to it, and the block slides across the table and stops in front of it.
 > see: On "five questions" the block becomes the slip on the ledge, and the table becomes the empty sheet: five questions in grey, nothing written.
-> plate: bottom left, for the whole scene: "Education only. High risk: you can lose everything you put in, and there may be nobody who has to pay you back."
+> plate: bottom left, for the whole scene, no smaller than the smallest type on the screen: "Education only. High risk: you can lose everything you put in, and there may be nobody who has to pay you back."
 > made-up data
 
 ## line {lead: 0.3, tail: 0.7}
@@ -81,7 +84,7 @@ Read one line further, because that's where the catch likes to sit. [[checks]] B
 > source: S1
 
 ## stop {lead: 0.3, tail: 0.9}
-Question four. Who can stop it? Type half a word: "{suspen|suss pen}". That catches suspend, suspended and suspension. [[case]] And there it is, on page twenty-eight. Stopping redemption "will be handled on a case-by-case basis".
+Question four. Who can stop it? Type half a word: {"suspen"|suss pen}. That catches suspend, suspended and suspension. [[case]] And there it is, on page twenty-eight. Stopping redemption "will be handled on a case-by-case basis".
 
 So the company can pull down its own shutter. For how long? [pause 0.6] Keep looking, if you like. The paper doesn't say. Then that's your answer, and you write it in: "not stated".
 > see: The page comes up. Six letters are typed, and the caret stays after the n. Three endings swing into place behind it, one on each word: "d", "ded", "sion". The box says "3 hits". On [[case]] the line on page 28 stands out.

@@ -138,6 +138,24 @@ def _reduce(level, thr, slope, att, rel):
     return out
 
 
+@njit(cache=True)
+def _ogg_crc(d):
+    c = 0
+    for b in d:
+        c ^= int(b) << 24
+        for _ in range(8): c = ((c << 1) ^ (0x04C11DB7 if c & 0x80000000 else 0)) & 0xFFFFFFFF
+    return c
+
+
+def steady(path):
+    """The Ogg writer gives every file a random stream number. Set it to 1 in each page, so the same audio is the same file."""
+    d = np.fromfile(path, np.uint8); i = 0
+    while i < len(d):
+        k = int(d[i + 26]); page = d[i: i + 27 + k + int(d[i + 27: i + 27 + k].sum())]; page[14:18] = (1, 0, 0, 0); page[22:26] = 0
+        page[22:26] = np.array([_ogg_crc(page)], "<u4").view(np.uint8); i += len(page)
+    d.tofile(path)
+
+
 def sweep(n, fc): return np.full(n, float(fc)) if np.isscalar(fc) else np.asarray(fc, float)
 
 
@@ -511,6 +529,7 @@ class Song:
             x = (x * g[:, None]).astype(np.float32); x = x.mean(1, keepdims=True) if s in self.mono else x
             with sf.SoundFile(out / f"{s}.ogg", "w", SR, x.shape[1], format="OGG", subtype="VORBIS", compression_level=1 - dict(quality).get(s, 0.25)) as f:
                 for i in range(0, len(x), SR): f.write(x[i: i + SR])
+            steady(out / f"{s}.ogg")
         t = lambda b: round(b * 4 * self.beat, 6); order = [s for s in ("drums", "bass", "pad", "keys", "lead", "texture") if s in S]
         (out / "bed.json").write_text(json.dumps({"bpm": self.bpm, "beats": 4, "key": self.key, "stems": order, "sections": {k: t(b) for k, b in self.at.items()},
             "loop": [t(self.at["A"]), t(self.at["out"])], "mood": self.mood, "provenance": self.provenance()}, indent=1) + "\n")
@@ -995,7 +1014,8 @@ def lofi():
     sn = groove(*[(a, k, back, v) for a, k, v in on if a != B], (3, 1, "........ ....x.o.", .7), (B + 7, 1, "........ ....x.oo", .75), (C + 15, 1, "........ ....x.o.", .7))
     s.add("drums", verb(dust(s.play(sn, shot("drum_snare_soft", tune=-2, dark=8000), jitter=0.004, late=0.013) + 0.35 * s.play(sn, shot("sn_dub", tune=-3, dark=6000), jitter=0.004, late=0.013), 9000), "room", -10), -11.5)
     s.add("drums", verb(dust(s.play(groove((B, 8, ["....x... ....x...", "....x... ....x..g"], .7)), rim, pan=0.12, jitter=0.004, late=0.010), 9000), "room", -8), -16)
-    ht = groove((1, 2, ["x.o.x.o. x.o.x.og", "x.o.x.o. x.o.x.o."], .5), (O, 2, ["x.o.x.o. x.o.x.og", "x...x... x...x..."], .45), *[(a, k, ["x.o.x.og x.o.x.o.", "x.o.xgo. x.o.x.og", "x.o.x.o. xgo.x.o."], v * .8) for a, k, v in on if a != B])
+    ht = groove((1, 2, ["x.o.x.o. x.o.x.og", "x.o.x.o. x.o.x.o."], .5), (O, 2, ["x.o.x.o. x.o.x.og", "x...x... x...x..."], .45),
+        *[(a, k, ["x.o.x.og x.o.x.o.", "x.o.xgo. x.o.x.og", "x.o.x.o. xgo.x.o."], v * .8) for a, k, v in on if a != B])
     s.add("drums", dust(s.play(ht, shot("drum_cymbal_closed", tune=-3, dark=8000), pan=0.18, jitter=0.005, late=0.005), 11000), -18.5)
     s.add("drums", dust(s.play(groove((B, 7, ["o.g.o.g. o.g.o.gg", "o.g.o.g. o.g.o.g."], .8), (C, 15, ["..g...g. ..g...g.", "..g...g. ..g..gg."], .6)), shaker, pan=-0.3, jitter=0.006, tone=5200), 10000), -23)
 

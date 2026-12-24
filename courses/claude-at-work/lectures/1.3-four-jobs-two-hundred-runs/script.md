@@ -10,80 +10,83 @@ allow: [Tolliver, Ines]
 downloads: ["2-inbox.txt", "3-week.csv", "4-warehouse-lease.txt"]
 sources:
   T2: {what: "Our own test of the word 'today', 23 December 2026", where: "lab/today/RESULTS.md", accessed: 2026-12-23}
-  T1: {what: "Our own test, 23 December 2026: four office jobs, 200 runs with the current Sonnet, eight or nine checks a job, marked twice without knowing which request had been used", where: "lab/office/RESULTS.md", accessed: 2026-12-23}
+  T1: {what: "Our own test, 23 December 2026: four office jobs, 200 runs with the current Sonnet, eight or nine checks a job, marked twice by another Claude model that did not know which request had been used. Plain question, week of numbers: right total in 19 of 20 (one said 7,470), both weeks in 20, the size of the drop in 8. Plain question, contract: the clause and the Schedule named in 20 of 20, a page in 2, the deciding words quoted in none. Longer request: the size of the drop in 20 of 20, the words quoted in 20 of 20", where: "lab/office/RESULTS.md, lab/office/runs.jsonl", accessed: 2026-12-23}
 ---
 
 ## jobs {lead: 0.3, tail: 0.8}
 Four jobs that turn up in every office. Notes from a meeting. A full inbox. A week of numbers. And a contract.
 
-We gave each of them to Claude again and again, two hundred runs in all. We hid traps in the files, and wrote down what a good answer needs before we started. Here's where it went wrong. [pause 0.3] And where it didn't.
-> see: four tiles on a white board: notes, inbox, numbers, contract. Each one is a drawer that opens for a second and shows its real file. Under them, two hundred tiny squares wait, all grey.
+We gave them to Claude, two hundred times in all. We hid traps in the files, and wrote the answer sheet before we started. Here's where it went wrong. [pause 0.3] And where it didn't.
+> see: four tiles on a white board: notes, inbox, numbers, contract. Each one is a drawer that opens for a second and shows its real file. Under them, two hundred tiny squares wait, all grey. Label: invented company, invented files.
 > source: T1
 
 ## inbox {lead: 0.3, tail: 0.9}
 Start with the inbox. Twenty messages. The most urgent one looks like junk mail from the council. There's bad news inside a friendly thank-you. One message says that a supplier has a new bank account.
 
-And this was the whole request: "Sort my inbox. What matters?"
+We told it the day, and who we were. The rest was five words: "Sort my inbox. What matters?"
 
-[[full]] [pause 0.4] It found all of them. In all twenty runs.
+[[full]] [pause 0.4] It found all three. Twenty times out of twenty.
 
-There was one small word that it misread. So had we. You'll meet it in section three.
-> see: twenty envelopes, three of them turn over: the certificate, the closed lane, the bank account. The request appears, five words. Twenty squares turn green in one sweep.
+It misread one small word, "today". So had we. That's in section three.
+> see: twenty envelopes, three of them turn over: the certificate, the closed lane, the bank account. The request appears: one small line with the day and who is asking, then the five words, large. Twenty squares turn green in one sweep. Then one word in one message gets a pencil ring: "today".
 > sound: envelopes. One soft chord on green.
-> source: T1
+> source: T1, T2
 
 ## worse {lead: 0.2, tail: 0.9}
-So we thought: let's write a proper request, longer and cleverer. [pause 0.4] And that one did worse.
+We'd also written a proper request, longer and cleverer. [pause 0.4] And on the most urgent message, that one did worse.
 
-We'd asked for everything "in the order of the deadlines". So most of the time, it opened with something that was already a day late, and the thing that was due at noon came second. It did what we said. We'd said it badly.
-> see: a long request unrolls like a receipt. Fourteen of its twenty squares lose a corner. The two messages change places: overdue first, noon second. A clock beside them moves towards twelve.
+We'd asked for a list "in the order of the deadlines". So most of the time, it opened with something that was already overdue. The deadline you could still meet, at noon, came after it. [pause 0.3] It did what we said. We'd said it badly.
+> see: a long request unrolls like a receipt. Fourteen of its twenty squares lose a corner. The council's message slides down the list: overdue first, noon after it. A clock beside them moves towards twelve.
 > source: T1
 
 ## week {lead: 0.3, tail: 0.9}
-Now the numbers. A week of bookings, in a messy sheet. One row's in there twice. One's cancelled. One hasn't been agreed yet. If you add up the column as it stands, you get fourteen thousand. The real answer is seven thousand three hundred and seventy.
+Now the numbers, for your boss. One booking's in the sheet twice, one's cancelled, one isn't agreed yet. Add up last week as it stands, and you get almost double the real total.
 
-[[right]] Nineteen out of twenty got it right.
+With a plain question, [[right]] nineteen out of twenty got it right. One was out by a hundred, and sounded just as sure.
 
-But bookings had dropped by a third since the week before. And more than half of the summaries didn't say so. [pause 0.4] The sum was right. The news was missing.
-> see: the sheet. Three rows are struck out one by one and the total falls from 14,030 to 7,370. Then the summary, neat and correct. Beside it, last week's bar at 10,800 rises, much taller, and nobody in the text looks at it.
+Bookings had dropped by a third. Every summary gave both weeks. But more than half of them never said how big the drop was. [pause 0.4] They left that sum to your boss. And she reads these on the stairs.
+> see: the sheet. Three rows are struck out one by one and the total falls from 14,030 to 7,370. Then twenty small summaries: nineteen say 7,370, one says 7,470. One of them grows, neat and correct. Label: real answer, recreated window, Claude Sonnet, 23 December 2026. Beside it, the bar of the week before, 10,800, rises much taller, and the gap of a third between them has no label. Your boss stops on the stairs, the page in one hand, counting on the fingers of the other.
 > source: T1
 
 ## lease {lead: 0.3, tail: 0.9}
-And the contract. Nine pages. On page six, it says that you can leave with three months' notice. On page nine, a small table changes that to six.
+And the contract. Nine pages. On page six, it says that you can leave with three months' notice. On the last page, a short list of changes makes that six months.
 
-[[found]] We'd expected most of the runs to find that. [pause 0.2] All of them did.
+That's easy to miss. [pause 0.2] [[found]] Claude found it every time.
 
-But hardly any of them, about one in twenty, gave you page numbers that you could check. So when your boss says, where does it say that, [pause 0.3] you have to read the thing yourself after all.
-> see: nine pages in a fan. Page 6 and page 9 light up, 9 pushes 6 aside. Twenty green squares. Then the answer again, and a hand asks for proof: empty brackets where the page numbers should be.
+It even named the right part of the contract. But not one of the twenty quoted the words. So when your boss says, where does it say that, [pause 0.3] you still have to go and find them.
+> see: nine pages in a fan. Page 6 and page 9 light up, 9 pushes 6 aside. Twenty green squares. Then the answer again, and a hand asks for proof: the answer names the clause, and beside it stand empty quotation marks where the words should be. Label: real answer, recreated window, Claude Sonnet, 23 December 2026.
 > source: T1
 
 ## map {lead: 0.4, tail: 1.2}
-So here's the map. It reads well. It adds up well. It finds the thing on page nine.
+So here's the map. It reads well. It nearly always adds up. It finds the thing on the last page.
 
-And it slips in three places. [[much]] It says too much. That was Asha. [[little]] It says too little. That was the missing third. [[where]] And it doesn't show you where it got it from.
+And it slips in three places. [[much]] It says too much. That was Asha. [[little]] It says too little. That was the size of the drop. [[where]] And it doesn't show you the words. That was the contract.
 
-Three places. You can learn to look at three places.
+Three is few enough to check every time.
 > see: the master picture of the course: one sheet of paper with three marks. A red one at the foot (too much), a gap in the middle (too little), and an empty margin (says who?). Each mark arrives with its word.
 > sound: three pencil marks.
 > source: T1
 
 ## three {lead: 0.3, tail: 1.0}
-And that gives you three questions for anything an AI hands you.
+So before you send anything an AI wrote, ask yourself three questions.
 
 [[q1]] What's in here that shouldn't be? [pause 0.4] [[q2]] What isn't in here that should be? [pause 0.4] [[q3]] And where does it say that?
 
-It takes about a minute. We'll do it so often in this course that you'll start doing it to your colleagues.
-> see: the three questions, one at a time, each beside its mark on the sheet. Hold two seconds.
+The second one's hard, because you can't see what isn't there. So think of your boss on the stairs. What will she ask first?
+> see: the three questions, one at a time, each beside its mark on the sheet. Then your boss on the stairs again, small, looking up from the gap in the middle. Hold two seconds.
 > made-up data
 
 ## turn {lead: 0.3, tail: 0.8}
-Your turn. Take the week of numbers, the file called "three, week". Ask for a short summary for your boss, and nothing else. Then ask the second question. Did it tell you what changed?
+Your turn. Take the file called "three, week". Ask for a short summary for your boss, and nothing else. Then go through your three questions. Does it say how big the change was?
 
-The harder one is the contract. Ask when you can leave. Then ask it to show you where.
+The harder one is the contract. Ask when you can leave. Then ask it to show you the words.
 > see: a card with the task and the harder one, and the three questions small at the side.
 > made-up data
 
 ## bridge {lead: 0.3, tail: 1.2}
-You've just used three files of a company that doesn't exist, and nothing private was at risk. Before you paste in anything of your own, there are four settings to look at. That's what the next section's for.
-> see: the sheet with its three marks folds into a small card and goes into a folder with your name on it. The folder has a padlock that is still open.
+Of those three mistakes, you can already stop one. For the other two, you have to ask. Our longer request did, and it got both, twenty times out of twenty. Those lines are in section three.
+
+First, though, four settings. After that, it's your own notes, and your own Monday.
+> see: the sheet with its three marks. The red one already has its sentence beside it. Beside the other two an empty line waits, and a row of twenty green squares. Then the sheet folds into a small card and goes into a folder with your name on it. The folder has a padlock that is still open.
+> source: T1
 > made-up data

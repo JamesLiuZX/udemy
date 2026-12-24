@@ -1,0 +1,26 @@
+{
+ "bpm": 84,
+ "beats": 4,
+ "key": "C major",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 11.428571,
+  "B": 34.285714,
+  "C": 57.142857,
+  "out": 102.857143
+ },
+ "loop": [
+  11.428571,
+  102.857143
+ ],
+ "mood": "relaxed, dusty, patient; long tutorial stretches",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:4. CC0 one-shots from sonic-pi-samples: drum_bass_soft, drum_cymbal_closed, drum_snare_soft, sn_dub."
+}

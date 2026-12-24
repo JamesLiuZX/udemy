@@ -1,18 +1,18 @@
 # 13. Facts: stablecoins, tokenised assets and tokenised stocks
 
-Fact pack for films, lectures and articles. Retrieved 23 December 2026 (UTC) unless a line says otherwise. Markets in here move every day and the law moves every month, so read section 22 before you record. General education, not financial or legal advice.
+Fact pack for films, lectures and articles. Retrieved 23 December 2026 (UTC) unless a line says otherwise. Markets in here move every day and the law moves every month, so read section 22 before you record. A second reader checked it against the sources on 24 December 2026: section 25 says what was confirmed, what was changed and what is still open. General education, not financial or legal advice.
 
 ## What this means for us
 
 1. **Ask one question in every piece: what do you own, and who owes you?** Section 9 answers it for eleven ways to hold one share. Draw that table once. Use it in the film, the course and the article.
-2. **Never show one volume number alone.** Show three, shrinking: $89.98tn moved, $3.25tn after cleaning, $0.49tn labelled as payments. Open on Visa's own reset in September, which cut its June figure by about 85%.
-3. **Never call tokenisation a half-trillion-dollar market.** Say $41.6bn of tokens that can move. One firm's repo system is 82% of the bigger number.
-4. **Do not sell "trade stocks 24/7".** The big US exchanges went to 23 hours a day, five days a week, on 6 December. On their own platforms, most stock tokens close at weekends too. What is left is 53 hours a week, and collateral that can move at night.
+2. **Never show one volume number alone.** Show three, shrinking: $89.98tn moved, $3.25tn after Visa's first clean, $0.49tn labelled as payments. Do not say that the bots are out of the middle number: about a third of it is still automated (section 6). Open on Visa's own reset in September, which cut its June figure by about 85%.
+3. **Never call tokenisation a half-trillion-dollar market.** Say $41.6bn of tokens that can move. One firm's repo system is 82% of the bigger number, and that part counts loans made, not a pile of assets (section 8).
+4. **Do not sell "trade stocks 24/7".** Nasdaq and NYSE Arca went to 23 hours a day, five days a week, on 6 December. On their own platforms, most stock tokens close at weekends too. What is left is 53 hours a week, and collateral that can move at night.
 5. **Use the Bank of Italy's $200 test as the payments story.** Italy to Brazil is the clean example: $5.40, under 20 minutes, and only 80 cents of it was the blockchain. Use Argentina only with its exchange-rate warning.
-6. **Build the safety film on three ways to lose a dollar.** The money was stuck (USDC, 2023). The money was never there (TerraUSD, 2022). The key was stolen (StablR, 2026: on the EU register, and still frozen after almost seven months).
-7. **Follow the interest.** $100 of USDC earns about $3.50 a year. About $2.19 goes to distributors and $1.31 to Circle. The holder gets nothing from the issuer, and from 18 January US law forbids it.
+6. **Build the safety film on three ways to lose a dollar.** The money was stuck (USDC, 2023). The money was never there (TerraUSD, 2022). An outsider got to the printing press (StablR, 2026: on the EU register, and still paying nobody after almost seven months).
+7. **Follow the interest.** $100 of USDC earns about $3.50 a year. About $2.19 goes out again, mostly to distributors. The other $1.31 stays with Circle, before its own running costs. The holder gets nothing from the issuer, and from 18 January US law forbids it.
 8. **Put a date on every legal line, and record those lines as scenes we can swap.** Check again on 4 January 2027 (new Congress) and on 18 January 2027 (the GENIUS Act starts).
-9. **Draw every chart from the 31 CSV files, with the retrieval date in the frame.** No chart from memory. None from a screenshot of somebody else's chart.
+9. **Draw every chart from the 31 CSV files, with the retrieval date in the frame.** No chart from memory. None from a screenshot of somebody else's chart. Eleven of the files still carry a label that has to change first: section 25 lists them.
 10. **Teach, do not tip.** Say so when a number is a company claim. Call no product good or bad for the viewer. Any piece that names a rival exchange waits until James has cleared it with his employer.
 
 ---
@@ -22,9 +22,9 @@ Fact pack for films, lectures and articles. Retrieved 23 December 2026 (UTC) unl
 - **Tags.** Every number carries a tag such as [OCC]. The tag opens the source. Section 24 lists each claim with its value, link and date.
 - **Trust marks.** **P** is primary: a law, a regulator, a filing, a legal document, live data. **C** is a company's own claim. **S** is secondary: press or analysis. **O** is our own arithmetic on the numbers in the same row.
 - **"Older"** means published before 24 June 2026.
-- **Double quotes with a tag** mean the exact words of that source. In sections 15, 16, 19, 20 and 22 there are also quotes without a tag: those are common beliefs, our own hooks, or lines from our own draft scripts. Never credit one of those to a source.
+- **Double quotes with a tag** mean the exact words of that source. In sections 15, 16, 19, 20, 22 and 25 there are also quotes without a tag: those are common beliefs, our own hooks, lines from our own draft scripts, or an old wording. Never credit one of those to a source.
 - **Money** is US dollars unless it says otherwise. bn is billion, tn is trillion.
-- **Where things are.** Numbers to say: 1. Stablecoins: 3 to 7. Tokenised assets: 8. Shares and settlement: 9 and 10. Failures and safety: 11 and 12. Law and banks: 13 and 14. Pictures, beliefs and hooks: 15, 16 and 19. The two worked examples: 17 and 18. Films, course and article: 20. Charts: 21. Doubts: 22.
+- **Where things are.** Numbers to say: 1. Stablecoins: 3 to 7. Tokenised assets: 8. Shares and settlement: 9 and 10. Failures and safety: 11 and 12. Law and banks: 13 and 14. Pictures, beliefs and hooks: 15, 16 and 19. The two worked examples: 17 and 18. Films, course and article: 20. Charts: 21. Doubts: 22. What a second reader confirmed and changed: 25.
 - **Two dates matter.** Our data was pulled on 23 December 2026. New York clock times are winter time. Singapore is 13 hours ahead.
 
 ---
@@ -42,29 +42,29 @@ Read the middle column on screen, exact. Say the left column, rounded.
 | 5 | Ninety-nine percent of it is dollars | 99% by value | mid 2026 | [FSB] | P |
 | 6 | Most of it is held outside America | two thirds to three quarters | 2026 | [BIS-141] | P |
 | 7 | Behind Tether's coin sit 132 billion dollars of US government bills | $132.4bn, direct and indirect | 30 Sep 2026 | [TETHER-Q3] | C |
-| 8 | As a country, Tether would rank nineteenth among foreign lenders to Washington, just behind Saudi Arabia | $132.4bn against $135.9bn | Sep 2026 | [TIC] | O |
-| 9 | Tether made four and a half billion dollars in nine months | $4.5bn net operating profit | to 30 Sep 2026 | [TETHER-Q3] | C |
-| 10 | A hundred dollars of USDC earns about three fifty a year. The issuer pays you none of it | 3.5% return, 63% of it paid to distributors | Q3 2026 | [CIRCLE-Q3] | O |
-| 11 | Ninety trillion moved. Three trillion was left after the bots came out. Half a trillion looked like payments | $89.98tn, $3.25tn, $493.5bn | 12 months to Nov 2026 | [VISA] | P |
+| 8 | At the end of September, Tether said that it held about as much US government debt as Saudi Arabia | $132.4bn (company figure) against $135.9bn. A month later Saudi Arabia was at $122.0bn | Sep and Oct 2026 | [TETHER-Q3], [TIC] | O |
+| 9 | Tether says that it made four and a half billion dollars in nine months | $4.5bn of net operating profit, by its own measure. The accountant's report shows a financial result of $1.66bn for the same months | to 30 Sep 2026 | [TETHER-Q3], [TETHER-BDO] | C |
+| 10 | A hundred dollars of USDC earns about three fifty a year. The issuer pays you none of it | 3.5% return. 63% of it goes out again, mostly to distributors | Q3 2026 | [CIRCLE-Q3] | O |
+| 11 | Ninety trillion moved. Three trillion was left after a first clean. Half a trillion looked like payments | $89.98tn, $3.25tn, $493.5bn | 12 months to Nov 2026 | [VISA] | P |
 | 12 | Out of every hundred dollars that moved, fifty-five cents was a payment | 0.55% | same | [VISA] | O |
 | 13 | Visa's own network carries about 32 times as much in payments | $15.7tn | Visa's year to Sep 2026 | [VISA-AR] | O |
 | 14 | June's record of 1.79 trillion is now 275 billion, after a clean-up | down about 85% | Jul and Dec 2026 | [CT-JUNE], [VISA] | O |
 | 15 | And still, the part labelled as payments grew by 83 percent in a year | $32.0bn to $58.6bn a month | Nov 2025 to Nov 2026 | [VISA] | O |
 | 16 | A central bank sent 200 dollars to Brazil in stablecoins. It cost 5 dollars 40 and took under 20 minutes | 2.70% | 24 and 26 Mar 2026 | [BDI] | P |
 | 17 | The blockchain was 80 cents of that | 0.40% | same | [BDI] | P |
-| 18 | On 33 routes where both can be compared, the coins cost one percent and the old way costs almost six | 1.02% and 5.81% | IMF paper, Oct 2026 | [IMF-WP] | P |
-| 19 | But on one route in three, the cheapest old provider still wins | about one third of 33 routes | same | [IMF-WP] | P |
+| 18 | On 33 routes where both can be compared, IMF economists put the coins at one percent and the old way at almost six | 1.02% and 5.81%, added up from published prices | IMF paper, Oct 2026 | [IMF-WP] | P |
+| 19 | But on one route in three, the cheapest old provider still wins | about one third of 33 routes. The authors ask for caution with this one | same | [IMF-WP] | P |
 | 20 | Tokens of real things that can move: 42 billion dollars | $41.63bn | 23 Dec 2026 | [RWA] | P |
-| 21 | Four fifths of the famous half-trillion is one company's repo system | 82% of $498.5bn | 23 Dec 2026 | [RWA] | O |
+| 21 | Four fifths of the famous half-trillion is one company's repo system. That part is loans made, not assets held | 82% of $498.5bn | 23 Dec 2026 | [RWA], [RWA-METHOD], [IMF-CH3] | O |
 | 22 | US government debt as tokens: 15 billion dollars, paying 3.8 percent | $15.31bn, seven-day yield 3.80% | 23 Dec 2026 | [RWA-T] | P |
 | 23 | Shares as tokens: 3.6 billion. Eighteen months ago it was a third of a billion | $3.64bn, from $0.33bn on 1 Jul 2025 | 23 Dec 2026 | [RWA-S], [IOSCO] | P |
 | 24 | That is 23 dollars in every million dollars of shares | 0.0023% | 2025 and 2026 | [RWA-S], [IOSCO] | O |
 | 25 | Four in five of those token trades are for less than one share | about 80% | to 31 Jul 2026 | [IMF-CH3] | P |
-| 26 | Sixty-seven companies said no, from Apple to McDonald's | 67 | 20 Nov 2026 | [NOTICE] | P |
+| 26 | Sixty-seven companies said no, from Apple to McDonald's | 67 companies and one fund | 10 Dec 2026 | [NOTICE] | P |
 | 27 | The vault holds 114 trillion dollars. At launch, 34 of its securities could become tokens | more than $114tn; 34 | Oct 2026 | [DTCC-LIVE], [DTCC-PROD] | P |
 | 28 | Ninety-eight percent of the money never has to move | 98% average cut | 2025 | [DTCC-GUIDE] | P |
 | 29 | Half of the pools for stock tokens held less than 92 dollars | median $92, 5,484 pools | 31 Aug 2026 | [CS-POOL] | S |
-| 30 | The big US exchanges are now open 115 hours a week, out of 168 | 115 | from 6 Dec 2026 | [ML-23] | O |
+| 30 | Nasdaq and NYSE Arca are now open 115 hours a week, out of 168 | 115 | from 6 Dec 2026 | [ML-23] | O |
 | 31 | One weekend, a dollar of USDC sold for 86 cents | $0.86 | March 2023 | [FEDS] | P |
 | 32 | Terra took 40 billion dollars with it, nearly overnight | $40bn | May 2022 | [SEC-TERRA] | P |
 | 33 | A thief printed 20.7 million tokens that nobody had paid for | 6.41m euro and 14.33m dollar tokens | 23 to 24 May 2026 | [STABLR-AUG] | O |
@@ -80,17 +80,17 @@ Read the middle column on screen, exact. Say the left column, rounded.
 | Stablecoins move more money than Visa | The big total counts bots, exchanges and one owner's money moving between wallets. On payments, Visa is about 32 times larger [VISA], [VISA-AR] | Ninety trillion moved. Half a trillion looked like payments |
 | A stock token is a share | Some are. Most of the money is in tokens that are debts or certificates (section 9) | It depends on the box. Open it |
 | All stock tokens are debt | About half of the money is. In about a third, the issuer says that it holds the shares on trust for you (section 9.1) | Some are debts, some are certificates, a few are shares |
-| Tokenisation is a 500 billion dollar market | 82% of that figure is one repo platform that keeps records on its own ledger [RWA], [BROADRIDGE] | 42 billion dollars of tokens that can move |
-| Tether owns more US debt than South Korea | Not on the September data: $132.4bn against $139.9bn [TETHER-Q3], [TIC] | It sits just behind Saudi Arabia |
+| Tokenisation is a 500 billion dollar market | 82% of that figure is one repo platform, and it counts loans made there, not assets held [RWA], [RWA-METHOD], [IMF-CH3] | 42 billion dollars of tokens that can move |
+| Tether owns more US debt than South Korea | Not on the September data: $132.4bn against $139.9bn [TETHER-Q3], [TIC] | At the end of September it said that it held about as much as Saudi Arabia |
 | Stablecoins are backed by the US government | Many are backed by US government debt. Nobody in government guarantees the coin | Backed by government bills, guaranteed by nobody but the issuer |
 | Your stablecoin is insured like a deposit | The FDIC's rule insures the issuer's bank account as a company deposit. The cover does not pass to coin holders [FDIC] | The bank is insured. Your coin is not |
 | The GENIUS Act is in force | It takes effect on 18 January 2027 [OCC] | It is law, and it starts in January |
 | Europe banned stablecoins | 26 issuers are on the EU register. Tether is not one of them [EMT-CSV] | Europe licenses them, and the biggest one has no licence |
-| Instant settlement frees up capital | It can do the opposite. Paying trade by trade needs all the money first [IMF-CH3], [NOTICE] | Faster, but you must bring all the cash |
+| Instant settlement frees up capital | It can do the opposite. Paying trade by trade can need all the money first, and on the new US venue it does [IMF-CH3], [NOTICE] | Faster, but you must bring all the cash |
 | Wall Street put 114 trillion on a blockchain | That is what the vault holds. 34 securities could be turned into tokens at launch [DTCC-LIVE], [DTCC-PROD] | The vault opened a side door |
 | You can always swap a stablecoin for a dollar | The issuer's own counter is for approved customers. Everyone else sells to somebody (section 4) | There are two counters, and you are probably at the second |
 | On a blockchain, nobody can reverse it | We checked ten tokens. Every one has a switch, and the holder does not hold it. The largest stablecoin has a line of code called `destroyBlackFunds` [CODE-USDT] (section 12) | Ask who holds the switch |
-| Regulated means it cannot fail | StablR was on the EU register when its key was stolen [STABLR-AUG], [EMT-CSV] | Regulated means that somebody has to clean up |
+| Regulated means it cannot fail | StablR was on the EU register when an outsider printed its coins [STABLR-AUG], [EMT-CSV] | Regulated means that somebody has to clean up |
 
 ---
 
@@ -141,7 +141,7 @@ Read the middle column on screen, exact. Say the left column, rounded.
 
 **Not dollars.** Euro coins are worth $1.35bn, about 0.5% of the total. One of them, Société Générale's EURCV, went from $0.19bn to $0.76bn in 30 days. The only Singapore dollar coin on the tracker is XSGD: about 11.7 million tokens, or US$9.0m [LLAMA-SPLIT].
 
-**Counting differs by source.** On the same day DefiLlama showed $280.9bn and RWA.xyz showed $271.3bn for 122 coins, with 304 million holding addresses [RWA-SC]. The Financial Stability Board said around $300bn for the middle of 2026 [FSB]. Name the source on screen. An address is not a person: one person can have fifty.
+**Counting differs by source.** On the same day DefiLlama showed $280.9bn and RWA.xyz showed $271.3bn for 122 coins, with 304 million holding addresses [RWA-SC]. The Financial Stability Board said around $300bn for the middle of 2026 [FSB]. DefiLlama's total also holds about $3bn of coins that had no market price that day (our sum on [LLAMA-SPLIT]). Name the source on screen. An address is not a person: one person can have fifty.
 
 ### The year it shrank
 
@@ -149,7 +149,7 @@ Read the middle column on screen, exact. Say the left column, rounded.
 - It is not a problem of small, strange coins. The two giants are 85% of the market, and 85% of the fall: USDT lost $19.9bn and USDC $8.1bn. Our sum on [LLAMA].
 - November alone took $15.3bn. By our count only May 2022 was worse, at $28.1bn [LLAMA].
 - 2026 is down $22.8bn, or 7.5%, with a week to go. It would be the first down year since 2023 [LLAMA].
-- In the same weeks ordinary US money market funds grew. They took in $96.7bn in eight days to 2 December and reached a record $8.08tn [ICI]. That is more than all the USDC in the world, in eight days.
+- In the same weeks ordinary US money market funds grew. Their assets rose by $96.7bn in the eight days to 2 December, to a record $8.08tn [ICI]. That is more than all the USDC in the world, in eight days. Nearly all of the rise ($93.3bn) was in funds for institutions, not for ordinary savers [ICI].
 - **Why? Nobody has shown one cause.** One press analysis lists what fell: about $8bn from USDT in 30 days, and Sky's USDS more than halved over the period [CB-FALL]. Thieves also took $6.3bn from Binance at the end of October, and the FBI blamed North Korea [AJ-HACK]. Those are facts that sit side by side. They are not an explanation, and we do not say that they are.
 
 **For a script.** The tidy story is that stablecoins only go up. The honest story is better: the year the rules arrived was the year the pile got smaller.
@@ -193,7 +193,7 @@ Foreign holders of US Treasuries, end of September 2026 [TIC]. Data: `13-treasur
 | **would be 19** | **Tether, 30 September** | **132.4** |
 | 19 | Bermuda | 108.5 |
 
-Three warnings. The table shows where Treasuries are held in custody, not who owns them in the end. Tether's number is its own, with an auditor's opinion. And on the October data Saudi Arabia fell to $122.0bn, so Tether would move up one place.
+Four warnings. The table shows where Treasuries are held in custody, not who owns them in the end, so Tether's own bills may already sit inside one of these rows (our reading). Tether's number is its own, with an accountant's opinion on it. About $9.5bn of it is security behind overnight loans, not bills that Tether owns [TETHER-BDO]. And the order can change in a month: in October Saudi Arabia fell to $122.0bn [TIC]. So say *about as much as*, and name the month.
 
 ### Who is on the other side of your dollar
 
@@ -201,7 +201,7 @@ This is the least known fact in the pack, and it is from the New York Fed.
 
 - When the Circle fund lends cash overnight, a growing part goes through a clearing house to borrowers further down the line. The bank's researchers write that these loans' "ultimate counterparties are generally entities with a net demand for funding, such as hedge funds" [NYFED].
 - That part grew rapidly and reached 77% of the fund's overnight loans by the end of 2025 [NYFED].
-- On 22 December the five largest names on the fund's list were Barclays 15.0%, Wells Fargo 13.8%, Goldman Sachs 11.8%, Mizuho 11.5% and BNP Paribas 10.0% [USDXX].
+- On 22 December the five largest names on the fund's list were Barclays 15.0%, Goldman Sachs 14.0% (two lines added up), Wells Fargo 13.8%, Mizuho 11.5% and BNP Paribas 10.0% [USDXX].
 - It is a loan for one night, and US government debt is the security. That is why it is thought of as very safe.
 
 **Say it like this:** the dollar behind your coin goes to work every evening, and it is back before breakfast.
@@ -235,11 +235,11 @@ Coinbase booked $306.9m of stablecoin revenue in the same quarter, and gave $129
 
 ### Tether
 
-$1.5bn of net operating profit in one quarter and $4.5bn in nine months of 2026 [TETHER-Q3]. For 2025 it reported net profits of more than $10bn [TETHER-2025]. Do not put the two side by side: they are different measures. Holders of the coin received no interest.
+Tether reports $1.5bn of net operating profit in one quarter and $4.5bn in nine months of 2026 [TETHER-Q3]. That is its own measure. The accountant's report for the same nine months shows a financial result of $1.66bn, while the cushion went from $6.81bn to $7.95bn [TETHER-BDO]. Neither paper explains the gap between $4.5bn and $1.66bn, and we could not (UNVERIFIED). For 2025 the company reported net profits of more than $10bn [TETHER-2025]. These are three different measures. Do not put them side by side, and never give a profit without the words *Tether says*. Holders of the coin received no interest.
 
 ### What the law says about it
 
-- **US, from 18 January 2027:** no issuer may pay a holder "any form of interest or yield (whether in cash, tokens, or other consideration) solely in connection with the holding, use, or retention" of the coin [GENIUS]. The bank regulator proposed to presume that deals with affiliates break the ban, and then dropped that presumption in the final rule [OCC].
+- **US, from 18 January 2027:** no issuer may pay a holder "any form of interest or yield (whether in cash, tokens, or other consideration) solely in connection with the holding, use, or retention" of the coin [GENIUS]. The bank regulator proposed to presume that deals with affiliates break the ban, and then dropped that presumption in the final rule [OCC]. It still warns that it "would clearly evade the statutory prohibition" if an issuer simply paid another firm to pass the interest on [OCC]. So rewards from a shop are not banned outright. Each deal will be judged on its facts.
 - **EU:** "issuers of e-money tokens shall not grant interest", and crypto firms may not either [MICA].
 - **UK:** no interest for holding. Rewards tied to using the coin are allowed [BOE].
 - **Hong Kong:** no "interest or interest-like incentive in any form" [HK-GUIDE].
@@ -247,7 +247,7 @@ $1.5bn of net operating profit in one quarter and $4.5bn in nine months of 2026 
 
 ### So where does the interest go to the holder?
 
-To the holder of a **fund**, not a coin. Tokenised US Treasury products paid 3.80% on average over seven days on 23 December [RWA-T]. The catch is the door. BlackRock's fund BUIDL asks for $5m and a rich investor's status [BUIDL]. An ordinary money market fund does the same job without a blockchain, and US savers held $8.08tn in them [ICI].
+To the holder of a **fund**, not a coin. Tokenised US Treasury products paid 3.80% on average over seven days on 23 December [RWA-T]. The catch is the door. BlackRock's fund BUIDL asks for $5m and a rich investor's status [BUIDL]. An ordinary money market fund does the same job without a blockchain. US funds of that kind held $8.08tn on 2 December: $4.96tn for institutions and $3.11tn for retail investors [ICI].
 
 **Verdict line:** a stablecoin is money that works for somebody else.
 
@@ -262,18 +262,20 @@ Visa's dashboard, built with the data firm Allium. Twelve months to the end of N
 | Step | Amount | Share | What was taken out |
 | --- | --- | --- | --- |
 | Everything that moved | $89.98tn | 100% | Nothing |
-| Adjusted | $3.25tn | 3.6% | Bots, bridges, exchanges, minting and burning, very busy wallets |
-| Labelled as payments | $0.49tn | 0.55% | Trading, saving, lending and everything unclear |
+| Adjusted | $3.25tn | 3.6% | Exchanges, minting and burning, very busy wallets, and many bots and bridges |
+| Labelled as payments | $0.49tn | 0.55% | The bots, bridges and other automated movement still in the middle number, plus trading, saving, lending and everything unclear |
 
 For calendar 2025 the same three are $56.0tn, $2.29tn and $0.33tn [VISA].
 
-### The reset that nobody noticed
+**What is still inside the $3.25tn.** By Visa's own labels, the largest slice is infrastructure: bridges, bots and other automated movement, $1.03tn or 32%. Then come saving (26%), payments (15%), trading (13%), unclassified (7%), short-term routing (3%) and lending and other DeFi (3%). So never say that the bots are gone at step two. Our sum on [VISA]; the labels are explained in [VISA-METHOD].
+
+### The September reset
 
 - On 6 July 2026 the headlines said that June had set a record: $1.79tn of adjusted volume [CT-JUNE].
 - On 18 September Visa changed the labels. It went from about 15 million known addresses to roughly 600 million, and it took out one automated program on Solana that had been passing the same coins through thousands of throwaway wallets [VISA-LOG].
 - The same month of June now reads $275bn [VISA]. That is about 85% lower. Visa said that the figure had decreased. It did not publish the size. The comparison is ours.
 
-**Why it is a gift for a script.** A company looked again, and most of the record was machines talking to themselves. It is a story about honesty in data, and it has a before and an after.
+**Why it is a gift for a script.** A company looked again, and most of the record turned out to be exchanges, contracts and automated wallets that it had not recognised [VISA-LOG]. It is a story about honesty in data, and it has a before and an after. Do not say that all of it was bots, or that nobody noticed. Visa says neither.
 
 ### Other honest counts
 
@@ -287,7 +289,7 @@ Data: `13-volume-claims-compared.csv`.
 | BIS, quoting Visa data without moves between wallets of one owner [BIS-AER] | | | about $0.39tn | a year |
 | McKinsey and Artemis [MCK] (older, read second hand) | | | about $0.39tn | a year |
 
-Several methods, and what is left lands near half a trillion or below each time. That is the number to trust.
+What is left lands near half a trillion or below each time. That is the best number we have. But these are not five separate counts: the first, second and fourth rows all lean on the labels of one data firm, Allium (our reading).
 
 **Scale.** The BIS notes that $28tn a year is "equivalent to less than three business weeks of settlement volumes of the largest US wholesale payment systems" [BIS-AER].
 
@@ -320,9 +322,11 @@ The Bank of Italy sent real money. Two hundred USDC a time, on Ethereum, on 24 a
 
 The Wise column is the authors' own simulation on 14 April 2026. Stablecoins were cheaper on three routes and dearer on four [BDI].
 
+**Small print of the test.** It was done on two days when Ethereum was not busy, and its fees move with the traffic. The last step on Italy to the UAE was never completed, so its cost and time are estimates. From the UAE to Italy the coins were paid for by credit card, with a 3.8% surcharge. It is a careful small test, not an average [BDI].
+
 **Where the $5.40 went, Italy to Brazil:** $1.16 to pay the exchange, $1.28 to buy the coin, $0.80 for the blockchain, $2.16 to sell the coin, nothing to withdraw, because Brazil has a free instant payment system called Pix [BDI].
 
-**The warning on Argentina.** The authors say that the $0.60 "must be interpreted with caution". It leans on the official exchange rate, which most people could not get. At the market rate the two totals would be 0.5% and 8.5% [BDI]. If you use the $0.60, show that line in the same shot.
+**The warning on Argentina.** The authors say that the $0.60 "must be interpreted with caution". It leans on the official exchange rate. For years few people could get that rate. The government lifted most of the limits in April 2025, and in early 2026 a common market rate was still about 1% higher. At that rate the two totals would be 0.5% and 8.5% [BDI]. If you use the $0.60, show that line in the same shot.
 
 **Three sentences from the paper that are better than ours:**
 
@@ -334,9 +338,9 @@ The Wise column is the authors' own simulation on 14 April 2026. Stablecoins wer
 
 Data: `13-cost-benchmarks.csv`.
 
-- **IMF staff, October 2026.** Across 270 routes, $200 by stablecoin costs 2.18% on average, and the middle route 1.99%. It ranges from below zero to 8.03%. Fifty dollars costs 4.12%. Five thousand costs 1.54% [IMF-WP].
+- **IMF economists, October 2026.** They added up published prices. Nobody sent money, and the views are the authors' own, not the IMF's. Across 270 routes, $200 by stablecoin costs 2.18% on average, and the middle route 1.99%. It ranges from below zero to 8.03%. Fifty dollars costs 4.12%. Five thousand costs 1.54% [IMF-WP].
 - **Like for like.** On the 33 routes where both can be compared, stablecoins cost 1.02% and all traditional providers 5.81%. Online providers alone cost 4.24% [IMF-WP].
-- **The catch.** The paper uses the cheapest way in and out, so it is a best case. And if you pick the best provider each time, the old way still wins on about one route in three [IMF-WP].
+- **The catch.** The paper uses the cheapest way in and out, so it is a best case. With the middle choice of payment methods the average is 3.04%, and with the dearest it is 4.07%. And if you pick the best provider each time, the old way still wins on about one route in three, a result that "should nevertheless be interpreted with caution" [IMF-WP].
 - **World average** for sending $200: 6.36% in the third quarter of 2025. The G20's target is 3% [IMF-WP].
 - **BIS economists, October 2026.** "stablecoins are not a panacea". Banks often add 200 to 400 basis points (2% to 4%) to the exchange rate for retail customers [BIS-1385].
 
@@ -357,7 +361,7 @@ The tracker RWA.xyz shows two totals, and people quote the wrong one.
 - **Distributed: $41.63bn.** Tokens that can leave the platform and move between wallets [RWA].
 - **Represented: $456.88bn.** The asset is written down on a ledger, but the token cannot travel [RWA].
 
-Add them and you get $498.5bn, the famous half-trillion. Of that, $408.46bn is one line: overnight loans on Broadridge's repo platform [RWA]. That is 82%. It is real business: Broadridge reports a record average of $397bn a day in November 2026 [BROADRIDGE]. But no viewer will ever hold one of those tokens.
+Add them and you get $498.5bn, the famous half-trillion. Of that, $408.46bn is one line: overnight loans on Broadridge's repo platform [RWA]. That is 82%. It is real business: Broadridge reports a record average of $397bn a day in November 2026 [BROADRIDGE]. But it counts about a day's lending, and not a stock of assets. The tracker says that this kind of figure is "not calculated from supply and NAV" [RWA-METHOD], and the IMF says that such a number "reflects repo activity rather than outstanding tokenized asset value" [IMF-CH3]. So the half-trillion adds a day's loans to a pile of assets (our reading). And no viewer will ever hold one of those tokens.
 
 ### The table to draw
 
@@ -377,7 +381,7 @@ Data: `13-tokenised-assets-by-class.csv`. All from [RWA], 23 December 2026, $bn.
 | Other government debt | 0.81 | 0.07 | |
 | Mixed credit | 0.68 | | |
 | Property | 0.23 | 2.04 | The one everybody talks about |
-| Repo | | 408.46 | One platform |
+| Repo | | 408.46 | One platform. Loans made, not assets held: draw it apart from the rest |
 
 6.2 million addresses hold at least one [RWA].
 
@@ -407,7 +411,7 @@ Data: `13-tokenised-assets-by-class.csv`. All from [RWA], 23 December 2026, $bn.
 
 ### Private credit
 
-$7.77bn of tokens that can move, down 5.5% in 30 days, and $45.24bn of records [RWA-P]. The largest names are Maple ($988m) and Centrifuge ($720m) by platform. Loans are hard to value and slow to sell. Putting one in a wallet does not change that.
+$7.77bn of tokens that can move, down 5.5% in 30 days, and $45.24bn of records [RWA-P]. The largest platforms are STOKR ($1.1bn), Maple ($988m) and Centrifuge ($720m). Loans are hard to value and slow to sell. Putting one in a wallet does not change that.
 
 ### Other funds
 
@@ -415,21 +419,21 @@ Funds that follow a trading strategy hold $4.69bn in tokens that can move, priva
 
 ### Gold
 
-Data: `13-tokenised-gold.csv`. Total about $4.5bn: XAUT $2.77bn, PAXG $1.54bn and three small ones [RWA-C]. That is about 0.03% of the $14.0tn of gold held as an investment [WGC].
+Data: `13-tokenised-gold.csv`. Total about $4.5bn: XAUT $2.77bn, PAXG $1.54bn and three small ones [RWA-C]. That is about 0.03% of the $14.0tn of gold held as an investment, a figure that includes $5.5tn in central banks [WGC].
 
 **The warning.** The tracker's commodities total is $7.1bn because it includes JMWH, a $2.42bn token of electricity contracts, at a value that its own issuer reports. One press check counted 91 transfers in a month and 170 holding addresses [JMWH]. Another found no market where it trades [JMWH-B]. Leave it out, and say so.
 
 | | Tether Gold (XAUT) | PAX Gold (PAXG) | DBS Physical Gold Token |
 | --- | --- | --- | --- |
-| Smallest purchase | 50 tokens (50 ounces) direct; any amount on an exchange | 0.03 ounces on paxos.com | 1 gram, about S$160 |
-| Fees | 0.25% to buy or redeem, $150 to be verified | No creation fee until 1 April 2027. 0.125% to 0.50% to redeem. No storage fee "at this time" | Built into the price. "DBS doesn't disclose the exact margin" |
-| To get a real bar | Steps of 430 tokens, delivery in Switzerland only | 430 tokens, about $1.54m | "Physical redemption is not available at launch." |
-| Can they freeze it? | Yes, at their discretion | Yes | The bank's records decide |
-| Source | [XAUT] | [PAXG], [PAXG-TC] | [DBS-PGT] |
+| Smallest purchase | 50 tokens (50 ounces) direct; any amount on an exchange | 0.03 ounces on paxos.com | 1 gram: about S$160 on the day of launch, and about S$150 of gold on 23 December, before the bank's margin (our sum) |
+| Fees | 0.25% to buy, 0.25% plus other fees to redeem, $150 to be verified | No creation fee until 1 April 2027. 0.125% to 0.50% to redeem. No storage fee "at this time" | Built into the price: up to 3%, says the contract. Account fee waived until the end of December 2027 |
+| To get a real bar | Steps of 430 tokens, delivery in Switzerland only, at extra cost | 430 tokens, about $1.54m, plus 0.05% | "Physical redemption is not available at launch." Later, from 1,000 tokens (1 kg) |
+| Can they freeze it? | Yes, at their discretion | Yes | Yes. The bank may freeze trading, reverse a transfer, or sell your tokens with 7 days' notice, or at once if it sees fit. If the records differ, the bank's own records win |
+| Source | [XAUT] | [PAXG], [PAXG-TC] | [DBS-PGT], [DBS-TC] |
 
 **Tether Gold has been counted.** KPMG in the US gave the issuer's 2025 accounts a clean opinion, announced on 12 November 2026. Tether says that the auditors counted every bar: 520,089.35 ounces, worth $2.25bn, against 520,089.3 tokens at the end of 2025 [XAUT-AUDIT].
 
-The DBS token is new (8 December 2026) and sold to ordinary bank customers in Singapore. It is not insured as a deposit, and "you are exposed to DBS credit risk" [DBS-PGT]. The bank's web page says that the gold is held "on an unallocated basis". File 03 found the word "allocated" in the terms. We could not settle that, so do not say either on camera.
+The DBS token is new (8 December 2026) and sold to ordinary bank customers in Singapore. It is not insured as a deposit, and "you are exposed to DBS credit risk" [DBS-PGT]. Is the gold allocated? The web page says "on an unallocated basis" [DBS-PGT]. The contract says "on an allocated basis" [DBS-TC]. Read whole, they fit together (our reading). The bank sets real one-kilogram bars aside for the token. You own "an undivided share" of that pile, and you "do not have any right, title or interest in any particular Kilobar" [DBS-TC]. So say *a slice of a pile of real bars, and no bar of your own*. Leave the words allocated and unallocated out.
 
 ---
 
@@ -455,6 +459,7 @@ The 87% is our sum of five programmes ($3.16bn) over the tracker's total ($3.64b
 - **3a, a debt.** You are owed money, and shares are pledged to you. If the issuer fails, an agent can sell them and share out the cash. You are a creditor with a pledge.
 - **3b, shares on trust.** The issuer says that it keeps the shares for you, apart from its own assets. Binance's paper says that they do "not form part of the Issuer's general assets available to its creditors in the event of the Issuer's insolvency" [BSTOCKS]. Coinbase's says that holders "are not creditors of the Issuer" [CB-PROS]. On paper, that is the stronger half (our reading, not a ruling).
 - **Then read on.** Coinbase also warns that creditors "may apply to a court to challenge or set aside the trust structures" [CB-PROS]. Neither half puts you on the company's list. Neither gives you a vote as of right. We found no court case that tests either half.
+- **Check whether the shares can be lent.** Robinhood's base prospectus lets the issuer lend the pledged shares to a "Prime Borrower", if the token's final terms say so. The borrower must put up cash or securities worth at least as much [RH-BASE]. The bStocks paper that we read says that the shares behind the first batch were borrowed from the broker, Alpaca, and not bought [BSTOCKS].
 
 **Why the queue matters, in one case.** When the American broker inside Lehman Brothers failed in 2008, its customers got everything back: $106bn, with most claims met within weeks. People with something pledged to them also got 100 cents on the dollar. People it simply owed got 41, by the time the case closed 14 years later [SIPC-LBI] (older). It is one case, under a US law for failed brokers. An issuer in Jersey or Abu Dhabi would meet another court. Data: `13-who-is-paid-when-a-firm-fails.csv`.
 
@@ -490,7 +495,7 @@ Read one of these aloud in every piece. Each is exact.
 - **The vault's own tokens,** in the words of the US regulator: "registered ownership of the tokenized securities must remain with Cede" [SEC-DRS]. New wrapper, same name on the list.
 - **And your ordinary account?** "the account holder is not a direct owner of the shares and may therefore be entitled to a different set of rights" [IOSCO]. That line is about the account in your phone today.
 
-**The line that decides it.** Europe's markets regulator says that legal ownership stays off the chain, so a transfer of the token does not transfer legal title [ESMA-TRV].
+**The line that decides it.** Most tokenised shares so far are what Europe's markets regulator calls wrapped: a token on top of a share that somebody else holds. For these it says that legal ownership stays off the chain, so a transfer of the token does not transfer legal title. Shares that a company itself issues as tokens are different, and still rare [ESMA-TRV].
 
 ### 9.4 How big, and what
 
@@ -517,21 +522,21 @@ Data: `13-hours-open-per-week.csv`. A week has 168 hours.
 | Route | Hours a week |
 | --- | --- |
 | Main New York session | 32.5 |
-| Big US exchanges until 6 December 2026 | 80 |
-| **Big US exchanges now** [ML-23], [SA-23] | **115** |
+| Nasdaq and NYSE Arca until 6 December 2026 | 80 |
+| **Nasdaq and NYSE Arca now** [ML-23], [SA-23] | **115** |
 | Ondo's platform: Sunday 8:05 pm to Friday 7:59 pm New York time. 35 names also trade at weekends, with limits [ONDO-HOURS], [ONDO-OFF] | about 119 |
 | Kraken: ten US names all week, the others five days [XS-KRAKEN] | 120 for most |
 | A pool on a public blockchain | 168 |
 
-So the token's advantage in time is 53 hours a week: Friday 8 pm to Sunday 9 pm in New York (49 hours), and one hour on four nights. Night trading is not new for ordinary people either: Robinhood has offered it since 2023, through private venues [SA-23]. And the night is thin. From 8 pm to 4 am was about 0.8% of the dollar value traded in the second quarter, and spreads on S&P 500 stocks were about 3.1 times wider [SA-23].
+So the token's advantage in time is 53 hours a week: Friday 8 pm to Sunday 9 pm in New York (49 hours), and one hour on four nights. The New York Stock Exchange itself keeps its old hours, but shares listed there can trade at night on NYSE Arca and elsewhere [ML-23]. Night trading is not new for ordinary people either: Robinhood has offered it since 2023, through private venues [SA-23]. Those were already open from 8 pm, so for some brokers' customers the gap may be only the weekend. And the night is thin. From 8 pm to 4 am was about 0.8% of the dollar value traded in the second quarter, and spreads on S&P 500 stocks were about 3.1 times wider [SA-23].
 
 ### 9.7 Sixty-seven companies said no
 
-Under the US exemption, a venue must write to a company at least 30 days before it lists a token that a stranger has made of its shares. If the company objects in time, the venue may not list it [HARVARD]. By 20 November, 67 had written to the new venue, OKXICE. The list is public [NOTICE]. Data: `13-companies-that-objected.csv`.
+Under the US exemption, a venue must write to a company at least 30 days before it lists a token that a stranger has made of its shares. If the company objects in time, the venue may not list it [SEC-TSV], [HARVARD]. By 20 November, 67 companies had written to the new venue, OKXICE [NOTICE-NOV]. The newest notice on the venue's page is that of 10 December [OKX-TSV]. It names the same 67 and one fund, the Roundhill Memory ETF [NOTICE]. Data: `13-companies-that-objected.csv` (the 67 of 20 November).
 
 Apple, Microsoft, Alphabet, Nvidia, Amazon, Meta, Tesla, SpaceX, Netflix, JPMorgan Chase, Goldman Sachs, Wells Fargo, Walmart, Costco, Coca-Cola, McDonald's, Nike, Boeing, Intel, IBM and 47 more.
 
-The six it opened with: Coinbase, Securitize, Strategy, BitGo, Robinhood and Circle [NOTICE]. Five of the six live off crypto or tokens. The sixth, Robinhood, sells both.
+The notice names six shares that you can trade there: Coinbase, Securitize, Strategy, BitGo, Robinhood and Circle [NOTICE]. Five of the six live off crypto or tokens. The sixth, Robinhood, sells both. **Do not say that only six are for sale.** Before the opening the venue promised more than 70 assets, 59 of them funds from one maker, Direxion [OKX-LAUNCH]. A press report on the opening day counted 113 [TB-OKXICE] (second hand). We could not see how many trade today (UNVERIFIED).
 
 **Careful:** an objection stops that venue from offering the token [TB-OKXICE]. It does not stop a company in Jersey from issuing its own certificate on Apple.
 
@@ -540,15 +545,16 @@ The six it opened with: Coinbase, Securitize, Strategy, BitGo, Robinhood and Cir
 | Route | State on 23 December 2026 | What it is |
 | --- | --- | --- |
 | Nasdaq rule | Approved 18 March 2026 [SEC-NASDAQ] | Firms in DTC's programme may trade a token beside the ordinary share: same order book, same symbol, same rights. DTC said that it would not settle trades in token form at launch [DTCC-FAQ], so this waits |
+| New York Stock Exchange rule | In force since 17 April 2026 [MB-NYSE] (second hand). We found no start date | The same idea as Nasdaq's: tokens of large shares and index funds beside the ordinary ones, through DTC's programme. It is not the exchange's separate token venue, further down |
 | DTC Tokenization Service | Live since 28 October 2026 [DTCC-LIVE] | Big firms turn their claims into tokens and back. 34 securities at launch [DTCC-PROD] |
-| OKXICE venue | Open since 23 November 2026 [TB-OKXICE] | Half owned by the parent of the New York Stock Exchange. Trades around the clock against USDC [NOTICE] |
+| OKXICE venue | Open since 23 November 2026 [TB-OKXICE] | Half owned by the parent of the New York Stock Exchange. Trades around the clock against USDC [NOTICE]. It charges 0.30% a trade [OKX-TSV] |
 | Equiniti and Bullish | Staff letter 18 December 2026. Due early 2027 [EQUINITI], [LI-EQ] | Registered shares switch to tokens and back |
 | **No token at all: direct registration** | Exists today. A faster version was approved on 18 November 2026 and must start by 30 June 2027 [SEC-DRS] | You ask your broker to move your shares into your own name on the company's list. DTC says that its part will take minutes, not days. The registrar must still say yes, and may charge a fee |
 | WisdomTree 500 fund | Cleared for these venues in December. Expected early 2027 [LI-WT] | The first tokenised exchange-traded fund cleared for them |
 | New York Stock Exchange venue | Waiting for approval on 10 December. The aim was to open before the end of 2026, by a press report [TB-NYSE] | Clear Street would clear it. Stablecoins would pay for it |
 | Nasdaq's Latitude | Planned for the second quarter of 2027, subject to approval [CT-NASDAQ] | For shares that the company itself turns into tokens |
 
-**Limits on the experiment.** The SEC's exemption runs from 17 September 2026 to 17 September 2031. A venue may list up to 75 large names at 0.25% of their average daily trading, and up to 250 others at 2.5% [HARVARD].
+**Limits on the experiment.** The SEC's exemption runs from 17 September 2026 to 17 September 2031, and the SEC may change it earlier. A venue may trade up to 75 of the largest names, each to 0.25% of its usual daily volume, and up to 250 others, each to 2.5% [SEC-TSV], [HARVARD].
 
 ### 9.9 Can somebody in Singapore buy one?
 
@@ -599,7 +605,7 @@ On Solana, one number sits behind each xStock. Your wallet multiplies your token
 Three things to say:
 
 - **The tax is real, and it is not the token's fault.** The step fits only if 30% went first. That is the American rate for foreigners, unless a treaty lowers it [IRS-30]. Singapore has no such treaty with the US [IRS-TREATY]. So a person in Singapore loses the same 30% on the ordinary share, unless they are a US taxpayer.
-- **The token was early.** The number moved on the record day, 13 hours before New York opened. Nvidia's shareholders waited three more weeks for their cash.
+- **The token was booked early. It was not paid early.** The number moved on the record day, 13 hours before New York opened. The issuer says that it always moves before the share starts to trade without its dividend [XS-DIV]. An ordinary share drops by about the dividend that same morning, so the token only keeps pace. Nvidia's shareholders waited three more weeks for their cash.
 - **No cash means no choice.** To spend the dividend, you must sell a slice of the token.
 
 **On screen.** A wallet holds 100 raw tokens of Apple xStock. The balance reads 100.3269. Then it reads 100.3802. That was the dividend.
@@ -619,11 +625,11 @@ Say the claim, then the evidence on both sides. The IMF chapter is the best sing
 | It is safer | Nobody can take your money and not deliver | New things to break: keys, code, one administrator. Section 11 | Different, not safer |
 | It is cheaper | Early studies of tokenised bonds "may have lower issuance costs, tighter bid-ask spreads, and lower yields" [IMF-CH3] | "Many claimed benefits of tokenization are the benefits of digitalization." [IMF-CH3] | Promising for bonds. Not shown for shares |
 | It cuts out the middlemen | Fewer steps for some trades | The arrangements "continue to rely on a range of intermediaries, including custodians, transfer agents, brokers, and market makers" [IOSCO] | False so far |
-| It never closes | More than half of token trading happens outside US hours [IMF-CH3] | Some firms told IOSCO that "initial enthusiasm for 24/7 trading has moderated over time" [IOSCO]. The exchanges now open 115 hours | True, and worth less than it was |
+| It never closes | More than half of token trading happens outside US hours [IMF-CH3] | Some firms told IOSCO that "initial enthusiasm for 24/7 trading has moderated over time" [IOSCO]. Nasdaq and NYSE Arca now open 115 hours a week | True, and worth less than it was |
 | It makes collateral move | Banks pledge tokenised funds and deposits at night and at weekends (section 14). The IMF puts it "among the most compelling early-use cases" [IMF-CH3] | At launch DTC gives its own tokens no collateral value in its system [DTCC-FAQ] | The best argument of all |
 | You need a blockchain for this | | "India introduced optional same-day settlement for a subset of its equities markets using conventional technology rather than distributed ledgers and tokenization" [IMF-CH3] | False |
 
-**The sentence that explains the whole debate:** "much of dealers' current balance sheet efficiency comes from netting, not settlement speed" [IMF-CH3].
+**The sentence that explains the whole debate:** "much of dealers' current balance sheet efficiency comes from netting, not settlement speed" [IMF-CH3]. The IMF writes this about the repo market. It adds that settling in batches "could partly restore" the gain, at the cost of speed [IMF-CH3].
 
 **Choice in the real world:** "However, when given a choice, market participants continued to favor the use of traditional settlement infrastructure." [IOSCO]
 
@@ -639,9 +645,9 @@ Data: `13-depegs-and-failures.csv` for the list, `13-depeg-price-paths.csv` for 
 | --- | --- | --- | --- | --- | --- |
 | Nothing behind it | TerraUSD | May 2022 | $40bn of market value gone [SEC-TERRA] | $0.0064 (19 June 2022, daily) [LLAMA-PRICE] | Never came back |
 | Backing stuck | USDC | March 2023 | $3.3bn, about 8% of reserves [FEDS] | $0.86 on the open market [FEDS] | Back to a dollar on the Monday |
-| Key stolen | StablR | May 2026 | 6.41m EURR and 14.33m USDR printed for free [STABLR-AUG] | about $0.64 for USDR (second hand) | Still frozen on 17 December [STABLR-DEC] |
-| Key stolen | Resolv USR | March 2026 | about 80m tokens printed, about $25m taken [RESOLV] | $0.025 on one venue [RESOLV] | $0.036 on 23 December [LLAMA-PRICE] |
-| Backing fell in price | apxUSD | June 2026 | Backed by one company's preferred shares [DEFIANT] | $0.746 (27 June, daily) [LLAMA-PRICE] | $0.976 on 23 December, after a second fall |
+| Key stolen, says a security firm | StablR | May 2026 | 6.41m EURR and 14.33m USDR printed for free [STABLR-AUG] | about $0.64 for USDR [TB-STABLR] (second hand) | Still suspended on 17 December [STABLR-DEC] |
+| Key stolen | Resolv USR | March 2026 | about 80m tokens printed, about $25m taken [RESOLV], [CERTIK-USR] | $0.025 on one venue [RESOLV] | $0.036 on 23 December [LLAMA-PRICE] |
+| Backing fell in price | apxUSD | June 2026 | Backed mainly by one company's preferred shares, Strategy's STRC [APYX] | $0.746 (27 June, daily) [LLAMA-PRICE] | $0.976 on 23 December, after a second fall |
 | Manager lost the money | Stream xUSD | Nov 2025 | about $93m [COINCUB] | about $0.26 [COINCUB] | Withdrawals stopped (older, second hand) |
 | Thin market | USDe | 10 Oct 2025 | One exchange only | below $0.66 there; $0.998 on the daily average [COINCUB], [LLAMA-PRICE] | Same day |
 | Rumour | FDUSD | April 2025 | | $0.981 (2 April, daily) [LLAMA-PRICE] | Next day |
@@ -657,23 +663,23 @@ The coin was meant to hold a dollar by trading against a second coin from the sa
 
 **2. USDC: the money was stuck.**
 Friday 10 March 2023, 11:37 am in New York: Silicon Valley Bank is closed. Friday 10 pm: Circle says that $3.3bn of USDC's reserves, about 8%, is inside it. The banks are shut until Monday. Over the weekend a dollar of USDC sells for 86 cents. On Saturday Circle promises to cover any gap. (Its own equity at the end of 2023 was $0.34bn, about a tenth of the hole.) Sunday 6:15 pm: the Treasury, the Fed and the FDIC step in together, so that banks can meet the needs of all their depositors. Monday: Circle redeems again, and the price is back. By Wednesday it has paid out $3.8bn [FEDS]. In three weeks the number of coins went from 43.2bn to 32.3bn [LLAMA].
-*The tell:* nothing was lost. The doors were shut. The token traded all weekend, and the money behind it could not.
+*The tell:* nothing was lost in the end, because the government protected every depositor of the bank. Without that, "Circle faced the possibility of a significant shortfall" [FEDS]. The doors were shut. The token traded all weekend, and the money behind it could not move.
 
-**3. StablR: the key was stolen.**
-StablR is an issuer in Malta, licensed under the EU's rules and listed on the EU's register [EMT-CSV]. Between 23 and 24 May 2026 somebody got into its systems and printed about 6.41 million euro tokens and 14.33 million dollar tokens "without any corresponding payment of funds" [STABLR-AUG]. The company froze everything. On 3 November its owners decided that "a viable restart or recovery of the Company's business cannot realistically be achieved" [STABLR-NOV]. On 17 December, 207 days after the theft: "no redemptions, payments or token transfers are being made" [STABLR-DEC]. The company says that the reserves behind the honest tokens are intact and kept apart.
-*The tell:* the rules protected the money. They did not protect the holder's time.
+**3. StablR: an outsider got to the printing press.**
+StablR is an issuer in Malta, licensed under the EU's rules and listed on the EU's register [EMT-CSV]. Between 23 and 24 May 2026 an outsider got into part of its systems and printed about 6.41 million euro tokens and 14.33 million dollar tokens "without any corresponding payment of funds" [STABLR-AUG]. The company stopped issuing and redeeming its coins. It has not said how the outsider got in. The security firm Blockaid says that one private key was stolen, on a printing wallet that needed one signature out of three. The thief then used the same powers to block and burn other people's coins: about 2.7 million euro tokens in one wallet [TB-STABLR] (second hand). On 3 November the owners decided that "a viable restart or recovery of the Company's business cannot realistically be achieved", and on 6 November they asked a court in Malta to wind it up [STABLR-NOV]. On 17 December, 207 days after the theft: "no redemptions, payments or token transfers are being made" [STABLR-DEC]. The company says that the reserves behind the honest tokens are intact and kept apart.
+*The tell:* by the company's account, the rules protected the money. They did not protect the holder's time.
 
 **4. Resolv USR: the same crime, no rulebook.**
-On 22 March 2026 an attacker printed about 80 million unbacked tokens and walked away with about $25m. The coin touched $0.025 [RESOLV]. Nine months later it trades at under four cents [LLAMA-PRICE].
+On 22 March 2026 an attacker printed about 80 million unbacked tokens and walked away with about $25m. The coin touched $0.025 [RESOLV]. The security firm CertiK traced it to a break-in at the project's cloud account, which held the key that approves new coins. It puts the loss at $26.8m [CERTIK-USR]. Nine months later it trades at under four cents [LLAMA-PRICE].
 *The tell:* ask who can print, and how many keys it takes.
 
 **5. RealT: the token was perfect, and the deed was not.**
-From July 2023 to March 2024 a company sold tokens of 39 homes in Detroit, from as little as $50, for more than $2.72m in all. Reporters checked the county's records: "The deeds for all the homes still list the owner as Brewer Park Homes LDHA LP" [WXYZ]. By March 2026 almost all of the weekly payouts had stopped, and more than 300 properties were at risk of being taken for unpaid tax [MP-REALT].
+From July 2023 to March 2024 a company sold tokens of 39 homes in Detroit, from as little as $50, for more than $2.72m in all. In July 2025 reporters checked the county's records: "The deeds for all the homes still list the owner as Brewer Park Homes LDHA LP" [WXYZ]. The company blamed the seller. It said that it had paid 80% of the price, which the seller disputes, and that it had until May 2026 to make the last payment [WXYZ]. We did not find out how that ended (UNVERIFIED). By March 2026 almost all of the weekly payouts had stopped, and more than 300 properties were at risk of being taken for unpaid tax [MP-REALT].
 *The tell:* a blockchain records the token. It cannot check the house.
 
 ### Five ways a stablecoin can lose its dollar
 
-For the article. One line each, one case each: nothing behind it (TerraUSD), the money is stuck (USDC), the key is stolen (StablR, Resolv), the backing falls in price (apxUSD), or the market is empty at that minute (USDe on one exchange).
+For the article. One line each, one case each: nothing behind it (TerraUSD), the money is stuck (USDC), an outsider gets to the printing press (StablR, Resolv), the backing falls in price (apxUSD), or the market is empty at that minute (USDe on one exchange).
 
 ---
 
@@ -683,7 +689,7 @@ For the article. One line each, one case each: nothing behind it (TerraUSD), the
 
 | What you do | What it can cost |
 | --- | --- |
-| Turn $200 into coins, send them, and turn them back | $0.60 to $17.92 in one careful test, $4.36 on the IMF's average [BDI], [IMF-WP] |
+| Turn $200 into coins, send them, and turn them back | $0.60 to $17.92 in one careful test, $4.36 on the average that IMF economists worked out from published prices [BDI], [IMF-WP] |
 | Hold $100 of USDC for a year | About $3.50 of interest that others keep [CIRCLE-Q3] |
 | Redeem USDT with Tether itself | $1,000 or more, and only from $100,000 [TETHER-FEES] |
 | Hold a certificate on a US share that pays a dividend | 30% US tax before it is reinvested [XS-KRAKEN], [BSTOCKS]. A person in Singapore loses the same 30% on the ordinary share [IRS-30], [IRS-TREATY]. One issuer takes 5% as well, so about 65 cents of each dollar is reinvested there [CB-PROS] |
@@ -692,11 +698,11 @@ For the article. One line each, one case each: nothing behind it (TerraUSD), the
 ### Three things that go wrong at home
 
 - **One wrong character.** An executive at a medical technology company typed an 8 where the address had a B. One million dollars of USDC still sits there, unmoved, at an address that the company says nobody controls. Circle refused to help. On 7 December 2026 a US appeals court sided with Circle [TYPO].
-- **A freeze.** Tether says that it froze more than $3.7bn in over 3,800 wallets in 2026, and more than $7.2bn since it began. About $1.2bn went back to victims (company claims) [FROZE]. It stops thieves. It is also proof that somebody holds the switch.
+- **A freeze.** Tether says that it froze more than $3.7bn in over 3,800 wallets in 2026, and more than $7.2bn since it began. About $1.2bn went back to victims and law enforcement (company claims) [FROZE]. It stops thieves. It is also proof that somebody holds the switch.
 - **The contrast that makes the scene.** After thieves took $6.3bn from Binance in October, Circle blocked about $1.17bn of the stolen USDC. It told US prosecutors that, on a court's order, it would "voluntarily issue new USDC in an amount equivalent" [DOJ-USDC]. So a coin can be printed again. It takes a judge, not a customer who made a typing mistake.
 - **A key you lose.** The new US venue says it plainly: neither it nor any affiliate "can retrieve, reset, replace or recover a lost private key or seed phrase" [NOTICE].
 
-**The crime question, with a number.** The analysis firm TRM Labs counted $59.9bn of crypto sent to sanctioned people and firms in 2026, down 32%. Nearly 90% of it was in stablecoins [TRM] (company estimate, second hand). Criminals like a steady dollar for the same reason as everybody else.
+**The crime question, with a number.** The analysis firm TRM Labs counted $59.9bn of crypto sent to sanctioned people and firms in 2026, down 32%. Take out one Russian rouble coin, A7A5, and the total rose by 3%, to $42.7bn. So do not use the fall on its own. Nearly 90% of the $59.9bn was in stablecoins [TRM] (company estimate, second hand). Criminals like a steady dollar for the same reason as everybody else.
 
 ### Who holds the switch
 
@@ -709,7 +715,7 @@ For the article. One line each, one case each: nothing behind it (TerraUSD), the
 | PAXG, gold [CODE-PAXG] | `freeze` | `pause` | `wipeFrozenAddress` |
 | XAUT, gold [CODE-XAUT] | `addToBlockedList` | No line for it in this version | `destroyBlockedFunds` |
 | Apple xStock, on Solana [SOL-XS] | Yes | Yes | Yes, through a "permanent delegate" |
-| Ondo's Apple token [CODE-ONDO], [SOL-ONDO] | Yes | Yes | On Ethereum it is in the code, but no wallet holds that key today. On Solana there is no key for it |
+| Ondo's Apple token [CODE-ONDO], [SOL-ONDO] | Yes | Yes | On Ethereum it is in the code. No wallet holds that key today, but one administrator can hand it out. On Solana there is no key for it |
 | Robinhood Stock Token [RH-BASE] | Yes | Yes | Yes: "seizure or destruction" |
 | Coinbase certificate [CB-PROS] | Yes | Yes | Yes: "freezing or confiscation" |
 | Binance bStock [BSTOCKS] | Yes | Yes | Not stated in what we read |
@@ -718,7 +724,7 @@ For the article. One line each, one case each: nothing behind it (TerraUSD), the
 - **The shot for the film.** One real line from the world's largest stablecoin: `function destroyBlackFunds (address _blackListedUser) public onlyOwner`. Leave it on screen for three seconds. Nobody needs to read code to understand it.
 - **What a permanent delegate is.** Solana's guide says that it has "unlimited delegate privileges over any account for that mint, meaning that it can burn or transfer any amount of tokens" [SOL-EXT].
 - **For US stablecoins, the switch becomes compulsory.** From 18 January 2027 an approved issuer may issue "only if the issuer has the technological capability to comply, and will comply, with the terms of any lawful order". The law has in mind orders to "seize, freeze, burn, or prevent the transfer" of its coins [GENIUS].
-- **Be fair.** The same switch returned about $1.2bn to victims (company claim) [FROZE]. The question is never whether there is one. It is who holds it, and what makes them press it.
+- **Be fair.** The same switch returned about $1.2bn to victims and law enforcement (company claim) [FROZE]. The question is never whether there is one. It is who holds it, and what makes them press it.
 - **Limits.** "Yes" means that the power exists. It does not mean that anybody has used it on that token. Four of the five contracts that we read on Ethereum also let their owner swap the code, so an answer can change.
 
 ### Protection, compared
@@ -773,9 +779,9 @@ State of play on 23 December 2026. Data: `13-regulation-timeline.csv` and `13-st
 - **Stablecoins: the GENIUS Act.** Signed 18 July 2025 [GENIUS]. It takes effect on 18 January 2027 [OCC]. Any holder may redeem from one coin upwards, once the issuer has checked who they are [OCC]. No more than 40% of reserves with one counterparty, with exceptions for government debt and cleared loans [OCC]. From 18 July 2028 US platforms may offer only coins from approved issuers. A foreign issuer can qualify, if the Treasury finds its home rules comparable [GENIUS].
 - **What is final:** the bank regulator OCC, published 23 October [OCC]. The FDIC, approved 10 December [FDIC]. The Treasury's rule on state regimes, 23 December: issuers of up to $10bn may stay under a state [TSY]. The OCC is already rethinking one part of its rule, a cushion of 12 months of costs [ABA].
 - **18 January is not a cliff.** The OCC has taken applications since 14 December. It says that it "generally expects to grant" a waiver to firms that already issue coins in the US, so that they can carry on while it decides. The law allows up to 12 months. For the other rules it sees no general reason to give one, so the ban on interest and the two-day clock are due to start on time [OCC-APPLY]. Issuers with a state licence may also carry on for up to 12 months while their state's rules are checked [TSY].
-- **What was still a proposal on 5 November:** the Federal Reserve, the credit union regulator, the Treasury on who may issue and sell, and the money laundering rules [CHAPMAN].
-- **Market structure: the CLARITY Act.** Passed the House 294 to 134 on 17 July 2025. Failed to advance in the Senate on 15 September 2026, 49 to 50, with 60 needed [CLARITY]. The new Congress starts on 3 January 2027, and a bill that has not passed must start again [CLARITY-NEXT]. We found no later vote. Check before you record.
-- **Tokenised shares:** a staff statement on 28 January 2026 [SEC-STAFF], the Nasdaq rule in March [SEC-NASDAQ], and the five-year exemption for new venues on 17 September [SKADDEN].
+- **What was still a proposal on 5 November:** the Federal Reserve, the credit union regulator, the Treasury on who may issue and sell, and the money laundering rules [CHAPMAN]. We found no final version of any of them by 23 December.
+- **Market structure: the CLARITY Act.** Passed the House 294 to 134 on 17 July 2025 [CLARITY]. On 15 September 2026 the Senate voted on whether to open the debate: 49 to 50, with 60 needed [SENATE-234]. So it was a vote on starting, and not on the bill itself. The new Congress starts on 3 January 2027, and a bill that has not passed must start again [CLARITY-NEXT]. We found no later vote on it, up to the Senate's roll call 340 of 20 December. Check before you record.
+- **Tokenised shares:** a staff statement on 28 January 2026, which has "no legal force or effect" [SEC-STAFF], the Nasdaq rule in March [SEC-NASDAQ], the New York Stock Exchange's own rule in April [MB-NYSE], and the five-year exemption for new venues on 17 September [SEC-TSV], [SKADDEN].
 - **Collateral:** in December 2025 the CFTC began a pilot that lets some firms post bitcoin, ether and USDC [CFTC] (older).
 
 ### European Union
@@ -784,7 +790,7 @@ MiCA covers stablecoins. Holders "shall have a claim against the issuers", and m
 
 ### United Kingdom
 
-The Bank of England's final rules for large sterling coins came on 15 December 2026 [BOE]. A coin that is just starting may hold up to 95% in government debt. Each coin is capped at £40bn at first [BOE]. The government plans a digital gilt by the end of March 2027, and the wider crypto regime goes live on 25 October 2027 [UK-MAP].
+The Bank of England's final rules for large sterling coins came on 15 December 2026 [BOE]. An issuer that the Treasury treats as systemic from its first day could be allowed to hold up to 95% in government debt, falling to 70% as it grows. Each coin is capped at £40bn at first [BOE]. The government plans a digital gilt by the end of March 2027, and the wider crypto regime goes live on 25 October 2027 [UK-MAP].
 
 ### Singapore
 
@@ -833,7 +839,7 @@ They are not fighting it. They are building their own version: a **deposit token
 | 37 European banks [QIVALIS] | A euro coin, EURqi | Partners from 8 December 2026. Public early 2027 (second hand) |
 | Banque de France and Euroclear [BDF] | Short-term debt as tokens, mostly from French banks and public bodies. Eight issuers in a €300bn market | Live. The cash is final only after the end of the day |
 | Seven UK banks and building societies; German banks [LI-SLOW] | Shared deposit tokens | Pilots. First live German payments May 2026 |
-| Anchorpoint, a venture led by Standard Chartered [HKDAP] | Hong Kong dollar coin | For institutions and professional investors, August 2026 |
+| Anchorpoint, a venture led by Standard Chartered [HKDAP] | Hong Kong dollar coin | In beta, for institutional distributors and professional investors, since August 2026 |
 
 **The plain reading.** A stablecoin takes a deposit out of a bank and puts it into bills. A deposit token keeps it in the bank. That is what the argument is about.
 
@@ -868,7 +874,7 @@ For centuries merchants traded the receipt while the grain stayed in the warehou
 
 **5. The photocopy of a deed.** *Why paperwork beats code.*
 You can pass on a perfect copy a thousand times. The land registry still has the last word.
-*Right about:* Detroit. 39 homes, sold as tokens, still in the old owner's name.
+*Right about:* Detroit. 39 homes, sold as tokens, still in the old owner's name when reporters looked in July 2025.
 *Breaks:* when a company issues its own shares as tokens, the token is tied to the company's own register. Then the paper in your hand is the deed. Always ask which one it is.
 
 **6. The ticket, the friend and the bet.** *The kinds of stock token.*
@@ -926,8 +932,8 @@ Each row is a short video, or a lecture opening. The last column is what goes on
 | 4 | "The yield in my app comes from the coin" | The app prints a percentage beside it | The issuer pays you nothing. The app pays you, from its share of the interest or in some other way. Ask which | Coinbase: $306.9m came in, $129.2m went back out to customers [COIN-Q3] |
 | 5 | "Sending it is free" | The network fee is small | The cost sits at the two ends | $5.40 to Brazil, of which 80 cents was the blockchain [BDI] |
 | 6 | "Stablecoins are bigger than Visa" | $90tn moved | 0.55% of it looked like payments. Visa carries about 32 times more | Three nested squares [VISA], [VISA-AR] |
-| 7 | "Tokenisation is already huge" | A half-trillion in the headline | $41.6bn can move. 82% of the headline is one repo platform | Two panels at one scale [RWA] |
-| 8 | "Instant is better for everybody" | Faster sounds better | Faster needs all of the money first. Netting removes 98% of it | The tab and the plates [DTCC-GUIDE] |
+| 7 | "Tokenisation is already huge" | A half-trillion in the headline | $41.6bn can move. 82% of the headline is one repo platform, and it counts loans made, not assets held | Two panels at one scale [RWA] |
+| 8 | "Instant is better for everybody" | Faster sounds better | Faster can need all of the money first. Netting removes 98% of it | The tab and the plates [DTCC-GUIDE] |
 | 9 | "There is no middleman, and nobody can undo it" | It was the promise of bitcoin | One stock certificate names five firms besides you [BSTOCKS]. All ten tokens that we checked have a switch, and the holder does not hold it (section 12). Circle told prosecutors that it would print stolen coins again on a court's order [DOJ-USDC] | The line `destroyBlackFunds`, from the code of the largest stablecoin [CODE-USDT]. Then the list of the five firms |
 | 10 | "It is licensed, so it cannot fail" | The word "licensed" | StablR was licensed in Malta and listed on the EU register | The register row beside the notice [EMT-CSV], [STABLR-NOV] |
 
@@ -967,7 +973,7 @@ The Bank of Italy did exactly this trip, with real money [BDI].
 | 5 | Pix, Brazil's instant payment system | Pays the reais into his bank account | under 1 minute | $0.00 |
 | Whole trip | Two banks, two exchanges, one blockchain, and Pix | | **under 20 minutes** | **$5.40** |
 
-**The turn.** The new way beat the average by $12.00 and lost to the best app by $1.00. And the last step, the free one, is an ordinary national payment system. It has no blockchain in it.
+**The turn.** The new way beat the average by $12.00. It lost by $1.00 to Wise, as the authors simulated it three weeks later. And the last step, the free one, is an ordinary national payment system. It has no blockchain in it.
 
 ### Scene 3. Where the dollar sleeps
 
@@ -981,9 +987,9 @@ The token went to Brazil. The dollar did not. It stayed behind, and it went to w
 
 Our arithmetic: the size of the fund [USDXX] divided by the coins out [LLAMA-SPLIT], and the fund's own split.
 
-**One night.** In the afternoon the fund lends the 58 cents and gets Treasuries as a pledge. The New York Fed's researchers say that the borrowers at the far end are often hedge funds [NYFED]. In the morning the cash is back, with interest.
+**One night.** In the afternoon the fund lends the 58 cents and gets Treasuries as a pledge. The New York Fed's researchers say that behind the clearing house are generally firms that need funding, such as hedge funds [NYFED]. In the morning the cash is back, with interest.
 
-**One year.** On $200 the interest is about $7.00. About $4.38 goes to distributors and $2.62 to Circle. The issuer pays the holder nothing (our arithmetic on [CIRCLE-Q3]).
+**One year.** On $200 the interest is about $7.00. About $4.38 goes out again, mostly to distributors, and $2.62 stays with Circle. The issuer pays the holder nothing (our arithmetic on [CIRCLE-Q3]).
 
 **Per night,** the $200 earns about two cents. Anna's coins were in the air for 20 minutes.
 
@@ -1034,7 +1040,7 @@ Five facts for film F2 and for section 7 of the course. We opened each source.
 | | A. The vault's token | B. The offshore certificate | C. The new US venue | D. The switch |
 | --- | --- | --- | --- | --- |
 | Example | DTC [DTCC-FAQ] | bStocks [BSTOCKS]. Others are close cousins | OKXICE [NOTICE] | Equiniti and Bullish [EQUINITI] |
-| State | Live, October 2026 | Live | Live, November 2026, six shares | Early 2027 |
+| State | Live, October 2026 | Live | Live since November 2026. Six shares named in its notice, 113 assets by a press count [TB-OKXICE] | Early 2027 |
 | Who may use it | DTC's member firms and their clients, through registered wallets | Approved people, outside 58 places. Singapore is one of the 58 | US customers who pass the checks | Shareholders on the company's own list |
 | What you do on Sunday at 03:00 | Move the token to another registered wallet | Swap a dollar coin for the token in a pool | Swap USDC for the token in a pool | Not started |
 | What the money does | Nothing. "DTC will not process any associated value transaction" | Changes places in the same step | Changes places in the same step | Trades would settle elsewhere |
@@ -1052,8 +1058,8 @@ Five facts for film F2 and for section 7 of the course. We opened each source.
 
 ### What is really different
 
-- **Hours.** 168 a week in a pool. 115 on the exchange. 32.5 in the main session.
-- **Cash.** The old rail asks for the difference tomorrow. The new one asks for everything now.
+- **Hours.** 168 a week in a pool. 115 on Nasdaq and NYSE Arca. 32.5 in the main session.
+- **Cash.** The old rail asks for the difference tomorrow. A pool asks for everything now.
 - **The promise.** Rails A, C and D keep the vote and the dividend. Rail B gives you a certificate: no vote, and no cash.
 - **The undo button.** The old rail can fix a mistake the next morning. A pool cannot.
 
@@ -1067,24 +1073,24 @@ Each has the line, the fact and the honest second line. If the second line kills
 | --- | --- | --- | --- | --- |
 | 1 | "In September, Visa took a second look at its own numbers. Most of a record month disappeared." | June 2026: $1.79tn, now $275bn. Down about 85% [CT-JUNE], [VISA] | Visa explained the clean-up in public. The payments part is still growing, by 83% in a year | Film, article |
 | 2 | "Ninety trillion dollars moved in stablecoins this past year. Out of every hundred, fifty-five cents looked like a payment." | 0.55% [VISA] | The label is an estimate. Other counts land near the same amount | Film, short |
-| 3 | "One crypto company holds nearly as much American government debt as Saudi Arabia." | $132.4bn against $135.9bn, end of September [TETHER-Q3], [TIC] | The company's figure, and a table that counts by place of custody | Film |
-| 4 | "Sixty-seven companies said no. Apple. Nike. McDonald's. Even a bank that makes tokens itself." | 67 names in a public notice [NOTICE] | It stops one venue. It does not stop a company abroad | F2, short |
+| 3 | "At the end of September, one crypto company said it held about as much American government debt as Saudi Arabia." | $132.4bn against $135.9bn [TETHER-Q3], [TIC] | The company's figure, and a table that counts by place of custody. In October Saudi Arabia's number fell to $122.0bn | Film |
+| 4 | "Sixty-seven companies said no. Apple. Nike. McDonald's. Even a bank that makes tokens itself." | 67 companies and one fund, in a public notice of 10 December [NOTICE] | It stops one venue. It does not stop a company abroad | F2, short |
 | 5 | "One weekend in May, somebody printed twenty million tokens that nobody had paid for. The honest owners are still locked out." | 6.41m euro and 14.33m dollar tokens. 207 days on 17 December [STABLR-AUG], [STABLR-DEC] | The issuer says that the money behind the honest coins is still there | Safety film |
 | 6 | "A hundred digital dollars earn about three dollars fifty a year. Here is who gets it." | $100 of USDC at the third-quarter rate [CIRCLE-Q3] | Some apps pay part of it back to customers | Film, article |
 | 7 | "Somebody tried to buy five hundred dollars of Amazon. The price went to twenty-three thousand." | $23,781.22 on 3 July 2025 [AMZN] | It was a token in an almost empty pool. The real share did not move | F2, short |
 | 8 | "Ninety-eight percent of the money in a US share trade never moves. That is not a flaw. It is the trick." | 98% average cut in what must be paid [DTCC-GUIDE] | An average, from the clearing house itself | Course, film |
 | 9 | "Italy's central bank sent 200 dollars to Brazil on a blockchain. The blockchain cost eighty cents. Everything else cost four sixty." | $5.40 in all [BDI] | A good transfer app was a dollar cheaper on that route | Film, article |
-| 10 | "At ten o'clock on a Friday night, a forty-three-billion-dollar coin told its owners that part of the money was stuck in a dead bank." | $43.2bn of USDC on 8 March 2023, $3.3bn stuck, 86 cents at the low [LLAMA], [FEDS] | Everybody who waited until Monday got a dollar | Safety film |
+| 10 | "At ten o'clock on a Friday night, a forty-three-billion-dollar coin told its owners that part of the money was stuck in a dead bank." | $43.2bn of USDC on 8 March 2023, $3.3bn stuck, 86 cents at the low [LLAMA], [FEDS] | Everybody who waited until Monday could get a dollar, because the government stepped in for the bank's depositors | Safety film |
 
 **Seven spares.**
 
 - "An eight instead of a B. It cost one million dollars." [TYPO]
 - "Three hundred trillion dollars, printed by mistake, and gone in half an hour." [PAXOS-300]
-- "They sold 39 houses in slices, for 2.72 million dollars. They had never finished buying them." [WXYZ]
+- "They sold 39 houses in slices, for 2.72 million dollars. In July 2025 they had still not finished buying them." [WXYZ]
 - "Out of every million dollars of shares in the world, twenty-three are tokens." [RWA-S], [IOSCO]
 - "The biggest stock-token programme shuts out Singapore, and 57 other places." [BSTOCKS]
 - "The biggest stablecoin in the world has a line of code in it. The line is called destroy black funds." [CODE-USDT]
-- "Nvidia's dividend reached this token three weeks early. And 30 percent lighter." [SOL-XS], [NVDA-DIV]. The honest line: a foreigner who holds the real share loses the same 30% [IRS-30]
+- "Nvidia's dividend was booked in this token three weeks before the cash went out. And 30 percent lighter." [SOL-XS], [NVDA-DIV]. The honest line: the share's own price drops by about the dividend that morning, and a foreigner who holds the real share loses the same 30% [IRS-30]
 
 **Not usable as hooks:** anything with "could be worth trillions by 2030", anything about a price going up, and any claim that a crash was caused by one thing.
 
@@ -1101,7 +1107,7 @@ We checked the draft script against first sources.
 | "a new market for stock tokens opened in New York" | The operator, OKXICE LLC, is a Texas company, half owned by the parent of the New York Stock Exchange [NOTICE]. We found no New York address for the market | Say "opened in America" |
 | "from June to December, the New York Stock Exchange shut its doors every Wednesday" | Nearly right. The exchange's own list says "closed on Wednesdays or regular holiday" [NYSE-68]. So in a week with a holiday, the Wednesday was a working day (our reading). The draft's link for this gave us a "not found" page | Say "most Wednesdays". On the calendar, keep the ones in holiday weeks |
 | 21,458 names, 14.5 billion shares. Dole's 37 million against 49 million | All confirmed at source [AAPL-10K], [DOLE] | Keep |
-| Sixty-seven companies refused | Confirmed at source, with all the names [NOTICE] | Use `13-companies-that-objected.csv` for the envelopes |
+| Sixty-seven companies refused | Confirmed at source, with all the names [NOTICE-NOV]. The notice of 10 December has the same 67 and one fund [NOTICE] | Use `13-companies-that-objected.csv` for the envelopes |
 | Box two: dividends and votes | Confirmed for DTC's token [DTCC-LIVE]. But only member firms and their clients hold them today, and no money moves with the token [DTCC-FAQ] | Add "you cannot buy one in an app yet" |
 | Box one is due in early 2027 | Confirmed [LI-EQ] | Keep |
 | The pool sum, $31.50 | Correct. The venue's own notice describes the same rule [NOTICE]. The $92 is second hand | Keep the small note |
@@ -1113,7 +1119,7 @@ We checked the draft script against first sources.
 | Four words to type: title, vote, issuer, insolvent | We tested them on ten real papers. Three of the four fail: no hits on the short legal pages, or far too many (section 9.10) | Keep them as questions. For the search box use **security entitlement, debt, on trust, derivative** |
 | "you can ask your broker. It's called direct registration" | Still true, and there is news. A faster version was approved on 18 November and must start by 30 June 2027 [SEC-DRS] | Add one line: "and it is about to get quicker" |
 
-**F2 and A3 are planned for 15 February 2027. Ask five questions in the week before.** Has the Equiniti and Bullish switch started? Has the New York Stock Exchange's token venue opened? Are there still 67 objections? What does [RWA-S] show today? Has any maker changed its legal page?
+**F2 and A3 are planned for 15 February 2027. Ask five questions in the week before.** Has the Equiniti and Bullish switch started? Has the New York Stock Exchange's token venue opened? Are there still 67 companies on the newest notice [OKX-TSV]? What does [RWA-S] show today? Has any maker changed its legal page?
 
 ### The two reserve films
 
@@ -1148,7 +1154,7 @@ A draft exists. On 23 December we compared it with this pack, and the facts agre
 
 ### Ten short pieces that stand alone
 
-The 67 envelopes. One wrong letter. The Visa clean-up. Fifty-five cents of every hundred dollars. Where the dollar sleeps. Five clocks. Seventeen dollars, four dollars, five dollars (three ways to Brazil). What is open at three on a Sunday morning. The line of code called `destroyBlackFunds`. The dividend that came three weeks early.
+The 67 envelopes. One wrong letter. The Visa clean-up. Fifty-five cents of every hundred dollars. Where the dollar sleeps. Five clocks. Seventeen dollars, four dollars, five dollars (three ways to Brazil). What is open at three on a Sunday morning. The line of code called `destroyBlackFunds`. The dividend that was booked three weeks early.
 
 ---
 
@@ -1159,11 +1165,11 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 | File | Rows | What it holds | Draw it like this |
 | --- | --- | --- | --- |
 | `13-stablecoin-supply-history.csv` | 428 | Total stablecoin supply, weekly since 2019, plus the peak days and the dates in the table of section 3 | Area chart: USDT, USDC, all others. Mark May 2022, March 2023, 17 May 2026 |
-| `13-stablecoin-split.csv` | 26 | The 25 largest stablecoins on 23 December 2026, plus all others. Coins with no market price are left out, as in the tracker total | Bar chart or treemap: two coins hold about 85% |
+| `13-stablecoin-split.csv` | 26 | The 25 largest stablecoins on 23 December 2026, plus all others. Coins with no market price are not listed one by one. They sit inside all others, about $3bn of it | Bar chart or treemap: two coins hold about 85% |
 | `13-treasury-holders.csv` | 22 | Largest foreign holders of US Treasuries, with Tether placed beside them | Horizontal bars, all grey, Tether in the accent colour |
 | `13-stablecoin-volume-monthly.csv` | 84 | Monthly stablecoin transfers: total, adjusted, and payments (Visa and Allium) | Three nested bars, then zoom in until the payments bar becomes visible |
 | `13-volume-claims-compared.csv` | 12 | The same activity measured in different ways | One bar per claim on a log scale, or a set of nested squares |
-| `13-tokenised-assets-by-class.csv` | 13 | Tokenised assets by class: tokens that can move, and records on a ledger | Two panels at the same scale. The repo bar breaks the axis: say why |
+| `13-tokenised-assets-by-class.csv` | 13 | Tokenised assets by class: tokens that can move, and records on a ledger | Two panels at the same scale. The repo bar breaks the axis, and it counts loans made, not assets held: say both |
 | `13-tokenised-growth-points.csv` | 10 | Dated size points from regulators and one live tracker | Points joined by a line for the IOSCO and RWA.xyz series only. Do not join the IMF point: different method |
 | `13-tokenised-treasury-funds.csv` | 19 | Largest tokenised US Treasury products | Ranked bars with the issuer as the label |
 | `13-tokenised-stock-platforms.csv` | 10 | Tokenised stock platforms by value, with our reading of what each one sells | Bars grouped by the box column, not by brand |
@@ -1171,7 +1177,7 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 | `13-stock-token-rights-matrix.csv` | 11 | Who owes you what, for eleven ways to hold one share | The hero table: one row per product, colour only the answers no and partly |
 | `13-who-is-paid-when-a-firm-fails.csv` | 4 | What each queue got back when a broker failed, and an app that has just failed | Two blocks of 100 squares: 100 filled, 41 filled. Leave the last row as an empty block with a question mark |
 | `13-who-holds-the-switch.csv` | 11 | Who can stop, pause or take back a token: ten tokens, read from the code, the live record or the legal paper | Ten rows of three light switches. Set the code words in the mono face and leave them exactly as written |
-| `13-dividend-in-a-token.csv` | 3 | How the last dividend reached three stock tokens, read from the public chain and checked against the companies own dates | Two clocks. The number on the token rolls first, the cash lands in the broker account later |
+| `13-dividend-in-a-token.csv` | 3 | How the last dividend reached three stock tokens, read from the public chain and checked against the companies' own dates | Two clocks. The number on the token rolls first, the cash lands in the broker account later |
 | `13-word-test.csv` | 10 | How often eight search words appear in ten legal papers, and the word that lands on the sentence that matters (our count) | A search box with a counter. Type each word into each paper and let the number roll |
 | `13-hours-open-per-week.csv` | 6 | How many hours a week you can trade one US share, by route (our arithmetic from published hours) | One week drawn as 168 squares. Fill them route by route: 32.5, 80, 115, 168 |
 | `13-tokenised-gold.csv` | 7 | Gold tokens: size, minimums, fees, delivery | Table with three products, then a scale zoom to all investment gold |
@@ -1188,7 +1194,7 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 | `13-stablecoin-monthly-change.csv` | 83 | Change in total stablecoin supply, month by month since 2020 (our count from the DefiLlama daily series) | Bars above and below zero. Colour May 2022 and November 2026 |
 | `13-mica-emt-issuers.csv` | 26 | Issuers of e-money tokens on the EU register, updated 22 December 2026 | Map of Europe or a simple list. Tether is not on it |
 | `13-size-comparison.csv` | 10 | Tokens beside the markets they copy | Zoom out: one square inside the next |
-| `13-companies-that-objected.csv` | 67 | The 67 companies that told the first exempt US stock token venue not to list their shares, in the order of its public notice of 20 November 2026 | Sixty-seven envelopes, or a wall of name plates. The last column marks 20 names most viewers know (our choice) |
+| `13-companies-that-objected.csv` | 67 | The 67 companies that told OKXICE, the first exempt US stock token venue that we found open, not to list their shares, in the order of its public notice of 20 November 2026. The notice of 10 December adds one fund | Sixty-seven envelopes, or a wall of name plates. The last column marks 20 names most viewers know (our choice) |
 
 **Three rules for drawing them.** Colour one thing and grey the rest. If an axis is broken, say so on the chart. Label the value itself, because a video has no hover.
 
@@ -1200,11 +1206,16 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 
 | Item | What we have | What to do |
 | --- | --- | --- |
-| A late Senate vote on the CLARITY Act in December 2026 | Nothing found after the failed vote of 15 September | Check congress.gov on the day |
+| A late Senate vote on the CLARITY Act in December 2026 | Nothing found after the failed vote of 15 September, up to the Senate's roll call 340 of 20 December | Check congress.gov on the day |
 | Who has pressed the switch on a stock token | We read the keys (section 12), not the history of their use | Say "can", never "does" |
 | The legal form of Bitget's Reality tokens ($238m) | Not read | Leave them out of the four boxes |
 | Are xStocks, Robinhood or Coinbase tokens open to people in Singapore? | Not named in the pages we read. The issuer's own country list for xStocks was closed to our connection | Say "not named", never "allowed" |
-| DBS gold: allocated or not? | The web page says unallocated. File 03 found "allocated" in the terms | Say neither. Ask the bank if it matters |
+| DBS gold: allocated or not? | Settled on 24 December by the contract: real bars set aside, and a share of the pile for you, with no bar of your own [DBS-TC]. This is our reading, not a lawyer's | Use the line in section 8 |
+| Tether's profit | UNVERIFIED. The company says $4.5bn for nine months [TETHER-Q3]. The accountant's report shows $1.66bn for the same months [TETHER-BDO]. Neither explains the gap. The report carries gold and digital coins at market price, so price falls may be part of it: that is our guess | Name the measure, or leave profit out |
+| How the outsider got into StablR | UNVERIFIED. The company has not said. One security firm says that a private key was stolen [TB-STABLR] | Say "a security firm says" |
+| Did RealT ever finish buying the 39 homes? | UNVERIFIED. Not done in July 2025. The company said that it had until May 2026 [WXYZ] | Put the date in the sentence |
+| How many assets trade on OKXICE today | UNVERIFIED. Six shares in the notice, more than 70 assets promised, 113 by a press count on the opening day [NOTICE], [OKX-LAUNCH], [TB-OKXICE] | Say "six shares by name in the notice, and 113 assets by a press count on the opening day" |
+| How much of apxUSD rests on one company's shares | UNVERIFIED. The issuer says "primarily", and gives no figure on the page we read [APYX] | Say "mainly" |
 | Why supply fell after May | Lists of events, no proof | Say "nobody has shown one cause" |
 | Start date of the New York Stock Exchange's token venue | Waiting for approval on 10 December. A press report gave the end of 2026 as the aim | Say "planned", and check on the day |
 | The $92 median pool | Dune, read through CryptoSlate. The original page did not show it to us | Keep "second hand" on screen |
@@ -1219,7 +1230,7 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 | --- | --- | --- |
 | Total stablecoins | $280.9bn [LLAMA], $271.3bn [RWA-SC], about $300bn for the middle of 2026 [FSB] | DefiLlama, with its name on screen |
 | USDT and USDC on 23 December | $169.5bn and $68.6bn in the split [LLAMA-SPLIT], $169.9bn and $69.0bn in the history [LLAMA] | Same service, two lists. The split for shares, the history for lines |
-| Tokenised assets | $41.6bn that can move [RWA], $37bn in June [IOSCO], about $65bn without repo in July [IMF-CH3], $498.5bn with everything | $41.6bn, and explain the big one |
+| Tokenised assets | $41.6bn that can move [RWA], $37bn in June [IOSCO], about $65bn without repo in July [IMF-CH3], $498.5bn with records on a ledger and about a day of repo loans added | $41.6bn, and explain the big one |
 | Tokenised shares | $3.64bn on 23 December [RWA-S], $1.7bn on 30 June [IOSCO], $2.3bn on 31 July [IMF-CH3], €1.9bn at the end of June [ESMA-TRV] | Use one series for a line. Use the IOSCO points for the past |
 | Cost by stablecoin | 2.70% for one real transfer [BDI], 2.18% average of 270 routes, 1.02% on 33 matched routes [IMF-WP] | Never mix them in one sentence |
 | What DTC holds | More than $114tn [DTCC-LIVE]. DTCC's product page also shows about $30tn beside the token service [DTCC-PROD] | $114tn, from the press release |
@@ -1261,7 +1272,7 @@ All in `docs/research-2026-12/data/`. Each row carries its source link and the d
 
 | Word | Say this |
 | --- | --- |
-| Allocated gold | A named bar belongs to you. Unallocated: the bank owes you gold |
+| Allocated gold | A named bar belongs to you. Unallocated: the bank owes you gold. In between: a share of a pile that is kept apart |
 | Atomic settlement | Both halves of a swap happen together, or neither does |
 | Attestation | An accountant's report on one day's figures. An audit covers a whole year's accounts |
 | Basis point | One hundredth of one percent |
@@ -1331,18 +1342,18 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [FSB] | Share that follows the US dollar | 99% by value | <https://www.fsb.org/uploads/P121026-2.pdf> | 12 October 2026 | 23 Dec 2026 | P |
 | [CB-FALL] | USDT in 30 days | down about $8bn | <https://cryptobriefing.com/us-dollar-stablecoin-supply-falls-2026/> | 26 November 2026 | 23 Dec 2026 | S |
 | [CB-FALL] | USDS over the period studied | down by more than half | <https://cryptobriefing.com/us-dollar-stablecoin-supply-falls-2026/> | 26 November 2026 | 23 Dec 2026 | S |
-| [ICI] | US money market funds | record $8.08tn | <https://www.webull.com/news/16031733680317440> | 2 December 2026 (copy of the ICI release) | 23 Dec 2026 | S |
-| [ICI] | Inflow in eight days to 2 December | $96.74bn | <https://www.webull.com/news/16031733680317440> | 2 December 2026 (copy of the ICI release) | 23 Dec 2026 | S |
+| [ICI] | US money market funds | record $8.08tn: $4.96tn institutional, $3.11tn retail | <https://www.webull.com/news/16031733680317440> | 2 December 2026 (copy of the ICI release) | 23 Dec 2026 | S |
+| [ICI] | Rise in assets in eight days to 2 December | $96.74bn, of which $93.33bn in institutional funds | <https://www.webull.com/news/16031733680317440> | 2 December 2026 (copy of the ICI release) | 23 Dec 2026 | S |
 | [BIS-AER] | Main use so far | crypto trading | <https://www.bis.org/publications/aer-2026/anchoring-trust-money> | 23 June 2026 (older by a day) | 23 Dec 2026 | P |
 | [BIS-AER] | Estimated volume in 2025, and scale | $28tn: under three business weeks of the largest US wholesale systems | <https://www.bis.org/publications/aer-2026/anchoring-trust-money> | 23 June 2026 (older by a day) | 23 Dec 2026 | P |
 | [BIS-AER] | Visa data, without moves between wallets of one owner | closer to $390bn a year | <https://www.bis.org/publications/aer-2026/anchoring-trust-money> | 23 June 2026 (older by a day) | 23 Dec 2026 | P |
 | [BIS-141] | Held outside the US | two thirds to three quarters, mainly emerging markets | <https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar.pdf> | 3 December 2026 | 23 Dec 2026 | P |
 | [FROZE] | Frozen by Tether in 2026 | over $3.7bn in over 3,800 wallets | <https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309> | 14 December 2026 | 23 Dec 2026 | C |
-| [FROZE] | Frozen since it began, and returned | over $7.2bn, and about $1.2bn | <https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309> | 14 December 2026 | 23 Dec 2026 | C |
+| [FROZE] | Frozen since it began, and returned | over $7.2bn, and about $1.2bn to victims and law enforcement | <https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309> | 14 December 2026 | 23 Dec 2026 | C |
 | [AJ-HACK] | Theft from Binance, blamed by the FBI on North Korea | $6.3bn | <https://www.aljazeera.com/news/2026/11/1/fbi-blames-north-korea-for-record-6-3bn-crypto-heist> | 1 November 2026 | 23 Dec 2026 | S |
 | [DOJ-USDC] | Stolen USDC that Circle blocked | about $1.17bn at 36 addresses | <https://www.theblock.co/news/regulation/2026-11-23-doj-1-17-billion-usdc-binance-hack-circle-replacement-tokens-445398> | 23 November 2026 | 23 Dec 2026 | S |
 | [DOJ-USDC] | What Circle agreed to do on a court order | issue new USDC in an equivalent amount | <https://www.theblock.co/news/regulation/2026-11-23-doj-1-17-billion-usdc-binance-hack-circle-replacement-tokens-445398> | 23 November 2026 | 23 Dec 2026 | S |
-| [TRM] | Crypto sent to sanctioned entities in 2026 (TRM Labs) | $59.9bn, down 32%; nearly 90% in stablecoins | <https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655> | 23 December 2026 | 23 Dec 2026 | S |
+| [TRM] | Crypto sent to sanctioned entities in 2026 (TRM Labs) | $59.9bn, down 32%; without the rouble coin A7A5 $42.7bn, up 3%; nearly 90% in stablecoins | <https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655> | 23 December 2026 | 23 Dec 2026 | S |
 | [QIVALIS] | Euro coin of 37 banks | partners from 8 December 2026, public early 2027 | <https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners> | 8 December 2026 | 23 Dec 2026 | S |
 
 ### The issuers and who earns
@@ -1352,9 +1363,11 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [TETHER-Q3] | Tokens out on 30 September 2026 | $183.47bn | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-Q3] | Treasury bills, direct and indirect | $132.4bn | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-Q3] | Reserves above the tokens | $7.95bn, 4.3% | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
-| [TETHER-Q3] | Net operating profit | $1.5bn in the quarter, $4.5bn in nine months | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
+| [TETHER-Q3] | Net operating profit, its own measure | $1.5bn in the quarter, $4.5bn in nine months | <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-SPLIT] | Reserves by type (from the BDO report) | gold $19.08bn, secured loans $14.18bn, bitcoin $8.37bn, other $6.00bn, shares $4.18bn, of $191.45bn | <https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/> | after 30 October 2026 | 23 Dec 2026 | S |
 | [TETHER-SPLIT] | Cash at banks | $20,427,407 | <https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/> | after 30 October 2026 | 23 Dec 2026 | S |
+| [TETHER-BDO] | Financial result for nine months, in the accountant's report | $1,660m; the cushion went from $6,814m to $7,955m | <https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf> | 30 October 2026 | 23 Dec 2026 | C |
+| [TETHER-BDO] | Treasury bills held directly, and bills behind overnight loans | $122.84bn, and $9.52bn | <https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf> | 30 October 2026 | 23 Dec 2026 | C |
 | [TETHER-FEES] | Redeeming with Tether | from $100,000; the greater of $1,000 or 0.1% | <https://tether.to/en/fees/> | live page | 23 Dec 2026 | C |
 | [KPMG] | Audit of the 2025 accounts | unqualified opinion by KPMG US, confirmed by the firm | <https://www.theblock.co/news/business/2026-08-13-tether-kpmg-first-full-audit-usdt-clean-opinion-411760> | 13 August 2026 | 23 Dec 2026 | S |
 | [KPMG] | Settlements in 2021 | $18.5m (New York) and $41m (CFTC) | <https://www.theblock.co/news/business/2026-08-13-tether-kpmg-first-full-audit-usdt-clean-opinion-411760> | 13 August 2026 | 23 Dec 2026 | S |
@@ -1371,7 +1384,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [USDXX] | Size of the Circle Reserve Fund | $56,067.9m | <https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund> | live data of 22 December 2026 | 23 Dec 2026 | P |
 | [USDXX] | What it holds | 70.7% overnight loans, 29.3% Treasury bills | <https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund> | live data of 22 December 2026 | 23 Dec 2026 | P |
 | [USDXX] | Seven-day yield | 4.09% | <https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund> | live data of 22 December 2026 | 23 Dec 2026 | P |
-| [USDXX] | Largest names on the other side | Barclays 15.0%, Wells Fargo 13.8%, Goldman Sachs 11.8%, Mizuho 11.5%, BNP Paribas 10.0% | <https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund> | live data of 22 December 2026 | 23 Dec 2026 | P |
+| [USDXX] | Largest names on the other side | Barclays 15.0%, Goldman Sachs 14.0% (11.8% and 2.3% on two lines), Wells Fargo 13.8%, Mizuho 11.5%, BNP Paribas 10.0% | <https://www.blackrock.com/cash/en-us/products/329365/circle-reserve-fund> | live data of 22 December 2026 | 23 Dec 2026 | P |
 | [NYFED] | Share of the fund's loans that go through the clearing house to other borrowers | 77% by the end of 2025 | <https://libertystreeteconomics.newyorkfed.org/2026/07/stablecoins-and-noncrypto-shocks-a-2026-update/> | 31 July 2026 | 23 Dec 2026 | P |
 | [COIN-Q3] | Coinbase stablecoin revenue, third quarter of 2026 | $306.9m | <https://sec-api.io/insights/coinbase-coin-q3-2026-earnings-sec-filing-analysis> | 1 November 2026 | 23 Dec 2026 | S |
 | [COIN-Q3] | Paid to customers as rewards | $129.2m, 42% | <https://sec-api.io/insights/coinbase-coin-q3-2026-earnings-sec-filing-analysis> | 1 November 2026 | 23 Dec 2026 | S |
@@ -1384,9 +1397,10 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | --- | --- | --- | --- | --- | --- | --- |
 | [VISA] | Twelve months to November 2026 | $89.98tn total, $3.25tn adjusted (3.6%), $493.5bn payments (0.55%) | <https://visaonchainanalytics.com/transactions> | live data, to November 2026 | 23 Dec 2026 | P |
 | [VISA] | Calendar 2025 | $56.0tn, $2.29tn, $0.33tn | <https://visaonchainanalytics.com/transactions> | live data, to November 2026 | 23 Dec 2026 | P |
+| [VISA] | What is inside the adjusted $3.25tn, by label | infrastructure $1,034bn, store of value $853bn, payments $494bn, investment and trading $436bn, unclassified $221bn, short-term routing $109bn, DeFi $105bn | <https://visaonchainanalytics.com/transactions> | live data, to November 2026 | 23 Dec 2026 | P |
 | [VISA] | Payments per month | $32.0bn in November 2025, $58.6bn in November 2026: up 83% | <https://visaonchainanalytics.com/transactions> | live data, to November 2026 | 23 Dec 2026 | P |
 | [VISA] | June 2026 as shown now | $275bn adjusted | <https://visaonchainanalytics.com/transactions> | live data, to November 2026 | 23 Dec 2026 | P |
-| [VISA-LOG] | Why the figures fell | known addresses from about 15m to roughly 600m; one automated program on Solana removed | <https://visaonchainanalytics.com/changelog> | 18 September 2026 | 23 Dec 2026 | P |
+| [VISA-LOG] | Why the figures fell | known addresses from about 15m to roughly 600m; one automated program on Solana removed; the definition did not change | <https://visaonchainanalytics.com/changelog> | 18 September 2026 | 23 Dec 2026 | P |
 | [VISA-METHOD] | How a payment is labelled | by probability, from behaviour and labels | <https://visaonchainanalytics.com/transactions/methodology> | live page | 23 Dec 2026 | P |
 | [CT-JUNE] | June 2026 as reported then | record $1.79tn adjusted | <https://cointelegraph.com/news/stablecoin-transaction-volume-hits-record-179-trillion-in-june-visa> | 6 July 2026 | 23 Dec 2026 | S |
 | [VISA-AR] | Visa's payments volume | $15.7tn | <https://s29.q4cdn.com/385744025/files/doc_downloads/2026/AR/V_AR_2027_WO84_WR-85.pdf> | annual report for the year to September 2026 | 23 Dec 2026 | P |
@@ -1402,8 +1416,10 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [BDI] | Wise, Italy to Brazil (simulated 14 April 2026) | 2.20% | <https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf> | July 2026 | 23 Dec 2026 | P |
 | [BDI] | World Bank average, Italy to Brazil (first quarter of 2025) | 8.70% | <https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf> | July 2026 | 23 Dec 2026 | P |
 | [BDI] | Argentina at the market exchange rate | 0.5% and 8.5% | <https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf> | July 2026 | 23 Dec 2026 | P |
+| [BDI] | Limits of the test | a quiet network on both days; one last step estimated; one route paid for by credit card, with a 3.8% surcharge | <https://www.bancaditalia.it/pubblicazioni/mercati-infrastrutture-e-sistemi-di-pagamento/approfondimenti/2026-086/N.86-MISP.pdf> | July 2026 | 23 Dec 2026 | P |
 | [IMF-WP] | Average of 270 routes for $200 | 2.18%; middle route 1.99%; from -2.18% to 8.03% | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
 | [IMF-WP] | By size | 4.12% for $50, 1.54% for $5,000 | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
+| [IMF-WP] | With dearer ways in and out | 3.04% with the middle method, 4.07% with the dearest | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
 | [IMF-WP] | 33 routes that can be compared | 1.02% by stablecoin, 5.81% by all traditional providers, 4.24% online | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
 | [IMF-WP] | Cheapest provider against cheapest provider | the old way wins on about one route in three | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
 | [IMF-WP] | World average for $200, third quarter of 2025, and the G20 target | 6.36%, and 3% | <https://www.developmentaid.org/api/frontend/cms/file/2026/12/1018-5941-001.2026.issue-230-en.pdf> | October 2026 (IMF WP/26/230, copy) | 23 Dec 2026 | P |
@@ -1418,7 +1434,9 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | --- | --- | --- | --- | --- | --- | --- |
 | [RWA] | Tokens that can move (distributed) | $41.63bn | <https://app.rwa.xyz/> | live data | 23 Dec 2026 | P |
 | [RWA] | Records on a ledger (represented) | $456.88bn | <https://app.rwa.xyz/> | live data | 23 Dec 2026 | P |
-| [RWA] | Broadridge's repo platform | $408.46bn, 82% of both together | <https://app.rwa.xyz/> | live data | 23 Dec 2026 | P |
+| [RWA] | Broadridge's repo platform | $408.46bn, 82% of both together; repo activity, not assets held | <https://app.rwa.xyz/> | live data | 23 Dec 2026 | P |
+| [RWA-METHOD] | How the repo figure is made | not calculated from supply and NAV; it repeats the amount issued | <https://docs.rwa.xyz/methodology/market-cap-and-total-value.md> | live page | 23 Dec 2026 | P |
+| [IMF-CH3] | What a repo platform's number measures | repo activity, not outstanding assets | <https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/ch3.pdf> | October 2026 | 23 Dec 2026 | P |
 | [RWA] | Holding addresses | 6,166,947 | <https://app.rwa.xyz/> | live data | 23 Dec 2026 | P |
 | [RWA-T] | Tokenised US Treasury products | $15.31bn in 122 products, 86,521 holding addresses | <https://app.rwa.xyz/treasuries> | live data | 23 Dec 2026 | P |
 | [RWA-T] | Average seven-day yield | 3.80% | <https://app.rwa.xyz/treasuries> | live data | 23 Dec 2026 | P |
@@ -1430,18 +1448,20 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [RWA-C] | Gold tokens | XAUT $2,771.5m, PAXG $1,544.5m; about $4.5bn in all | <https://app.rwa.xyz/commodities> | live data | 23 Dec 2026 | P |
 | [RWA-C] | JMWH electricity token | $2,422.6m | <https://app.rwa.xyz/commodities> | live data | 23 Dec 2026 | P |
 | [RWA-P] | Tokenised credit | $7.77bn that can move, $45.24bn of records | <https://app.rwa.xyz/credit> | live data | 23 Dec 2026 | P |
-| [RWA-P] | Largest platforms | Maple $988.2m, Centrifuge $719.7m | <https://app.rwa.xyz/credit> | live data | 23 Dec 2026 | P |
+| [RWA-P] | Largest platforms | STOKR $1.1bn, Maple $988.2m, Centrifuge $719.7m | <https://app.rwa.xyz/credit> | live data | 23 Dec 2026 | P |
 | [BROADRIDGE] | Average daily repo volume, November 2026 | $397bn; $7.7tn in the month | <https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november> | 3 December 2026 | 23 Dec 2026 | C |
 | [JMWH] | Activity of the electricity token | 91 transfers in 30 days, 170 holding addresses | <https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/> | 8 December 2026 | 23 Dec 2026 | S |
 | [JMWH-B] | Is there a market for it? | none found; the value is reported by the issuer | <https://www.bitrue.com/blog/what-is-jmwh-xrp-ledger-electricity-token> | 2026 | 23 Dec 2026 | S |
-| [WGC] | Gold held as an investment | about $14.0tn | <https://www.gold.org/goldhub/data/how-much-gold> | 3 November 2026 | 23 Dec 2026 | P |
+| [WGC] | Gold held as an investment | about $14.0tn, of which $5.5tn in central banks | <https://www.gold.org/goldhub/data/how-much-gold> | 3 November 2026 | 23 Dec 2026 | P |
 | [PAXG] | Minimum purchase on paxos.com | 0.03 PAXG | <https://support.paxos.com/articles/5590384005-pax-gold-paxg-overview> | fees from 1 September 2026 | 23 Dec 2026 | C |
 | [PAXG] | Fees | no creation fee until 1 April 2027; 0.125% to 0.50% to redeem; no storage fee at this time | <https://support.paxos.com/articles/5590384005-pax-gold-paxg-overview> | fees from 1 September 2026 | 23 Dec 2026 | C |
 | [PAXG-TC] | Can Paxos freeze tokens? | yes | <https://www.paxos.com/terms-and-conditions/pax-gold-terms-conditions> | live page | 23 Dec 2026 | P |
 | [PAXG-TC] | Minimum to receive a bar | 430 PAXG plus a fee | <https://www.paxos.com/terms-and-conditions/pax-gold-terms-conditions> | live page | 23 Dec 2026 | P |
-| [XAUT] | Tether Gold terms | 0.25% to buy or redeem; from 50 tokens; steps of 430; delivery in Switzerland | <https://gold.tether.to/> | live page | 23 Dec 2026 | C |
+| [XAUT] | Tether Gold terms | 0.25% to buy, 0.25% plus other fees to redeem; from 50 tokens; steps of 430; delivery in Switzerland | <https://gold.tether.to/> | live page | 23 Dec 2026 | C |
 | [XAUT-AUDIT] | Gold against tokens on 31 December 2025 | 520,089.350 ounces ($2.246bn) against 520,089.300 tokens | <https://www.theblock.co/news/business/2026-11-12-tether-gold-issuer-follows-usdt-to-complete-big-four-audit-438849> | 12 November 2026 | 23 Dec 2026 | S |
 | [DBS-PGT] | DBS Physical Gold Token | from 1 gram; no physical redemption at launch; held unallocated, the page says | <https://www.dbs.com.sg/personal/support/wealth-invest-physical-gold-token.html> | live page; launched 8 December 2026 | 23 Dec 2026 | C |
+| [DBS-TC] | What the buyer owns | an undivided share of bars that the bank holds on an allocated basis; no right to any one bar | <https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf> | contract, file of 12 November 2026 | 23 Dec 2026 | P |
+| [DBS-TC] | Cost, exit and powers | spread of up to 3%; redeeming from 1,000 tokens, once it starts; the bank may freeze trading, reverse transfers, or sell a holder's tokens with 7 days' notice, or at once | <https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf> | contract, file of 12 November 2026 | 23 Dec 2026 | P |
 | [BUIDL] | BUIDL minimum and holders | $5m; 106 holders on 6 October 2026 | <https://eco.com/support/en/articles/15483226-what-is-buidl-blackrock-s-tokenized-treasury-fund> | October 2026 | 23 Dec 2026 | S |
 | [BENJI] | Who keeps the official record of owners | the fund's transfer agent | <https://digitalassets.franklintempleton.com/benji/> | live page | 23 Dec 2026 | C |
 
@@ -1454,7 +1474,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [IOSCO] | World value of listed shares, 2025 | $157.8tn | <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf> | November 2026 | 23 Dec 2026 | P |
 | [IOSCO] | An ordinary account | the holder is not a direct owner | <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf> | November 2026 | 23 Dec 2026 | P |
 | [IOSCO] | Robinhood Europe's older token | an over-the-counter derivative | <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf> | November 2026 | 23 Dec 2026 | P |
-| [ESMA-TRV] | Does moving the token move the title? | No, because legal ownership stays off the chain | <https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf> | 10 September 2026 | 23 Dec 2026 | P |
+| [ESMA-TRV] | Does moving a wrapped token move the title? | No, because legal ownership stays off the chain. Shares issued directly as tokens are still rare | <https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf> | 10 September 2026 | 23 Dec 2026 | P |
 | [ESMA-TRV] | Tokenised shares, end of June 2026 | EUR 1.9bn | <https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf> | 10 September 2026 | 23 Dec 2026 | P |
 | [ESMA-TRV] | Are slices only possible with tokens? | No, existing tools can do it | <https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf> | 10 September 2026 | 23 Dec 2026 | P |
 | [BSTOCKS] | What a certificate is | a right to redeem; none of the same ownership rights as the shares | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf> | 23 June 2026 (prospectus in force) | 23 Dec 2026 | P |
@@ -1462,6 +1482,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [BSTOCKS] | Who is shut out | 58 places, among them Singapore | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf> | 23 June 2026 (prospectus in force) | 23 Dec 2026 | P |
 | [BSTOCKS] | Powers of the issuer | blacklist, freeze and pause | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf> | 23 June 2026 (prospectus in force) | 23 Dec 2026 | P |
 | [BSTOCKS] | Firms named between you and the share | Btech Holdings, Nest Trading, Nest Exchange, Nest Clearing and Custody, Alpaca | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf> | 23 June 2026 (prospectus in force) | 23 Dec 2026 | P |
+| [BSTOCKS] | Where the first batch of shares came from | borrowed from Alpaca, not bought | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---advanced-micro-devices-bstocks_06_23_2026_09-01-35.pdf> | 23 June 2026 (prospectus in force) | 23 Dec 2026 | P |
 | [CB-PROS] | Dividend | reinvested after a 5% fee and 30% tax | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf> | 4 August 2026 | 23 Dec 2026 | P |
 | [CB-PROS] | Rights | none until the holder has passed the checks | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf> | 4 August 2026 | 23 Dec 2026 | P |
 | [CB-PROS] | Whose shares they are, by its own words | held on trust for holders, but creditors may ask a court to set the trust aside | <https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---apple-cb-certificates---prospectus-20260804_08_04_2026_16-16-31.pdf> | 4 August 2026 | 23 Dec 2026 | P |
@@ -1477,6 +1498,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [ONDO-OFF] | Names that also trade at weekends | 35 on the list (our count) | <https://docs.ondo.finance/ondo-stocks/off-hours-trading> | live page | 23 Dec 2026 | P |
 | [XS-DOCS] | What an xStock is | a bearer debt instrument, a tracker certificate, of a Jersey company | <https://docs.xstocks.fi/docs/product-legal-overview> | live page | 23 Dec 2026 | P |
 | [XS-QA] | Redeeming with the issuer | after checks, from $5,000 | <https://docs.xstocks.fi/docs/frequently-asked-questions> | live page | 23 Dec 2026 | P |
+| [XS-DIV] | When the number moves for a dividend | always before the share starts to trade without it | <https://docs.xstocks.fi/docs/dividends-and-stock-splits> | live page | 23 Dec 2026 | C |
 | [XS-KRAKEN] | Hours on Kraken | ten US names around the clock on Kraken Pro, the others five days a week | <https://support.kraken.com/articles/xstocks-faq> | live page | 23 Dec 2026 | C |
 | [XS-KRAKEN] | Where it is not offered | US, UK, Canada, Australia | <https://support.kraken.com/articles/xstocks-faq> | live page | 23 Dec 2026 | C |
 | [XS-KRAKEN] | Tax on US dividends | 30% | <https://support.kraken.com/articles/xstocks-faq> | live page | 23 Dec 2026 | C |
@@ -1513,7 +1535,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [CODE-PAXG] | Lines that stop one wallet, stop all, and empty a frozen wallet | freeze, pause, wipeFrozenAddress | <https://repo.sourcify.dev/1/0x7da4c5d9eCa180A03765a6d27196F2A0380fa543> | live code, read 23 December 2026 | 23 Dec 2026 | P |
 | [CODE-XAUT] | Lines that stop one wallet, and empty a blocked wallet | addToBlockedList, destroyBlockedFunds | <https://repo.sourcify.dev/1/0x4C0d2c74A8D26f1E4F5653021c521F5471F9e566> | live code, read 23 December 2026 | 23 Dec 2026 | P |
 | [CODE-ONDO] | Checks before every move of Ondo's Apple token on Ethereum | a pause, a block list and a sanctions list | <https://repo.sourcify.dev/1/0xebBcb2cEE51c2FeE4062c9C1270dcb98B0b22250> | live code, read 23 December 2026 | 23 Dec 2026 | P |
-| [CODE-ONDO] | An "admin-burn" that reaches any wallet | in the code; no wallet holds that key | <https://repo.sourcify.dev/1/0xebBcb2cEE51c2FeE4062c9C1270dcb98B0b22250> | live code, read 23 December 2026 | 23 Dec 2026 | P |
+| [CODE-ONDO] | An "admin-burn" that reaches any wallet | in the code; no wallet holds that key, and one administrator can hand it out | <https://repo.sourcify.dev/1/0xebBcb2cEE51c2FeE4062c9C1270dcb98B0b22250> | live code, read 23 December 2026 | 23 Dec 2026 | P |
 | [SOL-ONDO] | Keys on Ondo's Apple token on Solana | freeze and pause; no key to take tokens back | <https://explorer.solana.com/address/123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo> | live record, read 23 December 2026 | 23 Dec 2026 | P |
 | [SOL-XS] | Keys on the Apple, Nvidia and Tesla xStocks | freeze, pause and permanent delegate, all three set | <https://explorer.solana.com/address/XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp> | live record, read 23 December 2026 | 23 Dec 2026 | P |
 | [SOL-XS] | Apple xStock: the number behind the token | 1.0032690 to 1.0038023, from 12 November 2026, 01:30 UTC | <https://explorer.solana.com/address/XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp> | live record, read 23 December 2026 | 23 Dec 2026 | P |
@@ -1540,7 +1562,8 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [FCA-T1] | One-day settlement in the EU, UK and Switzerland | 11 October 2027 | <https://www.fca.org.uk/markets/about-t1-settlement> | live page | 23 Dec 2026 | P |
 | [DTC-CLOCK] | The end of the day, New York time | 15:10, 15:45, 16:15, and about 16:30 | <https://www.dtcc.com/-/media/Files/Downloads/legal/service-guides/Settlement.pdf> | service guide in force | 23 Dec 2026 | P |
 | [DTC-CLOCK] | Whose name is on the register | the guide speaks of shares registered in the name of Cede & Co. | <https://www.dtcc.com/-/media/Files/Downloads/legal/service-guides/Settlement.pdf> | service guide in force | 23 Dec 2026 | P |
-| [ML-23] | New exchange hours from 6 December 2026 | Sunday 9 pm to Friday 8 pm, with an hour of pause on four evenings | <https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions> | 4 December 2026 | 23 Dec 2026 | S |
+| [ML-23] | New hours at Nasdaq and NYSE Arca from 6 December 2026 | Sunday 9 pm to Friday 8 pm, with an hour of pause on four evenings | <https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions> | 4 December 2026 | 23 Dec 2026 | S |
+| [ML-23] | The New York Stock Exchange itself | not extending its hours at this time | <https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions> | 4 December 2026 | 23 Dec 2026 | S |
 | [SA-23] | Trading from 8 pm to 4 am, second quarter of 2026 | about 0.8% of dollar value; spreads about 3.1 times wider | <https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/> | 7 December 2026 | 23 Dec 2026 | S |
 | [SA-23] | Night trading at Robinhood | since 2023 | <https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/> | 7 December 2026 | 23 Dec 2026 | S |
 | [DTCC-LIVE] | In custody at DTC | more than $114tn | <https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live> | 28 October 2026 | 23 Dec 2026 | P |
@@ -1550,14 +1573,19 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [DTCC-FAQ] | Collateral value at DTC | none at launch | <https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf> | 2026 | 23 Dec 2026 | P |
 | [DTCC-FAQ] | Control | claw-back and forced transfer | <https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf> | 2026 | 23 Dec 2026 | P |
 | [SEC-NASDAQ] | Nasdaq's rule | approved; same order book, symbol and rights as the ordinary share | <https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf> | 18 March 2026 (older) | 23 Dec 2026 | P |
+| [MB-NYSE] | The New York Stock Exchange's own token rule | in force since 17 April 2026; Russell 1000 shares and large index funds, through DTC's programme | <https://www.jdsupra.com/legalnews/nyse-rule-change-enabling-trading-of-1739224/> | 21 April 2026 (older) | 23 Dec 2026 | S |
+| [SEC-TSV] | The exemption itself | no listing if the company objects within 30 days; 75 names at 0.25% and 250 at 2.5% of average daily volume; until 17 September 2031, and the SEC may change it | <https://public-inspection.federalregister.gov/2026-19388.pdf> | 17 September 2026 | 23 Dec 2026 | P |
 | [SKADDEN] | The exemption for tokenised share venues | published 17 September 2026, for five years | <https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes> | 17 September 2026 | 23 Dec 2026 | S |
 | [HARVARD] | Limits | 75 names at 0.25% and 250 at 2.5% of average daily volume; ends on 17 September 2031 | <https://corpgov.law.harvard.edu/2026/09/25/sec-issues-innovation-exemption-for-tokenized-securities/> | 25 September 2026 | 23 Dec 2026 | S |
 | [HARVARD] | Can a company say no? | yes, within 30 days of the notice, to tokens made by a third party | <https://corpgov.law.harvard.edu/2026/09/25/sec-issues-innovation-exemption-for-tokenized-securities/> | 25 September 2026 | 23 Dec 2026 | S |
-| [NOTICE] | Companies that objected | 67, listed by name | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf> | 20 November 2026 | 23 Dec 2026 | P |
-| [NOTICE] | Shares at the opening | Coinbase, Securitize, Strategy, BitGo, Robinhood, Circle | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf> | 20 November 2026 | 23 Dec 2026 | P |
-| [NOTICE] | Who runs it | a Texas company, half owned by the parent of the NYSE | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf> | 20 November 2026 | 23 Dec 2026 | P |
-| [NOTICE] | SIPC cover for tokens in your own wallet | uncertain | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf> | 20 November 2026 | 23 Dec 2026 | P |
-| [TB-OKXICE] | Opening, and who may use it | 23 November 2026; eligible US customers | <https://www.theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898> | 23 November 2026 | 23 Dec 2026 | S |
+| [NOTICE] | Who objected, in the newest notice | 67 companies and one fund (Roundhill Memory ETF), listed by name | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf> | 10 December 2026 | 23 Dec 2026 | P |
+| [NOTICE] | Shares named as tradable there | Coinbase, Securitize, Strategy, BitGo, Robinhood, Circle | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf> | 10 December 2026 | 23 Dec 2026 | P |
+| [NOTICE] | Who runs it | a Texas company, half owned by the parent of the NYSE | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf> | 10 December 2026 | 23 Dec 2026 | P |
+| [NOTICE] | SIPC cover for tokens in your own wallet | uncertain | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf> | 10 December 2026 | 23 Dec 2026 | P |
+| [NOTICE-NOV] | Companies that objected by 20 November | 67, listed by name | <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf> | 20 November 2026 | 23 Dec 2026 | P |
+| [OKX-LAUNCH] | What the venue promised to list | more than 70 assets, among them 59 funds from Direxion | <https://www.okx.com/en-us/learn/okxice-tsv-launch> | 11 November 2026 | 23 Dec 2026 | C |
+| [OKX-TSV] | Trading fee, and the list of notices | 0.30%: 0.2% to the pool and 0.1% to the venue; newest notice 10 December 2026 | <https://www.okx.com/en-us/okxicetsv> | live page | 23 Dec 2026 | C |
+| [TB-OKXICE] | Opening, assets, and who may use it | 23 November 2026; 113 assets confirmed; eligible US customers | <https://www.theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898> | 23 November 2026 | 23 Dec 2026 | S |
 | [EQUINITI] | Staff letter on switching shares to tokens | issued 18 December 2026 | <https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203> | 18 December 2026 | 23 Dec 2026 | S |
 | [LI-EQ] | Expected start of the switch | early 2027 | <https://www.ledgerinsights.com/equiniti-wins-sec-relief-for-instant-stock-tokenization-bridge/> | December 2026 | 23 Dec 2026 | S |
 | [LI-WT] | WisdomTree 500 Digital ETF | cleared; expected early next year | <https://www.ledgerinsights.com/first-tokenized-etf-cleared-for-tsv-trading-as-wisdomtree-opens-door-to-competitors/> | 21 December 2026 | 23 Dec 2026 | S |
@@ -1588,9 +1616,10 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [TSY] | State regimes | final rule; issuers of up to $10bn | <https://home.treasury.gov/news/press-releases/sb0721/> | 23 December 2026 | 23 Dec 2026 | P |
 | [TSY] | Issuers that already have a state licence | may carry on for up to 12 months while the state is checked | <https://home.treasury.gov/news/press-releases/sb0721/> | 23 December 2026 | 23 Dec 2026 | P |
 | [CHAPMAN] | Rules still in draft on that day | Federal Reserve, NCUA, Treasury on issuance, FinCEN and OFAC | <https://www.chapman.com/assets/htmldocuments/Chapman-GENIUS-Act-Rulemaking-and-Reporting-Tracker-110526.pdf> | 5 November 2026 | 23 Dec 2026 | S |
-| [CLARITY] | Votes | House 294 to 134; Senate motion failed 49 to 50 on 15 September 2026 | <https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/> | 30 November 2026 | 23 Dec 2026 | S |
+| [CLARITY] | Votes | House 294 to 134 on 17 July 2025; Senate motion failed 49 to 50 on 15 September 2026 | <https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/> | 30 November 2026 | 23 Dec 2026 | S |
+| [SENATE-234] | The Senate's own record | roll call 234: motion to open the debate rejected, 49 to 50, three fifths needed | <https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.htm> | 15 September 2026 | 23 Dec 2026 | P |
 | [CLARITY-NEXT] | New Congress | 3 January 2027; bills that have not passed start again | <https://financefeeds.com/cryptos-clarity-act-faces-its-last-shot/> | 4 November 2026 | 23 Dec 2026 | S |
-| [SEC-STAFF] | Staff statement on tokenised securities | published | <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826> | 28 January 2026 (older) | 23 Dec 2026 | P |
+| [SEC-STAFF] | Staff statement on tokenised securities | published; no legal force or effect | <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826> | 28 January 2026 (older) | 23 Dec 2026 | P |
 | [CFTC] | Pilot for tokenised collateral | bitcoin, ether and USDC | <https://www.cftc.gov/PressRoom/PressReleases/9146-25> | 8 December 2025 (older) | 23 Dec 2026 | P |
 
 ### Law elsewhere
@@ -1603,7 +1632,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [ESMA-REG] | Register updated | 22 December 2026 | <https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica> | 22 December 2026 | 23 Dec 2026 | P |
 | [EMT-CSV] | Issuers of e-money tokens | 26, in 51 rows; StablR listed, Tether not | <https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv> | register file of 22 December 2026 | 23 Dec 2026 | P |
 | [MICA-END] | End of the last transition period | 1 July 2026 | <https://coinpaprika.com/news/mica-transitional-period-ends-1-july-2026/> | 2026 | 23 Dec 2026 | S |
-| [BOE] | Backing for large sterling coins | at least 30% at the Bank, up to 70% short government debt; up to 95% at the start | <https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice> | 15 December 2026 | 23 Dec 2026 | P |
+| [BOE] | Backing for large sterling coins | at least 30% at the Bank, up to 70% short government debt; up to 95% at first for an issuer that is systemic from its first day | <https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice> | 15 December 2026 | 23 Dec 2026 | P |
 | [BOE] | Redemption, and the first cap | 24 hours, and £40bn a coin | <https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice> | 15 December 2026 | 23 Dec 2026 | P |
 | [UK-MAP] | UK stablecoin and crypto regime goes live | 25 October 2027 | <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf> | December 2026 | 23 Dec 2026 | P |
 | [UK-MAP] | First digital gilt | by the end of March 2027 | <https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf> | December 2026 | 23 Dec 2026 | P |
@@ -1614,7 +1643,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [HK-GUIDE] | Backing | market value at least equal to the coins at all times | <https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Guideline_on_supervision_of_licensed_stablecoin_issuers_eng.pdf> | 2025 (older; in force) | 23 Dec 2026 | P |
 | [HK-GUIDE] | Interest | none in any form | <https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Guideline_on_supervision_of_licensed_stablecoin_issuers_eng.pdf> | 2025 (older; in force) | 23 Dec 2026 | P |
 | [HK-LIC] | First two licences | Anchorpoint and HSBC | <https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/04/20260410-4/> | 10 April 2026 (older) | 23 Dec 2026 | P |
-| [HKDAP] | First Hong Kong dollar coin | open to institutional distributors and professional investors | <https://www.theblock.co/news/business/2026-08-12-standard-chartered-anchorpoint-hkdap-stablecoin-rollout-411575> | 12 August 2026 | 23 Dec 2026 | S |
+| [HKDAP] | Hong Kong dollar coin of Anchorpoint | in beta for institutional distributors and professional investors | <https://www.theblock.co/news/business/2026-08-12-standard-chartered-anchorpoint-hkdap-stablecoin-rollout-411575> | 12 August 2026 | 23 Dec 2026 | S |
 | [REDCOIN] | HSBC's coin | in PayMe from 23 October 2026, a base of 3.3m users; HK$80.58m out | <https://crypto.news/hsbc-redcoin-stablecoin-payme-hong-kong-launch/> | 23 October 2026 | 23 Dec 2026 | S |
 
 ### Failures
@@ -1626,15 +1655,17 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [FEDS] | USDC in March 2023 | $3.3bn stuck, about 8%; low of 86 cents; $3.8bn redeemed by 15 March | <https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html> | 17 December 2025 (older) | 23 Dec 2026 | P |
 | [FEDS] | Circle's equity at the end of 2023 | $0.34bn | <https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html> | 17 December 2025 (older) | 23 Dec 2026 | P |
 | [STABLR-AUG] | Tokens printed without payment | about 6.41m EURR and 14.33m USDR | <https://stablr.com/insights/notification-update-25-08-2026> | 25 August 2026 | 23 Dec 2026 | C |
-| [STABLR-NOV] | Decision of the owners | to wind the company up (3 November) | <https://stablr.com/insights/notification-update-06-11-2026> | 6 November 2026 | 23 Dec 2026 | C |
+| [STABLR-NOV] | Decision of the owners | to wind the company up (3 November); application to the court in Malta (6 November) | <https://stablr.com/insights/notification-update-06-11-2026> | 6 November 2026 | 23 Dec 2026 | C |
 | [STABLR-DEC] | State on that day | no redemptions, payments or transfers | <https://stablr.com/insights/notification-update-17-12-2026> | 17 December 2026 | 23 Dec 2026 | C |
+| [TB-STABLR] | How it was done, says the security firm Blockaid | one stolen private key on a wallet that needed one signature of three; other people's coins blocked and burnt; USDR near $0.64 | <https://www.theblock.co/news/regulation/2026-05-24-stablrs-eurr-and-usdr-depeg-after-attacker-mints-13-5-million-in-unbacked-tokens-through-multisig-exploit-402429> | 24 May 2026 (older) | 23 Dec 2026 | S |
 | [RESOLV] | Resolv USR | about 80m unbacked tokens, about $25m taken, low of $0.025 | <https://www.theblock.co/news/defi/2026-03-22-resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million-394582> | 22 March 2026 (older) | 23 Dec 2026 | S |
-| [DEFIANT] | What stands behind apxUSD | one company's preferred shares | <https://thedefiant.io/news/defi/apxusd-loses-dollar-peg-bitcoin-slide-strc-backed-collateral> | 2026 | 23 Dec 2026 | S |
+| [CERTIK-USR] | How it was done, says the security firm CertiK | a break-in at the cloud account that held the signing key; a loss of about $26.8m | <https://www.certik.com/blog/resolv-protocol-incident-analysis> | 2026 | 23 Dec 2026 | S |
+| [APYX] | What stands behind apxUSD | primarily STRC, the preferred shares of one company, Strategy, plus a buffer of cash and Treasuries | <https://docs.apyx.fi/solution-overview/peg-stability-model> | live page | 23 Dec 2026 | C |
 | [COINCUB] | Stream xUSD | about $93m lost; about $0.26 | <https://coincub.com/blog/why-do-stablecoins-depeg-causes-recovery-and-holder-risks/> | 26 October 2026 | 23 Dec 2026 | S |
 | [COINCUB] | USDe on one exchange, 10 October 2025 | below $0.66 | <https://coincub.com/blog/why-do-stablecoins-depeg-causes-recovery-and-holder-risks/> | 26 October 2026 | 23 Dec 2026 | S |
 | [PAXOS-300] | PYUSD printed by mistake | $300tn, destroyed within 30 minutes | <https://www.theblock.co/news/ecosystems/2025-10-15-paxos-mistakenly-mints-300-trillion-374870> | 15 October 2025 (older) | 23 Dec 2026 | S |
 | [AMZN] | Amazon token on 3 July 2025 | $23,781.22 after an order of about $500 | <https://www.techflowpost.com/en-US/article/27052> | 16 July 2025 (older) | 23 Dec 2026 | S |
-| [WXYZ] | Detroit homes sold as tokens | 39 homes, more than $2.72m, deeds never transferred | <https://www.wxyz.com/news/crypto-real-estate-company-realt-collected-millions-from-investors-for-detroit-properties-it-doesnt-own> | 9 July 2025 (older) | 23 Dec 2026 | S |
+| [WXYZ] | Detroit homes sold as tokens | 39 homes, more than $2.72m, deeds not transferred by July 2025; the company said that it had until May 2026 to pay | <https://www.wxyz.com/news/crypto-real-estate-company-realt-collected-millions-from-investors-for-detroit-properties-it-doesnt-own> | 9 July 2025 (older) | 23 Dec 2026 | S |
 | [MP-REALT] | State of the company | almost all weekly payouts stopped; more than 300 properties at risk of tax foreclosure | <https://www.michiganpublic.org/social-justice/2026-03-20/the-model-no-longer-works-crypto-landlords-detroit-enterprise-is-crumbling> | 20 March 2026 (older) | 23 Dec 2026 | S |
 | [TYPO] | Cost of one wrong character | $1m of USDC; the court sided with Circle on 7 December 2026 | <https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619> | 8 December 2026 | 23 Dec 2026 | S |
 
@@ -1655,6 +1686,79 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 | [ECB] | ECB staff paper | a deposit stays a deposit in token form | <https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/> | 23 December 2026 | 23 Dec 2026 | S |
 | [LI-UK] | What UK holders of Treasury bills told Euroclear | open to digital, against new closed systems | <https://www.ledgerinsights.com/uk-banks-tell-euroclear-collateral-mobility-not-another-tokenized-dlt-silo/> | 18 December 2026 | 23 Dec 2026 | S |
 
+---
+
+## 25. Verification log
+
+A second reader opened the sources on 24 December 2026 (Singapore time) and tried to prove this file wrong. *Confirmed* means that the source was opened and says it. *Corrected*, *softened*, *added* and *updated* mean that the text above was changed. UNVERIFIED means that no source we could open settles it. New searches found no later Senate vote on the CLARITY Act, no OKXICE notice after 10 December, and no approval of the New York Stock Exchange's token venue.
+
+| Claim | Verdict | Source checked |
+| --- | --- | --- |
+| Stablecoins: $280.94bn, down 10.5% from $313.79bn; USDT 60.3%, USDC 24.4%; the worst months; the daily lows | Confirmed, worked out again from the raw data. Added: about $3bn of the total had no market price | [LLAMA], [LLAMA-SPLIT], [LLAMA-PRICE] |
+| $89.98tn, $3.25tn and $493.5bn | Numbers confirmed. Corrected: bots and bridges are still 32% of the middle number, by Visa's own labels | [VISA], [VISA-METHOD] |
+| June cut from $1.79tn to $275bn | Confirmed. Softened: Visa does not say that all of it was bots, or that nobody noticed | [VISA-LOG], [VISA], [CT-JUNE] |
+| Other counts land near half a trillion | Confirmed. Softened: three of the five lean on the same data firm | [BCG], [BIS-AER], [VISA-METHOD] |
+| Tether: $132.4bn of Treasury bills, a cushion of $7.95bn | Confirmed as the company's figures. Added: $9.5bn of the bills are security behind overnight loans | [TETHER-Q3], [TETHER-BDO] |
+| "Just behind Saudi Arabia" | Softened: true for the end of September only, in a table that counts by place of custody | [TIC] |
+| Tether made $4.5bn in nine months | Corrected: by its own measure. The accountant's report shows $1.66bn. The gap is UNVERIFIED | [TETHER-Q3], [TETHER-BDO] |
+| $100 of USDC: $3.50, $2.19 and $1.31 | Arithmetic confirmed. Softened: the $2.19 includes other direct costs, and the $1.31 comes before running costs | [CIRCLE-Q3] |
+| Who borrows from Circle's fund | Corrected: Goldman Sachs is second, with 14.0% on two lines. The hedge funds stand behind the clearing house | [USDXX], [NYFED] |
+| $8.08tn of "savers'" money in US money market funds | Corrected: $4.96tn of it is in funds for institutions | [ICI] |
+| US law forbids an issuer to pay interest, from 18 January 2027 | Confirmed. Added: the regulator's warning about paying through another firm | [GENIUS], [OCC], [OCC-APPLY] |
+| Which other US rules are final | Confirmed. We found no newer final rule | [FDIC], [TSY], [CHAPMAN], [ABA] |
+| CLARITY Act: 49 to 50, with 60 needed | Confirmed in the Senate's own record. Made exact: it was a vote on opening the debate | [SENATE-234], [CLARITY-NEXT] |
+| A new UK coin may hold 95% in government debt | Corrected: only an issuer that is treated as systemic from its first day | [BOE] |
+| Rules and dates in the EU, Singapore and Hong Kong | Confirmed | [MICA], [EMT-CSV], [MAS-2023], [MAS-2026], [HK-GUIDE], [HK-LIC] |
+| Bank of Italy: $5.40, of which $0.80 is blockchain; Wise at $4.40; under 20 minutes | Confirmed. Added: the small print of the test. Corrected: who could get Argentina's official rate, and until when | [BDI] |
+| 1.02% against 5.81% on 33 routes | Confirmed. Softened: economists' sums from published prices, in a best case | [IMF-WP] |
+| $41.63bn of tokens that can move, and the sizes by class | Confirmed | [RWA], [RWA-T], [RWA-S], [RWA-C] |
+| 82% of $498.5bn is one repo platform | Number confirmed. Corrected: it counts loans made, not assets held | [RWA-METHOD], [IMF-CH3], [BROADRIDGE] |
+| The largest private credit platforms | Corrected: STOKR comes first | [RWA-P] |
+| $14.0tn of gold held as an investment | Confirmed. Added: $5.5tn of it is in central banks | [WGC] |
+| Terms of the three gold tokens | Corrected: Tether's fees on the way out, DBS's margin of up to 3%, the bank's powers, and the day of the S$160 price | [XAUT], [PAXG], [DBS-PGT], [DBS-TC] |
+| DBS gold: allocated or not | Settled by the contract: real bars set aside, and a share of the pile for you | [DBS-TC] |
+| 87% of the money in tokenised shares sits in another company's product | Confirmed as our own sum and our own reading of the papers. No outside source gives this figure | [RWA-S], [ONDO], [XS-DOCS], [RH-BASE], [BSTOCKS], [CB-PROS] |
+| The quotes from the issuers' papers | Confirmed word for word. Added: some papers let the shares be lent or borrowed | [RH-DOCS], [XS-DOCS], [ONDO], [BSTOCKS], [CB-PROS], [RH-BASE] |
+| Moving a token does not move the legal title | Softened: Europe's regulator says it about wrapped tokens only | [ESMA-TRV] |
+| 67 companies objected | Confirmed for 20 November. Updated: the notice of 10 December adds one fund | [NOTICE-NOV], [NOTICE] |
+| The US venue opened with six shares, and it was the first | Corrected: its notice names six, and a press report counted 113 assets that day. No source that we read calls it the first. How many trade today is UNVERIFIED | [NOTICE], [OKX-LAUNCH], [TB-OKXICE] |
+| The SEC's exemption: 30 days to object, 75 and 250 names, five years | Confirmed in the order itself | [SEC-TSV] |
+| The other American routes | Confirmed. Added: the New York Stock Exchange's own rule of April | [SEC-NASDAQ], [MB-NYSE], [DTCC-FAQ], [TB-NYSE] |
+| 115 hours a week, with 53 left for a token | Arithmetic confirmed. Corrected: Nasdaq and NYSE Arca, not the New York Stock Exchange itself | [ML-23], [SA-23] |
+| Ten tokens, ten switches, and `destroyBlackFunds` | Confirmed in the code, on the chain and in the papers. Added: an administrator can hand out Ondo's key | [CODE-USDT], [CODE-ONDO], [SOL-XS], [RH-BASE] |
+| Apple's and Nvidia's dividends reached the token 4 and 21 days early, and 30% lighter | Numbers confirmed by a second reading of the chain. Corrected: booked early, not paid early | [SOL-XS], [XS-DIV], [AAPL-DIV], [NVDA-DIV] |
+| The 30% US tax, no treaty with Singapore, and no Tesla dividend ever | Confirmed | [IRS-30], [IRS-TREATY], [TSLA-10K] |
+| The word test on ten legal papers | Confirmed by a second count: the same words land in the same papers. On web pages the totals move by a few | The ten papers behind `13-word-test.csv` |
+| Netting cuts payments by 98%; DTC holds more than $114tn | Confirmed | [DTCC-GUIDE], [CNS], [T1], [DTCC-LIVE] |
+| Settling at once needs all of the money first | Softened to *can need*: the IMF writes about repo, and says that settling in batches would help | [IMF-CH3], [NOTICE] |
+| StablR: 6.41m and 14.33m tokens, and 207 days without payments | Confirmed. Softened: *suspended*, not *frozen*. How the outsider got in is UNVERIFIED | [STABLR-AUG], [STABLR-NOV], [STABLR-DEC], [TB-STABLR] |
+| USDC in March 2023: nothing was lost | Corrected: because the government protected the bank's depositors | [FEDS] |
+| TerraUSD and Resolv | Confirmed. Added: the cause at Resolv, by one security firm's account | [SEC-2023], [SEC-TERRA], [RESOLV], [CERTIK-USR] |
+| apxUSD is backed by one company's shares | Softened to *mainly*. How much is UNVERIFIED. The old source showed us only a headline, so we replaced it | [APYX] |
+| RealT never finished buying the 39 homes | Softened: true in July 2025. What came after is UNVERIFIED | [WXYZ], [MP-REALT] |
+| Money frozen, returned and sent to sanctioned names | Confirmed. Corrected: the $1.2bn went to law enforcement as well. Added: without one rouble coin, the sanctions total rose | [FROZE], [TRM], [DOJ-USDC] |
+| Whose name is on an ordinary share: Apple, Dole, Lehman, Bamboo | Confirmed | [AAPL-10K], [DOLE], [SIPC-LBI], [UCC-8503], [BAMBOO] |
+| What the banks are doing | Confirmed. Corrected: Anchorpoint's coin is in beta | [JPMC], [DBS-CITI], [DBS-JPM], [HKDAP] |
+| BUIDL's terms, McKinsey's count, the $92 pool, HSBC's coin, the euro coin of 37 banks | Still second hand. Say so on screen | [BUIDL], [MCK], [CS-POOL], [REDCOIN], [QIVALIS] |
+
+### Data files that still carry an old label
+
+The second reader did not change the data files. The numbers in them match the text. Change these labels before you draw a chart from them.
+
+| File | What to change |
+| --- | --- |
+| `13-issuer-reserves.csv` | Goldman Sachs stands on two lines. Added up it is 14.0%, in second place |
+| `13-volume-claims-compared.csv` | "After removing bots and internal moves": about a third of the $3.25tn is still automated |
+| `13-tokenised-assets-by-class.csv` | The repo row counts loans made, not assets held |
+| `13-hours-open-per-week.csv` | "the big exchanges" are Nasdaq and NYSE Arca |
+| `13-regulation-timeline.csv` | "OKXICE opened with six stocks": six are named in its notice. For the Senate vote, link to [SENATE-234] |
+| `13-depegs-and-failures.csv` | StablR is suspended and pays nobody. The apxUSD coin is backed *mainly* by one company's shares. RealT's deeds: add July 2025 |
+| `13-who-earns-the-yield.csv` | The $2.19 covers distributors and other direct costs. Tether's $1.5bn is its own measure |
+| `13-size-comparison.csv` | The $14.0tn of gold includes $5.5tn in central banks |
+| `13-companies-that-objected.csv` | It is the list of 20 November. The notice of 10 December adds one fund |
+| `13-tokenised-gold.csv` | Tether Gold has other fees on the way out. DBS's margin is up to 3%, and the bank may freeze, reverse or sell |
+| `13-index.csv` | Two descriptions: the split file, and the first exempt venue. Copy the new words from section 21 |
+
 <!-- link targets for the tags -->
 
 [LLAMA]: <https://stablecoins.llama.fi/stablecoincharts/all>
@@ -1673,6 +1777,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [QIVALIS]: <https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners>
 [TETHER-Q3]: <https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/>
 [TETHER-SPLIT]: <https://www.securities.io/tethers-q3-attestation-shows-1-5b-profit-and-a-nearly-8b-buffer/>
+[TETHER-BDO]: <https://assets.ctfassets.net/vyse88cgwfbl/7nQYtcoP9GxIUFSyro2dGK/8d0521470b9e99c8c0831019cabea4ee/ISAE_3000R_-_Opinion_Tether_International_Financial_Figure_30-09-2026.pdf>
 [TETHER-FEES]: <https://tether.to/en/fees/>
 [KPMG]: <https://www.theblock.co/news/business/2026-08-13-tether-kpmg-first-full-audit-usdt-clean-opinion-411760>
 [BBG-AUDIT]: <https://news.bgov.com/financial-accounting/crypto-firm-tether-says-kpmg-completes-long-promised-audit>
@@ -1700,6 +1805,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [RWA-S]: <https://app.rwa.xyz/stocks>
 [RWA-C]: <https://app.rwa.xyz/commodities>
 [RWA-P]: <https://app.rwa.xyz/credit>
+[RWA-METHOD]: <https://docs.rwa.xyz/methodology/market-cap-and-total-value.md>
 [BROADRIDGE]: <https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november>
 [JMWH]: <https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/>
 [JMWH-B]: <https://www.bitrue.com/blog/what-is-jmwh-xrp-ledger-electricity-token>
@@ -1709,6 +1815,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [XAUT]: <https://gold.tether.to/>
 [XAUT-AUDIT]: <https://www.theblock.co/news/business/2026-11-12-tether-gold-issuer-follows-usdt-to-complete-big-four-audit-438849>
 [DBS-PGT]: <https://www.dbs.com.sg/personal/support/wealth-invest-physical-gold-token.html>
+[DBS-TC]: <https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf>
 [BUIDL]: <https://eco.com/support/en/articles/15483226-what-is-buidl-blackrock-s-tokenized-treasury-fund>
 [BENJI]: <https://digitalassets.franklintempleton.com/benji/>
 [IOSCO]: <https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf>
@@ -1725,6 +1832,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [ONDO-OFF]: <https://docs.ondo.finance/ondo-stocks/off-hours-trading>
 [XS-DOCS]: <https://docs.xstocks.fi/docs/product-legal-overview>
 [XS-QA]: <https://docs.xstocks.fi/docs/frequently-asked-questions>
+[XS-DIV]: <https://docs.xstocks.fi/docs/dividends-and-stock-splits>
 [XS-KRAKEN]: <https://support.kraken.com/articles/xstocks-faq>
 [AAPL-10K]: <https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf>
 [APPLE-FAQ]: <https://investor.apple.com/faq/default.aspx>
@@ -1765,9 +1873,14 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [DTCC-PROD]: <https://www.dtcc.com/products-and-services/digital-assets/tokenization>
 [DTCC-FAQ]: <https://www.dtcc.com/-/media/Files/Downloads/digital-assets/dtc-tokenization-service-faq.pdf>
 [SEC-NASDAQ]: <https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf>
+[MB-NYSE]: <https://www.jdsupra.com/legalnews/nyse-rule-change-enabling-trading-of-1739224/>
+[SEC-TSV]: <https://public-inspection.federalregister.gov/2026-19388.pdf>
 [SKADDEN]: <https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes>
 [HARVARD]: <https://corpgov.law.harvard.edu/2026/09/25/sec-issues-innovation-exemption-for-tokenized-securities/>
-[NOTICE]: <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf>
+[NOTICE]: <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.12.10.pdf>
+[NOTICE-NOV]: <https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.11.20.pdf>
+[OKX-LAUNCH]: <https://www.okx.com/en-us/learn/okxice-tsv-launch>
+[OKX-TSV]: <https://www.okx.com/en-us/okxicetsv>
 [TB-OKXICE]: <https://www.theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898>
 [EQUINITI]: <https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203>
 [LI-EQ]: <https://www.ledgerinsights.com/equiniti-wins-sec-relief-for-instant-stock-tokenization-bridge/>
@@ -1783,6 +1896,7 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [TSY]: <https://home.treasury.gov/news/press-releases/sb0721/>
 [CHAPMAN]: <https://www.chapman.com/assets/htmldocuments/Chapman-GENIUS-Act-Rulemaking-and-Reporting-Tracker-110526.pdf>
 [CLARITY]: <https://crypto.news/the-clarity-act-faces-a-new-congress-after-its-49-50-senate-defeat/>
+[SENATE-234]: <https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.htm>
 [CLARITY-NEXT]: <https://financefeeds.com/cryptos-clarity-act-faces-its-last-shot/>
 [SEC-STAFF]: <https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826>
 [CFTC]: <https://www.cftc.gov/PressRoom/PressReleases/9146-25>
@@ -1805,8 +1919,10 @@ One row per claim. All opened on 23 December 2026 (UTC). Trust: P primary, C com
 [STABLR-AUG]: <https://stablr.com/insights/notification-update-25-08-2026>
 [STABLR-NOV]: <https://stablr.com/insights/notification-update-06-11-2026>
 [STABLR-DEC]: <https://stablr.com/insights/notification-update-17-12-2026>
+[TB-STABLR]: <https://www.theblock.co/news/regulation/2026-05-24-stablrs-eurr-and-usdr-depeg-after-attacker-mints-13-5-million-in-unbacked-tokens-through-multisig-exploit-402429>
 [RESOLV]: <https://www.theblock.co/news/defi/2026-03-22-resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million-394582>
-[DEFIANT]: <https://thedefiant.io/news/defi/apxusd-loses-dollar-peg-bitcoin-slide-strc-backed-collateral>
+[CERTIK-USR]: <https://www.certik.com/blog/resolv-protocol-incident-analysis>
+[APYX]: <https://docs.apyx.fi/solution-overview/peg-stability-model>
 [COINCUB]: <https://coincub.com/blog/why-do-stablecoins-depeg-causes-recovery-and-holder-risks/>
 [PAXOS-300]: <https://www.theblock.co/news/ecosystems/2025-10-15-paxos-mistakenly-mints-300-trillion-374870>
 [AMZN]: <https://www.techflowpost.com/en-US/article/27052>

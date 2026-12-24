@@ -1,0 +1,26 @@
+{
+ "bpm": 104,
+ "beats": 4,
+ "key": "D dorian",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 9.230769,
+  "B": 46.153846,
+  "C": 64.615385,
+  "out": 92.307692
+ },
+ "loop": [
+  9.230769,
+  92.307692
+ ],
+ "mood": "light, forward, asking; the default explainer bed",
+ "provenance": "Original composition, synthesised by studio/audio/music.py. MuseScore General soundfont (MIT), presets 0:45. CC0 one-shots from sonic-pi-samples: drum_splash_soft, drum_tom_mid_soft, perc_snap."
+}

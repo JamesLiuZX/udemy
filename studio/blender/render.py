@@ -88,6 +88,8 @@ def shade(exr, size, glass=(), pct=34):
 def over_layer(im, cov, cam):
     """What sits in front of the screen (fingers) plus the shade they cast on it, so an interface can be slipped in between."""
     import kit
+    if 'screen' not in kit.META:   # no page to shade: only what stands in front of an opening
+        k = (cov > .985)[..., None].astype(float); c = np.where(k > 0, im[..., :3], np.clip(_blur(im[..., :3] * k) / np.maximum(_blur(k), 1e-6), 0, 255)); return np.dstack([c, np.round(cov * 255)]).round().astype(np.uint8)
     h, w = cov.shape; q = [kit.project(cam, p) for p in kit.META['screen']]; m = Image.new('L', (w * 2, h * 2)); ImageDraw.Draw(m).polygon([(x * w * 2, y * h * 2) for x, y in q], fill=255); inside = np.asarray(m.resize((w, h), Image.LANCZOS)) / 255. * (im[..., 3] > 250);   # the square corner of the page can stick out beyond the round corner of the device
     L = im[..., :3].astype(float).mean(-1) / 255; ref = np.percentile(L[(inside > .99) & (cov < .01)], 80)
     pad = _blur(_blur(np.dstack([(inside > .02).astype(float)]), 2))[..., 0] > 0; a = cov * pad; sh = np.clip(1 - L / ref, 0, 1) * inside * (cov < .5); A = np.maximum(a, sh * (1 - a)); c = np.where((cov > .5)[..., None], im[..., :3], 25); edge = (cov > .02) & (cov <= .985); c = np.where(edge[..., None], np.clip(_blur(im[..., :3] * (cov > .985)[..., None].astype(float)) / np.maximum(_blur((cov > .985)[..., None].astype(float)), 1e-6), 0, 255), c)

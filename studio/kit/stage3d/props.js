@@ -149,8 +149,10 @@ const flatBox = (w, h, d, uv) => {
   g.clearGroups(); return tiny(g);
 };
 const edges = (draw, W = 512, H = 512, top = 0.04) => ({ map: canvasTex(W, H, x => { x.translate(0, H * top); draw(x, W, H * (1 - top)); }) });      // the strip at the top stays clear: faces without a drawing point there
-KINDS.strap = ({ w = 0.156, d = 0.0663, h = 0.0109 } = {}) => {
-  const g = new Build().add(flatBox(w, h, d), 0, 'paper').add(flatBox(w * 0.20, h * 1.015, d * 1.012), 3, 'paper').geometry();
+KINDS.strap = ({ w = 0.156, d = 0.0663, h = 0.0109, loose = false } = {}) => {
+  const e = Math.max(h * 0.015, 0.0003), b = new Build().add(flatBox(w, h, d), 0, 'paper').add(put(flatBox(w * 0.90, e * 0.5, d * 0.76), { pos: [0, h, 0] }), 2, 'paper');
+  if (loose) b.add(tiny(put(new THREE.CylinderGeometry(d * 0.24, d * 0.24, e, 20), { pos: [0, h + e / 2, 0] })), 1, 'paper'); else b.add(flatBox(w * 0.20, h + e, d * 1.012), 3, 'paper');
+  const g = b.geometry();
   g.low = new Build().add(new THREE.BoxGeometry(w, h, d).translate(0, h / 2, 0), 0).geometry(); return { geometry: g, size: [w, h, d], color: 'good', tones: noteTones };
 };
 KINDS.brick = ({ w = 0.156, d = 0.0663, h = 0.1092 } = {}) => {
@@ -277,7 +279,7 @@ function slab(P, { w = 3, d = 2, h = 0.22, r = 0.16, color = 'white', text, ink,
     if (q.text && (names || !layers)) P.decal(w * 0.9, d * 0.34, (x, W, HH) => write(x, q.text, W / 2, HH / 2, HH * 0.72, { max: W * 0.96 }), { ink: ink || over(c), pos: [0, H + 0.002, d * 0.24], parent: g });
     P.blast.push([g, y, i]); y += H + gap;
   });
-  P.gap = 0.6; P.anchor('top', [0, y, 0], P.parts[n - 1].obj); P.thud = 'knock';
+  P.gap = 0.6; P.anchor('top', [0, y, 0], P.parts[n - 1]?.obj); P.thud = 'knock';
 }
 function crateBody(b, w, h, d, { lid = true, nails = true, text, brace = !text, k = 4, fine = true } = {}) {
   const t = 0.05, F = 0.17, n = (g, c, f, at) => b.add(g, c, f, at), rbox = plank(fine);
@@ -690,6 +692,7 @@ function column(P, { h = 2.7, r = 0.36, color = 'white', flutes = 18 }) {
 
 // ------------------------------------------------------------------ mechanisms
 /** A balance. weigh(left, right, at): it tips towards the heavier side by how much heavier that is, swings once and settles. put('left', prop) sets something on a pan.
+ *  Show it with shot('front'): seen from a corner, a level beam looks as if it tips.
  *  parts: beam, left, right.   const b = st.add('scale'); b.put('left', coin); b.weigh(3, 1, 'the first one is heavier') */
 function balance(P, { h = 2.3, arm = 1.12, color = 'dark', trim = 'brass', left = 0, right = 0, max = 15 }) {
   const y = h - 0.18, drop = 1.18, pr = 0.50;
@@ -800,6 +803,7 @@ function conveyor(P, { w = 4.6, d = 1.0, h = 0.62, color = 'steel', trim = 'acce
 /** A pipe along points, with flanges at its ends. send(prop, at, { dur }) lets something travel through it: it goes in at the first end and comes out at the last.
  *  st.add('pipe', { path: [[-3, 1, 0], [0, 1, 0], [0, 1, -2]], r: 0.3 }) */
 function pipe(P, { path = [[-2, 0.5, 0], [2, 0.5, 0]], r = 0.26, bend = 0.6, color = 'steel', trim = 'accent', feet = true }) {
+  if (path.length < 2) { P.s.fail('stage3d pipe: the path needs two points or more'); P.send = () => P; return; }
   const b = new Build(), n = path.length, V3 = path.map(p => new V(...p)), wall = 0.05; b.add(tube(path, r, { bend, n: 10, radial: 28, caps: false }), 0, 'paint');
   const inner = tube(path, r - wall, { bend, n: 10, radial: 24, caps: false, low: false }); inner.low = false;
   {
@@ -816,7 +820,13 @@ function pipe(P, { path = [[-2, 0.5, 0], [2, 0.5, 0]], r = 0.26, bend = 0.6, col
       b.add(tiny(put(ball(0.022, 8), { pos: o.toArray() })), 1, 'paint');
     }
   }
-  if (feet) for (const p of path) if (p[1] > r + 0.1) b.add(rbox(0.14, p[1] - r + 0.02, 0.14, 0.02, 2), 1, 'paint', { pos: [p[0] * 0.8, 0, p[2] * 0.8] }).add(rbox(0.34, 0.05, 0.34, 0.015, 2), 1, 'paint', { pos: [p[0] * 0.8, 0, p[2] * 0.8] });
+  if (feet) for (let i = 1; i < n; i++) {      // under every level run, a little in from its ends
+    const a = V3[i - 1], c = V3[i], L = a.distanceTo(c); if (Math.abs(a.y - c.y) > 0.01 || a.y <= r + 0.1) continue;
+    const q0 = (i > 1 ? bend + 0.1 : 0.4) / L, q1 = 1 - (i < n - 1 ? bend + 0.1 : 0.4) / L;
+    for (const q of q0 < q1 ? [q0, q1] : [0.5]) {
+      const p = a.clone().lerp(c, q), pos = [p.x, 0, p.z]; b.add(rbox(0.14, a.y - r + 0.02, 0.14, 0.02, 2), 1, 'paint', { pos }).add(rbox(0.34, 0.05, 0.34, 0.015, 2), 1, 'paint', { pos });
+    }
+  }
   P.mesh(b, { color, tones: c => [c, tone(trim), shade(c, -0.6)] });
   const len = V3.map((p, i) => (i ? p.distanceTo(V3[i - 1]) : 0)), total = len.reduce((a, q) => a + q, 0),
     at = u => {
@@ -1029,7 +1039,8 @@ function land(P, { id = 'Singapore', size = 3, h = size * 0.04, color = 'c3', co
       };
     return { ...f, geometry: { type: 'MultiPolygon', coordinates: Q.filter(near).map(q => q.c) } };
   };
-  const names = [].concat(id), parts = names.map(n => P.group(String(n))); P.wait = []; P.s.load(Promise.all([world(file), file === 'countries-50m' ? small() : []]).then(([T, fine]) => {
+  const names = [].concat(id), parts = names.map(n => P.group(String(n))); P.wait = [];
+  P.s.load(Promise.all([world(file), file === 'countries-50m' ? small() : []]).then(([T, fine]) => {
     const all = topojson.feature(T, T.objects.countries).features, same = (q, n) => q.properties.name.toLowerCase() === String(n).toLowerCase(),
       pick = names.map(n => {
         const f = all.find(q => same(q, n) || q.id === String(n));
@@ -1044,7 +1055,8 @@ function land(P, { id = 'Singapore', size = 3, h = size * 0.04, color = 'c3', co
       const B = new Build(), polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates,
         S = polys.map(rings => rings.map(r => simplify(r.slice(0, -1).map(p => { const [x, y] = pr(p); return [x, -y]; }), size * 0.0016))).filter(q => q[0].length > 2).map(q => [q, Math.abs(area(q[0]))]).sort((p, q) => q[1] - p[1]);
       S.filter(([, a], i) => i === 0 || a > size * size * 0.00006).slice(0, 60).forEach(([[o, ...hs], a]) => {
-        const bb = Math.min(b, Math.sqrt(a) * 0.05); B.add(prism(o, h + (f.properties.isle && pick.length > 1 ? size * 0.0008 : 0), { holes: hs.filter(q => q.length > 2), b: [0, bb], nb: 2, crease: 50, n: 1 }), 0, 'paint');
+        const bb = Math.min(b, Math.sqrt(a) * 0.05);
+        B.add(prism(o, h + (f.properties.isle && pick.length > 1 ? size * 0.0008 : 0), { holes: hs.filter(q => q.length > 2), b: [0, bb], nb: 2, crease: 50, n: 1 }), 0, 'paint');
       });
       P.mesh(B, { color: colors[f.properties.name] || color }, f.g);
     }
