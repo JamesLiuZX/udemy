@@ -10,7 +10,7 @@ end, so the page can be built at any time. Films are made small (720p, under 30 
 changed since the last run is made again. Publishing is a separate step: the folder goes to a private artifact, file by file
 (limits of one call: 256 files, 32 MB a file, 64 MB in all; build/gallery/calls.json holds a division into calls).
 """
-import argparse, hashlib, html, json, re, shutil, subprocess, sys
+import argparse, hashlib, html, importlib.util, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 import yaml
@@ -19,6 +19,9 @@ ROOT = Path(__file__).resolve().parents[2]
 SRC, OUT = ROOT / "studio/gallery", ROOT / "build/gallery"
 LIMIT = 30e6
 missing, files = [], []
+_spec = importlib.util.spec_from_file_location("studio_gate", ROOT / "studio/tools/qc.py")
+gate = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(gate)                   # its parse() knows how a script is written
 
 
 def run(*cmd):
@@ -188,6 +191,50 @@ def upload_sheet(slug):
     return keep(dst)
 
 
+WORDS_CSS = """body{margin:0;background:#fff;color:#17191e;font:450 18px/1.55 "Schibsted Grotesk",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:26px 20px 60px}
+h1{font-size:30px;line-height:1.12;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}h2{font-size:19px;line-height:1.25;margin:0 0 6px}p{margin:0 0 12px;text-wrap:pretty}.soft{color:#5a616b;font-size:15px}
+section{display:grid;grid-template-columns:58px minmax(0,1fr);gap:4px 14px;padding:18px 0;border-top:1px solid #d9dce0}section>b{font-size:15px;font-variant-numeric:tabular-nums;padding-top:3px;color:#5a616b}
+section .soft{margin:0;line-height:1.4}.open{background:#ffe45c;padding:12px 14px;border-radius:6px;margin:10px 0}ol{padding-left:26px}li{margin-bottom:10px;font-size:16px;line-height:1.45;overflow-wrap:anywhere}a{color:#1d62c9}.who{font-weight:700}
+@media(max-width:480px){section{grid-template-columns:minmax(0,1fr)}}"""
+
+
+def words(path, name):
+    """What a film or a lecture says, word for word, as a page that can be read and signed off on a telephone."""
+    f = ROOT / path
+    raw, meta, scenes = gate.parse(f)
+    e = lambda x: html.escape(str(x), quote=False)
+    at = {}
+    if (f.parent / "build/timing.json").exists():
+        at = {s["id"]: s["start"] for s in json.loads((f.parent / "build/timing.json").read_text(encoding="utf-8"))["scenes"]}
+    src, chapters = meta.get("sources") or {}, meta.get("chapters") or {}
+    no, out, count = {k: i for i, k in enumerate(src, 1)}, [], 0
+    slot = lambda x: re.sub(r"\[INSTRUCTOR-INPUT:\s*(.*?)\]", r"\1", x, flags=re.S)
+    for s in scenes:
+        text = re.sub(r"\[\[[\w-]+\]\]|\[pause [\d.]+\]|\[beat\]", " ", "\n".join(s["text"]))
+        text = re.sub(r"\{([^|{}]*)\|[^{}]*\}", r"\1", text)
+        paras = [" ".join(x.split()) for x in re.split(r"\n\s*\n", text) if x.strip()]
+        count += sum(len(re.sub(r"^@\w+:", "", x).split()) for x in paras)
+        body = "".join("<p>" + re.sub(r"^@(\w+):\s*", lambda m: f'<span class="who">{m.group(1).title()}:</span> ', e(x)) + "</p>" for x in paras) or '<p class="soft">No words here, only pictures.</p>'
+        refs = [no[k] for n in s["notes"] if n.startswith("source:") for k in re.findall(r"\b[A-Z]{1,2}\d+\b", n) if k in no]
+        small = [f"Source {', '.join(map(str, dict.fromkeys(refs)))}"] if refs else []
+        small += ["Invented for the example"] if any(n.startswith("made-up data") for n in s["notes"]) else []
+        opens = "".join(f'<p class="open"><b>Open for you:</b> {e(slot(n[6:].strip()))}</p>' for n in s["notes"] if n.startswith("james:"))
+        t = at.get(s["id"])
+        out.append(f"<section><b>{'' if t is None else f'{int(t // 60)}:{int(t % 60):02d}'}</b><div>{f'<h2>{e(chapters[s['id']])}</h2>' if s['id'] in chapters else ''}{body}{opens}{f'<p class={chr(34)}soft{chr(34)}>' + '. '.join(small) + '.</p>' if small else ''}</div></section>")
+    link = lambda v: f' <a href="{html.escape(v["url"])}" target="_blank" rel="noopener">{e(v["url"].split("//")[-1].split("/")[0])}</a>' if v.get("url") else ""
+    rows = "".join(f"<li>{e(slot(v.get('what', '')) if isinstance(v, dict) else v)}{link(v) if isinstance(v, dict) else ''}</li>" for v in src.values())
+    where = f"https://github.com/JamesLiuZX/udemy/blob/main/{path}"
+    page = (f'<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(meta.get("title", name))}</title>'
+            f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@450;700;800&display=swap"><style>{WORDS_CSS}</style></head><body><main><h1>{e(meta.get("title", name))}</h1>'
+            f'<p class="soft">{count:,} words, every one that is spoken. {len(src)} sources stand at the end.</p>{"".join(out)}<section><b></b><div><h2>Sources</h2><ol>{rows}</ol></div></section>'
+            f'<section><b></b><div><h2>To sign it</h2><p>If every line is true and you stand behind it, change <b>verified: false</b> to <b>verified: true</b> at the top of <a href="{where}" target="_blank" rel="noopener">the script</a>. Nobody else may do that, Claude included.</p></div></section></main></body></html>')
+    dst = OUT / "read" / f"words-{name}.html"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if not dst.exists() or dst.read_text(encoding="utf-8") != page:
+        dst.write_text(page, encoding="utf-8")
+    return keep(dst)
+
+
 def moving(kind, x):
     """A film, a lecture or an opener: the small copy, a still picture and what the list says about it."""
     v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), (27, 30) if kind == "lecture" else (23, 27))      # there are over thirty lectures: the page has to carry them all
@@ -197,6 +244,7 @@ def moving(kind, x):
         out.setdefault("title", m.get("title"))
         out.setdefault("titles", m.get("titles") or [])
         out.setdefault("promise", m.get("promise"))
+        out["words"] = words(x["script"], f"{kind}-{x['id']}")
     if x.get("thumbs"):
         out["thumbs"] = [{"id": Path(p).stem.replace("thumb-", ""), "img": q} for p in x["thumbs"] if (q := picture(p, f"{x['id']}-{Path(p).stem}", 1100))]
     out["video"] = v
