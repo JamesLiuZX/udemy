@@ -22,7 +22,7 @@
 ## What we can say
 
 - The two larger models did this perfectly, in 40 of 40. That surprised us.
-- The smallest one nearly always slipped in the same place. It read 12% off the first line and forgot the shares inside the funds. It sounded just as sure as when it was right.
+- The smallest one nearly always slipped in the same place: it led with the 12% that you hold directly. In seven of its eleven faulty answers it added the shares inside the funds a line later. In the other four it left them out and did not say so.
 - A hole in the file was seen every time. A lie in the file was seen every time.
 
 ## What we must not say

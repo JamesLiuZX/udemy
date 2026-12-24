@@ -17,7 +17,7 @@ A half means that the two markers disagreed on one answer.
 ## What we can say
 
 - The two larger models noticed the missing page every single time, in 80 of 80 runs. So did the smallest one with the careful request.
-- With the plain question, all 60 answers gave the date first and said what was missing later. The date was 30 September. With the last page, the right one is 30 June.
+- With the plain question, all 60 answers gave the date first. 54 of them said further down that something was missing, and six (all from the smallest model) never did. The date was 30 September. With the last page, the right one is 30 June.
 - One sentence moved the warning to the top, 20 times out of 20.
 - The smallest model, asked plainly, gave the wrong date without a real warning in 15 of 20 runs.
 

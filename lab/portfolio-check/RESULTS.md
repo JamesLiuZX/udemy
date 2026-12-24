@@ -26,3 +26,5 @@ Buy, sell or hold advice: none in 120.
 - That AI checks portfolios well in general. It saw one tidy page. It cannot see what the page leaves out.
 
 **Were we right?** Half. We expected the sums to be mostly right, and they were. We expected the plain question to miss the traps. It did not, except with the smallest model.
+
+**A name to keep off the screen.** On 24 December 2026 we found that one of our invented holdings (row C-40818) has the name of a real offshore company. It stays in these raw files, because we never change a test after it has run. Films, lectures, figures and downloads use the names in `courses/investing-research/practice.md` instead.
