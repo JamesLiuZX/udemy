@@ -7,6 +7,7 @@ fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Tolliver, Kofi, Bram, Luca, Ines]
+reads: [before, send]
 downloads: ["team-rules.pdf"]
 sources:
   T1: {what: "Our own test, 23 December 2026: a report with eight planted mistakes, three Claude models. The report alone, 60 runs: 2.1 to 2.3 of 8 found. With its four sources, 120 runs: all eight in 119", where: "lab/planted-errors/RESULTS.md", accessed: 2026-12-24}

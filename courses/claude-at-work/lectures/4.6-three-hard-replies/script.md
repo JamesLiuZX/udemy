@@ -16,7 +16,7 @@ sources:
 You press Send. [pause 0.5] And then you see it. A friendly letter to a farmer: lambs, lanterns, all the best. And in the middle, in square brackets: [[fee]] "Late fee, if Ines agrees: amount and when it applies. Otherwise delete this line."
 
 [pause 0.6] That hole wasn't an accident. We'd ordered it.
-> see: a letter flies off the desk, folded like a paper plane. A man in wellingtons unfolds it. In the middle of the sheet there is a square hole, and his eye looks through it, straight at you. The words of the bracket stand round the edge of the hole. Small print: a real letter from our test, invented people, Claude Sonnet, 24 December 2026.
+> see: a letter flies off the desk, folded like a paper plane. A man in wellingtons unfolds it. In the middle of the sheet there is a square hole, and his eye looks through it, straight at you. The words of the bracket stand round the edge of the hole. Small print: a real letter from our test, invented people, Claude Sonnet, 24 December 2026. Gil, his letter and the square hole are already drawn: gapLetter, peephole and bowler in ../10.4-one-page-of-rules/parts.js. Use them, so that lecture 10.4 can call back to this moment.
 > sound: a whoosh, paper, a sheep.
 > source: T1 (late: line, run 9)
 
