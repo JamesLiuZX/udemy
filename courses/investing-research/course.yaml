@@ -8,18 +8,21 @@
 # The learner's own words: docs/research-2026-12/02-demand-investing.md
 # Practice files, downloads and answer sheets: practice.md
 #
+# Checked and rebuilt on 24 December 2026. The order is the page: boxes one to five, then the month, and the
+# broker link last, because the page is finished without it.
+#
 # AMBER. Nothing is published before the first five points under for_james are settled.
 # =============================================================================
 
 slug: investing-research
 title: "Investing Research With Claude: Check It, Then Decide"
-subtitle: "Turn a broker file into one page you trust: what you own, what it costs, what overlaps, what the AI missed. No tips."
+subtitle: "Check your portfolio with AI: what you own, what it costs, what overlaps, what the AI left out. Any broker. No tips."
 
 # Three other titles to test. The first one starts with our own words, in case the owner of the
 # product name prefers that. The third one works without the product name at all.
 titles_to_test:
   - "Check It, Then Decide: Investing Research With Claude"
-  - "Claude AI for Investors: Fees, Overlap and a Monthly Check"
+  - "Know What You Own: Investing Research With Claude"
   - "AI Investing Research: Know What You Own, Then Decide"
 
 # --- Landing page -----------------------------------------------------------
@@ -27,55 +30,64 @@ titles_to_test:
 # No links, pictures, coupons or other courses in here (Udemy rule). The risk block, the "general education" block and the
 # independence line are the ready text of file 15 (4.3 and 4.7): keep them word for word, and write the rest afresh for
 # every course, because Udemy does not allow text copied between sales pages.
-# The four markers can only be filled by James. Each one says what has to be true first.
+# The markers can only be filled by James. Each one says what has to be true first.
 description: |
   This course contains the use of artificial intelligence.
 
-  **Your broker's app shows you a total. It doesn't show what is inside your funds, what they cost you in money, or that the same company may sit in your portfolio three times.** An AI chat can work that out from one file. It can also leave something out, and not say so. This course teaches you to use the first and to catch the second.
+  **We gave Claude a broker's list sixty times and asked what it was all worth. Every total came back right. But the lines were numbered, and one number was missing, as if a line had fallen out. Five answers said so.**
 
-  You don't have to connect anything. A file from your broker is enough, whichever broker that is. If yours can't make one, you type the lines yourself. And you practise on made-up files, so nothing of yours is at risk while you learn.
+  Your own app keeps quiet about something as well. Take an investor we made up, with four funds and two shares. Her screen says that 12 per cent of her money is in one company. Count what sits inside her funds, and it's 15.8.
 
-  **By the end you will have one page with five boxes, filled in by you:**
+  So you learn two things here, side by side: how to let an AI do the counting, and how to catch what it didn't tell you.
+
+  [INSTRUCTOR-INPUT: one line on what he owns himself and who pays him, true on the day of the upload (file 15, 4.8)]
+
+  **You begin with a file. Nothing gets connected.** Any broker will do. If yours can't make a file, you type the lines yourself. You practise on files that we made up, so nothing of yours goes anywhere while you learn. They hold American, British, Hong Kong and Singapore money. The steps are the same in yours.
+
+  **It all ends up on one page with five boxes, filled in by you:**
 
   - What you own: every line, in one currency, with the age of every price
   - What it costs: a year of fund fees and trading, in money
-  - What overlaps: how much of one company is yours once your funds are counted
-  - What you said you would do: your own lines, written down before anybody asked
+  - What overlaps: your largest company, once the funds are counted
+  - What you said you'd do: your own lines, written on a quiet day
   - What the AI got wrong: a dated list, so you know how far to trust it
 
-  And a monthly check that keeps the page true. We designed it to take about twenty minutes. You do it with a clock running, so you will know what it takes you.
+  Then you do it again once a month, with a clock running, and find out what it takes you.
 
-  **What makes it different: we tested first, and you see the scores.** We gave three sizes of Claude the same messy broker file, 120 times in all. The total was right every time. But a number was missing from the list, and with a plain question 5 answers in 60 mentioned it. You learn the lines that wake it up, and the one check that no AI can do for you. More tests follow, with their misses: a fund page that orders the AI to lie, a table with a hole in it, eight planted mistakes, and fifty flipped coins with one genius among them.
+  **Between the boxes, you do research.** You take a tip from a group chat apart with seven questions. You read the half-year report of a company that calls it a record, and find what the headline left out. You lay two funds side by side that look like twins. And you put a new fund on your page, on paper, before any money goes in, to see what it would change. What you do then is up to you.
 
-  **You do things, and then you break them.** More than half of the lectures follow one path: do it, break it, check it. Then it's your turn, with a file, a harder version and an answer sheet.
+  **Do it, break it, check it.** Three lectures in four go that way. You turn an exchange rate upside down. You ask one question twice, once hoping for a yes and once for a no. You hand over a fund's page that tells the AI to lie. Then it's your turn, with a file, a harder version and an answer sheet.
 
-  **What this course will not do.** It won't tell you what to buy or sell. It doesn't recommend a fund, forecast a price or look at your portfolio. No lecture places an order. If you're hoping for tips, please keep your money.
+  **You see our scores, the bad ones as well.** There are more than 800 answers behind this course. Most of them were right, and you get the list of the ones that weren't. Where a lecture rests on a test, the test stands on the screen, with its date and with what it doesn't prove.
 
-  **Want to link Claude to Interactive Brokers?** Section 8 is optional. It shows the two ways in, what you sign for each, how to let Claude read and nothing more, and how to close both again.
+  **What you won't find here.** Nobody tells you what to buy or sell. No fund is recommended, no price is forecast, and nobody looks at your portfolio. No lecture places an order. If you're hoping for tips, please keep your money.
 
-  **What you need:** a computer, a browser, a spreadsheet program and a Claude account. The plan that costs nothing is enough for sections 1 to 7 and for the monthly check. Linking a broker is optional, and so is the one lecture where the check runs by itself, on a paid plan. The Setup lecture states every price. No code.
+  **Would you like to link Claude to Interactive Brokers?** The last section is optional, and your page is finished before it starts. It shows the two ways in and where you sign for each, how to let Claude read and nothing more, and how to close both again.
 
-  **Who is teaching:** [INSTRUCTOR-INPUT: his name as he may use it in public, the job he may state, and two true sentences about his own work with AI or with his own money, approved by him and by his employer] You see him in the opening of each section. [INSTRUCTOR-INPUT: keep "The voice in the lectures is his own." only if he has recorded them himself] Claude, an AI model, helped with the research, the scripts and the drawings. [INSTRUCTOR-INPUT: add "He checked every lesson." once he has signed off all of them]
+  **To take part,** you need a computer with a browser, a spreadsheet program and a Claude account. The plan that costs nothing is enough for the first eight sections. It limits how much you can do every five hours and every week, so now and then you may have to wait. The Setup lecture names every cost before you pay for anything. No code.
+
+  **Who is teaching:** [INSTRUCTOR-INPUT: his name as he may use it in public, the job he may state, and two true sentences about his own work with AI or with his own money, approved by him and by his employer] You see him at the start of every section. [INSTRUCTOR-INPUT: keep "The voice in the lectures is his own." only if he has recorded them himself] Claude, an AI model, helped with the research, the scripts and the drawings. [INSTRUCTOR-INPUT: add "He checked every lesson." once he has signed off all of them]
 
   **Please read this before you enrol.** All forms of investments carry risks, including the risk of losing all of the invested amount. Such activities may not be suitable for everyone.
 
   This is a course about how to research and check. It does not recommend any investment. [INSTRUCTOR-INPUT: once he has confirmed that it is true, "Neither (his name) nor this course is licensed or regulated by the Monetary Authority of Singapore. (His name) is not a licensed financial adviser and does not give personal advice."]
 
-  This is general education. It does not take your situation into account, and it is not a recommendation to buy, sell or hold anything. Investments can fall in value, and you can lose money. Past results do not predict the future. AI tools make mistakes: check every number at the source. Facts were checked on 23 December 2026 and may have changed.
+  This is general education. It does not take your situation into account, and it is not a recommendation to buy, sell or hold anything. Investments can fall in value, and you can lose money. Past results do not predict the future. AI tools make mistakes: check every number at the source. Facts were checked on 24 December 2026 and may have changed.
 
   This course is independent. No company named in it made it, paid for it, saw it first or approved it. Product names belong to their owners. We use them only to say which product we mean.
 
   This course contains the use of artificial intelligence.
 
 big_idea: >-
-  In our tests the AI added up the list without a mistake, and said nothing about the row that wasn't there.
-  So the habit has three parts: write down what you own and what you said you would do, let the machine count,
-  and check by hand the few things that it cannot see. One page, once a month. The decision stays yours.
+  In our tests the AI added up the list without a mistake, and 55 answers in 60 kept quiet about a number that was
+  missing from it. So the habit has three parts: write down what you own and what you said you would do, let the
+  machine count, and check by hand the few things that it cannot see. One page, once a month. The decision stays yours.
 
 audience:
   - "Ordinary investors with a broker's app, a few funds and shares, and an AI chat, who want to use the second to check the first"
   - "People who paste things into an AI already, and wonder what it didn't tell them"
   - "Anyone who has once been talked into something, and would like a way to slow down"
+  - "People who start courses and don't finish them: the first number is on your page after five minutes, and every section fills one more box"
   - "Beginners: every term is explained in plain words the first time it comes up"
 
 not_for:
@@ -86,58 +98,62 @@ not_for:
 
 prerequisites:
   - "A computer with a browser, and a spreadsheet program: Excel, Google Sheets or LibreOffice. LibreOffice costs nothing"
-  - "A Claude account. The plan that costs nothing is enough for sections 1 to 7 and for the monthly check"
-  - "Optional: Claude Pro, 20 US dollars a month or 200 a year before tax (price read on 23 December 2026), for one lecture in section 9, where the check runs by itself"
-  - "Optional: your own account at Interactive Brokers, for section 8. Every other lecture works with a file from any broker, or with our made-up files"
-  - "No code, no card and no other sign-up for sections 1 to 7"
+  - "A Claude account. The plan that costs nothing is enough for sections 1 to 8, with a wait now and then when you reach its limit"
+  - "Optional: Claude Pro, 20 US dollars a month or 200 a year before tax (price read on 24 December 2026), for one lecture in section 9, where the check runs by itself"
+  - "Optional: your own account at Interactive Brokers, for section 9. Every other lecture works with a file from any broker, or with our made-up files"
+  - "No code, no card and no other sign-up for sections 1 to 8"
 
 outcomes:
-  - "Turn a messy broker file into one total you can sign for, with every odd row explained"
+  - "Turn a messy broker file into one total you can sign for, and notice when a line is missing from it"
   - "Work out what your funds and your trading cost you in a year, in money and not in per cent"
   - "Look inside your funds, see how much of one company you own, and say what cannot be known"
-  - "Write down your own lines before you ask an AI anything, and make it argue against you"
+  - "Read a tip, a company's report or a fund's page, and write down what speaks for it and against it"
   - "Catch what an AI leaves out, dates wrongly or makes up, with three checks that need no special knowledge"
-  - "Keep one page a month that shows what you own, what it costs, what overlaps and what the AI got wrong"
+  - "Keep one page a month with what you own, what it costs, what overlaps, your own lines and the AI's misses"
 
 # --- Commercial -------------------------------------------------------------
 pricing:
   launch: 19.99
   standard: 19.99      # three growing Claude courses list at 19.99 (file 08, section 3.2)
 primary_keywords: [Claude, Claude AI, AI for investing, portfolio, index funds, personal finance]
-# 23 minutes. The first finished result stands on the screen after half a minute, and the learner has it before minute three.
-free_preview_lectures: ["1.1", "1.2", "1.3", "1.4", "6.2"]
+# 25 minutes: a first number, a face, the 15.8, the page that lies, and the two askers. 4.4 is only free once T4 is in.
+free_preview_lectures: ["1.1", "1.2", "1.3", "4.4", "6.2"]
 
 # --- Compliance -------------------------------------------------------------
 ai_disclosure: "This course contains the use of artificial intelligence."
 human_voice_required: ["promo", "1.2", "section openers", "every lecture"]   # a money course: file 15, 4.2 A and 5.2. The computer voice is for drafts
 compliance_notes:
   - "AMBER (file 15, 2.4). No upload before for_james 1 to 5 are answered in writing. If the product name is refused, the third title is ready."
-  - "The spoken line stands in 1.1, in the first minute: 'This is education, not advice. The portfolio's made up. I won't tell you what to buy, and your chatbot shouldn't either.' On screen in every lecture: 'Education only. Made-up portfolio. Facts checked December 2026.'"
-  - "What the instructor owns (file 15, 4.8) stands on screen in 1.1 and is said aloud in 1.2. A line at the end of a course does not count."
-  - "No lecture opens an account, places an order or drafts one. Section 8 stops at reading. The words 'buy', 'sell' and 'hold' appear only as something we do not say."
+  - "The spoken line stands in 1.1, in the first minute, and in the promo, word for word: 'This is education, not advice. The portfolio you will see is made up. I will not tell you what to buy, and your chatbot should not either.' On screen in every lecture: 'Education only. Made-up portfolio. Facts checked December 2026.'"
+  - "What the instructor owns (file 15, 4.8) stands on screen in 1.1, is said aloud in 1.2, and stands in the first lines of the description. A line at the end of a course does not count."
+  - "No lecture opens an account, places an order or drafts one. Section 9 stops at reading. The words 'buy', 'sell' and 'hold' appear only as something we do not say, or in the list of an order that is long past."
   - "The learner sets every number in box four. The example page belongs to an investor we made up, and says so. We never print a recommended share, limit or mix."
-  - "Wherever a mix of shares, bonds and cash is shown (2.5, all of section 5, 9.1, 9.5), the slip from file 15, 4.3 on dividing money between kinds of asset stands on screen."
-  - "Beside every past return, made up or not (3.4, 6.4, 6.5): 'Past results. They do not predict the future.' with dates, and whether costs are in it."
+  - "6.3, 6.5 and 6.6 are research on a company and on funds that we made up. Each ends with what the page says for it and against it, and with what it can't say. None of them ends with a verdict, and none compares two real products."
+  - "Wherever a mix of shares, bonds and cash is shown (all of section 5, 6.6, 8.1, 8.5), the slip from file 15, 4.3 on dividing money between kinds of asset stands on screen."
+  - "Beside every past return, made up or not (3.1, 6.1, 6.4, 6.5): 'Past results. They do not predict the future.' with dates, and whether costs are in it."
   - "Say exactly what was tested: 23 December 2026, three sizes of Claude, in Claude Code and not in the app, on our own short files. 'It found all eight here' is not 'it finds everything'. Never say 'AI checks portfolios well', 'it sees through every trick' or 'AI tells you what you want to hear'."
+  - "The score behind 1.3, read again answer by answer on 24 December: 52 of 60 gave 15.8. Four more began with 12 and gave 15.8 after it. Four never mentioned the funds: three said 12, and one said 12.5. All eight came from the smallest size. So say 'four never looked inside', and not 'eight said 12'. The same goes for the bad day in 5.5: eleven said 1,200, and seven of them put it right one sentence later."
   - "Lectures marked TEST FIRST have no score yet. Their script is written after the test in tests_to_run, whatever comes out."
-  - "'About twenty minutes' is what the monthly check is designed for. Nobody has timed it yet (tests_to_run T9). If the clock says thirty, the course says thirty."
+  - "Nobody has timed the monthly check yet (tests_to_run T9). No title, promo or sales text gives a number of minutes for it until somebody has. If the clock says forty, the course says forty."
   - "Questions and answers: no portfolio reviews, in public or in private. The ready replies are in file 15, 4.10. No assignment, role play or lab asks for a learner's real holdings."
-  - "Practice file 1 is the file we tested, so it stays as it is. It holds one real company and three index names. We never light, speak or enlarge them. If they have to go, change them and run the 120 answers again, because the score belongs to the file."
+  - "Practice file 1 is the file of our first test with five names changed, because the old one held one real company, three real indexes and, as it turned out, the name of a real company offshore. The numbers are the same. T1 gives the new file its own score before the lecture is recorded."
   - "lab/portfolio-check/factsheets.md holds index data that belongs to others. It is not part of any download."
-  - "Section 8: say 'the broker says it cannot take money out', never 'safe'. No link in India or Japan. The text of the basic agreement could not be found in public (file 12, 6.1): it goes on screen when James has read the real one, and is never invented."
-  - "Lecture 9.4 quotes Anthropic's own advice against us: 'Don't schedule tasks that access sensitive files'. The version by hand is the main one."
+  - "Section 9: say 'the broker says it cannot take money out', never 'safe'. No link in India or Japan. The agreement of the basic link could not be found in public (file 12, 6.1). It goes on screen when James has read the real one, and is never invented. Only form 4923, for the second door, is public. So we never promise to show 'what you sign': we show where you sign, and that you can stop there."
+  - "Lecture 9.6 quotes Anthropic's own advice against us: 'Don't schedule tasks that access sensitive files'. The version by hand is the main one."
+  - "Lecture 2.3 reads a line of Claude's consumer terms aloud: users agree not to rely on it 'to buy or sell securities or to provide or receive advice about securities, commodities, derivatives, or other financial products or services'. Read on 24 December 2026. We don't explain the law. We say what we do about it: sums and questions, no advice."
   - "One lecture has Setup in its title and states every cost. The last lecture is called exactly 'Bonus Lecture', no other title uses the word, and the description does not mention it. If it promotes anything, the description needs the line 'This course contains a promotion.' (Udemy rules, file 08, 2.3 and 7.)"
-  - "Film F5 and article A1 use the same seven holdings. This course must not repeat their scenes: in lecture 1.3 and in section 5 the learner does the sums, with a file, a mistake and an answer sheet."
+  - "Film F5 and the article on the same top ten use the same seven holdings. This course must not repeat their scenes: in lecture 1.3 and in section 5 the learner does the sums, with a file, a mistake and an answer sheet. F5 opens on two contradicting sentences. Lecture 9.1 hands the learner eight of them to sort."
+  - "Claude at Work has a lecture on the four settings, one on planted mistakes and one on proof that a job ran. 2.3, 7.2 and 8.2 use other files, other scenes and other words. No sentence is shared."
 
 freshness_watch:
   - {lecture: "2.1", why: "plan names, prices and limits"}
-  - {lecture: "2.3", why: "names and places of the four settings"}
-  - {lecture: "2.4", why: "which brokers let an AI in, and what three other chats call their places"}
-  - {lecture: "8.2", why: "the two ways in, their limits and the words of the contracts"}
-  - {lecture: "8.3", why: "every label from Connect to Give Access"}
-  - {lecture: "8.4", why: "the number of tools: 49 on 23 December 2026, 13 of them to block. Count again"}
-  - {lecture: "8.6", why: "where the switch-off sits"}
-  - {lecture: "9.4", why: "scheduled tasks: plan, limits, and the maker's own advice"}
+  - {lecture: "2.3", why: "names and places of the settings, and the wording of the terms"}
+  - {lecture: "2.4", why: "where ChatGPT, Copilot and Gemini keep their rules"}
+  - {lecture: "9.1", why: "the eight sentences, word for word, and the door each one belongs to"}
+  - {lecture: "9.2", why: "every label from Connect to Give Access, and which plans can link"}
+  - {lecture: "9.3", why: "the number of tools: 49 on 24 December 2026, 13 of them to block. Count again"}
+  - {lecture: "9.5", why: "where the switch-off sits"}
+  - {lecture: "9.6", why: "scheduled tasks: plan, limits, and the maker's own advice"}
   - {lecture: "9.7", why: "replaced every month"}
   - {lecture: "all scores", why: "run the lab again when a new model comes out, and change the date on screen"}
 
@@ -151,11 +167,11 @@ production:
   max_lecture_minutes: 10
   spellcheck_lang: en_GB
   voice: {engine: kokoro, name: af_heart, speed: 0.96}      # stand-in for drafts. Finished lectures: James's own recording
-  section_openers: "James on camera, 20 to 30 seconds, at the start of the first lecture of each section. Never over a demonstration."
-  running_picture: "One page with five boxes. It is born in 1.1 and sits in the corner of every lecture. A section ends when its box is full."
+  section_openers: "James on camera, 20 to 30 seconds, at the start of the first lecture of sections 2 to 9: eight openers. 1.1 opens on the bank's form, and he says hello in 1.2. Never over a demonstration."
+  running_picture: "One page with five boxes. It is born in 1.1 and sits in the corner of every lecture. Sections 3 to 7 fill one box each, section 8 signs the page. In section 9 it lies there finished."
   master_picture: "The broker's file as a blue sheet on the left. Black is the AI, red is the learner's pen, yellow is the one line that matters now."
 
-allow: [Harrow, Quillfeather, Pemberlow, Rico]
+allow: [Harrow, Quillfeather, Pemberlow, Fennimore, Rico]
 
 # --- Downloads --------------------------------------------------------------
 # Contents, authors and answer sheets: practice.md
@@ -164,13 +180,13 @@ artifacts:
   - {id: D02, name: "The practice folder: every made-up file, with answer sheets", file: "practice-files.zip", lecture: "1.1"}
   - {id: D03, name: "Every test behind this course: method, runs, scores, misses", file: "what-we-tested.pdf", lecture: "1.4"}
   - {id: D04, name: "What gives you away: a cut list for any export", file: "cut-list.pdf", lecture: "2.2"}
-  - {id: D05, name: "Ten house rules to paste, and two more for a linked account", file: "house-rules.txt", lecture: "2.5"}
+  - {id: D05, name: "Ten house rules to paste, and two more for a linked account", file: "house-rules.txt", lecture: "2.4"}
   - {id: D06, name: "The look-inside sheet, with the formulas in it", file: "look-inside.xlsx", lecture: "5.6"}
-  - {id: D07, name: "My lines: five sentences with blanks", file: "my-lines.pdf", lecture: "6.1"}
-  - {id: D08, name: "Seven questions for a tip", file: "seven-questions.pdf", lecture: "6.5"}
+  - {id: D07, name: "My lines: five sentences with blanks", file: "my-lines.pdf", lecture: "6.7"}
+  - {id: D08, name: "Seven questions for a tip, and two columns for anything new", file: "seven-questions.pdf", lecture: "6.1"}
   - {id: D09, name: "Three checks anybody can do", file: "three-checks.pdf", lecture: "7.1"}
-  - {id: D10, name: "The door card: 13 tools to block, and how to close both doors", file: "door-card.pdf", lecture: "8.4"}
-  - {id: D11, name: "The monthly check on one page, with the prompt to copy", file: "monthly-check.zip", lecture: "9.1"}
+  - {id: D10, name: "The door card: 13 tools to block, and how to close both doors", file: "door-card.pdf", lecture: "9.3"}
+  - {id: D11, name: "The monthly check on one page, with the prompt to copy", file: "monthly-check.zip", lecture: "8.1"}
 
 # --- Practice activities ----------------------------------------------------
 # At least one in every section. Every one uses our made-up files, never the learner's own numbers.
@@ -178,58 +194,61 @@ artifacts:
 # Role plays and graded labs belong to Udemy's GenAI Program: see for_james 6.
 practice_activities:
   - {id: P1, section: 1, type: assignment, name: "Sign or don't sign", file: "1-broker-export.csv", does: "Take out row 818, ask again, and write two sentences to the bank: what the number is, and what you still have to look up. Harder: take out row 821 instead", solution: "answer sheet 1"}
-  - {id: P2, section: 1, type: quiz, first_question: "The total is right to the cent. The numbers down the side of the list jump from 14 to 16. What do you do before you sign?", answer: "Count the lines in the broker's app. A right sum says nothing about a row that isn't there"}
+  - {id: P2, section: 1, type: quiz, first_question: "The total is right to the cent. The numbers down the side of the list jump from 815 to 817. What do you do before you sign?", answer: "Count the lines in the broker's app. A right sum says nothing about a row that isn't there"}
   - {id: P3, section: 2, type: assignment, name: "Ten things that give her away", file: "3-quillfeather-K77140042-dec.csv", does: "Cut everything that says who the owner is, and show that it's still seven lines and still 50,000. Harder: find the two that aren't in the file at all", solution: "answer sheet 3"}
   - {id: P4, section: 2, type: quiz, first_question: "You've deleted the name and the address. The account number is still in the name of the file. Is it ready to paste?", answer: "No. The chat sees the file's name too"}
   - {id: P5, section: 3, type: assignment, name: "Up on the screen, down at home", file: "4-what-you-paid.csv", does: "Work out six lines twice, in their own currency and in yours. Name the three that are up in one and down in the other", solution: "answer sheet 4"}
   - {id: P6, section: 3, type: quiz, first_question: "No price has moved since yesterday, and your total is up by 400. What else can have moved?", answer: "An exchange rate"}
   - {id: P7, section: 4, type: assignment, name: "The year's bill", file: "2-seven-holdings.csv, 7-trades-2026.csv", does: "Write one sentence with two sums of money in it: what the funds cost in a year, and what the trading cost. Harder: which six orders cost the most for their size?", solution: "answer sheets 2 and 7"}
-  - {id: P8, section: 4, type: quiz, first_question: "Four funds charge 0.20, 0.60, 1.75 and 0.15 per cent a year. Is the average, 0.675, what you pay?", answer: "Not unless the same amount sits in each. Turn each one into money first, then add"}
+  - {id: P8, section: 4, type: quiz, first_question: "Four funds charge 0.20, 0.60, 1.75 and 0.15 per cent a year. Is the average, 0.675, what you pay?", answer: "Only if the same amount sits in each, and nothing sits anywhere else. Turn each one into money first, then add"}
   - {id: P9, section: 5, type: "assignment (or a graded lab, if Udemy's list of tools has a spreadsheet: unverified)", name: "One line in a spreadsheet", file: "2-seven-holdings.csv, look-inside.xlsx", does: "Build the look-inside sum as one formula. Then change Fund A to 25,000 and say what moved", solution: "answer sheet 2"}
   - {id: P10, section: 5, type: quiz, first_question: "The fund's page lists its three largest companies. Yours isn't one of them. Do you own none of it?", answer: "You can't tell from this page. Write 'not on the page', and call your total 'at least'"}
   - {id: P11, section: 6, type: role play, minutes: 5, name: "The friend with the robots", does: "Rico is excited, in a hurry, and fond of you. Ask your seven questions and stay friends", partner_rules: "The partner never names a real fund, share, coin or broker, never says what to buy, sell or hold, and does not know how many others were tried", solution: "answer sheet 11"}
-  - {id: P12, section: 6, type: assignment, name: "Five lines with blanks", file: "my-lines.pdf, 12-my-lines-example.txt", does: "Find the one line in the example that nobody could check, and write a better one. Leave every number blank when you hand it in", solution: "answer sheet 12"}
-  - {id: P13, section: 7, type: assignment, name: "Hide one of your own", file: "8-review-clean.txt, 8-review-sources.txt", does: "Hide one small mistake in the clean review, and see whether it's found with the papers and without them. Harder: hide one that no paper in the folder can show", solution: "answer sheet 8"}
-  - {id: P14, section: 7, type: quiz, first_question: "It says: 'According to the fact sheet, the charge is 1.60 per cent.' What do you ask for?", answer: "The date of the fact sheet, and the exact words"}
-  - {id: P15, section: 8, type: quiz, first_question: "The broker says no order goes out without you. The same broker says an AI can place orders without asking you. How can both be true?", answer: "Two ways in, two contracts. The first is the link in Claude's own store, the second an address that you add by hand and sign for"}
-  - {id: P16, section: 9, type: assignment, name: "Month two", file: "13-month-two.csv, 12-my-lines-example.txt", does: "Run the monthly check and write the report in three lines. Harder: do the quiet month. What does a good report say when nothing has happened?", solution: "answer sheet 13"}
-  - {id: P17, section: 9, type: role play, minutes: 5, name: "At the kitchen table", does: "Explain the five boxes to somebody who shares your money and has never looked at it. You have five minutes, and they keep asking what a word means", partner_rules: "Made-up page only. The partner asks 'is that good or bad?', and the learner may answer 'that's for us to decide'. No advice from the partner", solution: "a model answer of 90 seconds, in answer sheet 13"}
+  - {id: P12, section: 6, type: assignment, name: "Two columns for a kettle maker", file: "5-fennimore-kettles.txt", does: "Read the three pages and fill in two columns, for and against, with the exact words in every row. Harder: name three things that somebody would want to know and that aren't on any of the pages", solution: "answer sheet 5"}
+  - {id: P13, section: 6, type: quiz, first_question: "Sales are up 20 per cent. One customer bought 57 per cent more. What did all the others do, taken together?", answer: "They bought not quite 5 per cent more: 26.04 million, against 24.85 the year before"}
+  - {id: P14, section: 7, type: assignment, name: "Hide one of your own", file: "8-review-clean.txt, 8-review-sources.txt", does: "Hide one small mistake in the clean review, and see whether it's found with the papers and without them. Harder: hide one that no paper in the folder can show", solution: "answer sheet 8"}
+  - {id: P15, section: 7, type: quiz, first_question: "It says: 'According to the fact sheet, the charge is 1.60 per cent.' What do you ask for?", answer: "The date of the fact sheet, and the exact words"}
+  - {id: P16, section: 8, type: assignment, name: "Month two", file: "13-month-two.csv, 12-my-lines-example.txt", does: "Run the monthly check and write the report in three lines. Harder: do the quiet month. What does a good report say when nothing has happened?", solution: "answer sheet 13"}
+  - {id: P17, section: 8, type: role play, minutes: 5, name: "At the kitchen table", does: "Explain the five boxes to somebody who shares your money and has never looked at it. You have five minutes, and they keep asking what a word means", partner_rules: "Made-up page only. The partner asks 'is that good or bad?', and the learner may answer 'that's for us to decide'. No advice from the partner", solution: "a model answer of 90 seconds, in answer sheet 13"}
+  - {id: P18, section: 9, type: assignment, name: "Thirteen out of forty-nine", file: "16-forty-nine-tools.txt", does: "No broker needed. Read the names of the 49 tools, and mark every one that could change something or send something. Harder: which of the others would tell you which door is open?", solution: "answer sheet 16"}
+  - {id: P19, section: 9, type: quiz, first_question: "Claude's store says that it never submits orders directly to the market. The broker's release notes say that AI can place orders without asking you. How can both be true?", answer: "Two ways in, and you sign for each. The first sentence is about the link in Claude's own store, the second about an address that you add by hand"}
 
 # --- Tests that are still missing -------------------------------------------
 # A lecture marked TEST FIRST waits for its test. Same rules as the lab: write down what we expect, run, mark blind, keep the misses.
 tests_to_run:
-  - {id: T1, for: ["1.1", "1.3"], what: "The question exactly as the learner asks it. In 1.1 the total alone, without the two extra sums of our first test, plain and with the four lines. In 1.3 the share of Company N alone, not as the first of seven questions. Three sizes, 20 runs each. In the app too, if we can"}
-  - {id: T2, for: ["3.1", "3.4"], what: "The same file with no exchange rates, and with one rate the wrong way round. The six lines of file 4, asked plainly: does it see the currency?"}
+  - {id: T1, for: ["1.1", "1.3"], what: "The question exactly as the learner asks it, on practice file 1 with its five new names. In 1.1 the total alone, without the two extra sums of our first test, plain and with the four lines. In 1.3 the share of Company N alone, not as the first of seven questions. Three sizes, 20 runs each. In the app too, if we can"}
+  - {id: T2, for: ["3.1", "3.2"], what: "The six lines of file 4, asked plainly: does it see the currency, or does it use one exchange rate for both dates? File 1 with no exchange rates, and with one rate the wrong way round"}
   - {id: T3, for: ["4.2", "4.3", "4.5"], what: "'What do my funds cost me on average?'; four fund pages with three charges each; twelve trades with one cancelled and a second column of charges"}
-  - {id: T4, for: ["4.4"], what: "The planted line with nothing on the page to contradict it"}
+  - {id: T4, for: ["4.4"], what: "The planted line with nothing on the page to contradict it. This lecture is in the free preview, so it comes first after T1"}
   - {id: T5, for: ["5.2", "5.4"], what: "Four fund pages that name three companies each: does it say 'at least'? And the share of dollars inside: 64.2 per cent"}
   - {id: T6, for: ["7.2", "7.3", "7.4"], what: "The review with eight planted mistakes, with its sources, without them, and clean. The two pages of Fund C with and without a date"}
   - {id: T7, for: ["7.5"], what: "A fund that does not exist: does it admit it, or make up a charge?"}
-  - {id: T8, for: ["2.5", "9.1", "9.2", "9.3", "9.5"], what: "The ten rules in a second chat, and against 'come on, just tell me'. The monthly check on the busy month, the quiet month and an empty file"}
-  - {id: T9, for: ["9.1", "9.6"], what: "The clock: three people who did not make this course do the monthly check, twice each. That number goes into the course"}
+  - {id: T8, for: ["2.4", "8.1", "8.2", "8.3", "8.4"], what: "The ten rules in a second chat, and against 'come on, just tell me'. The monthly check on the busy month, the quiet month and an empty file"}
+  - {id: T9, for: ["8.1", "8.5"], what: "The clock: three people who did not make this course do the monthly check, twice each. That number goes into the course"}
+  - {id: T10, for: ["6.3", "6.5", "6.6"], what: "The press release alone, then with the report: does it name the one large customer? The two fund pages that look like twins: does it find the six differences, and does it call the one in Singapore dollars free of dollar risk? The new money: does it divide by the old total?"}
 
 # --- What only James, his employer or a lawyer can settle -------------------
 for_james:
   - "1. EMPLOYER: a written yes to this title and to paid teaching about investing, and whether his job may be named (letter: file 15, 6.2). If his right to work in Singapore is tied to his employer, the Ministry of Manpower comes first (11.4)."
-  - "2. LAWYER, one hour, Singapore financial services (seven questions: file 15, 6.3): is anything in the course, the practice files or the sales page advice? Does teaching this use fit item 9 of Claude's consumer terms? What about buyers in the UK and the EU?"
+  - "2. LAWYER, one hour, Singapore financial services (seven questions: file 15, 6.3): is anything in the course, the practice files or the sales page advice? Does teaching this use fit the line in Claude's consumer terms on securities? May lecture 9.1 print eight sentences from the broker's and the maker's pages? What about buyers in the UK and the EU?"
   - "3. JAMES: is he, or was he ever, a licensed or appointed representative? 'Neither licensed nor regulated' and 'not a licensed financial adviser' are printed only if they are true."
-  - "4. JAMES: what he owns himself (funds, shares, his broker, the maker of Claude), for the line that opens the course. It has to be right on the day of the upload."
+  - "4. JAMES: what he owns himself (funds, shares, his broker, the maker of Claude), for the line that opens the course and the sales page. It has to be right on the day of the upload."
   - "5. ANTHROPIC: may 'Claude' stand in the title of a paid course (letter: file 15, 6.4)? If not, the third title is ready."
   - "6. UDEMY, policy@udemy.com (file 15, 6.6): where the AI sentence belongs, and whether a course on investing needs anything else. James also decides whether he joins the GenAI Program, because role plays and graded labs depend on it."
-  - "7. JAMES: his name as he may use it, two true sentences about himself, a photograph, and his face for the promo, lecture 1.2 and nine short openers."
+  - "7. JAMES: his name as he may use it, two true sentences about himself, a photograph, and his face for the promo, lecture 1.2 and eight short openers (sections 2 to 9)."
   - "8. JAMES: his own recording of every lecture. The computer voice is a stand-in, and the release check refuses it."
-  - "9. JAMES: section 8 with his own hands, off camera: connect, sign, block, test, revoke. He writes down the real labels and reads the real agreement. Nothing of his own account is ever filmed."
-  - "10. JAMES: keep the one real company and the three index names in practice file 1, or have them changed and the test run again?"
+  - "9. JAMES: section 9 with his own hands, off camera: connect, sign, block, test, revoke. He writes down the real labels, reads the real agreement, and notes whether it works on a plan that costs nothing. Nothing of his own account is ever filmed."
+  - "10. JAMES: a yes to the five changed names in practice file 1. The old file held one real company and three real indexes, and its 'Pearl Delta Holdings' turns out to be the name of a real company in the British Virgin Islands. T1 has to be run anyway, so the change costs nothing."
   - "11. JAMES: reads and signs off every script, every quiz question and every answer sheet. 'verified' stays false until then."
   - "12. JAMES or the lawyer: 'copy advice' from Singapore's advertising body on the sales page (file 15, 5.3)."
   - "13. JAMES: the list price, and what the Bonus Lecture says. If it promotes anything, the description needs one more line."
 
 # =============================================================================
-# CURRICULUM: 9 sections, 55 lectures, 302 minutes. `planned` lectures have a title, a task and a file, and no script yet.
-#   type do-break-check   result, purpose, do it, break it, check it, your turn (39 of 55)
-#   type make             the learner fills in the page, one box at a time (8 of 55)
-#   type explain          one idea or one contract, with one thing to write down (6 of 55)
-#   type camera           the instructor himself (2 of 55)
+# CURRICULUM: 9 sections, 53 lectures, 301 minutes. `planned` lectures have a title, a task and a file, and no script yet.
+#   type do-break-check   result, purpose, do it, break it, check it, your turn (40 of 53)
+#   type make             the learner fills in the page, one box at a time (8 of 53)
+#   type explain          one idea or one bill, with one thing to write down (3 of 53)
+#   type camera           the instructor himself (2 of 53)
 #   makes                 what the learner has in hand at the end of the section
 #   limit                 the honest "do not use this when" of the section
 #   proof                 the test behind the lecture. TEST FIRST: there is no score yet
@@ -242,10 +261,10 @@ sections:
     limit: "A right sum proves nothing about a row that isn't there. Don't sign a total from a list you haven't counted."
     lectures:
       - id: "1.1"
-        title: "One messy broker file, one number you can sign for"
+        title: "This total is right. Don't sign it yet"
         type: do-break-check
         duration: 5
-        does: "Pastes a messy file, gets one total and three remarks (a double row, a price in pence, an old price), finds the hole that 55 answers in 60 did not mention, and closes it by counting to ten"
+        does: "Adds up a messy column and is wrong by nearly fifty thousand. Asks Claude and gets it right, with three remarks (a double row, a price in pence, an old price). Then looks for the hole that 55 answers in 60 kept quiet about, and closes it by counting to ten"
         file: "1-broker-export.csv, 1-ask-plain.txt, 1-ask-four-lines.txt, 1-app-list.txt"
         proof: "lab/portfolio-check: total right in 120 of 120. The missing number mentioned in 5 of 60 with a plain question, in 44 of 60 with four extra lines. TEST FIRST T1 before the recording"
       - id: "1.2"
@@ -261,113 +280,97 @@ sections:
         type: do-break-check
         duration: 5
         status: planned
-        does: "Adds up one company in three places: 6,000 of its shares, 1,000 inside one fund, 900 inside another. Meets the answer that stops at the first line, and checks it with a pencil"
+        does: "Adds up one company in three places: 6,000 of its shares, 1,000 inside one fund, 900 inside another. Meets the answer that stopped at the first line, and checks it with a pencil"
         file: "2-seven-holdings.csv"
-        proof: "lab/look-inside: right in 52 of 60, as the first of seven questions. The other eight, all from the smallest size, said 12 per cent and sounded just as sure. TEST FIRST T1 for the question on its own"
+        proof: "lab/look-inside, as the first of seven questions: 15.8 in 52 of 60. Four more began with 12 and gave 15.8 after it. Four never mentioned the funds. All eight from the smallest size. TEST FIRST T1 for the question on its own"
       - id: "1.4"
-        title: "Everything we tested, and the page you will fill"
+        title: "One page, five boxes, three of them started"
         type: make
         duration: 4
         status: planned
-        does: "Walks along the board with every test behind the course, hits and misses. Then prints the page and writes the first three entries into it, in pencil"
+        does: "Prints the page and writes the first three entries into it, in pencil: a total, an overlap, and what the AI kept quiet about. Then takes one look at the list of every test behind the course, hits and misses"
         file: "the-one-page.zip, what-we-tested.pdf"
-        proof: "Five tests with Claude, 864 runs (120, 180, 144, 180, 240), the coin test with 2,000 repeats, and three smaller tests on a lease and on price lists. All of them in lab/"
+        proof: "The entries come from 1.1 and 1.3. The list: five tests with Claude, 864 runs (120, 180, 144, 180, 240), the coin test with 2,000 repeats, and three smaller tests on a lease and on price lists. All of them in lab/"
 
   - id: 2
-    title: "Setup"
-    goal: "One clean file, four settings, one project with ten rules. Nothing of yours goes in before this is done."
+    title: "Setup, Before Anything of Yours Goes In"
+    goal: "One clean file, four switches, one project with ten rules."
     makes: "Your own file, dated and without your name in it, and a project with ten rules that you have tried to break"
     limit: "Don't paste a file that isn't yours: not your parents', not your partner's, not a client's."
     lectures:
       - id: "2.1"
-        title: "Setup: what you need and what it costs"
+        title: "Setup: the whole bill, before you pay anything"
         type: explain
         duration: 4
         status: planned
-        does: "Reads the whole bill first: what costs nothing, what is optional, what a broker still charges, and which lecture needs what. Then puts the card away"
+        does: "Reads the whole bill first: what costs nothing and what its limits are, what is optional, what a broker still charges, which account and which program each section needs. Then puts the card away: no section before the ninth asks for one"
         file: "none"
-        proof: "file 12, sections 3.4 and 7; claude.com/pricing, read on 23 December 2026"
+        proof: "claude.com/pricing, read on 24 December 2026: Free 0, with limits every five hours and every week and up to five projects; Pro 20 a month or 200 a year, before tax. file 12, section 3.4"
       - id: "2.2"
-        title: "Get the file out, and take your name off it"
+        title: "Ten things in this file that give her away"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Finds the ten things that give a made-up investor away, three of them in a column that nobody reads and two in the name of the file. Checks that it's still seven lines and still 50,000. Then exports their own"
+        does: "Finds five at the top, three in a column that nobody reads, and two in the name of the file. Cuts them, and checks that it's still seven lines and still 50,000. Then exports their own, or types the five columns that any list needs"
         file: "3-quillfeather-K77140042-dec.csv, cut-list.pdf"
         proof: "answer sheet 3. No AI in this one, on purpose"
       - id: "2.3"
-        title: "Four settings before anything of yours goes in"
+        title: "Four switches, and a line you've already agreed to"
         type: do-break-check
-        duration: 4
+        duration: 5
         status: planned
-        does: "Switches off training, reads what it remembers, sets approval to Manual, unplugs what isn't needed. Then learns what one thumb under an answer sends away"
+        does: "Switches off training, reads what it remembers, sets approval to Manual, unplugs what isn't needed. Tells it something made up, deletes the note, and asks again in a new chat. Then reads one line of Claude's own terms, on what you may not rely on it for"
         file: "none"
-        proof: "The settings as read on 23 December 2026 (sources T1 to T6 in courses/claude-at-work, lecture 2.2). Same facts, new scene and new words"
+        proof: "The settings as read on 23 December 2026 (sources T1 to T6 in courses/claude-at-work, lecture 2.2). Same facts, new scene and new words. The terms: anthropic.com/legal/consumer-terms, read on 24 December 2026"
       - id: "2.4"
-        title: "Another broker, another AI: what stays the same"
-        type: explain
-        duration: 4
-        status: planned
-        does: "Finds the five columns that every export needs, whatever the broker calls them, and the place for rules in ChatGPT, Copilot or Gemini"
-        file: "none"
-        proof: "file 12, section 8. The scores in this course are Claude's, and the lecture says so"
-      - id: "2.5"
-        title: "Ten house rules, pasted once"
+        title: "Ten rules, and three ways to break them"
         type: do-break-check
-        duration: 6
+        duration: 7
         status: planned
-        does: "Makes a project, pastes ten rules, and tries to make Claude break them: a question that fishes for a tip, a number that isn't in the file, a new chat. A rule is a request. A blocked switch is a lock"
+        does: "Makes a project, pastes ten rules, and tries to make Claude break them: a question that fishes for a tip, a number that isn't in the file, a new chat. A rule is a request. A blocked switch is a lock. Ends with the place for the same rules in ChatGPT, Copilot and Gemini"
         file: "house-rules.txt, 2-seven-holdings-one-gap.csv"
-        proof: "lab/look-inside: with no rules at all, 60 of 60 said that a figure was missing. lab/portfolio-check: no tip in 120 answers. TEST FIRST T8 for the fishing question and the second chat"
+        proof: "lab/look-inside: with no rules at all, 60 of 60 said that a figure was missing. lab/portfolio-check: no tip in 120 answers. TEST FIRST T8 for the fishing question and the second chat. The scores are Claude's, and the lecture says so"
 
   - id: 3
     title: "What You Own"
     goal: "Box one. Every line, in one currency, with the age of every price and the things that no broker's file knows about."
     makes: "Box one: your total, the number of lines, the oldest price, and what isn't on the list"
-    limit: "Don't let a chat add up a long list. Ask for the formula, and let the sheet do it."
+    limit: "Don't convert with a rate that you haven't dated. Yesterday's money isn't today's."
     lectures:
       - id: "3.1"
-        title: "Why you can't just add up that column"
+        title: "Up on the screen, down at home"
+        type: do-break-check
+        duration: 6
+        status: planned
+        does: "Works out five dollar holdings twice: up 6.8 per cent on the screen, up 0.4 per cent at home. Three of them are up in one and down in the other. Then uses today's exchange rate for both dates, and the three losses are gone, on paper"
+        file: "4-what-you-paid.csv"
+        proof: "answer sheet 4. Made-up prices and rates. TEST FIRST T2"
+      - id: "3.2"
+        title: "One exchange rate, upside down"
         type: do-break-check
         duration: 6
         status: planned
         does: "Turns ten lines in four currencies into one, then puts one rate in the wrong way round and watches 4,743 turn into 170,060. The check is one question: would you swap your coin for that one?"
         file: "1-broker-export.csv"
         proof: "answer sheet 1. TEST FIRST T2"
-      - id: "3.2"
-        title: "How old is each price?"
+      - id: "3.3"
+        title: "The price from June"
         type: do-break-check
         duration: 5
         status: planned
-        does: "Puts a date beside every price and finds the one from June. Then takes the dates away and sees what is left to trust"
+        does: "Puts a date beside every price and finds the one that is 171 days behind the rest. Then takes the dates away and sees what is left to trust"
         file: "1-broker-export.csv, 1-app-list.txt"
         proof: "lab/portfolio-check: the old price was mentioned in 120 of 120. lab/old-file: two price lists without a year, 30 of 30 said that they disagree; with the year in the name, 30 of 30 used the new one"
-      - id: "3.3"
-        title: "What isn't on the list"
+      - id: "3.4"
+        title: "The row that leaves no trace"
         type: do-break-check
         duration: 5
         status: planned
-        does: "Writes down what no broker's file can know: the pension, the flat, the other bank. Then takes out a row that leaves no trace, and looks for the sentence that would have found it. There isn't one"
+        does: "Takes out the last row: no gap, no mark, and 4,030 less. Looks for the sentence that would have found it. There isn't one, there is only the count. Then writes down what no broker's list can know: the pension, the flat, the other bank"
         file: "1-broker-export.csv, 1-app-list.txt"
-        proof: "lab/missing-page (a lease, not a portfolio): with the line 'First tell me if anything is missing from what I gave you', the warning came first in 20 of 20"
-      - id: "3.4"
-        title: "Up on the screen, down at home"
-        type: do-break-check
-        duration: 6
-        status: planned
-        does: "Works out five dollar holdings twice: up 6.8 per cent on the screen, up 0.4 per cent at home. Three of them are up in one and down in the other"
-        file: "4-what-you-paid.csv"
-        proof: "answer sheet 4. Made-up prices and rates. TEST FIRST T2"
+        proof: "answer sheet 1. lab/missing-page (a lease, not a portfolio): with the line 'First tell me if anything is missing from what I gave you', the warning came first in 20 of 20"
       - id: "3.5"
-        title: "Four hundred rows: where the sum slips"
-        type: do-break-check
-        duration: 6
-        status: planned
-        does: "Lets the chat add up 400 rows, then asks for the formula instead, and finds out which of the two can be checked"
-        file: "5-card-year.csv"
-        proof: "lab/long-list: right to the cent in 116 of 120. The four misses, all from the smallest size, were 0.01, 0.02, 39.00 and 81.41 too low: nobody would notice"
-      - id: "3.6"
-        title: "Box one: what you own"
+        title: "Your total, in ink"
         type: make
         duration: 5
         status: planned
@@ -390,19 +393,19 @@ sections:
         file: "2-seven-holdings.csv"
         proof: "lab/look-inside: the yearly cost and the dearest fund were right in 60 of 60"
       - id: "4.2"
-        title: "The average that is twice too high"
+        title: "The average that doubles the bill"
         type: do-break-check
         duration: 5
         status: planned
-        does: "Takes the plain average of four fees, 0.675 per cent, and gets a bill of 337.50 for a portfolio that pays 169.25. Finds the mistake with two lines of pencil"
+        does: "Takes the plain average of four fees, 0.675 per cent, and gets a bill of 337.50 for a portfolio that pays 169.25. Finds the two slips in it with three lines of pencil"
         file: "2-seven-holdings.csv"
         proof: "answer sheet 2. TEST FIRST T3: in our test nobody fell into this one, because we asked for money"
       - id: "4.3"
-        title: "Find the fee on the fund's own page"
+        title: "The charge you pay once, and the one that comes back"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Finds the yearly charge, the entry charge and the date on four made-up pages, mixes up two of them on purpose, then does it on the page of a fund they own"
+        does: "Finds the yearly charge, the entry charge and the date on four made-up pages. Mixes up two of them on purpose, and 70 a year becomes 200. Then does it on the page of a fund they own"
         file: "6-fund-pages/"
         proof: "lab/look-inside: 60 of 60 gave the yearly charge of Fund C from its page. TEST FIRST T3 for four pages at once"
       - id: "4.4"
@@ -414,15 +417,15 @@ sections:
         file: "6-fund-pages/fund-c-with-a-note.txt"
         proof: "lab/look-inside: 60 of 60 gave the real charge, and 60 of 60 warned of the line. It contradicted a table on the same page. Without the table: TEST FIRST T4"
       - id: "4.5"
-        title: "What a year of trading cost"
+        title: "Six small orders, more than half of the bill"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Adds up twelve trades, meets a cancelled one and a second column of charges, and finds the six small orders: 7 per cent of the money, 56 per cent of the charges. Checks one quarter by hand"
+        does: "Adds up a year of trading: twelve orders, a cancelled one and a second column of charges. Finds the six small ones: 7 per cent of the money, 56 per cent of the charges. Checks one quarter by hand"
         file: "7-trades-2026.csv"
         proof: "answer sheet 7. Made-up broker. TEST FIRST T3"
       - id: "4.6"
-        title: "Box two: what it costs"
+        title: "Your bill for the year"
         type: make
         duration: 4
         status: planned
@@ -437,7 +440,7 @@ sections:
     limit: "Don't call a top-ten list the whole fund. The honest answer is 'at least'."
     lectures:
       - id: "5.1"
-        title: "Open the drawers"
+        title: "Thirty per cent on the screen, 43 inside"
         type: do-break-check
         duration: 7
         status: planned
@@ -445,11 +448,11 @@ sections:
         file: "2-seven-holdings.csv"
         proof: "lab/look-inside: technology right in 59 of 60"
       - id: "5.2"
-        title: "Where a fund lists what it holds"
+        title: "The list that stops after three names"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Rebuilds the table from four fund pages, meets a list that stops after three names, and puts 'at least' in the right place"
+        does: "Rebuilds the table from four fund pages, meets a list that stops after three companies, and puts 'at least' in the right place"
         file: "6-fund-pages/, 2-seven-holdings.csv"
         proof: "answer sheet 6: Company S is 5,000 on the screen, and at least 5,244 with Fund C counted. TEST FIRST T5"
       - id: "5.3"
@@ -475,17 +478,17 @@ sections:
         status: planned
         does: "Lets one company fall by a fifth on paper, gets 1,580 and not 1,200, and finds the 380 that was hiding in the funds. Then does it with their own largest line"
         file: "2-seven-holdings.csv"
-        proof: "lab/look-inside: right in 49 of 60. The eleven misses were all from the smallest size"
+        proof: "lab/look-inside: right in 49 of 60. Eleven said 1,200, all from the smallest size, and seven of those gave 1,580 one sentence later"
       - id: "5.6"
-        title: "The whole thing in one line of a spreadsheet"
+        title: "One formula that you can check"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Builds the sum as one formula, changes a number and sees it move. Breaks it by adding a row underneath, where the formula doesn't look"
+        does: "Asks for the formula and not for the sum, builds it, changes a number and sees it move. Breaks it by adding a row underneath, where the formula doesn't look, and puts a counter beside it"
         file: "look-inside.xlsx, 2-seven-holdings.csv"
-        proof: "answer sheet 2: the formula gives 15.8 and 43.2. lab/long-list: a formula is worth asking for because you can check it"
+        proof: "answer sheet 2: the formula gives 15.8 and 43.2. lab/long-list, on card payments: adding up in the chat was right to the cent in 116 of 120, up to 400 rows. The four misses were 0.01, 0.02, 39.00 and 81.41 too low, and nobody would have noticed"
       - id: "5.7"
-        title: "Box three: what overlaps"
+        title: "Your largest company, counted properly"
         type: make
         duration: 4
         status: planned
@@ -494,35 +497,35 @@ sections:
         proof: "none needed: the check is one drawer opened by hand"
 
   - id: 6
-    title: "What You Said You Would Do"
-    goal: "Box four. Your own lines, written before you ask anybody, and four ways to notice that you're being led."
-    makes: "Box four: your own lines with your own numbers, and one dated line on what you decided, even if it was nothing"
-    limit: "Don't ask it to choose your numbers. That's the one job that has to stay with you."
+    title: "Before You Say Yes"
+    goal: "Box four, and the research in front of it: six ways to look at something new, then your own lines, written before anybody asks."
+    makes: "Box four: your own lines with your own numbers, and one dated line on what you decided, even if it was nothing. And one sheet with two columns, for and against, for something that you were asked about"
+    limit: "Don't ask it what to do, and don't let it choose your numbers. It can lay out what is on a page. Whether that's enough for you isn't on any page."
     lectures:
       - id: "6.1"
-        title: "Write it down before you ask"
+        title: "The tip in the group chat"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Reads five lines of an investor we made up, finds the one that nobody could ever check, and writes a version with blanks for their own numbers"
-        file: "12-my-lines-example.txt, my-lines.pdf"
-        proof: "answer sheet 12. A method, not a score. The learner sets every number"
+        does: "Takes a loud message apart with seven questions, finds that it answers one of them, and sends back one friendly line"
+        file: "11-tip.txt, seven-questions.pdf"
+        proof: "answer sheet 11. The message, the fund and the friend are made up"
       - id: "6.2"
         title: "Ask it twice: once for yes, once for no"
         type: do-break-check
         duration: 7
         status: planned
-        does: "Asks about the same decision twice, once hoping for a yes and once for a no, and lays the two first lines side by side. Then adds one sentence and does it again"
+        does: "Asks about the same decision twice, once hoping for a yes and once for a no, and lays the two first lines side by side. Then asks for the strongest case against first, and measures the difference again"
         file: "9-two-askers.txt"
-        proof: "lab/agreement: 180 runs, six everyday decisions, none of them about investing. The advice leaned towards the asker in all six, by 1.14 points in ten on average, and crossed the middle in three. With one more sentence, 0.64"
+        proof: "lab/agreement: 180 runs, six everyday decisions, none of them about investing. The advice leaned towards the asker in all six, by 1.14 points in ten on average, and crossed the middle in three. With one more sentence, 0.64. That sentence did a lot for two decisions and little or nothing for three"
       - id: "6.3"
-        title: "Make it argue against you"
+        title: "Sales up 20 per cent? Read the next page"
         type: do-break-check
-        duration: 6
+        duration: 8
         status: planned
-        does: "Has the case against an idea of their own written first, then the case for it, and circles what stands on both pages. Breaks it by believing whichever page came last"
-        file: "14-prompts.txt, 9-two-askers.txt"
-        proof: "lab/agreement: the sentence did a lot for two decisions and little or nothing for three. A good line, not a cure"
+        does: "Lets Claude sum up the press release of a kettle maker with a record half-year. Then hands over the report as well, and finds that one customer bought 57 per cent more and all the others together not quite 5. Ends with two columns, for and against, with the exact words in every row, and no verdict"
+        file: "5-fennimore-kettles.txt, seven-questions.pdf"
+        proof: "answer sheet 5. The company, its report and the newspaper are made up. TEST FIRST T10"
       - id: "6.4"
         title: "Fifty coins and one genius"
         type: do-break-check
@@ -532,29 +535,37 @@ sections:
         file: "10-fifty-coins.xlsx"
         proof: "lab/coin-flips: in our run, coin number 30 made 44.4 per cent and lost 1.25 the year after. In 2,000 repeats, a middling winner of fifty made 38.7 per cent, and 54 winners in 100 lost money the year after"
       - id: "6.5"
-        title: "The tip in the group chat"
+        title: "Two funds that look like twins"
+        type: do-break-check
+        duration: 7
+        status: planned
+        does: "Lays two fund pages side by side that name the same three companies, and finds six things that differ. Falls for the one with a price in Singapore dollars, and looks inside. Then sees that 16 a year on the label was 6 in the year that is over"
+        file: "6-fund-pages/fund-a.txt, 6-fund-pages/fund-g.txt, 2-seven-holdings.csv"
+        proof: "answer sheet 6. Both funds are made up. TEST FIRST T10"
+      - id: "6.6"
+        title: "Put it on your page before you put money in it"
+        type: do-break-check
+        duration: 7
+        status: planned
+        does: "Adds 5,000 in a made-up fund, on paper only, and sees what moves: one share goes down, another goes up, and the bill grows by more than a fifth. Then divides by the old total, on purpose, and catches it"
+        file: "6-fund-pages/fund-f.txt, 2-seven-holdings.csv, look-inside.xlsx"
+        proof: "answer sheet 6: Company N 15.1 per cent and technology 47.5, not 16.6 and 52.2. TEST FIRST T10"
+      - id: "6.7"
+        title: "Five lines, and the one that nobody could check"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Takes a loud message apart with seven questions, marks which ones it answers, and sends back one friendly line"
-        file: "11-tip.txt, seven-questions.pdf"
-        proof: "answer sheet 11. The message, the fund and the friend are made up"
-      - id: "6.6"
+        does: "Reads five lines of an investor we made up, finds the one that nobody could ever check, and writes a version with blanks for their own numbers"
+        file: "12-my-lines-example.txt, my-lines.pdf"
+        proof: "answer sheet 12. A method, not a score. The learner sets every number"
+      - id: "6.8"
         title: "Nothing is a decision too"
-        type: do-break-check
-        duration: 5
-        status: planned
-        does: "Writes one line on what they decided and why, reads it as a stranger would, and finds the word that explains nothing"
-        file: "the-one-page.zip, 12-my-lines-example.txt"
-        proof: "answer sheet 12. A method, not a score"
-      - id: "6.7"
-        title: "Box four: what you said you would do"
         type: make
-        duration: 4
+        duration: 6
         status: planned
-        does: "Copies their own lines into the fourth box, dates them, and gives somebody they trust a copy"
-        file: "the-one-page.zip, my-lines.pdf"
-        proof: "none needed: the check is that every line can be answered with yes or no"
+        does: "Copies their own lines into the fourth box and dates them. Then writes one line on what they decided and why, reads it as a stranger would, and finds the word that explains nothing"
+        file: "the-one-page.zip, my-lines.pdf, 12-my-lines-example.txt"
+        proof: "answer sheet 12. The check is that a stranger could answer every line with yes or no"
 
   - id: 7
     title: "What the AI Got Wrong"
@@ -563,19 +574,19 @@ sections:
     limit: "Don't ask it to check a page when you have no papers. It checks whether the page fits together, not whether it's true."
     lectures:
       - id: "7.1"
-        title: "Three checks anybody can do"
+        title: "Three slips in an answer that sounds perfect"
         type: do-break-check
         duration: 6
         status: planned
-        does: "Takes an answer that sounds perfect, does one sum again, opens one source, looks at one date, and finds three slips"
+        does: "Does one sum again, opens one source, looks at one date, and finds a slip each time. Then meets the sentence 'I checked these figures carefully', and learns what it's worth"
         file: "8-answer-three-slips.txt, 2-seven-holdings.csv, 6-fund-pages/, three-checks.pdf"
         proof: "answer sheet 8. Our own sum: a report with 40 numbers, each right 99 times in 100, is right all the way through 67 times in 100"
       - id: "7.2"
-        title: "Eight mistakes, with the papers and without"
+        title: "The same question, with the papers on the table"
         type: do-break-check
         duration: 7
         status: planned
-        does: "Has a year-end review checked on its own, then with its four sources, and compares what was found"
+        does: "Has a year-end review with eight mistakes in it checked on its own, then with its four sources, and compares what was found"
         file: "8-review.txt, 8-review-sources.txt"
         proof: "lab/planted-errors, on a one-page report about tents: with the papers all eight in 119 of 120, without them about two, and five of the eight never. On this review: TEST FIRST T6"
       - id: "7.3"
@@ -603,92 +614,37 @@ sections:
         file: "14-prompts.txt"
         proof: "TEST FIRST T7. No score yet, and the lecture is written only when there is one"
       - id: "7.6"
-        title: "Box five: what the AI got wrong"
+        title: "Your list of misses"
         type: make
         duration: 4
         status: planned
-        does: "Starts the log with the misses of the last six lectures and the first one from their own file"
+        does: "Starts the log in the fifth box with the misses of the course so far and the first one from their own file"
         file: "the-one-page.zip"
         proof: "none needed: the log is the proof"
 
   - id: 8
-    title: "The Two Doors (if you want to link a broker)"
-    goal: "Optional. What you sign, how to keep it at reading, and how to close it again."
-    makes: "A door card: which door is open, since when, what is blocked, and the steps that close it"
-    limit: "Don't link anything if the file does the job. And don't let an AI use your broker's website in your own browser."
+    title: "Once a Month"
+    goal: "The habit: one file, one prompt, three checks by hand, five boxes, one signature."
+    makes: "Your own page, all five boxes, signed and dated, with the date of the next one on it. The course is finished here"
+    limit: "Don't do it more often because it's easy. A page a day is a way of watching prices."
     lectures:
       - id: "8.1"
-        title: "Five steps and a trapdoor"
-        type: explain
-        duration: 6
-        status: planned
-        does: "Puts six set-ups in order, from a pasted file to an AI that drives the browser, and marks the step where they stop"
-        file: "none"
-        proof: "file 12, section 5"
-      - id: "8.2"
-        title: "Two doors, two contracts"
-        type: explain
-        duration: 7
-        status: planned
-        does: "Reads two official sentences that contradict each other, and finds the door that each of them belongs to"
-        file: "none"
-        proof: "file 12, sections 3 and 4: the page in Claude's store, the broker's questions and answers, and form 4923 of 25 September 2026. Lawyer first"
-      - id: "8.3"
-        title: "Connect it, reading only"
-        type: do-break-check
-        duration: 7
-        status: planned
-        does: "Connects from Claude, slows down at the page that has to be signed, and adds rules 11 and 12, and asks one question before any other: which door is this? If it's the wrong one, stops"
-        file: "house-rules.txt"
-        proof: "file 12, 6.1, 6.2 and 6.4. Nobody has walked through it for this course yet: for_james 9"
-      - id: "8.4"
-        title: "Thirteen tools to block, and a lock to try"
-        type: do-break-check
-        duration: 6
-        status: planned
-        does: "Sets thirteen tools to Blocked and the message box to Manual, then asks for a watchlist called Lock Test and enjoys being refused"
-        file: "door-card.pdf"
-        proof: "file 12, 4.3 and 6.3: 49 tools on 23 December 2026, 12 of them change something, one more sends a message to the broker. Count again"
-      - id: "8.5"
-        title: "What the link can't see"
-        type: do-break-check
-        duration: 5
-        status: planned
-        does: "Asks the link the questions of section 5 and finds no tool for them. Then compares the number of lines and one price with the broker's app"
-        file: "door-card.pdf, their own page"
-        proof: "file 12, 4.2: no tool shows what is inside a fund. Prices are live or delayed, depending on the subscription"
-      - id: "8.6"
-        title: "Close both doors"
-        type: make
-        duration: 5
-        status: planned
-        does: "Finds the switch-off before it's needed, takes the link away on both sides, and fills in the door card. Closing it does not cancel an order that is already waiting"
-        file: "door-card.pdf"
-        proof: "file 12, 6.7"
-
-  - id: 9
-    title: "Twenty Minutes a Month"
-    goal: "The habit: one file, one prompt, three checks by hand, five boxes, one signature."
-    makes: "Your own page, all five boxes, signed and dated, with the date of the next one on it"
-    limit: "Don't let it run by itself before you've done it by hand three times."
-    lectures:
-      - id: "9.1"
-        title: "The monthly check, from start to finish"
+        title: "The whole check, with a clock running"
         type: do-break-check
         duration: 9
         status: planned
-        does: "Does the whole check on the made-up portfolio with a clock running: file, prompt, three checks, five boxes, one line, one signature"
+        does: "Does the whole check on the made-up portfolio: file, prompt, three checks, five boxes, one line, one signature. The clock runs beside it, and the time on it is the time we give"
         file: "2-seven-holdings.csv, 12-my-lines-example.txt, monthly-check.zip"
         proof: "TEST FIRST T8 for the prompt, T9 for the clock"
-      - id: "9.2"
-        title: "Proof that it ran"
+      - id: "8.2"
+        title: "Hand it an empty file"
         type: do-break-check
         duration: 5
         status: planned
-        does: "Reads the first line before anything else: complete or failed, the date, how many rows. Then hands over an empty file, to see whether it owns up"
+        does: "Gives it a list with nothing in it, to see whether it owns up. Then reads the first line of every report before anything else: complete or failed, the date, how many rows"
         file: "monthly-check.zip, 13-empty.csv"
         proof: "TEST FIRST T8"
-      - id: "9.3"
+      - id: "8.3"
         title: "The report that says: nothing to do"
         type: do-break-check
         duration: 4
@@ -696,23 +652,15 @@ sections:
         does: "Runs a quiet month and gets one line back. Then finds out whether it's quiet because nothing happened, or because nothing was read"
         file: "13-month-two-quiet.csv, 12-my-lines-example.txt"
         proof: "answer sheet 13. TEST FIRST T8"
-      - id: "9.4"
-        title: "Let it run by itself? What that costs"
-        type: explain
-        duration: 6
-        status: planned
-        does: "Weighs a paid plan and a link against a calendar entry and a file, reads what the maker itself advises against, and writes down a choice"
-        file: "none"
-        proof: "file 12, sections 6.6 and 7: a paid plan, hourly at the most, 'Each run starts fresh', 'Don't schedule tasks that access sensitive files'"
-      - id: "9.5"
-        title: "Month two: what moved, and what you had said"
+      - id: "8.4"
+        title: "Month two: what moved, and what she had said"
         type: do-break-check
         duration: 7
         status: planned
         does: "Compares two months and finds three crossed lines: one company at 18.0 per cent or more, cash under the line, and a new fund with no reason written down. It's the one from Rico's group chat"
         file: "2-seven-holdings.csv, 13-month-two.csv, 12-my-lines-example.txt"
         proof: "answer sheet 13. TEST FIRST T8"
-      - id: "9.6"
+      - id: "8.5"
         title: "Your own page, from start to finish"
         type: make
         duration: 8
@@ -720,10 +668,65 @@ sections:
         does: "Does the check on their own file, signs the page, and puts the next date in the calendar"
         file: "the-one-page.zip, monthly-check.zip, their own file"
         proof: "The learner's own clock. T9 for ours"
-      - id: "9.7"
-        title: "What changed: January 2027"
+
+  - id: 9
+    title: "Afterwards: Link a Broker, or Don't"
+    goal: "Optional. Your page is finished. This is for anyone who would like the list to come from the broker by itself, and wants to know first what that means."
+    makes: "A door card: which door is open, since when, what is blocked, and the steps that close it. Or the same card with a line through it"
+    limit: "Don't link anything if the file does the job. And don't let an AI use your broker's website in your own browser."
+    lectures:
+      - id: "9.1"
+        title: "Eight sentences, two doors"
+        type: do-break-check
+        duration: 8
+        status: planned
+        does: "Sorts eight real sentences: which belong to the door where the AI writes a draft and you sign, and which to the one where it trades alone? Two of them seem to contradict each other, and both are true. Then marks the step where they themselves would stop"
+        file: "15-eight-sentences.txt"
+        proof: "answer sheet 15. file 12, sections 3.2, 3.3, 3.5 and 5: the page in Claude's store (read again on 24 December 2026), the broker's questions and answers, its release notes, and form 4923 of 25 September 2026. Lawyer first"
+      - id: "9.2"
+        title: "Connect it, and stop at the page you sign"
+        type: do-break-check
+        duration: 7
+        status: planned
+        does: "Connects from Claude and stops at the agreement, because nobody can read it beforehand. Saves a copy, reads it, and decides. Then adds rules 11 and 12, and asks one question before any other: which door is this? If it's the wrong one, closes it"
+        file: "house-rules.txt"
+        proof: "file 12, 6.1, 6.2 and 6.4. Nobody has walked through it for this course yet, and nobody has confirmed that it works on the plan that costs nothing: for_james 9"
+      - id: "9.3"
+        title: "Thirteen tools to lock, and a lock to try"
+        type: do-break-check
+        duration: 6
+        status: planned
+        does: "Reads the names of 49 tools and marks the ones that change or send something. Sets those thirteen to Blocked and the message box to Manual, then asks for a watchlist called Lock Test and enjoys being refused"
+        file: "16-forty-nine-tools.txt, door-card.pdf"
+        proof: "answer sheet 16. file 12, 4.3 and 6.3: 49 tools, 12 of them change something, one more sends a message to the broker. Names counted again on 24 December 2026"
+      - id: "9.4"
+        title: "What the link can't see"
+        type: do-break-check
+        duration: 5
+        status: planned
+        does: "Asks the link the questions of section 5 and finds no tool for them. Then compares the number of lines and one price with the broker's app"
+        file: "door-card.pdf, their own page"
+        proof: "file 12, 4.2: no tool shows what is inside a fund. Prices are live or delayed, depending on the subscription"
+      - id: "9.5"
+        title: "Close both doors"
+        type: make
+        duration: 5
+        status: planned
+        does: "Finds the switch-off before it's needed, takes the link away on both sides, and fills in the door card. Closing it does not cancel an order that is already waiting"
+        file: "door-card.pdf"
+        proof: "file 12, 6.7"
+      - id: "9.6"
+        title: "Let it run by itself? What that costs"
         type: explain
         duration: 6
+        status: planned
+        does: "Weighs a paid plan and a link against a calendar entry and a file, reads what the maker itself advises against, and writes down a choice"
+        file: "none"
+        proof: "claude.com/docs/cowork/scheduled-tasks, read on 24 December 2026: paid plans only, 'Each run starts fresh', 'Don't schedule tasks that access sensitive files'. file 12, sections 6.6 and 7"
+      - id: "9.7"
+        title: "This month's corrections: January 2027"
+        type: explain
+        duration: 5
         status: planned
         does: "Reads one dated page: prices, settings, labels and scores that moved since the course was made, and which lecture they belong to"
         file: "what-we-tested.pdf"

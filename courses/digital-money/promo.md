@@ -6,14 +6,14 @@ duration_target: 1.5
 fps: 30
 look: swiss
 lane: crypto
-checked: 2026-12-23
+checked: 2026-12-24
 # Stand-in voice, for drafts only. The finished promo is read by the instructor himself, and he stands in front of the camera for 21 seconds.
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [stablecoin]
 sources:
   P1: {what: "The white paper of a real euro token, version 3.2, 2 December 2025, page 4: a right of redemption 'at any time and at par value', paid within twenty-four hours, once the company has checked who the holder is", url: "https://stablr.com/whitepaper/StablR_EMI_Whitepaper_EURR_V3.2.pdf", accessed: 2026-12-23}
   P2: {what: "The same company's notice of 17 December 2026: 'no redemptions, payments or token transfers are being made'. Shut since Sunday 24 May 2026, which makes 207 days (our count)", url: "https://stablr.com/insights/notification-update-17-12-2026", accessed: 2026-12-23}
-  P3: {what: "RWA.xyz, 23 December 2026: 41.63 billion dollars of tokens that can move, 456.88 billion of records that cannot leave their platform, 408.46 billion of it on one single platform. Ask before use", url: "https://app.rwa.xyz/", accessed: 2026-12-23}
+  P3: {what: "RWA.xyz, 23 December 2026: 41.63 billion dollars of tokens that can move, 456.88 billion of records that cannot leave their platform, 408.46 billion of it on one single platform, where the figure counts about a day's loans and not assets that somebody holds. Ask before use", url: "https://app.rwa.xyz/", accessed: 2026-12-23}
   P4: {what: "Our own made-up papers: the terms of the Dunlin Dollar, and its reserve report. Printed cover 100.8 percent. Added up, with all the tokens: 409.9 of 435.0 million, or 94.2 percent", where: "courses/digital-money/practice.md, sections 1 and 3", accessed: 2026-12-23}
 ---
 
@@ -37,9 +37,11 @@ sources:
 >
 > WE NAME NOBODY. The real company in the first scene has no name here, and no word that sounds like a verdict. The upper row says where to find it: "The company's own white paper, page 4, and its notice of 17 December 2026. Named, with links, in lecture 1.1."
 >
+> WHAT IT SHOWS, THEY MAKE. The sheet at 0:28 is the one from lectures 1.1 and 1.2. The reserve report is lecture 3.1, and it is part of the free preview. The slide with 41.6 is lecture 5.2. If one of the three changes, the promo changes with it.
+>
 > NOT IN HERE: a coin, a chain, a price line, a logo, a yield, a rocket, a countdown, a discount, a face in a corner, a promise of money or of a job.
 >
-> BEFORE IT GOES OUT. Open the company's newest notice on the day of the upload. If the counter is open again, the first scene stays true, because it names its day. Add to the upper row what has happened since, with the date. Not before 17 January 2027. Ask RWA.xyz first: if the answer is no, scene `headline` takes the made-up headline from practice.md instead ("forty billion a month", and half a billion of it can be payments).
+> BEFORE IT GOES OUT. Open the company's newest notice on the day of the upload. If the counter is open again, the first scene stays true, because it names its day. Add to the upper row what has happened since, with the date. Not before 17 January 2027. Ask RWA.xyz first: if the answer is no, scene `headline` takes the made-up headline from practice.md instead ("forty billion a month", and half a billion of it can be payments). And "ten minutes" stays in only if somebody who does not know the course has done the Dunlin sheet with a clock (practice.md, part E, test 2).
 
 ## counter {lead: 0.3, tail: 0.4}
 One real euro token. Page four promises your money back within twenty-four hours. [[shut]] On the seventeenth of December, its counter had been shut for two hundred and seven days.
@@ -85,10 +87,10 @@ You'll take a reserve report apart. It says a hundred point eight percent. [[sum
 ## headline {lead: 0.2, tail: 0.4}
 You'll pull a half-trillion headline down to the part that can move. [[move]] Forty-two billion. [[slide]] That one goes on your slide, with a date.
 > see: 0:46. The whole picture is one grey block, 12 squares across and 5 down. On it, two squares high: "498.5 billion dollars of tokenised assets". The number sits there and looks important.
-> see: 0:49. On "pull" the block shows its sixty squares, one for every 8.3 billion. 49 of them close up into one solid piece, with a small label: "one platform". Six more stay grey.
-> see: 0:50. On [[move]] five squares turn yellow and slide out of the block to the front. The other 55 do not stir. Label at the five: "41.6 billion can move". Label at the rest: "real business, but it can't leave".
+> see: 0:49. On "pull" the block shows its sixty squares, one for every 8.3 billion. 49 of them close up into one solid piece, with a small label: "one platform, about one day's loans". Six more stay grey.
+> see: 0:50. On [[move]] five squares turn yellow and slide out of the block to the front. The other 55 do not stir. Label at the five: "41.6 billion can move". Label at the rest: "real business. It can't leave its platform".
 > see: 0:53. On [[slide]] the five squares land on a plain white slide with one line of type: "41.6 billion dollars. RWA.xyz, 23 December 2026." On "date" the date is underlined.
-> see: upper row of the strip: "Source: RWA.xyz, 23 December 2026. 41.63 can move, 456.88 cannot. 408.46 on one platform."
+> see: upper row of the strip: "Source: RWA.xyz, 23 December 2026. 41.63 can move, 456.88 cannot. 408.46 on one platform, counted as a day's loans."
 > sound: a low hum that stops on [[move]].
 > source: P3
 
@@ -108,7 +110,7 @@ I'll show you how it works. I won't tell you to buy any. [pause 0.3] You can los
 
 ## free {lead: 0.2, tail: 2.0}
 The first lectures are free. [[file]] One real paper, one empty sheet, five minutes. [[wallet]] You open no wallet, and nobody sells you a coin. [[go]] On Thursday, you bring the page.
-> see: 1:16. The counter again, shut, and beside it the sheet, empty. Above the sheet, 54 px: "Lectures 1.1 to 1.3 and 4.2. Free preview."
+> see: 1:16. The counter again, shut, and beside it the sheet, empty. Above the sheet, 54 px: "Free preview: lectures 1.1 to 1.3, and 3.1."
 > see: 1:18. On [[file]] the stack of paper lands on the left, "58 pages". On "empty sheet" the five empty lines turn yellow, one after the other. On "five minutes" the clock snaps to 5:00.
 > see: 1:21. On [[wallet]] a brown wallet comes down from the top edge on a string, like bait, and turns a little. Nobody touches it. On "coin" it is pulled up again, empty.
 > see: 1:25. On [[go]] the long table from 0:12 is back, five grey heads and one yellow. The yellow one lays the filled sheet on the table. Five heads lean in over it.
