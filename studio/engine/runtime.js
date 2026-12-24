@@ -183,7 +183,7 @@ export class Scene {
   unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.waits = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_inkMul', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
-    this.tl.time(t, false);
+    this.tl.time(t || 1e-6, false);      // GSAP does nothing at 0 while it stands at 0: whatever is set there (hidden until its word) would be seen for the first frame of the scene
     const c = this.cam, d = this.driftV, z = c.zoom * d.z;
     // While the camera moves, three hundredths of a degree more: Chromium then stops snapping lines of text to whole pixels, and a slow push no longer makes them hop.
     const steady = this.camMoves?.some(([p, q]) => t > p && t < q) ? 0.03 : 0;

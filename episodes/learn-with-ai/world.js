@@ -43,7 +43,7 @@ function stopMotion(s) {
   };
   s.apply = tAbs => {
     const t = Math.max(0, tAbs - s.start), q = Math.floor(t * FPS + 1e-3) / FPS; if (first) { first = false; cam.time(cam.duration(), false); }
-    s.tl.time(q, false); cam.time(t, false);
+    s.tl.time(q || 1e-6, false); cam.time(t, false);
     const c = s.cam, d = s.driftV, z = c.zoom * d.z, steady = s.camMoves?.some(([p, r]) => t > p && t < r) ? 0.03 : 0;
     put(s.world, 'transform', `translate(${s.W / 2}px,${s.H / 2}px) rotate(${c.rot + steady}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`);
     s.t = q; for (const f of s.frameFns) f(q, tAbs - s.start);

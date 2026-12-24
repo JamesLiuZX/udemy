@@ -160,6 +160,9 @@ is seeded while the scene is built; do not call it inside `onFrame` (use `noise(
 dash offset runs from 1 to 0 therefore isn't drawn, it jumps in halfway. Write `autoRound: false` into such a tween.
 - **A `//` in the middle of a long line switches off everything behind it.** That is how every pencil mark of film six went silent for forty minutes, and lint said nothing, because a missing sound
   is no error. In a dense one-line function a comment gets a line of its own. After a repair in a shared file, compare the number of sounds that lint counts before and after.
+- **GSAP does nothing at 0 while it stands at 0.** `s.tl.set(el, { autoAlpha: 0 }, 0)` had no effect in the very first frame of a scene, so whatever was to be hidden stood there for a thirtieth of a
+  second: the whole till receipt at the start of every end card, three pictures on top of each other in the trailers. The engine now asks for a millionth of a second instead. A look with an `apply()` of its
+  own has to do the same: `s.tl.time(t || 1e-6, false)`.
 - **A cut and a change never share a moment.** All pictures of a drawn lesson hang side by side on one board. A neighbour's arm that sets off 0.06 s before the camera leaves stands in the
   picture for two frames; a pose that changes with the first word stands there for one frame in its old state, because the cut comes 0.1 s before the word. Nobody sees that on a contact sheet,
   and everybody feels it. On 24 December there were 19 of them in 14 lectures. So: whatever belongs to the next picture comes with the cut or after it (use the camera's own time), and
