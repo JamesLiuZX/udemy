@@ -65,13 +65,16 @@ def sounds(src, a, b):
 def clips(ep):
     f = ep / "footage.yaml"
     if not f.exists(): return
+    missing = []
     for name, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
+        if not isinstance(name, str): raise SystemExit(f"{ep.name}: a clip in footage.yaml has the name {name!r}. YAML reads yes, no, on, off and bare numbers as values: choose another name")
         src = (ep / c["src"]).resolve()
-        if not src.exists(): raise SystemExit(f"{ep.name}: footage '{name}' needs {src}, which is not there")
+        if not src.exists(): missing.append(f"{name} ({c['src']})"); continue
         v = probe(src); a = float(c.get("from", 0)); b = float(c["to"]) if "to" in c else float(v.get("duration") or 0)
         m, new = pictures(src, a, b, ep / "build/footage" / name, v, int(c.get("width", 1920)), int(c.get("fps", 30)), int(c.get("quality", 2)))
         m["sounds"] = sounds(src, a, b); (ep / "build/footage" / name / "meta.json").write_text(json.dumps(m))
         print(f"  {name}: {m['n']} pictures, {m['w']} x {m['h']}{'' if new else ' (there already)'}")
+    if missing: raise SystemExit(f"{ep.name}: not there yet: {', '.join(missing)}")
 
 
 def takes(ep):

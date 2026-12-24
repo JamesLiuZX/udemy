@@ -92,6 +92,7 @@ The harder one: something you've already decided. Leave out names and numbers, a
 > made-up data
 
 ## bridge {lead: 0.3, tail: 1.1}
-Next, you get the whole job in one go. Should Tolliver Tents buy a second van? Luca's sure that they should. [pause 0.3] That's the first thing you'll leave out.
-> see: a second van, drawn in dotted lines, beside the real one. A note under its wiper says "definitely! Luca", and a hand peels it off.
+Next, we hide eight mistakes in one page. [pause 0.3] Let's see how many it finds.
+> see: a tidy page, titled January, and eight red crosses beside it. One after the other they slip in under its lines, and the page looks as tidy as before. A magnifying glass with an eye bends over it. Beside it: "? of 8".
+> sound: eight small slides of paper, then the glass on the table.
 > made-up data
