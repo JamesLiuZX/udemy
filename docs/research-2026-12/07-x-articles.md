@@ -4,7 +4,7 @@ Research track 7 of the December 2026 sweep. Checked on 23 December 2026 (UTC). 
 
 ## 1. What this means for us
 
-1. **Publish one flagship Article a week, built from the same research as that week's video.** Only use ideas that have already worked as a short post, a video outlier or a lecture. The limit is publishing time, not drafts: the operator-notes schedule has 30 X posts marked ready and none marked as posted.
+1. **Publish one flagship Article a week, built from the same research as that week's video.** Only use ideas that have already worked as a short post, a video outlier or a lecture. The limit is publishing time, not drafts.
 2. **Judge every piece by saves (bookmarks) per 1,000 views, at 48 hours.** Aim for 5 or more: one in five of the widely seen Articles we read managed it. Under 2 means the idea needs rework. High views do not predict a high save rate (rank correlation 0.04 across 134 Articles). The plain number of saves does rise with views (0.58), so always compare the rate.
 3. **Make the title and the cover before the body.** 120 of the 130 launch posts we could check were a bare card with no other text. The title and cover are the whole pitch. Use ten words or fewer, and a 3000 x 1200 cover with one drawn object. Test it two ways: with no words, and with a few very large words from the title.
 4. **Show that James did the work inside the first 60 words.** Two separate readings found this in 17 to 22 of the 42 most saved pieces and in 4 to 14 of the 42 least saved. The range depends on how strictly you judge.
@@ -779,10 +779,9 @@ The day gaps are my suggestion. I found no proof of a penalty for the same text 
 
 If the test is not finished by Monday, skip the week. A missing week costs nothing. A piece without proof costs trust.
 
-**Fit with the X queue that already exists.** On 22 December the schedule in the `linkedin-operator-notes` repo had 30 X posts marked ready and none marked as posted. On 19 December James capped each session at two X posts and one LinkedIn post (the `posting` block in `content/schedule.json`). So drafts are not the shortage. Three things follow:
-- An Article should take a slot from that queue, not join the end of it. It needs its own lane in that block, and that is James's decision. Nothing here changes it.
-- Use the queued posts as the tests for Article ideas. Do not write a second set.
-- A launch evening uses both X slots: the short post and the Article.
+**Fit with the other channel.** The sister site was rebuilt on 24 December as "Would You Let AI ____?": one count, one picture, up to three LinkedIn posts a week, X later. Its old queue of X posts is gone. Two things follow:
+- One calendar for both. On LinkedIn a piece from here takes one of the three days (`docs/21-content-slate.md`, section 6). A launch evening on X uses that evening alone: the short post and the Article.
+- Its stories that readers answer to are the cheapest test for an Article idea.
 
 ### Measure, then decide
 
@@ -879,7 +878,7 @@ Keep the main object inside the middle 80% of the cover. Save as PNG for drawing
 
 ## 14. What a small account should expect
 
-James's X account is probably close to new. The operator-notes schedule has no X post marked as posted (22 December). I did not look up his account or his follower count, so check both before using this section. These are the closest comparisons.
+James's X account is probably close to new. I did not look up his account or his follower count, so check both before using this section. These are the closest comparisons.
 
 | Account | What happened | Source |
 | --- | --- | --- |

@@ -27,6 +27,7 @@ has to decide, what goes stale), and `figures.js`, `figures-tall.js`, `covers.js
 ```bash
 python3 studio/tools/article.py articles/<slug> --check       # the gate
 python3 studio/tools/article.py articles/<slug> --pictures    # draws pictures/*.png, then the gate
+python3 studio/tools/sources.py articles/<slug> --save        # opens every source and looks for every quotation
 ```
 
 The interests line, the sign-off and the contact come from `studio/channel.yaml`. Do not write them into the text.
@@ -39,9 +40,11 @@ The workflow `studio-articles` does all four steps; its arguments are explained 
 1. Write, with every source opened in this session.
 2. Check as a stranger who assumes mistakes: every number, date and quotation at its origin, then the
    text as a tired person on a phone, then the tells of a machine. Cut at least 5 percent.
+   (The mistakes to hunt for: "The second reader" in `docs/22-script-craft.md`.)
 3. Draw. The headline of a figure states the finding, every value stands beside its mark, one scale,
    bars start at zero. Text 72 px or more in the finished picture. A cover is one drawn object without words.
-4. Look at the pictures at 340 px wide, which is a phone, and repair what fails.
+4. Look at the pictures at 340 px wide, which is a phone, and repair what fails. One figure is upright
+   (`figures-tall.js`, 4:5): it goes out with the LinkedIn version. Name it in the front matter: `portrait: fig-<name>`.
 
 ## 4. What must hold
 
@@ -55,4 +58,5 @@ The workflow `studio-articles` does all four steps; its arguments are explained 
 
 Update `docs/21-content-slate.md` (row, date, state) and, in the private HQ repository, `plans/2026-12-24-studio/decisions.md` (his doubts; `docs/23-decisions-for-james.md` says why),
 add it to `studio/gallery/gallery.yaml`, commit the text, the sources of the pictures and `pictures/`,
-and land on `main`. James reads, signs and posts it himself.
+and land on `main`. James reads, signs and posts it himself. On the day it goes out, run `sources.py` again: it says which
+pages have changed since, and whether our lines still stand on them.

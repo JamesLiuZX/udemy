@@ -27,12 +27,15 @@ def run(*cmd):
 
 def probe(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True).stdout
-    return float(out)
+    try:
+        return float(out)
+    except ValueError:
+        return 0.0                               # a file that was cut off while it was written
 
 
 def fresh(src, dst, *more):
     """True when dst is newer than everything it is made from."""
-    return dst.exists() and dst.stat().st_size > 0 and all(dst.stat().st_mtime >= Path(p).stat().st_mtime for p in (src, *more))
+    return dst.exists() and dst.stat().st_size > 0 and (dst.suffix not in (".mp4", ".mp3") or probe(dst) > 0) and all(dst.stat().st_mtime >= Path(p).stat().st_mtime for p in (src, *more))
 
 
 def keep(dst):
@@ -184,8 +187,12 @@ def moving(kind, x):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--only"), p.add_argument("--check", action="store_true")
+    p.add_argument("--only"), p.add_argument("--check", action="store_true"), p.add_argument("--sent", action="store_true", help="after publishing: remember what the page now holds")
     o = p.parse_args()
+    if o.sent:
+        d = json.loads((OUT / "calls.json").read_text())["digest"]
+        (OUT / "sent.json").write_text(json.dumps(d, indent=1))
+        return print(f"{len(d)} files marked as sent.")
     G = yaml.safe_load((SRC / "gallery.yaml").read_text(encoding="utf-8"))
     if o.check:
         want = [x["video"] for k in ("looks", "films", "clips", "lectures") for x in G.get(k, [])] + [x["sound"] for x in G.get("voices", [])] + [f"articles/{a}/index.html" for a in G.get("articles", [])] + [d["file"] for d in G.get("decks", [])]

@@ -106,7 +106,10 @@ Judge it by saves per 1,000 views, and aim for five. The full anatomy is in rese
 - About ten headings that each make a claim. Paragraphs of about 20 words. Sections of different sizes.
 - Something to copy: a prompt, a checklist, a sum. One bold line a section that stands alone as a screenshot.
 - A section on where this fails. One action for today. One question that can be answered in a line. Sources, method, and a short note on how AI was used.
-- Figures say the finding in the headline, in text of 72 px or more, because most people read them on a phone.
+- Figures say the finding in the headline, in text of 72 px or more, because most people read them on a phone. People share pictures without the article, so a figure carries
+  eight things: the finding as a full sentence, the measure in one plain line, coloured words as the legend, values on the marks, one or two colours, a line that says "so what",
+  source and date, and what was not measured.
+- One figure is upright (4:5). It goes with the LinkedIn version: result in the first line, 800 to 1,300 letters, no link in the text. The message stands in the upper 1080 x 1080, because X cuts a 4:5 picture to a square.
 
 ## Money and crypto: the lines we do not cross
 
@@ -118,7 +121,23 @@ Judge it by saves per 1,000 views, and aim for five. The full anatomy is in rese
 - Nothing from an employer. Public sources only.
 - "This is not financial advice" protects nobody. General teaching, sample data, honest limits.
 
+## The second reader
+
+Our gate checks form. It cannot tell whether a sentence is true. James's other project gives every finished piece to a second reader who tries to prove the sentences wrong, and
+20 of its first 21 pieces needed a correction after they had passed the gate. Do the same, with a fresh helper that has not seen the draft being written. What it found most often:
+
+- the wrong unit (tries told as people, answers told as questions), or part of a thing told as the whole of it
+- a failed check told as harm that was done
+- one kind of case told as all kinds
+- a sentence that stops too early, just before the source says "but"
+- an old count called new, or an older version of the page
+- the interest left out: who counted, and what they sell
+- the biggest reason to doubt it left out. Name the best one yourself, before a sceptic does
+
+Then read it once more as somebody who runs a shop: which word would they have to look up, and what do they do on Monday?
+
 ## Before anyone sees it
 
+- `python3 studio/tools/sources.py <folder> --save` opens every source page and looks for every quotation, word for word. Run it when the piece is finished, and again on the day it goes out.
 - `python3 studio/tools/qc.py episodes/<slug>` or `--course courses/<slug>`; `python3 studio/tools/article.py articles/<slug> --check`.
 - Could this frame be from our last film? Then change it. Did we pay off the title? Is there one moment a viewer would send to a friend?

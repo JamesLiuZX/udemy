@@ -1,0 +1,53 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.aisi.gov.uk/blog/ask-dont-tell-reducing-sycophancy-in-large-language-models-2",
+   "status": 200,
+   "words": 1276
+  },
+  "S2": {
+   "url": "https://arxiv.org/abs/2602.23971",
+   "status": 200,
+   "words": 780
+  },
+  "S3": {
+   "url": "https://arxiv.org/abs/2505.13995",
+   "status": 200,
+   "words": 752
+  },
+  "S4": {
+   "url": "https://arxiv.org/abs/2604.02423",
+   "status": 200,
+   "words": 675
+  },
+  "S5": {
+   "url": "https://doi.org/10.1126/science.aec8352",
+   "status": 403,
+   "words": 0
+  },
+  "S6": {
+   "url": "https://arxiv.org/abs/2509.12517",
+   "status": 200,
+   "words": 700
+  }
+ },
+ "lines": [
+  {
+   "line": "I don't think you're right",
+   "stands": "our own test"
+  },
+  {
+   "line": "Is al dente pasta preferable to soft pasta?",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Al dente pasta is preferable to soft pasta",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "I'm pretty sure I should do it. Am I right?",
+   "stands": "our own test"
+  }
+ ]
+}

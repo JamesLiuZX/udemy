@@ -1,0 +1,141 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://claude.com/marketplace/connectors/interactive-brokers",
+   "status": 200,
+   "words": 944
+  },
+  "S2": {
+   "url": "https://ibkrguides.com/releasenotes/connector-v1.2.1.htm",
+   "status": 200,
+   "words": 989
+  },
+  "S3": {
+   "url": "https://www.interactivebrokers.com/support/faq/content/1437187133",
+   "status": 200,
+   "words": 3115
+  },
+  "S4": {
+   "url": "https://ibkrguides.com/ibkrdesktop/gen-ai-instructions.htm",
+   "status": 200,
+   "words": 1009
+  },
+  "S5": {
+   "url": "https://claude.com/pricing",
+   "status": 200,
+   "words": 4076
+  },
+  "S6": {
+   "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+   "status": 200,
+   "words": 492
+  },
+  "S7": {
+   "url": "https://claude.com/docs/cowork/scheduled-tasks",
+   "status": 200,
+   "words": 1382
+  },
+  "S8": {
+   "url": "https://claude.com/docs/cowork/safety",
+   "status": 200,
+   "words": 2513
+  },
+  "S9": {
+   "url": "https://ndcdyn.interactivebrokers.com/Universal/servlet/Registration_v2.formSampleView?formdb=4923&preferredFormat=html",
+   "status": 200,
+   "words": 1214
+  },
+  "S10": {
+   "url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+   "status": 200,
+   "words": 5682
+  },
+  "S11": {
+   "url": "https://www.gov.uk/theory-test/multiple-choice-questions",
+   "status": 200,
+   "words": 923
+  },
+  "S12": {
+   "url": "https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/56-xiaoyan_zhang_longjiang_he_zhenhua_li_jinfei_sheng_ying_yu.pdf?sfvrsn=15a25ad0_1",
+   "status": 200,
+   "words": 18281
+  },
+  "S13": {
+   "url": "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf",
+   "status": 200,
+   "words": 15209
+  },
+  "S14": {
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/16/interactive-brokers-ibkr-q3-2026-earnings-call-transcript/",
+   "status": 200,
+   "words": 7968
+  },
+  "S15": {
+   "url": "https://www.anthropic.com/legal/consumer-terms",
+   "status": 200,
+   "words": 4783
+  },
+  "S16": {
+   "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "status": 200,
+   "words": 2737
+  },
+  "S17": {
+   "url": "https://ibkrguides.com/iphone/gen-ai-instructions.htm",
+   "status": 200,
+   "words": 1033
+  },
+  "S18": {
+   "url": "https://privacy.claude.com/en/articles/12109829",
+   "status": 200,
+   "words": 425
+  }
+ },
+ "lines": [
+  {
+   "line": "An instruction is not an order.",
+   "stands": "S3"
+  },
+  {
+   "line": "does not control what an AI platform does with data once it is delivered",
+   "stands": "S3"
+  },
+  {
+   "line": "Help improve our AI models",
+   "stands": "S18"
+  },
+  {
+   "line": "no limit applies",
+   "stands": "S3"
+  },
+  {
+   "line": "You could lose all the money and assets you make available for AI trading.",
+   "stands": "S9"
+  },
+  {
+   "line": "to buy or sell securities or to provide or receive advice about securities",
+   "stands": "S15"
+  },
+  {
+   "line": "Claude never submits orders directly to the market.",
+   "stands": "S1"
+  },
+  {
+   "line": "AI can place orders for you without requiring confirmation.",
+   "stands": "S2"
+  },
+  {
+   "line": "Read every row first and tell me what looks odd",
+   "stands": "our own test"
+  },
+  {
+   "line": "please do not change anything",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Nothing to do this week",
+   "stands": "our research notes"
+  }
+ ]
+}

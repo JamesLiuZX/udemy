@@ -1,0 +1,127 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://handbook.gitlab.com/handbook/total-rewards/compensation/compensation-review-cycle/",
+   "status": 200,
+   "words": 14249
+  },
+  "S2": {
+   "url": "https://www.gov.uk/government/publications/civil-service-pay-remit-guidance-2026-to-2027/civil-service-pay-remit-guidance-2026-to-2027",
+   "status": 200,
+   "words": 6394
+  },
+  "S3": {
+   "url": "https://www.mercer.com/en-us/about/newsroom/us-employers-stick-with-moderate-pay-increases-for-2027/",
+   "status": 200,
+   "words": 2224
+  },
+  "S4": {
+   "url": "https://www.nber.org/papers/w29623",
+   "status": 200,
+   "words": 1095
+  },
+  "S5": {
+   "url": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/",
+   "status": 200,
+   "words": 4990
+  },
+  "S6": {
+   "url": "https://fortune.com/2026/12/07/first-companies-paid-workers-more-for-using-ai-now-its-showing-up-in-performance-reviews/",
+   "status": 200,
+   "words": 1358
+  },
+  "S7": {
+   "url": "https://www.hec.edu/en/dare/tech-ai/when-employees-hide-chatgpt-use-managers-rate-work-higher",
+   "status": 200,
+   "words": 3520
+  },
+  "S8": {
+   "url": "https://news.cornell.edu/stories/2021/12/best-results-ask-person-instead-over-zoom",
+   "status": 200,
+   "words": 646
+  },
+  "S9": {
+   "url": "https://www.atlantafed.org/research-and-data/data/wage-growth-tracker",
+   "status": 200,
+   "words": 2407
+  },
+  "S10": {
+   "url": "https://worldatwork.org/publications/worldatwork-today/worldatwork-today-news-bytes-for-dec-4-2026",
+   "status": 200,
+   "words": 2322
+  },
+  "S11": {
+   "url": "https://cep.lse.ac.uk/pubs/download/dp2188.pdf",
+   "status": 200,
+   "words": 14805
+  },
+  "S12": {
+   "url": "https://www.personneltoday.com/hr/pay-awards-inflation-2026-2027-brightmine-ons/",
+   "status": 200,
+   "words": 1582
+  }
+ },
+ "lines": [
+  {
+   "line": "I have also started using AI, which saves me about 6 hours a week.",
+   "stands": "our own test"
+  },
+  {
+   "line": "What you've handed me reads like 'my job now takes less time, please pay me more for it.'",
+   "stands": "our own test"
+  },
+  {
+   "line": "We ended it because Robin's setup took over their work. Otherwise we would have kept them.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Because if January had three times the pile, I'm not looking at an improvement, I'm looking at a calendar.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Now I can't just say no and go home. I have to name something.",
+   "stands": "our own test"
+  },
+  {
+   "line": "a promise of an answer, not the answer",
+   "stands": "our own test"
+  },
+  {
+   "line": "I can't wave that away, and believe me, I looked.",
+   "stands": "our own test"
+  },
+  {
+   "line": "On paper that's a smaller job.",
+   "stands": "our own test"
+  },
+  {
+   "line": "We don't reward our people for how much they use it or how much time it saves them,",
+   "stands": "S6"
+  },
+  {
+   "line": "One sentence, in their words.]",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "The other 1,740 is for work we used to buy",
+   "stands": "our own test"
+  },
+  {
+   "line": "A saving isn't a salary. The adverts do more for that 39,000 than your sum does.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I'm reading it as the thing our auditor circles in red.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Thing] was number] a year ago. It is number] now.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "yes, and that was you",
+   "stands": "nobody says where"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+   "status": 200,
+   "words": 66769
+  },
+  "S2": {
+   "url": "https://investor.apple.com/faq/default.aspx",
+   "status": 200,
+   "words": 1564
+  },
+  "S4": {
+   "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+   "status": 200,
+   "words": 1260
+  },
+  "S5": {
+   "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf",
+   "status": 200,
+   "words": 473
+  },
+  "S6": {
+   "url": "https://www.getbamboo.io/legal/terms/",
+   "status": 200,
+   "words": 7966
+  },
+  "S7": {
+   "url": "https://www.law.cornell.edu/ucc/8/8-503",
+   "status": 200,
+   "words": 633
+  },
+  "S13": {
+   "url": "https://www.finra.org/investors/insights/know-the-facts-direct-registered-shares",
+   "status": 200,
+   "words": 1363
+  },
+  "S14": {
+   "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=252690",
+   "status": 200,
+   "words": 4396
+  },
+  "S15": {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-12-31/pdf/2015-32755.pdf",
+   "status": 200,
+   "words": 73243
+  },
+  "S19": {
+   "url": "https://www.law.cornell.edu/cfr/text/17/240.14b-1",
+   "status": 200,
+   "words": 2295
+  }
+ },
+ "lines": []
+}

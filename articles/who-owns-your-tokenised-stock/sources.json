@@ -1,0 +1,186 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.sipc.org/news-and-media/news-releases/20220928",
+   "status": 200,
+   "words": 2124
+  },
+  "S2": {
+   "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/btech-holdings-prospectus---8-september---salesforce-bstocks_09_08_2026_12-57-14.pdf",
+   "status": 200,
+   "words": 45031
+  },
+  "S3": {
+   "url": "https://docs.ondo.finance/ondo-stocks/legal-and-regulatory",
+   "status": 200,
+   "words": 987
+  },
+  "S4": {
+   "url": "https://docs.xstocks.fi/docs/product-legal-overview",
+   "status": 200,
+   "words": 809
+  },
+  "S5": {
+   "url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+   "status": 200,
+   "words": 66769
+  },
+  "S6": {
+   "url": "https://investor.apple.com/faq/default.aspx",
+   "status": 200,
+   "words": 1564
+  },
+  "S7": {
+   "url": "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2024/12/nylj1205202460029mayer.pdf?rev=-1",
+   "status": 200,
+   "words": 2406
+  },
+  "S8": {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2015-12-31/pdf/2015-32755.pdf",
+   "status": 200,
+   "words": 73243
+  },
+  "S9": {
+   "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+   "status": 200,
+   "words": 1260
+  },
+  "S10": {
+   "url": "https://www.law.cornell.edu/ucc/8/8-503",
+   "status": 200,
+   "words": 633
+  },
+  "S11": {
+   "url": "https://www.cooley.com/news/insight/2026/2026-02-04-statement-on-tokenized-securities",
+   "status": 200,
+   "words": 1235
+  },
+  "S12": {
+   "url": "https://robinhood.com/eu/en/support/articles/about-stock-tokens/",
+   "status": 200,
+   "words": 1560
+  },
+  "S13": {
+   "url": "https://app.rwa.xyz/stocks",
+   "status": 200,
+   "words": 1713
+  },
+  "S14": {
+   "url": "https://www.esma.europa.eu/sites/default/files/2026-09/ESMA50-1949966494-4282_TRV_Risk_Monitor_2_2026.pdf",
+   "status": 200,
+   "words": 25661
+  },
+  "S15": {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23743.pdf",
+   "status": 200,
+   "words": 7987
+  },
+  "S16": {
+   "url": "https://www.getbamboo.io/assets/media-release-2026-12-11.pdf",
+   "status": 200,
+   "words": 473
+  },
+  "S17": {
+   "url": "https://www.getbamboo.io/legal/terms/",
+   "status": 200,
+   "words": 7966
+  },
+  "S18": {
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.15521.0.pdf",
+   "status": 200,
+   "words": 74815
+  },
+  "S19": {
+   "url": "https://www.deb.uscourts.gov/sites/deb/files/opinions/FTX%20Opinion%20and%20Order%20Digital%20Asset%20Estimation.pdf",
+   "status": 200,
+   "words": 8718
+  },
+  "S20": {
+   "url": "https://www.skadden.com/insights/publications/2026/09/sec-innovation-exemption-establishes",
+   "status": 200,
+   "words": 1462
+  },
+  "S21": {
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+   "status": 200,
+   "words": 1639
+  },
+  "S22": {
+   "url": "https://www.ledgerinsights.com/equiniti-wins-sec-relief-for-instant-stock-tokenization-bridge/",
+   "status": 200,
+   "words": 592
+  },
+  "S23": {
+   "url": "https://www.theblock.co/news/business/2026-11-23-okxice-launches-tokenized-securities-venue-444898",
+   "status": 200,
+   "words": 1611
+  },
+  "S24": {
+   "url": "https://stockanalysis.com/news/nasdaq-nyse-arca-start-23-hour-trading/",
+   "status": 200,
+   "words": 868
+  },
+  "S25": {
+   "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=252690",
+   "status": 200,
+   "words": 4396
+  },
+  "S26": {
+   "url": "https://www.finra.org/investors/insights/know-the-facts-direct-registered-shares",
+   "status": 200,
+   "words": 1363
+  },
+  "S27": {
+   "url": "https://www.law.cornell.edu/ucc/8/8-511",
+   "status": 200,
+   "words": 409
+  }
+ },
+ "lines": [
+  {
+   "line": "certificate depository",
+   "stands": "S8"
+  },
+  {
+   "line": "on trust for the benefit of the Certificate holders",
+   "stands": "S2"
+  },
+  {
+   "line": "a structured note: a debt instrument",
+   "stands": "S3"
+  },
+  {
+   "line": "a bearer debt instrument",
+   "stands": "S4"
+  },
+  {
+   "line": "you are not buying the actual stocks",
+   "stands": "S12"
+  },
+  {
+   "line": "because legal ownership remains off-chain, token transfers do not convey legal title",
+   "stands": "S14"
+  },
+  {
+   "line": "registered ownership of the tokenized securities must remain with Cede",
+   "stands": "S15"
+  },
+  {
+   "line": "You do not have any legal title to, rights of ownership or beneficial interest in the Assets.",
+   "stands": "S17"
+  },
+  {
+   "line": "you will be an unsecured creditor",
+   "stands": "S17"
+  },
+  {
+   "line": "impossible to determine who owned the shares",
+   "stands": "S25"
+  },
+  {
+   "line": "a single and comprehensive stock ownership ledger",
+   "stands": "S25"
+  }
+ ]
+}

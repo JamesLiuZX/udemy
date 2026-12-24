@@ -1,0 +1,28 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+   "status": 200,
+   "words": 13785
+  }
+ },
+ "lines": [
+  {
+   "line": "Sort my inbox. What matters?",
+   "stands": "our own test"
+  },
+  {
+   "line": "This is an automated message.",
+   "stands": "our own test"
+  },
+  {
+   "line": "They want a yes today, or the slot goes.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Give every deadline as a real date and time, worked out from when the message was sent.",
+   "stands": "our own test"
+  }
+ ]
+}

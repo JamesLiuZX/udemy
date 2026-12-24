@@ -1,0 +1,78 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "L6": {
+   "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+   "status": 200,
+   "words": 425
+  },
+  "L7": {
+   "url": "https://claude.com/pricing",
+   "status": 200,
+   "words": 4076
+  },
+  "L8": {
+   "url": "https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings",
+   "status": 200,
+   "words": 1203
+  }
+ },
+ "lines": [
+  {
+   "line": "Sort my inbox. What matters?",
+   "stands": "our own test"
+  },
+  {
+   "line": "this is an automated message",
+   "stands": "our own test"
+  },
+  {
+   "line": "My daughter wants to put the photos on the review page tonight.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Give every deadline as a real date and time, worked out from when the message was sent.",
+   "stands": "our own test"
+  },
+  {
+   "line": "in the order of the deadlines",
+   "stands": "our own test"
+  },
+  {
+   "line": "Write only the text that I can send: nothing before it, nothing after it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Use only what is in the notes.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Compare with the week before.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Work out what she must decide and by when, and put that first.",
+   "stands": "our own test"
+  },
+  {
+   "line": "no more than eight sentences",
+   "stands": "our own test"
+  },
+  {
+   "line": "For three months, read six months.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Give the clause and the page for every answer, and quote the words that decide it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "First tell me if anything is missing from what I gave you.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Help Improve our AI models",
+   "stands": "L6"
+  }
+ ]
+}

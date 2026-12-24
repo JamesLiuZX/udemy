@@ -1,0 +1,36 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+   "status": 200,
+   "words": 688
+  }
+ },
+ "lines": [
+  {
+   "line": "Can we get out of the warehouse at the end of the year?",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Give the clause and the page for every answer, and quote the words that decide it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "if two parts disagree, say which one wins and why.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "tell me what you're not sure of.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "What else in here could cost us money? One line each, with the page.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else.",
+   "stands": "nobody says where"
+  }
+ ]
+}

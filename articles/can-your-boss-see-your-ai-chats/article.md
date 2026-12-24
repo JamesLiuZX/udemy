@@ -10,6 +10,7 @@ shape: question
 verified: false
 cover: cover-drawer
 covers: [cover-key, cover-bin]
+portrait: fig-table
 teaser: "You asked a chatbot to make an email less angry. Who at work can open the angry version? We opened 48 help pages to find out. Two of them, from the same company, do not agree. In a few hours: who holds the key, what delete really does, and a note to send to IT."
 quotes:
   - {kind: proof, picture: fig-delete, text: "Microsoft's own example. Day 1: you send Copilot a prompt. Day 10: you delete it. If your company keeps chats for 30 days, its copy can still be searched until then. The delete button tidied your screen."}

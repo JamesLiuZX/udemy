@@ -1,0 +1,112 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "A1": {
+   "url": "https://claude.com/marketplace/connectors/interactive-brokers",
+   "status": 200,
+   "words": 944
+  },
+  "A2": {
+   "url": "https://ibkrguides.com/releasenotes/connector-v1.2.1.htm",
+   "status": 200,
+   "words": 989
+  },
+  "A3": {
+   "url": "https://www.interactivebrokers.com/support/faq/content/1437187133",
+   "status": 200,
+   "words": 3115
+  },
+  "A4": {
+   "url": "https://ndcdyn.interactivebrokers.com/Universal/servlet/Registration_v2.formSampleView?formdb=4923&preferredFormat=html",
+   "status": 200,
+   "words": 1214
+  },
+  "A5": {
+   "url": "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+   "status": 200,
+   "words": 5682
+  },
+  "A6": {
+   "url": "https://ibkrguides.com/ibkrdesktop/gen-ai-instructions.htm",
+   "status": 200,
+   "words": 1009
+  },
+  "A8": {
+   "url": "https://claude.com/docs/cowork/safety",
+   "status": 200,
+   "words": 2513
+  },
+  "A9": {
+   "url": "https://claude.com/docs/cowork/scheduled-tasks",
+   "status": 200,
+   "words": 1382
+  },
+  "A10": {
+   "url": "https://www.anthropic.com/legal/consumer-terms",
+   "status": 200,
+   "words": 4783
+  },
+  "A11": {
+   "url": "https://www.ibkrguides.com/portfolioanalyst/performanceandstatements/pa_viewingaccountperformance.htm",
+   "status": 200,
+   "words": 1465
+  },
+  "B1": {
+   "url": "https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/56-xiaoyan_zhang_longjiang_he_zhenhua_li_jinfei_sheng_ying_yu.pdf?sfvrsn=15a25ad0_1",
+   "status": 200,
+   "words": 18281
+  },
+  "B2": {
+   "url": "https://view.asiae.co.kr/en/article/2026122109280040033",
+   "status": 200,
+   "words": 1464
+  },
+  "B3": {
+   "url": "https://www.financemagnates.com/forex/retail-investors-put-27-million-into-claude-trading-portfolio-after-19-gain/",
+   "status": 200,
+   "words": 6864
+  }
+ },
+ "lines": [
+  {
+   "line": "Claude never submits orders directly to the market.",
+   "stands": "A1"
+  },
+  {
+   "line": "AI can place orders for you without requiring confirmation.",
+   "stands": "A2"
+  },
+  {
+   "line": "IBKR will not warn you if something looks risky or unintended.",
+   "stands": "A4"
+  },
+  {
+   "line": "Give me the page, and the date.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "IBKR will treat those orders as if you submitted them yourself.",
+   "stands": "A4"
+  },
+  {
+   "line": "You will not have the ability to preview or change the orders your AI provider places in your AI Partition.",
+   "stands": "A4"
+  },
+  {
+   "line": "IBKR will not warn you if something looks risky or unintended, or if there are losses in the AI Partition.",
+   "stands": "A4"
+  },
+  {
+   "line": "Nothing to do this week.",
+   "stands": "our research notes"
+  },
+  {
+   "line": "Check complete. Saturday, nine o'clock. Six positions read.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "nothing to do this week",
+   "stands": "our research notes"
+  }
+ ]
+}

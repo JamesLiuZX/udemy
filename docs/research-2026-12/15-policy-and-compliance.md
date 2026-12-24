@@ -15,7 +15,7 @@ This is one researcher's careful reading of public rules. A second reader then c
 5. **Clearance first.** Nothing on investing, crypto or tokenised shares goes out, and no course is sold, before the written clearances on James's own list are in. That list is personal, so it lives in `plans/2026-12-24-studio/` in the private HQ repository and not here.
 6. **General teaching only.** No portfolio reviews, paid calls or private groups. No personal answers in comments, messages or course questions. When MAS, Singapore's financial regulator, wrote to five creators in 2025, one-to-one coaching was the practice that it named [S6].
 7. **Names in plain letters, no logos, screens redrawn.** The slate already carries the safer titles (2.3). C1 and C2 still need a yes from Anthropic, or titles without "Claude" in them: its terms ask for written permission to use the name "in connection with products or services other than the Services" [B4] (9.3). And the numbers behind F1, A2 and A10 have owners: MSCI says its data "may not be used for commercial purposes without prior written permission" [I1]. Quote single figures with their source. Never redraw a whole table (10.3).
-8. **James reads, checks and signs every article, with a contact address, and it is posted by hand or through an official interface.** No AI agent clicks for him. X says that can end an account for good [X1] [X2]. LinkedIn's help page now names "AI agents" among the unauthorised tools that it does not permit [N4]. This changes how the sister repository posts today.
+8. **James reads, checks and signs every article, with a contact address, and it is posted by hand or through an official interface.** No AI agent clicks for him. X says that can end an account for good [X1] [X2]. LinkedIn's help page now names "AI agents" among the unauthorised tools that it does not permit [N4]. The sister site followed on 24 December: its posts go out through Buffer, after his yes.
 9. **No two films alike.** Each has its own test, shape, look and music. That is our answer to "mass-produced" [Y1], and to the spam rule, which can remove a channel and not only its income [Y2].
 10. **One hour with a Singapore financial services lawyer before F5, C2 or C3 is released.** Seven questions are ready in 6.3.
 
@@ -851,10 +851,10 @@ X's help pages refuse automated reading. Lines marked * were read in a search en
 
 Medium keeps AI writing out of its paid programme, and gives text that hides it only a narrow reach [M1]*. If an essay goes there, it says how it was made.
 
-**This changes something we already do.** The sister repository's `BROWSER-POSTING.md` has a browser agent publish as James on LinkedIn, X, Medium and Substack ("Fully autonomous, once you start it"). That breaks X's written rule. It breaks LinkedIn's too, unless LinkedIn has authorised the agent. Its page does permit "authorized agentic tools", but the only one it names is for hiring [N4], and I found no public list. The risk is the account itself, and his own name is on it.
+**No browser agent posts for him.** That breaks X's written rule. It breaks LinkedIn's too, unless LinkedIn has authorised the agent. Its page does permit "authorized agentic tools", but the only one it names is for hiring [N4], and I found no public list. The risk is the account itself, and his own name is on it. (The sister repository had a prompt for such an agent until 24 December. It is gone.)
 
-- X threads: the official interface. That repository's `PUBLISHING.md` already describes it.
-- X Articles and LinkedIn: by hand. The agent may prepare a page to copy from. James pastes and presses.
+- LinkedIn posts and short X posts: through a service that uses the official interfaces (Buffer), after his yes.
+- X Articles: by hand. The studio prepares a page to copy from. James pastes and presses.
 
 ### 7.4 Udemy
 
@@ -1263,7 +1263,6 @@ Half an hour, once a quarter: open, search for our quotations, and note what mov
 | `docs/01-compliance-checklist.md` | A full computer voice is settled | Allowed, but one stock voice was refused in May 2026 [D12]. Use the Test Video |
 | File 12, "Read an agreement or a fee page on screen" | Fine to show | For the broker: short quotations in our own type, or its consent (9.4). File 10 agrees |
 | File 05, thumbnail ideas with logos | A logo on the image | Plain letters and the film's object (9.5) |
-| `BROWSER-POSTING.md` in the sister repository | A browser agent publishes on LinkedIn and X | By hand, or through the official interface (7.2, 7.3) |
 
 I changed none of those files. That is for the main session, and for James.
 

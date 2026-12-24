@@ -77,6 +77,7 @@ in one go. Do not look at frames one at a time.
 nohup python3 studio/tools/make.py episodes/<slug> > /tmp/<slug>.log 2>&1 &
 node studio/tools/stills.mjs episodes/<slug> --scenes thumbs.js
 python3 studio/tools/publish.py episodes/<slug>              # build/upload.md
+python3 studio/tools/sources.py episodes/<slug> --save       # every source page opened again; once more on the day of release
 ```
 
 Only one render at a time on 4 cores: about 10 frames a second for flat looks, 1 to 3 for real 3D.

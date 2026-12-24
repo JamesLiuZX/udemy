@@ -1,0 +1,39 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.msci.com/documents/10199/255599/msci-world-index-gbp-net.pdf",
+   "status": 200,
+   "words": 1096
+  },
+  "S2": {
+   "url": "https://www.msci.com/documents/10199/255599/msci-usa-index-net.pdf",
+   "status": 200,
+   "words": 1042
+  },
+  "S3": {
+   "url": "https://www.interactivebrokers.com/support/faq/content/1688603819",
+   "status": 200,
+   "words": 1339
+  },
+  "S4": {
+   "url": "https://www.ibkrguides.com/portfolioanalyst/performanceandstatements/pa_viewingaccountperformance.htm",
+   "status": 200,
+   "words": 1465
+  }
+ },
+ "lines": [
+  {
+   "line": "if the data allows it",
+   "stands": "S3"
+  },
+  {
+   "line": "never more than 10% in one company",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Which page did you get that from, and what is the date on it?",
+   "stands": "nobody says where"
+  }
+ ]
+}

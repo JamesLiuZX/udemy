@@ -90,6 +90,8 @@ It has {21,458|twenty one thousand, four hundred and fifty eight} names on it. [
 - `## id {lead, tail, dur}` starts a scene. lead and tail are silence in seconds. `dur` makes a silent scene of that length.
 - A blank line is a paragraph: about 0.5 s of silence and a fresh breath. `[pause 0.6]` and `[beat]` are explicit.
 - `[[name]]` marks a moment for the picture: `s.at('#name')`.
+- Every source in the front matter has a `url`. If the piece leans on words that it does not quote (a figure, the original of a translation), add them: `lines: ["exact words"]`.
+  `studio/tools/sources.py` opens the page again and looks for them, before the piece goes out.
 - `{shown|spoken}` separates what captions show from what is said. Money, percentages, years, times and most acronyms are
   normalised for you; add stubborn words to `studio/audio/lexicon.yaml`.
 - A paragraph that starts with `@sam:` is spoken by another voice, named in the front matter: `voices: { sam: { name: am_michael } }`. Use it for
@@ -176,6 +178,10 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 | **miniature** | `kit/looks/miniature.js` with `assets/sprites` | coloured table, long lens | short openers, covers, thumbnails | `episodes/looks/miniature.js` |
 
 One film, one look. Read the header of the look's file and its example before you write a line. The older `base` theme is for benches only.
+
+**What looks machine-made changes every few months.** In December 2026 the newest sign is a whole screen flooded with flat yellow, pink or sky blue under a heavy headline. (Before that: cream with a
+large serif, near-black with one neon colour, three cards in a row.) LinkedIn has a button for it, and flagged posts lose about 40% of their views. So a flooded ground in swiss, clay or riso has to be a
+thing in the film (a room, a table, a sheet of coloured paper), it never carries a cover alone, and two pieces in a row never share it.
 
 **Real 3D** (`kit/stage3d.js`, through `kit/film.js`): `st.add('coin' or 'person' or 'jar' or ..., {pos, size, color})`, `st.instances` for crowds,
 `st.camera.shot('hero' or 'wide' or 'close' or ..., at, {dur})` (a `dur` of 0 is a cut), `st.label`, `st.measure`, `st.focus`, `st.mount` for a page on a phone.

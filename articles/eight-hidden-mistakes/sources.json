@@ -1,0 +1,24 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.news4jax.com/business/2025/10/07/deloitte-to-partially-refund-australian-government-for-report-with-apparent-ai-generated-errors/",
+   "status": 200,
+   "words": 1626
+  }
+ },
+ "lines": [
+  {
+   "line": "or the world's best kept secret",
+   "stands": "S1"
+  },
+  {
+   "line": "Check this report for mistakes before I send it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "It found all eight here",
+   "stands": "our own test"
+  }
+ ]
+}

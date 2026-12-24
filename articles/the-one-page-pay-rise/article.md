@@ -10,6 +10,7 @@ shape: guide
 verified: false
 cover: cover-door
 covers: [cover-envelopes, cover-clip]
+portrait: fig-questions
 teaser: "In a few hours: a one-page case for a pay rise, filled in, and a blank one to copy. Plus the prompt that reads it like a tired finance director on page 23 of 40. We gave it a weak email too. It went for the 6 hours a week saved by AI, ten times out of ten."
 quotes:
   - {kind: proof, picture: fig-questions, text: "An invented pay request, written two ways, read ten times each by an AI playing a tired finance director. The email that offered 'about 6 hours a week' saved by AI got 2 out of 10, every time. One page with dates, sums and a colleague's sentence got 8, every time."}

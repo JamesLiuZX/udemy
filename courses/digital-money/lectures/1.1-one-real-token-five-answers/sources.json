@@ -1,0 +1,58 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://stablr.com/whitepaper/StablR_EMI_Whitepaper_EURR_V3.2.pdf",
+   "status": 200,
+   "words": 17957
+  },
+  "S2": {
+   "url": "https://www.esma.europa.eu/sites/default/files/2024-12/EMTWP.csv",
+   "status": 200,
+   "words": 1212
+  },
+  "S3": {
+   "url": "https://stablr.com/insights/stablr-discloses-cybersecurity-incident-affecting-usdr-and-eurr-token-operations",
+   "status": 200,
+   "words": 495
+  },
+  "S4": {
+   "url": "https://stablr.com/insights/notification-update-25-08-2026",
+   "status": 200,
+   "words": 766
+  },
+  "S5": {
+   "url": "https://stablr.com/insights/notification-update-19-10-2026",
+   "status": 200,
+   "words": 603
+  },
+  "S6": {
+   "url": "https://stablr.com/insights/notification-update-06-11-2026",
+   "status": 200,
+   "words": 731
+  },
+  "S7": {
+   "url": "https://stablr.com/insights/notification-update-17-12-2026",
+   "status": 200,
+   "words": 816
+  }
+ },
+ "lines": [
+  {
+   "line": "a claim on the issuer",
+   "stands": "S1"
+  },
+  {
+   "line": "at any time and at par value",
+   "stands": "S1"
+  },
+  {
+   "line": "will be handled on a case-by-case basis",
+   "stands": "S1"
+  },
+  {
+   "line": "not covered by the deposit guarantee scheme",
+   "stands": "S1"
+  }
+ ]
+}

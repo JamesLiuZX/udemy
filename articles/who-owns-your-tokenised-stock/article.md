@@ -10,6 +10,7 @@ shape: question
 verified: false
 cover: cover-empty-hook
 covers: [cover-collar, cover-rope]
+portrait: fig-four-tickets
 teaser: "We opened the legal papers of the three biggest makers of tokenised stocks. One holds the shares in trust for you. Two sell you a debt. In a few hours: how to tell which kind you have, and why the word \"secured\" once meant 100 cents on the dollar, and not 41."
 quotes:
   - {kind: proof, picture: fig-papers, text: "We opened the papers of the three biggest makers of tokenised stocks: 81% of the money on one tracker. One holds the shares in trust for you. Two sell you a debt, with shares pledged behind it. None of them gives you a vote. None of them hides it, either."}

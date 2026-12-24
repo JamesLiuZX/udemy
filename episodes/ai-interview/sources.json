@@ -1,0 +1,57 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf",
+   "status": 200,
+   "words": 11247
+  },
+  "S2": {
+   "url": "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet",
+   "status": 200,
+   "words": 1205
+  },
+  "S3": {
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf",
+   "status": 200,
+   "words": 39704
+  },
+  "S4": {
+   "url": "https://leg.colorado.gov/bills/sb26-189",
+   "status": 200,
+   "words": 1704
+  },
+  "S5": {
+   "url": "https://www.greenhouse.com/blog/2026-candidate-ai-interview-report",
+   "status": 200,
+   "words": 2012
+  },
+  "S6": {
+   "url": "https://www.hirevue.com/platform/our-science",
+   "status": 200,
+   "words": 1276
+  }
+ },
+ "lines": [
+  {
+   "line": "Our AI relies only on what is said by the candidate.",
+   "stands": "S1"
+  },
+  {
+   "line": "not delivered in a logical sequence",
+   "stands": "S1"
+  },
+  {
+   "line": "I identified key bottlenecks.",
+   "stands": "our own test"
+  },
+  {
+   "line": "So I suggested we start sending appointment reminders.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I think communication is very important, and I'm quite an organised person.",
+   "stands": "our own test"
+  }
+ ]
+}

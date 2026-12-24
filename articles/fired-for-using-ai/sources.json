@@ -1,0 +1,184 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://news.bjd.com.cn/2026/11/06/12020389.shtml",
+   "status": 200,
+   "words": 266
+  },
+  "S2": {
+   "url": "https://mos-gorsud.ru/rs/babushkinskij/cases/docs/content/b70301a0-59bb-11f1-8c1c-8b825c9f9fbd",
+   "status": 200,
+   "words": 890
+  },
+  "S3": {
+   "url": "https://mos-gorsud.ru/rs/babushkinskij/services/cases/civil/details/734bd771-a5b1-11f0-8575-f172347ae468",
+   "status": 200,
+   "words": 1194
+  },
+  "S4": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:OGEAC:2025:235",
+   "status": 200,
+   "words": 5
+  },
+  "S5": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:1451",
+   "status": 200,
+   "words": 5
+  },
+  "S6": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2026:7763",
+   "status": 200,
+   "words": 5
+  },
+  "S7": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2026:1393",
+   "status": 200,
+   "words": 5
+  },
+  "S8": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2026:5043",
+   "status": 200,
+   "words": 5
+  },
+  "S9": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:826",
+   "status": 200,
+   "words": 5
+  },
+  "S10": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:8257",
+   "status": 200,
+   "words": 5
+  },
+  "S11": {
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:10263",
+   "status": 200,
+   "words": 5
+  },
+  "S12": {
+   "url": "https://www.hcamag.com/au/news/general/fujifilm-workers-ai-powered-grievance-campaign-ends-in-dismissal/569369",
+   "status": 200,
+   "words": 1253
+  },
+  "S13": {
+   "url": "https://ia.acs.org.au/article/2026/software-developer-loses-case-after-using-ai.html",
+   "status": 200,
+   "words": 1151
+  },
+  "S14": {
+   "url": "https://www.claytonutz.com/insights/2026/august/hasta-la-vista-confidentiality-when-ai-use-breaches-workplace-obligations",
+   "status": 200,
+   "words": 2612
+  },
+  "S15": {
+   "url": "https://www.industryweek.com/talent/news/55380453/employers-expect-ai-policy-changes-to-significantly-impact-business-littler-survey",
+   "status": 200,
+   "words": 1321
+  },
+  "S16": {
+   "url": "https://www.bamboohr.com/resources/data-at-work/data-stories/redesigning-work-ai",
+   "status": 200,
+   "words": 2474
+  },
+  "S17": {
+   "url": "https://www.dlapiper.com/en/news/2026/08/ai-is-already-appearing-in-workplace-investigations",
+   "status": 200,
+   "words": 879
+  },
+  "S18": {
+   "url": "https://www.rechtspraak.nl/uitspraken/open-data",
+   "status": 200,
+   "words": 477
+  },
+  "S19": {
+   "url": "https://www.usa.gov/termination-for-employers",
+   "status": 200,
+   "words": 506
+  },
+  "S20": {
+   "url": "https://revera.legal/news-and-analytical-materials/zagruzka-otchyota-v-publichnyj-ai-chat-bot-priravnena-k-razglasheniyu-kommercheskoj-tajny-precedent/",
+   "status": 200,
+   "words": 1222
+  },
+  "S21": {
+   "url": "https://www.rechtspraak.nl/uitspraken/selectiecriteria",
+   "status": 200,
+   "words": 3251
+  },
+  "S22": {
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "status": 200,
+   "words": 2030
+  },
+  "S23": {
+   "url": "https://www.cbr.ru/eng/currency_base/daily/",
+   "status": 200,
+   "words": 502
+  },
+  "S24": {
+   "url": "https://openai.com/index/chatgpt/",
+   "status": 200,
+   "words": 2050
+  },
+  "S25": {
+   "url": "https://www.adslzone.net/noticias/ia/justicia-despido-usar-chatgpt-trabajo-sin-permiso/",
+   "status": 200,
+   "words": 3322
+  },
+  "S26": {
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/12/conversas-com-chatgpt-viram-provas-em-processos-trabalhistas-e-ajudam-a-manter-demissoes-por-justa-causa.ghtml",
+   "status": 200,
+   "words": 4092
+  },
+  "S27": {
+   "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/empresa-acessa-conversas-pessoais-de-funcionaria-gravida-no-chatgpt-e-a-demite-por-justa-causa-justica-mantem-decisao.ghtml",
+   "status": 200,
+   "words": 3700
+  },
+  "S28": {
+   "url": "https://arq.migalhas.com.br/arquivos/2026/8/4D8C4684057908_GerentequeusavaChatGPTparaburl.pdf",
+   "status": 200,
+   "words": 2099
+  },
+  "S29": {
+   "url": "https://onnotice.com.au/news/fair-work-commission-full-bench-refuses-former-fujifilm-worker-permission-to-appeal-unfair-dismissal-decision/",
+   "status": 403,
+   "words": 0
+  }
+ },
+ "lines": [
+  {
+   "line": "Can I demand 50,000 or is this out of proportion?",
+   "stands": "S7 would not open"
+  },
+  {
+   "line": "administrative inaccuracies",
+   "stands": "S11 would not open"
+  },
+  {
+   "line": "more pain than gain",
+   "stands": "S13"
+  },
+  {
+   "line": "a false sense of security",
+   "stands": "S12"
+  },
+  {
+   "line": "may be more difficult to sustain",
+   "stands": "S14"
+  },
+  {
+   "line": "If I start at 80,000, can I end at 50,000?",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Interrogatory & Discovery Questions",
+   "stands": "S12"
+  },
+  {
+   "line": "Objectively, they were not.",
+   "stands": "S12"
+  }
+ ]
+}

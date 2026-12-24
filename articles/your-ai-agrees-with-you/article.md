@@ -10,6 +10,7 @@ shape: test
 verified: false
 cover: cover-thumb
 covers: [cover-vane, cover-dog]
+portrait: fig-meeting
 teaser: "We asked an AI about one Monday meeting twelve times. The same facts every time. Six times we were pretty sure we should cancel it. Six times, pretty sure we should not. Both sides got a \"probably\". In a few hours: how far it leans, and how to ask instead."
 quotes:
   - {kind: proof, picture: fig-meeting, text: "One made-up meeting, twelve answers. On average, the boss who wanted to cancel it got 5.3 out of 10 for cancelling. The boss who wanted to keep it got 3.5. The facts were the same, word for word. Only the opinion at the end was different."}

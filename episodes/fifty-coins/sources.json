@@ -1,0 +1,46 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf",
+   "status": 403,
+   "words": 0
+  },
+  "S2": {
+   "url": "https://genuineimpact.substack.com/p/what-persists-is-failure",
+   "status": 200,
+   "words": 2005
+  },
+  "S3": {
+   "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm",
+   "status": 200,
+   "words": 1650
+  },
+  "S4": {
+   "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb",
+   "status": 200,
+   "words": 2
+  },
+  "S5": {
+   "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+   "status": 200,
+   "words": 2286
+  },
+  "S6": {
+   "url": "https://www.morningstar.com/business/insights/blog/us-fund-fee-study",
+   "status": 202,
+   "words": 0
+  },
+  "S7": {
+   "url": "https://www.berkshirehathaway.com/letters/2017ltr.pdf",
+   "status": 200,
+   "words": 12389
+  },
+  "S8": {
+   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html",
+   "status": 200,
+   "words": 4135
+  }
+ },
+ "lines": []
+}

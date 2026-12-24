@@ -43,7 +43,7 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 | # | Film | The object | What only we have | Length | State |
 | --- | --- | --- | --- | --- | --- |
 | **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8 min | Finished, in a draft voice |
-| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | In production. Employer approval first |
+| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | In production. Needs clearance before it goes out |
 | **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 12 to 13 min | In production |
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 12 to 13 min | In production |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 11 to 12 min | In production |
@@ -81,14 +81,14 @@ The policy check (file 15, section 2.3) changed six of these: no "only", no "alm
 
 ### The clips
 
-One or two vertical clips stand beside each film: 30 to 50 seconds, made as small films of their own (skill `make-clip`). They go out on X, LinkedIn and as Shorts in the
-week of their film. On YouTube itself, cuts of a long film did a third worse than long films in our sample, so these are not cuts.
+One or two vertical clips stand beside each film: 30 to 50 seconds, made as small films of their own (skill `make-clip`). They go out as Shorts and on X in the
+week of their film. (On LinkedIn an upright picture does better than an upright video: 1.2 times the usual reach against 0.85, so a piece goes there with a picture.) On YouTube itself, cuts of a long film did a third worse than long films in our sample, so these are not cuts.
 
 | Clip | The strange true thing | Points to | State |
 | --- | --- | --- | --- |
 | `short-eight-mistakes` | We hid eight mistakes on one page. AI found two. With the papers behind it: all eight | F4, article A8, lecture 10.1 | Finished, in a draft voice |
 | `short-sunday` | "I need this today", written on a Sunday. On Monday morning the AI still says: by tonight. 36 times out of 40 | F4, lecture 3.1 | Finished, in a draft voice |
-| `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A9. Not before 1 January 2027 | Finished, in a draft voice |
+| `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A7. Not before 1 January 2027 | Finished, in a draft voice |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |
@@ -151,6 +151,18 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
 | 15 February | F2, Apple register | A3, tokenised stock | Only when it is cleared |
 | After that | Reserves | A4, A6, A10 | |
+
+**One calendar with "Would You Let AI ____?"** (the sister site, https://jamesliuzx.github.io/linkedin-operator-notes/). It posts on LinkedIn on Monday, Wednesday and
+Friday at most, and three posts a week are enough for one person's readers. So a piece from here takes one of those days, usually Wednesday, and never adds a fourth. Links go from
+here to the site, never back. What each side measures: the site shows other people's counts, one picture at a time. We run our own tests and teach the job.
+
+Their counts are good outside witnesses for ours. Open the page behind them before you quote one:
+
+| Our piece | What others counted | Their page |
+| --- | --- | --- |
+| F4, clip `short-sunday`, lectures 4.4 and 4.5 | The best AI did well on 33 of 45 tries at a busy inbox, and a missed urgent deadline was the commonest hard fail | https://artificialanalysis.ai/articles/aa-inboxbench |
+| A8, clip `short-eight-mistakes`, lectures 10.1 and 10.2 | In 54 of every 100 code reviews the AI skipped files, and its report gave no sign of it | https://tararesearch.org/overclaim-index |
+| A4, lecture 3.5 | When the top AI of the test had no right answer, it gave a wrong one 31 times in every 100 | https://artificialanalysis.ai/evaluations/omniscience |
 
 **What must happen before the first upload** is in `docs/23-decisions-for-james.md`: voice, face, clearances, the Udemy test video.
 

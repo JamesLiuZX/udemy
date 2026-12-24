@@ -1,0 +1,174 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://openai.com/enterprise-privacy/",
+   "status": 200,
+   "words": 2338
+  },
+  "S2": {
+   "url": "https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps",
+   "status": 200,
+   "words": 3870
+  },
+  "S3": {
+   "url": "https://help.openai.com/en/articles/8798634-managing-data-sharing-and-privacy-in-chatgpt-business",
+   "status": 200,
+   "words": 1159
+  },
+  "S4": {
+   "url": "https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq",
+   "status": 200,
+   "words": 2504
+  },
+  "S5": {
+   "url": "https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers",
+   "status": 200,
+   "words": 1310
+  },
+  "S6": {
+   "url": "https://help.openai.com/en/articles/8809935-deleting-and-archiving-chats-in-chatgpt",
+   "status": 200,
+   "words": 966
+  },
+  "S7": {
+   "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+   "status": 200,
+   "words": 993
+  },
+  "S8": {
+   "url": "https://help.openai.com/en/articles/10479654-onboarding-employees-with-existing-chatgpt-accounts",
+   "status": 200,
+   "words": 2131
+  },
+  "S9": {
+   "url": "https://help.openai.com/en/articles/8801890-migrating-your-personal-workspace-to-chatgpt-business-or-enterprise",
+   "status": 200,
+   "words": 2310
+  },
+  "S10": {
+   "url": "https://support.claude.com/en/articles/13346720-export-your-organization-s-data",
+   "status": 200,
+   "words": 1812
+  },
+  "S11": {
+   "url": "https://academy.claude.com/tutorials/claude-enterprise-administrator-guide",
+   "status": 200,
+   "words": 8265
+  },
+  "S12": {
+   "url": "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
+   "status": 200,
+   "words": 3302
+  },
+  "S13": {
+   "url": "https://support.claude.com/en/articles/12260368-use-incognito-chats",
+   "status": 200,
+   "words": 772
+  },
+  "S14": {
+   "url": "https://support.claude.com/en/articles/9267276-roles-and-permissions",
+   "status": 200,
+   "words": 678
+  },
+  "S15": {
+   "url": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports",
+   "status": 200,
+   "words": 2494
+  },
+  "S16": {
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing",
+   "status": 200,
+   "words": 1246
+  },
+  "S17": {
+   "url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+   "status": 200,
+   "words": 1872
+  },
+  "S18": {
+   "url": "https://learn.microsoft.com/en-us/purview/ai-other-apps",
+   "status": 200,
+   "words": 2828
+  },
+  "S19": {
+   "url": "https://learn.microsoft.com/en-us/purview/dlp-browser-dlp-learn",
+   "status": 200,
+   "words": 2307
+  },
+  "S20": {
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
+   "status": 200,
+   "words": 2458
+  },
+  "S21": {
+   "url": "https://knowledge.workspace.google.com/vault/search/use-vault-to-search-gemini-app",
+   "status": 200,
+   "words": 1091
+  },
+  "S22": {
+   "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/enable-temporary-chats-in-gemini-app",
+   "status": 200,
+   "words": 1197
+  },
+  "S23": {
+   "url": "https://www.bamboohr.com/resources/data-at-work/data-stories/redesigning-work-ai",
+   "status": 200,
+   "words": 2474
+  },
+  "S24": {
+   "url": "https://www.gov.uk/monitoring-work-workers-rights/email-cctv-and-other-monitoring",
+   "status": 200,
+   "words": 629
+  },
+  "S25": {
+   "url": "https://delcode.delaware.gov/title19/c007/sc01/index.html",
+   "status": 200,
+   "words": 4899
+  },
+  "S26": {
+   "url": "https://www.echr.coe.int/documents/d/echr/fs_workplace_surveillance_eng",
+   "status": 200,
+   "words": 2967
+  },
+  "S27": {
+   "url": "https://knowledge.workspace.google.com/vault/getting-started/vault-overview",
+   "status": 200,
+   "words": 1516
+  }
+ },
+ "lines": [
+  {
+   "line": "administrators and legal personnel",
+   "stands": "S21"
+  },
+  {
+   "line": "a hidden folder",
+   "stands": "S16"
+  },
+  {
+   "line": "should not be used for evaluating individual performance",
+   "stands": "S15"
+  },
+  {
+   "line": "where it can still be searched",
+   "stands": "S17"
+  },
+  {
+   "line": "might still be visible",
+   "stands": "S22"
+  },
+  {
+   "line": "during litigation, investigations, or audits",
+   "stands": "S5"
+  },
+  {
+   "line": "actively review",
+   "stands": "S23"
+  },
+  {
+   "line": "should also say what member data your company can access",
+   "stands": "S11"
+  }
+ ]
+}

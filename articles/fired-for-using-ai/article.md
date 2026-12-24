@@ -10,6 +10,7 @@ shape: case
 verified: false
 cover: cover-box
 covers: [cover-plane, cover-rulebook]
+portrait: fig-twins
 teaser: "Two women put company data into an AI tool. One worked in Beijing, one in Moscow. Both had signed secrecy papers. Both were fired. One has her job back. In a few hours: 15 cases, and what decided them."
 quotes:
   - {kind: proof, picture: fig-cases, text: "We know of 15 people who were fired after using AI, and fought it. Five won. The ten who lost had all done something else as well. These are the eight cases that we read most closely."}

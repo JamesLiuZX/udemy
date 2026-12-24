@@ -10,6 +10,7 @@ shape: guide
 verified: false
 cover: cover-chain
 covers: [cover-pen, cover-ladder]
+portrait: fig-doors
 teaser: "Two official lines about the same product. One: the AI never sends an order to the market. The other: it can place orders without asking you. Both are true. In a few hours: which one applies to you, and a weekly check to copy."
 quotes:
   - {kind: proof, picture: fig-missing, text: "We gave Claude the same invented portfolio 120 times. Of 360 sums, 359 were right. But the list had a gap. When we just asked, 5 replies in 60 noticed it. When we added four lines, starting with \"Read every row first and tell me what looks odd\", 44 did."}
@@ -35,6 +36,7 @@ sources:
   S15: {what: "Anthropic, consumer terms of service, section 3", url: "https://www.anthropic.com/legal/consumer-terms", accessed: 2026-12-23}
   S16: {what: "Claude help centre: Use connectors to extend Claude's capabilities", url: "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities", accessed: 2026-12-23}
   S17: {what: "Interactive Brokers, IBKR Mobile for iPhone user guide: AI Instructions, last updated 2 December 2026", url: "https://ibkrguides.com/iphone/gen-ai-instructions.htm", accessed: 2026-12-23}
+  S18: {what: "Anthropic privacy centre: How do I change my model improvement privacy settings?", url: "https://privacy.claude.com/en/articles/12109829", accessed: 2026-12-24}
 ---
 
 "Claude never submits orders directly to the market." That is from [the Interactive Brokers page in Claude's marketplace](S1), as it stood on 23 December 2026.
@@ -93,7 +95,7 @@ If a video has you paste a web address into Claude instead, stop. That is how [t
 
 The link is [free](S3). The weekly check below needs a paid Claude plan: [20 US dollars](S5) if you pay by the month.
 
-You pay in data, too. The broker ["does not control what an AI platform does with data once it is delivered"](S3). Claude's maker may train on your chats [if you allow it](S6). Find that switch first. It's in Claude's settings, under Privacy, and it's called "Help improve our AI models".
+You pay in data, too. The broker ["does not control what an AI platform does with data once it is delivered"](S3). Claude's maker may train on your chats [if you allow it](S6). Find that switch first. It's in Claude's settings, under Privacy, and it's called ["Help improve our AI models"](S18).
 
 ## The screen says 12%. You own 15.8%
 

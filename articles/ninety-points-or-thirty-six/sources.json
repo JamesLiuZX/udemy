@@ -1,0 +1,81 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf",
+   "status": 200,
+   "words": 11247
+  },
+  "S2": {
+   "url": "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet",
+   "status": 200,
+   "words": 1205
+  },
+  "S3": {
+   "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf",
+   "status": 200,
+   "words": 39704
+  },
+  "S4": {
+   "url": "https://leg.colorado.gov/bills/sb26-189",
+   "status": 200,
+   "words": 1704
+  },
+  "S5": {
+   "url": "https://www.greenhouse.com/blog/2026-candidate-ai-interview-report",
+   "status": 200,
+   "words": 2012
+  },
+  "S6": {
+   "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+   "status": 200,
+   "words": 6238
+  }
+ },
+ "lines": [
+  {
+   "line": "our AI relies only on what is said by the candidate",
+   "stands": "S1"
+  },
+  {
+   "line": "commercially reasonable",
+   "stands": "S6"
+  },
+  {
+   "line": "Tell me about a time you improved how your team works.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I'm passionate about driving operational excellence, and in my previous role I spearheaded a transformation of our quotation workflow.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Um, so, yeah, there was this thing with the quotes. At the hotel.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I check thirty old quotes and I find that most of the time is for asking finance about room prices.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I identified key bottlenecks.",
+   "stands": "our own test"
+  },
+  {
+   "line": "hang on, go back a bit",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "a really good answer",
+   "stands": "our own test"
+  },
+  {
+   "line": "So I suggested we start sending appointment reminders.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I think communication is very important, and I'm quite an organised person...",
+   "stands": "our own test"
+  }
+ ]
+}
