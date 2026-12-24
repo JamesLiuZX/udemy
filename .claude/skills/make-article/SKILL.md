@@ -27,6 +27,7 @@ has to decide, what goes stale), and `figures.js`, `figures-tall.js`, `covers.js
 ```bash
 python3 studio/tools/article.py articles/<slug> --check       # the gate
 python3 studio/tools/article.py articles/<slug> --pictures    # draws pictures/*.png, then the gate
+python3 studio/tools/kit.py articles/<slug>                   # one folder and one zip for the day of release
 python3 studio/tools/sources.py articles/<slug> --save        # opens every source and looks for every quotation
 ```
 

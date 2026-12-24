@@ -6,6 +6,7 @@ format: "9:16"
 verified: false
 points_to: "Film F4 (episodes/one-monday), lecture 3.1 of Claude at Work"
 reads: [line]            # the line to copy is read out on purpose
+copy: {title: "Copy this line, and add it to your request", text: "Give every deadline as a real date and time, worked out from when the message was sent."}
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
 sources:
   L1: {what: "Our own test, 23 December 2026: an invented inbox of twenty messages, read on Monday 1 March 2027 at 8:40. Message 13 was sent on Sunday 28 February at 19:45: They want a yes today or the slot goes. Plain question, 40 runs with three Claude models (Haiku, Sonnet, Opus): in 36 answers the reader still has until tonight. With one more line in the request: 35 of 40 say that Sunday has passed", where: "lab/today/RESULTS.md and runs.jsonl", accessed: 2026-12-23}

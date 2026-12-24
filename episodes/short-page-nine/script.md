@@ -8,6 +8,7 @@ verified: false
 points_to: "Film F4 (episodes/one-monday), lectures 7.1 and 7.2 of Claude at Work"
 reads: [line]            # the sentence to copy is read out on purpose
 allow: [Penhallow]
+copy: {title: "Copy this sentence, and put it in front of your question", text: "First tell me if anything is missing from what I gave you."}
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
 sources:
   L1: {what: "Our own test, 23 December 2026: an invented lease of nine pages, handed over without page 9. Plain question, 60 answers from three Claude models (Haiku, Sonnet, Opus): all 60 name 30 September 2027 as the last day for the notice. With page 9 the right day is 30 June. 54 of the 60 say further down that a page is missing. With one more sentence in front, 20 answers (Sonnet): the warning stands first in all 20, and the same day stands under it", where: "lab/missing-page/RESULTS.md and runs.jsonl", accessed: 2026-12-24}

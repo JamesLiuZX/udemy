@@ -1,0 +1,16 @@
+# What each piece waits for before it may go out. studio/tools/kit.py prints it on the first page of the piece's release folder.
+# This file is public: write "clearance: true" and nothing more. The reasons stand in the private HQ repository (docs/23-decisions-for-james.md says where).
+#   not_before: a date, with why. clearance: needs a written yes first. own_voice: a draft until a person has read it aloud.
+
+episodes/ai-interview:   { not_before: 2027-01-01, why: "it speaks of the Colorado law in the present tense, and that starts on this day" }
+episodes/short-hundred:  { not_before: 2027-01-01, why: "it belongs to the film about AI interviews" }
+episodes/fifty-coins:    { clearance: true, own_voice: true }
+episodes/apple-register: { clearance: true, own_voice: true }
+episodes/two-doors:      { clearance: true, own_voice: true }
+episodes/trailer:        { clearance: true, why: "it shows three films that need clearance" }
+
+articles/ninety-points-or-thirty-six:   { not_before: 2027-01-01, why: "it belongs to the film about AI interviews" }
+articles/claude-and-your-broker:        { clearance: true }
+articles/fifty-coins:                   { clearance: true }
+articles/who-owns-your-tokenised-stock: { clearance: true }
+articles/the-same-top-ten:              { clearance: true }

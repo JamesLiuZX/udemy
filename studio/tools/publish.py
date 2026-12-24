@@ -67,9 +67,9 @@ def describe(d: Path):
     made = (f"The voice in this film is {n}'s own, and {n} checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
             f"The voice in this film is computer generated. {n} is responsible for the film and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model.")
     if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")
-    ch = []
-    if t.exists() and meta.get("chapters"):
-        tm = json.loads(t.read_text()); at = {s["id"]: s["start"] for s in tm["scenes"]}
+    ch, tm = [], json.loads(t.read_text()) if t.exists() else {}; short_one = 0 < tm.get("duration", 0) < 180      # a clip or a trailer: no chapters, no thumbnails to test
+    if tm and meta.get("chapters"):
+        at = {s["id"]: s["start"] for s in tm["scenes"]}
         for i, (sid, title) in enumerate(meta["chapters"].items()):
             if sid not in at: problems.append(f"chapter for a scene that isn't there: {sid}"); continue
             ch.append((0 if i == 0 else at[sid], title))
@@ -77,7 +77,7 @@ def describe(d: Path):
         if len(ch) < 3: problems.append("YouTube shows chapters from three on")
         if short: problems.append(f"chapters closer than ten seconds: {', '.join(short)}")
         if tm.get("estimated"): problems.append("the times are estimates: record the narration first")
-    else: problems.append("no chapters: add chapters: {scene: title} to the front matter")
+    elif not short_one: problems.append("no chapters: add chapters: {scene: title} to the front matter")
     fill = lambda s: tidy(s.format(licences=CHANNEL["licences"], checked=checked(meta)))
     src = "\n".join(f"{i}. {v['what']}" + (f"\n   {v['url']}" if v.get("url") else "") for i, v in enumerate((meta.get("sources") or {}).values(), 1))
     copy = meta.get("copy") or {}      # words that the film shows and people want to paste: copy: {title: ..., text: ...}
@@ -90,7 +90,7 @@ def describe(d: Path):
         if b in desc: problems.append(f"YouTube refuses the character {b} in a description")
     open_ = slots(desc)
     out = [f"# {meta['title']}\n", "## Titles to test\n", *(f"- {x} ({len(x)} characters)" for x in meta.get("titles") or [meta["title"]]), "\n## Description\n\n```", desc, "```\n", "## Pinned comment\n\n```", pinned, "```\n", "## On YouTube's upload page\n",
-           "- [ ] Altered or synthetic content: **yes**. (The studio's rule: always tick it. It costs no reach.)", "- [ ] Paid promotion: no", "- [ ] Not made for children", "- [ ] Captions: upload build/captions.srt, language English", "- [ ] Thumbnails: put all three from build/thumbs into Test and compare", "- [ ] Do not register the music with Content ID", *(["- [ ] End screen for the last 8 seconds: one video (Best for viewer) on the drawn frame, the subscribe button on the round sign"] if t.exists() and any(s["id"] == "receipt" for s in tm["scenes"]) else []), "- [ ] The highest quality that was rendered (4K if there is one)"]
+           "- [ ] Altered or synthetic content: **yes**. (The studio's rule: always tick it. It costs no reach.)", "- [ ] Paid promotion: no", "- [ ] Not made for children", "- [ ] Captions: upload build/captions.srt, language English", *(["- [ ] Thumbnails: put all three from build/thumbs into Test and compare"] if not short_one else ["- [ ] Related video: the film that this belongs to"] if meta.get("format") == "9:16" else []), "- [ ] Do not register the music with Content ID", *(["- [ ] End screen for the last 8 seconds: one video (Best for viewer) on the drawn frame, the subscribe button on the round sign"] if any(s["id"] == "receipt" for s in tm.get("scenes", [])) and not short_one else []), "- [ ] The highest quality that was rendered (4K if there is one)"]
     if open_: out += ["\n## Still open: only James can fill these in (studio/channel.yaml)\n", *(f"- {x}" for x in open_)]
     if problems: out += ["\n## To fix\n", *(f"- {x}" for x in problems)]
     (d / "build").mkdir(exist_ok=True); (d / "build/upload.md").write_text("\n".join(out) + "\n", encoding="utf-8"); print(f"{d.name}: {len(desc)} characters, {len(ch)} chapters, {len(open_)} open slots" + "".join(f"\n  fix: {p}" for p in problems))

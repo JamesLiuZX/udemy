@@ -76,7 +76,7 @@ def film(src, name, height=720, tries=(23, 27), most=LIMIT, lesson=False):
         if lesson:      # a white board
             board(src, tmp2 := dst.with_suffix(".lesson.mp4"), 250e3); tmp2.replace(tmp); tries = ()
         elif heavy:     # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
-            rate, log = int((most * 8 / long - 88e3) * 0.97), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
+            rate, log = int(min(1900e3, (most * 8 / long - 88e3) * 0.97)), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
                 "-tune", "animation", "-b:v", rate, "-maxrate", max(rate * 5, 1500e3), "-bufsize", 6e6, "-pix_fmt", "yuv420p", "-passlogfile", log]
             run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null"); run(*head, "-pass", 2, "-c:a", "aac", "-b:a", "88k", "-movflags", "+faststart", tmp); [q.unlink() for q in dst.parent.glob(dst.stem + ".pass*")]
         for crf in () if heavy else tries:

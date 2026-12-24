@@ -80,6 +80,7 @@ in one go. Do not look at frames one at a time.
 nohup python3 studio/tools/make.py episodes/<slug> > /tmp/<slug>.log 2>&1 &
 node studio/tools/stills.mjs episodes/<slug> --scenes thumbs.js
 python3 studio/tools/publish.py episodes/<slug>              # build/upload.md
+python3 studio/tools/kit.py episodes/<slug>                  # one folder and one zip for the day of release, with what is still missing on its first page
 python3 studio/tools/sources.py episodes/<slug> --save       # every source page opened again; once more on the day of release
 ```
 

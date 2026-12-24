@@ -51,7 +51,8 @@ join very short sentences to their neighbours.
 - Paper that carries a mark is not tilted, and the words in a `.win` stand in one inner `<div>`,
   or each bold word drops to its own line.
 - A line that viewers should copy may be spoken word for word: name its scene in the front matter
-  (`reads: [scene]`), and the gate leaves it alone.
+  (`reads: [scene]`), and the gate leaves it alone. Put the same words, exactly as they were tested, under
+  `copy: {title: ..., text: ...}`: the upload text then offers them to be pasted.
 
 ## 4. Check, render, hand over
 
@@ -59,6 +60,7 @@ join very short sentences to their neighbours.
 node studio/engine/lint.mjs episodes/short-<slug>                       # 0 errors. It also sees what a caption covers
 node studio/engine/render.mjs episodes/short-<slug> --sheet --step 1.4 --cols 11
 python3 studio/tools/make.py episodes/short-<slug>
+python3 studio/tools/kit.py episodes/short-<slug>                        # one folder and one zip for the day of release
 ```
 
 Look at the sheet once, at the size of a phone. Can you follow it without sound? Does the last frame

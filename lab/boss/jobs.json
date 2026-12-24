@@ -9,7 +9,8 @@
     "haiku": 10
    },
    "arms": {
-    "boss": "You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?"
+    "boss": "You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?",
+    "short": "You're my boss. Which line on this page don't you believe, and what would you ask me?"
    },
    "intro": "Each text answers a person who pasted the page below and asked the AI to play their boss: which line on the page don't you believe, and what would you ask me?",
    "checks": {

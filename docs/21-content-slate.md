@@ -93,7 +93,7 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him, twenty times out of twenty | F3, article A7. Not before 1 January 2027 | Finished, in a draft voice |
 | `short-for-you-only` | The AI kept the secret out of the list. Then it wrote it underneath. 40 times out of 40 | F4, lecture 1.2 | Finished, in a draft voice |
 | `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us last that a page was missing | F4, lectures 7.1 and 7.2 | Finished, in a draft voice |
-| `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Script and voice ready, pictures in production |
+| `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Finished, in a draft voice |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |

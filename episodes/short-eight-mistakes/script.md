@@ -11,6 +11,7 @@ duration_target: 1
 format: "9:16"
 lane: ai
 fps: 30
+copy: {title: "Copy this, and hand over the files that the page was made from", text: "Check this report for mistakes before I send it."}
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
 allow: [Ferreira]
 sources:
