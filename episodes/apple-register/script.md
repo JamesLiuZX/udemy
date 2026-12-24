@@ -55,6 +55,7 @@ sources:
   S22: {what: "A European broker on its older stock tokens: derivative contracts", note: "'Priced at the prices of the underlying securities without granting rights to them'", where: "https://robinhood.com/eu/en/support/articles/about-stock-tokens/", accessed: 2026-12-24}
   L1: {what: "Our own test, 23 December 2026: words typed into ten real papers. Three never say insolvent", note: "We typed insolven, which finds insolvency too", where: "docs/research-2026-12/data/13-word-test.csv", accessed: 2026-12-23}
   C1: {what: "Our sum, simplest pool, no fee: 46 x 46 / 146 = 14.49 left of 46 dollars, so 31.51 out", where: "this script", accessed: 2026-12-23}
+reads: [words]
 ---
 
 ## app {lead: 0.5, tail: 0.35}
@@ -260,3 +261,8 @@ And if you want your own name up there, you don't need a token. Ask your broker 
 > see: the ledger from the opening. Your card slides along the edge once more. This time a line is ruled for it, and it fits. The counter turns from 21,458 to 21,459.
 > sound: pen on paper. One turn of the counter. Out.
 > source: S1, S13
+
+## receipt {dur: 13}
+> see: the end card, the same till receipt in every film (kit/receipt.js). The ten bars at its foot are the ten papers that we searched, as wide as the word "insolvent" is frequent in them, and in colour where it never comes up. Beside it a frame and a circle stay free for YouTube's next video and its subscribe button.
+> sound: a small printer, a tear, then eight quiet seconds of music.
+> source: L1, S1
