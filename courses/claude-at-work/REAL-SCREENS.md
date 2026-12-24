@@ -21,12 +21,14 @@ What happens to the pictures: `node studio/tools/hand.mjs` puts flat boxes over 
 
 | Shot | Open | Show | For |
 | --- | --- | --- | --- |
-| **01** | Settings, Usage | How much is used, and when it starts again | 2.1 |
+| **00** | claude.ai, signed out | The address, and the button that makes an account | 2.1 |
+| **01** | Your initials at the bottom left, then Settings, then Usage | Three pictures: the open menu, the list of settings, and how much is used and when it starts again. If you ever run into the limit, that message too | 2.1 |
 | **02** | Settings, Capabilities | The switch "Create and edit files" (or "Code execution and file creation") | 2.1 |
 | **03** | Settings, Privacy | "Help improve our AI models": once on, once off | 2.2 |
+| **03a** | Any harmless answer | The two thumbs under it, and the small form with "Submit" after a click on one. Don't send it: the whole chat would go with it | 2.2 |
 | **04** | The page with what it remembers | Two or three harmless notes, one of them being deleted | 2.2 |
 | **05** | A new chat | The ghost at the top right, before and after the click | 2.2 |
-| **06** | The message box | The menu with Manual and Auto. If the free plan has none, take it on the paid one and say so | 2.2 |
+| **06** | The message box | The menu with Manual and Auto, open and then with Manual chosen. If the free plan has none, take it on the paid one and say so | 2.2 |
 | **07** | Connectors | The list, one of them set to "Always ask" | 2.2 |
 | **08** | Projects, New Project | Name: `Tolliver Tents`. Then "Set project instructions" with the three sentences below. Then the first chat inside it: `Who am I, and what day is it?` and its answer | 2.3 |
 
@@ -35,6 +37,13 @@ Today is Monday, 1 March 2027.
 I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
 My reports go to Ines, who owns it, and who likes them short.
 ```
+
+While you're there, answer four questions in `about.txt`. The lectures depend on them, and the help pages leave them open:
+
+- Does a **free** account show the Usage page (2.1), and does it name a limit for the week as well, or only for five hours?
+- Does a free account show the menu with Manual and Auto at all (2.2)?
+- Is the switch called "Help improve our AI models" or "Help Improve our AI models" (2.2), and is the other one "Create and edit files" or "Code execution and file creation" (2.1)?
+- Does the free plan still give you five projects (2.3)?
 
 ## 2. The practice folder (every lecture with a "your turn")
 

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/old-file/runs.jsonl",
+ "test": "old-file",
+ "arm": "undated, old first",
+ "run": 3,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 4.8,
+ "text": "**It's either 890 or 950 per day: your two price lists disagree, and I can't tell which is current.**\n\n- `prices.txt` says **890**\n- `prices (1).txt` says **950**\n\nThe big tent is the only price that differs. Neither list has a date, and the \"(1)\" in the name doesn't show that it's newer, since it's often just added when a second file with the same name is saved.\n\nBefore quoting a customer, check with whoever sets the prices or look at a recent invoice or booking for the big tent. If you tell me which is right, I'll use that figure, and it's worth removing or renaming the old list so it doesn't get quoted by mistake."
+}

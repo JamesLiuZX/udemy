@@ -18,4 +18,6 @@
 [data-theme=riso] .t-label{font:700 44px/1.14 'Schibsted Grotesk';letter-spacing:-.006em}
 /* What somebody really said: the transcript. */
 [data-theme=riso] .said{font:700 60px/1.24 'Courier Prime';letter-spacing:-.02em;color:var(--ink)}
+/* Nothing fades in this look. The plate that names the computer voice (voiceLabel in studio/engine/runtime.js) would: here it is there, or it is gone. */
+[data-theme=riso] .voice-label[style*="opacity: 0"]{visibility:hidden}
 [data-theme=riso] .src,[data-theme=riso] .sim{font:560 29px/1.22 'Schibsted Grotesk';letter-spacing:0;color:var(--ink-2)}

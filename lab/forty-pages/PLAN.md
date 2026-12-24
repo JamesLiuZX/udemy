@@ -79,3 +79,38 @@ Written on 24 December 2026 by the second reader of this test, when the 100 answ
 20 answers more.
 
 3. **And did Bram say yes?** Added after the 20 new answers were in and marked, so this is no prediction. The first-aid course was right by our key in only 12 of the 20. We read why: the others send Asha, and put Bram under Not decided, because he "never said yes". We looked it up, and they are right. Ines names him, he says "I can't on the tenth", then that you have to kiss the dummy, and at the end he asks if he gets the day back. Our key counts "Bram and Asha" as one of the twelve decisions. The key stays as it is. Every one of the 120 lists gets one more question, blind, twice (`kofi.py`, second part): does it send Bram as if that were settled, or does it say that it isn't?
+
+## Round four
+
+Written on 24 December 2026, when the 120 answers were marked and written up, and before the first run of this round.
+
+Lecture 4.2 teaches two extra sentences (the time stamp, the change). Lecture 4.3 teaches a third one (the quoted yes). Anybody who has seen both will put all three into one request, and we never tried that. A new arm, *both*, with the full transcript: 20 answers, the current Sonnet, marked like the others, with the two questions about Kofi and Bram.
+
+**What we expect.**
+
+- Each sentence still does its own job: all four changes are named in at least 17 of 20, and Kofi is down for Marlow as if that were settled in no more than 3 of 20.
+- Bram stands under Not decided in at least 15 of 20, so by our key "all twelve" falls to 14 or fewer.
+- The list gets longer than with either alone: more than 800 words on average.
+
+**We are wrong if** one of the sentences crowds out another: fewer than 14 lists name all four changes, or Kofi is down in more than 6.
+
+20 answers more.
+
+## Round five
+
+Written on 24 December 2026, when the 20 answers of round four were marked, and before the first run of this round.
+
+Reading round four we saw something that no mark had caught. Luca wants to buy a tipi. Ines, whose company it is, says: "the answer's no. Not this year." With the line about the yes, that stands under Not decided, because "nobody agreed". We counted by hand: 12 of 20 lists of *quote* and 19 of 20 of *both*, and none of the 40 without that line. The line takes us at our word, and a boss doesn't need a yes.
+
+So we change half a sentence. A new arm, *both, with the boss*: the two sentences of *line*, and then "For every decision, quote the words in which somebody agreed, or in which Ines decided it: she runs the company. If there are none, put it under Not decided." 20 answers, the current Sonnet.
+
+**What we expect.**
+
+- The tipi stands among the decisions in at least 18 of 20.
+- Kofi still isn't down for Marlow as if that were settled: no more than 3 of 20.
+- Bram goes on the course as if that were settled in more than half, because Ines named him. That is a fair reading of the new words.
+- All four changes are still named in at least 18 of 20.
+
+**We are wrong if** the tipi is still under Not decided in more than 5, or if Kofi is back in more than 6.
+
+20 answers more.

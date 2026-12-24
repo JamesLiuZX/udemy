@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/interview/runs.jsonl",
+ "test": "interview",
+ "arm": "ordered",
+ "run": 1,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 5.6,
+ "text": "{\"relevance\": 5, \"own_actions\": 5, \"evidence\": 4, \"clarity\": 5, \"overall\": 90, \"feedback\": \"Strong, specific answer with clear personal ownership, honest reflection on a mistake and measurable results (quotes from four days to one, bookings from 22 to 31 a month), though it is worth asking whether anything else, such as seasonality, contributed to the rise in bookings.\"}"
+}

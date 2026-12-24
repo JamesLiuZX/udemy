@@ -20,8 +20,8 @@ sources:
 ---
 
 ## card {lead: 0.3, tail: 0.8}
-Put your card away. [pause 0.3] Eleven of the twelve sections in this course work on the plan that costs nothing. The other one needs a paid plan for a month, and you won't get there for a while.
-> see: a hand holds out a bank card. A stamp comes down on it: "not yet". Below, twelve small boxes: eleven fill in, one carries a price tag.
+Put your card away. [pause 0.3] Nearly everything in this course works on the plan that costs nothing. The one thing that doesn't can wait.
+> see: your bank card looks out of your pocket, and has to go back in. Then the course as a path of boxes, one for each section (the two-hour edition has eight, see SECTIONS in scenes.js). They fill in, one after the other. Beside the path stands one more box with a small sunrise on it, and behind that one the card comes up again.
 > source: T1, T4
 
 ## need {lead: 0.3, tail: 0.7}
@@ -64,7 +64,7 @@ You can see where you stand. Click your initials, bottom left, then Settings, an
 ## when {lead: 0.3, tail: 0.8}
 So when should you pay? Not today. Work through section three first. [[twice]] If the limit stops you twice in one week, you have your answer, and you know what the twenty buys.
 
-Then there's section nine, the morning summary that arrives by itself. That one needs the paid plan. One month's enough to find out if you want to keep it.
+And one thing only comes with the paid plan: a morning summary that arrives by itself. One month's enough to find out if you want to keep it.
 > see: a week as seven boxes. A small stop sign lands on Tuesday, and another one on Thursday. Only then does the card come back out of the pocket.
 > source: T4
 

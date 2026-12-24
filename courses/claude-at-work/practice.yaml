@@ -41,7 +41,7 @@ about:
   "3.5": "\"Where does it say that?\" Ask for the page and the words, but only when somebody is going to check. Ends with the whole brief on one page. Files: 4-warehouse-lease.txt and the-brief.pdf."
   "4.1": "The list from the meeting is clean, and four of its six questions belong to nobody. Write one name beside each, ask, and put the answers in with one sentence that leaves the rest of the list alone. Files: 1-meeting-notes.txt and request-2.txt."
   "4.2": "An hour and a half of talk, forty-two pages, and your boss wants one. Two sentences that bring back the last version of everything, and three visits that prove it. Files: 9-planning-day.txt and request-4-planning-day.txt."
-  "4.3": "Somebody proposes, nobody answers, and by the afternoon it stands in the minutes. Ask for the words in which somebody agreed, and read only those. Files: 13-monday-meeting.txt and request-4-who-said-yes.txt."
+  "4.3": "Somebody proposes, nobody answers, and by the afternoon it stands in the minutes. Ask for the words in which somebody agreed, and read only those. Files: 13-monday-meeting.txt, request-4-who-said-yes.txt, and request-4-long-meeting.txt for your own next long one."
   "4.4": "Four heaps, real dates, and a line for the deadlines that are already over. And what to open yourself before you answer anybody. Files: 2-inbox.txt and request-4-inbox.txt."
   "4.5": "Nobody writes \"we're letting you down\". They write \"Two weeks today, and she's yours\". How to find the bad news in a friendly letter, and why the AI needs your diary for the worst kind. File: 12-friendly-messages.txt."
   "4.6": "A complaint, a no, and somebody who hasn't paid. The letters are good, and one of them makes a promise in your name, every single time. File: 11-three-hard-messages.txt."
@@ -266,7 +266,7 @@ sections:
             - {a: "Ask the AI who'd be the right person for it.", why: "It has never met any of them. It'll give you a sensible name, and that's still a guess."}
             - {a: "Take it out, so that the list looks finished.", why: "Now nobody has the key, and nobody knows that nobody has it."}
             - {a: "Write one name beside it, and ask that person.", right: true, why: "The AI isn't allowed to guess. You are, because you know them. A question with a name on it gets an answer."}
-        - q: "The minutes say: \"Decided: we close at four on Fridays.\" You look it up in the transcript. Sam says: \"So from now on we close at four on Fridays.\" The next line is: \"Has anybody seen the stapler?\" What was decided?"
+        - q: "The minutes say: \"Decided: we close at four on Fridays.\" You look it up in the transcript. Sam, who started in May, says: \"So from now on we close at four on Fridays.\" The next line is: \"Has anybody seen the stapler?\" What was decided?"
           lecture: "4.3"
           options:
             - {a: "Nothing yet. It goes under Not decided.", right: true, why: "Sam held out a hand, and nobody took it. One question on Monday is cheaper than a customer at a locked door on Friday."}

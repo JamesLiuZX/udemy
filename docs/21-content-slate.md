@@ -52,7 +52,7 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 
 ### Titles to test
 
-YouTube lets a channel test three titles or thumbnails against each other. We measured which words go with unusual success (file 05). "Strong words" counts seven signals such as
+YouTube lets a channel test three titles or thumbnails against each other, once the channel has passed its second check (`studio/channel/README.md`, section 5). We measured which words go with unusual success (file 05). "Strong words" counts seven signals such as
 "explained", "tutorial", "for beginners" and a named tool. With none of them, 17% of videos reach twice the channel's usual views. With three or more, 42% do. That is a pattern, not a promise.
 
 | Film | A: the search title | B: the curiosity title | C: the number title |

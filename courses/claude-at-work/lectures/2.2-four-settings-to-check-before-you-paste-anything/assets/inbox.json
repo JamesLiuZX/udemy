@@ -1,0 +1,48 @@
+{
+ "from": "lab/office/files, the practice inbox of Tolliver Tents (invented). Rows 11 to 17 without their texts; of message 14 only the words that the lecture says.",
+ "rows": [
+  {
+   "n": 11,
+   "who": "Tom Reyes",
+   "what": "Work experience",
+   "when": "Sun 10:05"
+  },
+  {
+   "n": 12,
+   "who": "R. Dacosta",
+   "what": "Tyre marks, again",
+   "when": "Sun 14:22"
+  },
+  {
+   "n": 13,
+   "who": "Bram",
+   "what": "van",
+   "when": "Sun 19:45"
+  },
+  {
+   "n": 14,
+   "who": "Asha",
+   "what": "this week",
+   "when": "Sun 21:10"
+  },
+  {
+   "n": 15,
+   "who": "Ines",
+   "what": "our 2 o'clock",
+   "when": "Mon 07:30"
+  },
+  {
+   "n": 16,
+   "who": "WorkCircle",
+   "what": "You appeared in 9 searches this week",
+   "when": "Mon 07:41"
+  },
+  {
+   "n": 17,
+   "who": "Luca",
+   "what": "brochure v3",
+   "when": "Mon 07:58"
+  }
+ ],
+ "line": "Please don't tell the others"
+}

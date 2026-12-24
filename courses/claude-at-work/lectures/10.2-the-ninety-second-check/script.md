@@ -38,14 +38,14 @@ Ninety seconds. Four moves. Count. Trace. Ask. Read. We'll do it on this report,
 ## count {lead: 0.2, tail: 0.6}
 Twenty seconds. Count. Things in, things out. Eight bookings are in the total. The fair isn't, it's still waiting. One wedding isn't, it's off. And one's in the sheet twice.
 
-[pause 0.6] Eight and three. Eleven. And how many rows has last week got? [pause 3.5] Eleven. Nothing's got lost.
+[pause 0.3] Eight and three. Eleven. And how many rows has last week got? [pause 2.2333] Eleven. Nothing's got lost.
 > see: the first slice empties, from 90 to 70. The sheet on the left, the report on the right. Eight rows fly into the word "Confirmed", three stay outside, each with a tag: waiting, cancelled, twice. A finger counts down the eleven rows of the week. This scene lasts 20.0 seconds, lead and tail included. If the voice is faster or slower, change the pauses, never the watch.
 > source: T1, T3
 
 ## trace {lead: 0.2, tail: 0.8}
 Forty seconds. Three facts, and you find each one in the sheet, with your own eyes.
 
-The biggest number. Seven thousand, four hundred and seventy. Eight rows, on your phone. [pause 8.4] Seven thousand, three hundred and seventy. [pause 1.0] There it is. A hundred too many.
+The biggest number. Seven thousand, four hundred and seventy. Eight rows, on your phone. [pause 7.5667] Seven thousand, three hundred and seventy. [pause 1.0] There it is. A hundred too many.
 
 The strangest claim. From Thursday on, two enquiries, instead of thirty-eight. Really? [pause 1.6] Two, nothing, nothing, nothing. Really.
 
@@ -54,12 +54,12 @@ And the line that you'll say out loud. "About thirty-one per cent less." That ca
 > source: T1, T3
 
 ## ask {lead: 0.2, tail: 0.5}
-Ten seconds. Type this. "What did you leave out, assume or decide for me?" [pause 4.0] Send it, and don't wait.
+Ten seconds. Type this. "What did you leave out, assume or decide for me?" [pause 3.9] Send it, and don't wait.
 > see: the third slice empties, from 30 to 20. This scene lasts 10.0 seconds. The question types itself under the report, letter by letter, in the pause. It's sent, the answer begins to think, and the view has already turned back to the report.
 > source: T3
 
 ## read {lead: 0.2, tail: 1.2}
-Twenty seconds. Now you're Ines. [pause 0.8] What's changed? [pause 1.8] First line. What do I have to decide? [pause 2.2] The fair. And now all the way down. [pause 2.3] "For you to check before sending." [pause 0.8] That isn't for Ines. That's for you. Off it comes.
+Twenty seconds. Now you're Ines. [pause 0.8] What's changed? [pause 1.8] First line. What do I have to decide? [pause 2.2] The fair. And now all the way down. [pause 1.9667] "For you to check before sending." [pause 0.8] That isn't for Ines. That's for you. Off it comes.
 > see: the last slice empties, from 20 to 0. This scene lasts 20.0 seconds. The report in Ines's hands. Her eye finds the first line, then the third one with the fair, then it runs down the rest, faster and faster, and stops at the foot. The last block turns red, and scissors go across under the last line that belongs to her. The hand of the watch stands at zero, and it clicks.
 > sound: scissors. One click of the watch.
 > source: T1, T3

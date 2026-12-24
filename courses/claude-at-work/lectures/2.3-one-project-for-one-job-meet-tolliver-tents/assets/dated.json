@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/old-file/runs.jsonl",
+ "test": "old-file",
+ "arm": "dated, old first",
+ "run": 1,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 2.7,
+ "text": "The big tent costs **950 per day**, according to the 2027 price list (up from 890 in 2026)."
+}

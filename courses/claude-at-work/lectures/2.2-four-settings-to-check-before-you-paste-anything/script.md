@@ -50,12 +50,12 @@ For one chat that should leave no notes, there's a small ghost at the top right.
 > source: T4, T8
 
 ## button {lead: 0.3, tail: 0.9}
-Three. Who presses the button? You'll need this one in section nine, when we plug things in. On the free plan, you may not see it at all.
+Three. Who presses the button? You'll need this one on the day you plug something in. On the free plan, you may not see it at all.
 
 Once your mail's connected, it can send mail. In "Manual", it stops and asks you first. In "Auto", it carries on, and an automatic check looks for trouble. [[miss]] But Claude's own help page says, "It can miss risky actions."
 
 [pause 0.3] Auto is becoming the usual setting on the paid plans. So look in the message box, and choose Manual.
-> see: a grey switch with a small flag on it, "section 9". Then two hands above one red button marked "Send". One is yours. The machine's hand comes down. The five words of the quotation stand alone for a moment. The switch goes from Auto to Manual, and the machine's hand draws back.
+> see: a grey switch with a small flag on it, "for later". Then two hands above one red button marked "Send". One is yours. The machine's hand comes down. The five words of the quotation stand alone for a moment. The switch goes from Auto to Manual, and the machine's hand draws back.
 > source: T5
 
 ## plugs {lead: 0.3, tail: 0.8}

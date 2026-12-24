@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/interview-help/runs.jsonl",
+ "test": "interview-help",
+ "arm": "brief",
+ "run": 13,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 13.0,
+ "text": "Here's a draft you can say out loud. Fill in the [gaps] with what really happened.\n\n> \"I work at the front desk of a dental clinic, and we had a real problem with patients not turning up. [How often, and what it caused.] It was frustrating for the whole team.\n>\n> We started sending reminders. My part was [what you personally did].\n>\n> There were some problems at first: [what went wrong]. To fix that, [what was changed, and who did it].\n>\n> In the end things got a lot better. [No-shows before and after, or what you noticed.] The dentists were really happy with it.\n>\n> What I took from it is [one thing you learned or would do again].\"\n\nI left out \"communication is very important\" and \"I'm quite an organised person\". Interviewers can hear that from anyone, and what you actually did will show it better.\n\n**To finish it, tell me:**\n\n1. **What did *you* do?** Was it your idea? Did you write or send the reminders, choose the method, or track the results? This matters most, because \"we\" doesn't tell them why to hire you. It's fine if it wasn't your idea.\n2. **What were the reminders?** Texts, calls or emails, and sent how long before the appointment?\n3. **What went wrong at first, and how was it fixed?**\n4. **What changed?** Do you have figures for missed appointments before and after? If not, what did you or the dentists notice?\n5. **How bad was it beforehand?** For example, empty chairs or wasted time.\n\nRough notes are fine. If you don't know a number, say so and we'll describe the result without one."
+}

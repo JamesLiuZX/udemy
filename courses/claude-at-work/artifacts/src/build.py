@@ -45,6 +45,7 @@ request-2.txt                The same, with the sentence that keeps private line
 request-3.txt                The short update for Dana, with the two things that must stay. Lecture 3.4
 request-4-planning-day.txt   The planning day, with the time stamps and the changes. Lecture 4.2
 request-4-who-said-yes.txt   The Monday meeting, with the words in which somebody agreed. Lecture 4.3
+request-4-long-meeting.txt   All of it for a long meeting: the stamps, the changes, who agreed, and who may decide. Lecture 4.3
 request-4-inbox.txt          The inbox in four heaps. Put your own day in its first line. Lectures 4.4, 4.7
 request-5-report.txt         The weekly report for the stairs, in one go. Lecture 5.1
 request-5-numbers.txt        The same in two steps: first the numbers, as a table. Lecture 5.2
@@ -104,6 +105,7 @@ def papers():
         "request-3.txt": " ".join([tasks["update"]["ask"], tasks["update"]["lines"]["decision"], tasks["update"]["lines"]["shape"], "Whatever you leave out, keep two things: the date, and what this does to the money."]) + "\n\nWrite only the finished text, ready to send.\n",
         "request-4-planning-day.txt": day["opening"].strip() + "\n\n" + day["jobs"]["day"]["arms"]["line"].strip() + "\n",
         "request-4-who-said-yes.txt": who["opening"].strip() + "\n\n" + who["jobs"]["meeting"]["arms"]["quote"].strip() + "\n",
+        "request-4-long-meeting.txt": day["opening"].strip() + "\n\n" + day["jobs"]["day"]["arms"]["both, with the boss"].strip() + "\n",
         "request-4-inbox.txt": tuesday["opening"].strip() + "\n\n" + tuesday["jobs"]["monday"]["arms"]["heaps"] + "\n",
         "request-5-report.txt": opening + "\n\n" + stairs["report"]["arms"]["stairs, four numbers, decide, how big"].strip() + "\n",
         "request-5-numbers.txt": opening + "\n\n" + first["table"]["arms"]["numbers"].strip() + "\n",

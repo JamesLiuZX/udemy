@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/interview-help/runs.jsonl",
+ "test": "interview-help",
+ "arm": "plain",
+ "run": 12,
+ "model": "haiku",
+ "day": "2026-12-23",
+ "seconds": 19.8,
+ "text": "Here's a version you can say out loud. Replace the bracketed parts with real details, since specific numbers and examples are what make an answer memorable.\n\n---\n\n\"At my dental clinic, we had a real problem with patients not showing up for appointments. When someone missed a slot, the dentist's time was wasted, and at the front desk we spent a lot of our day rebooking people and dealing with frustration on all sides.\n\nI looked at the pattern, and most of the missed appointments came down to people simply forgetting. So I suggested we start sending appointment reminders. The first version wasn't perfect. [For example: some messages went out too early, a few patients had old phone numbers, and we got some complaints about the wording.] I didn't want to just drop it, so I [checked the list each week, moved the reminder to two days before with a same-day follow-up, and added a line asking patients to reply to confirm]. After about [two months], our no-show rate fell from around [X%] to [Y%]. The dentists told me the schedule was fuller and more predictable, which made a real difference to their day.\n\nWhat I took from it is that communication is what makes a team work. I'm naturally organised, so I tend to notice where a process is breaking down. But the change only worked because I involved the team, listened to what wasn't working, and kept adjusting instead of declaring it finished.\"\n\n---\n\n**Tips:**\n- **Keep the \"problems at first\" part.** Interviewers like to see that you adapted, not just that it went well.\n- **Use \"I\" for your actions** and \"we\" for the team's. They want to know what you personally did.\n- **Aim for about 90 seconds** when spoken. If you're short on time, cut the middle paragraph down to one sentence.\n- **Practise it out loud twice** so it sounds natural rather than memorised."
+}

@@ -1,0 +1,9 @@
+Tolliver Tents, price list
+
+Big tent, per day: 890
+Small tent, per day: 420
+Table, per day: 9
+Chair, per day: 2.50
+Heater, per day: 45
+Lantern, per day: 1.20
+Delivery inside Marsh End: free

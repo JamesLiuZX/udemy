@@ -30,7 +30,7 @@ Welcome to Tolliver Tents.
 > made-up data
 
 ## drawer {lead: 0.3, tail: 0.8}
-You'll do ten jobs for them in this course, so give them one place. Claude calls it a project. Think of a drawer with a note on the front. The drawer holds the papers. The note says who you are. And every chat in there has read the note first.
+You'll do one job after another for them, so give them one place. Claude calls it a project. Think of a drawer with a note on the front. The drawer holds the papers. The note says who you are. And every chat in there has read the note first.
 
 [[five]] On the free plan you get five drawers. One's enough for now.
 > see: a cabinet with five drawers. The top one slides out, and a blank card is pinned to its front. A chat bubble passes the card, and nods.
@@ -81,7 +81,7 @@ Then test the note. Start a chat inside the project, and ask, "Who am I, and wha
 ## turn {lead: 0.3, tail: 0.8}
 Your turn. Make the project. Call it Tolliver Tents. Type the three sentences, and ask it who you are.
 
-The harder one: write the same note for your own job. Who you are, what your place does, and who reads your work. Keep it. In section eleven, it becomes the front of your own first drawer.
+The harder one: write the same note for your own job. Who you are, what your place does, and who reads your work. Keep it. At the end of the course, it becomes the front of your own first drawer.
 > see: a card with the task and the harder one. Three seconds of quiet.
 > made-up data
 

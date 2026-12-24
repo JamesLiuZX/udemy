@@ -7,6 +7,7 @@ titles:
   - "How to Answer an AI Interview in 2027: Full Guide (Tested 360 Times)"
 promise: "After this you will know what an AI interviewer can see, what moved the score in our 360 runs, and how to build one good answer tonight."
 verified: false
+reads: [two, before, build, last]
 duration_target: 11
 chapters:
   two: "Same person, same question: 36 or 77"
@@ -271,3 +272,8 @@ But whatever else they look at, they get your words. And your words are the part
 [pause 0.4] You've got one of those stories. Find the number, [pause 0.25] and say it in order.
 > see: the first shot again: the chair, the laptop, the green light. The chair is empty now, and it is turned towards us. The names of the four lines stand on the wall behind it, one by one, and small under the second: with whom?
 > sound: the recording beep from the start. Then room tone.
+
+## receipt {dur: 13}
+> see: the end card, the same till receipt in every film (kit/receipt.js). The bars at its foot are the average scores of our eleven answers, one bar for every marker that saw the answer, as wide as the score is high. The polished answer stands in colour. Beside it a frame and a circle stay free for YouTube's next video and its subscribe button.
+> sound: a small printer, a tear, then eight quiet seconds of music.
+> source: L1

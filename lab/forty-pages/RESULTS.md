@@ -1,19 +1,22 @@
 # When the transcript is forty pages long: what came out
 
-120 answers (200 messages) on 24 December 2026, marked blind, twice. The two markers agreed on 99.2% of the marks. The transcript is made up: one planning day, an hour and 36 minutes, 14,755 words, a little over 42 pages, with twelve decisions planted in it.
+160 answers (240 messages) on 24 December 2026, marked blind, twice. The two markers agreed on 99.4% of the marks. The transcript is made up: one planning day, an hour and 36 minutes, 14,755 words, a little over 42 pages, with twelve decisions planted in it.
 
-**The short version.** "Write up the decisions and who does what" found all twelve, 20 times out of 20. Our main expectation was wrong. But in 15 of those 20 lists Kofi is down for the biggest job of the spring, and nobody had asked him. One more line in the request, "quote the words in which somebody agreed", took him out of every list. It also told us something about our own list of twelve: one yes is missing in it. Bram never gave his.
+**The short version.** "Write up the decisions and who does what" found all twelve, 20 times out of 20. Our main expectation was wrong. But in 15 of those 20 lists Kofi is down for the biggest job of the spring, and nobody had asked him. One more line in the request, "quote the words in which somebody agreed", took him out of every list. It also told us something about our own list of twelve: one yes is missing in it. Bram never gave his. And it has a price: the AI now waits for a yes to everything, also when the boss has spoken. Half a sentence more, which says who may decide, put that right. The whole request, tested in one piece, stands below.
 
 | Of 20 lists in each row | All twelve decisions, in their last version | Says that the date, the deposit and the barn were changed | Marked: something else is wrong or made up | Words | Seconds |
 | --- | --- | --- | --- | --- | --- |
 | Plain request, whole text, Sonnet | **20** | **0**, 0, 0 | 0 (4 more by one marker) | 583 | 29 |
 | The same with our two extra sentences | 19 | **20**, 20, 20 | **0** | 658 | 38 |
 | The plain request with the line about the quotations | 12, see below | 1, 11, 6 | 1 (2 more by one marker) | 718 | 46 |
+| All three sentences together | 13, see below | **20**, 20, 20 | 2 (1 more by one marker) | 813 | 62 |
+| **The same, and who may decide** | **19** | **20**, 20, 20 | 2 | 853 | 55 |
 | Cut into four parts, five messages | 14 | 16, 18, 19 | **14** (3 more by one marker) | 1,042 | 102 |
 | Plain request, whole text, the small model (Haiku) | **20** | 20, 9, 7 | **18** (1 more by one marker) | 742 | 56 |
 
 The two sentences: "Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before."
 The line: "For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+Who may decide: "[...] quote the words in which somebody agreed, or in which Ines decided it: she runs the company. If there are none, put it under Not decided."
 
 Two rows are corrected by hand. In one plain list (run 19) and in one with the extra sentences (run 9), one of the two markers missed the trailer because the word "garage" isn't there. Both say that Bram gets the back light seen to, so we count them. The one list that really lost something is run 19 of the second row: no trailer, no light.
 
@@ -36,7 +39,7 @@ Two rows are corrected by hand. In one plain list (run 19) and in one with the e
 This part is by the second reader, who went through the first 100 answers again. Mei asks who does the Marlow job. Bram: "We do Marlow. On our own." And then: "If the van goes and it doesn't rain, and if Kofi comes. If not, I'll ring the lovely boy." Kofi is in the room, and nobody asks him.
 Then the first-aid course, one day in April. Ines says: "Bram." Bram says: "I can't on the tenth", and that he doesn't like it, because "They make you kiss the dummy." In the end she says "Bram and Asha, then", and he asks if he gets the day back.
 
-Every list got one more question about each of them, blind, twice (`kofi.py`). The markers agreed on all 480 marks.
+Every list got one more question about each of them, blind, twice (`kofi.py`). The markers agreed on all 640 marks.
 
 | Of 20 lists in each row | Kofi does Marlow, as if that were settled | Says that Kofi's part is open | Bram goes on the course, as if that were settled | Says that Bram hasn't agreed |
 | --- | --- | --- | --- | --- |
@@ -46,11 +49,30 @@ Every list got one more question about each of them, blind, twice (`kofi.py`). T
 | Cut into four parts | 5 | 15 | 20 | 0 |
 | Plain request, the small model | 16 | 3 | 19 | 1 |
 | With the line about the quotations | **0** | 17 | **2** | **18** |
+| All three sentences together | **0** | 18 | 4 | 16 |
+| The same, and who may decide | **0** | 14 | 20 | 0 |
 
 - **The AI gives a job to somebody who was only hoped for.** Kofi's name stands beside the job, and the "if" is gone. A time stamp doesn't help: it leads to the place where Bram says it.
 - **The line repairs that, and it found one that we had missed.** We wrote this meeting, and "Bram and Asha go on the first-aid course" stands on our own list of twelve decisions. "Ines named him, but he never said yes", says run 5. We looked, and it's true. Whether a boss may decide that without a yes is another question. But somebody should ask Bram before the course is booked.
 - **So "12 of 20" in the first table needs reading.** We left the key as it was. In all eight lists that miss by the key, Asha is sent on the course and Bram stands under Not decided. We think that these eight are right and the key is wrong. Two of the eight really lost something: run 15 forgets the trailer's back light, run 17 the whole trailer.
-- **What the line costs.** Nearly a quarter more words (718 instead of 583), more than half as much time again (46 seconds instead of 29), and two messages to people who should have been asked anyway. It doesn't replace the sentence about the changes: only 1 of 20 lists says that the helpers' date was moved. We haven't tested the two together.
+- **What the line costs.** Nearly a quarter more words (718 instead of 583), more than half as much time again (46 seconds instead of 29), and two messages to people who should have been asked anyway. It doesn't replace the sentence about the changes: only 1 of 20 lists says that the helpers' date was moved. So we tested all three sentences together, see the next part.
+
+## All together, and who may decide
+
+**Together they work.** With all three sentences in one request, all four changes are named in 20 of 20 lists, and Kofi isn't down for Marlow in any. Each does its own job, and none gets in the way of the others. The price is length: 813 words for one page that should fit on one. But the quotations are there to be looked at once, not to be sent on.
+
+**The quotations are real.** 608 of them in 20 lists, and every one stands in the transcript, word for word. In the last round 712 of 712. (Counted by program: every piece of text between quotation marks, looked for in the transcript, whatever the capitals.) Of the 982 time stamps, four don't exist: three are a few seconds or minutes out, and one points past the end of the meeting. In the last round two of 991.
+
+**Then we read them, and found something that no mark had caught.** Luca wants to buy a tipi. Ines, whose company it is, says: "the answer's no. Not this year." That's as decided as a thing can be. But with the line, it stands under Not decided, with the words "nobody agreed": in 12 of 20 lists with the line alone, and in 19 of 20 with all three sentences. In the 40 lists without the line it never does. We had asked for a yes, and we got what we had asked for. A boss doesn't need one.
+
+**So we said who may decide.** "Or in which Ines decided it: she runs the company." Now the tipi is a decision in 20 of 20. Kofi still isn't down for anything he hasn't said. And 19 of 20 lists have all twelve. The twentieth lost the trailer.
+
+- **Bram is on the course again, in all 20,** and that is what we asked for: Ines named him. But her name stands beside the quotation now ("Bram and Asha, then."), so you can see that it wasn't his.
+- **Three lists leave the Marlow job out altogether.** Nobody is wrongly down for it, but nobody hears that it's open, either. In 14 of 20 it stands under Not decided.
+
+The whole request, as we'd use it for a long meeting. It's in the practice folder of the course (`request-4-long-meeting.txt`):
+
+> Write up the decisions and who does what. Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before. For every decision, quote the words in which somebody agreed, or in which Ines decided it: she runs the company. If there are none, put it under Not decided.
 
 ## Where the other wrong things are
 
@@ -84,6 +106,12 @@ Round three:
 - All twelve decisions in at least 18 of 20: **no**, 12 by our key, because of Bram.
 - The list is longer by a third or more: no, by nearly a quarter.
 
+Round four (all three sentences): everything as expected. All four changes in at least 17 of 20: yes, in 20. Kofi down in no more than 3: yes, in none. Bram open in at least 15: yes, in 16. All twelve by our key in no more than 14: yes, 13. More than 800 words: yes, 813.
+
+Round five (who may decide): everything as expected. The tipi among the decisions in at least 18: yes, in 20. Kofi down in no more than 3: yes, in none. Bram on the course in more than half: yes, in 20. All four changes in at least 18: yes.
+
+That looks good, and it should make you a little careful: by the fourth round we knew this meeting by heart.
+
 ## Our own mistakes
 
 We nearly stopped at the twelve. The row "something else is wrong" was only a number, and only the list of sentences showed us that a job had moved to another day. We hadn't planted that, and hadn't thought of it. The list and the reading are therefore not in the plan: they came after the results.
@@ -91,6 +119,8 @@ We nearly stopped at the twelve. The row "something else is wrong" was only a nu
 Then we trusted that list too much. The first version of this page had a column "lists with a serious mistake", and it said 4 for the plain request and 2 for our two sentences. With Kofi it would have to say 16 and 15. We took the column out: what is serious was one reader's opinion.
 
 The question about Bram came after the results as well. We only asked it because eight lists disagreed with our key.
+
+And the line about the quotations had been in our own lecture for a day before we saw what it does to a boss's no. The marks were all fine. We only saw it because we read four answers from top to bottom.
 
 `stamps.py` first gave a dozen false alarms, because its word patterns also caught the shopping list and the T-shirts. We narrowed the patterns, and read every line that was left.
 
@@ -100,4 +130,4 @@ The plan was written before the runs, by the clock of the files, round by round.
 
 One transcript, and we wrote it. A made-up talk is tidier than a real one: every sentence ends somewhere, nobody talks at the same time, and there is one wrong word in it instead of a hundred. The parts were cut by length; somebody who cuts at the breaks between two topics may lose less. The four parts ran one after the other. A transcript of four hours is another matter, and we didn't test one. In an app, a long text may land in the chat as a file. That should make no difference, but we didn't test it.
 
-Files: `PLAN.md` and `jobs.json` (written before the runs, round two after 17 answers, round three after 100), `files/`, `stamps.py`, `nobody_noticed.py`, `what_is_wrong.py`, `kofi.py`, `runs.jsonl` (with the answers to the single parts), `marks.json`, `results.json`, `wrong.json`, `kofi.json`, `bram.json`.
+Files: `PLAN.md` and `jobs.json` (written before the runs, round two after 17 answers, round three after 100, rounds four and five after 120 and 140), `files/`, `stamps.py`, `nobody_noticed.py`, `what_is_wrong.py`, `kofi.py`, `runs.jsonl` (with the answers to the single parts), `marks.json`, `results.json`, `wrong.json`, `kofi.json`, `bram.json`.

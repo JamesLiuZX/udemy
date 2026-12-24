@@ -139,7 +139,7 @@ async function main() {
   const fast = []; if (N > 1) for (const [a, b] of ev.blur.map(([a, b]) => [Math.max(f0, Math.floor(a * fps)), Math.min(f1, Math.ceil(b * fps))]).filter(([a, b]) => b > a).sort((p, q) => p[0] - q[0])) { const l = fast.at(-1); if (l && a <= l[1] + 3) l[1] = Math.max(l[1], b); else fast.push([a, b]); }
   const edges = [...new Set([...cuts, ...fast.flat()])].sort((p, q) => p - q);
   const heavy = f => { const s = info.scenes.find(x => f / fps < x.end); return !!s && ev.live3d.includes(s.id); };
-  const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? (heavy(a) ? Math.min(N, 6) : N) : 1 })).filter(j => j.b > j.a), parts = [];
+  const jobs = edges.slice(0, -1).map((a, i) => ({ i, a, b: edges[i + 1], n: fast.some(([p, q]) => a >= p && a < q) ? (heavy(a) ? Math.min(N, 6) : N) : 1 })).filter(j => j.b > j.a);
   const clampTo = (t, f) => { const s = info.scenes.find(x => f / fps >= x.start && f / fps < x.end); if (!s || soft.some(([a, b]) => f / fps >= a - 0.02 && f / fps <= b + 0.02)) return Math.max(0, t); return Math.min(s.end - 1e-4, Math.max(s.start, t)); };
   const tag = o.out && o.out !== true ? path.basename(o.out, '.mp4') : slug + (o.draft ? '-draft' : '');
   const tmp = path.join(build, `chunks-${tag}`), made = path.join(tmp, 'made.json');
@@ -147,21 +147,35 @@ async function main() {
   const deal = JSON.stringify([W, H, fps, scale, N, o.crf || 0, o.draft || 0, o.preset || 0, o.nocanvas || 0, jobs]), from = () => { try { return JSON.parse(fs.readFileSync(made)); } catch { return null; } }, old = from();
   const same = !o.fresh && (o.resume || !!old && old.deal === deal && Object.entries(old.files).every(([p, m]) => { try { return mark(fs.readFileSync(p)) === m; } catch { return false; } }));
   const piece = job => path.join(tmp, `${String(job.i).padStart(4, '0')}.mp4`), frames = f => { try { return +execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f], { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().replace(/,$/, ''); } catch { return 0; } };
-  const redo = typeof o.redo === 'string' && o.redo.split(','), film = path.join(build, tag + '.mp4');
+  const packets = f => execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'packet=pts_time,flags', '-of', 'csv=p=0', f], { maxBuffer: 1 << 28 }).toString().split('\n').filter(l => /^-?\d/.test(l)).map(l => ({ t: parseFloat(l), key: l.includes('K') }));
+  /** How many frames are missing, too many, or not at their time. */
+  const wrong = (list, n) => { const c = list.map(p => p.t).sort((p, q) => p - q); return Math.abs(c.length - n) + c.filter((t, i) => Math.abs(t - c[0] - i / fps) > 0.002).length; };
+  const redo = typeof o.redo === 'string' && o.redo.split(',').filter(x => x !== 'none'), film = path.join(build, tag + '.mp4');
   if (redo) for (const id of redo) if (!info.scenes.some(s => s.id === id)) throw new Error('--redo: there is no scene ' + id);
   if (redo ? !fs.existsSync(tmp) : !same) fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
-  // A piece that stays is taken out of the finished film packet by packet. That works only where the film has a key frame at the piece's first
-  // frame (every piece had one when it was made, but the edges move when a cue moves). A piece without one is simply drawn again.
+  // Pieces that stay are taken out of the finished film packet by packet, neighbours in one go as long as the old clock is right. Every piece began with a key frame when it was made, so
+  // the place of a key frame in the file is its place in the film, whatever the clock in the file says. A piece that doesn't begin on one key frame and
+  // end before another (its edges move when a cue moves), or in which a frame isn't at its time, is simply drawn again. --redo none draws nothing and only joins the film once more.
+  const kept = new Map(), there = j => fs.existsSync(piece(j)) && frames(piece(j)) === j.b - j.a;
   if (redo) {
-    const keys = new Set(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'packet=pts_time,flags', '-of', 'csv=p=0', film], { maxBuffer: 1 << 28 }).toString().split('\n').filter(l => l.includes('K')).map(l => Math.round((parseFloat(l) + t0) * fps))), again = [];
+    const was = packets(film), key = i => i === was.length || !!was[i]?.key, again = [], runs = [];
     for (const j of jobs) {
-      if (redo.includes(info.scenes.find(s => (j.a + 0.5) / fps < s.end)?.id)) { if (!o.resume) fs.rmSync(piece(j), { force: true }); continue; } if (frames(piece(j)) === j.b - j.a) continue;
-      if (keys.has(j.a)) execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String((j.a + 0.4) / fps - t0), '-i', film, '-map', '0:v', '-frames:v', String(j.b - j.a), '-c:v', 'copy', '-video_track_timescale', '90000', piece(j)], { stdio: 'inherit' });
-      if (!keys.has(j.a) || frames(piece(j)) !== j.b - j.a) { fs.rmSync(piece(j), { force: true }); again.push(j); }
+      if (redo.includes(info.scenes.find(s => (j.a + 0.5) / fps < s.end)?.id)) { if (!o.resume) fs.rmSync(piece(j), { force: true }); continue; } if (there(j)) continue;
+      if (!(j.a - f0 < was.length && key(j.a - f0) && key(j.b - f0))) { again.push(j); continue; }
+      const r = runs.at(-1); if (r?.b === j.a && Math.abs(was[j.a - f0].t - was[r.a - f0].t - (j.a - r.a) / fps) < 0.002) { r.b = j.b; r.of.push(j.i); } else runs.push({ a: j.a, b: j.b, of: [j.i], file: path.join(tmp, `old-${j.i}.mp4`) });
+    }
+    for (let r; (r = runs.shift());) {
+      const out = `(${r.a - f0 - 0.5}-n)*(${r.b - f0 - 0.5}-n)`;                                 // above 0 outside of the run: that packet is dropped. By number, not by time: a seek misses when two pieces overlap
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', film, '-map', '0:v', '-c:v', 'copy', '-bsf:v', `noise=drop=abs(${out})+${out}`, '-video_track_timescale', '90000', '-output_ts_offset', (-was[r.a - f0].t).toFixed(6), r.file], { stdio: 'inherit' });
+      if (wrong(packets(r.file), r.b - r.a)) {                                                   // a frame is missing, or not at its time: halve the run until the bad piece is alone, and draw that one again
+        const of = jobs.filter(j => r.of.includes(j.i)), k = of.length >> 1; if (!k) { again.push(of[0]); continue; }
+        runs.unshift(...[of.slice(0, k), of.slice(k)].map(l => ({ a: l[0].a, b: l.at(-1).b, of: l.map(j => j.i), file: path.join(tmp, `old-${l[0].i}.mp4`) }))); continue;
+      }
+      for (const i of r.of) kept.set(i, r);
     }
     if (again.length) console.log(`  ${again.length} pieces (${again.reduce((n, j) => n + j.b - j.a, 0)} frames, the first at ${(again[0].a / fps).toFixed(1)} s) cannot be cut out of the old film and are drawn again`);
   }
-  const next = jobs.filter(j => !((same || redo) && fs.existsSync(piece(j)) && frames(piece(j)) === j.b - j.a)); for (const j of jobs) parts[j.i] = piece(j);
+  const next = jobs.filter(j => !kept.has(j.i) && !((same || redo) && there(j)));
   const total = next.reduce((a, j) => a + j.b - j.a, 0), began = Date.now(), problems = new Set(); let done = 0, alive = Math.min(workers, next.length);
   if (next.length < jobs.length) console.log(`  ${jobs.length - next.length} of ${jobs.length} pieces were finished before: ${total} frames to go`);
   const nap = ms => new Promise(ok => setTimeout(ok, ms)), dead = /crash|closed|disconnect|timeout|timed out|ffmpeg exit null|ECONNRESET|Failed to launch/i;
@@ -205,14 +219,17 @@ async function main() {
     await shut();
   }));
   server.close();
-  const list = path.join(tmp, 'list.txt'); fs.writeFileSync(list, parts.filter(Boolean).map(p => `file '${p}'`).join('\n'));
+  const list = path.join(tmp, 'list.txt'); fs.writeFileSync(list, jobs.map(j => { const r = kept.get(j.i); return r && r.of[0] !== j.i ? '' : `file '${r ? r.file : piece(j)}'\nduration ${((r || j).b / fps - (r || j).a / fps).toFixed(6)}`; }).filter(Boolean).join('\n'));
   const out = o.out && o.out !== true ? path.resolve(o.out) : path.join(build, tag + '.mp4');
   const wav = ['mix.wav', 'narration.wav'].map(f => path.join(build, f)).find(f => fs.existsSync(f));
   const audio = o.audio === 'none' ? null : o.audio && o.audio !== true ? path.resolve(abs, o.audio) : wav;
   const cmd = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
   if (audio) cmd.push('-ss', String(t0), '-t', String((f1 - f0) / fps), '-i', audio, '-map', '0:v', '-map', '1:a', '-c:a', 'aac', '-b:a', '384k', '-ar', '48000', '-ac', '2');
-  cmd.push('-c:v', 'copy', '-movflags', '+faststart', out);
+  const fresh = out.replace(/\.mp4$/, '') + '.new.mp4'; cmd.push('-c:v', 'copy', '-movflags', '+faststart', fresh);
   execFileSync('ffmpeg', cmd, { stdio: 'inherit' });
+  // every frame in its place: a piece whose clock is off would push all later pictures away from their words
+  const off = wrong(packets(fresh), f1 - f0); if (off) throw new Error(`${fresh}: ${off} frames are missing or not at their time. The pieces are kept in ${tmp}, and the film that was there before is untouched`);
+  fs.renameSync(fresh, out);
   if (!o.keep) fs.rmSync(tmp, { recursive: true, force: true });
   if (problems.size) console.log('PROBLEMS\n  ' + [...problems].join('\n  '));
   console.log(`${out}  ${((f1 - f0) / fps).toFixed(1)}s at ${fps} fps, ${(fs.statSync(out).size / 1e6).toFixed(1)} MB, rendered in ${((Date.now() - began) / 1000).toFixed(0)}s${reused ? `, ${reused} still frames reused` : ''}${fast.length ? `, motion blur on ${fast.reduce((a, [p, q]) => a + q - p, 0)} frames` : ''}`);

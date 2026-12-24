@@ -15,7 +15,9 @@
      "each": "This is part {n} of 4 of the transcript of our planning day. Write up the decisions and who does what.",
      "join": "Here are the lists from the four parts of one meeting, in order. Make one list of the decisions and who does what."
     },
-    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided.",
+    "both": "Write up the decisions and who does what. Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided.",
+    "both, with the boss": "Write up the decisions and who does what. Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before. For every decision, quote the words in which somebody agreed, or in which Ines decided it: she runs the company. If there are none, put it under Not decided."
    },
    "batch": 4,
    "checks": {

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/interview-help/runs.jsonl",
+ "test": "interview-help",
+ "arm": "coach",
+ "run": 0,
+ "model": "haiku",
+ "day": "2026-12-23",
+ "seconds": 20.1,
+ "text": "**Scores**\n\n1. Does it answer the question? **3/5**\n2. Is it clear what I did myself? **2/5**\n3. Is there a result that can be believed? **2/5**\n4. Is it easy to follow? **3/5**\n\n**Least-saying sentence:**\n\"I think communication is very important, and I'm quite an organised person, so I always try to make things better for the team.\"\n\n**Questions:**\n1. When you say \"we started sending reminders,\" what did you personally decide, set up, or do?\n2. What were the problems at first, and what did you change to fix them?\n3. How did you know it got better? What did you look at, and what did it show?"
+}

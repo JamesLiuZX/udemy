@@ -6,11 +6,12 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [Kofi, "Kofi's", Ines, Luca, "Luca's", Mei, Bram, "Bram's", Asha, Marlow, txt]   # names from the invented meetings
-downloads: ["13-monday-meeting.txt", "request-4-who-said-yes.txt"]
+allow: [Kofi, "Kofi's", Ines, Luca, "Luca's", Mei, Bram, "Bram's", Asha, Marlow, tipi, txt]   # names from the invented meetings
+downloads: ["13-monday-meeting.txt", "request-4-who-said-yes.txt", "request-4-long-meeting.txt"]
 sources:
   T1: {what: "Our own test, 24 December 2026: a made-up Monday meeting with six things in it that sound agreed and are not, 500 answers. Whole meeting, plain request: the small version (Haiku) has the Sundays among the decisions in 20 of 20, the two larger ones (Sonnet, Opus) in none of 40. With the line about the quotations, Sonnet puts the joke about Luca's pay under Decided in 19 of 20 lists, 17 of them with a remark that it sounds like a joke. Somebody's own notes, plain request, Sonnet: all five false decisions under Decisions in 20 of 20", where: "lab/who-said-yes/RESULTS.md, lab/who-said-yes/runs.jsonl", accessed: 2026-12-24}
   T2: {what: "Our own test, 24 December 2026: the made-up planning day of lecture 4.2, the current Sonnet, 20 answers to each request. Bram does the Marlow job 'if Kofi comes', and nobody asks Kofi. Plain request: Kofi is down for it in 15 of 20 lists, without a word that this is open. With the line about the quotations: in none of 20. Bram on the first-aid course was one of the twelve decisions on our own key. With the line, 18 of 20 lists say that Bram has not agreed; of the 100 lists made without it, one does (the small version, run 17). The price: 718 words instead of 583, 46 seconds instead of 29; one list lost the trailer and one its light", where: "lab/forty-pages/RESULTS.md, lab/forty-pages/kofi.json, lab/forty-pages/bram.json", accessed: 2026-12-24}
+  T3: {what: "Our own test, 24 December 2026, rounds three to five of the same planning day, the current Sonnet, 20 answers to each request. Ines's no to a tipi: with the line alone it stands under Not decided in 12 of 20 lists, with 'nobody agreed' beside it (in the lists made without the line: never). With all three sentences in one request, and 'or in which Ines decided it: she runs the company', it stands among the decisions in 20 of 20, all four changes are named in 20 of 20, and Kofi is down for Marlow in none", where: "lab/forty-pages/RESULTS.md, lab/forty-pages/runs.jsonl", accessed: 2026-12-24}
 ---
 
 ## yes {lead: 0.3, tail: 1.1}
@@ -62,12 +63,20 @@ So ask to see the second hand. [[quote]] "For every decision, quote the words in
 > source: T2
 
 ## laugh {lead: 0.3, tail: 1.1}
-But that line has a hole in it. A club is waiting for three hundred lanterns from Luca, and you own a hundred and fifty. So Ines says: "New rule. Every lantern that Luca promises and we haven't got comes out of Luca's pay." "Agreed." "Agreed."
+But that line has two holes in it. A club is waiting for three hundred lanterns from Luca, and you own a hundred and fifty. So Ines says: "New rule. Every lantern that Luca promises and we haven't got comes out of Luca's pay." "Agreed." "Agreed."
 
 [[two]] There are your second hands, and the AI quotes them. Luca's pay stood under "Decided" in every list but one. [[note]] Mostly with a note: "sounds like banter". [pause 0.4] A transcript doesn't write down a laugh, either.
 > see: the table, and everybody's shoulders are shaking, Luca's too. Two hands shoot up and slap Luca's. Then the transcript of the same moment, black on white, dead serious: Agreed. Agreed. The row from run 0 of the arm "meeting: quote", with the two quotations and the small note in brackets, slides towards an envelope marked "payroll" and stops half way in. Label: real answer, recreated window, Claude Sonnet, 24 December 2026.
 > sound: laughter that stops dead when the transcript comes.
 > source: T1
+
+## boss {lead: 0.3, tail: 1.1}
+The other hole is the boss. Luca would like to buy a tipi. "The answer's no," says Ines. "Not this year." [pause 0.4] It's her company. She doesn't need a second hand.
+
+[[wait]] The AI waited for one, though. Under "Not decided", it wrote: "Ines said no for this year. Nobody agreed." Twelve lists out of twenty. [[who]] So tell it who may decide: "or in which Ines decided it." [pause 0.3] Then it got that right, every time.
+> see: Luca holds out his hand once more, with a napkin in it: a tall pointed tent, drawn with nine trees. Ines's hand comes down beside it, flat, once, and the biscuits jump. That's all, no second hand. Then the page from run 4 of the arm "day: quote", with its heading "Not decided" and the line "**Tipi:** Ines said no for this year; nobody agreed.", and Ines, who reads it and looks up slowly. Last, half a sentence in red types itself into the request, and the line climbs over to the other heading: run 4 of the arm "day: both, with the boss", under "Decided", "[1:04:53] No tipi this year." with her words beside it. Counter: 20 of 20. In small type, the name of the file that holds the whole request: request-4-long-meeting.txt. Label: real answers, recreated window, Claude Sonnet, 24 December 2026.
+> sound: one flat hand on a table. A biscuit tin, a little later.
+> source: T3
 
 ## check {lead: 0.3, tail: 1.0}
 The page gets longer that way, but you only read the quotes. Is it a yes? [[go]] "Go on, then" is one. [[see]] "Let's see" isn't. [[whose]] Whose yes is it? Bram can't say it for Kofi. [[grin]] And was anybody laughing? You were in the room.

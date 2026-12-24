@@ -47,7 +47,7 @@ Now look for four things, whatever yours calls them. [[place]] A drawer for your
 ## chatgpt {lead: 0.3, tail: 0.8}
 If yours is ChatGPT, you're nearly home. The drawer is a project there, too. Saved instructions are called skills in both. The timetable is called scheduled tasks.
 
-There's one trap. A task that you make inside a project [[cannot]] can't open the project's files. Their help page says so. So in section nine, put the words into the task itself.
+There's one trap. A task that you make inside a project [[cannot]] can't open the project's files. Their help page says so. So when you make one, put the words into the task itself.
 > see: the second column fills in: Projects, Skills, Scheduled tasks, add-ins. Word for word, it matches the first. Then a clock inside a drawer reaches for the papers next to it, and hits glass.
 > source: T1, T2
 
