@@ -13,7 +13,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds more than 2,500 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds almost 2,800 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 
@@ -48,7 +48,7 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11 to 12 min | Script done |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 10 to 12 min | Script done |
 
-**Reserves:** a stablecoin followed for one dollar's life. The five workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
+**Reserves:** a stablecoin followed for one dollar's life. The workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
 
 ### Titles to test
 
@@ -111,9 +111,9 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A1** | How to connect Claude to Interactive Brokers, and where to stop | Investing | The permission ladder, the 13 tools to switch off, both agreements read | F5 |
 | **A2** | We flipped this coin for a year. It made 44% | Investing | Our 2,000 coin rooms | F1 |
 | **A3** | You bought a tokenised stock. What do you own? | Crypto | Four boxes, five terms of service, read at source | F2 |
-| **A4** | Your AI agrees with you too much. Here is the line that helps | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
+| **A4** | Don't tell your AI what you're hoping for | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
-| **A6** | Fired for using AI: what five courts said | AI and work | Five rulings in four countries, side by side | Reserve film |
+| **A6** | Fired for using AI: what the judges said | AI and work | Eight rulings, read at the courts' own pages, side by side | Reserve film |
 | **A7** | Same person, same job: 90 points or 36 | Career | 360 scored interview answers | F3 |
 | **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |

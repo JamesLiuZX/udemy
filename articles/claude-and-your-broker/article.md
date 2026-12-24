@@ -93,7 +93,7 @@ If a video has you paste a web address into Claude instead, stop. That is how [t
 
 The link is [free](S3). The weekly check below needs a paid Claude plan: [20 US dollars](S5) if you pay by the month.
 
-You pay in data, too. The broker ["does not control what an AI platform does with data once it is delivered"](S3). Claude's maker may train on your chats [if you allow it](S6). Find that switch first: Model Improvement, in Claude's privacy settings.
+You pay in data, too. The broker ["does not control what an AI platform does with data once it is delivered"](S3). Claude's maker may train on your chats [if you allow it](S6). Find that switch first. It's in Claude's settings, under Privacy, and it's called "Help improve our AI models".
 
 ## The screen says 12%. You own 15.8%
 

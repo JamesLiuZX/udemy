@@ -146,7 +146,7 @@ Look at the first five on the day of posting, and at all of it once a month. If 
 | The terms of the second door | S9, form 4923, dated 25 September 2026 |
 | Menu names | S4 (computer, 13 November) and S17 (iPhone, 2 December). Client Portal has its own guide: https://www.ibkrguides.com/clientportal/gen-ai-instructions.htm |
 | Claude's price, "Blocked", and what a scheduled task may do | S5, S8 and S7 |
-| Claude's terms, its rules on training, and the name of the switch (Model Improvement) | S15 and S6 |
+| Claude's terms, its rules on training, and the name of the switch ("Help Improve our AI models" on the screen, "Model Improvement" in the help pages) | S15 and S6 |
 | The study of 400,000 investors: is it published yet, and did the numbers change? | S12, a working paper from August 2026 |
 
 The broker's short address for S3 (it ends in `faq?id=1437187133`) gives an empty page to a simple reader. The long one, in S3, works.

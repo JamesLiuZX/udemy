@@ -8,7 +8,7 @@ const POUR = await (await fetch(new URL('../../episodes/fifty-coins/assets/pour.
 export const lying = (dx = 0, dz = 0) => (i, t, o) => { const A = ((POUR.frames - 1) * 50 + i) * 7, g = n => pour[A + n]; o.p.set(g(0) / 2000 - POUR.jar[0] + dx, g(1) / 2000 - POUR.jar[1], g(2) / 2000 - POUR.jar[2] + dz); const q = [3, 4, 5, 6].map(g), l = Math.hypot(...q); o.q.set(...q.map(v => v / l)); };
 export const office = (st, { screen = true } = {}) => {
   const man = st.add('suit', { face: 30, pos: [0, 0, -0.55] }); man.wear(-1); st.add('pillar', { w: 2.9, d: 1.05, h: 0.10, b: 0.02, color: 'white', pos: [0, 0.86, 0.42] }); for (const x of [-1.36, 1.36]) st.add('pillar', { w: 0.12, d: 0.9, h: 0.86, b: 0.02, color: 'white', pos: [x, 0, 0.42] });
-  st.add('box', { w: 1.42, h: 0.36, d: 0.10, text: 'Thirty Capital', color: 'dark', pos: [-0.62, 0.97, 0.78] });
+  st.add('box', { w: 1.42, h: 0.36, d: 0.10, text: 'Number 30', color: 'dark', pos: [-0.62, 0.97, 0.78] });
   if (screen) st.add('laptop', { size: 0.36, pos: [0.80, 0.97, 0.50], rot: -8, screen: (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); const l = range(0, 85).map(d => Y1[30][d * 3]); x.beginPath(); l.forEach((p, i) => x[i ? 'lineTo' : 'moveTo'](w * 0.07 + i / 84 * w * 0.86, h * 0.9 - (p + 12) / 60 * h * 0.62)); x.strokeStyle = '#d9612c'; x.lineWidth = w * 0.017; x.lineJoin = 'round'; x.stroke(); x.fillStyle = '#d9612c'; x.font = `800 ${w * 0.19}px "Bricolage Grotesque"`; x.fillText('+44%', w * 0.07, h * 0.32); } });
   return man;
 };

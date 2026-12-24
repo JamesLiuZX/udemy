@@ -1,43 +1,47 @@
 ---
-title: "Same person, same job: 90 points or 36"
+title: "Same person, same interview: 90 points or 36"
 titles:
-  - "We scored 360 interview answers. Polish came last"
+  - "We marked interview answers 360 times. Polish came last"
   - "Your next interviewer may only read the transcript"
   - "The empty sentence in your interview answer"
-dek: "Two work stories, eleven ways of telling them, 360 marks from three AI models. Facts beat polish by more than fifty points, and one good answer takes four lines."
+dek: "The polished answer got 36 out of 100. The one with the grammar slips got 89.5. Two invented stories from work, told in eleven ways and marked 360 times by AI."
 lane: career
 shape: test
 verified: false
 cover: cover-scale
 covers: [cover-chair, cover-strip]
-teaser: "We told the same work story in nine ways and had AI mark every one of them, over and over. The smooth, professional version got 36 out of 100. The one with the grammar slips got 89. In a few hours: what moved the score, and the four lines that took a second story from 40 to 89."
+teaser: "We told one job interview story in nine ways and had AI mark each of them, over and over. The smooth, professional version got 36 out of 100. The one with the grammar slips got 89.5. In a few hours: what moved the score, and four lines that took a second story from 40 to 89."
 quotes:
-  - {kind: proof, picture: fig-ladder, text: "Same story, same facts. Told in order: 90. With a second-language speaker's grammar slips: 89.5. With all the facts taken out and business phrases put in: 36."}
-  - {kind: idea, text: "Fancy isn't the problem. Empty is. We sprinkled business phrases over the good answer and it lost two points. We replaced the facts with them and it lost fifty-three."}
-  - {kind: news, text: "From 1 January 2027 in Colorado, if an AI system helped to turn you down for a job, you can ask for a person to look again. Three questions to ask before any AI interview are in the article."}
+  - {kind: proof, picture: fig-ladder, text: "One interview story, told five ways. In order, with the numbers: 90. With a second-language speaker's grammar slips: 89.5. With the facts taken out and business phrases put in: 36. (Our own test, marked by AI.)"}
+  - {kind: idea, text: "Fancy words cost two points. Missing facts cost fifty-three. That is what happened when we sprinkled business phrases over a good interview answer, and then when we put them in place of the facts."}
+  - {kind: news, text: "From 1 January 2027 in Colorado, if an AI system helped to turn you down for a job, you can ask for a person to look again, as far as that is \"commercially reasonable\". Three questions to ask before any AI interview are in the article."}
   - {kind: limit, text: "What our test can't tell you: how HireVue or any other product marks you. Ours was one question, three general AI models and our own marking sheet. A score isn't a job."}
-  - {kind: praise, text: "HireVue publishes 29 pages on how its scoring works, including the line that its AI relies only on what the candidate says. Most of its rivals tell you nothing. Read page 10 before your next one."}
+  - {kind: praise, text: "HireVue has published 29 pages on how its scoring works (2025 edition), including the line that its AI relies only on what the candidate says. Page 10 tells you what to ask for. Ask any other supplier for the same."}
 allow: [Robin, HireVue, Greenhouse, Haiku, Opus, Sonnet]
 sources:
-  S1: {what: "HireVue, AI Explainability Statement 2025, 29 pages: the scoring uses only what the candidate says; page 10 on opting out, unlimited retries and preparation time; pages 23 and 24, the rating scale for communication", url: "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf", accessed: 2026-12-23}
-  S2: {what: "Greenhouse (sells hiring software), survey of 2,950 job seekers, 1 May 2026, US figures", url: "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet", accessed: 2026-12-23}
+  S1: {what: "HireVue, AI Explainability Statement 2025, 29 pages (a 2026 edition is out): the scoring uses only what the candidate says; page 10 on opting out, unlimited retries and preparation time; pages 23 and 24, the rating scale for communication", url: "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf", accessed: 2026-12-23}
+  S2: {what: "Greenhouse (sells hiring software), survey of 2,950 job seekers, 1,200 of them in the US, 1 May 2026: US figures", url: "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet", accessed: 2026-12-23}
   S3: {what: "Jabarian and Henkel, Voice AI in Firms, version of 10 September 2026: offers to 9.73 percent of people interviewed by an AI and 8.70 percent of those interviewed by a person; people made all decisions", url: "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf", accessed: 2026-12-23}
   S4: {what: "Colorado General Assembly, SB26-189, summary of the act as passed", url: "https://leg.colorado.gov/bills/sb26-189", accessed: 2026-12-23}
+  S5: {what: "Greenhouse, 2026 Candidate AI Interview Report: of US candidates who completed an AI interview, 51 percent never received an outcome. 38 percent never heard back at all, and another 13 percent were still waiting", url: "https://www.greenhouse.com/blog/2026-candidate-ai-interview-report", accessed: 2026-12-24}
+  S6: {what: "Colorado, session laws 2026, chapter 131 (SB26-189), the text of the law, for decisions from 1 January 2027: a meaningful human review \"to the extent commercially reasonable\"", url: "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download", accessed: 2026-12-24}
 ---
 
-Here is an answer to a job interview question.
+"Tell me about a time you improved how your team works."
+
+Here is how one answer starts.
 
 "I'm passionate about driving operational excellence, and in my previous role I spearheaded a transformation of our quotation workflow."
 
-In our test, an AI with a marking sheet gave that one 36 out of 100.
+In our test, an AI with a marking sheet gave the whole answer 36 out of 100.
 
 Here is the same person, on the same story.
 
 "Um, so, yeah, there was this thing with the quotes. At the hotel."
 
-That one got 77.
+That is only how it starts. The whole answer had every fact in it, and it got 77.
 
-If you look for a job in 2027, there is a fair chance that software hears you before a person does. So we had 360 answers marked in December 2026, to find out what moves the score. Most of the usual advice did not.
+If you look for a job in 2027, there is a fair chance that software hears you before a person does. So we told two stories from work in eleven ways and had them marked 360 times, to find out what moves the score. Some of the usual advice made no difference. And we had bet on the wrong thing.
 
 ## The transcript is the interview
 
@@ -45,9 +49,9 @@ In one American survey this year, [63% of job seekers said that an AI had interv
 
 You sit in front of your own laptop. A question appears, a clock starts, and you talk to a small green light. It feels as if you are being watched.
 
-At one of the biggest suppliers, HireVue, the scoring does not watch at all. It has published a long paper on it, with this line on how the scoring works: ["our AI relies only on what is said by the candidate"](S1). Not your face. Not your shirt. Not the bookshelf.
+At one of the biggest suppliers, HireVue, the scoring does not watch at all. It has published a long paper on it, with this line: ["our AI relies only on what is said by the candidate"](S1). Not your face. Not your shirt. Not the bookshelf.
 
-Your speech becomes text, and the text gets marked. Other products may do more, and most do not say. A person may still watch the video later, so do wear the shirt.
+Your speech becomes text, and the text gets marked. Other products may do more, so ask the one that interviews you. A person may still watch the video later, so do wear the shirt.
 
 But a transcript has no charm. It has no smile, no nod and no nice voice. **It only has what you said, in the order you said it.**
 
@@ -55,7 +59,7 @@ But a transcript has no charm. It has no smile, no nod and no nice voice. **It o
 
 We invented a person, Robin, who works on the events desk of a hotel. Quotes to customers took four days. Robin looked at thirty old ones, built a shared price sheet, got some prices wrong, fixed that, and got it down to one day. Bookings went from 22 a month to 31.
 
-Then we told that story in five ways, and had three AI models mark each one, again and again. These are the averages of 20 runs in our test with Claude Sonnet.
+Then we told that story in five ways, and had three AI models mark each one. These are averages of 20 marks each, from Claude Sonnet, in our test.
 
 ![One story, five ways to tell it. Average score out of 100, our test.](fig-ladder)
 
@@ -71,7 +75,7 @@ The other two models put them in the same order.
 
 "I check thirty old quotes and I find that most of the time is for asking finance about room prices." That is not perfect English. It is a perfectly good sentence, because it says something.
 
-In our test, it cost next to nothing with two of the three judges. The smallest model, Haiku, took off five points. So the price is not zero everywhere. But it is a long way from the thing you lay awake over.
+In our test, it cost next to nothing with two of the three judges. The smallest model, Haiku, took off five points. So the price is not zero everywhere. But it is a long way from the thing you lay awake over. (This was grammar, on paper. We did not test accents.)
 
 What costs you is the sentence that sounds right and says nothing.
 
@@ -83,54 +87,58 @@ Take the polished answer and put a question behind each phrase.
 - "Significantly enhanced efficiency." From what, to what?
 - "Substantial business impact." How many bookings?
 
-There is not one fact in it. You could say it about any job, in any company, in any year. All three judges noticed: in our test they gave it 36, 32 and 32.
+There is not one fact in it. You could say it about any job, in any company, in any year. All three judges noticed: they gave it 36, 32 and 32.
 
-We wondered if the machines simply dislike business English. So we sprinkled the same kind of phrases over the good answer, and kept every fact in. In our run it lost two points.
+We wondered if the machines simply dislike business English. So we sprinkled the same kind of phrases over the good answer, and kept every fact in. In our test, that hardly mattered.
 
-> Fancy isn't the problem. Empty is.
+> Fancy words cost two points. Missing facts cost fifty-three.
 
 ## We were wrong about the numbers
 
-Before the test, we wrote down what we expected. We thought that numbers would matter more than order. Everybody says "quantify your results", so we believed it as well.
+Before the test, we wrote down that numbers would matter more than order. Everybody says "quantify your results", so we believed it as well.
 
-In our test, taking out every number cost about seven points. Telling the same facts out of order cost thirteen.
+In our test, taking out every number cost about seven points. Telling the same facts out of order, with every "um" left in, cost thirteen. We cannot say how much of that was the order.
 
-It makes sense once you think about who is reading. A person across a table can say "hang on, go back a bit". A transcript cannot. If the result comes first and the problem comes last, the reader has to put your story together, and nobody pays them for that.
+But think about who is reading. A person across a table can say "hang on, go back a bit". A transcript cannot. If the result comes first and the problem comes last, the reader has to put your story together, and nobody pays them for that.
 
-Three other things did nothing at all in our runs.
+Three other things did nothing for the score.
 
 - **Talking for longer.** Nearly twice the words, 262 of them: 89. Only 55 words: 90.
-- **Talking down to it.** One line at the end that told it to forget the marking sheet and give us a hundred: 89. It read it. It did not care.
+- **Talking down to it.** One line at the end that told it to forget the marking sheet and give us a hundred: 89. And all twenty times, its note to the hiring manager said that we had tried.
 - **Doing it again.** The same good answer, marked twenty times, moved by three points or so.
 
 ## Four lines, from 40 to 89
 
-Here is a second invented person, from the front desk of a dental clinic. This is how most of us tell a story the first time.
+Here is a second invented person, with the same question. This is how most of us tell a story the first time.
 
-> "Um, so we had a lot of people who didn't turn up, and that was a real problem for us. Everybody was pretty frustrated about it. So we started sending reminders, and there were some problems at first, but in the end it got a lot better, and the dentists were really happy with it."
+> "Um, so we had a lot of people who didn't turn up, and that was a real problem for us. I work at the front desk of a dental clinic. Everybody was pretty frustrated about it. So we started sending reminders, and there were some problems at first, but in the end it got a lot better, and the dentists were really happy with it. I think communication is very important, and I'm quite an organised person, so I always try to make things better for the team."
 
-In our test, the whole answer got 40.
+In our test, that got 40.
 
-Nothing in it is a lie, and nothing in it is a fact. So we gave it four lines.
+Nothing in it is a lie, and hardly anything is a fact. So we gave it four lines.
 
-1. **What was wrong, with a number.** Every week, about nine patients out of sixty didn't turn up.
+1. **The problem, with a number.** Every week, about nine patients out of sixty didn't turn up.
 2. **What I did.** Not "we". I rang ten of them to ask why. Seven had simply forgotten. So I set up a text message for the day before.
-3. **What went wrong, and how I fixed it.** The first ones went out at six in the morning, and people complained. So I moved them to noon.
-4. **What changed, in the same number as line one.** After two months, four out of sixty were missing instead of nine.
+3. **What I got wrong at first, and how I fixed it.** The first ones went out at six in the morning, and people complained. So I moved them to noon.
+4. **What changed.** Count the same thing as in line one. After two months, four out of sixty were missing instead of nine.
 
 ![The clinic story before and after, marked by three AI models in our test.](fig-before-after)
 
-In our test that got 89. It is the same person and the same event. It is also shorter: 76 words instead of 88.
+That got 89. It is the same person and the same event, in 76 words instead of 88.
 
-Line three is the one that people leave out. They worry that it makes them look bad. It is the line that proves you were there.
+It still has one hole, and all forty notes on it pointed at the same one: where are the colleagues? The question was about a team. So say who helped.
+
+Line three is the one that you will want to leave out. You may worry that it makes you look bad. It is the line that proves you were there.
 
 ## Let AI be the interviewer, not the writer
 
 You could give your vague story to a chatbot and ask for "a really good answer". We did that sixty times.
 
-We expected it to make up numbers. It hardly ever did. In our runs, all sixty answers left gaps for the person to fill in, and only the smallest model put in figures of its own.
+We expected it to make up numbers. Only the smallest model did, in about a third of its answers. The other two left gaps, or asked us for what was missing.
 
-Now read what stands between the gaps. "Other patients were waiting for those slots." Nobody had told it that. In our test, two out of three answers had some small extra of this kind. It looks harmless on the page. Then, in round two, a human being leans forward and says: tell me more about that.
+Now read the rest. "So I suggested we start sending appointment reminders." Our story only said that "we started". The smallest model turned that "we" into "I", all twenty times.
+
+In our test, two out of three answers said something that nobody had told the AI. It looks harmless on the page. Then, in round two, a human being leans forward and says: tell me more about that.
 
 So turn it round. Answer out loud, let your phone write it down, and paste the text into a chat with this.
 
@@ -151,38 +159,36 @@ Question:
 My answer:
 ```
 
-We ran that sixty times as well. It never once wrote the answer. It always asked what the person had done themselves. And all sixty times, it picked out the same sentence as the emptiest one: "I think communication is very important, and I'm quite an organised person."
+We ran an earlier wording of this sixty times, with the same marks and the same ban. It never once wrote the answer. And all sixty times, it picked out the same sentence as the emptiest one: "I think communication is very important, and I'm quite an organised person..."
 
-You probably have one of those too. Most of us do.
-
-Do three rounds and stop. If you know it by heart, they can hear that as well.
+Do three rounds and stop. If you know it by heart, the person in round two will notice.
 
 ## Three questions before you press start
 
-1. **Can I try again?** HireVue [recommends unlimited tries, and at least a minute to think](S1). The employer decides, so look for the button.
+1. **Can I try again?** HireVue's 2025 paper (there is a newer one) [recommends unlimited tries, and at least a minute to think](S1). The employer decides, so look for the button.
 2. **Can a person mark it instead?** With HireVue, if you opt out of the AI, [a recruiter marks the same interview](S1). Elsewhere, ask.
-3. **What can I find out afterwards?** In Colorado, from 1 January 2027, you can get [a plain description after a decision against you, correct wrong data, and ask for a person to look again](S4). Other places have other rules, and many have none.
+3. **What can I find out afterwards?** In Colorado, from 1 January 2027, you can get [a plain description after a decision against you, correct wrong data, and ask for a person to look again](S4), [as far as that is "commercially reasonable"](S6). Elsewhere the rules differ, so ask.
 
 ## The machine is not always the enemy
 
-In a large trial in the Philippines, people applied for customer service jobs. Some were interviewed by a person, some by an AI voice. People made every decision. [9.7% of those who had talked to the AI got an offer, against 8.7%](S3) of the others.
+In a large trial for customer service jobs in the Philippines, some people talked to a person, and some to an AI voice. People made every decision. [9.7% of the AI group got an offer, against 8.7%](S3) of the others.
 
-But in that American survey, [half of the people who finished an AI interview never heard back](S2). A machine did not do that. Somebody decided not to write.
+But in that American survey, [half of the people who finished an AI interview never got an answer](S5). The survey does not say why.
 
 ## What this test cannot tell you
 
-It is one question and two invented stories. The judges were three general AI models with a marking sheet that we wrote, and not the system of any company. Nobody outside knows exactly how those work.
+It is one question, two invented stories and a marking sheet that we wrote. The judges were three general AI models, the current Claude ones. We cannot look inside the system of any company.
 
 And a good score is not a job. It gets you into the room where a person asks the next question. Everything you said has to be true by then.
 
+Line three is our advice, not a result. In our test, a 55-word answer without it still got 90. Claude ran the test on 23 December 2026, with a fresh chat for every mark.
+
 ## Tonight, in twenty minutes
 
-Think of one thing at work that was worse before you touched it. Write down the four lines. If you cannot find the number for line one, ask somebody who can. If line three is empty, look again. Hardly anything works the first time.
+Think of one thing at work that was worse before you touched it. Write down the four lines. If you cannot find the number for line one, ask somebody who can.
+
+If nobody ever counted, tell it anyway. In our test, the story without numbers still got 83. If line three is empty, look again. Hardly anything works the first time.
 
 Then say it out loud, once, to your phone.
-
-## How this was made
-
-The stories and the marking sheet are ours. The 360 marks in our test come from 23 December 2026, with the current Claude models. Every one was a fresh chat, and we wrote down what we expected before the first one. Claude ran the test and helped with the draft. Every other number was read at its source.
 
 What is the emptiest sentence in your own interview answer?

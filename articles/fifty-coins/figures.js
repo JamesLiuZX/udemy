@@ -14,14 +14,14 @@ export default film({ theme: 'clay', accent: '#b8431a', ground: { 'fig-year-one'
     title(s, 'Fifty coins, one year. No skill.', 'One flip a trading day. Heads: up 1%. Tails: down 1%.');
     const f = fan(s, { x: 330, y: 290, w: 1130, h: 650, lo: -32, hi: 55, sizes: 58, width: 3.4, hotW: 13 }); Object.assign(f.v, { d: DAYS, a: 0.42, hot: 1 }); const y = p => f.Y(p);
     num(s, '+44%', 1490, y(44) - 62, 150, 'accent'); text(s, 'number 30', { x: 1494, y: y(44) + 70, cls: 't-body', style: 'font-size:60px', color: 'accent' }); num(s, '-27%', 1490, y(-27) - 56, 110, 'ink-2'); text(s, 'the two worst', { x: 1494, y: y(-27) + 40, cls: 't-body', style: 'font-size:58px', color: 'ink-2' });
-    foot(s, 'Our own test, the flips are published. Past results. They do not predict the future.');
+    foot(s, 'Our own test, run on a computer. Past results. They do not predict the future.');
   },
   'fig-year-two'(s) {
-    title(s, 'The best coin, one year later', 'It was first of fifty. Then it came joint twenty-third.'); const g = board(s), zero = 800, k = 9.6, cols = [[380, 'accent', 44.4, -1.25, 'Number 30, our coin'], [1160, 'ink-3', 39, -1, 'The average of 2,000 runs']];
+    title(s, 'The best coin, one year later', 'It was first of fifty. Then it came joint twenty-third.'); const g = board(s), zero = 800, k = 9.6, cols = [[380, 'accent', 44.4, -1.25, 'Number 30, our coin'], [1160, 'ink-3', 39, -1, 'The middle run of 2,000']];
     svg('line', { x1: 100, x2: 1820, y1: zero, y2: zero, stroke: col('ink'), 'stroke-width': 4 }, g);
     for (const [x, c, a, b, name] of cols) { svg('rect', { x, y: zero - a * k, width: 170, height: a * k, rx: 6, fill: col(c) }, g); svg('rect', { x: x + 270, y: zero, width: 170, height: Math.max(8, -b * k), rx: 3, fill: col(c) }, g);
       num(s, `+${Math.round(a)}%`, x - 60, zero - a * k - 122, 122, c === 'accent' ? 'accent' : 'ink', { w: 290, align: 'center' }); num(s, `-${Math.abs(Math.round(b))}%`, x + 210, zero - 136, 122, c === 'accent' ? 'accent' : 'ink', { w: 290, align: 'center' }); text(s, 'year one', { x: x - 60, y: zero + 20, w: 290, align: 'center', cls: 't-body', style: 'font-size:58px' }); text(s, 'year two', { x: x + 210, y: zero + 20, w: 290, align: 'center', cls: 't-body', style: 'font-size:58px' }); text(s, name, { x: x - 200, y: zero + 102, w: 840, align: 'center', cls: 't-body', style: 'font-size:58px;line-height:1.1', color: c === 'accent' ? 'accent' : 'ink-2' }); }
-    foot(s, 'Our own test: 50 fair coins, 252 flips a year, and an average of 2,000 repeats.');
+    foot(s, 'Our own test, run on a computer: 50 fair coins, 252 flips a year, 2,000 repeats.');
   },
   'fig-persist'(s) {
     title(s, 'Staying on top is harder than it looks', '334 American funds that pick big companies, all in the better half in 2021.'); const g = board(s), per = 26, d = 35, x0 = 112, y0 = 318;

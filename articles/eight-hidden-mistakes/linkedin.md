@@ -10,13 +10,13 @@ It never found the wrong total. Or the booking that had been cancelled. Or last 
 
 Those are the five that get you into trouble.
 
-So we asked again, with the same nine words. But this time we put four papers under the report: the list of bookings, the price list, the meeting notes, the customer's email.
+So we asked again. But this time we put four papers under the report: the list of bookings, the price list, the meeting notes, the customer's email.
 
-All eight. In 119 runs out of 120.
+All eight. 119 times out of 120.
 
-Nothing about the prompt had changed. We tried a long and careful version as well, and it made no difference.
+Half of the time we used the same nine words, and half of the time a long and careful request. The long one won by a single run.
 
-I think of a report without its papers as an orphan page. You can check if it fits together. You can't check if it is true. That goes for AI, for your boss on the train, and for you on a Friday afternoon.
+A report without its papers is an orphan page. You can check if it fits together. You can't check if it is true. That goes for AI, for your boss on the train, and for you on a Friday afternoon.
 
 So before your next one goes out, go through it line by line and ask: where did I get this? Put those papers underneath. Then let the machine compare.
 
