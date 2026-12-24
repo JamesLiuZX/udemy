@@ -9,7 +9,7 @@ lane: crypto
 checked: 2026-12-24
 # The voice below is a stand-in for drafts. The instructor records this lecture himself: docs/research-2026-12/15-policy-and-compliance.md, 4.2.
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
-allow: [stablecoin, blockchain, suspen]
+allow: [stablecoin, blockchain, suspen, ded, sion]
 downloads: ["five-answer-sheet-blank.docx", "five-answer-sheet-real-token.pdf", "1-dunlin-dollar-press-release.pdf", "1-dunlin-dollar-terms.pdf"]
 sources:
   S1: {what: "StablR Euro (EURR), white paper, version 3.2, dated 2 December 2025, published on 4 December 2025 by its own page 4, 58 pages. Page 3: no deposit guarantee scheme. Page 4: a claim on the issuer; redemption at any time and at par value; no redemption charges; paid within twenty-four hours; checks on the holder first, for which the company may ask to be paid; holders who have not been through the checks before are expected 'only' in 'extraordinary circumstances', and the board decides what is extraordinary. Page 8: the issuer's name and country. Page 15: the licence of 30 June 2024. Page 27: fully backed, one to one; in a list of recovery measures 'Temporary suspension of reserves'. Page 28: suspension on a case-by-case basis, with no longest time given; if the company cannot pay, a redemption process starts on a decision by the regulator. Page 30: segregated accounts", url: "https://stablr.com/whitepaper/StablR_EMI_Whitepaper_EURR_V3.2.pdf", accessed: 2026-12-24}
@@ -19,7 +19,7 @@ sources:
   S5: {what: "StablR's notice of 19 October 2026: 'temporarily suspended'", url: "https://stablr.com/insights/notification-update-19-10-2026", accessed: 2026-12-23}
   S6: {what: "StablR's notice of 6 November 2026: 'temporarily suspended'; the shareholders applied to a court in Malta to wind the company up", url: "https://stablr.com/insights/notification-update-06-11-2026", accessed: 2026-12-23}
   S7: {what: "StablR's notice of 17 December 2026: redemption 'remain suspended', and the stop is 'subject to' the directions of the regulator and the court; 'no redemptions, payments or token transfers are being made'; the reserve still in segregated accounts", url: "https://stablr.com/insights/notification-update-17-12-2026", accessed: 2026-12-24}
-  T1: {what: "Our own count, 24 December 2026. Hits in the PDF: claim 5 (first on page 4), name of issuer 1 (page 8), suspen 3 (pages 27, 28, 28), guarantee 4 (first on page 3). From 24 May to 17 December 2026 is 207 days. The word 'temporary' or 'temporarily' is in every notice from July to November, and not in the one of December", where: "counted in S1 and in the eleven notices from 25 May to 17 December 2026", accessed: 2026-12-24}
+  T1: {what: "Our own count, 24 December 2026. Hits in the PDF: claim 5 (first on page 4), name of issuer 1 (page 8), suspen 3 (pages 27, 28, 28), guarantee 4 (first on page 3), redemption 38, how long 0. From 24 May to 17 December 2026 is 207 days. The word 'temporary' or 'temporarily' is in every notice from July to November, and not in the one of December", where: "counted in S1 and in the eleven notices from 25 May to 17 December 2026", accessed: 2026-12-24}
 ---
 
 > THE MASTER PICTURE. One counter in a wall, and one sheet of paper beside it. They never change places, and the same counter runs through the whole course. The look works on squares of 150 px: 12 across, 6 down.
@@ -122,19 +122,19 @@ That's one company, and it proves nothing about the next. But page four was the 
 > source: S1, S4, S5, S6, S7, T1
 
 ## check {lead: 0.3, tail: 0.9}
-Before you trust your sheet, check three things. [[pages]] Every answer is a quote, with its page. [[gap]] The gap in line four isn't empty. It says "not stated". [[dates]] And there are two dates at the foot: the paper's, and the newest notice's.
+Before you trust your sheet, check three things. [[pages]] Every answer has the paper's own words in it, and a page. [[gap]] The gap in line four isn't empty. It says "not stated". [[dates]] And there are two dates at the foot: the paper's, and the newest notice's.
 
 There's one thing the sheet can't do. It shows what they promised, and never whether they'll keep it.
 > see: The sheet fills the frame. On [[pages]] the page numbers light up from top to bottom. On [[gap]] a red ring closes around "not stated". On [[dates]] two stamps land at the foot, one after the other: "Paper: 2 December 2025" and "Newest notice: 17 December 2026".
 > see: On "what they promised" the five lines are in ink. On "keep it" they go grey together.
 > source: S1, S7
 
-## turn {lead: 0.3, tail: 0.8}
+## turn {lead: 0.3, tail: 2.6}
 Your turn. There's a token in the folder that we made up, the Dunlin Dollar. One press release, four pages of terms. Answer questions one, two and three, with page numbers. Ten minutes will do.
 
 The harder one is yours. Take a token that somebody at work has mentioned, and find its public paper. Do question four, and nothing else. Who can stop it, and for how long?
 > see: An empty sheet, headed "Dunlin Dollar. Made up for teaching." One page and then four pages drop beside it. Lines 1, 2 and 3 turn yellow: these are yours. A clock in the corner is set to 10:00.
-> see: A second sheet slides over the first. Only line 4 is yellow. Both tasks stay on screen for three seconds after the last word.
+> see: A second sheet slides over the first. Only line 4 is yellow. Both tasks stay on screen for almost three seconds after the last word.
 > made-up data
 
 ## bridge {lead: 0.3, tail: 1.3}
