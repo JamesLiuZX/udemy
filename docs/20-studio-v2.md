@@ -322,6 +322,9 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
   finished file and names the scenes that differ, with the `--redo` command for only those. In the first five lectures and the promo it named 5 of 56 scenes.
 - **Watch it by machine first.** `python3 studio/tools/watch.py <folders or videos>` checks what makes a video look broken: a frame off its time, a sound longer than the picture, the wrong
   loudness, a board that stands empty. It can't tell you whether a film is good. That takes a person with headphones.
+- **Can every word be understood?** `/home/user/.venvs/audio/bin/python studio/audio/clear.py <folders>` measures it word by word (Speech Intelligibility Index, against music
+  and effects) and names the words that something covers. On 24 December: five films, two trailers, 9,062 words, none covered; the lowest value was in the film with the most
+  sounds. It also counts the effects that nobody can hear. Whether a sound is pleasant takes a person with headphones.
 - **What a frame costs** (processor time, 24 December 2026): a lecture about 170 ms, a printed look with grain about 290 ms. With four free cores a lecture of three and a half minutes
   takes about five minutes, a film of ten minutes about half an hour. Reading the pixels straight out of the canvas instead of photographing the page gave the same picture, bit for bit: a third
   cheaper for the printed look, no gain for lectures. It isn't built in.
