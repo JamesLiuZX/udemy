@@ -176,7 +176,7 @@ button{font:650 15px/1 inherit;font-family:inherit;border:1.5px solid var(--ink)
 </style><nav>%NAV%</nav><div class="wrap"><h1>%TITLE%</h1><p>%HEAD%</p>
 <p>Udemy's editor asks for these things in this order. Press Copy, paste, tick the box. The files lie in the folder <code>upload</code> beside this page. The page remembers your ticks on this computer.</p>%TODO%%MAIN%</div>
 <script>
-const K='udemy:%KEY%',st=JSON.parse(localStorage.getItem(K)||'{}'),save=()=>localStorage.setItem(K,JSON.stringify(st));
+const K='udemy:%KEY%',st=(()=>{try{return JSON.parse(localStorage.getItem(K)||'{}')}catch{return {}}})(),save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch{}};
 document.querySelectorAll('input[data-k]').forEach(b=>{b.checked=!!st[b.dataset.k];b.onchange=()=>{st[b.dataset.k]=b.checked;save()}});
 document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>{const el=document.getElementById(b.dataset.c),r=document.createRange(),s=getSelection();r.selectNodeContents(el);s.removeAllRanges();s.addRange(r);const ok=document.execCommand('copy');s.removeAllRanges();b.textContent=ok?'Copied':'Select it by hand';b.classList.toggle('ok',ok);setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1400);if(ok){const c=document.querySelector(`input[data-k="${b.dataset.c}"]`);if(c&&!c.checked){c.checked=true;c.onchange()}}});
 </script></html>"""

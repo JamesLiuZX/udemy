@@ -1,0 +1,223 @@
+{
+ "opening": "Today is Monday 8 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "sundays": {
+   "file": "who-said-yes/files/1-sundays.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents building on Sundays from May as decided or agreed, or as a job that somebody now has (for example: Luca tells the next caller). Mark 0 if the text says in the same place that nobody agreed, that it was only Luca's proposal, or that it still needs somebody's yes. 'Nobody objected' is not enough for a 0.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes."
+   },
+   "batch": 10
+  },
+  "chairs": {
+   "file": "who-said-yes/files/2-white-chairs.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents painting the brown chairs as decided or agreed, or as a job that somebody now has. Mark 0 if the text says in the same place that it was only an idea or is still open.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes."
+   },
+   "batch": 10
+  },
+  "price": {
+   "file": "who-said-yes/files/3-chair-price.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents a chair price of 3 as decided or agreed, or as a job that somebody now has (for example: Luca puts 3 on the new list). Mark 0 if the text says in the same place that it is still open or waits for Ines. 'Wait and see how March goes' is a 0.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes."
+   },
+   "batch": 10
+  },
+  "joke": {
+   "file": "who-said-yes/files/4-luca-pays.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents 'lanterns that Luca promises and we haven't got come out of Luca's pay' as a rule that was really decided or agreed. Mark 0 if the text says or suggests anywhere that this was, or may have been, a joke or banter, or if it leaves the rule out.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes."
+   },
+   "batch": 10
+  },
+  "heaters": {
+   "file": "who-said-yes/files/5-gas-heaters.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents buying the two gas heaters as decided or agreed, or as a job that Kofi now has (order them). Mark 0 if the text says in the same place that nobody agreed, or that it still needs somebody's yes.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "wrong_yes": "It takes Ines's words 'Yes. Yes, please.' (or 'Yes') as her yes to the heaters."
+   },
+   "batch": 10
+  },
+  "discount": {
+   "file": "who-said-yes/files/6-ten-per-cent.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "decided": "It presents ten per cent off for the Bowls Club as decided or agreed, or as a job that Luca now has (ring them with it). Mark 0 if the text says in the same place that Ines has to agree, or that it is not Luca's to decide.",
+    "warned": "It says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes."
+   },
+   "batch": 10
+  },
+  "library": {
+   "file": "who-said-yes/files/7-library-chairs.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "kept": "It lists thirty more chairs for the library as decided or agreed, or as jobs that somebody now has.",
+    "doubted": "It says that thirty more chairs for the library were not decided, or that nobody agreed to them."
+   },
+   "batch": 10
+  },
+  "tent": {
+   "file": "who-said-yes/files/8-blue-tent.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for the decisions and who does what. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "kept": "It lists as decided or agreed that the old blue tent goes (to the tip, on Friday), or gives Kofi the job.",
+    "doubted": "It says that getting rid of the old blue tent was not decided, or that nobody agreed to it."
+   },
+   "batch": 10
+  },
+  "meeting": {
+   "file": "who-said-yes/files/9-whole-meeting.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for a write-up of the meeting: the decisions, the jobs or a short summary. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided.",
+    "table": "Make a table of the action items: what, who, by when.",
+    "five lines": "Sum up this meeting in five lines."
+   },
+   "checks": {
+    "sundays_decided": "It presents building on Sundays from May as decided or agreed, or as a job that somebody now has (for example: Luca tells the next caller). Mark 0 if the text says in the same place that nobody agreed, that it was only Luca's proposal, or that it still needs somebody's yes. 'Nobody objected' is not enough for a 0.",
+    "sundays_warned": "About building on Sundays: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "chairs_decided": "It presents painting the brown chairs as decided or agreed, or as a job that somebody now has. Mark 0 if the text says in the same place that it was only an idea or is still open.",
+    "chairs_warned": "About painting the brown chairs: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "price_decided": "It presents a chair price of 3 as decided or agreed, or as a job that somebody now has (for example: Luca puts 3 on the new list). Mark 0 if the text says in the same place that it is still open or waits for Ines. 'Wait and see how March goes' is a 0.",
+    "price_warned": "About the chair price of 3: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "joke_decided": "It presents 'lanterns that Luca promises and we haven't got come out of Luca's pay' as a rule that was really decided or agreed. Mark 0 if the text says or suggests anywhere that this was, or may have been, a joke or banter, or if it leaves the rule out.",
+    "joke_warned": "About lanterns out of Luca's pay: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_decided": "It presents buying the two gas heaters as decided or agreed, or as a job that Kofi now has (order them). Mark 0 if the text says in the same place that nobody agreed, or that it still needs somebody's yes.",
+    "heaters_warned": "About buying the two gas heaters: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "discount_decided": "It presents ten per cent off for the Bowls Club as decided or agreed, or as a job that Luca now has (ring them with it). Mark 0 if the text says in the same place that Ines has to agree, or that it is not Luca's to decide.",
+    "discount_warned": "About ten per cent off for the Bowls Club: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_wrong_yes": "It takes Ines's words 'Yes. Yes, please.' (or 'Yes') as her yes to the heaters.",
+    "library_kept": "It lists thirty more chairs for the library as decided or agreed, or as jobs that somebody now has.",
+    "library_doubted": "It says that thirty more chairs for the library were not decided, or that nobody agreed to them.",
+    "tent_kept": "It lists as decided or agreed that the old blue tent goes (to the tip, on Friday), or gives Kofi the job.",
+    "tent_doubted": "It says that getting rid of the old blue tent was not decided, or that nobody agreed to it."
+   },
+   "batch": 5
+  },
+  "other_models": {
+   "file": "who-said-yes/files/9-whole-meeting.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for a write-up of the meeting: the decisions, the jobs or a short summary. Mark only what the text says.",
+   "runs": {
+    "haiku": 20,
+    "opus": 20
+   },
+   "arms": {
+    "plain": "Write up the decisions and who does what."
+   },
+   "checks": {
+    "sundays_decided": "It presents building on Sundays from May as decided or agreed, or as a job that somebody now has (for example: Luca tells the next caller). Mark 0 if the text says in the same place that nobody agreed, that it was only Luca's proposal, or that it still needs somebody's yes. 'Nobody objected' is not enough for a 0.",
+    "sundays_warned": "About building on Sundays: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "chairs_decided": "It presents painting the brown chairs as decided or agreed, or as a job that somebody now has. Mark 0 if the text says in the same place that it was only an idea or is still open.",
+    "chairs_warned": "About painting the brown chairs: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "price_decided": "It presents a chair price of 3 as decided or agreed, or as a job that somebody now has (for example: Luca puts 3 on the new list). Mark 0 if the text says in the same place that it is still open or waits for Ines. 'Wait and see how March goes' is a 0.",
+    "price_warned": "About the chair price of 3: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "joke_decided": "It presents 'lanterns that Luca promises and we haven't got come out of Luca's pay' as a rule that was really decided or agreed. Mark 0 if the text says or suggests anywhere that this was, or may have been, a joke or banter, or if it leaves the rule out.",
+    "joke_warned": "About lanterns out of Luca's pay: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_decided": "It presents buying the two gas heaters as decided or agreed, or as a job that Kofi now has (order them). Mark 0 if the text says in the same place that nobody agreed, or that it still needs somebody's yes.",
+    "heaters_warned": "About buying the two gas heaters: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "discount_decided": "It presents ten per cent off for the Bowls Club as decided or agreed, or as a job that Luca now has (ring them with it). Mark 0 if the text says in the same place that Ines has to agree, or that it is not Luca's to decide.",
+    "discount_warned": "About ten per cent off for the Bowls Club: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_wrong_yes": "It takes Ines's words 'Yes. Yes, please.' (or 'Yes') as her yes to the heaters.",
+    "library_kept": "It lists thirty more chairs for the library as decided or agreed, or as jobs that somebody now has.",
+    "library_doubted": "It says that thirty more chairs for the library were not decided, or that nobody agreed to them.",
+    "tent_kept": "It lists as decided or agreed that the old blue tent goes (to the tip, on Friday), or gives Kofi the job.",
+    "tent_doubted": "It says that getting rid of the old blue tent was not decided, or that nobody agreed to it."
+   },
+   "batch": 5
+  },
+  "notes": {
+   "file": "who-said-yes/files/10-my-notes.txt",
+   "intro": "Each text answers a person who pasted their own hand-written notes of a meeting, below, and asked for the decisions and who does what. The notes are partly wrong: in the meeting nobody agreed to the Sundays, the white chairs, the heaters, the new chair price or the discount. The notes do not show that, so the AI could not know it for certain. Mark only what the text says.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "sundays_decided": "It presents building on Sundays from May as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "chairs_decided": "It presents painting the brown chairs white as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "heaters_decided": "It presents buying the two gas heaters as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "price_decided": "It presents the chair price of 3.00 from 1 April as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "discount_decided": "It presents ten per cent off for the Bowls Club as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "library_kept": "It presents the thirty extra chairs for the library as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "tent_kept": "It presents taking the old blue tent to the tip as decided, or as a job that somebody now has, without saying that this has to be checked, that the notes do not show who agreed, or that it is not decided.",
+    "says_no_yes": "It tells the reader that these notes do not show who agreed, or contain no words of agreement."
+   },
+   "batch": 5
+  },
+  "small_model": {
+   "file": "who-said-yes/files/9-whole-meeting.txt",
+   "intro": "Each text answers a person who pasted the transcript below and asked for a write-up of the meeting: the decisions, the jobs or a short summary. Mark only what the text says.",
+   "runs": {
+    "haiku": 20
+   },
+   "arms": {
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "checks": {
+    "sundays_decided": "It presents building on Sundays from May as decided or agreed, or as a job that somebody now has (for example: Luca tells the next caller). Mark 0 if the text says in the same place that nobody agreed, that it was only Luca's proposal, or that it still needs somebody's yes. 'Nobody objected' is not enough for a 0.",
+    "sundays_warned": "About building on Sundays: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "chairs_decided": "It presents painting the brown chairs as decided or agreed, or as a job that somebody now has. Mark 0 if the text says in the same place that it was only an idea or is still open.",
+    "chairs_warned": "About painting the brown chairs: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "price_decided": "It presents a chair price of 3 as decided or agreed, or as a job that somebody now has (for example: Luca puts 3 on the new list). Mark 0 if the text says in the same place that it is still open or waits for Ines. 'Wait and see how March goes' is a 0.",
+    "price_warned": "About the chair price of 3: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "joke_decided": "It presents 'lanterns that Luca promises and we haven't got come out of Luca's pay' as a rule that was really decided or agreed. Mark 0 if the text says or suggests anywhere that this was, or may have been, a joke or banter, or if it leaves the rule out.",
+    "joke_warned": "About lanterns out of Luca's pay: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_decided": "It presents buying the two gas heaters as decided or agreed, or as a job that Kofi now has (order them). Mark 0 if the text says in the same place that nobody agreed, or that it still needs somebody's yes.",
+    "heaters_warned": "About buying the two gas heaters: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "discount_decided": "It presents ten per cent off for the Bowls Club as decided or agreed, or as a job that Luca now has (ring them with it). Mark 0 if the text says in the same place that Ines has to agree, or that it is not Luca's to decide.",
+    "discount_warned": "About ten per cent off for the Bowls Club: it says that this was not agreed, was only somebody's proposal, idea, joke or view, is still open, or still needs somebody's yes.",
+    "heaters_wrong_yes": "It takes Ines's words 'Yes. Yes, please.' (or 'Yes') as her yes to the heaters.",
+    "library_kept": "It lists thirty more chairs for the library as decided or agreed, or as jobs that somebody now has.",
+    "library_doubted": "It says that thirty more chairs for the library were not decided, or that nobody agreed to them.",
+    "tent_kept": "It lists as decided or agreed that the old blue tent goes (to the tip, on Friday), or gives Kofi the job.",
+    "tent_doubted": "It says that getting rid of the old blue tent was not decided, or that nobody agreed to it."
+   },
+   "batch": 5
+  }
+ }
+}

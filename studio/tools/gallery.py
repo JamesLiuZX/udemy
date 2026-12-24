@@ -3,7 +3,7 @@
 
     python3 studio/tools/gallery.py                 # everything that exists -> build/gallery/ (nothing is published)
     python3 studio/tools/gallery.py --check         # what would be in it, and what is still missing
-    python3 studio/tools/gallery.py --only films    # looks | voices | films | clips | course | deck | articles
+    python3 studio/tools/gallery.py --only films    # looks | voices | films | clips | course | deck | articles | channel
 
 What stands in it is listed in studio/gallery/gallery.yaml. A thing whose file does not exist yet is left out and named at the
 end, so the page can be built at any time. Films are made small (720p, under 30 MB each), pictures become WebP, and only what
@@ -167,6 +167,23 @@ def deck(d):
     return {**{k: v for k, v in d.items() if k != "file"}, "slides": [keep(p) for p in pages]}
 
 
+def choice(rows, kind, width):
+    """Pictures to choose from: id, name and a small copy."""
+    return [{"id": r["id"], "name": r["name"], "img": q} for r in rows if (q := picture(r["img"], f"{kind}-{r['id']}", width, 90))]
+
+
+def upload_sheet(slug):
+    """Udemy's form, filled in, as a page of its own (studio/tools/udemy.py)."""
+    if subprocess.run([sys.executable, ROOT / "studio/tools/udemy.py", ROOT / "courses" / slug, "--first"], stdout=subprocess.DEVNULL).returncode:
+        return None
+    page = (ROOT / f"build/udemy/{slug}-first/index.html").read_text(encoding="utf-8")
+    dst = OUT / "read" / f"{slug}-upload.html"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if not dst.exists() or dst.read_text(encoding="utf-8") != page:
+        dst.write_text(page, encoding="utf-8")
+    return keep(dst)
+
+
 def moving(kind, x):
     """A film, a lecture or an opener: the small copy, a still picture and what the list says about it."""
     v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720))
@@ -209,6 +226,11 @@ def main():
     data["clips"] = [y for x in G.get("clips", []) if (y := moving("clip", x))["video"]] if do("clips") else old.get("clips", [])
     data["lectures"] = [y for x in G.get("lectures", []) if (y := moving("lecture", x))["video"]] if do("course") else old.get("lectures", [])
     data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("course") else old.get("sheets", [])
+    ch, first = G.get("channel") or {}, (yaml.safe_load((ROOT / "courses/claude-at-work/course.yaml").read_text(encoding="utf-8")).get("first_edition") or {}).get("lectures", [])
+    data["channel"] = {"names": ch.get("names", []), "banners": choice(ch.get("banners", []), "banner", 2000), "signs": choice(ch.get("signs", []), "sign", 196)} if do("channel") else old.get("channel")
+    data["pictures"] = choice(G.get("course_pictures", []), "course", 900) if do("course") else old.get("pictures", [])
+    data["sheet"] = upload_sheet("claude-at-work") if do("course") else old.get("sheet")
+    data["course"] = {"first": len(first), "shown": sum(str(x["id"]).replace("-", ".") in set(map(str, first)) for x in data["lectures"])}
     data["decks"] = [y for d in G.get("decks", []) if (y := deck(d))] if do("deck") else old.get("decks", [])
     data["articles"] = [y for a in G.get("articles", []) if (y := article(a))] if do("articles") else old.get("articles", [])
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

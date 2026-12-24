@@ -150,11 +150,16 @@ async function main() {
   const redo = typeof o.redo === 'string' && o.redo.split(','), film = path.join(build, tag + '.mp4');
   if (redo) for (const id of redo) if (!info.scenes.some(s => s.id === id)) throw new Error('--redo: there is no scene ' + id);
   if (redo ? !fs.existsSync(tmp) : !same) fs.rmSync(tmp, { recursive: true, force: true }); fs.mkdirSync(tmp, { recursive: true });
-  // Every piece begins with a key frame, so the pieces that stay can be taken out of the finished film packet by packet.
-  if (redo) for (const j of jobs) {
-    if (redo.includes(info.scenes.find(s => (j.a + 0.5) / fps < s.end)?.id)) { if (!o.resume) fs.rmSync(piece(j), { force: true }); continue; } if (frames(piece(j)) === j.b - j.a) continue;
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String((j.a + 0.4) / fps - t0), '-i', film, '-map', '0:v', '-frames:v', String(j.b - j.a), '-c:v', 'copy', '-video_track_timescale', '90000', piece(j)], { stdio: 'inherit' });
-    if (frames(piece(j)) !== j.b - j.a) throw new Error(`--redo: piece ${j.i} could not be cut out of ${film}`);
+  // A piece that stays is taken out of the finished film packet by packet. That works only where the film has a key frame at the piece's first
+  // frame (every piece had one when it was made, but the edges move when a cue moves). A piece without one is simply drawn again.
+  if (redo) {
+    const keys = new Set(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'packet=pts_time,flags', '-of', 'csv=p=0', film], { maxBuffer: 1 << 28 }).toString().split('\n').filter(l => l.includes('K')).map(l => Math.round((parseFloat(l) + t0) * fps))), again = [];
+    for (const j of jobs) {
+      if (redo.includes(info.scenes.find(s => (j.a + 0.5) / fps < s.end)?.id)) { if (!o.resume) fs.rmSync(piece(j), { force: true }); continue; } if (frames(piece(j)) === j.b - j.a) continue;
+      if (keys.has(j.a)) execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String((j.a + 0.4) / fps - t0), '-i', film, '-map', '0:v', '-frames:v', String(j.b - j.a), '-c:v', 'copy', '-video_track_timescale', '90000', piece(j)], { stdio: 'inherit' });
+      if (!keys.has(j.a) || frames(piece(j)) !== j.b - j.a) { fs.rmSync(piece(j), { force: true }); again.push(j); }
+    }
+    if (again.length) console.log(`  ${again.length} pieces (${again.reduce((n, j) => n + j.b - j.a, 0)} frames, the first at ${(again[0].a / fps).toFixed(1)} s) cannot be cut out of the old film and are drawn again`);
   }
   const next = jobs.filter(j => !((same || redo) && fs.existsSync(piece(j)) && frames(piece(j)) === j.b - j.a)); for (const j of jobs) parts[j.i] = piece(j);
   const total = next.reduce((a, j) => a + j.b - j.a, 0), began = Date.now(), problems = new Set(); let done = 0, alive = Math.min(workers, next.length);

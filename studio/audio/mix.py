@@ -20,7 +20,8 @@ from pathlib import Path
 import numpy as np
 import pyloudnorm as pyln
 import soundfile as sf
-from scipy.signal import butter, resample_poly, sosfilt, sosfiltfilt
+from scipy.ndimage import minimum_filter1d, uniform_filter1d
+from scipy.signal import butter, lfilter, resample_poly, sosfilt, sosfiltfilt
 import pedalboard as pb
 from numba import njit          # no cache=True here: a cache on disk remembers the name under which this file was first imported, and then fails for everybody else
 
@@ -34,6 +35,45 @@ def read(p, stereo=True):
     if r != SR:
         g = gcd(SR, r); w = resample_poly(w, SR // g, r // g, axis=0).astype(np.float32)
     return (np.repeat(w, 2, 1) if w.shape[1] == 1 else w[:, :2]) if stereo else w.mean(1)
+
+
+# Long films are filtered in pieces of twenty seconds with some run-in on both sides, so that ten minutes need no more memory than one.
+PIECE = 20 * SR
+
+
+def pieces(n, pad):
+    for i in range(0, n, PIECE): a = max(0, i - pad); m = min(PIECE, n - i); yield i, m, a, min(n, i + m + pad)
+
+
+def both_ways(sos, x):
+    """sosfiltfilt, piece by piece. A second of run-in is many times longer than any of our filters remembers."""
+    out = np.empty_like(x)
+    for i, m, a, b in pieces(len(x), SR): out[i: i + m] = sosfiltfilt(sos, x[a:b], axis=0)[i - a: i - a + m]
+    return out
+
+
+def peaks(x):
+    """For every sample the largest value around it at four times the rate: what a player really has to put out."""
+    out = np.empty(len(x), np.float32)
+    for i, m, a, b in pieces(len(x), 64): out[i: i + m] = np.abs(resample_poly(x[a:b].astype(np.float32), 4, 1, axis=0)).max(1).reshape(-1, 4).max(1)[i - a: i - a + m]
+    return out
+
+
+def loudness(x):
+    """Integrated loudness after ITU-R BS.1770: the same filters and gates as pyloudnorm, without its copies of the whole film."""
+    x = x[:, None] if x.ndim == 1 else x; n, T = len(x), 0.4; count = int(round((n / SR - T) / (T * 0.25)) + 1)
+    lo, hi = np.array([int(T * j * 0.25 * SR) for j in range(count)]), np.array([min(n, int(T * (j * 0.25 + 1) * SR)) for j in range(count)]); z = np.zeros(count)
+    stages = [(f.passband_gain, f.b, f.a) for f in pyln.Meter(SR)._filters.values()]
+    for c in range(x.shape[1]):
+        state = [np.zeros(max(len(b), len(a)) - 1) for _, b, a in stages]; total = np.empty(n + 1); total[0] = 0
+        for i in range(0, n, PIECE):
+            y = x[i: i + PIECE, c].astype(np.float64)
+            for k, (g, b, a) in enumerate(stages): y, state[k] = lfilter(b, a, y, zi=state[k]); y = y * g
+            total[i + 1: i + 1 + len(y)] = total[i] + np.cumsum(y * y)
+        z += (total[hi] - total[lo]) / (T * SR)
+    with np.errstate(divide="ignore"): l = -0.691 + 10 * np.log10(z)
+    if not (l >= -70).any(): return -np.inf
+    gate = -0.691 + 10 * np.log10(z[l >= -70].mean()) - 10; return float(-0.691 + 10 * np.log10(z[(l > gate) & (l > -70)].mean()))
 
 
 def find(folder, name):
@@ -51,12 +91,12 @@ def voice_chain(v, cfg):
         pb.Compressor(threshold_db=-24, ratio=2.6, attack_ms=6, release_ms=110), pb.Compressor(threshold_db=-14, ratio=3.5, attack_ms=1.5, release_ms=60)])
     x = board(v[None].astype(np.float32), SR)[0]
     # de-esser: turn 5 to 9 kHz down only while it is louder than the rest of the voice
-    sos = butter(2, [5200, 9500], "band", fs=SR, output="sos"); s = sosfiltfilt(sos, x)
-    env = lambda y, ms: np.sqrt(np.maximum(1e-12, sosfiltfilt(butter(1, 1000 / ms / 6.28, fs=SR, output="sos"), y ** 2)))
+    sos = butter(2, [5200, 9500], "band", fs=SR, output="sos"); s = both_ways(sos, x)
+    env = lambda y, ms: np.sqrt(np.maximum(1e-12, both_ways(butter(1, 1000 / ms / 6.28, fs=SR, output="sos"), y ** 2)))
     ratio = env(s, 12) / (env(x, 40) + 1e-5); g = np.clip((ratio - 0.42) / 0.35, 0, 1) * 0.5
     x = x - s * g
     if cfg.get("air", True):                       # models that stop at 12 kHz sound boxed in: add a little generated top
-        hi = sosfilt(butter(4, 5500, "high", fs=SR, output="sos"), x); ex = sosfilt(butter(6, 11200, "high", fs=SR, output="sos"), np.tanh(hi * 9) / 9)
+        hi = sosfilt(butter(4, 5500, "high", fs=SR, output="sos"), x).astype(np.float32); ex = sosfilt(butter(6, 11200, "high", fs=SR, output="sos"), np.tanh(hi * 9) / 9).astype(np.float32)
         x = x + ex * float(cfg.get("air_gain", 0.5))
     room = pb.Pedalboard([pb.Reverb(room_size=0.10, damping=0.75, wet_level=1.0, dry_level=0.0, width=0.9)])(np.stack([x, x]).astype(np.float32), SR)
     out = np.stack([x, x]) + room * float(cfg.get("room", 0.028))
@@ -135,9 +175,11 @@ def music_bus(events, n, voice):
     e, y = 0.0, np.zeros_like(on); up, down = 1 - np.exp(-1 / (0.05 * SR / hop)), 1 - np.exp(-1 / (0.38 * SR / hop))
     look = int(0.08 * SR / hop); on = np.maximum.reduceat(np.concatenate([on, np.zeros(look)]), np.arange(len(on))) if look < 1 else np.array([on[i: i + look + 1].max() for i in range(len(on))])
     y = _follow(on.astype(np.float64), up, down)
-    duck = np.interp(np.arange(n), np.arange(len(y)) * hop, y)[:, None]
-    lo = sosfiltfilt(butter(2, 220, fs=SR, output="sos"), bus, axis=0); hi = sosfiltfilt(butter(2, 5200, "high", fs=SR, output="sos"), bus, axis=0); mid = bus - lo - hi
-    return (lo * db(-3.0 * duck) + mid * db(-8.0 * duck) + hi * db(-4.5 * duck)).astype(np.float32)
+    low, high = butter(2, 220, fs=SR, output="sos"), butter(2, 5200, "high", fs=SR, output="sos"); out = np.empty_like(bus)
+    for i, m, a, b in pieces(n, SR):
+        x = bus[a:b]; cut = slice(i - a, i - a + m); lo = sosfiltfilt(low, x, axis=0)[cut]; hi = sosfiltfilt(high, x, axis=0)[cut]; mid = x[cut] - lo - hi
+        duck = np.interp(np.arange(i, i + m), np.arange(len(y)) * hop, y)[:, None]; out[i: i + m] = lo * db(-3.0 * duck) + mid * db(-8.0 * duck) + hi * db(-4.5 * duck)
+    return out
 
 
 # ------------------------------------------------------------------ effects
@@ -201,20 +243,17 @@ def _follow(on, up, down):
     return y
 
 
-def true_peak(x): return 20 * np.log10(np.abs(resample_poly(x, 4, 1, axis=0)).max() + 1e-9)
+def true_peak(x): return 20 * np.log10(peaks(x).max() + 1e-9)
 
 
 def master(x, target, ceiling=-1.0):
     x = pb.Pedalboard([pb.HighpassFilter(28), pb.Compressor(threshold_db=-18, ratio=1.4, attack_ms=25, release_ms=220)])(x.T.astype(np.float32), SR).T
-    meter = pyln.Meter(SR)
     for _ in range(3):
-        x = x * float(db(target - meter.integrated_loudness(x.astype(np.float64))))
+        x = x * float(db(target - loudness(x)))
         # look-ahead limiter on the 4x peak so inter-sample peaks obey the ceiling too
-        up = np.abs(resample_poly(x, 4, 1, axis=0)).max(1); pk = up[: len(up) // 4 * 4].reshape(-1, 4).max(1); pk = np.pad(pk, (0, len(x) - len(pk)), mode="edge")
-        need = np.minimum(1, db(ceiling - 0.15) / np.maximum(pk, 1e-9)); w = int(0.004 * SR)
-        from scipy.ndimage import minimum_filter1d, uniform_filter1d
+        need = np.minimum(1, float(db(ceiling - 0.15)) / np.maximum(peaks(x), 1e-9)); w = int(0.004 * SR)
         g = uniform_filter1d(minimum_filter1d(need, 2 * w + 1), w); held = _release(g.astype(np.float64), np.exp(-1 / (0.09 * SR)))
-        x = x * held[:, None]
+        x = x * held.astype(np.float32)[:, None]
     return x.astype(np.float32)
 
 
@@ -224,7 +263,7 @@ def main():
     ap.add_argument("--music-gain", type=float, default=0.0); ap.add_argument("--sfx-gain", type=float, default=0.0)
     ap.add_argument("--calm", type=float, help="how many moments a minute keep their full sound; 0: all. Default: 4 in a lecture, all in a film"); a = ap.parse_args()
     b = Path(a.episode) / "build"; pre = a.tag + "-" if a.tag else ""
-    timing = json.loads((b / f"{pre}timing.json").read_text()); n = int(round(timing["duration"] * SR)); meter = pyln.Meter(SR)
+    timing = json.loads((b / f"{pre}timing.json").read_text()); n = int(round(timing["duration"] * SR))
     ev = json.loads((b / "events.json").read_text()) if (b / "events.json").exists() else {"sfx": [], "music": []}
     if isinstance(ev, list): ev = {"sfx": ev, "music": []}
     few = a.calm if a.calm is not None else 4 if "lectures" in Path(a.episode).resolve().parts else 0
@@ -232,8 +271,8 @@ def main():
     v = read(b / f"{pre}narration.wav", stereo=False)
     has_voice = np.abs(v).max() > 1e-4
     if has_voice:
-        v = v * float(db(-20.0 - meter.integrated_loudness(v.astype(np.float64))))       # one level in, so the compressors always see the same voice
-        voice = voice_chain(v, timing.get("voice", {}).get("chain", {})); voice = voice * float(db(-17.0 - meter.integrated_loudness(voice.astype(np.float64))))
+        v = v * float(db(-20.0 - loudness(v)))       # one level in, so the compressors always see the same voice
+        voice = voice_chain(v, timing.get("voice", {}).get("chain", {})); voice = voice * float(db(-17.0 - loudness(voice)))
         voice = np.pad(voice, ((0, max(0, n - len(voice))), (0, 0)))[:n].astype(np.float32)
     else: voice = np.zeros((n, 2), np.float32)
     mus = np.zeros((n, 2), np.float32) if a.no_music else music_bus(sorted(ev["music"], key=lambda e: e["t"]), n, voice) * float(db(a.music_gain))
@@ -247,7 +286,7 @@ def main():
     if a.stems:
         for nme, s in (("voice", voice), ("music", mus), ("sfx", fx)): sf.write(b / f"{pre}stem-{nme}.wav", s, SR, subtype="PCM_24")
     on = np.abs(voice).max(1) > 0.02; r = lambda s: 20 * np.log10(np.sqrt((s[on] ** 2).mean()) + 1e-9) if on.any() else -99
-    print(f"{b}/{pre}{a.out}  {n / SR:.1f}s  {meter.integrated_loudness(y.astype(np.float64)):.1f} LUFS  true peak {true_peak(y):.1f} dB  "
+    print(f"{b}/{pre}{a.out}  {n / SR:.1f}s  {loudness(y):.1f} LUFS  true peak {true_peak(y):.1f} dB  "
           f"voice over music {r(voice) - r(mus):.0f} dB  voice over effects {r(voice) - r(fx):.0f} dB  {len(ev['sfx'])} effects, {sum(e['op'] == 'play' for e in ev['music'])} music cues")
 
 

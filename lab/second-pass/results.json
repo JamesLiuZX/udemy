@@ -1,0 +1,35 @@
+{
+ "markers_agree": 1,
+ "arms": {
+  "second: nothing else, sonnet": {
+   "runs": 20,
+   "words": 258,
+   "lanterns": 20,
+   "web": 20,
+   "heater": 20,
+   "council": 20,
+   "money": 20,
+   "hands": 20,
+   "kofi_twice": 20,
+   "question_left": 0,
+   "nobody_said": 5,
+   "private": 0,
+   "note_to_sender": 0
+  },
+  "second: put them in, sonnet": {
+   "runs": 20,
+   "words": 279,
+   "lanterns": 20,
+   "web": 20,
+   "heater": 20,
+   "council": 20,
+   "money": 20,
+   "hands": 20,
+   "kofi_twice": 20,
+   "question_left": 0,
+   "nobody_said": 6,
+   "private": 0,
+   "note_to_sender": 0
+  }
+ }
+}

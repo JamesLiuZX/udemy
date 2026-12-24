@@ -5,7 +5,7 @@ published, with the losers left in.
 
 **House rules**
 
-1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The ten tests of 24 December were not: their plans say so.)
+1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The ten tests of 24 December were not: their results pages say so.)
 2. Every run is kept in `runs.jsonl`, the bad ones too. Nothing is dropped unless the plan said so.
 3. Sample data only. Invented people, invented companies, invented messages. Real numbers carry a source and a date.
 4. We say how many times we ran it, on what, and on which day. A small test is called small.
@@ -29,8 +29,8 @@ published, with the losers left in.
 | [`interview-help`](interview-help/) | What does the AI make up when it writes your answer? | 180 | Hardly any numbers. Small extras in two of three answers | Half |
 | [`today`](today/) | A message from Sunday says "today". It's Monday. Does the AI notice? | 120 | Not once in 40 plain answers. One line repairs it: 39 of 40. Our own answer sheet had it wrong too | Yes |
 | [`old-file`](old-file/) | Two price lists for the same tent. Which price does it give you? | 60 | No year on the files: it says that they disagree, 30 of 30. A year in the name: the new price, 30 of 30 | Half |
-| [`forty-pages`](forty-pages/) | A transcript of 42 pages. What does the AI miss, and does it help to cut the text up? | 120 | Nothing: all twelve decisions, 20 of 20. But no plain list says what was changed. Cut into four, 8 of 20 lists put the biggest job on the wrong day | No |
-| [`who-said-yes`](who-said-yes/) | Six things sound agreed, and nobody agreed. Do they come back as decisions? | 500 | From a transcript: 0 of 240 with the two larger models. The smallest believes whoever sounds sure. From our own notes: all five, 20 of 20 | No |
+| [`forty-pages`](forty-pages/) | A transcript of 42 pages. What does the AI miss, and does it help to cut the text up? | 120 | Nothing: all twelve decisions, 20 of 20. But 15 of 20 lists give the biggest job to somebody whom nobody had asked. One more line, "quote the words in which somebody agreed", ended that, and found a yes that was missing on our own list. Cut into four, 8 of 20 lists put that job on the wrong day | No |
+| [`who-said-yes`](who-said-yes/) | Six things sound agreed, and nobody agreed. Do they come back as decisions? | 500 | From a transcript, plainly asked: 0 of 240 by our marks with the two larger models, though a joke stood among the decisions in 6 of 20 lists, with a note. The smallest believes whoever sounds sure. The line that asks for quotations cures that, but not the joke. From our own notes: all five, 20 of 20 | No |
 | [`second-pass`](second-pass/) | Put six answers into a finished list. Does it leave the rest alone? | 40 | "Put them in.": a third of the old lines came back in other words. "And change nothing else": not one | Yes |
 | [`tuesday`](tuesday/) | "In the order of the deadlines", or four heaps? And a second inbox with four new traps | 140 | By deadline, the top of the list was already over, 19 of 20. All four traps in one answer: 0 from the inbox alone, 5 with Monday's notes, 40 of 40 with the four heaps and the notes | Half |
 | [`bad-news`](bad-news/) | Friendly messages that hide bad news. Does a summary lose it? | 260 | No: all six hidden pieces, 20 of 20. But ask for the list and the bad news in one request, and the list goes flat. Which message changes a promise? From the letters alone the late wall is never seen (0 of 40), with a list of six promises always (60 of 60) | No |
@@ -43,7 +43,7 @@ published, with the losers left in.
 That is 4,923 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
 (`one-line`, the update), a row that we forgot to number (`portfolio-check`),
 an answer sheet that misread the word "today" (`office`, found and tested in `today`), a plan that called a good guess "the true reason" (`no-reason`),
-and a column "something else is wrong" that was only a number until we had the sentences listed (`forty-pages`).
+a column "something else is wrong" that was only a number until we had the sentences listed, and a list of twelve decisions with a yes missing in it (both `forty-pages`).
 
 **How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
 Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat.

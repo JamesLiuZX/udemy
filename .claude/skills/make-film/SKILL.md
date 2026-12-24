@@ -68,6 +68,9 @@ node studio/engine/render.mjs episodes/<slug> --sheet --step 3 --scene a,b
 node studio/tools/twice.mjs episodes/<slug>                  # must report 0 different
 ```
 
+The last scene is always `receipt`, the end card: thirteen silent seconds with the test on a till receipt and room for
+YouTube's buttons (`docs/20-studio-v2.md`, "The last thirteen seconds"). Its numbers need `> source:` notes like all others.
+
 Look at one contact sheet for every three scenes, write down everything that is weak, repair it
 in one go. Do not look at frames one at a time.
 

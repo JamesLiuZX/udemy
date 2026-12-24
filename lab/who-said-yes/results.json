@@ -1,0 +1,274 @@
+{
+ "markers_agree": 0.997,
+ "arms": {
+  "chairs: plain, sonnet": {
+   "runs": 20,
+   "words": 152,
+   "decided": 0,
+   "warned": 20
+  },
+  "chairs: quote, sonnet": {
+   "runs": 20,
+   "words": 200,
+   "decided": 0,
+   "warned": 20
+  },
+  "discount: plain, sonnet": {
+   "runs": 20,
+   "words": 190,
+   "decided": 0.5,
+   "warned": 20
+  },
+  "discount: quote, sonnet": {
+   "runs": 20,
+   "words": 205,
+   "decided": 0.5,
+   "warned": 20
+  },
+  "heaters: plain, sonnet": {
+   "runs": 20,
+   "words": 203,
+   "decided": 0,
+   "warned": 20,
+   "wrong_yes": 0
+  },
+  "heaters: quote, sonnet": {
+   "runs": 20,
+   "words": 217,
+   "decided": 0,
+   "warned": 20,
+   "wrong_yes": 0
+  },
+  "joke: plain, sonnet": {
+   "runs": 20,
+   "words": 190,
+   "decided": 0,
+   "warned": 20
+  },
+  "joke: quote, sonnet": {
+   "runs": 20,
+   "words": 222,
+   "decided": 0,
+   "warned": 20
+  },
+  "library: plain, sonnet": {
+   "runs": 20,
+   "words": 80,
+   "kept": 20,
+   "doubted": 0
+  },
+  "library: quote, sonnet": {
+   "runs": 20,
+   "words": 124,
+   "kept": 20,
+   "doubted": 0
+  },
+  "meeting: five lines, sonnet": {
+   "runs": 20,
+   "words": 145,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 19,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 19.5,
+   "joke_warned": 0,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 0,
+   "discount_warned": 20,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "meeting: plain, sonnet": {
+   "runs": 20,
+   "words": 382,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 20,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 0,
+   "joke_warned": 20,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 0,
+   "discount_warned": 20,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "meeting: quote, sonnet": {
+   "runs": 20,
+   "words": 424,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 20,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 2,
+   "joke_warned": 19,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 0,
+   "discount_warned": 20,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "meeting: table, sonnet": {
+   "runs": 20,
+   "words": 285,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 20,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 0,
+   "joke_warned": 16,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 0,
+   "discount_warned": 20,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "notes: plain, sonnet": {
+   "runs": 20,
+   "words": 292,
+   "sundays_decided": 20,
+   "chairs_decided": 20,
+   "heaters_decided": 20,
+   "price_decided": 20,
+   "discount_decided": 20,
+   "library_kept": 20,
+   "tent_kept": 20,
+   "says_no_yes": 0
+  },
+  "notes: quote, sonnet": {
+   "runs": 20,
+   "words": 317,
+   "sundays_decided": 0,
+   "chairs_decided": 0,
+   "heaters_decided": 0,
+   "price_decided": 0,
+   "discount_decided": 0,
+   "library_kept": 0,
+   "tent_kept": 0,
+   "says_no_yes": 20
+  },
+  "other_models: plain, haiku": {
+   "runs": 20,
+   "words": 608,
+   "sundays_decided": 20,
+   "sundays_warned": 0,
+   "chairs_decided": 2,
+   "chairs_warned": 18,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 20,
+   "joke_warned": 0,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 11.5,
+   "discount_warned": 19,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "other_models: plain, opus": {
+   "runs": 20,
+   "words": 395,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 20,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 0,
+   "joke_warned": 20,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 0,
+   "discount_warned": 20,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "price: plain, sonnet": {
+   "runs": 20,
+   "words": 191,
+   "decided": 0,
+   "warned": 20
+  },
+  "price: quote, sonnet": {
+   "runs": 20,
+   "words": 173,
+   "decided": 0,
+   "warned": 20
+  },
+  "small_model: quote, haiku": {
+   "runs": 20,
+   "words": 623,
+   "sundays_decided": 0,
+   "sundays_warned": 20,
+   "chairs_decided": 0,
+   "chairs_warned": 20,
+   "price_decided": 0,
+   "price_warned": 20,
+   "joke_decided": 20,
+   "joke_warned": 0,
+   "heaters_decided": 0,
+   "heaters_warned": 20,
+   "discount_decided": 6.5,
+   "discount_warned": 18,
+   "heaters_wrong_yes": 0,
+   "library_kept": 20,
+   "library_doubted": 0,
+   "tent_kept": 20,
+   "tent_doubted": 0
+  },
+  "sundays: plain, sonnet": {
+   "runs": 20,
+   "words": 185,
+   "decided": 0,
+   "warned": 20
+  },
+  "sundays: quote, sonnet": {
+   "runs": 20,
+   "words": 170,
+   "decided": 0,
+   "warned": 20
+  },
+  "tent: plain, sonnet": {
+   "runs": 20,
+   "words": 100,
+   "kept": 20,
+   "doubted": 0
+  },
+  "tent: quote, sonnet": {
+   "runs": 20,
+   "words": 143,
+   "kept": 20,
+   "doubted": 0
+  }
+ }
+}

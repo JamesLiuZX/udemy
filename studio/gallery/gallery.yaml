@@ -13,6 +13,25 @@ voices:
   - {id: am_michael, name: "Michael", note: "American, calm", sound: episodes/looks/build/am_michael-narration.wav}
   - {id: bm_george, name: "George", note: "British, slow", sound: episodes/looks/build/bm_george-narration.wav}
 
+channel:                                  # studio/channel/README.md says what speaks for and against each name
+  names: ["Tested on a Tuesday", "Marked Twice", "My own name"]
+  banners:
+    - {id: code-tuesday, name: "Barcode, Tested on a Tuesday", img: studio/channel/pictures/code-tuesday.png}
+    - {id: drawn-tuesday, name: "Drawn, Tested on a Tuesday", img: studio/channel/pictures/drawn-tuesday.png}
+    - {id: code-twice, name: "Barcode, Marked Twice", img: studio/channel/pictures/code-twice.png}
+    - {id: drawn-twice, name: "Drawn, Marked Twice", img: studio/channel/pictures/drawn-twice.png}
+    - {id: code-own-name, name: "Barcode, your own name", img: studio/channel/pictures/code-own-name.png}
+  signs:
+    - {id: sign-blue, name: Blue, img: studio/channel/pictures/sign-blue.png}
+    - {id: sign-red, name: Red, img: studio/channel/pictures/sign-red.png}
+    - {id: sign-ink, name: Ink, img: studio/channel/pictures/sign-ink.png}
+    - {id: sign-green, name: Green, img: studio/channel/pictures/sign-green.png}
+
+course_pictures:
+  - {id: page, name: "From a heap to one page", img: courses/claude-at-work/promo/thumbs/image-page.png}
+  - {id: check, name: "One line is wrong", img: courses/claude-at-work/promo/thumbs/image-check.png}
+  - {id: early, name: "Done by three", img: courses/claude-at-work/promo/thumbs/image-early.png}
+
 films:
   - id: fifty-coins
     lane: "Investing"

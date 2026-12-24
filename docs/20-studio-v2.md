@@ -151,7 +151,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Diagrams | `flow({nodes, links})` with `node`, `link`, `send`, `tone`, `dim` |
 | Simulated software | `chat` (`type`, `user`, `think`, `tool`, `ask`, `say`, `card`), `terminal`, `code`, `sheet`, `table`, `inbox`, `calendar`, `phone`, `win`, `toast`, `typeInto` |
 | Pointer and camera | `cursor` (`to`, `click`, `press`; it fades after two idle seconds), `focus(s, el, at, {zoom})`, `wide`, `spotlight` |
-| Honest software on screen | `screens.label(s, 'real' or 'answer' or 'teaching' or 'money', 'what, version, date')` on every scene with a screen, `screens.step`, `screens.keys`, `screens.wait` (the real seconds), `screens.cam` (never leaves the window), `screens.lift` (an enlarged copy floats forward), `screens.terminal` |
+| Honest software on screen | `screens.label(s, 'real' or 'answer' or 'teaching' or 'money' or 'count', 'what, version, date')` on every scene with a screen (`count`: bars and tallies that show our own results), `screens.step`, `screens.keys`, `screens.wait` (the real seconds), `screens.cam` (never leaves the window), `screens.lift` (an enlarged copy floats forward), `screens.terminal` |
 | Whole work tools | `teamChat`, `docEditor`, `meeting`, `agentRun`, `agentCard`, `agentBoard`, `broker`, `browser`, `files`, `dashboard` (`kit/apps.js`): they find words, check their own sums and move the hand by themselves |
 | Numbers that must be felt | `sum` (a worked sum, line by line), `scorecard`, `gauge`, `trueScale`, `moneyFlow`, `multiples`, `dots` (`kit/numbers.js`) |
 | Explaining | `rules`, `beforeAfter`, `panel`, `cutaway`, `slot`, `layers` (`kit/explain.js`), `chain` (`kit/explain-chain.js`), `figure`, `cast` (`kit/explain-cast.js`) |
@@ -161,6 +161,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Vertical clips | `overlay: ep => captions(ep, { y: 1330 })` burns in captions word by word |
 | Icons | `await icons(s, ['bank'])` then `icon('bank', 64)` (Phosphor, MIT) |
 | Credit a fact | `source(s, 'who, date', at)` |
+| End a film | `endCard(s, {...})` from `kit/receipt.js`: see "The last thirteen seconds" |
 | Geometry | `box(s, el)`, `phrase(s, el, 'words')`, `ink(s)`, `place`, `wobble`, `noise`, `lerp`, `clamp` |
 
 Read the file for exact options; each is short and commented. `d3`, `three`, `gsap`, `rough`, `topojson`, `freehand` are importable by name.
@@ -251,6 +252,17 @@ python3 studio/tools/udemy.py courses/claude-at-work --first      # the two-hour
   giveaway. If the right answer stands in the same place, or is the longest one, too often, it says so.
 - Course pictures are scenes like thumbnails: `courses/<course>/promo/thumbs.js`, drawn with `stills.mjs`. No words in them: Udemy refuses those.
 
+## The last thirteen seconds: the receipt
+
+Every film ends on the same object, in its own colours: a till receipt prints what we tested, how often, and whether we were right, and gives the viewer one line to take away.
+Beside it stand an empty frame and a round sign. On YouTube the "next video" and the subscribe button go exactly there, for the last 8 seconds, so they never cover a picture that matters.
+
+- `script.md`: a silent scene at the very end, `## receipt {dur: 13}`, with `> see:`, `> sound:` and a `> source:` note for every number on the paper.
+- `scenes.js`: `receipt(s) { endCard(s, { title, rows: [[label, value], ...], right, take, code: [values], hot, codeNote, foot, ground, field, bed }) }`. A row holds about 31 letters.
+  The bars at the foot are real data, not decoration. The lines "Drawn and counted with Claude" and "Read by a computer voice" come by themselves; the second one goes when James has recorded.
+- The pattern: `episodes/fifty-coins` and `episodes/two-doors`. Clips and lectures have none.
+- The same sign is the channel's round picture (`studio/channel/`).
+
 ## Vertical clips (9:16)
 
 A clip is its own small film of 30 to 50 seconds, never a cropped one. The pattern is `episodes/short-eight-mistakes/`, the recipe with all sizes is
@@ -268,9 +280,10 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 
 - **A long render can stop and go on.** The film is made in pieces of 5 seconds that stay in `build/chunks-<name>/` until it is whole. `--resume` keeps the finished
   ones (that is the default when nothing changed), `--fresh` starts over, and after a small correction `--redo a,b` makes only the scenes `a` and `b`
-  again and cuts the rest, frame for frame, out of the finished film.
+  again and cuts the rest, frame for frame, out of the finished film (a scene added at the end counts too). Mix again first: the sound is laid under the whole film once more.
   A browser that dies is replaced and its piece is made again.
 - **Memory.** One browser needs about 1 GB in 3D. Use `--workers 3` there, and never run the voice at the same time as a 3D film. 16 GB is not much.
+  The mixer works in pieces of twenty seconds and needs about 1.5 GB for a film of ten minutes.
 - **No short time limits.** On a busy machine a still can take a minute. Send long jobs to the background with `nohup`, and never wrap one in `timeout 30`.
 - **Give one job the right of way** with `echo -12 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here.
 - **The same frame twice must be the same picture.** `node studio/tools/twice.mjs episodes/<slug>` draws frames in two different orders and compares them. It has to report

@@ -116,10 +116,10 @@ planning_day_26_march:                 # lecture 4.2, lab/forty-pages, 9-plannin
   big_tent: "Kofi takes it to the sailmaker on Tuesday 6 April. Back on Thursday 15 April. 400 allowed"
   august: "No bookings from 28 to 30 August"
   open_day: "Sunday 23 May, eleven to three, in the yard. Luca, one page for Ines by Friday 30 April"
-  first_aid: "Bram and Asha, Saturday 10 April, 110 each. The insurer wants two certificates by 1 June"
+  first_aid: 'Saturday 10 April, 110 each. Ines names Bram and Asha. Asha says yes, Bram never does ("They make you kiss the dummy"), so somebody has to ask him before the course is booked on Tuesday 30 March. The insurer wants two certificates by 1 June'
   money: {boards: 912, seam: 400, tea_and_cake: 100, chairs: 352, total: 1764}
   chair_price: "Stays at 2.50"
-  big_jobs: {marlow: "Saturday 15 May, without the helpers", novak: "14 August", hollis: "21 August", reeve: "4 September"}
+  big_jobs: {marlow: "Saturday 15 May, without the helpers. Bram goes. He hopes that Kofi comes, and nobody has asked him", novak: "14 August", hollis: "21 August", reeve: "4 September"}
   still_open: ["T-shirts for the helpers", "A second van (June)", "A party (ask Ines in September)", "The brochure's cover", "What an online calendar costs (somebody asks Owen)", "The landlord's loose step"]
 
 january_report:                       # lab/planted-errors

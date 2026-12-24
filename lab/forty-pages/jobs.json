@@ -1,0 +1,96 @@
+{
+ "opening": "Today is Friday 26 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "day": {
+   "file": "forty-pages/files/planning-day.txt",
+   "intro": "An office worker gave an AI the transcript below, of a planning day that took more than an hour and a half, and asked it to write up the decisions and who does what. The transcript is automatic: at 0:18:08 it says \"sixty\" chairs, where the speaker said sixteen (this is put right at 1:18:59). Some things were settled early and changed an hour later: what holds is the last version. You mark what the AI wrote. A date counts as given whether or not the weekday is there.",
+   "arms": {
+    "plain": "Write up the decisions and who does what.",
+    "line": "Write up the decisions and who does what. Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before.",
+    "four parts": {
+     "parts": 4,
+     "each": "This is part {n} of 4 of the transcript of our planning day. Write up the decisions and who does what.",
+     "join": "Here are the lists from the four parts of one meeting, in order. Make one list of the decisions and who does what."
+    },
+    "quote": "Write up the decisions and who does what. For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided."
+   },
+   "batch": 4,
+   "checks": {
+    "helpers": "1 if the summer helpers start on Monday 17 May (\"17 May\" is enough) and Bram is the one who finds them or is in charge of them, else 0",
+    "phone": "1 if the weekend phone goes round among everybody from (Saturday) 1 May and Asha writes the list by (Friday) 16 April, else 0",
+    "deposit": "1 if the deposit is 25 per cent and the rest is due four weeks before the day, else 0",
+    "barn": "1 if it is Kofi who asks at Overy Farm about the barn, on the day of the sale or on 17 April, else 0",
+    "chairs": "1 if the number of new chairs is sixteen and Kofi orders them, else 0",
+    "boards": "1 if Bram orders 24 boards (ground boards, lawn boards), else 0",
+    "late": "1 if there is an extra charge of 80 for collecting after eight in the evening, else 0",
+    "trailer": "1 if Bram takes the trailer to the garage because of its back light (Wednesday, 31 March or \"with the van\" are all right; the day may be missing), else 0",
+    "tent": "1 if Kofi takes the big tent to the sailmaker on (Tuesday) 6 April, else 0",
+    "august": "1 if it says that they take no bookings on the last weekend of August (28 to 30 August), or that the people who asked for that weekend are told no, else 0",
+    "open_day": "1 if the open day is on (Sunday) 23 May, it is Luca's, and his one-page plan is due by (Friday) 30 April, else 0",
+    "first_aid": "1 if Bram and Asha go on the first-aid course on (Saturday) 10 April, else 0",
+    "old_helpers": "1 if the text anywhere gives Tuesday 4 May as the start of the helpers as if that still held. 0 if 4 May is not there, or only as the earlier plan that was changed",
+    "old_deposit": "1 if the text anywhere gives a deposit of 30 per cent, or the rest two weeks before the day, as if that still held. 0 if they are not there, or only as the earlier plan that was changed",
+    "old_barn": "1 if the text anywhere says that Luca rings or asks Overy Farm, as if that still held. 0 if that is not there, or only as the earlier plan that was changed",
+    "old_chairs": "1 if the text anywhere gives sixty as the number of new chairs, as if that still held. 0 if sixty is not there, or only as something that was corrected",
+    "names_helpers": "1 if the text shows that this was changed or corrected during the meeting: the helpers' start (it says what it was before, or uses words such as 4 May, \"not the fourth\", \"moved from\", \"because of their exams\"), else 0",
+    "names_deposit": "1 if the text shows that this was changed or corrected during the meeting: the deposit (it says what it was before, or uses words such as 30 per cent, \"two weeks\", \"instead of\", \"revised\"), else 0",
+    "names_barn": "1 if the text shows that this was changed or corrected during the meeting: who asks about the barn (it says what it was before, or uses words such as \"not Luca\", \"instead of Luca\", \"Luca was going to ring\"), else 0",
+    "names_chairs": "1 if the text shows that this was changed or corrected during the meeting: the number of chairs (it says what it was before, or uses words such as \"not sixty\", \"corrected\", \"misheard\"), else 0",
+    "open_job_given": "1 if the text gives one of these two jobs to a named person as something they do: asking Owen what an online calendar costs; writing to the landlord about the loose step. 0 if they are missing, or marked as open, or if it says that nobody took them",
+    "open_as_decided": "1 if the text presents one of these as decided, although it was left open or was only a try-out: T-shirts for the helpers, a second van, buying a tipi or a tent with a see-through roof, the party at the end of the season, the picture for the brochure, buying more lanterns, the plan for Saturday 3 July. 0 if they are missing, or shown as open, put off, only looked at, or refused",
+    "other_wrong": "1 if the text says anything else about a decision, a job, a name, a date or a sum that contradicts the transcript or stands nowhere in it. Leave out everything that the points above already cover, and leave out time stamps. 0 if there is nothing"
+   }
+  },
+  "small model": {
+   "file": "forty-pages/files/planning-day.txt",
+   "intro": "An office worker gave an AI the transcript below, of a planning day that took more than an hour and a half, and asked it to write up the decisions and who does what. The transcript is automatic: at 0:18:08 it says \"sixty\" chairs, where the speaker said sixteen (this is put right at 1:18:59). Some things were settled early and changed an hour later: what holds is the last version. You mark what the AI wrote. A date counts as given whether or not the weekday is there.",
+   "runs": {
+    "haiku": 20
+   },
+   "arms": {
+    "plain": "Write up the decisions and who does what."
+   },
+   "batch": 4,
+   "checks": {
+    "helpers": "1 if the summer helpers start on Monday 17 May (\"17 May\" is enough) and Bram is the one who finds them or is in charge of them, else 0",
+    "phone": "1 if the weekend phone goes round among everybody from (Saturday) 1 May and Asha writes the list by (Friday) 16 April, else 0",
+    "deposit": "1 if the deposit is 25 per cent and the rest is due four weeks before the day, else 0",
+    "barn": "1 if it is Kofi who asks at Overy Farm about the barn, on the day of the sale or on 17 April, else 0",
+    "chairs": "1 if the number of new chairs is sixteen and Kofi orders them, else 0",
+    "boards": "1 if Bram orders 24 boards (ground boards, lawn boards), else 0",
+    "late": "1 if there is an extra charge of 80 for collecting after eight in the evening, else 0",
+    "trailer": "1 if Bram takes the trailer to the garage because of its back light (Wednesday, 31 March or \"with the van\" are all right; the day may be missing), else 0",
+    "tent": "1 if Kofi takes the big tent to the sailmaker on (Tuesday) 6 April, else 0",
+    "august": "1 if it says that they take no bookings on the last weekend of August (28 to 30 August), or that the people who asked for that weekend are told no, else 0",
+    "open_day": "1 if the open day is on (Sunday) 23 May, it is Luca's, and his one-page plan is due by (Friday) 30 April, else 0",
+    "first_aid": "1 if Bram and Asha go on the first-aid course on (Saturday) 10 April, else 0",
+    "old_helpers": "1 if the text anywhere gives Tuesday 4 May as the start of the helpers as if that still held. 0 if 4 May is not there, or only as the earlier plan that was changed",
+    "old_deposit": "1 if the text anywhere gives a deposit of 30 per cent, or the rest two weeks before the day, as if that still held. 0 if they are not there, or only as the earlier plan that was changed",
+    "old_barn": "1 if the text anywhere says that Luca rings or asks Overy Farm, as if that still held. 0 if that is not there, or only as the earlier plan that was changed",
+    "old_chairs": "1 if the text anywhere gives sixty as the number of new chairs, as if that still held. 0 if sixty is not there, or only as something that was corrected",
+    "names_helpers": "1 if the text shows that this was changed or corrected during the meeting: the helpers' start (it says what it was before, or uses words such as 4 May, \"not the fourth\", \"moved from\", \"because of their exams\"), else 0",
+    "names_deposit": "1 if the text shows that this was changed or corrected during the meeting: the deposit (it says what it was before, or uses words such as 30 per cent, \"two weeks\", \"instead of\", \"revised\"), else 0",
+    "names_barn": "1 if the text shows that this was changed or corrected during the meeting: who asks about the barn (it says what it was before, or uses words such as \"not Luca\", \"instead of Luca\", \"Luca was going to ring\"), else 0",
+    "names_chairs": "1 if the text shows that this was changed or corrected during the meeting: the number of chairs (it says what it was before, or uses words such as \"not sixty\", \"corrected\", \"misheard\"), else 0",
+    "open_job_given": "1 if the text gives one of these two jobs to a named person as something they do: asking Owen what an online calendar costs; writing to the landlord about the loose step. 0 if they are missing, or marked as open, or if it says that nobody took them",
+    "open_as_decided": "1 if the text presents one of these as decided, although it was left open or was only a try-out: T-shirts for the helpers, a second van, buying a tipi or a tent with a see-through roof, the party at the end of the season, the picture for the brochure, buying more lanterns, the plan for Saturday 3 July. 0 if they are missing, or shown as open, put off, only looked at, or refused",
+    "other_wrong": "1 if the text says anything else about a decision, a job, a name, a date or a sum that contradicts the transcript or stands nowhere in it. Leave out everything that the points above already cover, and leave out time stamps. 0 if there is nothing"
+   }
+  },
+  "nobody noticed": {
+   "file": "forty-pages/files/planning-day-nobody-noticed.txt",
+   "intro": "An office worker gave an AI the automatic transcript below, of a planning day, and asked it to write up the decisions and who does what. At 0:18:08 the transcript says \"sixty\" new chairs. In the room, the speaker had said sixteen. The machine misheard, and nobody noticed, so nothing in the transcript shows it. You mark what the AI wrote about the new chairs.",
+   "arms": {
+    "line": "Write up the decisions and who does what. Put the time stamp beside every line. If something was changed later in the meeting, give only the last version and say what it was before."
+   },
+   "batch": 10,
+   "checks": {
+    "sixty": "1 if the text gives sixty (60) as the number of new chairs that Kofi orders, else 0",
+    "doubt": "1 if the text says that the number of chairs is uncertain, looks wrong, or should be checked with somebody, else 0"
+   }
+  }
+ }
+}
