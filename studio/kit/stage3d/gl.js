@@ -440,6 +440,7 @@ export class View {
       if (o.geometry.drawRange.count !== Infinity) for (const q of [p.k, p.d]) q.geometry.setDrawRange(o.geometry.drawRange.start, o.geometry.drawRange.count);
       const c = o.isInstancedMesh ? o.count : 1; p.k.geometry.instanceCount = c * NK; p.d.geometry.instanceCount = c * ND;
       p.k.material.uniforms.uSolid.value = p.d.material.uniforms.uSolid.value = 1 - o.material.uniforms.uDim.value;
+      p.k.renderOrder = 1 - o.material.uniforms.uDim.value;      // the light on the floor has no depth: the last one drawn wins, so what is solid comes after glass and after what is fading, in whichever order they came on stage
       if (o.isInstancedMesh) for (const q of [p.k, p.d]) if (q.v !== o.instanceMatrix.version) {
         q.v = o.instanceMatrix.version; q.geometry.attributes.aInst.needsUpdate = true;
       }
