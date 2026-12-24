@@ -404,7 +404,7 @@ articles with pictures, two PowerPoint talks, and one old lecture remade
 (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of a two-hour first
 edition are written and recorded, with quizzes, assignments and the upload sheet; the
 drawing is being finished section by section. Two more courses are planned
-(`courses/investing-research`, `courses/digital-money`), each with its first lecture.
+(`courses/investing-research`, `courses/digital-money`), each with its first lecture drawn.
 Behind all of it stand 28 tests of our own (`lab/README.md`). Nothing is published.
 
 Finished videos are not in git: render them with `python3 studio/tools/make.py <folder>`.

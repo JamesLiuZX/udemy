@@ -106,8 +106,8 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
 | **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h. **First edition: 33 lectures, two hours** | All 33 scripts of the first edition written, all recorded, practice for every section, upload sheet ready. Pictures in production |
-| **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
-| **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
+| **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan and promo text done, first lecture drawn, practice folder built (33 files) |
+| **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan and promo text done, first lecture drawn, practice folder written down |
 | **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
 
 **Names.** Anthropic asks people not to put its product names into the names of courses without asking. The letter to ask is ready in the private HQ repository (`clearances.md`, section 6.4). Until it answers, C1 can go out as
