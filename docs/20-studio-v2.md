@@ -217,6 +217,24 @@ the file list, the inbox) is in `courses/claude-at-work/shared.js`, so that it l
 - **The pen knows the letters and signs of an English keyboard.** It has no sign for multiply, euro or accents and writes a question mark. The checker says so: use a word or draw it.
 - **Tilted paper carries no marks.** A ring or highlight is measured on the straight page and lands beside the word.
 
+## An old lecture as a moving page (`studio/tools/lift.py`)
+
+The three older courses hold 259 lectures as slides. This turns any of them into a page of a school book that moves with the voice. It needs no director, and it changes no word:
+
+```bash
+python3 studio/tools/lift.py courses/ai-for-pms/lectures/4.1-*.md          # or: --course courses/ai-for-pms [--only 4.1,4.2]
+node studio/tools/liftplan.mjs build/lift/ai-for-pms/lectures/4.1-the-eval-mindset   # what stands where, and where nothing new comes (needs the voice, or voice.py --silent)
+python3 studio/tools/make.py --course build/lift/ai-for-pms --only 4.1     # voice, check, sound, film
+```
+
+- **What it does by itself.** A heading stands large, then its words walk to the head of the page. Points, rows and boxes wait until the voice comes to them, and the one being spoken about is
+  large. A flow chart is read box after box and shown whole at the end. Charts are drawn again from their data. Between the points it turns spoken numbers into things that
+  can be counted, and sets short, strong sentences alone on the page. No stretch longer than about twelve seconds stays without something new, unless one long sentence fills it.
+- **What makes it good.** Five to ten pictures that belong to this lecture, in `courses/<course>/pictures/<id>.yaml`: people, bars, a note, two columns, a timeline, a struck-out line. The kinds
+  stand at the top of `studio/kit/lift.js`, the pattern is `courses/ai-for-pms/pictures/4.1.yaml`. Ask `liftplan.mjs` where they belong. No drawing is needed.
+- **What it is not.** A directed lecture (`episodes/agent-maths/`) still teaches better: there the pictures carry the argument. Use this for the ninety lectures that would otherwise stay slides.
+- The result goes to `build/lift/` and is not in git, because it can be made again. The lecture itself, and its sign-off, stay where they are.
+
 ## Vertical clips (9:16)
 
 A clip is its own small film of 30 to 50 seconds, never a cropped one. The pattern is `episodes/short-eight-mistakes/`, the recipe with all sizes is

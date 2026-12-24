@@ -1,0 +1,43 @@
+# Pictures for lecture 4.1, used by studio/tools/lift.py. The words of the lecture are in lectures/4.1-the-eval-mindset.md.
+- at: "Someone opens the tool"
+  until: "Those are three"
+  kind: chain
+  arrows: false
+  steps: ["Try a few, and react", "Run the same fixed examples", "Watch what real users get"]
+  when: ["Someone opens", "Or a test suite", "Or a dashboard"]
+- at: "The argument you keep"
+  until: "By the end of"
+  kind: versus
+  plain: true
+  left: ["You", "It felt fine when I tried it."]
+  right: ["Engineering", "It passes 91% of our test cases."]
+  when: ["The argument", "whether a feature", "two people", "two different instruments and"]
+- at: "and you already know"
+  until: "Offline is the golden"
+  kind: people
+  n: 5
+  labels: [2, 3, 3, 4, 5]
+  text: "The same answer, five scores"
+- at: "Whatever users actually send"
+  until: "It sees everything"
+  kind: note
+  title: "This morning"
+  lines: ["refund on a gift card??", "charged 2 times, pls help", "it is broken AGAIN", "how do i cancel for my mum"]
+- at: "A golden set is a photograph"
+  until: "Hold onto that"
+  kind: swap
+  from: "The feature is 91% good."
+  to: "It was 91% good, in March."
+  when: ["and it says nothing"]
+- at: "Say your product added"
+  until: "Nothing here means"
+  kind: dates
+  points: [["March", "50 cases are chosen"], ["April", "A new refund policy"], ["This week", "Tickets that none of the 50 looks like"]]
+  when: ["Say your product", "new refund policy", "Tickets like"]
+- at: "is that a true twenty"
+  until: "At that sample size"
+  kind: versus
+  plain: true
+  left: ["20% really fail", "The feature is bad."]
+  right: ["5% really fail", "The week was unlucky."]
+  when: ["is that a true", "failure rate", "or a true five", "an unlucky week"]

@@ -1,0 +1,80 @@
+WHICH DRAWER? THE ANSWERS
+
+For the speaker, or to hand out afterwards. Which drawer a product belongs
+to is our reading of its papers, and no ruling. For four of the cards one
+answer is clearly the best. For card E two can be defended.
+
+--------------------------------------------------------------------------
+CARD A: DRAWER 4, A BET ON THE PRICE
+
+The words: derivatives
+
+Why: It is a contract that follows a price. If the app fails, you have a
+claim under that contract, and no share waits for you.
+
+What somebody will say: "But the app keeps real shares as well." It does,
+by its own help page. The same page says that the price follows the shares
+"without granting rights to them". The shares are there, and they are not
+kept for you.
+
+--------------------------------------------------------------------------
+CARD B: DRAWER 1, THE SHARE
+
+The words: registrar
+
+Why: The company itself made the token. The token is the share, and your
+name is on the company's list.
+
+What somebody will say: "All tokens are the same." This is the only card
+on which the company itself is on the other side. It is also the only card
+without a quotation: we had no paper for drawer 1, and describe it after
+the report of the world's securities regulators.
+
+--------------------------------------------------------------------------
+CARD C: DRAWER 3, A PRODUCT
+
+The words: debt instrument
+
+Why: The company in Jersey owes you money. Shares are pledged to you, and
+if it fails an agent can sell them.
+
+What somebody will say: "There are shares behind it, so it is drawer 2."
+Behind it, yes. What you were given is the debt of another company, and
+the vote does not reach you.
+
+--------------------------------------------------------------------------
+CARD D: DRAWER 2, A CLAIM ON A SHARE
+
+The words: not a direct owner
+
+Why: This is the trick card. There is no token in it. It is the ordinary
+way to have an American share, and it is a claim that a chain of firms
+keeps for you.
+
+What somebody will say: "But it is mine!" In everyday words, yes: the
+shares are not your broker's property. But the company's list has another
+name on it.
+
+--------------------------------------------------------------------------
+CARD E: DRAWER 3, A PRODUCT. DRAWER 2 CAN BE DEFENDED
+
+The words, one for each side: on trust, no vote
+
+Why: By the test on the sheet it is drawer 3: a paper of another company,
+and no vote. The next sentence of the prospectus says that a certificate
+gives none of "the same legal and beneficial ownership rights as the
+Shares".
+
+What somebody will say: "On trust means drawer 2." This is the strongest
+objection, and a fair reading: a trust is a claim on a share too, and on
+paper these shares stay out of reach of the people whom the firm owes. So
+a pair that wrote 2 because of the trust is not wrong. Drawer 3 says who
+made the thing in your hand. The trust says where you would stand if that
+firm failed. It is a question for a court, and we found no ruling.
+
+--------------------------------------------------------------------------
+IF A PAIR IS READY EARLY: which of the five would you least like to have
+on the day the firm behind it fails? Slide 9 answers.
+
+The names of the products and the links to their papers are in the notes
+of slide 7.

@@ -114,6 +114,13 @@ and the course shows the score and the misses. No rival does.
 **The rule that keeps us honest with Udemy:** a film on YouTube and a lecture in the course are separate works. The film uses the office of Tolliver Tents for one story. The course teaches each
 job, step by step, with files to download.
 
+**Two talks in real PowerPoint**, for a meeting room or a meetup. Native charts, text you can edit, notes with a running clock:
+
+| Talk | Length | What the room does | State |
+| --- | --- | --- | --- |
+| `decks/claude-at-work/`: One line that fixes the answer | 55 minutes, 20 slides | Three exercises with our practice files | Done. To be clicked through once in PowerPoint |
+| `decks/token-owner/`: You bought a token. What do you own? | 30 minutes, 18 slides | Sorts five products into four drawers, then finds the question it can't answer | Done and reviewed. Needs clearance before anybody outside sees it |
+
 ---
 
 ## 5. The articles
@@ -178,6 +185,9 @@ Their counts are good outside witnesses for ours. Open the page behind them befo
 
 The upgrade is not a second production. The new engine reads the same kind of script, so a lecture is rewritten once, for the ear, and gets pictures instead of slides. One lecture has been
 taken through the whole way as proof: `episodes/agent-maths/`, made from lecture 6.3 of `ai-for-pms`.
+
+There is a cheaper step in between: `studio/tools/lift.py` turns any old lecture into a moving page without a director and without changing a word (docs/20, "An old lecture as a moving page").
+Lecture 4.1 of `ai-for-pms` is the sample. Direct the ten lectures that carry the course, lift the rest.
 
 ---
 

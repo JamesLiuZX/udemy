@@ -354,6 +354,8 @@ docs/23-decisions-for-james.md    Where the private list of James's decisions li
 docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
 studio/                           The film engine, kit, looks, sound, voice, decks and tools
 studio/channel.yaml               Lines only James can fill in: name, contact, interests
+studio/tools/lift.py              Turns a lecture of the three older courses into a page that moves with the voice
+courses/<slug>/pictures/<id>.yaml Extra pictures for such a lecture, written as data
 .claude/skills/make-*/            How to make a film, lecture, clip, article or deck, step by step
 .claude/workflows/studio-*.js     The same with many helpers: script check, film, lectures, articles
 studio/gallery/                   The page on which James compares versions and picks
@@ -391,7 +393,7 @@ Chromium on purpose, so there is no dependency tree to rot.
 **The studio, as of 2026-12-24.** The state of every film, lecture and article is in
 `docs/21-content-slate.md`. In short: five films (one finished in a draft voice, four
 in production), sixteen lectures of `claude-at-work` written and recorded in a draft
-voice, ten articles with pictures, one PowerPoint workshop, one old lecture remade
+voice, ten articles with pictures, two PowerPoint talks, one old lecture remade
 (`episodes/agent-maths`), two more courses planned (`courses/investing-research`,
 `courses/digital-money`). Nothing is published. Finished videos are not in git: they
 are rendered with `python3 studio/tools/make.py <folder>`. Next: James's answers in

@@ -1,0 +1,65 @@
+WHICH DRAWER?
+Five products. All of them are real, and the names are left out.
+
+In pairs, six minutes. Write 1, 2, 3 or 4 on each card, and underline the
+words that gave it away. One card is a trick. If you cannot agree on a
+card, write down both numbers.
+
+  1  THE SHARE
+     Your name is on the company's own list of owners.
+  2  A CLAIM ON A SHARE
+     Somebody keeps the share for you, by law. The dividend and the vote
+     reach you, through them.
+  3  A PRODUCT
+     Another company makes a paper of its own. There is a share behind
+     it, but you have no vote by right.
+  4  A BET ON THE PRICE
+     A contract that follows the price. No share is kept for you.
+
+--------------------------------------------------------------------------
+CARD A                                                    drawer [   ]
+
+An app in Europe offers you a famous American share as a token. Dividends
+come as cash in euros, under a contract. You cannot swap the token for the
+share. The app's own help page says about its tokens: "they are
+derivatives tracked on the blockchain".
+
+--------------------------------------------------------------------------
+CARD B                                                    drawer [   ]
+
+A company issues some of its own shares as tokens. The company's registrar
+keeps the list of owners, and whoever has the tokens is on it. They vote,
+and if there is a dividend, it comes from the company itself.
+
+--------------------------------------------------------------------------
+CARD C                                                    drawer [   ]
+
+A token follows the price of a famous American share. The page behind it
+says: "Each [token] is a bearer debt instrument classified as a tracker
+certificate." A company in Jersey makes it. There is no vote. No dividend
+arrives in cash: it goes back into the token, after 30 per cent tax. If
+the maker fails, an agent can sell the shares behind it and pay the owners
+of the tokens.
+
+--------------------------------------------------------------------------
+CARD D                                                    drawer [   ]
+
+You tap once in the app of an ordinary American broker and get one Apple
+share. There is no token anywhere. The dividend comes in cash, and you can
+vote. The world's securities regulators write about such an account: "the
+account holder is not a direct owner of the shares".
+
+--------------------------------------------------------------------------
+CARD E                                                    drawer [   ]
+
+A certificate on one American share, as a token. The prospectus says: "A
+Certificate represents the right to redeem a corresponding number of the
+Shares. It does not represent anything more or less." It says that the
+shares are kept "on trust for the benefit of the Certificate holders". A
+company in Abu Dhabi makes it. There is no vote. No dividend arrives in
+cash: it goes back into the token, after 30 per cent tax.
+
+--------------------------------------------------------------------------
+General education, not advice. The words in quotation marks come from the
+papers of the products and from the regulators' report, read on 23
+December 2026. The rest is our short version of them.
