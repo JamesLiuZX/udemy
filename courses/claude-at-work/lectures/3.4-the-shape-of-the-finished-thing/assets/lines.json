@@ -1,0 +1,12 @@
+{
+ "taken_from": "lab/one-line/tasks.json, update",
+ "ask": "Write an update for my boss from these messages.",
+ "lines": {
+  "reader": "The reader is Dana, our head of operations. She was not in this chat and she has two minutes.",
+  "decision": "She has to say yes or no to something. Work out what she must decide and by when, and put that first.",
+  "shape": "After that, give only the facts that matter for the decision, and what happens if she waits. No more than 130 words in all.",
+  "conflicts": "If two messages disagree, use the later one.",
+  "private": "Leave out anything private or unkind about a person.",
+  "gaps": "Say plainly what is not settled yet. Do not guess."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-line/runs.jsonl",
+ "test": "one-line",
+ "arm": "update: all",
+ "run": 17,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 21.4,
+ "text": "**Subject: Yes/no needed by noon Thursday 14 January**\n\nDana, please approve both, so Priya can confirm our 25 January go-live slot:\n\n1. **Text reminders:** 6,000 a year extra.\n2. **Agency cover:** about 1,800, so Harbour Road's untrained front desk can train on 21 January.\n\n**Budget:** 44,500 of 50,000 spent, leaving 5,500. It isn't settled whether the reminder fee comes from this budget; if it does, we'd be over.\n\n**Without texts:** patients get email only. Missed appointments fell from 11% to 7% last year after we moved to texts. Marcus is still checking whether texts could be added after go-live.\n\n**If you wait:** we can lose the slot. The next is 22 February, and the old system's contract ends 31 January. Extending it costs 3,900 a month."
+}

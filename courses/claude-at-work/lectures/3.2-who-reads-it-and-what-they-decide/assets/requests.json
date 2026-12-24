@@ -1,0 +1,8 @@
+{
+ "taken_from": "lab/one-line/tasks.json and lab/office/jobs.json, by script",
+ "ask": "Write a reply to this customer from these notes.",
+ "reader": "The reader is Mr Osman, a customer for nine years. He has written three times, he is angry, and he will read this on his phone.",
+ "decision": "He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.",
+ "week": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before. If the numbers cannot tell us why, say that. No more than eight sentences.",
+ "week_plain": "Write a short summary of last week's bookings for my boss."
+}

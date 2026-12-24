@@ -1,0 +1,1 @@
+Read every row first and tell me what looks odd: a row that repeats, an old price, a price quoted in pence or cents.

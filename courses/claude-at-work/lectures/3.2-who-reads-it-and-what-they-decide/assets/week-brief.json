@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/office/runs.jsonl",
+ "test": "office",
+ "arm": "week: brief",
+ "run": 17,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 28.7,
+ "text": "**Confirmed bookings fell to 7,370 last week (22–28 February) from 10,800 the week before, down 3,430 or 32% (8 bookings against 10).** The numbers can't tell us why, but the drop came after Wednesday: Monday to Wednesday was up (6,600 against 4,940), while Thursday to Sunday was down (770 against 5,860). Enquiries fell at the same point (2 from Thursday to Sunday against 38; 26 against 59 for the whole week), and Owen says a plug-in broke the web form from Thursday to Saturday, but we can't tell how much of the booking drop that explains. Enquiries were also zero on Sunday, after the reported outage, so the form needs testing today. I left out a second listing of Hollis (T-3121, 1,890), Lindqvist's cancelled wedding (1,670) and the Marsh End Spring Fair (3,100, three days), which is not agreed yet. **The fair is waiting for our yes, so can we decide that today?** Also last week, the van went in for a new clutch (640) on Wednesday, and two of the crew were off sick on Friday."
+}

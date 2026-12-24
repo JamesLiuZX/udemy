@@ -80,7 +80,7 @@ export function md(src) {
   while (i < L.length) { const l = L[i]; if (!l.trim()) { i++; continue; }
     if (/^\s*(-{3,}|\*{3,})\s*$/.test(l)) { out.push('<hr>'); i++; } else if (/^#{1,4} /.test(l)) { out.push(`<h4>${inl(l.replace(/^#+ /, ''))}</h4>`); i++; }
     else if (/^\s*\|/.test(l) && /^\s*\|?[\s:|-]+\|?\s*$/.test(L[i + 1] || '')) { const h = cells(l); i += 2; const rows = []; while (i < L.length && /^\s*\|/.test(L[i])) rows.push(cells(L[i++])); out.push(`<table><tr>${h.map(c => `<th>${c}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</table>`); }
-    else if (/^\s*([-*]|\d+[.)]) /.test(l)) { const num = /^\s*\d/.test(l), it = []; while (i < L.length && (/^\s*([-*]|\d+[.)]) /.test(L[i]) || (/^\s{2,}\S/.test(L[i]) && it.length))) { if (/^\s*([-*]|\d+[.)]) /.test(L[i])) it.push(inl(L[i].replace(/^\s*([-*]|\d+[.)]) /, ''))); else it[it.length - 1] += '<br>' + inl(L[i].trim()); i++; } out.push(`<${num ? 'ol' : 'ul'}>${it.map(x => `<li>${x}</li>`).join('')}</${num ? 'ol' : 'ul'}>`); }
+    else if (/^\s*([-*]|\d+[.)]) /.test(l)) { const num = l.match(/^\s*(\d+)[.)] /)?.[1], it = []; while (i < L.length && (/^\s*([-*]|\d+[.)]) /.test(L[i]) || (/^\s{2,}\S/.test(L[i]) && it.length))) { if (/^\s*([-*]|\d+[.)]) /.test(L[i])) it.push(inl(L[i].replace(/^\s*([-*]|\d+[.)]) /, ''))); else it[it.length - 1] += '<br>' + inl(L[i].trim()); i++; } out.push(`<${num ? `ol start="${num}"` : 'ul'}>${it.map(x => `<li>${x}</li>`).join('')}</${num ? 'ol' : 'ul'}>`); }
     else { const p = []; while (i < L.length && L[i].trim() && !/^\s*([-*] |\d+[.)] |\||#{1,4} |-{3,}\s*$)/.test(L[i])) p.push(inl(L[i++])); if (!p.length) p.push(inl(L[i++])); out.push(`<p>${p.join('<br>')}</p>`); } }
   return out.join('');
 }

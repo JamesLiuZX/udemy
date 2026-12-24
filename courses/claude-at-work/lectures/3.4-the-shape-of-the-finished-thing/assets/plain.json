@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-line/runs.jsonl",
+ "test": "one-line",
+ "arm": "update: plain",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 13.9,
+ "text": "**Subject: Decision needed by noon Thursday 14 January: go-live on 25 January**\n\nHi,\n\nTo keep our Monday 25 January go-live, we need approval from Dana on two items before **noon on Thursday 14 January**, when the supplier's hold on the slot expires:\n\n1. **Agency cover, about 1,800.** Two agency staff so the Harbour Road front desk, which is short and not yet trained, can attend training on Thursday 21 January.\n2. **Text reminders, 6,000 a year.** These aren't in our package, so without them patients only get email reminders. Missed appointments fell from 11% to 7% last year when we moved to text, so we risk losing that gain. The supplier is still checking whether texts could be added after go-live.\n\n**Budget:** We've spent 44,500 of 50,000, leaving 5,500. The cover would reduce that to 3,700. If the first year of texts also has to come from this budget, we'd be 2,300 over.\n\n**If we miss the slot:** The next one is 22 February. The old system's contract ends on 31 January, so we'd have to extend it at 3,900 a month.\n\n**Data migration:** On track. A fix cut failed records in the test import from 312 to 41 (out of 18,200), and IT can correct those by hand.\n\n**Also due:** The supplier needs our final price list by Friday 15 January to keep the 25 January date.\n\nThanks"
+}

@@ -6,6 +6,7 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
+reads: [card]          # the four lines of the card, read out to be copied
 allow: [Ines, Penhallow]
 downloads: ["4-warehouse-lease.txt", "the-brief.pdf"]
 sources:

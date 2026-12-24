@@ -59,7 +59,7 @@ So line three of the brief has two halves. What the finished thing is, and how l
 
 [[line]] "Whatever you leave out, keep two things: the date, and what this does to the money."
 
-[pause 0.4] We threw out four of the six lines. That alone brought the sum back, in all twenty. Then we put this one in. The date moved up, the sum held in eighteen, and the score was our best.
+[pause 0.4] We threw out four of the six lines. That alone brought the sum back, in all twenty. Then we put this one in. The date moved up, the sum held in eighteen, and it scored best, if only by a little.
 
 [[whole]] Here's the whole request, beside its answer. What she has to decide, first. Then only the facts for that, in a hundred and thirty words. And two things that must stay. Pause, and copy it.
 > see: the same suitcase. Four things come out and stay on the bed, and a luggage tag goes on the passport: this stays. Then four scores: plain 7.0, six lines 6.3, two lines 7.4, three lines 8.1.

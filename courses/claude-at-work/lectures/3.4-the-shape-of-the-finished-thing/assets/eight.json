@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/short/runs.jsonl",
+ "test": "short",
+ "arm": "sentences",
+ "run": 5,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 15.4,
+ "text": "Dear Mr Osman,\n\nI'm sorry your coffee machine has been leaking and that you've had to write to us again. **Please choose a repair or a refund by this Friday, 15 January.**\n\n**Repair:** we collect the machine, fit a new seal to fix this known fault and return it, which takes five working days from collection. The new seals are due on Monday 18 January, but our supplier has not confirmed that date, so I can't yet promise when you would have your machine back. While you wait, you can borrow a machine free of charge from our shop on Mill Street.\n\n**Refund:** you would get 314, which is the 299 you paid for the machine plus 15 for delivery.\n\nIf you wait until after Friday, the returns window will have closed and we can only offer the repair. Just reply with \"repair\" or \"refund\".\n\nKind regards"
+}

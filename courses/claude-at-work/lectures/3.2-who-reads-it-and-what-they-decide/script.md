@@ -52,7 +52,7 @@ So line one of the brief has two halves, and the second half does most of the wo
 > source: T1
 
 ## week {lead: 0.3, tail: 0.9}
-It works on numbers too. Remember the week of bookings? Down by almost a third. The summary for your boss gave her both totals, and left the sum to her.
+It works on numbers too. Remember the week of bookings? Down by almost a third. Most of the summaries for your boss gave her both totals, and left the sum to her.
 
 So we said who reads it. "She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why." And further down: "Compare with the week before."
 

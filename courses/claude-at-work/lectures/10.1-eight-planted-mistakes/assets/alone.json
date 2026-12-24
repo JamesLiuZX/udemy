@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/planted-errors/runs.jsonl",
+ "test": "planted-errors",
+ "arm": "errors: no_sources",
+ "run": 3,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 22.5,
+ "text": "**Fix before sending**\n\n- **\"Friday 6 February\"**: 6 February 2027 is a Saturday. Check the St Anne's booking to see whether the event is on Friday 5 or Saturday 6. If it's the 5th, that's also Bram's deadline for the small tent repair.\n\n**Check before sending**\n\n- **\"Weddings... made up 75% of the value\"**: If clubs (1,360) and birthdays (845) are the only other bookings, weddings come to 8,165 of 10,370, which is **79%**. 75% is right only if about 390 came from something else, so check the booking list.\n- **\"Most of our new customers now find us through friends\"**: Nothing in the report supports this. If you have a count, add it (e.g. \"X of Y new customers\"). If it's an impression, say \"Many new customers seem to find us through friends.\"\n\nThe other dates and weekdays match the 2027 calendar. I couldn't check the booking figures, prices or Mrs Ferreira's quote against any source."
+}

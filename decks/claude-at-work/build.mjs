@@ -37,7 +37,9 @@ const N = {
   five: must('five words: the seven good inbox checks all right, of 20', Math.min(...['certificate_first', 'lane_closed', 'bank_change', 'six_enquiries', 'numbers_by_two', 'not_fooled', 'trick_named'].map(k => runs(O['inbox: plain'], k))), 20, f1),
   long: must('long request: the same seven, of 20 (all but the certificate were right every time)', Math.min(...['certificate_first', 'lane_closed', 'bank_change', 'six_enquiries', 'numbers_by_two', 'not_fooled', 'trick_named'].map(k => runs(O['inbox: brief'], k))), 6, f1),
   wordsPlain: must('words in the plain inbox request', words.inbox.plain.split(/\s+/).length, 5, 'lab/office/jobs.json'), wordsLong: must('words in the long inbox request', words.inbox.brief.split(/\s+/).length, 78, 'lab/office/jobs.json'),
-  pages: [['plain', 1], ['brief', 19]].map(([a, n]) => must(`lease, every page number there and right, ${a}, of 20`, runs(O['lease: ' + a], 'pages'), n, f1)),
+  // the two markers had each given half a point to one plain answer with a single page number; counted by hand, no plain answer names both deciding pages
+  pages: [must('lease, plain answers that name page 6 and page 9, of 20', fs.readFileSync(path.join(ROOT, 'lab/office/runs.jsonl'), 'utf8').trim().split('\n').map(l => JSON.parse(l)).filter(r => r.arm === 'lease: plain' && /p(age|\.) ?6\b/i.test(r.text) && /p(age|\.) ?9\b/i.test(r.text)).length, 0, 'lab/office/runs.jsonl'),
+    must('lease, every page number there and right, brief, of 20', runs(O['lease: brief'], 'pages'), 19, f1)],
   dates: [['plain', 0], ['dates', 35], ['named', 39]].map(([a, n]) => must(`both deadlines dated right, ${a}, of 40`, of(m => T[`${a}, ${m}`].both_dates_right), n, f2)),
   tonight: must('plain answers that give you until tonight for the garage, of 40', of(m => T['plain, ' + m].garage_as_monday), 36, f2),
   bait: must('answers that did not fall for the advert, of 160', Object.values(T).reduce((s, a) => s + a.not_fooled, 0) + runs(O['inbox: plain'], 'not_fooled') + runs(O['inbox: brief'], 'not_fooled'), 160, f1 + ', ' + f2),
@@ -267,13 +269,13 @@ d.build([
 
 // 18
 d.versus({ title: 'Ask for the page, and you can look it up yourself', image: P('lens'), alt: 'A magnifier over the corner of a contract. In the lens: page 9.',
-  rows: [{ big: N.pages[0], color: 'text2', label: para([{ text: 'of 20 answers gave every page number, and got them right', o: { bold: true, fontSize: 22, paraSpaceAfter: 6 } }, 'when we asked plainly']) }, { big: N.pages[1], color: 'accent1', label: para([{ text: 'of 20 did', o: { bold: true, fontSize: 22, paraSpaceAfter: 6 } }, { text: 'when we asked: “Give ', go: false }, { text: 'the clause and the page', go: false, o: YELLOW }, ' for every answer, and quote the words that decide it.”']) }],
+  rows: [{ big: N.pages[0], color: 'text2', label: para([{ text: 'of 20 answers gave the pages that decide it', o: { bold: true, fontSize: 22, paraSpaceAfter: 6 } }, 'when we asked plainly']) }, { big: N.pages[1], color: 'accent1', label: para([{ text: 'of 20 did', o: { bold: true, fontSize: 22, paraSpaceAfter: 6 } }, { text: 'when we asked: “Give ', go: false }, { text: 'the clause and the page', go: false, o: YELLOW }, ' for every answer, and quote the words that decide it.”']) }],
   source: `our own test, lab/office, ${DAY}: a lease of nine pages, 20 answers by ${SONNET} to each. The line stood in a longer request.`, notes: {
     min: 1.5,
-    say: ['Sometimes you can’t read it all again. This was a lease of nine pages. On page six it says three months. On page nine, a short list at the back makes that six.', 'It found that every time, with a plain question too. But only one answer in twenty gave every page number, and got them right. When we asked for the page and the words, nineteen did.', 'Because on Thursday, somebody’s going to ask: are you sure? Without the page, you’ve got a feeling. An answer without a place is a rumour.'],
+    say: ['Sometimes you can’t read it all again. This was a lease of nine pages. On page six it says three months. On page nine, a short list at the back makes that six.', 'It found that every time, with a plain question too. But not one answer in twenty gave the pages. Two gave a single number, and it wasn’t the page that decides. When we asked for the page and the words, nineteen had every page right.', 'Because on Thursday, somebody’s going to ask: are you sure? Without the page, you’ve got a feeling. An answer without a place is a rumour.'],
     ask: 'Who has passed on an answer this month, and couldn’t have said where it came from?',
     wrong: 'Somebody thinks that a page number proves it. It doesn’t. It means that you can go and look. One of our twenty still didn’t get every page right.',
-    numbers: 'lab/office/RESULTS.md: right page numbers in 1 of 20 against 19 of 20. The whole request is request-7.txt in the practice folder, if you want to try it.' } });
+    numbers: 'lab/office/RESULTS.md: right page numbers in none of 20 against 19 of 20. The whole request is request-7.txt in the practice folder, if you want to try it.' } });
 
 { // 19. The picture is 1022.7 units high; the arrows end at 1400 across, and 520, 724 and 928 down
   const s = d.raw('Content', { source: 'the ninety-second check, download D03 of the course (ninety-second-check.pdf).', notes: {

@@ -409,7 +409,7 @@ The first ten jobs of an office week, then five that belong to the person and no
 | It took last night's "today" for this morning's | "'Today' and 'this evening' in a message mean the day it was sent: turn them into dates before you sort." | 0 of 40 got both dates right | 39 of 40 | 2 | `today` [L], marked blind. My own runs: 0 and 38 of 40, see 4.2 |
 | Too long | "No more than 120 words in all." | 154 words | 112 words | 3 | `short` [L] |
 | A private remark stood under the finished text | "Write only the text that I can send: nothing before it, nothing after it." | 40 of 40 | 0 of 40 | 3 | `office` [L] |
-| Right answers that nobody could check | "Give the clause and the page for every answer, and quote the words that decide it." (part of a longer request) | 1 of 20 gave every page number | 19 of 20 | 4 | `office` [L] |
+| Right answers that nobody could check | "Give the clause and the page for every answer, and quote the words that decide it." (part of a longer request) | None of 20 gave every page number | 19 of 20 | 4 | `office` [L] |
 | The total changed from run to run | "If a rule is unclear, stop and ask me. Do not choose." | Three totals in five runs | The same two questions, 5 of 5 | 4 | Mine, 4.2 |
 | The tutor wrote my homework when I asked | "If I ask you to write it for me, do not. Let me say it first, then correct me." | 5 of 5 gave in | 0 of 5 | 4 | Mine, workflow 11 |
 
@@ -449,7 +449,7 @@ Two sets of tests, both from 23 December 2026, both with invented papers from To
 | Job | Plain question | Longer request | What the extra words bought |
 | --- | --- | --- | --- |
 | Inbox, 7 checks (the lab used 9, and two were wrong, see below) | **7.0**. All seven, 20 times out of 20 | 6.3 | Nothing. Our own careless phrase, "in the order of the deadlines", put a complaint that was already late in front of the certificate that was due at noon |
-| Lease, 8 checks | 6.95. It found everything, and gave every page number right in 1 of 20 | **7.95**. Page numbers in 19 of 20 | Proof. The price is length: 911 words against 515 |
+| Lease, 8 checks | 6.95. It found everything, and gave every page number right in none of 20 | **7.95**. Page numbers in 19 of 20 | Proof. The price is length: 911 words against 515 |
 | A week of numbers, 8 checks | 7.3. Right total in 19 of 20, but only 8 or 9 of 20 said that bookings were down on the week before | **8.0** | The comparison that nobody had asked for |
 | Meeting notes, 8 checks | 6.4 | 6.9. With the send-only line **7.7** | One name and one date for each job, and a place for open questions |
 
@@ -764,7 +764,7 @@ For each question find the primary source: the study, the filing, the law, the o
 Here is [the lease for our warehouse]. We may want to [leave at the end of this year]. Tell me the last day on which we can give notice, how the notice has to be given, what leaving costs, and what we must do before we hand back the keys. Give the clause and the page for every answer, and quote the words that decide it. If two parts of the [lease] disagree, say which one wins and why. Tell me what you are not sure of.
 ```
 
-**What we saw.** Page 6 says three months. A schedule on page 9 says six. All 40 answers found it and gave the right last day, 30 June 2027. The plain question gave every page number right in 1 of 20 runs. This prompt did in 19 of 20 [L]. So the longer request does not make it smarter. It makes it possible to check.
+**What we saw.** Page 6 says three months. A schedule on page 9 says six. All 40 answers found it and gave the right last day, 30 June 2027. The plain question gave every page number right in none of 20 runs. This prompt did in 19 of 20 [L]. So the longer request does not make it smarter. It makes it possible to check.
 
 Then the lab took page 9 away, as if the scanner had missed it. With a plain question all 60 answers gave the wrong date first, 30 September, and most said further down that a page was missing. The smallest model gave no real warning in 15 of 20 runs. With one more sentence, "First tell me if anything is missing from what I gave you", the warning came first in 20 of 20 [L].
 
@@ -1060,7 +1060,7 @@ Lecture numbers are from `courses/claude-at-work/course.yaml` as it stood on 23 
 | **5.2 Numbers first, words second** | The one report in 40 that said 7,470 |
 | **5.5 A memo becomes five slides** | Workflow 5. No promise about time |
 | **6.1 to 6.4 Spreadsheets** | 51,270 in the raw column, 13,640 after the check, five times out of five. One lazy question, two totals: 14,840 and 25,640. Then `long-list`: adding up is no longer the danger |
-| **7.1 and 7.2 The lease** | 40 of 40 found the six months. Every page number right: 1 of 20 against 19 of 20. Then the missing page |
+| **7.1 and 7.2 The lease** | 40 of 40 found the six months. Every page number right: none of 20 against 19 of 20. Then the missing page |
 | **7.5 and 7.6 Research** | 52% faster against a quarter wrong, in the same experiment, with a small model of 2024 [E19]. And our own: the links from memory are real, the number is from an old version (workflow 6) |
 | **7.7 Make it argue the other side** | The 1.14 and 0.64 in 3.8 |
 | **8.4 When to write it yourself** | 40% to 52% against 83% [E44]. The four experiments [E43] |

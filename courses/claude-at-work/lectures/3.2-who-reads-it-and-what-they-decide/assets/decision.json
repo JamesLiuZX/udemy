@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-line/runs.jsonl",
+ "test": "one-line",
+ "arm": "reply2: only decision",
+ "run": 2,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 11.4,
+ "text": "Subject: Order 58213: please choose repair or refund by Friday 15 January\n\nDear Mr Osman,\n\nI'm sorry your coffee machine is leaking, and that you've had to chase us about it.\n\n**Please reply by this Friday, 15 January, to choose a repair or a refund.** After Friday the returns window closes and we can only offer the repair.\n\n- **Repair:** We collect the machine, fit a new seal and return it to you. The fault is a known one with a seal. The repair takes five working days from collection. New seals are due on Monday 18 January, but our supplier hasn't confirmed that date, so it could change.\n- **Refund:** We refund you 314, which is the 299 you paid for the machine plus 15 for delivery.\n\nIf you choose the repair, you can borrow a machine free of charge from our shop on Mill Street while you wait.\n\nJust reply with \"repair\" or \"refund\". \n\nThank you for being our customer since 2017.\n\nKind regards,\nCustomer Support"
+}

@@ -25,6 +25,7 @@ sys.path[:0] = [str(ROOT / "pipeline"), str(ROOT / "studio/audio")]
 import qc as old                                                     # noqa: E402  shared rules live in the original gate
 import captions as cap                                               # noqa: E402
 
+FILE = re.compile(r"\b[\w-]+\.(?:txt|csv|pdf|xlsx|docx|pptx|zip|md|json|html)\b")
 TELLS = re.compile(r"\b(here'?s the (thing|kicker|twist|catch|part)|let that sink in|buckle up|dive (in|into|deeper)|deep dive|let'?s unpack|in a world where|at the end of the day|"
                    r"the bottom line|seamless(ly)?|supercharge\w*|skyrocket\w*|mind-?blowing|leverage[sd]?|harness(ing)?|robust|elevate|landscape|realm|navigat(e|ing) the|"
                    r"cutting-edge|next level|secret sauce|quietly (chang|revolution|replac)\w*|the (future|truth) is|spoiler alert|stay tuned|without further ado|smash that)\b", re.I)
@@ -92,7 +93,10 @@ def check_script(folder: Path, rep, course=None):
         shown = " ".join(screen.get(s["id"], []))
         if s["id"] not in (meta.get("reads") or []) and len(shown.split()) > 14 and old._overlap(s["say"], shown) > old.MAX_NARRATION_SLIDE_OVERLAP: rep.warn(f"{tag} scene '{s['id']}' puts its narration on screen ({old._overlap(s['say'], shown):.0%} of the phrases).")
     if any(DASH.search(t) for t in texts): rep.fail(f"{tag} long dash in on-screen text: {next(t for t in texts if DASH.search(t))!r}")
-    bad = {w for w in old._spellcheck([say] + texts, "en_GB") if w.lower() not in allow and not w[:1].isupper()}
+    # not ours to spell: file names, a line while it is being typed, and whatever was copied letter for letter into assets/ (notes, messages, saved answers)
+    whole = [t for v in screen.values() for t in v if not any(o != t and o.startswith(t) for o in v)]
+    copied = {w.lower() for f in (folder / "assets").glob("*") if f.suffix in (".txt", ".csv", ".json", ".md") for w in re.findall(r"[^\W\d_]+", f.read_text(encoding="utf-8"))}
+    bad = {w for w in old._spellcheck([FILE.sub(" ", t) for t in [say] + whole], "en_GB") if w.lower() not in allow | copied and not w[:1].isupper()}
     if bad: rep.fail(f"{tag} spelling [en_GB] (fix, or list under allow:): {', '.join(sorted(bad)[:20])}")
     return dict(id=str(meta.get("id", folder.name)), tag=tag, minutes=mins, words=len(words), folder=folder, voiced=bool(timing))
 
@@ -142,7 +146,7 @@ def run_course(path: Path, release=False):
         elif l.get("status") != "planned": rep.fail(f"[{lid}] is in course.yaml but has no folder in lectures/.")
     for a in course.get("artifacts", []):
         f = a.get("file") if isinstance(a, dict) else None
-        if f and not (path / f).exists(): rep.fail(f"artifact missing: {f}")
+        if f and not ((path / f).exists() or (path / "artifacts" / f).exists()): rep.fail(f"artifact missing: {f}")
     if release:
         total = sum(check_film(e, rep, -18.0, -14.0) for e in done)
         if len(done) < old.MIN_LECTURES or total / 60 < old.MIN_TOTAL_MINUTES: rep.fail(f"{len(done)} lectures, {total / 60:.0f} min built. Udemy needs {old.MIN_LECTURES} and {old.MIN_TOTAL_MINUTES}.")
@@ -153,8 +157,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folders", nargs="*"); ap.add_argument("--course"); ap.add_argument("--release", action="store_true"); a = ap.parse_args()
     if a.course: return run_course(Path(a.course), a.release)
     rep = old.Report()
-    for f in a.folders:
-        e = check_script(Path(f), rep)
+    for f in map(Path, a.folders):
+        plan = f.resolve().parent.parent / "course.yaml"      # a lecture knows the names that its course allows
+        e = check_script(f, rep, yaml.safe_load(plan.read_text(encoding="utf-8")) if f.resolve().parent.name == "lectures" and plan.exists() else None)
         if e:
             print(f"  {e['tag']} {e['words']} words, {e['minutes']:.1f} min")
             if a.release: check_film(e, rep)

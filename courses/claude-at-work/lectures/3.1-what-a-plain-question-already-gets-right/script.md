@@ -6,6 +6,7 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
+reads: [brief]          # the four lines of the card, read out to be copied
 allow: [Tolliver, Harlow, Dacosta]
 downloads: ["2-inbox.txt"]
 sources:
@@ -83,7 +84,7 @@ So what's left for you? A plain question doesn't know who's going to read the an
 > made-up data
 
 ## brief {lead: 0.3, tail: 1.0}
-And that's the whole brief. Four lines, for the four things that only you know. [[one]] Who reads it, and what they have to decide. [[two]] What it may use, and what it must leave out. [[three]] What the finished thing looks like. [[four]] And how you'll check it.
+And that's the whole brief. Four lines, for the four things that only you know. [[one]] Who reads it, and what they have to decide. [[two]] What it may use, and what it must leave out. [[three]] How long it may be, and what must not get lost. [[four]] And where it says so, and what it isn't sure of.
 
 We'll take them one at a time. And at the end, you get them on one page, with six examples.
 > see: the four things leave the head and become four short lines on a card. The card is the picture that returns in every lecture of the course. On "six examples" it turns over for a second: six small boxes on the back, too small to read.

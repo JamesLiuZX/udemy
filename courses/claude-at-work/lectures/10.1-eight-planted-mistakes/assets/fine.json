@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/planted-errors/runs.jsonl",
+ "test": "planted-errors",
+ "arm": "clean: plain",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 29.4,
+ "text": "**I found no mistakes, so the report is fine to send as it is.** The counts, totals, the 64% wedding share (8,425 of 13,070), names, prices, dates, weekdays and Mrs Ferreira's quote all agree with your sources.\n\nTwo optional changes:\n\n- **Van service:** the other two tasks name who's responsible, but this one doesn't. You could write \"Bram takes the van in for its service on Tuesday 9 February.\"\n- **Mrs Ferreira:** she also said nobody picked up the phone, and your follow-up only covers the heaters. You could write \"We should check the heaters before the next hire, and find out why her call went unanswered.\""
+}

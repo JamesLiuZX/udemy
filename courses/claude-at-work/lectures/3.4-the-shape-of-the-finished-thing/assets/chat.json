@@ -1,0 +1,77 @@
+{
+ "taken_from": "courses/claude-at-work/artifacts/tolliver-tents/6-project-chat.txt, without one private message",
+ "messages": [
+  {
+   "day": "Monday 11 January",
+   "from": "Tom",
+   "role": "IT",
+   "text": "Test import finished. 18,200 patient records, 312 failed. Mostly old phone numbers."
+  },
+  {
+   "day": "Monday 11 January",
+   "from": "Wei Ling",
+   "role": "clinic manager",
+   "text": "The front desk at Harbour Road has had no training yet. Go-live is still Monday 25 January, right?"
+  },
+  {
+   "day": "Monday 11 January",
+   "from": "Marcus",
+   "role": "supplier",
+   "text": "For 25 January I need your final price list by Friday."
+  },
+  {
+   "day": "Monday 11 January",
+   "from": "Priya",
+   "role": "project lead",
+   "text": "Budget check: we have spent 42,000 of the 50,000."
+  },
+  {
+   "day": "Tuesday 12 January",
+   "from": "Tom",
+   "role": "IT",
+   "text": "Re-ran the import with a fix for the phone numbers. Only 41 failed. I can do those by hand."
+  },
+  {
+   "day": "Tuesday 12 January",
+   "from": "Wei Ling",
+   "role": "clinic manager",
+   "text": "Can we train the desk on Thursday 21 January? I need two agency people to cover. About 1,800."
+  },
+  {
+   "day": "Tuesday 12 January",
+   "from": "Marcus",
+   "role": "supplier",
+   "text": "Heads-up, text reminders are not in your package. They are 6,000 a year extra. Without them, patients only get email."
+  },
+  {
+   "day": "Tuesday 12 January",
+   "from": "Tom",
+   "role": "IT",
+   "text": "Email only would hurt. Missed appointments fell from 11% to 7% last year when we moved reminders to text."
+  },
+  {
+   "day": "Wednesday 13 January",
+   "from": "Priya",
+   "role": "project lead",
+   "text": "Correction on the budget. I had missed the licence invoice. We have spent 44,500."
+  },
+  {
+   "day": "Wednesday 13 January",
+   "from": "Marcus",
+   "role": "supplier",
+   "text": "I can hold your 25 January slot until noon on Thursday 14 January. After that the next one is 22 February."
+  },
+  {
+   "day": "Wednesday 13 January",
+   "from": "Tom",
+   "role": "IT",
+   "text": "The old system's contract ends on 31 January. Extending it costs 3,900 a month."
+  },
+  {
+   "day": "Wednesday 13 January",
+   "from": "Priya",
+   "role": "project lead",
+   "text": "Dana has to approve the text reminders and the cover before I can confirm the slot. Marcus is still checking whether reminders could be added after go-live."
+  }
+ ]
+}
