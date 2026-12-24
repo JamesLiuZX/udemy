@@ -1,6 +1,6 @@
 // The things that come back in this film, so that they look the same in every scene: the card with the three lines, the card with the question, the flags on the pins, the path of a pin, the needle of a scale, the hole in a card.
 import { svg } from 'kit';
-import { UNIT, SQ, card, write, label, onOrange, ORANGE, appear, gone, div, put, tile, HERE, PROPS } from './world.js';
+import { UNIT, SQ, card, write, scribble, label, prop, roll, timer, come, onOrange, ORANGE, appear, gone, div, put, tile, HERE, PROPS } from './world.js';
 
 /** The three lines, letter for letter, broken into the six rows of the card. Line 1 is rows 0 to 2, line 2 is row 3, line 3 is rows 4 and 5. */
 export const ROWS = ["I want to understand why it's warmer", 'in summer than in winter.', "My first guess: because we're closer to the Sun.", "Don't tell me. Ask me one question at a time.", 'If I leave something out, say so,', 'and ask me for it.'];
@@ -17,6 +17,41 @@ export function question(s, { x = 370, y = 120, written = false, ...o } = {}) {
   const Q = card(s, { x, y, w: 1180, h: 470, head: 'Say it out loud', gap: 118, top: 130, rules: 2, ...o }), text = ['Why is it warmer in summer', 'than in winter?'];
   Q.write = (at, how = {}) => { Q.rows = [write(s, Q, text[0], { row: 0, size: 72, x: 60, at, until: how.dur ? undefined : 'summer', ...how }), write(s, Q, text[1], { row: 1, size: 72, x: 60, at: how.dur ? s.at(at) + how.dur : 'than in winter', ...how })]; return Q; };
   if (written) Q.write(0, { dur: 0.01, pencil: false, sfx: null }); return Q;
+}
+
+/** The first picture of the film, which comes back in 'again': the question card at the top, the egg timer below it, the orange on the left. Returns { Q, T, o, spot }.
+ *  orange: false if you let it roll in yourself: roll(s, [[0.1, -420], [1.3, spot.x]], { y: spot.y, size: spot.size, parent, z: 5 }). written: the question stands there already. */
+export function setting(s, parent, { written = false, orange = true } = {}) {
+  const spot = { x: 330, y: 640, size: 1.5 }, Q = question(s, { x: 640, y: 96, rot: -0.6, parent, written, z: 3 }), T = timer(s, { x: 1420, y: 800, size: 0.95, rot: 4, parent, z: 4 }), o = orange ? roll(s, [[0, spot.x]], { y: spot.y, size: spot.size, parent, z: 5, sfx: null }) : null; return { Q, T, o, spot };
+}
+
+/** THE MASTER PICTURE: the card "In my head", what the viewer knows by now. It starts with two guesses and ends with the whole explanation, in four rows:
+ *    0 closer to the Sun (guessed in 'ask', struck out in 'sydney' on "No")   1 a tilt? (guessed in 'ask'; loses its question mark when it is understood)   2 steeper light ('torch')   3 longer days ('days')
+ *  960 x 560 px at size 1. have: the rows that stand there already. struck, sure: row 0 is struck out already, row 1 has no question mark any more. H.write(row, at, { dur | until }), H.strike(at), H.sure(at). H.rows[i] are the written rows. */
+export const KNOWN = ['closer to the Sun', 'a tilt?', 'steeper light', 'longer days'];
+export function inHead(s, { x = 480, y = 200, have = [], struck = false, sure = false, ...o } = {}) {
+  const H = card(s, { x, y, w: 960, h: 560, head: 'In my head', gap: 100, top: 120, rules: 4, ...o }); H.rows = [];
+  H.write = (row, at, how = {}) => { const e = H.rows[row] = write(s, H, KNOWN[row], { row, x: 70, size: 68, at, ...(how.dur || how.until ? {} : { dur: 0.6 }), ...how }); return e; };
+  H.strike = (at, how = {}) => scribble(s, H, 'strike', H.rows[0], at, how); H.sure = at => { const w = [...H.rows[1].querySelectorAll('i')].at(-1), q = div('display:inline-block', null, '', '?'); w.textContent = w.textContent.replace('?', ''); w.append(q); if (at !== undefined) { gone(s, q, at); s.sfx('scrape', at, { gain: -10 }); } else q.remove(); return H; };
+  for (const i of have) H.write(i, 0, { dur: 0.01, pencil: false, sfx: null }); if (struck) scribble(s, H, 'strike', H.rows[0], 0, { dur: 0.01, sfx: null }); if (sure) H.sure(); return H;
+}
+/** The leaves of the wall calendar for "a week later": from the Sunday on which the Earth is closest to the Sun to the next one. calendar(s, { days: WEEK, … }), then tear(at) seven times. */
+export const WEEK = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d, i) => [d, String(3 + i), 'January 2027']);
+
+/** The three sizes of Claude, everywhere in this film: three pans, small, middle and large, each with its name below. x, y: the middle of the middle pan; k: their size. Returns [haiku, sonnet, opus]; each has .mid = [x, y] and .r = the radius of its floor, for a number that is served in it: P[0].serve('20 of 20', at). */
+export function pans(s, parent, { x = 900, y = 430, k = 1, names = ['Haiku', 'Sonnet', 'Opus'], at, step = 0.15 } = {}) {
+  return [[-520, 0.50], [0, 0.66], [600, 0.86]].map(([dx, size], i) => {
+    const cx = x + dx * k, e = prop(s, 'pan', { x: cx, y, size: size * k, parent, z: 3 + i, ...(at === undefined ? {} : { at: s.at(at) + i * step, from: 'drop', sfx: 'thump' }) }), f = e.spot('floor'), r = f.w / 2; Object.assign(e, { mid: [cx, y], r });
+    if (names) { const l = label(s, names[i], { cx, cy: y + r * 1.62 + 34, size: 46, parent, z: 9 }); if (at !== undefined) appear(s, l, s.at(at) + i * step + 0.1); }
+    e.serve = (html, when, { px = r * 0.9, color = '#fdfdfb' } = {}) => { const d = div(`position:absolute;left:${cx - r * 1.2}px;top:${y - px * 0.56}px;width:${r * 2.4}px;text-align:center;font:400 ${px}px/1.05 'Young Serif';letter-spacing:-.03em;color:${color};font-feature-settings:'lnum';z-index:10`, parent, '', html); if (when !== undefined) { appear(s, d, when); s.sfx('pop-low', when, { gain: -8 }); } return d; }; return e;
+  });
+}
+/** A glass jar that is as full as it should be, from the side. x, y: the middle of its foot. level: 0 to 1; J.to(level, at, dur) fills or empties it in steps. name: what stands on its label. */
+export function jar(s, { x, y, size = 1, level = 0, name = '', px = 40, parent, z, at, ...how } = {}) {
+  const e = div(`position:absolute;left:0;top:0${z ? `;z-index:${z}` : ''}`, parent), a = prop(s, 'jar-empty', { x, y, size, parent: e }), b = prop(s, 'jar-full', { x, y, size, parent: e }), i = b.spot('inside'), P = PROPS['jar-full'], W = P.fw * b.f, H = P.fh * b.f, l = P.origin[0] * b.f + i.x, t = P.origin[1] * b.f + i.y, set = { v: level };
+  const show = v => { put(b, 'visibility', v <= 0 ? 'hidden' : 'inherit'); put(b.im, 'clipPath', `inset(${(t + i.h * (1 - v)).toFixed(1)}px ${(W - l - i.w).toFixed(1)}px ${Math.max(0, H - t - i.h).toFixed(1)}px ${l.toFixed(1)}px)`); }; s.onFrame(() => show(set.v)); show(level);       // only the inside of the glass: the shadow belongs to the empty jar
+  if (name) { const l = b.spot('label'); div(`position:absolute;left:${x + l.x}px;top:${y + l.y}px;width:${l.w}px;height:${l.h}px;display:grid;place-content:center;text-align:center;font:400 ${px}px/1 'Young Serif';letter-spacing:-.01em;color:#16244a`, e, '', name); }
+  e.to = (v, when, dur = 0.6) => { s.tl.to(set, { v, duration: dur, ease: 'none' }, s.at(when)); return e; }; if (at !== undefined) come(s, e, at, how); return e;
 }
 
 /** A small paper flag that follows a pin of a turning orange (o: from stand). dx, dy: where the flag hangs, seen from the head of the pin. It hides while the pin is behind the orange. */

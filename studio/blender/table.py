@@ -61,7 +61,8 @@ def shoot(name, view, R, samples, o):
         for x in things: x.visible_camera = False
         a = rd.shot(S.render.filepath)[..., :3].mean(-1)
         for x in things: x.hide_render = True
-        b = rd.shot(S.render.filepath)[..., :3].mean(-1); q = np.clip(1 - a / np.maximum(b, 1e-4), 0, 1); q = np.where(q < .02, 0, q); shade = np.asarray(Image.fromarray((q * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), float) / 255 * .78 * o['shadow']
+        b = rd.shot(S.render.filepath)[..., :3].mean(-1); q = np.clip(1 - a / np.maximum(b, 1e-4), 0, 1); q = np.where((q < .02) | (b < .03 * b.max()), 0, q);   # beyond the end of the table there is nothing that a shadow could fall on
+        shade = np.asarray(Image.fromarray((q * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), float) / 255 * .78 * o['shadow']
         m = 14; ramp = lambda n: np.clip(np.minimum(np.arange(n), np.arange(n)[::-1]) / m, 0, 1); shade *= ramp(H)[:, None] * ramp(W)[None]       # nothing may end in a hard edge at the border of the picture
     ao = im[..., 3] / 255; A = ao + (1 - ao) * shade; C = (im[..., :3] * ao[..., None] + np.array(TINT) * ((1 - ao) * shade)[..., None]) / np.maximum(A, 1e-4)[..., None]; out = np.dstack([C, A * 255]).round().clip(0, 255).astype(np.uint8)
     file = name if len(o['views']) == 1 or view == 'top' else f'{name}-{view}'; os.makedirs(OUT, exist_ok=True); p = os.path.join(OUT, file + '.webp'); out[out[..., 3] == 0] = 0; Image.fromarray(out, 'RGBA').save(p, quality=88, method=4, alpha_quality=92)
@@ -70,6 +71,19 @@ def shoot(name, view, R, samples, o):
     if 'slots' in kit.META: d['slots'] = {k: [px(v) for v in q] for k, q in kit.META['slots'].items()}
     if 'anchor' in kit.META: d['anchor'] = px(kit.META['anchor'])
     j = os.path.join(OUT, 'props.json'); J = json.load(open(j)) if os.path.exists(j) else {}; J[file] = d; json.dump(dict(sorted(J.items())), open(j, 'w'), indent=1); print(file, W, H, os.path.getsize(p) // 1024, 'KB', flush=True)
+
+
+def shoot(name, view, R, samples, o, one=shoot):
+    """The same for a thing that turns. A prop with REG[name]['reel'] = dict(n, cols, axis, about, size) becomes a sheet of n frames: one full turn round that axis through the point `about`, every frame `size` units wide. The light stands still, and there is no shadow (that is a prop of its own). Every other prop goes on to the function above."""
+    if 'reel' not in o: return one(name, view, R, samples, o)
+    g = o['reel']; n, cols, c, s = g['n'], g['cols'], Vector(g['about']), g['size']; kit.fresh(); objs = kit.flat(o['fn']()); el = 90 if view == 'top' else orange.EL; e = rad(el); bpy.context.view_layer.update(); base = [q.matrix_world.copy() for q in objs]; rows = -(-n // cols); im = None
+    orange.ground(); window() if view == 'top' else orange.daylight(); orange.scene(c, s, s, R, samples, el)
+    for i in range(n):
+        M = kit.Matrix.Translation(c) @ kit.Matrix.Rotation(math.tau * i / n, 4, g['axis']) @ kit.Matrix.Translation(-c)
+        for q, b in zip(objs, base): q.matrix_world = M @ b
+        f = orange.picture(o['exposure']); h, w = f.shape[:2]; im = np.zeros((rows * h, cols * w, 4), np.uint8) if im is None else im; y, x = i // cols * h, i % cols * w; im[y:y + h, x:x + w] = f; print(name, i + 1, n, flush=True)
+    im[im[..., 3] == 0] = 0; os.makedirs(OUT, exist_ok=True); p = os.path.join(OUT, name + '.webp'); Image.fromarray(im, 'RGBA').save(p, quality=88, method=4, alpha_quality=95); d = dict(src=name + '.webp', view=view, n=n, cols=cols, rows=rows, fw=w, fh=h, R=R, origin=[round(w / 2 - c.x * R, 1), round(h / 2 + (c.y * math.sin(e) + c.z * math.cos(e)) * R, 1)])
+    j = os.path.join(OUT, 'props.json'); J = json.load(open(j)) if os.path.exists(j) else {}; J[name] = d; json.dump(dict(sorted(J.items())), open(j, 'w'), indent=1); print(name, w, h, 'x', n, os.path.getsize(p) // 1024, 'KB', flush=True)
 
 
 def contact(cols=6, cell=300):
