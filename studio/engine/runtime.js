@@ -43,7 +43,7 @@ export class Scene {
     Object.assign(this, { ep, fn, index, id: spec.id, start: spec.start, end: spec.end, dur: spec.end - spec.start,
       words: spec.words || [], cues: spec.cues || {}, meta: spec.meta || {} });
     this.W = ep.W; this.H = ep.H; this.theme = ep.theme;
-    this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.frameFns = []; this.loads = []; this.afterFns = []; this.errors = [];
+    this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.frameFns = []; this.waits = []; this.loads = []; this.afterFns = []; this.errors = [];
     this.rand = mulberry(hash(ep.slug + ':' + spec.id));
     this.mounted = false;
   }
@@ -104,6 +104,8 @@ export class Scene {
   // ---------------------------------------------------------------- motion
   /** Run fn(t) on every frame after tweens have been applied. t is scene-local seconds. */
   onFrame(fn) { this.frameFns.push(fn); return fn; }
+  /** Something that has to arrive before a frame can be drawn: `await fn(t)` runs first, then the tweens and onFrame. For pictures that are too many to load at once (kit/footage.js). */
+  before(fn) { this.waits.push(fn); return fn; }
   /** Tween a plain object and read it in onFrame: const v = s.value(0); s.tl.to(v, {v: 10}, 2) */
   value(v = 0) { return { v }; }
   /** Move the camera over the world. x, y is the world point put at frame centre. */
@@ -178,7 +180,7 @@ export class Scene {
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
     this.camMoves = gsap.getTweensOf([this.cam, this.driftV]).map(w => [w.startTime(), w.startTime() + w.duration()]).filter(([p, q]) => q > p);
   }
-  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_inkMul', '_norm']) delete this[k]; }
+  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.waits = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_inkMul', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);
@@ -266,6 +268,7 @@ export class Episode {
       if (!s.mounted) continue;
       put(s.root, 'visibility', on ? 'visible' : 'hidden');
       if (!on) continue;
+      for (const f of s.waits) await f(Math.max(0, t - s.start), t);
       s.apply(t);
       put(s.root, 'zIndex', s.index);
       if (s.trans.dur && t < s.start + s.trans.dur / 2) pair = [this.scenes[s.index - 1], s];

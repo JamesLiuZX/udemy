@@ -93,6 +93,10 @@ Put his files in `episodes/<slug>/recordings/` and run step 4 again. The studio 
 passage, keeps the last good take, and re-times the film. It lists `NOT READ YET` and
 `READ DIFFERENTLY`. Then step 6. Films about money, crypto or law go out in his voice only.
 
+If he filmed himself, the voice comes out of the video in the same way, and `presenter(s, {…})` shows him in sync
+(`docs/20-studio-v2.md`, "And be seen"). Give him the whole frame in the first minute, or a window beside the drawing,
+never a small circle in a corner. Look at three frames of him: is his face in the crop, and is his mouth open on an open vowel?
+
 ## 8. Close it
 
 - Update the row in `docs/21-content-slate.md` and what waits for James in the private HQ repository, `plans/2026-12-24-studio/decisions.md` (this repository is public: `docs/23-decisions-for-james.md`).

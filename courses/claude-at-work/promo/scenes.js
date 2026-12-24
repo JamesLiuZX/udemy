@@ -1,6 +1,6 @@
 // The course in ninety seconds. Master picture: one message to the team. Whole in the first frame, bland in the second scene, and at the end its last line is under a flap.
 import { lesson, md } from 'kit/lesson.js';
-import { source, noise } from 'kit';
+import { source, noise, presenter } from 'kit';
 import * as A from 'kit/looks/marker-art.js';
 import * as O from 'kit/looks/marker-office.js';
 
@@ -105,7 +105,8 @@ export default lesson({
     },
 
     // 0:54 where the instructor stands
-    camera(s, L) {
+    async camera(s, L) {
+      if (await presenter(s, { parent: s.hud, x: 0, y: 0, w: 1920, h: 1080, pos: [0.5, 0.42] })) { s.musicStop(0, { fade: 0.5 }); return; }      // his own video lies in recordings/: he has the whole frame
       const tT = s.at('two hundred'), tC = s.at("You'll see"), tB = s.at('The bad'), x = RUNX, cw = 76, gap = 82, X0 = x + 240; L.start(x + 960, 540); s.sfx('paper-stack', 0.1, { gain: -6 });
       const lines = { notes: ['Notes', 0, 4], inbox: ['Inbox', 4, 2], week: ['Numbers', 6, 2], lease: ['Lease', 8, 2] }, n = {};
       for (const [k, [t, r, h]] of Object.entries(lines)) s.html(`<div style="position:absolute;left:${x + 20}px;top:${96 + r * 84 + h * 42 - 26}px;width:200px;text-align:right;font:650 44px/1.1 'Schibsted Grotesk'">${t}</div>`);

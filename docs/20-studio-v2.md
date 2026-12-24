@@ -65,13 +65,27 @@ Your own voice beats any synthetic one, and Udemy's reviewers and YouTube's rule
 microphone, and no editing at all:
 
 1. Open the script and read it aloud, passage by passage. Fluffed a line? Pause, say it again, go on. Skip what you like and record it later.
-2. Put the files in `episodes/<slug>/recordings/` (any names, wav, m4a or mp3) and run the usual command:
+2. Put the files in `episodes/<slug>/recordings/` (any names; wav, m4a, mp3, or a video: mp4, mov) and run the usual command:
    `$PY studio/audio/voice.py episodes/<slug> --check`. Or name them: `--recorded take1.m4a take2.m4a`.
 
 The studio listens to the whole recording, finds every passage of the script, keeps the last good take of each, evens out the levels and re-times
 the film to you. Passages you have not read yet are spoken by the synthetic voice as a stand-in, so the film can be watched at any moment.
 It prints `NOT READ YET` and `READ DIFFERENTLY` with the words. (Tested in December 2026 with a deliberately messy take: false starts, an apology in the middle, one passage read twice,
 one forgotten, some hiss. 78 seconds went in, a clean 50 came out, and only the forgotten sentence was spoken by the stand-in. The reader in that test was a synthetic voice, not a person.) `qc.py --release` refuses a film that still has stand-ins.
+
+### And be seen, if you like
+
+Film yourself while you read, instead of only recording the sound. Nothing else changes: the same folder, the same command, one take with all its mistakes.
+The studio remembers which seconds of the video each passage came from, and a scene can show you in sync with your own words:
+
+```js
+const me = await presenter(s, { x: 1130, y: 90, w: 700, h: 875, pos: [0.5, 0.35] });   // null while there is no video: draw what the film shows without you
+```
+
+- The picture is cut where the voice is cut, a moment earlier. In a pause it runs on for as long as you stayed silent. `me.el` can be moved, turned and scaled like any other element.
+- A phone on a shelf at eye height, turned sideways for a full picture and upright for a window beside the drawing. A window in front of you, not behind you. Look into the lens. The same clothes and the same place if you add a line later.
+- `pos` says where your face is in the picture (0 to 1), `zoom` comes closer, `mirror` turns the picture round. Bright phone colours (HDR) and uneven frame rates are straightened out by `studio/tools/footage.py`, which `make.py` runs by itself.
+- Where a scene only calls `presenter()` for its first sentences, cut to the drawing on a word, as between any two shots.
 
 ## script.md
 
@@ -157,6 +171,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Explaining | `rules`, `beforeAfter`, `panel`, `cutaway`, `slot`, `layers` (`kit/explain.js`), `chain` (`kit/explain-chain.js`), `figure`, `cast` (`kit/explain-cast.js`) |
 | Places and papers | `desk`, `headlines` (needs a real address for each), `map`, `calendarPages`, `timelineWall`, `queue`, `quoteCard` (`kit/places.js`) |
 | Real software | `tools/record.mjs` drives the real app and saves each state; `tools/hand.mjs` makes the same thing from screenshots that a person took (the only way for Claude, ChatGPT, Excel and brokers); `tools/terminal.py` and `tools/snap.mjs` record a real terminal; `recording(s, path)` plays the states on the spoken words: `play('step', at)`, `zoom('step', at)`, `wide(at)` |
+| Filmed pictures | A line in `footage.yaml` (`coin: { src: ../fifty-coins/build/fifty-coins.mp4, from: 0, to: 6 }`), then `footage(s, 'coin', { x, y, w, h, at, from, speed, loop, pos, zoom })`: every frame of the film gets its own frame of the clip. For parts of finished films, screen recordings and anything filmed. `presenter(s, {…})` shows the person who reads (see "And be seen") |
 | Pictures | `picture`, `sprite` (Blender objects in assets/sprites), `flipbook`, `parallax`, `evidence` (a real page photographed with tools/shot.mjs), `doc` (quoted text set as a page) |
 | Vertical clips | `overlay: ep => captions(ep, { y: 1330 })` burns in captions word by word |
 | Icons | `await icons(s, ['bank'])` then `icon('bank', 64)` (Phosphor, MIT) |

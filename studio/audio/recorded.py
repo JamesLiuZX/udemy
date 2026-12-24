@@ -2,6 +2,7 @@
 
 Read the script into any phone or microphone, start to finish. Make a mistake? Stop, and say that sentence or paragraph
 again. The last good take of every passage is found, cut and evened out, then the film is timed to it.
+A video works as well as a sound file: then the film can also show the person, in sync (kit/footage.js, presenter()).
 
     voice.py episodes/<slug> --recorded take1.m4a [take2.m4a ...]      or a folder of files
 
@@ -90,10 +91,10 @@ def choose(cands, skip=.6):
 
 
 def cut(wav, said, a, b):
-    """The sound of words a..b, up to half-way into the silence on each side."""
+    """The sound of words a..b, up to half-way into the silence on each side, and where it stood: (from, silent since, silent until), in seconds."""
     left = said[a - 1][2] if a else 0.0; right = said[b][1] if b < len(said) else len(wav) / SR
     s, e = max(said[a][1] - .25, (left + said[a][1]) / 2), min(said[b - 1][2] + .35, (right + said[b - 1][2]) / 2)
-    return wav[int(max(0, s) * SR):int(e * SR)]
+    s = max(0.0, s); return wav[int(s * SR):int(e * SR)], (int(s * SR) / SR, left, right)
 
 
 def even(clips):
@@ -104,14 +105,14 @@ def even(clips):
 
 
 def passages(segs, paths, cache):
-    """-> ([48k clip or None] per segment, report). `segs` is the list voice.py works from."""
+    """-> ([48k clip or None] per segment, report, [where it stood or None] per segment). `segs` is the list voice.py works from."""
     want = [[re.sub(r"[^a-z']", "", x) for t in g.tokens for x in t.align] for _, g in segs]; pick, report = [None] * len(segs), []
     for f in files(paths):
         key = hashlib.sha1(f.read_bytes() + CLEAN.encode()).hexdigest()[:16]; wav = load(f); said = heard(wav, key, cache); words = [re.sub(r"[^a-z']", "", w) for w, _, _ in said]
         got = choose([takes(w, words) for w in want]); n = sum(g is not None for g in got); print(f"  {f.name}: {len(wav) / SR:.0f} s, {len(said)} words, {n} of {len(segs)} passages read in it")
         for i, g in enumerate(got):
-            if g: pick[i] = (cut(wav, said, g[1], g[2]), g[0], " ".join(words[g[1]:g[2]]), f.name)
+            if g: w, (s0, since, until) = cut(wav, said, g[1], g[2]); pick[i] = (w, g[0], " ".join(words[g[1]:g[2]]), {"file": str(Path(f).resolve()), "from": s0, "since": since, "until": until})
     for (s, g), w, p in zip(segs, want, pick):
         if p is None: report.append(("missing", s.id, g.say[:90]))
         elif p[1] > .12: report.append(("differs", s.id, f"script: {' '.join(w)[:120]} | read: {p[2][:120]}"))
-    return even([p[0] if p else None for p in pick]), report
+    return even([p[0] if p else None for p in pick]), report, [p[3] if p else None for p in pick]

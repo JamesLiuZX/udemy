@@ -79,8 +79,11 @@ def make(ep: Path, a, lufs):
         save("voice", k)
     if a.until == "voice": return "ok"
 
+    if (ep / "footage.yaml").exists() or json.loads((b / "timing.json").read_text()).get("takes"):      # filmed pictures: clips, and a person's own video
+        if run([sys.executable, "studio/tools/footage.py", rel]): return "footage failed"
+
     js = local_js(ep); shared = [ROOT / "studio/kit", ROOT / "studio/themes", ROOT / "studio/engine/runtime.js", ROOT / "studio/engine/transitions.js"]
-    pic = digest([*js, *shared, b / "timing.json", *([ep / "assets"] if (ep / "assets").exists() else [])])
+    pic = digest([*js, *shared, b / "timing.json", *([ep / "assets"] if (ep / "assets").exists() else []), *(b / "footage").rglob("meta.json")])
     if done.get("lint") != pic:
         if run(["node", "studio/engine/lint.mjs", rel]) and not a.force: return "lint found errors (fix them, or --force)"
         save("lint", pic)

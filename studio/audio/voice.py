@@ -195,11 +195,13 @@ def main():
         if v: eng[k] = v
     pre = a.tag + "-" if a.tag else ""
     segs = [(s, g) for s in scenes for g in s.segments if g.tokens]
-    own = a.recorded or ([ep / "recordings"] if (ep / "recordings").is_dir() and not a.tag else None); standin = []
+    own = a.recorded or ([ep / "recordings"] if (ep / "recordings").is_dir() and not a.tag else None); standin, stood, takes = [], {}, []      # stood, takes: where each passage of a person's own recording came from
     if own and not a.silent:
         import recorded
-        mine = [i for i, (_, g) in enumerate(segs) if not g.who]; clips, report = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)
-        for i, c in zip(mine, clips): wavs[i] = None if c is None else (trim(c, -42), None, 0.0)
+        mine = [i for i, (_, g) in enumerate(segs) if not g.who]; clips, report, where = recorded.passages([segs[i] for i in mine], own, build / "voice"); wavs = [None] * len(segs)
+        for i, c, q in zip(mine, clips, where):
+            if c is None: continue
+            c, early = trim(c, -42, lead=True); wavs[i] = (c, None, 0.0); stood[i] = {**q, "from": q["from"] + early}
         todo = [i for i, c in enumerate(wavs) if c is None]; standin = sorted({segs[i][0].id for i in todo if i in mine})
         for i, w in zip(todo, cast([segs[i][1] for i in todo], eng, meta, build / "voice") if todo else []): wavs[i] = w
         eng = {"engine": "recorded", "files": [Path(x).name for x in own], "chain": {"air": False, "room": 0.0, **(eng.get("chain") or {})}}
@@ -210,7 +212,7 @@ def main():
         wavs = cast([g for _, g in segs], eng, meta, ep / "build" / "voice")
     align = None                                    # loaded only when a passage has no times of its own
     if a.silent or a.check: sounds(segs)
-    it, track, t, out = iter(wavs), [], 0.0, []
+    it, track, t, out = iter(enumerate(wavs)), [], 0.0, []
     def put(x):
         nonlocal t; track.append(x); t += len(x) / SR
     for s in scenes:
@@ -222,7 +224,8 @@ def main():
                 pend += [n for n, _ in g.cues]; continue
             for n in pend: cues[n] = round(t - start, 3)
             pend = []
-            w, said, cut = next(it); base = t - start; times = []
+            nth, (w, said, cut) = next(it); base = t - start; times = []
+            if nth in stood: takes.append({"scene": s.id, "at": round(t, 3), "end": round(t + len(w) / SR, 3), **{k: round(v, 3) if isinstance(v, float) else v for k, v in stood[nth].items()}})
             flat = [x for tok in g.tokens for x in tok.align]; at = native(said, g.tokens, w, cut) if said else None
             if at: pass
             elif a.silent:
@@ -252,7 +255,7 @@ def main():
         for w in s["words"]: w["s"] = round(w["s"] - d0, 3); w["e"] = round(w["e"] - d0, 3)
         s["cues"] = {k: round(v - d0, 3) for k, v in s["cues"].items()}
         s["start"], s["end"] = round(round(s["start"] * fps) / fps, 4), round(round(s["end"] * fps) / fps, 4)
-    timing = {"fps": fps, "duration": out[-1]["end"], "title": meta.get("title"), "voice": eng, "scenes": out, **({"standin": standin} if standin else {})}
+    timing = {"fps": fps, "duration": out[-1]["end"], "title": meta.get("title"), "voice": eng, "scenes": out, **({"standin": standin} if standin else {}), **({"takes": takes} if takes else {})}
     (build / f"{pre}timing.json").write_text(json.dumps(timing, ensure_ascii=False))
     cs = captions(out)
     (build / f"{pre}captions.srt").write_text("\n".join(f"{i}\n{srt_time(x)} --> {srt_time(y)}\n{z}\n" for i, (x, y, z) in enumerate(cs, 1)), encoding="utf-8")
