@@ -1,6 +1,6 @@
 ---
 name: make-clip
-description: Make a vertical clip (9:16, 30 to 50 seconds) in the studio, for X, LinkedIn, Shorts or Reels, from one idea of a finished film, lecture, article or lab test. Use when asked for shorts, clips, teasers or vertical videos.
+description: Make a vertical clip (9:16, 30 to 50 seconds) in the studio, for YouTube Shorts and X (not for LinkedIn, where vertical video gets less reach than a picture), from one idea of a finished film, lecture, article or lab test. Use when asked for shorts, clips, teasers or vertical videos.
 ---
 
 # Make one vertical clip

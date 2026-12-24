@@ -119,7 +119,7 @@ Which kind is yours? On the day we looked, [one tracker](S13) counted 3.64 billi
 
 We searched their papers for the sentence that says what you hold.
 
-- The biggest holds the shares ["on trust for the benefit of the Certificate holders"](S2). On paper, that is a strong number 2. Your token is the right to swap it for real shares, the paper adds, and nothing more.
+- The biggest holds the shares ["on trust for the benefit of the Certificate holders"](S2). That is a mix. The product is the firm's own, as in number 3, but on paper the coat is kept for you, as in number 2. Your token is the right to swap it for real shares, the paper adds, and nothing more.
 - The second sells ["a structured note: a debt instrument"](S3). Number 3.
 - The third sells ["a bearer debt instrument"](S4). Number 3 again.
 
@@ -209,12 +209,13 @@ Number 6 sorts the queues. It asks about two firms, because you usually depend o
 A rough key, and it is ours:
 
 - **"Register" or "holder of record", with your name there:** number 1.
-- **"In trust for" you, or a "security entitlement":** number 2.
+- **"Security entitlement":** number 2.
+- **"On trust for" the holders:** a mix of 2 and 3. On paper, you are in the queue for coats.
 - **"Note", "debt instrument" or "collateral":** number 3.
 - **"Derivative", or a contract that follows the price:** number 4.
 - **"Unsecured creditor":** the second queue, whatever the label says.
 
-"Certificate" tells you nothing by itself. The biggest maker [uses it](S2) for a number 2, and the third [uses it](S4) for a number 3.
+"Certificate" tells you nothing by itself. The biggest maker [uses it](S2) for shares kept on trust, and the third [uses it](S4) for a debt.
 
 ### Only got ten minutes?
 

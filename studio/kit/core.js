@@ -53,11 +53,12 @@ export function box(s, target) {
 }
 
 /** One SVG sheet per scene for hand-drawn marks, connectors and arrows, in world coordinates. */
-export function ink(s, { under = false } = {}) {
-  const key = under ? '_inkUnder' : '_ink';
+/** multiply: ink that darkens what lies beneath it, like a highlighter. The whole sheet has to blend: inside a layer of its own a single path can't see the page. */
+export function ink(s, { under = false, multiply = false } = {}) {
+  const key = under ? '_inkUnder' : multiply ? '_inkMul' : '_ink';
   if (!s[key]) {
     s[key] = svg('svg', { class: 'ink', width: s.W, height: s.H, viewBox: `0 0 ${s.W} ${s.H}` });
-    Object.assign(s[key].style, { position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none', zIndex: under ? 0 : 40 });
+    Object.assign(s[key].style, { position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none', zIndex: under ? 0 : 40, ...(multiply && { mixBlendMode: 'multiply' }) });
     under ? s.world.prepend(s[key]) : s.world.appendChild(s[key]);
   }
   return s[key];

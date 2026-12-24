@@ -112,7 +112,7 @@ export function layer(s, a, b, { white = false } = {}) {
 /** Put words on the page and bring them in, in one line. */
 export const say = (s, html, x, y, cls, at, { mode = 'rise', sfx, dur, dist, from, ...o } = {}) => { const el = text(s, html, { x, y, cls, ...o }); reveal(s, el, at, { mode, sfx, dur, dist, from }); return el; };
 /** A pen mark (kit/marks.js) that belongs to a layer, so that it goes when the layer goes. The whole sheet of marks is overprinted: words under a highlighter stay readable. */
-export const pen = (s, L, target, at, o) => { const all = ink(s), n = all.childNodes.length; mark(s, target, at, o); if (!L._ink) { L._ink = svg('svg', { width: s.W, height: s.H, viewBox: `0 0 ${s.W} ${s.H}` }, L); L._ink.style.cssText = 'position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:40;mix-blend-mode:multiply'; } [...all.childNodes].slice(n).forEach(p => L._ink.appendChild(p)); };
+export const pen = (s, L, target, at, o) => { const sheets = [ink(s), ink(s, { multiply: true })], had = sheets.map(q => q.childNodes.length); mark(s, target, at, o); if (!L._ink) { L._ink = svg('svg', { width: s.W, height: s.H, viewBox: `0 0 ${s.W} ${s.H}` }, L); L._ink.style.cssText = 'position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:40;mix-blend-mode:multiply'; } sheets.forEach((q, i) => [...q.childNodes].slice(had[i]).forEach(p => L._ink.appendChild(p))); };
 /** Let an element follow a function of time: ride(s, el, t => [x, y]). */
 export const ride = (s, el, f) => { let was = ''; s.onFrame(t => { const [x, y = 0, r = 0] = [].concat(f(t)), z = `translate(${x.toFixed(2)}px,${y.toFixed(2)}px)${r ? ` rotate(${r.toFixed(3)}deg)` : ''}`; if (z !== was) { was = z; el.style.transform = z; } }); return el; };
 

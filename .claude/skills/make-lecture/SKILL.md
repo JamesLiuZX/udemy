@@ -34,6 +34,7 @@ enough, say so: that is lecture 3.1, and it is why people trust the rest.
 
 ```bash
 python3 studio/tools/qc.py courses/<course>/lectures/<folder>
+python3 studio/tools/sources.py courses/<course>/lectures/<folder> --save     # opens every source and looks for every quotation
 ```
 
 Only `verified: false` may fail, with 0 warnings. A warning that words are repeated means that the

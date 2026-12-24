@@ -164,6 +164,7 @@ export class Scene {
         if (Array.isArray(list) && !list.length) this.fail(`tween target "${targets}" matches nothing in scene "${this.id}"`);
         const pos = rest.length - 1;
         if (typeof rest[pos] === 'string' && !/^[+\-<>]/.test(rest[pos])) rest[pos] = this.at(rest[pos]);
+        if (typeof rest[pos] === 'number' && rest[pos] < 0) rest[pos] = 0;      // before the scene began: at its first frame. (GSAP would move the whole scene later instead, and every picture would miss its word.)
         return raw(list, ...rest);
       };
     }
@@ -173,10 +174,11 @@ export class Scene {
     Math.random = realRandom;
     await Promise.all(this.loads);
     for (const f of this.afterFns) try { await f(); } catch (e) { this.fail(`scene "${this.id}" after(): ${e.stack || e}`); }
+    const early = this.tl.getChildren(false).find(k => k.startTime() < -1e-3); if (early) this.fail(`something in scene "${this.id}" starts ${(-early.startTime()).toFixed(2)} s before the scene does: that would move the whole scene. Start it at 0`);
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
     this.camMoves = gsap.getTweensOf([this.cam, this.driftV]).map(w => [w.startTime(), w.startTime() + w.duration()]).filter(([p, q]) => q > p);
   }
-  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_norm']) delete this[k]; }
+  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_inkMul', '_norm']) delete this[k]; }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t, false);
@@ -223,7 +225,7 @@ export class Episode {
     [this.W, this.H] = FORMATS[format || def.format || '16:9'];
     this.theme = def.theme || 'base';
     this.stage = document.getElementById('stage');
-    this.stage.style.width = this.W + 'px'; this.stage.style.height = this.H + 'px';
+    this.stage.style.width = this.W + 'px'; this.stage.style.height = this.H + 'px'; this.stage.style.setProperty('--w', this.W + 'px'); this.stage.style.setProperty('--h', this.H + 'px');
     this.stage.dataset.theme = this.theme; this.stage.dataset.format = format || def.format || '16:9';
     this.scenes = timing.scenes.map((sp, i) => {
       const fn = def.scenes[sp.id];

@@ -30,7 +30,7 @@ export function mark(s, target, at, { kind = 'underline', color, dur, size, pad 
     return rows.map((r, i) => {
       const d = D * r.w / total, y = r.y + r.h * 0.54, H = r.h * 0.62; const top = [], bot = [], n = Math.max(6, Math.round(r.w / 60));
       for (let k = 0; k <= n; k++) { const X = r.x - pad + (r.w + 2 * pad) * k / n; top.push([X, y - H / 2 + (noise(k, sd + i) - 0.5) * 5]); bot.push([X + (noise(k, sd + 3) - 0.5) * 6, y + H / 2 + (noise(k, sd + i + 5) - 0.5) * 5]); }
-      const p = svg('path', { d: 'M' + [...top, ...bot.reverse()].map(q => q.map(v => v.toFixed(1)).join(',')).join('L') + 'Z' }, ink(s)); p.style.fill = col(color); p.style.mixBlendMode = 'multiply'; p.style.opacity = opacity ?? 1;
+      const p = svg('path', { d: 'M' + [...top, ...bot.reverse()].map(q => q.map(v => v.toFixed(1)).join(',')).join('L') + 'Z' }, ink(s, { multiply: true })); p.style.fill = col(color); p.style.opacity = opacity ?? 1;
       s.tl.fromTo(p, { clipPath: 'inset(-20% 100% -20% 0%)' }, { clipPath: 'inset(-20% -2% -20% 0%)', duration: d, ease: 'power1.inOut' }, t); if (sfx && i === 0) s.sfx(sfx, t + 0.05); t += d * 0.92; return p;
     });
   }

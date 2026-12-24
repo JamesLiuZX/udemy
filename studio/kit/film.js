@@ -22,9 +22,9 @@ const hex = c => G[c] || c, PALE = new Set(['paper', 'white', G.paper, G.white])
 const INKS = { '--ink-2': '#33413b', '--ink-3': '#51605a', '--line': 'rgba(27,36,33,.24)' };
 
 /** Wrap the scenes of a film: ground says which colour each scene stands on. accent: a darker version of the accent, for words on colour. */
-export const film = ({ theme, ground = {}, accent, scenes, transition = 'cut', ...rest }) => ({ theme, transition, ...rest, scenes: Object.fromEntries(Object.entries(scenes).map(([id, fn]) => [id, s => {
+export const film = ({ theme, ground = {}, accent, scenes, transition = 'cut', ...rest }) => ({ theme, transition, ...rest, scenes: Object.fromEntries(Object.entries(scenes).map(([id, fn]) => [id, (s, ep) => {
   const g = ground[id]; if (g) { s.ground = hex(g); s.root.style.background = s.ground; Object.entries({ '--bg': s.ground, ...(!PALE.has(g) && { ...INKS, ...(accent && { '--accent': accent }) }) }).forEach(([k, v]) => s.root.style.setProperty(k, v)); }
-  return fn(s);
+  return fn(s, ep);
 }])) });
 
 /** From one moment to another, in scene seconds. a: 0 for the start, or a spoken phrase. b: a phrase, or nothing for the end. */

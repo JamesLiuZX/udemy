@@ -70,7 +70,8 @@ microphone, and no editing at all:
 
 The studio listens to the whole recording, finds every passage of the script, keeps the last good take of each, evens out the levels and re-times
 the film to you. Passages you have not read yet are spoken by the synthetic voice as a stand-in, so the film can be watched at any moment.
-It prints `NOT READ YET` and `READ DIFFERENTLY` with the words. `qc.py --release` refuses a film that still has stand-ins.
+It prints `NOT READ YET` and `READ DIFFERENTLY` with the words. (Tested in December 2026 with a deliberately messy take: false starts, an apology in the middle, one passage read twice,
+one forgotten, some hiss. 78 seconds went in, a clean 50 came out, and only the forgotten sentence was spoken by the stand-in. The reader in that test was a synthetic voice, not a person.) `qc.py --release` refuses a film that still has stand-ins.
 
 ## script.md
 
@@ -145,7 +146,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | Words land as spoken | `speak(s, el, 'from phrase', {mode: rise, pop, ink, type})` |
 | A text that edits itself | `editText(s, before, after, at, {x, y, w, cls})`: weak words are struck out, kept words travel, new ones arrive |
 | Numbers | `counter`, `odometer`, `swap` (replace a word), `fmt.usd() .pct() .short` |
-| Pen marks | `mark(s, el, at, {kind: highlight, underline, double, circle, box, strike, bracket, tick, cross})`, `arrow`, `callout`, `stroke` |
+| Pen marks | `mark(s, el, at, {kind: highlight, underline, double, circle, box, strike, bracket, tick, cross})`, `arrow`, `callout`, `stroke`. A highlight lies on a sheet of its own that darkens the paper and leaves the words readable |
 | Charts from data | `lineChart` (`draw`, `drawTo`, `domain`, `focus`, `point`, `band`, `ref`), `barChart` (`grow`, `focus`, `scale`, `order`, `value`), `units`, `splitBar`, `timeline` |
 | Diagrams | `flow({nodes, links})` with `node`, `link`, `send`, `tone`, `dim` |
 | Simulated software | `chat` (`type`, `user`, `think`, `tool`, `ask`, `say`, `card`), `terminal`, `code`, `sheet`, `table`, `inbox`, `calendar`, `phone`, `win`, `toast`, `typeInto` |
@@ -250,6 +251,8 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 
 `python3 studio/tools/gallery.py` puts everything that exists on one page (`build/gallery/`): the same opener in each look on one player, films, lectures, slides, articles with
 their covers. James picks there, and the picks are kept. What stands in it is listed in `studio/gallery/gallery.yaml`.
+`build/gallery/calls.json` lists the files that changed since the last upload, in portions that the upload accepts. After uploading them run it once more with `--sent`, or the next
+list is wrong.
 
 ## Sound by meaning
 

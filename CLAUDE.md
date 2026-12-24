@@ -71,6 +71,7 @@ lines in `studio/channel.yaml` that only James can fill in, and no new WARN.
 ```bash
 python3 studio/tools/qc.py episodes/<slug>             # or a lecture folder of a studio course
 python3 studio/tools/article.py articles/<slug> --check
+python3 studio/tools/sources.py <folder>               # before it goes out: every source opened again, every quotation looked for
 ```
 
 ---
