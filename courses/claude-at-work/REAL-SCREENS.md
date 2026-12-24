@@ -74,6 +74,7 @@ Take three pictures each time: the box with the request typed and the file attac
 | **23** | 4-warehouse-lease-eight-pages | `Here is the lease for our warehouse. We may want to leave at the end of this year. What do I need to know?` and then, in a new chat, the same with `First tell me if anything is missing from what I gave you.` in front | The wrong date, and then the warning at the top | 7.2 |
 | **24** | 8-january-report | `Check this report for mistakes before I send it.` | Two or three finds | 10.1 |
 | **25** | 8-january-report and 8-january-sources | the text of `request-10.txt` | A table or a list with all eight | 10.1 |
+| **25b** | A second project, made for this: as instructions the note about an invented job, as its only file `my-card.txt` with four lines of your own | `1-meeting-notes` pasted, then `Use the card.` | The project with its one file, and the list that comes back. No names of other chats in the picture | 11.3 |
 
 ## 4. On a real phone
 
@@ -87,6 +88,12 @@ These two are the most useful pictures of the whole list. Everybody has scrolled
 ## 5. The other three assistants (lecture 2.4, only if you have them)
 
 One picture each of the place for a project, for saved instructions, and for the timetable: ChatGPT, Copilot, Gemini. Whole windows, nothing cropped. Microsoft wants the line "Used with permission from Microsoft." and no part of a screen on its own.
+
+## 6. After the upload
+
+| Shot | Open | Show | For |
+| --- | --- | --- | --- |
+| **28** | Your own course page, the last lecture | Its Resources menu, open: the two practice files and the link to our tests | 12.2 |
 
 ## What stays drawn
 

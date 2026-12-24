@@ -5,6 +5,7 @@
 name: "[INSTRUCTOR-INPUT: the name you publish under]"
 contact: "[INSTRUCTOR-INPUT: an address that readers may see, for corrections]"
 sources_page: "[INSTRUCTOR-INPUT: where the full list of sources and files will be, or delete this line]"
+files_page: "[INSTRUCTOR-INPUT: where viewers can download files, for example a shared folder. The zip of a film lies ready in episodes/<slug>/files/]"
 
 # Name the thing you own, or say that you own none of it. "I may have an interest in some of these" is not enough. One line a lane.
 interests:

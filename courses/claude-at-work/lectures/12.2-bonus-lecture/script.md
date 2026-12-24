@@ -16,7 +16,7 @@ sources:
 ## moved {lead: 0.3, tail: 0.9}
 By the time you watch this, some button in this course will have moved. That's normal, and you can handle it.
 
-[[keep]] Keep one small job that you know by heart. Our Monday notes will do, with the second request from your folder. After every big change, send them again, in a new chat, and look for three things. Does Kofi go on Thursday? Does it ask which Friday? Is there still nothing under the list? [pause 0.3] All fine? Carry on. If not, you've found out in two minutes.
+[[keep]] Keep one small job that you know by heart. Our Monday notes will do, with the second request from your folder. After every big change, send them again, in a new chat, and look for three things. Does Kofi go on Thursday? Does it ask which Friday? Is there still nothing under the list? [pause 0.3] All fine? Carry on. If not, you've found out in a few minutes.
 > see: at night, the buttons on a drawn screen pick up their things and change places, like furniture movers in socks. In the morning you lay a small spirit level across the desk. The bubble drifts, and settles between its two marks. Three ticks land beside it: Kofi, a calendar, and the clean foot of a page. The one picture: a spirit level, and its bubble in the middle.
 > sound: soft footsteps. Then three light ticks.
 > source: T1

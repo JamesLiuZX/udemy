@@ -4,6 +4,7 @@
     python3 studio/tools/publish.py episodes/<slug> [more]     writes build/upload.md: titles, description, chapters, pinned comment, what to tick on YouTube
     from publish import opening, closing, slots                article.py uses these for the lines at the start and the end of an article
 
+What a film promises "under this video" is in its front matter too: copy: {title, text} for words to paste, files: "what is in the zip" for a download (its address: files_page in channel.yaml).
 A film's chapters are in its script's front matter:   chapters: {coin: "A coin that made 44%", rule: "Fifty accounts"}   (scene id: title; the first must start at 0:00)
 """
 from __future__ import annotations
@@ -80,7 +81,7 @@ def describe(d: Path):
     fill = lambda s: tidy(s.format(licences=CHANNEL["licences"], checked=checked(meta)))
     src = "\n".join(f"{i}. {v['what']}" + (f"\n   {v['url']}" if v.get("url") else "") for i, v in enumerate((meta.get("sources") or {}).values(), 1))
     copy = meta.get("copy") or {}      # words that the film shows and people want to paste: copy: {title: ..., text: ...}
-    desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
+    desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", f"FILES\n{str(meta['files']).strip()}\n{CHANNEL['files_page']}" if meta.get("files") else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
                                    f"CORRECTIONS\nNone so far. Found one? {CHANNEL['contact']}", INDEPENDENT + " Product names belong to their owners. We use them only to say which product we mean.", "I never message viewers first, I have no trading group, and I never sell a coin. Anybody who says so is not me." if k in ("money", "crypto") else ""] if x)
     pinned = ("Two things. I never message anybody first, and I don't sell signals, coins or places in a group: anybody who does is not me. And I don't answer questions about your own money here, because I don't know you. General questions are welcome."
               if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell me: we correct in public and say what changed."))
