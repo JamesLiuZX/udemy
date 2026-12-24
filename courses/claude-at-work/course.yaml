@@ -137,6 +137,11 @@ freshness_watch:
   - {lecture: "2.3", why: "how projects and files look"}
   - {lecture: "2.4", why: "four other products"}
   - {lecture: "9.1", why: "scheduled tasks: name, plan and limits"}
+  - {lecture: "4.4", why: "the e-mail trial and the outside inbox test: does each page still say it?"}
+  - {lecture: "10.3", why: "who can open the chats, and what delete does: seven pages of three makers"}
+  - {lecture: "11.1", why: "the study with the programmers: its own page calls it out of date, and a newer count may come"}
+  - {lecture: "11.2", why: "price and smallest size of the Team plan, also on page D07"}
+  - {lecture: "11.3", why: "where the note and the card go in a project (the same help page as 2.3)"}
   - {lecture: "12.1", why: "replaced every month"}
 
 # --- Production -------------------------------------------------------------
@@ -159,6 +164,8 @@ artifacts:
   - {id: D03, name: "The ninety-second check", file: "ninety-second-check.pdf", lecture: "10.2"}
   - {id: D04, name: "What never to paste: a rule sheet for a team", file: "what-never-to-paste.pdf", lecture: "10.3"}
   - {id: D05, name: "Time sheet: before and after", file: "time-sheet.xlsx", lecture: "11.1"}
+  - {id: D06, name: "One page of rules for a team, filled in and empty", file: "team-rules.pdf", lecture: "10.4"}
+  - {id: D07, name: "The one-page case for your boss, filled in and empty", file: "one-page-case.pdf", lecture: "11.2"}
 
 # =============================================================================
 # CURRICULUM: 12 sections, 63 lectures. `planned` lectures have a title and a
@@ -196,20 +203,20 @@ sections:
     title: "Meetings and Inbox"
     goal: "Workflow 1, notes to decisions and owners. Workflow 2, a sorted inbox and three hard replies."
     lectures:
-      - {id: "4.1", title: "Workflow 1: a page of notes, one clean message", duration: 7, status: planned}
-      - {id: "4.2", title: "When the transcript is forty pages long", duration: 6, status: planned}
-      - {id: "4.3", title: "Who said yes? Decisions that nobody made", duration: 6, status: planned}
-      - {id: "4.4", title: "Workflow 2: twenty messages, thirty minutes", duration: 7, status: planned}
-      - {id: "4.5", title: "The friendly message with the bad news in it", duration: 5, status: planned}
-      - {id: "4.6", title: "Three hard replies: the complaint, the no, the late payer", duration: 8, status: planned}
-      - {id: "4.7", title: "Your turn: Tuesday's inbox", duration: 6, status: planned}
+      - {id: "4.1", title: "Workflow 1: a page of notes, one clean message", duration: 4, status: planned}
+      - {id: "4.2", title: "When the transcript is forty pages long", duration: 4, status: planned}
+      - {id: "4.3", title: "Who said yes? Decisions that nobody made", duration: 4, status: planned}
+      - {id: "4.4", title: "Workflow 2: twenty messages, thirty minutes", duration: 4, status: planned}
+      - {id: "4.5", title: "The friendly message with the bad news in it", duration: 4, status: planned}
+      - {id: "4.6", title: "Three hard replies: the complaint, the no, the late payer", duration: 4, status: planned}
+      - {id: "4.7", title: "Your turn: Tuesday's inbox", duration: 3, status: planned}
   - id: 5
     title: "Reports and Slides"
     goal: "Workflow 3, the weekly report. Workflow 4, a memo turned into five slides."
     lectures:
-      - {id: "5.1", title: "Workflow 3: the report your boss reads on the stairs", duration: 7, status: planned}
-      - {id: "5.2", title: "Numbers first, words second", duration: 6, status: planned}
-      - {id: "5.3", title: "When the numbers cannot tell you why", duration: 5, status: planned}
+      - {id: "5.1", title: "Workflow 3: the report your boss reads on the stairs", duration: 4, status: planned}
+      - {id: "5.2", title: "Numbers first, words second", duration: 4, status: planned}
+      - {id: "5.3", title: "When the numbers cannot tell you why", duration: 4, status: planned}
       - {id: "5.4", title: "Four weeks in a row: a report that remembers", duration: 6, status: planned}
       - {id: "5.5", title: "Workflow 4: a memo becomes five slides", duration: 8, status: planned}
       - {id: "5.6", title: "One message per slide, and the slide you delete", duration: 6, status: planned}
@@ -263,19 +270,19 @@ sections:
     goal: "A ninety-second check, and a one-page rule sheet on what to paste and what never to paste."
     lectures:
       - {id: "10.1", title: "Eight planted mistakes: what it finds, and what it misses", duration: 4}
-      - {id: "10.2", title: "The ninety-second check", duration: 6, status: planned}
-      - {id: "10.3", title: "What never to paste, and who can read your chats", duration: 6, status: planned}
-      - {id: "10.4", title: "One page of rules for your team", duration: 6, status: planned}
+      - {id: "10.2", title: "The ninety-second check", duration: 4, status: planned}
+      - {id: "10.3", title: "What never to paste, and who can read your chats", duration: 4, status: planned}
+      - {id: "10.4", title: "One page of rules for your team", duration: 4, status: planned}
   - id: 11
     title: "Make It Stick, and Tell Your Boss"
     goal: "Two weeks with a clock, and a one-page case built on your own minutes."
     lectures:
-      - {id: "11.1", title: "Time it: two weeks with a clock", duration: 7, status: planned}
-      - {id: "11.2", title: "The one-page case for your boss", duration: 7, status: planned}
-      - {id: "11.3", title: "Monday morning: your own first workflow", duration: 6, status: planned}
+      - {id: "11.1", title: "Time it: two weeks with a clock", duration: 4, status: planned}
+      - {id: "11.2", title: "The one-page case for your boss", duration: 4, status: planned}
+      - {id: "11.3", title: "Monday morning: your own first workflow", duration: 4, status: planned}
   - id: 12
     title: "What Changed This Month"
     goal: "One dated lecture, replaced every month."
     lectures:
       - {id: "12.1", title: "What changed: January 2027", duration: 7, status: planned}
-      - {id: "12.2", title: "Bonus Lecture", duration: 3, status: planned}
+      - {id: "12.2", title: "Bonus Lecture", duration: 1, status: planned}

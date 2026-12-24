@@ -62,6 +62,13 @@ week_22_to_28_february:
   raw_column: 14030                   # the sum if nobody checks the rows
   traps: ["Hollis (T-3121, 1,890) is listed twice", "Lindqvist (1,670) is cancelled", "The spring fair (3,100) is waiting for our yes"]
   enquiries: {this_week: 26, week_before: 59, why: "The web form was down from Thursday to Saturday. Owen says that a plug-in broke it"}
+  enquiries_by_day: {this_week: [8, 7, 9, 2, 0, 0, 0], week_before: [7, 8, 6, 9, 8, 12, 9]}   # Monday to Sunday. The form was down until Saturday, and Sunday is 0 as well
+  confirmed_by_days: {monday_to_wednesday: [6600, 4940], thursday_to_sunday: [770, 5860]}   # this week, the week before
+  came_in: "Ten bookings in both weeks, 12,140 against 10,800. What is missing is one that was cancelled and one that waits for our yes"
+  why_it_fell: "Not settled, and nothing in the files settles it. The broken form is the best guess (lecture 5.3). Never call it the reason"
+  form: "Down from Thursday to Saturday (note under the sheet). Fixed on Saturday morning (message 5), broke again the same day (notes of the Monday meeting), and Asha chases Owen. Six enquiries were stuck, with phone numbers, and nobody has answered them yet"
+  three_sums: "Luca counts every row, 14,030. Bram counts the fair, 10,470. Mei counts what is agreed, 7,370 (lecture 5.2)"
+  yes_to_the_fair: "Only supposed in lecture 5.2 ('let's say she rings'). In the story the fair stays open until 7.7"
 
 lease:
   unit: "Unit 7, Marsh End Yard"
@@ -75,12 +82,102 @@ lease:
   before_keys: "Racking out, holes filled, two coats of white paint, door serviced (9.3)"
   if_late: "Another year: at least 24,297 in rent and 2,520 in service charge"
 
+answers_after_1_march:                 # lecture 4.1, lab/second-pass: what the team says when you ask who does it
+  lanterns: "Luca rings Mrs Harlow, by Friday 5 March"
+  web_form: "Asha talks to the web person, by Wednesday 3 March"
+  heater: "Bram books it, by Wednesday 3 March"
+  parking: "Ines asks the council, on Tuesday 2 March"
+  the_2400: "Mei chases it, by Monday 8 March"
+  two_extra_hands: "Bram finds them, by Monday 8 March"
+
+meeting_8_march:                       # lecture 4.3, lab/who-said-yes, 13-monday-meeting.txt
+  decided:
+    - "The library gets 30 more chairs (75) for the talk about owls on Friday 9 April. Asha sends the new total the same day"
+    - "The old blue tent goes to the tip on Friday 12 March. Asha keeps the sign"
+  sounds_decided_and_is_not:
+    - "Building on Sundays from May: Luca's idea, and nobody answers"
+    - "Painting the 120 brown chairs white: only 'we could'"
+    - "Two gas heaters at 340 each: Ines's 'Yes. Yes, please.' is for the telephone"
+    - "A chair at 3 instead of 2.50 from April: 'Let's see.' Mei has to know by 25 March"
+    - "Lanterns that Luca promises and we haven't got come out of Luca's pay: a joke"
+    - "Ten per cent (64) for the Bowls Club on 12 June: Luca says 'Done', but discounts are for Ines"
+  also: "The Rowing Club looks forward to 300 lanterns. There are 150"
+
+planning_day_26_march:                 # lecture 4.2, lab/forty-pages, 9-planning-day.txt. Good Friday, from ten past nine, an hour and 36 minutes
+  the_last_version_holds:
+    helpers: "Four who can lift, 13 an hour plus lunch, found by Bram, from Monday 17 May. Was: Tuesday 4 May. They have exams until 14 May"
+    deposit: "25 per cent on booking, the rest four weeks before. New bookings from 1 April, weddings and anything with the big tent. Was: 30 per cent and two weeks. Mei changes the form on Tuesday 30 March"
+    barn: "Kofi asks at Overy Farm on the day of the sale, Saturday 17 April. Was: Luca rings on Tuesday"
+    new_chairs: "16 at 22 (352). Kofi orders them by Friday 9 April. The machine heard 60"
+  weekend_phone: "Goes round from 1 May, Luca first. Asha's list by Friday 16 April"
+  lawn_boards: "24 at 38 (912). Bram, Tuesday 30 March"
+  late_collection: "80 extra after eight in the evening, from 1 April"
+  trailer: "Its back light goes to the garage with the van. Bram, Wednesday 31 March"
+  big_tent: "Kofi takes it to the sailmaker on Tuesday 6 April. Back on Thursday 15 April. 400 allowed"
+  august: "No bookings from 28 to 30 August"
+  open_day: "Sunday 23 May, eleven to three, in the yard. Luca, one page for Ines by Friday 30 April"
+  first_aid: "Bram and Asha, Saturday 10 April, 110 each. The insurer wants two certificates by 1 June"
+  money: {boards: 912, seam: 400, tea_and_cake: 100, chairs: 352, total: 1764}
+  chair_price: "Stays at 2.50"
+  big_jobs: {marlow: "Saturday 15 May, without the helpers", novak: "14 August", hollis: "21 August", reeve: "4 September"}
+  still_open: ["T-shirts for the helpers", "A second van (June)", "A party (ask Ines in September)", "The brochure's cover", "What an online calendar costs (somebody asks Owen)", "The landlord's loose step"]
+
 january_report:                       # lab/planted-errors
   date: "Monday 1 February 2027"
   confirmed: 13070
   bookings: "Twelve came in, one was cancelled (Brandt)"
   weddings_share_pct: 64
   planted: [cancelled, total, share, weekday, price, name, quote, no_source]
+
+hard_messages:                        # lecture 4.6, file 11-three-hard-messages.txt. All three came on Monday 1 March 2027
+  Ruth Amberley: "Her father's eightieth, Saturday 27 February: the small tent, 420, paid. Forty people, food for 380. From about one o'clock it dripped on the salmon. Nobody knows why yet: the seam that Kofi mended on 5 February, or tables pushed against the rolled-up side. Kofi looks on Tuesday 2 March. Money back: Ines decides, and nobody has asked her"
+  Nell Prior: "Head teacher, Marsh End Primary School. Wants the big tent for nothing on Saturday 19 June. The answer is no. Twenty chairs or a discount is only Luca's idea"
+  Gil Rowe: "Coombe Farm Shop, fourth year, always pays, always late. Invoice 2198, the Christmas market, 1,240, due on 15 January, two reminders. He pays by Friday 12 March, and there is no new booking before that. Wants the small tent on Saturday 27 March"
+
+tuesday_inbox:                        # lecture 4.7, file 10-tuesday-inbox.txt. Tuesday 2 March 2027, 08:40
+  Station Garage: "Pete. His 'tomorrow at ten', written on Monday evening, is Tuesday 2 March. Ring before nine"
+  Peg & Pole: "Invoice 2231, 1,860, due on Friday 12 March, to the OLD account. Of 60 pegs, 40 come on Wednesday 3 March and 20 on Monday 15 March, two days after the wedding"
+  Colin Harlow: "Wants to pay the 2,400 on the day, in cash. Against the rule: nothing goes on the van until that is paid"
+  heater_number_four: "88 for the weekend, held until Wednesday evening, 3 March"
+  R. Dacosta: "Thursday 4 March at four, somebody looks at the lawn"
+  six_enquiries: "Four still want a quote, two have gone to somebody else. Three new ones since Monday night"
+  council: "The new certificate is in, valid until 28 February 2028. Yes or no to the spring fair by Friday 12 March"
+  false_ines: "ines.tolliver.office@freemail.example. Not Ines"
+
+thursday_letters:                     # lecture 4.5, file 12-friendly-messages.txt. Thursday 4 March 2027
+  Jo and Sam Whitby: "Wedding on Saturday 10 July, the small tent. The day is kept for them until Wednesday 31 March"
+  Nora: "Fairweather Canvas, sews the side walls. The window wall for the Harlow wedding is ready on Wednesday 17 March, four days late"
+  Finn: "Saturday crew, on the van with Bram until the end of April. Seems to be leaving"
+  Mrs Ellery: "The lights failed at her party on Saturday 27 February"
+  Lark Telecom: "The old phone plan becomes 'Comfort' on 1 April. No price is given"
+  Marsh End Yard: "New surface. The gate is shut from Friday 19 March and opens on Monday 22 March"
+  Abi Novak: "Saturday 14 August, the small tent, 60 guests, deposit paid"
+  Lena: "Marsh End Library, Friday 9 April, 40 chairs. On 8 March it becomes 30 more (lab/who-said-yes)"
+  Marsh End Bowls Club: "Saturday 20 March, spring supper, 60 chairs by ten in the morning. Their first booking ever. Asha's 'It's their first time' on 8 March is about the same club, and the 12th of June"
+
+two_weeks_with_a_clock:               # lectures 11.1 and 11.2, page D07. Every minute here is an invented example
+  when: "By hand 8 to 12 March 2027, with the AI 15 to 19 March"
+  list_after_the_meeting: {by_hand: 25, asking: 3, checking: 6, saved: 16, times_a_month: 4}
+  the_weeks_figures: {by_hand: 40, asking: 6, checking: 14, saved: 20, times_a_month: 4}
+  answer_to_a_complaint: {by_hand: 20, asking: 4, checking: 20, saved: -4, state: "Average of three. Done by hand again, so it is not in the sum"}
+  saved_a_month: "144 minutes, 2.4 hours, from the first two jobs. It goes into complaints: R. Dacosta wrote on Tuesday 23 and Friday 26 February about tyre tracks on the lawn, and nobody answered (inbox, message 12). Somebody rang back on Monday 1 March (10-tuesday-inbox.txt, message 7). From now on the office answers a complaint within two working days, by hand"
+  mistake_caught: "15 March: the week's total was 100 too high. Found by adding up the sheet"
+  page_for_ines: "Monday 22 March 2027: a company account for Claude, two seats (the office, and Mei, who will time her own jobs), three months, 150 in all. On Monday 21 June they look again, and under two hours a month they stop. The better reason: the papers belong in the company's account. Her answer is not told"
+
+team_rules:                           # lecture 10.4, page D06
+  where: "On the kitchen wall beside the kettle, from Monday 8 March 2027. Read again on Monday 7 June"
+  account: "Claude. No company account yet, so names and account numbers come out first"
+  lines:
+    - "If it isn't ours to share, it stays out. Because somebody trusted us with a CV, and we nearly pasted it"
+    - "The year goes in the file's name, and the old file comes out. Because there were two price lists, 890 and 950, and no year on either"
+    - "Whoever checks a page gets its papers, too. Because of the January report"
+    - "Read down to the last line. Because underneath the list stood 'For you only (don't send)'"
+    - "Write the date, never 'today'. Because it was written on a Sunday evening and read on Monday"
+    - "Money or a deadline? Open the page yourself. Because page 6 says three months, and page 9 says six"
+    - "New bank details? Ring the number we've always had. Because they came on a Friday evening, to be paid the same day"
+    - "Say so the same day. The answer is thank you. Because a letter once left with a gap in it (the farmer's, lecture 4.6)"
+  came_off_again: "A second reason under line 1, 'a private message from one of us'. No name, but among seven people everybody would have worked out who"
+  not_on_the_wall: "Luca's ninth, 'Use AI responsibly': nothing went wrong, and nobody could see it on a Tuesday"
 
 rules:
   - "Everything is invented. The first time a file appears on screen, the scene says so"

@@ -235,6 +235,22 @@ python3 studio/tools/make.py --course build/lift/ai-for-pms --only 4.1     # voi
 - **What it is not.** A directed lecture (`episodes/agent-maths/`) still teaches better: there the pictures carry the argument. Use this for the ninety lectures that would otherwise stay slides.
 - The result goes to `build/lift/` and is not in git, because it can be made again. The lecture itself, and its sign-off, stay where they are.
 
+## What goes beside the videos (`practice.yaml`, `studio/tools/udemy.py`)
+
+Udemy's editor asks for much more than films: a line about every lecture, a quiz and an assignment per section, a course picture without words, messages, a promo.
+A course keeps the texts in `practice.yaml` and the plan in `course.yaml`. One command makes the sheet that James works from:
+
+```bash
+python3 studio/tools/udemy.py courses/claude-at-work --first      # the two-hour first edition; without --first the whole course
+```
+
+- `build/udemy/<course>[-first]/index.html` has every field in the order of Udemy's form, each with a copy button, its length and its limit, and a tick box that the browser remembers.
+  At the top stands what is still missing: signatures, films, an open slot.
+- `upload/` beside it holds the files in upload order, named with the numbers of that edition. They are links, so they cost no space.
+- The gate checks practice as strictly as a script (`python3 studio/tools/qc.py --course courses/<course>`): one right answer to each question, a reason for each option, and no
+  giveaway. If the right answer stands in the same place, or is the longest one, too often, it says so.
+- Course pictures are scenes like thumbnails: `courses/<course>/promo/thumbs.js`, drawn with `stills.mjs`. No words in them: Udemy refuses those.
+
 ## Vertical clips (9:16)
 
 A clip is its own small film of 30 to 50 seconds, never a cropped one. The pattern is `episodes/short-eight-mistakes/`, the recipe with all sizes is

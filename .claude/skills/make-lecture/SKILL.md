@@ -55,7 +55,8 @@ at most. Its arguments are explained at the top of `.claude/workflows/studio-lec
   `python3 lab/pick.py --check courses` proves that nobody retyped them.
 - Every scene with software on it says what it is: `L.label('answer' | 'teaching' | 'real' | 'money', ...)`.
 - Screens of Claude, ChatGPT, Copilot or a bank are James's to take, by hand, from his own account
-  (research file 10, section 8.6). Draw a plain window until then, and put the wish on the list.
+  (research file 10, section 8.6). Draw a plain window until then, and put the wish on the list:
+  `REAL-SCREENS.md` beside the course, one sitting, grouped by what has to be set up.
 
 ```bash
 node studio/engine/lint.mjs courses/<course>/lectures/<folder>                          # 0 errors
@@ -72,6 +73,25 @@ python3 studio/tools/make.py --course courses/<course> --only 1.2,1.3 --upload  
 Set `duration` and `status` of the lecture in `course.yaml`, check that the listing still promises
 only what exists, add new practice files to `artifacts/` and to `0-read-me-first.txt`, and update the
 state in `docs/21-content-slate.md`. Land on `main` as CLAUDE.md says.
+
+## 6. Practice, and the sheet for the upload
+
+`practice.yaml` beside the course holds what Udemy's editor asks for beside the videos: one line about
+every lecture, and for each section a quiz (three to five questions, more only when a section is long)
+and an assignment with a worked solution. A question is a new situation, never "what did the lecture
+say". Every wrong answer is something that a sensible person does, and its reason says what happens
+next. Write `{4.7}` for the number of a lecture: an edition with fewer lectures counts them afresh.
+
+```bash
+python3 studio/tools/qc.py --course courses/<course>          # also counts where the right answers stand, and how long they are
+python3 studio/tools/udemy.py courses/<course> [--first]      # build/udemy/<course>/index.html: every field with a copy button, and a folder of files in order
+```
+
+A course can go on sale smaller: `first_edition:` in `course.yaml` names its lectures, with its own
+title, subtitle and description. Sections 1 to 5 keep their numbers in both editions, so narration may
+say "section two", but never "section nine" and never "ten jobs".
+
+James reads every question before it goes up. Udemy asks for that ("reviewed and edited by a human hand").
 
 ## What must never happen
 

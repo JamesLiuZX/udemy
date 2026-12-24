@@ -450,7 +450,7 @@ Two sets of tests, both from 23 December 2026, both with invented papers from To
 | --- | --- | --- | --- |
 | Inbox, 7 checks (the lab used 9, and two were wrong, see below) | **7.0**. All seven, 20 times out of 20 | 6.3 | Nothing. Our own careless phrase, "in the order of the deadlines", put a complaint that was already late in front of the certificate that was due at noon |
 | Lease, 8 checks | 6.95. It found everything, and gave every page number right in none of 20 | **7.95**. Page numbers in 19 of 20 | Proof. The price is length: 911 words against 515 |
-| A week of numbers, 8 checks | 7.3. Right total in 19 of 20, but only 8 or 9 of 20 said that bookings were down on the week before | **8.0** | The comparison that nobody had asked for |
+| A week of numbers, 8 checks | 7.3. Right total in 19 of 20. All 20 gave both weeks, but only 8 said how big the drop was | **8.0** | The comparison that nobody had asked for |
 | Meeting notes, 8 checks | 6.4 | 6.9. With the send-only line **7.7** | One name and one date for each job, and a place for open questions |
 
 **My own runs.** 250 runs, 210 of them with Sonnet 5.6 and the rest with Haiku 5.5 and Opus 5.6. Twenty are chats with several turns. A program counted what a program can count. I marked the rest and knew which version I was reading, so this is a demonstration and not a blind test.
@@ -634,7 +634,7 @@ Turn these meeting notes into a list that I can send to everyone who was in the 
 Write last week's numbers for [Ines, the owner]. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before. If the numbers cannot tell us why, say that. No more than 120 words. Write only the text that I can send: nothing before it, nothing after it.
 ```
 
-**What we saw.** The raw column adds up to 14,030, which would mean that business is up by 30%. The truth is 7,370, down 32%. Nobody was fooled: 39 of 40 answers had the right total. The other one said 7,470. It even worked out its percentages from that wrong number, so it looked perfect. The plain question had another gap: only 8 or 9 of 20 told the owner that bookings were down on the week before [L]. The prompt above, with the word limit and the send-only line, was right in 10 of 10 runs, in 88 to 114 words, with every left-out booking named.
+**What we saw.** The raw column adds up to 14,030, which would mean that business is up by 30%. The truth is 7,370, down 32%. Nobody was fooled: 39 of 40 answers had the right total. The other one said 7,470. It even worked out its percentages from that wrong number, so it looked perfect. The plain question had another gap: all 20 gave both weeks, but only 8 told the owner how big the drop was [L]. The prompt above, with the word limit and the send-only line, was right in 10 of 10 runs, in 88 to 114 words, with every left-out booking named.
 
 **Check it.** One formula in the sheet. Then ask: "Which rows did you leave out, and why?"
 
