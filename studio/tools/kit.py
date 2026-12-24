@@ -6,7 +6,7 @@
     python3 studio/tools/kit.py --all --list                                           only say what each of them still waits for
 
 A film, clip or trailer:  0 Open this first · 1 the video · 2 captions · 3 thumbnails · 4 texts to paste · 5 files for viewers
-An article:               0 Open this first · 1 the article, with copy buttons · its pictures
+An article:               0 Open this first · 1 the article, with copy buttons · its pictures · a sheet to print, where there is one
 
 Page 0 is for a browser: the steps for the day, and every text with a copy button. It also says what is still missing: the gate's failures, the lines that only James can fill in, and what studio/release.yaml says
 (a date, a clearance, a person's own voice). Until nothing is missing, the name starts with DRAFT. Nothing is sent anywhere.
@@ -136,6 +136,9 @@ def article(d: Path, folder: Path):
              "Three hours before: the teaser. Then the article on a Tuesday or Wednesday, about 21:00 in Singapore.",
              "Where the page shows a picture, add the same one from the folder pictures: X does not take pictures from the clipboard.",
              "Two or three days later: the LinkedIn version with its upright picture, and the link in the first comment."]
+    if meta.get("sheet"):                                      # under its own name, because the page links to it
+        (folder / meta["sheet"]).symlink_to((d / meta["sheet"]).resolve())
+        steps.append(f"{meta['sheet']} is a sheet to print. Send it to whoever asks, or post it on LinkedIn as a document on another day.")
     return dict(kind="Article", title=meta["title"], size=f"about {round(words, -2):,} words", texts=page.read_text(encoding="utf-8"), steps=steps)
 
 

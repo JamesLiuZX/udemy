@@ -46,6 +46,7 @@ The workflow `studio-articles` does all four steps; its arguments are explained 
    bars start at zero. Text 72 px or more in the finished picture. A cover is one drawn object without words.
 4. Look at the pictures at 340 px wide, which is a phone, and repair what fails. One figure is upright
    (`figures-tall.js`, 4:5): it goes out with the LinkedIn version. Name it in the front matter: `portrait: fig-<name>`.
+   When the piece holds something to copy, a page to print is worth an hour: `sheet: <file>.pdf` in the front matter, made by a script in the folder (example: `articles/ten-sentences/poster.mjs`).
 
 ## 4. What must hold
 

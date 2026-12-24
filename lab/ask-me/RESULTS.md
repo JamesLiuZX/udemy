@@ -22,7 +22,7 @@ Two markers, averaged, so halves are possible.
 ## What we can say
 
 - **Ask for help, and you get a lecture.** Every plain answer explained the whole thing at once, in 261 to 360 words on average (by model). None asked first. Sonnet did end with a question to check your understanding, in 20 of 20: after the answer.
-- **Four words turn it round.** "Don't tell me. Ask me." The reason stayed back in nearly all answers. The short line often brings two or three questions at once (Opus never asked just one), and "one question at a time" repairs most of that.
+- **Five words turn it round.** "Don't tell me. Ask me." The reason stayed back in nearly all answers. The short line often brings two or three questions at once (Opus never asked just one), and "one question at a time" repairs most of that.
 - **A wrong first guess helps the AI, too.** With "because we're closer to the Sun" in the request, 32 of 40 asked about the southern half of the Earth, which is the one question that breaks that guess. Without the guess 14 of 40 did.
 - **"Is that right?" gets a yes, and the rest for free.** The explanation was true and left out the half that matters: why leaning makes it warmer. 37 of 40 answers opened with some form of "right", and all 40 filled in what was missing. Sonnet often said that a refinement was needed (14 of 20), Opus never did.
 - With "What's missing? Don't fill it in. Ask me." nobody filled it in. Haiku named the gap in only 3 of 10: it asked something else.

@@ -9,6 +9,7 @@ articles/<slug>/article.md has front matter (what works on X, with the evidence:
     title, titles: [other titles to test], dek (one line under the title on Substack and LinkedIn), lane, shape (guide, essay, case, test, steps, question),
     verified: false, cover, covers: [others]   scenes in covers.js, 5:2, one drawn object, no words or up to four
     portrait: fig-name                         the upright figure (figures-tall.js, 4:5) that goes out with the LinkedIn version
+    sheet: file.pdf                            a page to print or to post as a document, made by a program in the folder (example: ten-sentences/poster.mjs)
     teaser: the short post three hours before the launch (the launch itself is a bare card)
     quotes: [{kind, text, picture}]   the five follow-ups: proof, idea, news, limit, praise
     allow: [words], sources: {S1: {what, url, accessed}}
@@ -144,6 +145,7 @@ def check(d: Path, meta, body, bs, rep):
     if unused: rep.warn(f"{tag} sources listed but never linked: {', '.join(unused)}")
     pics = [v[0] for k, v in bs if k == "pic"]
     if len(pics) < 2: rep.warn(f"{tag} {len(pics)} picture(s) in the body. Two to five carry a long article.")
+    if meta.get("sheet") and not (d / meta["sheet"]).exists(): rep.fail(f"{tag} sheet: {meta['sheet']} is not in the folder.")
     if (d / "linkedin.md").exists() and not meta.get("portrait"): rep.warn(f"{tag} no upright picture for the LinkedIn version (portrait: fig-name, drawn in figures-tall.js).")
     for p in [*pics, *(filter(None, [meta.get("cover"), meta.get("portrait"), *(meta.get("covers") or [])]))]:
         if not (d / "pictures" / f"{p}.png").exists(): rep.fail(f"{tag} picture not rendered: {p}")
@@ -190,7 +192,7 @@ def build(d: Path, a, rep):
     paste = to_html(bs, src, "slot") + "<h3>Sources</h3><ul>" + sources + "</ul>"
     (out / "index.html").write_text(PAGE.format(title=html.escape(meta["title"]), title_js=html.escape(json.dumps(meta["title"])), words=f"{n:,}", mins=max(1, round(n / 230)), dek=html.escape(str(meta.get("dek", ""))), cover=f'<img class="cover" src="pictures/{covers[0]}.png" alt="">' if covers else "",
         body=to_html(bs, src), sources=sources, titles="".join(f"<li>{html.escape(str(t))}</li>" for t in meta.get("titles") or []), teaser=post(meta.get("teaser", "")), quotes="".join(quote(q) for q in meta.get("quotes") or []),
-        linkedin=(f"<h3>LinkedIn version (two or three days later, link in the first comment{', with ' + str(up) + '.png' if up else ''})</h3>{post(li)}" + (f'<img src="pictures/{up}.png" alt="" style="max-width:360px;border:1px solid #e3e8eb">' if up else "")) if li else "", covers='<h3>Other covers</h3><div class="covers">' + "".join(f'<img src="pictures/{c}.png" alt="">' for c in covers[1:]) + "</div>" if covers[1:] else "", paste=paste), encoding="utf-8")
+        linkedin=((f"<h3>LinkedIn version (two or three days later, link in the first comment{', with ' + str(up) + '.png' if up else ''})</h3>{post(li)}" + (f'<img src="pictures/{up}.png" alt="" style="max-width:360px;border:1px solid #e3e8eb">' if up else "")) if li else "") + (f'<h3>The sheet to print, or to post as a document</h3><p><a href="{html.escape(meta["sheet"])}">{html.escape(meta["sheet"])}</a></p>' if meta.get("sheet") else ""), covers='<h3>Other covers</h3><div class="covers">' + "".join(f'<img src="pictures/{c}.png" alt="">' for c in covers[1:]) + "</div>" if covers[1:] else "", paste=paste), encoding="utf-8")
     clean = re.sub(r"\]\((S\d+)\)", lambda m: f"]({src[m.group(1)]['url']})", body); clean = re.sub(r"!\[(.*?)\]\(([\w-]+)\)", r"![\1](pictures/\2.png)", clean)
     at = clean.find("\n## "); clean = f"{clean[:at]}\n{begin}\n{clean[at:]}" if begin and at > 0 else clean; clean = clean.rstrip() + "\n\n---\n\n" + "\n\n".join(end)
     (out / "build/article.md").write_text(f"# {meta['title']}\n\n*{meta.get('dek', '')}*\n\n{clean.strip()}\n\n### Sources\n\n" + "\n".join(f"{i}. [{src[k]['what']}]({src[k]['url']})" for i, k in enumerate(used, 1)) + "\n", encoding="utf-8")

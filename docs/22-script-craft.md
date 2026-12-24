@@ -133,6 +133,9 @@ Our gate checks form. It cannot tell whether a sentence is true. James's other p
 - an old count called new, or an older version of the page
 - the interest left out: who counted, and what they sell
 - the biggest reason to doubt it left out. Name the best one yourself, before a sceptic does
+- a sentence recommended where **another test of ours** shows that it fails. Before you print a line to copy, look for it in every `lab/*/jobs.json` and `RESULTS.md`, not only in the test that the piece is about
+- rows added up until they suit the story (92 of 100 against 25 of 100, with the four rows in between left out). Compare the plain row with one other row
+- the price left out: what else changed when the count got better? Read three answers of the better row from top to bottom
 
 Then read it once more as somebody who runs a shop: which word would they have to look up, and what do they do on Monday?
 

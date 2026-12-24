@@ -134,7 +134,7 @@ decks:
   - {id: three-lines, name: "Learn anything with AI: three lines and an orange", note: "A team session of 30 minutes in real PowerPoint: 18 slides you can edit, and a real orange, a skewer and a torch in your hands. The room works for 14 of the 30 minutes. Notes with a running clock. Needs nobody's permission", file: decks/learn-with-ai/three-lines-and-an-orange.pptx}
   - {id: token-owner, name: "You bought a token. What do you own?", note: "A talk of 30 minutes in real PowerPoint: 18 slides you can edit, a sorting game with five cards for the room, notes with timings. Needs clearance before anybody outside sees it", file: decks/token-owner/what-do-you-own.pptx}
 
-articles: [take-the-longest-answer, fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
+articles: [ten-sentences, take-the-longest-answer, fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
 
 todo:
   - {what: "Get the first article out", why: "The three steps at the top of this page: read “Eight hidden mistakes”, write your lines, paste them into a chat with Claude Code. Text and pictures come back ready to post. It needs no recording and no letter.", when: "Any day", time: "15 minutes"}

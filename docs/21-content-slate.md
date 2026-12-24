@@ -152,6 +152,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
 | **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
 | **A11** | Always take the longest answer | AI and learning | 60 quizzes that an AI wrote, counted: the longest of four answers was right in 51.5% of 600 questions | F6 |
+| **A12** | Ten sentences that fix AI answers, and five that don't | AI at work | Ten mistakes, each counted before and after one added sentence, and five popular lines that did nothing. The sheet to print: `first-aid-for-ai-answers.pdf` | F4, the deck `one-line-workshop` |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 
@@ -166,11 +167,11 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | 4 January 2027 | F3, interviews | A9, pay rise | People change jobs and talk about pay. Colorado's right to a human review starts on 1 January |
 | 11 January | F6, learn anything | A11, the longest answer | New-year plans to learn something. Both need nobody's permission |
 | 18 January | F1, index funds | A2, coins | New-year money plans. Only when it is cleared, and in James's own voice |
-| 25 January | F4, Claude at work | A8, planted mistakes | The shop window for C1 |
+| 25 January | F4, Claude at work | A8, planted mistakes, or A12, ten sentences | The shop window for C1. Both articles need nobody's permission |
 | 1 February | none | A7, interview scores | |
 | 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
 | 15 February | F2, Apple register | A3, tokenised stock | Only when it is cleared |
-| After that | Reserves | A4, A5, A6, A10 | A5 (boss and chats) is ready for any week that falls out |
+| After that | Reserves | A4, A5, A6, A10, A12 | A5 (boss and chats) and A12 (ten sentences) are ready for any week that falls out |
 
 **One calendar with "Would You Let AI ____?"** (the sister site, https://jamesliuzx.github.io/linkedin-operator-notes/). It posts on LinkedIn on Monday, Wednesday and
 Friday at most, and three posts a week are enough for one person's readers. So a piece from here takes one of those days, usually Wednesday, and never adds a fourth. Links go from

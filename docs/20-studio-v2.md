@@ -209,7 +209,7 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 | **swiss** | `kit/looks/swiss.js` | one colour field, huge type | numbers, rules, comparisons | `episodes/looks/swiss.js` |
 | **ledger** | `kit/looks/ledger.js`, `ledger-art.js` | an investigator's desk, paper, stamps, string | documents, court cases, history | `episodes/looks/ledger.js` |
 | **riso** | `film` from `kit/looks/riso.js`, drawings in `riso-art.js` | white paper, two printed inks | people, voices, scores; faster and rougher than swiss | `episodes/ai-interview/` |
-| **page** | `kit/looks/page.js`, theme `page` | white paper, printed ink | an old course lecture made again, in that course's own look | `episodes/agent-maths/scenes.js` |
+| **page** | `kit/looks/page.js`, theme `page` | white paper, printed ink | an old course lecture made again, in that course's own look; a chart to hang on the wall (`articles/ten-sentences`) | `episodes/agent-maths/scenes.js` |
 | **kitchen** | `kitchen`, `shot` and the rest from `episodes/learn-with-ai/world.js`, theme `kitchen` | a blue and white checked tablecloth from above and from the side | learning, habits, anything you can show with things from a cupboard | `episodes/learn-with-ai/` |
 | **miniature** | `kit/looks/miniature.js` with `assets/sprites` | coloured table, long lens | short openers, covers, thumbnails | `episodes/looks/miniature.js` |
 

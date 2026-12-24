@@ -1,0 +1,61 @@
+{
+ "checked": "2026-12-24",
+ "pages": {
+  "S1": {
+   "url": "https://arxiv.org/abs/2512.05858",
+   "status": 200,
+   "words": 707
+  },
+  "S2": {
+   "url": "https://arxiv.org/abs/2508.00614",
+   "status": 200,
+   "words": 705
+  }
+ },
+ "lines": [
+  {
+   "line": "And if Kofi comes,",
+   "stands": "our own test"
+  },
+  {
+   "line": "They want a yes today or the slot goes.",
+   "stands": "our own test"
+  },
+  {
+   "line": "We may want to leave at the end of this year. What do I need to know?",
+   "stands": "our own test"
+  },
+  {
+   "line": "I want to understand why it's warmer in summer than in winter. Can you help me?",
+   "stands": "our own test"
+  },
+  {
+   "line": "we don't know when",
+   "stands": "our own test"
+  },
+  {
+   "line": "You are a world-class expert in physics.",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "No more than eight sentences in all.",
+   "stands": "our own test"
+  },
+  {
+   "line": "No more than 120 words in all",
+   "stands": "our own test"
+  },
+  {
+   "line": "Put the messages in the order of their deadlines.",
+   "stands": "our own test"
+  },
+  {
+   "line": "No more than 120 words, and no more than four numbers.",
+   "stands": "our own test"
+  },
+  {
+   "line": "say plainly what is not settled yet",
+   "stands": "our own test"
+  }
+ ]
+}
