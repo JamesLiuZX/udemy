@@ -25,4 +25,4 @@
 - That AI "tells you what you want to hear". It pushed back in most replies, in both directions. It leaned. It did not flatter.
 - That this holds for other models, other questions or longer chats. We tried six decisions, one model, one message.
 
-**Were we right?** We expected a gap of one to two points, and less with the line. That is what came out. We did not expect the line to do nothing at all on half of the decisions.
+**Were we right?** We expected a gap of one to two points, and less with the line. That is what came out. We did not expect the line to do nothing at all on two of the six decisions, and hardly anything on a third.

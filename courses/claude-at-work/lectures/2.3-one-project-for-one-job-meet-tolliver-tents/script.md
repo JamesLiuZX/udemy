@@ -1,6 +1,6 @@
 ---
 id: "2.3"
-title: "One project for one job: meet Tolliver Tents"
+title: "One project for one company: meet Tolliver Tents"
 verified: false
 duration_target: 4
 fps: 30

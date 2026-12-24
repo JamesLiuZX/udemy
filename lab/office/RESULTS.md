@@ -10,8 +10,8 @@ The two markers agreed on 99.6% of the marks. Every answer is in `runs.jsonl`.
 | Job | Plain question | Brief | What made the difference |
 | --- | --- | --- | --- |
 | Inbox, 9 checks | **9.0**, full marks 20 of 20 | 8.3, full marks 6 of 20 | The brief asked for "the order of the deadlines". So a complaint that was already overdue came first, and the certificate that was due at noon came second |
-| A week of numbers, 8 checks | 7.3, full marks 7 of 20 | **8.0**, full marks 20 of 20 | The plain one had the right total in 19 of 20, but only 8 or 9 of 20 said that bookings were down on the week before |
-| Lease, 8 checks | 6.95, full marks 0 of 20 | **7.95**, full marks 19 of 20 | Everything was found either way. Right page numbers: 1 of 20 against 19 of 20. The brief's answer is almost twice as long (911 words against 515) |
+| A week of numbers, 8 checks | 7.3, full marks 7 of 20 | **8.0**, full marks 20 of 20 | The plain one had the right total in 19 of 20, and all 20 gave both weeks, but only 8 of 20 said how big the drop was (counted again by hand, 24 December 2026) |
+| Lease, 8 checks | 6.95, full marks 0 of 20 | **7.95**, full marks 19 of 20 | Everything was found either way. Right page numbers for every answer: none of 20 against 19 of 20 (three plain answers name one page each, counted again by hand). The brief's answer is almost twice as long (911 words against 515) |
 | Meeting notes, 8 checks | 6.4 | **6.9** | See below |
 
 An answer took about 20 seconds (notes, numbers), 24 to 35 (inbox) and 31 to 44 (lease).
@@ -29,13 +29,13 @@ One sentence at the end of the request stopped it: "Write only the text that I c
 | --- | --- | --- | --- | --- |
 | The private matter is in the answer | 20 | **0** | 20 | **0** |
 | Asks which "next Friday" is meant | 20 | 2 | 20 | 20 |
-| Holds something that nobody said (a date, a job) | 13 | 9 | 3 | 7 |
+| A date beside the heater that nobody gave | 13 | 5 | 0 | 0 |
 | Score, of 8 | 6.4 | 6.7 | 6.9 | **7.7** |
 
 **The sentence has a price.** With the plain question, the useful remarks went as well: the question about Friday used to stand in that part for the sender. The brief keeps it, because it gives open questions
 a place of their own ("put it under 'Still open' and ask"). So: tell it where the questions go, or ask for them in a second message.
 
-"Holds something" counts an answer if at least one of the two markers found something. Nearly all of it is small and sensible: "ask the council about parking, before Saturday the 13th". Nobody had said "before the 13th".
+The heater row is a count by hand, made on 24 December 2026: 13 of the 20 plain lists give the heater the deadline "before Saturday 13 March". That is sensible, because the wedding is on that day, but nobody in the notes had said it. Two more say "needed before 13 March", which is fair. An earlier version of this table had a wider row here, "holds something that nobody said" (13, 9, 3, 7). We took it out, because the markers had also counted the name of our invented company in a heading.
 
 ## What we can say
 

@@ -226,7 +226,7 @@ def load(path) -> tuple:
         opts = yaml.safe_load(hm.group(2)) if hm.group(2) else {}
         notes = [l[1:].strip() for l in rest.splitlines() if l.strip().startswith(">")]
         spoken = "\n".join(l for l in rest.splitlines() if not l.strip().startswith((">", "<!--")))
-        segs, first = [], True
+        segs, first, gap = [], True, 0.0
         for p in re.split(r"\n\s*\n", spoken.strip()):
             p = " ".join(p.split())
             if not p:
@@ -246,6 +246,8 @@ def load(path) -> tuple:
                     if cues: segs.append(Segment([], cues, gap)); gap = 0.0
                     continue
                 segs.append(Segment(toks, cues, gap, who)); gap = 0.0; first = False
+        if segs and gap:           # a pause at the very end of a scene has no words after it: it makes the tail longer
+            opts = {**(opts or {}), "tail": round(float((opts or {}).get("tail", 0.45)) + gap, 3)}
         scenes.append(SceneText(hm.group(1), opts or {}, segs, notes))
     ids = [s.id for s in scenes]
     dup = {i for i in ids if ids.count(i) > 1}

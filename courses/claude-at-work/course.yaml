@@ -126,7 +126,7 @@ sections:
     lectures:
       - {id: "2.1", title: "Setup: what you need and what it costs", duration: 4}
       - {id: "2.2", title: "Four settings to check before you paste anything", duration: 4}
-      - {id: "2.3", title: "One project for one job: meet Tolliver Tents", duration: 4}
+      - {id: "2.3", title: "One project for one company: meet Tolliver Tents", duration: 4}
       - {id: "2.4", title: "The same steps in ChatGPT, Copilot and Gemini", duration: 4}
   - id: 3
     title: "The Brief"

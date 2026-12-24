@@ -7,7 +7,7 @@ fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Osman, Dana]
-downloads: ["5-coffee-machine.txt", "6-project-chat.txt"]
+downloads: ["5-coffee-machine.txt", "6-project-chat.txt", "request-3.txt"]
 sources:
   T1: {what: "Our own test, 23 December 2026: five ways to ask for a short reply, 15 runs each. Average words: no limit 154, eight sentences 147, one phone screen 132, 120 words 112 (14 of 15 kept it), and 120 words with the order to count, cut and count again 107 (15 of 15)", where: "lab/short/RESULTS.md, lab/short/arms.json", accessed: 2026-12-23}
   T2: {what: "Our own test, 23 December 2026: an update for a manager, 20 runs a version, nine points on the sheet. The budget sum was in 19 of 20 plain answers, in 9 with all six lines, in 20 with two of the six, in 18 with those two and the line about what must stay. Of the 11 without the sum, five say that the money may not reach, four put the two amounts side by side, two only ask which budget pays. What Dana must decide, and by when, in the first two sentences: 11 with two lines, 15 or 16 with three. Scores: plain 7.0, six lines 6.3, two lines 7.4, three lines 8.1", where: "lab/one-line/RESULTS.md, lab/one-line/runs.jsonl, lab/one-line/results.json", accessed: 2026-12-23}

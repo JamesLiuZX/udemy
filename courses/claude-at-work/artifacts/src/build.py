@@ -34,7 +34,11 @@ THE PAPERS
 8-january-sources.txt               The papers that the report was made from. Lecture 10.1
 
 THE REQUESTS
-request-1.txt, request-2.txt, request-7.txt, request-10.txt
+request-1.txt    The meeting notes. Lecture 1.1
+request-2.txt    The same, with the sentence that keeps private lines out. Lecture 1.2
+request-3.txt    The short update for Dana, with the two things that must stay. Lecture 3.4
+request-7.txt    The lease, in four parts. Lecture 7.1
+request-10.txt   The check of the report. Lecture 10.1
 The words from the lectures, so that you don't have to type them.
 
 TWO WARNINGS
@@ -71,6 +75,7 @@ def papers():
         "8-january-sources.txt": lab_text("planted-errors/sources.md"),
         "request-1.txt": opening + "\n\n" + j["notes"]["brief"].strip() + "\n",
         "request-2.txt": opening + "\n\n" + j["notes"]["brief_ready"].strip() + "\n",
+        "request-3.txt": " ".join([tasks["update"]["ask"], tasks["update"]["lines"]["decision"], tasks["update"]["lines"]["shape"], "Whatever you leave out, keep two things: the date, and what this does to the money."]) + "\n\nWrite only the finished text, ready to send.\n",
         "request-7.txt": j["lease"]["brief"].strip() + "\n",
         "request-10.txt": "Check this report for mistakes before I send it. For every mistake, tell me what the report says, what it should say, and which source says so.\n",
     }

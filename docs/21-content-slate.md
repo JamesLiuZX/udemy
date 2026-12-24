@@ -42,11 +42,11 @@ One film, one object, one worked example in the middle. Nine to fifteen minutes.
 
 | # | Film | The object | What only we have | Length | State |
 | --- | --- | --- | --- | --- | --- |
-| **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 9 to 10 min | Script done |
-| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | Script done. Employer approval first |
-| **F3** | **AI interviews, scored** | A scorecard | 360 scored answers. The same facts, told five ways | 10 to 12 min | Script done |
-| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11 to 12 min | Script done |
-| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 10 to 12 min | Script done |
+| **F1** | **Index funds, with fifty coins** | A jar of coins | Our coin experiment, repeated 2,000 times: the best of fifty is lucky, and loses the year after | 8 min | Finished, in a draft voice |
+| **F2** | **Your name isn't on your Apple shares** | A paper register with one strange name | The real register, the vault, and the court case where more shares were claimed than existed | 9 to 10 min | In production. Employer approval first |
+| **F3** | **AI interviews, scored** | A scorecard | 360 scored answers. One story, told nine ways | 12 to 13 min | In production |
+| **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 12 to 13 min | In production |
+| **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 11 to 12 min | In production |
 
 **Reserves:** a stablecoin followed for one dollar's life. The workers who were dismissed over AI, and what the judges said. The largest stablecoin collapse, told through one kitchen table.
 
@@ -87,8 +87,8 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
 | **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, 6.4 h | Plan done. First three sections in production |
-| **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 5 to 6 h | Outline |
-| **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 5 h | Outline |
+| **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
+| **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
 | **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
 
 **Names.** Anthropic asks people not to put its product names into the names of courses without asking. The letter to ask is ready in file 15, section 6.4. Until it answers, C1 can go out as
@@ -108,16 +108,16 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 
 | # | Article | Lane | What only we have | Sister piece |
 | --- | --- | --- | --- | --- |
-| **A1** | How to connect Claude to Interactive Brokers, and where to stop | Investing | The permission ladder, the 13 tools to switch off, both agreements read | F5 |
-| **A2** | We flipped this coin for a year. It made 44% | Investing | Our 2,000 coin rooms | F1 |
+| **A1** | Connecting Claude to Interactive Brokers, and where to stop | Investing | The permission ladder, the 13 tools to switch off, both agreements read | F5 |
+| **A2** | This flipped coin made 44% in a year | Investing | Our 2,000 coin rooms | F1 |
 | **A3** | You bought a tokenised stock. What do you own? | Crypto | Four boxes, five terms of service, read at source | F2 |
 | **A4** | Don't tell your AI what you're hoping for | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
-| **A6** | Fired for using AI: what the judges said | AI and work | Eight rulings, read at the courts' own pages, side by side | Reserve film |
-| **A7** | Same person, same job: 90 points or 36 | Career | 360 scored interview answers | F3 |
+| **A6** | Fired for using AI: what eight cases show | AI and work | Eight rulings, read at the courts' own pages, side by side | Reserve film |
+| **A7** | Same person, same interview: 90 points or 36 | Career | 360 scored interview answers | F3 |
 | **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
-| **A10** | Two index funds, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
+| **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 
@@ -151,7 +151,7 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | `ai-ugc-ads` | Park it | The tools change monthly, and the lane is full of income promises |
 
 The upgrade is not a second production. The new engine reads the same kind of script, so a lecture is rewritten once, for the ear, and gets pictures instead of slides. One lecture has been
-taken through the whole way as proof; see `docs/20-studio-v2.md`.
+taken through the whole way as proof: `episodes/agent-maths/`, made from lecture 1.4 of `ai-agents-for-work`.
 
 ---
 
