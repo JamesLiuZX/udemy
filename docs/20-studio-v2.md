@@ -53,7 +53,7 @@ with `--draft`, `--until voice|lint|mix|render`). The script gate is `python3 st
 sources, the sign-off. `python3 studio/tools/publish.py episodes/<slug>` writes `build/upload.md`: title options, description, chapters, sources and a list of
 what is still missing. `python3 studio/tools/article.py articles/<slug> --check` is the gate for articles, `--pictures` draws their figures and covers.
 `python3 studio/tools/kit.py <folder> [more]` (or `--all`) puts everything for the day of release into one numbered folder and one zip under `build/kits/`: the video, the captions,
-the thumbnails, the texts to paste and a first page that says what is still missing. `--all --list` prints only that. Dates and clearances stand in `studio/release.yaml`.
+the thumbnails, the texts to paste and a first page for the browser, with copy buttons and everything that is still missing. `--all --list` prints only that. Dates and clearances stand in `studio/release.yaml`.
 
 Fast camera moves and the `push` and `zoom` transitions get motion blur by themselves in a full render (not in drafts or stills).
 For anything else that flies across the frame, ask for it: `s.blur('spoken phrase', 0.5)`.

@@ -5,15 +5,15 @@
     python3 studio/tools/kit.py --all                                                  every film, clip, trailer and article that exists
     python3 studio/tools/kit.py --all --list                                           only say what each of them still waits for
 
-A film, clip or trailer:  0 Read me first · 1 the video · 2 captions · 3 thumbnails · 4 texts to paste · 5 files for viewers
-An article:               0 Read me first · 1 the article, with copy buttons · its pictures
+A film, clip or trailer:  0 Open this first · 1 the video · 2 captions · 3 thumbnails · 4 texts to paste · 5 files for viewers
+An article:               0 Open this first · 1 the article, with copy buttons · its pictures
 
-The first page says what is still missing: the gate's failures, the lines that only James can fill in, and what studio/release.yaml says
+Page 0 is for a browser: the steps for the day, and every text with a copy button. It also says what is still missing: the gate's failures, the lines that only James can fill in, and what studio/release.yaml says
 (a date, a clearance, a person's own voice). Until nothing is missing, the name starts with DRAFT. Nothing is sent anywhere.
 """
 from __future__ import annotations
 
-import argparse, json, re, shutil, subprocess, sys, zipfile
+import argparse, html, json, re, shutil, subprocess, sys, zipfile
 from datetime import date
 from pathlib import Path
 
@@ -45,7 +45,7 @@ def waits(d: Path, fails, texts):
     if any("verified: false" in f for f in fails):
         out.append(("your signature", 'Your signature. Watch or read it, then tell Claude: "I stand behind it." Nobody else may set that mark.'))
     if slots:
-        out.append((f"{len(slots)} line{'s' if len(slots) > 1 else ''} from you", "Lines that only you can fill in (studio/channel.yaml, or just say them to Claude):\n" + "\n".join(f"     . {s}" for s in slots)))
+        out.append((f"{len(slots)} line{'s' if len(slots) > 1 else ''} from you", "Lines that only you can fill in (studio/channel.yaml, or just say them to Claude):\n" + "\n".join(f"\u2022 {s}" for s in slots)))
     if r.get("clearance"):
         out.append(("a clearance", "A written clearance. The reasons and the letter are in your private repository." + (f" Here: {r['why']}." if r.get("why") and not r.get("not_before") else "")))
     if r.get("own_voice"):
@@ -55,6 +55,41 @@ def waits(d: Path, fails, texts):
     rest = [f for f in fails if "verified: false" not in f and "INSTRUCTOR-INPUT" not in f and "open slot" not in f]
     out += [("a repair", f"To repair: {f}") for f in rest]
     return out
+
+
+def paste(texts):
+    """The pieces of build/upload.md that somebody pastes: [(heading, text)], and the boxes to tick on YouTube."""
+    part = lambda name: (re.search(rf"^## {name}[^\n]*\n(.*?)(?=^## |\Z)", texts, re.S | re.M) or [0, ""])[1]
+    block = lambda name: (re.search(r"```\n(.*?)\n```", part(name), re.S) or [0, ""])[1]
+    titles = [re.sub(r" \(\d+ characters\)$", "", x) for x in re.findall(r"^- (.+)$", part("Titles to test"), re.M)]
+    out = [(f"Title {i}" if len(titles) > 1 else "Title", x) for i, x in enumerate(titles, 1)] + [("Description", block("Description")), ("Pinned comment", block("Pinned comment"))]
+    return [x for x in out if x[1]], [x.replace("**", "") for x in re.findall(r"^- \[ \] (.+)$", part("On YouTube's upload page"), re.M)]
+
+
+STYLE = """*{box-sizing:border-box}body{margin:0;background:#fff;color:#14181c;font:18px/1.5 "Public Sans",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}main{max-width:820px;margin:0 auto;padding:34px 20px 90px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}h2{font-size:22px;margin:40px 0 12px;border-top:3px solid #14181c;padding-top:16px}.sub{color:#536471;margin:0}ol{padding-left:26px;margin:0}li{margin:0 0 9px;white-space:pre-line}
+.open{border:2px solid #b3261e;padding:16px 20px 10px;margin:26px 0 0}.open h2{border:0;margin:0 0 10px;padding:0;color:#b3261e}.ready{border-color:#1c7a4a}.ready h2{color:#1c7a4a}
+.t{position:relative;margin:0 0 14px}.t b{display:block;font-size:15px;color:#536471;font-weight:600;margin:0 0 4px}.t pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 inherit;font-family:inherit;border:1px solid #cfd9de;padding:14px 100px 14px 16px;max-height:420px;overflow:auto}
+button{position:absolute;right:10px;top:36px;font:600 14px/1 inherit;font-family:inherit;padding:10px 14px;border:1px solid #9fb0ba;background:#fff;color:#14181c;border-radius:4px;cursor:pointer}button:hover{background:#eef2f4}button:focus-visible{outline:3px solid #1257a8;outline-offset:2px}
+mark{background:#ffe08a;color:inherit}label{display:block;margin:0 0 8px}input{width:18px;height:18px;margin:0 10px 0 0;vertical-align:-3px}.p{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.p figure{margin:0}.p img{width:100%;display:block;border:1px solid #cfd9de}.p figcaption{font-size:15px;color:#536471;margin-top:4px}a{color:#1257a8}"""
+SCRIPT = """document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const t=b.parentNode.querySelector('pre').textContent;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1400)})"""
+
+
+def first_page(x, todo, folder):
+    e, rel = html.escape, x["rel"]
+    slot = lambda s: re.sub(r"\[INSTRUCTOR-INPUT[^\]]*\]", lambda m: f"<mark>{m[0]}</mark>", e(s))
+    texts, ticks = paste(x["texts"]) if x["kind"] != "Article" else ([], [])
+    thumbs = sorted(f.name for f in folder.iterdir() if f.suffix == ".jpg")
+    return "".join([
+        f'<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(x["title"])}</title><style>{STYLE}</style><main>',
+        f'<h1>{e(x["title"])}</h1><p class="sub">{e(x["kind"])}, {e(x["size"])}. Put together on {day(date.today())} from {e(rel)}</p>',
+        f'<section class="open"><h2>A draft. It still waits for</h2><ol>{"".join(f"<li>{e(t)}</li>" for _, t in todo)}</ol></section>' if todo else '<section class="open ready"><h2>Ready</h2><p>Signed, checked, nothing open.</p></section>',
+        f'<h2>On the day</h2><ol>{"".join(f"<li>{e(t)}</li>" for t in x["steps"])}</ol><p>Nothing in here posts itself. A person presses the button.</p>',
+        '<p><a href="1%20Open%20this%20in%20a%20browser.html">Open the article with its copy buttons</a></p>' if x["kind"] == "Article" else "",
+        f'<h2>To paste</h2>{"".join(f"<div class=t><b>{e(h)}, {len(v)} characters</b><button>Copy</button><pre>{slot(v)}</pre></div>" for h, v in texts)}' if texts else "",
+        f'<h2>To tick on YouTube</h2>{"".join(f"<label><input type=checkbox>{e(t)}</label>" for t in ticks)}' if ticks else "",
+        f'<h2>Thumbnails</h2><div class="p">{"".join(f"<figure><img src={chr(34)}{e(n)}{chr(34)} alt={chr(34)}{chr(34)}><figcaption>{e(n)}</figcaption></figure>" for n in thumbs)}</div>' if thumbs else "",
+        f"</main><script>{SCRIPT}</script></html>"])
 
 
 def put(folder, n, label, src):
@@ -70,7 +105,7 @@ def film(d: Path, folder: Path):
     if not video.exists():
         return None
     subprocess.run([sys.executable, "studio/tools/publish.py", str(d)], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-    texts = (b / "upload.md").read_text(encoding="utf-8")
+    texts = (b / "upload.md").read_text(encoding="utf-8").replace("build/captions.srt", "file 2").replace("put all three from build/thumbs into", "put files 3a, 3b and 3c into")
     long = json.loads((b / "timing.json").read_text())["duration"]
     tall, kind = meta.get("format") == "9:16", "Clip" if meta.get("format") == "9:16" else "Trailer" if d.name.startswith("trailer") else "Film"
     put(folder, 1, meta["title"], video)
@@ -78,10 +113,10 @@ def film(d: Path, folder: Path):
     thumbs = sorted((b / "thumbs").glob("thumb-*.jpg"))
     for i, t in enumerate(thumbs):
         put(folder, f"3{'abcdefgh'[i]}", f"Thumbnail {t.stem.replace('thumb-', '')}", t)
-    (folder / "4 Texts to paste.txt").write_text(texts.replace("build/captions.srt", "file 2").replace("put all three from build/thumbs into", "put files 3a, 3b and 3c into"), encoding="utf-8")
+    (folder / "4 Texts to paste.txt").write_text(texts, encoding="utf-8")
     for i, z in enumerate(sorted((d / "files").glob("*.zip"))):
         put(folder, 5, f"For viewers, {z.stem}", z)
-    steps = ["Upload file 1." + (" As a Short, and on X. Not on LinkedIn: there a picture does better than an upright video." if tall else ""), "Paste the title, the description and the pinned comment from file 4, and tick what it says."]
+    steps = ["Upload file 1." + (" As a Short. On X the title is the post, with the clip under it. Not on LinkedIn: there a picture does better than an upright video." if tall else ""), "Paste the title, the description and the pinned comment (all below, with copy buttons; file 4 has the same texts), and tick what the list says."]
     if (d / "files").exists():
         steps.append("Put file 5 where people can download it, and write its address into the description.")
     steps += ["Add the captions (file 2)" + (" and the three thumbnails. YouTube can test them against each other." if thumbs else "."), "Watch it once on a phone before you make it public."]
@@ -118,11 +153,7 @@ def make(d: Path, only_list=False):
     print(f"  {label}: " + ("ready" if not todo else ", ".join(short for short, _ in todo)))
     if only_list:
         return shutil.rmtree(work)
-    page = [x["title"], f"{x['kind']}, {x['size']}. Made up on {day(date.today())}. Source: {rel}", "",
-            *(["THIS IS A DRAFT. IT STILL WAITS FOR", *(f"{i}. {t}" for i, (_, t) in enumerate(todo, 1))] if todo else ["READY: signed, checked, nothing open."]), "",
-            "ON THE DAY", *(f"{i}. {t}" for i, t in enumerate(x["steps"], 1)), "",
-            "Nothing in here posts itself. A person presses the button."]
-    (work / "0 Read me first.txt").write_text("\n".join(page) + "\n", encoding="utf-8")
+    (work / "0 Open this first.html").write_text(first_page({**x, "rel": rel}, todo, work), encoding="utf-8")
     for old in OUT.glob(f"*{x['kind']}, {d.name}*"):
         shutil.rmtree(old) if old.is_dir() else old.unlink()
     folder = OUT / label
