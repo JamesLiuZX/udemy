@@ -25,7 +25,7 @@ sys.path[:0] = [str(ROOT / "pipeline"), str(ROOT / "studio/audio")]
 import qc as old                                                     # noqa: E402  shared rules live in the original gate
 import captions as cap                                               # noqa: E402
 
-FILE = re.compile(r"\b[\w-]+\.(?:txt|csv|pdf|xlsx|docx|pptx|zip|md|json|html)\b")
+FILE = re.compile(r"\b[\w-]+\.(?:txt|csv|pdf|xlsx|docx|pptx|zip|md|json|html)\b|\b(?:[\w-]+\.)+(?:com|ai|org|net|io|uk|eu)\b(?:/[\w./-]*)?")
 TELLS = re.compile(r"\b(here'?s the (thing|kicker|twist|catch|part)|let that sink in|buckle up|dive (in|into|deeper)|deep dive|let'?s unpack|in a world where|at the end of the day|"
                    r"the bottom line|seamless(ly)?|supercharge\w*|skyrocket\w*|mind-?blowing|leverage[sd]?|harness(ing)?|robust|elevate|landscape|realm|navigat(e|ing) the|"
                    r"cutting-edge|next level|secret sauce|quietly (chang|revolution|replac)\w*|the (future|truth) is|spoiler alert|stay tuned|without further ado|smash that)\b", re.I)
@@ -125,6 +125,36 @@ def check_film(e, rep, lo=-17.0, hi=-13.0):
     return float(i.get("duration") or 0)
 
 
+def check_practice(path: Path, course, rep):
+    """practice.yaml: quizzes, assignments, one line about each lecture. The flaws that give an answer away are checked, too."""
+    f = path / "practice.yaml"
+    if not f.exists(): return
+    p = yaml.safe_load(f.read_text(encoding="utf-8")); ids = {str(l["id"]) for s in course.get("sections", []) for l in s.get("lectures", [])}; texts, spots, longest, n = [], [], 0, 0
+    def walk(x): [walk(v) for v in (x.values() if isinstance(x, dict) else x)] if isinstance(x, (dict, list)) else texts.append(x) if isinstance(x, str) else None
+    walk(p); say = " ".join(texts)
+    for lid in set(re.findall(r"\{(\d+\.\d+)\}", say)) | {str(k) for k in p.get("about") or {}}:
+        if lid not in ids: rep.fail(f"[practice] speaks of lecture {lid}, which is not in course.yaml.")
+    for sid, s in (p.get("sections") or {}).items():
+        for i, q in enumerate((s.get("quiz") or {}).get("questions", []), 1):
+            tag, o = f"[practice {sid}, question {i}]", q["options"]; right = [k for k, x in enumerate(o) if x.get("right")]; n += 1
+            if len(right) != 1: rep.fail(f"{tag} has {len(right)} right answers; it needs exactly one."); continue
+            if len(o) < 3 or not all(x.get("why") for x in o): rep.fail(f"{tag} needs three or more answers, each with its reason.")
+            spots.append(right[0]); longest += len(o[right[0]]["a"]) == max(len(x["a"]) for x in o)
+        a = s.get("assignment")
+        if a and not (1 <= len(a.get("questions") or []) <= 12 and a.get("solution")): rep.fail(f"[practice {sid}] an assignment needs 1 to 12 questions and a worked solution.")
+        for name in (a or {}).get("files") or []:
+            if not ((path / "artifacts" / name).exists() or list((path / "artifacts").glob(f"*/{name}"))): rep.fail(f"[practice {sid}] the file {name} does not exist.")
+        if not s.get("quiz") or not a: rep.warn(f"[practice {sid}] has no {'quiz' if a else 'assignment'} yet.")
+    if n > 7 and max(spots.count(k) for k in set(spots)) > 0.45 * n: rep.warn("[practice] the right answer stands in the same place too often: " + ", ".join(f"{'abcdef'[k]} {spots.count(k)}" for k in sorted(set(spots))))
+    if n > 7 and longest > 0.5 * n: rep.warn(f"[practice] in {longest} of {n} questions the right answer is the longest one. That gives it away.")
+    if DASH.search(say): rep.fail("[practice] long dash. Use a full stop, a colon or brackets.")
+    hit = sorted({m.group(0).lower() for rx in (old.FILLER, TELLS) for m in rx.finditer(say)})
+    if hit: rep.warn(f"[practice] stock phrase: {', '.join(hit)}")
+    allow = {str(w).lower() for w in course.get("allow") or []}; bad = {w for w in old._spellcheck([FILE.sub(" ", t) for t in texts], "en_GB") if w.lower() not in allow and not w[:1].isupper()}
+    if bad: rep.fail(f"[practice] spelling [en_GB]: {', '.join(sorted(bad)[:20])}")
+    print(f"\n  practice: {n} questions in {len(p.get('sections') or {})} sections, right answers at " + ", ".join(f"{'abcdef'[k]} {spots.count(k)}" for k in sorted(set(spots))) + f", longest one right {longest} times")
+
+
 def report(rep):
     print()
     for w in rep.warns: print("  WARN ", w)
@@ -152,6 +182,7 @@ def run_course(path: Path, release=False):
         old.check_policy({**course, **{k: first[k] for k in ("description", "outcomes") if k in first}}, rep)
         if set(first["lectures"]) - names: rep.fail(f"first edition: unknown lectures {sorted(set(first['lectures']) - names)}.")
         print(f"\n  first edition: {len(got)} of {len(first['lectures'])} lectures written, {sum(e['voiced'] for e in got)} recorded, {sum(e['minutes'] for e in got):.0f} minutes")
+    check_practice(path, course, rep)
     for a in course.get("artifacts", []):
         f = a.get("file") if isinstance(a, dict) else None
         if f and not ((path / f).exists() or (path / "artifacts" / f).exists()): rep.fail(f"artifact missing: {f}")

@@ -86,6 +86,6 @@ The harder one: ask it what it isn't sure of, and pick one thing on that list th
 > made-up data
 
 ## bridge {lead: 0.3, tail: 1.2}
-That's the brief. From here on it's work: ten jobs, one after the other. [pause 0.3] We'll start with the notes from your last meeting.
+That's the brief. From here on it's work, one job after another. [pause 0.3] We'll start with the notes from your last meeting.
 > see: the card goes into a shirt pocket. Behind it, a page of scribbled notes.
 > made-up data

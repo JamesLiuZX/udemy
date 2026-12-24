@@ -10,6 +10,9 @@ The files are links, so they take no extra room. Nothing is sent anywhere: James
 
 Texts: course.yaml (page, sections), practice.yaml (one line about each lecture, quizzes, assignments, the two messages).
 The limits, with their sources: docs/research-2026-12/08-udemy-market.md, section 2.3.
+
+Udemy numbers nothing for the viewer, and an edition may leave sections out, so every title carries its own number
+(section.lecture, counted in this edition). In practice.yaml, write {7.2} for a lecture and it gets the number of the edition.
 """
 from __future__ import annotations
 
@@ -52,11 +55,14 @@ class Page:
         return f'<div class="field"><header><label><input type="checkbox" data-k="{i}"{"" if tick else " hidden"}> {esc(name)}</label>{size}<button data-c="{i}">Copy</button></header><div class="val" id="{i}">{body}</div></div>'
 
 
+NUMBER = {}
+
+
 def quiz(p, sec, q):
     out = [f'<details class="act"><summary><b>Quiz:</b> {esc(q.get("title", "Check yourself"))} <small>{len(q["questions"])} questions</small></summary>']
     for k, x in enumerate(q["questions"], 1):
         rows = "".join(f'<tr class="{"yes" if o.get("right") else ""}"><td>{"right" if o.get("right") else ""}</td><td>{esc(o["a"])}</td><td>{esc(o["why"])}</td></tr>' for o in x["options"])
-        out.append(p.field(f"Question {k}", f"<p>{esc(x['q'])}</p>", len(x["q"]), 600) + f"<table><tr><th></th><th>Answer</th><th>Explanation</th></tr>{rows}</table>" + (f'<p class="hint">Related lecture: {esc(str(x["lecture"]))}</p>' if x.get("lecture") else ""))
+        out.append(p.field(f"Question {k}", f"<p>{esc(x['q'])}</p>", len(x["q"]), 600) + f"<table><tr><th></th><th>Answer</th><th>Explanation</th></tr>{rows}</table>" + (f'<p class="hint">Related lecture: {esc(NUMBER.get(str(x["lecture"]), str(x["lecture"])))}</p>' if x.get("lecture") else ""))
     return "".join(out) + "</details>"
 
 
@@ -84,45 +90,57 @@ def main():
         except OSError: to.write_bytes(src.read_bytes())
         return to.relative_to(out).as_posix()
 
-    folders = {x.name.split("-")[0]: x for x in (d / "lectures").iterdir() if x.is_dir()}; names = first.get("section_titles", {}) if a.first else {}
-    want = set(map(str, first["lectures"])) if a.first else None; free = set(map(str, c.get("free_preview_lectures", []))); preview = total = unsigned = shot = 0; shelf = d / "artifacts"; sections = []
+    folders = {x.name.split("-")[0]: x for x in (d / "lectures").iterdir() if x.is_dir()}; names, goals = (first.get("section_titles", {}), first.get("section_goals", {})) if a.first else ({}, {})
+    want = set(map(str, first["lectures"])) if a.first else None; free = set(map(str, c.get("free_preview_lectures", []))); preview = total = unsigned = signed = shot = 0; shelf = d / "artifacts"; sections = []
     for sec in c["sections"]:
         rows = [l for l in sec["lectures"] if want is None or str(l["id"]) in want]
         if rows: sections.append((sec, rows))
     if a.first and len(sections) > 1 and [l["title"] for l in sections[-1][1]] == ["Bonus Lecture"]: sections[-2][1].extend(sections.pop()[1])     # it closes the last section
+    number = {str(l["id"]): f"{n}.{k}" for n, (_, rows) in enumerate(sections, 1) for k, l in enumerate(rows, 1)}; own = {str(k): v for k, v in (first.get("lecture_titles") or {}).items()} if a.first else {}
+
+    def told(x):
+        """The same text with this edition's lecture numbers in it."""
+        if isinstance(x, dict): return {k: told(v) for k, v in x.items()}
+        if isinstance(x, list): return [told(v) for v in x]
+        def num(m):
+            if m.group(1) not in number: p.missing.append(f"practice.yaml speaks of lecture {m.group(1)}, which is not in this edition")
+            return number.get(m.group(1), m.group(1))
+        return re.sub(r"\{(\d+\.\d+)\}", num, x) if isinstance(x, str) else x
+    NUMBER.update(number); pr = {k: told(v) if k not in ("about", "sections") else v for k, v in pr.items()}; run = 0
     body = []
     for n, (sec, rows) in enumerate(sections, 1):
-        title = names.get(sec["id"], sec["title"]); part = [f'<section class="sec"><h3>Section {n}</h3>', p.field("Section title", esc(title), len(title), 80), p.field("What will students be able to do at the end of this section?", esc(sec.get("goal", "")), len(sec.get("goal", "")), 200)]
+        title = names.get(sec["id"], sec["title"]); part = [f'<section class="sec"><h3>Section {n}</h3>', p.field("Section title", esc(title), len(title), 80), p.field("What will students be able to do at the end of this section?", esc(goal := str(goals.get(sec["id"], sec.get("goal", "")))), len(goal), 200)]
         for l in rows:
-            lid = str(l["id"]); x = folders.get(lid); m = front(x) if x and (x / "script.md").exists() else {}; total += 1; name = f"{lid} {plain(l['title'])}"; bits = []
-            if not m: part.append(f'<div class="lec"><h4>{esc(lid)} {esc(l["title"])}</h4>' + p.need(f"{lid}: not written yet") + "</div>"); continue
+            lid = str(l["id"]); x = folders.get(lid); m = front(x) if x and (x / "script.md").exists() else {}; total += 1; run += 1; say = own.get(lid, l["title"]); say = say if say == "Bonus Lecture" else f"{number[lid]} {say}"; name = f"{run:02d} {plain(say)}"; bits = []
+            if not m: part.append(f'<div class="lec"><h4>{esc(say)}</h4>' + p.need(f"{lid}: not written yet") + "</div>"); continue
             t = json.loads((x / "build/timing.json").read_text()) if (x / "build/timing.json").exists() else {}; film = x / "build" / f"{x.name}.mp4"; cap = x / "build/captions.srt"
-            if not m.get("verified"): unsigned += 1
-            bits.append(p.field("Lecture title", esc(l["title"]), len(l["title"]), 80))
+            if m.get("verified"): signed += 1
+            else: unsigned += 1
+            bits.append(p.field("Lecture title", esc(say), len(say), 80))
             if film.exists(): shot += 1; bits.append(f'<p class="file">Video: <code>{esc(link(film, name + ".mp4"))}</code> {clock(t.get("duration", 0))}</p>')
             else: bits.append(p.need(f"{lid}: no finished video yet"))
             if cap.exists() and film.exists(): bits.append(f'<p class="file">Captions, English: <code>{esc(link(cap, name + ".srt"))}</code></p>')
-            about = (pr.get("about") or {}).get(lid)
+            about = told((pr.get("about") or {}).get(lid))
             bits.append(p.field("Description", rich(about), len(about)) if about else p.need(f"{lid}: no description in practice.yaml"))
             files = [f for f in m.get("downloads") or [] if (shelf / f).exists() or list(shelf.glob(f"*/{f}"))]; gone = sorted(set(m.get("downloads") or []) - set(files))
             for f in files: link(shelf / f if (shelf / f).exists() else next(shelf.glob(f"*/{f}")), "downloads/" + f)
             if files: bits.append(f'<p class="file">Resources: {", ".join(f"<code>{esc(f)}</code>" for f in files)}</p>')
             for f in gone: bits.append(p.need(f"{lid}: the download {f} does not exist"))
             if lid in free: preview += t.get("duration", 0); bits.append('<p class="free"><label><input type="checkbox" data-k="free' + lid + '"> Free preview: on</label></p>')
-            part.append(f'<div class="lec"><h4>{esc(lid)} {esc(l["title"])}</h4>{"".join(bits)}</div>')
-        act = (pr.get("sections") or {}).get(sec["id"]) or {}
+            part.append(f'<div class="lec"><h4>{esc(say)}' + (f' <small>(our folder {esc(lid)})</small>' if number[lid] != lid else "") + f'</h4>{"".join(bits)}</div>')
+        act = told((pr.get("sections") or {}).get(sec["id"]) or {})
         part += [quiz(p, sec, act["quiz"])] if act.get("quiz") else []; part += [assignment(p, sec, act["assignment"])] if act.get("assignment") else []
         if not act: part.append(p.need(f"Section {n} ({title}): no practice activity yet. Udemy's standard is one in every section"))
         body.append("".join(part) + "</section>")
 
     desc = str(c["description"]).strip(); words = len(re.sub(r"[*\-]", " ", desc).split())
     if not desc.startswith(AI): p.need("The description does not start with the sentence about AI")
-    promo = d / "promo/build/promo.mp4"; image = next((f for f in (d / "promo/thumbs").glob("*.png")), None) if (d / "promo/thumbs").exists() else None
+    promo = d / "promo/build/promo.mp4"; image = d / "promo/thumbs" / str(c.get("course_image", "image.png")); image = image if image.exists() else None
     files = [f'<p class="file">Promo video: <code>{esc(link(promo, "promo.mp4"))}</code></p>' if promo.exists() else p.need("no promo video yet"),
              f'<p class="file">Course image, no words on it, at least 750 by 422: <code>{esc(link(image, "course-image.png"))}</code></p>' if image else p.need("no course image yet (promo/thumbs/*.png)")]
     listed = lambda name, rows, most: "".join(p.field(f"{name} {i}", esc(str(r)), len(str(r)), most) for i, r in enumerate(rows, 1))
     messages = [p.field(name, rich(str(pr[k])), len(str(pr[k])), 1000) if pr.get(k) else p.need(f"{name}: not in practice.yaml yet") for k, name in (("welcome", "Welcome message"), ("goodbye", "Congratulations message"))]
-    head = f'{total} lectures, {shot} with a finished video, {total - unsigned} signed off, {clock(preview)} minutes free to watch, {words} words of description'
+    head = f'{total} lectures, {shot} with a finished video, {signed} signed off, {clock(preview)} minutes free to watch, {words} words of description'
     if unsigned: p.missing.insert(0, f"{unsigned} lectures wait for James's signature (verified: true in the script)")
     menu = [("Intended learners", listed("Learning objective", c.get("outcomes", []), 160) + listed("Requirement", c.get("prerequisites", []), 200) + listed("Who this course is for", c.get("audience", []), 200)),
             ("Curriculum", "".join(body)),
@@ -145,7 +163,7 @@ TEMPLATE = """<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name
 <style>
 :root{--ink:#17191e;--soft:#5b616b;--line:#d9dde2;--bg:#f7f8f6;--card:#fff;--blue:#1d62c9;--red:#c23a1c;--green:#1f7a4d;--hl:#ffe66b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:960px;margin:0 auto;padding:32px 20px 120px}h1{font-size:34px;line-height:1.15;margin:0 0 6px}h2{font-size:27px;margin:56px 0 14px;padding-top:14px;border-top:3px solid var(--ink)}h3{font-size:21px;margin:34px 0 10px}h4{font-size:18px;margin:0 0 8px}
+.wrap{max-width:960px;margin:0 auto;padding:32px 20px 120px}h1{font-size:34px;line-height:1.15;margin:0 0 6px}h2{font-size:27px;margin:56px 0 14px;padding-top:14px;border-top:3px solid var(--ink)}h3{font-size:21px;margin:34px 0 10px}h4{font-size:18px;margin:0 0 8px}h4 small{font-weight:400;color:var(--soft)}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;gap:18px;overflow-x:auto;white-space:nowrap}nav a{color:var(--blue);text-decoration:none;font-weight:600;font-size:15px}
 .field{background:var(--card);border:1px solid var(--line);border-radius:6px;margin:10px 0;overflow:hidden}.field header{display:flex;align-items:center;gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.field label{font-weight:650;flex:1;min-width:0}.field small,summary small{color:var(--soft);font-weight:400}
 button{font:650 15px/1 inherit;font-family:inherit;border:1.5px solid var(--ink);background:#fff;border-radius:5px;padding:8px 14px;cursor:pointer}button:hover,button:focus-visible{background:var(--hl)}button.ok{background:var(--green);border-color:var(--green);color:#fff}

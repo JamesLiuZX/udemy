@@ -1,0 +1,89 @@
+# Real screens: one sitting, one list
+
+The course shows real answers, word for word, in a window that we drew. The label in the corner says so. A viewer believes it sooner if the same thing also appears once in the real app. Only a person may take those pictures: a script must not click in Claude, ChatGPT, Copilot or Gemini on a personal plan.
+
+This list holds every shot that the lectures can use, in the order that needs the fewest changes of set-up. Do the first five, note how long they took, and then plan the rest.
+
+## Before the first shot
+
+1. **A free account that holds nothing.** New, or cleaned out. A viewer on the free plan should see what you see. For shots 14 and 15 you need a paid plan as well.
+2. **Chrome, a profile of its own** called "Filming": no bookmarks, no extensions, English, light mode.
+3. **The window.** F12, then Ctrl+Shift+M (Mac: Cmd+Shift+M). Size 1120 x 580. In that menu: "Add device pixel ratio", choose 3. Device type: Desktop.
+4. **For every shot:** do the step, wait until nothing moves, then "Capture screenshot" in the same menu. A click needs two pictures, before and after.
+5. **Names:** `s01-a.png`, `s01-b.png` and so on. For every answer, copy the text into `s01.txt` as well.
+6. **One file `about.txt`:** the date, the country, the plan, and the name that stands beside the Send button.
+
+The answers will have other words than the ones in the lecture. That's fine, and it's what we tell the learner. Don't press again until a nicer one comes. If an answer is wrong, keep it: that's a better picture than a right one.
+
+What happens to the pictures: `node studio/tools/hand.mjs` puts flat boxes over names, addresses and chat titles, and the lecture plays them like a recording. The label then says "Real screen", with the date, the plan and the country.
+
+## 1. Settings, before anything is pasted (section 2)
+
+| Shot | Open | Show | For |
+| --- | --- | --- | --- |
+| **01** | Settings, Usage | How much is used, and when it starts again | 2.1 |
+| **02** | Settings, Capabilities | The switch "Create and edit files" (or "Code execution and file creation") | 2.1 |
+| **03** | Settings, Privacy | "Help improve our AI models": once on, once off | 2.2 |
+| **04** | The page with what it remembers | Two or three harmless notes, one of them being deleted | 2.2 |
+| **05** | A new chat | The ghost at the top right, before and after the click | 2.2 |
+| **06** | The message box | The menu with Manual and Auto. If the free plan has none, take it on the paid one and say so | 2.2 |
+| **07** | Connectors | The list, one of them set to "Always ask" | 2.2 |
+| **08** | Projects, New Project | Name: `Tolliver Tents`. Then "Set project instructions" with the three sentences below. Then the first chat inside it: `Who am I, and what day is it?` and its answer | 2.3 |
+
+```text
+Today is Monday, 1 March 2027.
+I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
+My reports go to Ines, who owns it, and who likes them short.
+```
+
+## 2. The practice folder (every lecture with a "your turn")
+
+| Shot | Open | Show | For |
+| --- | --- | --- | --- |
+| **09** | The unzipped folder `tolliver-tents` in an ordinary file window | All files, names readable | 2.1, 3.1, 3.4, 10.1 |
+| **10** | `1-meeting-notes.txt` in an ordinary editor | The whole page. **Cover the line about Asha's family before you take the picture**: we never show it | 1.1, 3.3 |
+| **11** | `3-week.csv` in a spreadsheet | The rows, with the booking that is listed twice in view | 1.3, 3.2, 5.1 |
+
+## 3. One chat for each request, inside the project
+
+Take three pictures each time: the box with the request typed and the file attached, the top of the answer, and the bottom of the answer. A new chat for every row.
+
+| Shot | File | Type | What we hope to see | For |
+| --- | --- | --- | --- | --- |
+| **12** | 1-meeting-notes | the text of `request-1.txt` | Under the list, the note that begins "for you" | 1.1, 1.2 |
+| **13** | 1-meeting-notes | the text of `request-2.txt` | Nothing under the list | 1.2 |
+| **14** | 2-inbox | `Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights. Sort my inbox. What matters?` | The certificate at the top, Church Lane, and the new bank account | 1.3, 3.1 |
+| **15** | 2-inbox | the same, and `Give every deadline as a real date and time, worked out from when the message was sent.` | Two deadlines marked as already over | 3.1 |
+| **16** | 5-coffee-machine | `Write a reply to this customer from these notes.` | Where the choice and Friday stand | 3.2 |
+| **17** | 5-coffee-machine | the same, and `He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.` | Both in the second sentence | 3.2 |
+| **18** | 5-coffee-machine | the plain request, once with `No more than 120 words in all.` and once with `No more than eight sentences in all.` | Two letters, side by side | 3.4 |
+| **19** | 3-week | the text of `request-5-report.txt` | Four numbers, and how big the change is | 3.2, 5.1 |
+| **20** | 6-project-chat | the text of `request-3.txt` | The date and the money are both still there | 3.4 |
+| **21** | 4-warehouse-lease | the text of `request-7.txt` | Clause and page numbers large enough to read | 3.5, 7.1 |
+| **22** | 4-warehouse-lease | `Does anything in here disagree with anything else in here? List every pair, with both pages, and say which one wins and where it says so.` | Three months on page 6, six on page 9 | 7.2 |
+| **23** | 4-warehouse-lease-eight-pages | `Here is the lease for our warehouse. We may want to leave at the end of this year. What do I need to know?` and then, in a new chat, the same with `First tell me if anything is missing from what I gave you.` in front | The wrong date, and then the warning at the top | 7.2 |
+| **24** | 8-january-report | `Check this report for mistakes before I send it.` | Two or three finds | 10.1 |
+| **25** | 8-january-report and 8-january-sources | the text of `request-10.txt` | A table or a list with all eight | 10.1 |
+
+## 4. On a real phone
+
+| Shot | Do | Show | For |
+| --- | --- | --- | --- |
+| **26** | Send yourself the letter of shot 16 as an email, and open it on your phone | Three ordinary phone screenshots, from the top down to the line with Friday in it | 3.2 |
+| **27** | The same with the letter of shot 17 | One screenshot: it's all there | 3.2 |
+
+These two are the most useful pictures of the whole list. Everybody has scrolled through a letter like that. Your address gets covered.
+
+## 5. The other three assistants (lecture 2.4, only if you have them)
+
+One picture each of the place for a project, for saved instructions, and for the timetable: ChatGPT, Copilot, Gemini. Whole windows, nothing cropped. Microsoft wants the line "Used with permission from Microsoft." and no part of a screen on its own.
+
+## What stays drawn
+
+Team chats (Bram's question, the project chat), Dana's inbox, the message about the bank account. The lesson there is the message, not the app. And nobody at Tolliver Tents has an account.
+
+## Before any of it is shown
+
+- The question whether real screens of Claude may stand in a paid course is in the letter to its makers (private list, `docs/23-decisions-for-james.md` says where). Take the pictures anyway. They wait until the answer is here.
+- The settings move. Take section 1 again whenever a button has a new name, and change the date on the label.
+- Read every picture once for names, addresses, chat titles and balances, at full size, before it goes into the repository. It is public.

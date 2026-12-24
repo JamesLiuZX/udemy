@@ -68,12 +68,18 @@ outcomes:
 # Our proposal to James (decisions.md in the private HQ repository): these 33 lectures, about two hours, go on sale
 # first, and the rest follows as monthly updates. The page promises only what is there. If he says yes, these lines
 # replace the ones above and Udemy gets the listed lectures. Udemy shows no ids, so nothing has to be renamed.
+course_image: image-page.png            # promo/thumbs/: image-page, image-check or image-early (James picks; Udemy allows no words on it)
+
 first_edition:
   title: "Claude at Work: From Messy Request to Finished File"
   subtitle: "Meeting notes, inbox, weekly report, contract: four office jobs, finished and checked. Every test shown. No code."
   lectures: ["1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "2.4", "3.1", "3.2", "3.3", "3.4", "3.5", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7",
              "5.1", "5.2", "5.3", "7.1", "7.2", "7.7", "10.1", "10.2", "10.3", "10.4", "11.1", "11.2", "11.3", "12.2"]
+  lecture_titles: {"7.1": "Workflow 4: nine pages, four answers, every page number"}     # the workflows are counted in the edition
   section_titles: {5: "The Weekly Report", 7: "The Contract"}     # 12.2 closes section 11: "Bonus Lecture" has to be the last one
+  section_goals:
+    5: "The weekly report, from a sheet that hides three traps to a page that your boss can read on the stairs."
+    7: "A contract read with a page number beside every answer, and a decision looked at from both sides."
   description: |
     This course contains the use of artificial intelligence.
 
