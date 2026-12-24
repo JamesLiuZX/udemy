@@ -302,7 +302,9 @@ def main():
     for k in ("next", "older"):       # the first lectures of the planned courses, and what can become of the older ones
         data[k] = [y for x in G.get(k, []) if (y := moving("lecture", x))["video"]] if do("next") else old.get(k, [])
     data["clips"] = [y for x in G.get("clips", []) if (y := moving("clip", x))["video"]] if do("clips") else old.get("clips", [])
-    data["lectures"] = [y for x in G.get("lectures", []) if (y := moving("lecture", x))["video"]] if do("course") else old.get("lectures", [])
+    every = [moving("lecture", x) for x in G.get("lectures", [])] if do("course") else []
+    data["lectures"] = [y for y in every if y["video"]] if do("course") else old.get("lectures", [])
+    data["waiting"] = [{"name": y["name"], "words": y["words"]} for y in every if not y["video"]] if do("course") else old.get("waiting", [])      # written and recorded, not rendered yet: they can be read
     data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("next") else old.get("sheets", [])
     ch, first = G.get("channel") or {}, (yaml.safe_load((ROOT / "courses/claude-at-work/course.yaml").read_text(encoding="utf-8")).get("first_edition") or {}).get("lectures", [])
     data["channel"] = {"names": ch.get("names", []), "banners": choice(ch.get("banners", []), "banner", 2000), "signs": choice(ch.get("signs", []), "sign", 196)} if do("channel") else old.get("channel")
