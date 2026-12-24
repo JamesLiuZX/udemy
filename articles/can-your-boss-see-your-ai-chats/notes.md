@@ -6,6 +6,8 @@ One thing runs through the piece: the angry version of an email, sitting in a dr
 
 ## (a) The pictures
 
+**They are drawn (24 December 2026). What follows was the order for them. Where it differs from `figures.js` and `figures-tall.js`, the picture counts:** fig-table puts the words in fewer lines, fig-two-pages asks its question in one line and names the date in its foot, and the foot of fig-grid explains what "your own" means.
+
 For all four: plain type for product names, no logos, no imitation of a maker's screen. The mood is a tidy office. No eyes, no spies, no hooded figures, no red alarms.
 Tall pictures 2000 x 2500 with text of 80 px or more, wide ones 2400 x 1350 with text of 90 px or more (research file 07, section 13).
 
@@ -101,7 +103,7 @@ No first-hand story is needed. The best addition would be a real reply from an I
 - Any of this from the inside. We had no administrator's account on any plan.
 - How often companies look. We found no count in the makers' pages or in our research files. A search of the saved text of all 48 pages (for percentages, "how often", "most companies" and the like) turned up nothing on it either. We did not search the wider web for one: our search allowance was used up. That is why the heading says "No maker says", and the last section admits the gap.
 - The UK privacy regulator's guidance on monitoring workers, and New York's notice law. Both sites refuse automated reading, so neither is mentioned. A person can open them in a browser.
-- The fact file for this lane (`14-facts-ai-work.md`) did not exist when this was written. When it does, compare its rows on accounts and chats with fig-table.
+- The fact file for this lane (`14-facts-ai-work.md`) did not exist when this was written. Compared on 24 December 2026: it has no row on who can read work chats, and nothing in it contradicts fig-table.
 
 ## New since the research file (01, section 4.8)
 

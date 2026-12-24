@@ -4,6 +4,8 @@ Written 23 December 2026. S-codes are the sources in `article.md`. Nothing in th
 
 ## (a) The three pictures in the body
 
+**They are drawn (24 December 2026). What follows was the order for them. Where it differs from `figures.js` and `figures-tall.js`, the picture counts:** in fig-pot red outlines show what the nine others give up.
+
 Rules for all three:
 
 - Every value is printed next to its mark. No legend to decode, no currency sign (the sums have no country).

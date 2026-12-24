@@ -4,6 +4,8 @@ Written 23 December 2026, and checked against the sources a second time the same
 
 ## (a) The pictures
 
+**They are drawn (24 December 2026). What follows was the order for them. Where it differs from `figures.js` and `figures-tall.js`, the picture counts:** the row on Leeuwarden is shorter, fig-rare shows one dot for each ruling (seven rulings, five people), and the foot of fig-asked names both courts and dates. Interest and 1,578 euros of legal costs are left out of fig-asked.
+
 For all four: no names of workers or firms, no logos, no faces, no gavels, no robots. The words and the shapes do the work.
 Tall pictures 2000 x 2500 with text of 80 px or more, wide ones 2400 x 1350 with text of 90 px or more (research file 07, section 12).
 

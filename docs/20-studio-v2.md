@@ -182,7 +182,15 @@ export default lesson({ board: (b, T, ep) => { ... }, scenes: {
 Marks: `ring, under, hl, strike, frame, tick, cross, brace, num, note, link, arrow, draw`. Camera: `start, cut, fly, to, wide` (prefer `cut` over a long flight: a flight makes the text tiny on the way). Windows: `file, page, chat, win, cursor`.
 Red is you, checking. Blue is what the text says. Yellow marks the words to look at. Real answers are copied letter for letter with
 `python3 lab/pick.py <test> "<arm>" <run> <out.json> [model]`, and `lab/pick.py --check courses episodes` proves that nobody changed them.
-The pattern to copy is `courses/claude-at-work/lectures/1.1-messy-notes/`.
+The patterns to copy are the lectures 1.1 to 1.3 of `courses/claude-at-work/`. What returns in every lecture (the brief card, the sheet, the squares, "Your turn",
+the file list, the inbox) is in `courses/claude-at-work/shared.js`, so that it looks the same everywhere.
+
+- **The wall.** Drawings stand at stations to the right (x 4300, 7000, 9700 and so on, y 540), windows to the left of zero, 2700 apart, so nobody peeks into the next picture.
+  Keep a drawing within 900 left and right of its station, 430 above and 390 below. Windows start at y 84: the label plate sits above them.
+- **Handwriting** takes about 0.5 of its size per letter with the pen face and 0.42 with the note face. Work the width out before you write near an edge.
+- **Close views.** Window width times zoom stays under 1920, or every line is cut. Make the window narrower instead of the view closer.
+- **Marks end.** A ring or highlight gets `until` when its window goes or changes, or it stays behind in the air.
+- **Phrases are whole words as they are spoken:** `s.at("One booking's")`, not `s.at('One booking')`.
 
 ## Slides (`studio/decks`)
 
