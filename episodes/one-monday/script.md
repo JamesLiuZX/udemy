@@ -8,6 +8,7 @@ titles:
 promise: "After this you can hand Claude four ordinary office jobs, and you know three places where the answer lets you down."
 verified: false
 duration_target: 13
+reads: [asha]            # the note at the foot of the answer is read out on purpose
 chapters:
   monday: "Twenty messages, ten to nine"
   start: "What you need, and two lines to type first"
