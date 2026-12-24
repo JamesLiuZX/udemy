@@ -312,6 +312,8 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 - **Joining is checked.** Every film is looked at frame by frame before it replaces the old one: the right number, each at its time. A film whose pictures drift away from its words can't come out.
 - **Frames that don't change are not drawn again,** so a quiet lecture renders faster than a busy one. `--nocanvas` turns off the shortcut for canvas scenes.
 - **Sizes.** `--scale 1.3333` gives 1440p and `--scale 2` 4K. YouTube keeps more detail from those, and Udemy wants 1080p. PNG stills are made small with `pngquant`.
+  Tested on 24 December 2026 with the last scene of `two-doors`: a true 3840 x 2160 picture, and letters and lines are sharper than in an enlarged one. It cost about two seconds a frame
+  with one worker on a busy machine, so make the 4K copy once, at the very end, when the sign-off is there: `node studio/engine/render.mjs episodes/<slug> --scale 2 --out <file>`.
 - **Kokoro reads passages, not films.** A passage is 19 to 38 words long. A blank line, `[pause]` and `[beat]` start a new one. Each is kept in `build/voice/` under its text, voice and
   speed, so a changed sentence costs one passage. `--check` listens to the result and prints the share of words that came out wrong.
 - `studio/channel.yaml` holds the lines that only James can fill in: name, contact address, interests. A piece that needs one of them fails its gate until it is there.

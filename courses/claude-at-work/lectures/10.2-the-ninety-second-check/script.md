@@ -20,7 +20,7 @@ sources:
 [pause 0.6] Good. It's ten to two, and Ines is waiting for the weekly report. The AI wrote it in twenty-three seconds. Then you pasted it, with everything it was made from, and asked for the mistakes. None. It says so in bold, with a neat table under it.
 
 [pause 0.5] In the first row of that table, there's a wrong number.
-> see: only the bold sentence, very large and calm. Then the whole answer with its table of eight tidy rows, a wall clock that says ten to two, and a coat already on somebody's arm. Then the first row alone, "8, worth 7,470". Label: real answers, recreated window, Claude Sonnet, 23 and 24 December 2026. Made-up company. (own-mistake, wrong, new chat: check, run 13. The report is office, week: plain, run 4.)
+> see: only the bold sentence, very large and calm. Then the whole answer with its table of eight tidy rows, a wall clock that says ten to two, and a coat already on somebody's arm. Then the first row alone, "8, worth 7,470". Label: real answers, recreated window, Claude Sonnet, 23 and 24 December 2026. Made-up company. (own-mistake, wrong, new chat: check, run 13. The report is office, week: plain, run 4.) (For the illustrator: the chat with a letter box for a mouth is `chatty`, the hands are `hand` and `finger`, the kettle, mug and telephone are ready too, all in `../10.3-what-never-to-paste/parts.js`. The January report with its eight marks is `report` in `../10.4-one-page-of-rules/parts.js`. Import them, do not draw them again.)
 > source: T1, T2
 
 ## twenty {lead: 0.3, tail: 1.0}

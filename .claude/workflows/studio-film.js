@@ -8,7 +8,7 @@ export const meta = {
 // read (extra files to read, each with a word on why), music (which beds, where silence), notes (what this film must and must not show),
 // may (files outside the episode that this director may extend, for example a look's own drawing file), extra (order of work).
 // Rendering is not part of it: python3 studio/tools/make.py episodes/<slug> does that afterwards, one film at a time.
-// What it cost in December 2026: a film of nine to eleven minutes, one director and one reviewer, 540,000 to 590,000 tokens and five to six hours on a busy machine with 4 cores.
+// What it cost in December 2026: a film of nine to eleven minutes, one director and one reviewer, 490,000 to 590,000 tokens and five to seven hours on a busy machine with 4 cores.
 const RESULT = { type: 'object', required: ['files', 'what', 'checks', 'weak', 'script_problems', 'james'], properties: {
   files: { type: 'array', items: { type: 'string' }, description: 'every file you made or changed' },
   what: { type: 'string', description: 'the film in ten lines: the world, the master picture and how it grows, the five shots you are proudest of' },
