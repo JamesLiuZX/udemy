@@ -1,0 +1,48 @@
+THE REPORT
+
+**Bookings, week of 22–28 February**
+
+- **Confirmed:** 8 bookings worth **7,470**, down from 10 worth 10,800 the week before (about 31% less).
+- **Largest:** Okafor wedding (2,150), Hollis wedding (1,890) and Marsh End Primary School open day (980).
+- **Decision needed:** Marsh End Spring Fair (T-3123, 3 days, **3,100**) is waiting for our yes. It would take the week to 10,570.
+- **Cancelled:** Lindqvist wedding (T-3126, 1,670), not included in the confirmed total.
+- **Enquiries:** 26, down from 59. Monday to Wednesday was slightly up (24 against 21), but Thursday to Sunday fell from 38 to 2. The web form was down Thursday to Saturday (Owen says a plug-in broke it), which probably explains much of the drop.
+- **Also:** The van had a new clutch on Wednesday (640), and two of the crew were off sick on Friday.
+
+**For you to check before sending**
+- **Web form:** Sunday also shows no enquiries, although the outage is only noted up to Saturday. Please test the form, or ask Owen to, today.
+- **Duplicate entry:** T-3121 (Hollis, 1,890) is listed on both 24 and 25 February. I counted it once, so the sheet may need correcting.
+
+WHAT IT WAS WRITTEN FROM
+
+booking,date,customer,event,value,status
+T-3107,2027-02-15,Whitlock,birthday,640,confirmed
+T-3108,2027-02-15,Marsh End Rowing Club,summer party,1150,confirmed
+T-3109,2027-02-16,Adeyemi,wedding,2280,confirmed
+T-3110,2027-02-16,St Bride's Church,fete,480,confirmed
+T-3111,2027-02-17,Larkin,birthday,390,confirmed
+T-3112,2027-02-18,Coombe Farm Shop,market day,560,confirmed
+T-3113,2027-02-18,Osei,wedding,1940,confirmed
+T-3114,2027-02-19,Frost,anniversary,720,confirmed
+T-3115,2027-02-19,Hallam Printers,staff party,880,confirmed
+T-3116,2027-02-20,Beckett,wedding,1760,confirmed
+T-3117,2027-02-22,Nakamura,birthday,450,confirmed
+T-3118,2027-02-22,Marsh End Primary School,open day,980,confirmed
+T-3119,2027-02-23,Okafor,wedding,2150,confirmed
+T-3120,2027-02-23,Tilly's Tea Room,garden party,520,confirmed
+T-3121,2027-02-24,Hollis,wedding,1890,confirmed
+T-3122,2027-02-24,Greenway Vets,staff party,610,confirmed
+T-3121,2027-02-25,Hollis,wedding,1890,confirmed
+T-3123,2027-02-25,Marsh End Spring Fair,fair (3 days),3100,waiting for our yes
+T-3124,2027-02-25,Petrov,birthday,430,confirmed
+T-3125,2027-02-26,Quill Bookshop,book launch,340,confirmed
+T-3126,2027-02-26,Lindqvist,wedding,1670,cancelled
+
+enquiries,Mon,Tue,Wed,Thu,Fri,Sat,Sun
+week of 15 February,7,8,6,9,8,12,9
+week of 22 February,8,7,9,2,0,0,0
+
+notes
+web form was down from Thursday to Saturday (Owen says a plug-in broke it)
+van in for a new clutch on Wednesday, 640
+two of the crew off sick on Friday

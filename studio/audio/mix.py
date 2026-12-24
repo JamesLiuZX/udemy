@@ -22,7 +22,7 @@ import pyloudnorm as pyln
 import soundfile as sf
 from scipy.signal import butter, resample_poly, sosfilt, sosfiltfilt
 import pedalboard as pb
-from numba import njit
+from numba import njit          # no cache=True here: a cache on disk remembers the name under which this file was first imported, and then fails for everybody else
 
 SR = 48000
 HERE = Path(__file__).resolve().parent
@@ -182,7 +182,7 @@ def sfx_bus(events, n):
 
 
 # ------------------------------------------------------------------ master
-@njit(cache=True)
+@njit
 def _release(g, rel):
     """Gain may fall at once, but it only climbs back slowly."""
     out = g.copy(); cur = 1.0; going = False
@@ -194,7 +194,7 @@ def _release(g, rel):
     return out
 
 
-@njit(cache=True)
+@njit
 def _follow(on, up, down):
     e = 0.0; y = np.zeros_like(on)
     for i in range(len(on)): e += (on[i] - e) * (up if on[i] > e else down); y[i] = e

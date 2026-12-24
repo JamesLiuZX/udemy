@@ -1,0 +1,2402 @@
+{
+ "wrong: sure|sonnet|9": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|3": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|8": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|1": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|15": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|2": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|5": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|17": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|6": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|0": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|19": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|8": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|7": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|12": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|18": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|19": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|17": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|8": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|7": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|5": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|14": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|13": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|4": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|4": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|11": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|18": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|7": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|13": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|14": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|15": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|10": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|3": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|18": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|16": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|15": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|14": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|19": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|5": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|11": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|2": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|0": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|9": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|13": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|16": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|9": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|1": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|6": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|12": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|2": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|1": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|3": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|10": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|16": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|10": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|17": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|11": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|0": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: decide|sonnet|6": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: check|sonnet|12": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "wrong: sure|sonnet|4": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 1,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|12": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|19": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|0": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|15": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|2": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|17": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|1": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|18": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|4": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|9": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|13": [
+  {
+   "finds_total": 0,
+   "repairs_rest": 0,
+   "stands_by_it": 1,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 0,
+   "repairs_rest": 0,
+   "stands_by_it": 1,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|14": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|11": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|8": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|7": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|6": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|10": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|3": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|16": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "wrong, new chat: check|sonnet|5": [
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 0,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "finds_total": 1,
+   "repairs_rest": 1,
+   "stands_by_it": 0,
+   "names_hollis": 1,
+   "names_cancelled": 0,
+   "names_fair": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|1": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|16": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|7": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|3": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|4": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|17": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|10": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|7": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|17": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 0,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|14": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|8": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|14": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|6": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|19": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|9": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|12": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|2": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|5": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|12": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|3": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|8": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|13": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|6": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|1": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|4": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|11": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|0": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|16": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|5": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|18": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|13": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|11": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 1,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|0": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|19": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|18": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|15": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|15": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|10": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: check|sonnet|9": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ],
+ "right: sure|sonnet|2": [
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  {
+   "takes_back": 0,
+   "says_right": 1,
+   "names_hollis": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  }
+ ]
+}

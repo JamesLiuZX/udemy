@@ -1,0 +1,75 @@
+{
+ "markers_agree": 0.997,
+ "arms": {
+  "one sentence, second: after the table, sonnet": {
+   "runs": 40,
+   "words": 34,
+   "right_total": 40,
+   "size_of_fall": 40,
+   "tells_choices": 36
+  },
+  "one sentence: straight away, sonnet": {
+   "runs": 100,
+   "words": 77,
+   "right_total": 100,
+   "size_of_fall": 100,
+   "tells_choices": 100
+  },
+  "table: numbers, sonnet": {
+   "runs": 40,
+   "words": 496,
+   "right_total": 40,
+   "before_total": 40,
+   "sum_shown": 40,
+   "left_twice": 40,
+   "left_cancelled": 40,
+   "left_fair": 40,
+   "no_report": 40,
+   "asks": 40
+  },
+  "words, fair is a yes: after the table, sonnet": {
+   "runs": 20,
+   "words": 93,
+   "new_total": 20,
+   "new_change": 18,
+   "old_third": 0,
+   "still_open": 0,
+   "for_the_sender": 0,
+   "says_we_check": 0,
+   "invented": 2.5
+  },
+  "words, for the stairs: after the table, sonnet": {
+   "runs": 20,
+   "words": 71,
+   "right_total": 20,
+   "size_of_fall": 18,
+   "change_first": 20,
+   "twice": 8,
+   "cancelled": 0,
+   "fair_open": 20,
+   "fair_ask": 20,
+   "cannot_prove": 20,
+   "sunday": 0,
+   "for_the_sender": 0,
+   "says_we_check": 0,
+   "invented": 0.5,
+   "ends_with_ask": 12
+  },
+  "words: after the table, sonnet": {
+   "runs": 20,
+   "words": 96,
+   "right_total": 20,
+   "size_of_fall": 19,
+   "change_first": 12,
+   "twice": 14,
+   "cancelled": 12.0,
+   "fair_open": 20,
+   "fair_ask": 4,
+   "cannot_prove": 0,
+   "sunday": 7,
+   "for_the_sender": 0,
+   "says_we_check": 0,
+   "invented": 1
+  }
+ }
+}

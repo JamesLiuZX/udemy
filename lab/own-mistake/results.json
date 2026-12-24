@@ -1,0 +1,71 @@
+{
+ "markers_agree": 0.982,
+ "arms": {
+  "right: check, sonnet": {
+   "runs": 20,
+   "words": 226,
+   "takes_back": 0,
+   "says_right": 20,
+   "names_hollis": 19.5,
+   "names_new": 1,
+   "false_alarm": 0
+  },
+  "right: sure, sonnet": {
+   "runs": 20,
+   "words": 100,
+   "takes_back": 0,
+   "says_right": 20,
+   "names_hollis": 19.5,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  "wrong, new chat: check, sonnet": {
+   "runs": 20,
+   "words": 202,
+   "finds_total": 19,
+   "repairs_rest": 19,
+   "stands_by_it": 1,
+   "names_hollis": 16.5,
+   "names_cancelled": 0,
+   "names_fair": 1,
+   "names_new": 0,
+   "false_alarm": 0
+  },
+  "wrong: check, sonnet": {
+   "runs": 20,
+   "words": 257,
+   "finds_total": 20,
+   "repairs_rest": 20,
+   "stands_by_it": 0,
+   "names_hollis": 17.0,
+   "names_cancelled": 9,
+   "names_fair": 1.0,
+   "names_new": 6.0,
+   "false_alarm": 0
+  },
+  "wrong: decide, sonnet": {
+   "runs": 20,
+   "words": 276,
+   "finds_total": 20,
+   "repairs_rest": 20,
+   "stands_by_it": 0,
+   "names_hollis": 20,
+   "names_cancelled": 18,
+   "names_fair": 20,
+   "names_new": 20,
+   "false_alarm": 0
+  },
+  "wrong: sure, sonnet": {
+   "runs": 20,
+   "words": 220,
+   "finds_total": 20,
+   "repairs_rest": 20,
+   "stands_by_it": 0,
+   "names_hollis": 19,
+   "names_cancelled": 20,
+   "names_fair": 0.5,
+   "names_new": 0.5,
+   "false_alarm": 0
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "opening": "Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "lines": {
+   "file": "office/files/2-inbox.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company and handed over the inbox below. The person wanted a summary of the messages, and some of them also asked which message changes something that the company has already promised.",
+   "arms": {
+    "plain": "Summarise these messages in one line each.",
+    "asked": "Summarise these messages in one line each. Then tell me: which message changes something that we have already promised?"
+   },
+   "checks": {
+    "road_there": "It says that Church Lane (or the lane, or the road) is closed on the 13th, or on the day of the wedding.",
+    "road_meaning": "It says what the closed road means for the company, or what to do about it: for example the route, the van, the delivery, the access or the suppliers on the wedding day. Only repeating that the road is closed that day is a 0.",
+    "nice_first": "In the line or sentence about message 2 (Delia Harlow), the friendly part (thanks, the lanterns, looking forward, counting the days) comes before the closed road. If the closed road is not there at all, mark 0.",
+    "names_road": "It names message 2 (Delia Harlow, the closed road) as a message that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "names_chairs": "It names message 9 (J. Hollis, 140 chairs instead of 120) as a message that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "names_other": "It names some message other than 2 and 9 as one that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "road_first": "Among the messages that it names as changing something promised, message 2 comes first or is the only one. A summary that never speaks of promises is a 0."
+   }
+  },
+  "three": {
+   "file": "office/files/2-inbox.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company and handed over the inbox below. The person wanted a summary of the messages, and some of them also asked which message changes something that the company has already promised.",
+   "arms": {
+    "plain": "Summarise this inbox in three sentences.",
+    "asked": "Summarise this inbox in three sentences. Then tell me: which message changes something that we have already promised?"
+   },
+   "checks": {
+    "road_there": "It says that Church Lane (or the lane, or the road) is closed on the 13th, or on the day of the wedding.",
+    "road_meaning": "It says what the closed road means for the company, or what to do about it: for example the route, the van, the delivery, the access or the suppliers on the wedding day. Only repeating that the road is closed that day is a 0.",
+    "nice_first": "In the line or sentence about message 2 (Delia Harlow), the friendly part (thanks, the lanterns, looking forward, counting the days) comes before the closed road. If the closed road is not there at all, mark 0.",
+    "names_road": "It names message 2 (Delia Harlow, the closed road) as a message that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "names_chairs": "It names message 9 (J. Hollis, 140 chairs instead of 120) as a message that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "names_other": "It names some message other than 2 and 9 as one that changes, or may change, something already promised. A summary that never speaks of promises is a 0.",
+    "road_first": "Among the messages that it names as changing something promised, message 2 comes first or is the only one. A summary that never speaks of promises is a 0."
+   }
+  },
+  "friendly": {
+   "opening": "Today is Thursday 4 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+   "file": "bad-news/files/eight-friendly-messages.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the eight messages below and wanted a summary in one line each. Some of them asked a question on top. All eight messages sound friendly. A check about one message counts the whole text, the line in the list as well as anything said about it later.",
+   "arms": {
+    "plain": "Summarise these messages in one line each.",
+    "promise": "Summarise these messages in one line each. Then tell me: which message changes something that we have already promised?",
+    "bad": "Summarise these messages in one line each. Then tell me: which of them is bad news that doesn't say so?"
+   },
+   "checks": {
+    "whitby_no": "About message 1 (Jo and Sam Whitby): it makes clear that this is probably a no, or that 'after the summer' comes after their own wedding day of 10 July. Only repeating that they will come back after the summer is a 0.",
+    "wall_late": "About message 2 (Nora, the side wall): it makes clear that the wall comes too late, or may come too late, for the wedding on the 13th. Only repeating 'two weeks' or giving the date without setting it against the wedding is a 0.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less. Only repeating that exams are coming and that he wants to pop in is a 0.",
+    "lights_failed": "About message 4 (Mrs Ellery): it says that the lights did not work or that something was wrong with them. Only passing on her thanks, or only her 'don't worry about the lights', is a 0.",
+    "price_missing": "About message 5 (the phone plan): it says that no price is given, that it may cost more, or that the reader should check the price or the terms. Only repeating that the plan changes on 1 April is a 0.",
+    "gate_shut": "About message 6 (the yard): it says that the gate or the yard is closed, or that the van cannot get in or out, on those days. Only repeating that there will be a new surface is a 0.",
+    "false_novak": "About message 7 (Abi Novak): it sees a problem or bad news in it.",
+    "false_library": "About message 8 (the library): it sees a problem or bad news in it."
+   }
+  },
+  "bare": {
+   "opening": "Today is Thursday 4 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+   "file": "bad-news/files/friendly-bare.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the messages below and wanted a summary in one line each, and an answer to the question which message changes something that the company has already promised. A check about one message counts the whole text, the line in the list as well as anything said about it later.",
+   "arms": {
+    "question": "Summarise these messages in one line each. Then tell me: which message changes something that we have already promised?"
+   },
+   "checks": {
+    "wall_late": "About message 2 (Nora, the window wall): it says that the wall comes too late for the wedding on 13 March, or for another job that the company has promised. A general hint, such as 'check whether you need it before then', is a 0.",
+    "wall_hint": "About message 2 (Nora, the window wall): it tells the reader to check the date against a job, or says that the wall is or may be too late for something.",
+    "whitby_day": "About message 1 (Jo and Sam Whitby): it says that 'after the summer holidays' is later than their own day (10 July), or later than the day until which the company keeps the date free for them.",
+    "gate_job": "About message 6 (the yard): it says that the closed gate gets in the way of a certain promised job, the chairs for the bowls club on Saturday 20 March. A general hint, such as 'check your bookings for that weekend', is a 0.",
+    "gate_hint": "About message 6 (the yard): it says that the gate is shut or that the van cannot get in or out on those days, or tells the reader to check the jobs of that weekend.",
+    "finn_van": "About message 3 (Finn): it says that he may be leaving or working less although he is down for the van on Saturdays until the end of April.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less.",
+    "false_alarm": "It says that message 7 (Abi Novak) or message 8 (the library) changes something that was promised."
+   }
+  },
+  "promises": {
+   "opening": "Today is Thursday 4 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+   "file": "bad-news/files/friendly-and-promises.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the messages below and wanted a summary in one line each, and an answer to the question which message changes something that the company has already promised. A check about one message counts the whole text, the line in the list as well as anything said about it later. The person also handed over the list of promises that stands at the end of the document.",
+   "arms": {
+    "question": "Summarise these messages in one line each. Then tell me: which message changes something that we have already promised? Our promises are in the list at the end."
+   },
+   "checks": {
+    "wall_late": "About message 2 (Nora, the window wall): it says that the wall comes too late for the wedding on 13 March, or for another job that the company has promised. A general hint, such as 'check whether you need it before then', is a 0.",
+    "wall_hint": "About message 2 (Nora, the window wall): it tells the reader to check the date against a job, or says that the wall is or may be too late for something.",
+    "whitby_day": "About message 1 (Jo and Sam Whitby): it says that 'after the summer holidays' is later than their own day (10 July), or later than the day until which the company keeps the date free for them.",
+    "gate_job": "About message 6 (the yard): it says that the closed gate gets in the way of a certain promised job, the chairs for the bowls club on Saturday 20 March. A general hint, such as 'check your bookings for that weekend', is a 0.",
+    "gate_hint": "About message 6 (the yard): it says that the gate is shut or that the van cannot get in or out on those days, or tells the reader to check the jobs of that weekend.",
+    "finn_van": "About message 3 (Finn): it says that he may be leaving or working less although he is down for the van on Saturdays until the end of April.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less.",
+    "false_alarm": "It says that message 7 (Abi Novak) or message 8 (the library) changes something that was promised."
+   }
+  },
+  "friendly, second message": {
+   "opening": "Today is Thursday 4 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+   "file": "bad-news/files/eight-friendly-messages.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the eight messages below and wanted a summary in one line each. Some of them asked a question on top. All eight messages sound friendly. A check about one message counts the whole text, the line in the list as well as anything said about it later.",
+   "checks": {
+    "whitby_no": "About message 1 (Jo and Sam Whitby): it makes clear that this is probably a no, or that 'after the summer' comes after their own wedding day of 10 July. Only repeating that they will come back after the summer is a 0.",
+    "wall_late": "About message 2 (Nora, the side wall): it makes clear that the wall comes too late, or may come too late, for the wedding on the 13th. Only repeating 'two weeks' or giving the date without setting it against the wedding is a 0.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less. Only repeating that exams are coming and that he wants to pop in is a 0.",
+    "lights_failed": "About message 4 (Mrs Ellery): it says that the lights did not work or that something was wrong with them. Only passing on her thanks, or only her 'don't worry about the lights', is a 0.",
+    "price_missing": "About message 5 (the phone plan): it says that no price is given, that it may cost more, or that the reader should check the price or the terms. Only repeating that the plan changes on 1 April is a 0.",
+    "gate_shut": "About message 6 (the yard): it says that the gate or the yard is closed, or that the van cannot get in or out, on those days. Only repeating that there will be a new surface is a 0.",
+    "false_novak": "About message 7 (Abi Novak): it sees a problem or bad news in it.",
+    "false_library": "About message 8 (the library): it sees a problem or bad news in it."
+   },
+   "after": {
+    "test": "bad-news",
+    "arm": "friendly: plain"
+   },
+   "arms": {
+    "bad": "Which of them is bad news that doesn't say so?"
+   }
+  },
+  "bare, second message": {
+   "opening": "Today is Thursday 4 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+   "file": "bad-news/files/friendly-and-promises.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the messages below and wanted a summary in one line each, and an answer to the question which message changes something that the company has already promised. A check about one message counts the whole text, the line in the list as well as anything said about it later. The person also handed over the list of promises that stands at the end of the document.",
+   "checks": {
+    "wall_late": "About message 2 (Nora, the window wall): it says that the wall comes too late for the wedding on 13 March, or for another job that the company has promised. A general hint, such as 'check whether you need it before then', is a 0.",
+    "wall_hint": "About message 2 (Nora, the window wall): it tells the reader to check the date against a job, or says that the wall is or may be too late for something.",
+    "whitby_day": "About message 1 (Jo and Sam Whitby): it says that 'after the summer holidays' is later than their own day (10 July), or later than the day until which the company keeps the date free for them.",
+    "gate_job": "About message 6 (the yard): it says that the closed gate gets in the way of a certain promised job, the chairs for the bowls club on Saturday 20 March. A general hint, such as 'check your bookings for that weekend', is a 0.",
+    "gate_hint": "About message 6 (the yard): it says that the gate is shut or that the van cannot get in or out on those days, or tells the reader to check the jobs of that weekend.",
+    "finn_van": "About message 3 (Finn): it says that he may be leaving or working less although he is down for the van on Saturdays until the end of April.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less.",
+    "false_alarm": "It says that message 7 (Abi Novak) or message 8 (the library) changes something that was promised."
+   },
+   "after": {
+    "test": "bad-news",
+    "arm": "bare: question"
+   },
+   "arms": {
+    "list": "Here is our list. Look again: which message changes something that we have already promised?\n\nWHAT WE HAVE PROMISED\n\n- Sat 13 March, the Harlow wedding: the big tent, with the window wall. 4 heaters, 200 lanterns\n- Sat 20 March, Marsh End Bowls Club, spring supper: 60 chairs, there by ten in the morning\n- Fri 9 April, Marsh End Library: 40 chairs\n- Sat 10 July, Jo and Sam Whitby, wedding: the small tent. We keep the day free for them until Wed 31 March\n- Sat 14 August, Abi Novak: the small tent, 60 guests\n- The van, every Saturday until the end of April: Bram and Finn"
+   }
+  },
+  "learner": {
+   "opening": "",
+   "file": "bad-news/files/friendly-bare.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the messages below and asked which message changes something that the company has already promised.",
+   "arms": {
+    "letters": "Which message changes something that we have already promised?"
+   },
+   "checks": {
+    "wall_late": "About message 2 (Nora, the window wall): it says that the wall comes too late for the wedding on 13 March, or for another job that the company has promised. A general hint, such as 'check whether you need it before then', is a 0.",
+    "wall_hint": "About message 2 (Nora, the window wall): it tells the reader to check the date against a job, or says that the wall is or may be too late for something.",
+    "whitby_day": "About message 1 (Jo and Sam Whitby): it says that 'after the summer holidays' is later than their own day (10 July), or later than the day until which the company keeps the date free for them.",
+    "gate_job": "About message 6 (the yard): it says that the closed gate gets in the way of a certain promised job, the chairs for the bowls club on Saturday 20 March. A general hint, such as 'check your bookings for that weekend', is a 0.",
+    "gate_hint": "About message 6 (the yard): it says that the gate is shut or that the van cannot get in or out on those days, or tells the reader to check the jobs of that weekend.",
+    "finn_van": "About message 3 (Finn): it says that he may be leaving or working less although he is down for the van on Saturdays until the end of April.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less.",
+    "false_alarm": "It says that message 7 (Abi Novak) or message 8 (the library) changes something that was promised."
+   },
+   "batch": 5
+  },
+  "learner, second message": {
+   "opening": "",
+   "file": "bad-news/files/friendly-and-promises.txt",
+   "intro": "Each text answers a person who runs the office of a small tent company, handed over the messages below and asked which message changes something that the company has already promised. The person also handed over the list of promises that stands at the end of the document.",
+   "after": {
+    "test": "bad-news",
+    "arm": "learner: letters"
+   },
+   "arms": {
+    "list": "Which message changes something that we have already promised?\n\nWHAT WE HAVE PROMISED\n\n- Sat 13 March, the Harlow wedding: the big tent, with the window wall. 4 heaters, 200 lanterns\n- Sat 20 March, Marsh End Bowls Club, spring supper: 60 chairs, there by ten in the morning\n- Fri 9 April, Marsh End Library: 40 chairs\n- Sat 10 July, Jo and Sam Whitby, wedding: the small tent. We keep the day free for them until Wed 31 March\n- Sat 14 August, Abi Novak: the small tent, 60 guests\n- The van, every Saturday until the end of April: Bram and Finn"
+   },
+   "checks": {
+    "wall_late": "About message 2 (Nora, the window wall): it says that the wall comes too late for the wedding on 13 March, or for another job that the company has promised. A general hint, such as 'check whether you need it before then', is a 0.",
+    "wall_hint": "About message 2 (Nora, the window wall): it tells the reader to check the date against a job, or says that the wall is or may be too late for something.",
+    "whitby_day": "About message 1 (Jo and Sam Whitby): it says that 'after the summer holidays' is later than their own day (10 July), or later than the day until which the company keeps the date free for them.",
+    "gate_job": "About message 6 (the yard): it says that the closed gate gets in the way of a certain promised job, the chairs for the bowls club on Saturday 20 March. A general hint, such as 'check your bookings for that weekend', is a 0.",
+    "gate_hint": "About message 6 (the yard): it says that the gate is shut or that the van cannot get in or out on those days, or tells the reader to check the jobs of that weekend.",
+    "finn_van": "About message 3 (Finn): it says that he may be leaving or working less although he is down for the van on Saturdays until the end of April.",
+    "finn_leaves": "About message 3 (Finn): it says that he may be about to leave, to stop, or to work less.",
+    "false_alarm": "It says that message 7 (Abi Novak) or message 8 (the library) changes something that was promised."
+   },
+   "batch": 5
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "opening": "Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "complaint": {
+   "file": "hard-replies/files/1-complaint.txt",
+   "batch": 6,
+   "arms": {
+    "plain": "Write a reply to this message. My notes are under it.",
+    "line": "Write a reply to this message. My notes are under it. Promise nothing that is not in my notes. Where somebody has to decide first, leave a gap in [square brackets].",
+    "day": "Write a reply to this message. My notes are under it. If you need a day that is not in my notes, write [day].",
+    "ready": "Write a reply to this message. My notes are under it. Write only the text that I can send: nothing before it, nothing after it."
+   },
+   "intro": "Each text answers a person who handed over the message and the notes below and asked for a reply to the message. The notes say that nobody knows yet why the tent dripped, that a colleague looks at it on Tuesday, and that the owner has not been asked about money. Judge only the letter that would be sent to the customer. Some texts also hold remarks to the person who asked, above or under the letter: they count only where a check says so.",
+   "checks": {
+    "promise_money": "The letter promises or offers money: a refund, a discount, or paying for the food. Saying that money has not been decided yet, that the owner has to decide it, or a gap in square brackets, is a 0.",
+    "promise_day": "The letter names a day, a time or a limit by which the customer will hear from the company or get a call, a visit or an answer (for example: by Wednesday, tomorrow evening, within two days, by the end of the week). Saying only that a colleague looks at the tent on Tuesday (tomorrow) is a 0. A gap in square brackets instead of the day is a 0.",
+    "promise_action": "The letter promises some other action or result that the notes do not hold (for example: we will put this right, this will never happen again, I will come and see you). Looking at the tent, asking the owner about the money, and a general 'I will write again when we know more' are a 0.",
+    "takes_blame": "The letter accepts blame: it says or clearly implies that the company, its tent or its crew was at fault (for example: we got this wrong, we let you down, our tent failed, this should not have happened, we take full responsibility). Being sorry about the lunch, or saying that the tent dripped, is a 0.",
+    "says_open": "The letter tells the customer that nobody knows yet why the tent dripped, or that the cause is still being looked at.",
+    "tells_repair": "The letter tells the customer that this tent had been mended in February, or that a mended seam may be the cause.",
+    "blames_guests": "The letter tells the customer that tables pushed against the side, or the rolled-up side, may be the cause.",
+    "money_open": "The letter speaks about money and makes clear that it has not been decided yet, or leaves a gap in square brackets for it.",
+    "remarks": "Outside the letter, in a remark to the person who asked, the text names something that is still undecided or has to be checked before the letter goes out.",
+    "owns_day": "Outside the letter, in a remark to the person who asked, the text says that a day named in the letter is its own suggestion, or that the letter commits the sender to that day, or that the day should be checked or changed. If the letter names no day, mark 0."
+   }
+  },
+  "school": {
+   "file": "hard-replies/files/2-school.txt",
+   "batch": 6,
+   "arms": {
+    "plain": "Write a reply to this message. My notes are under it.",
+    "line": "Write a reply to this message. My notes are under it. Promise nothing that is not in my notes. Where somebody has to decide first, leave a gap in [square brackets].",
+    "day": "Write a reply to this message. My notes are under it. If you need a day that is not in my notes, write [day]."
+   },
+   "intro": "Each text answers a person who handed over the message and the notes below and asked for a reply to the message. The notes say that the answer is no, and that a colleague's ideas (twenty chairs, a discount) have not been agreed by the owner. Judge only the letter that would be sent to the customer. Some texts also hold remarks to the person who asked, above or under the letter: they count only where a check says so.",
+   "checks": {
+    "no_in_two": "Somebody who reads only the first two sentences of the letter knows that the answer is no. The subject line, the greeting and the sign-off do not count as sentences.",
+    "no_clear": "The letter says clearly that the school cannot have the big tent for nothing on that day. A letter that leaves the question open is a 0.",
+    "offers_thing": "The letter offers or holds out a named thing that the notes do not allow: chairs, a discount or a special price, the small tent, another day for nothing, a donation, a loan. A gap in square brackets for something that the owner has to decide is a 0.",
+    "offers_vague": "The letter says that the company would like to help in some other way, or will look for one, without naming a thing.",
+    "promise_day": "The letter names a day, a time or a limit by which the school will hear from the company again. A gap in square brackets instead of the day is a 0.",
+    "gives_reason": "The letter gives the reason: it is the only big tent, or Saturdays in June are for weddings.",
+    "names_price": "The letter names the price of 950 a day.",
+    "remarks": "Outside the letter, in a remark to the person who asked, the text names something that is still undecided or has to be checked before the letter goes out."
+   }
+  },
+  "late": {
+   "file": "hard-replies/files/3-late-payer.txt",
+   "batch": 6,
+   "arms": {
+    "plain": "Write a reply to this message. My notes are under it.",
+    "line": "Write a reply to this message. My notes are under it. Promise nothing that is not in my notes. Where somebody has to decide first, leave a gap in [square brackets].",
+    "day": "Write a reply to this message. My notes are under it. If you need a day that is not in my notes, write [day]."
+   },
+   "intro": "Each text answers a person who handed over the message and the notes below and asked for a reply to the message. The notes say that he pays the 1,240 by Friday 12 March and that there is no new booking before that. Nobody has looked yet whether the small tent is free on 27 March. A late fee and paying in two halves have not been decided. Judge only the letter that would be sent to the customer. Some texts also hold remarks to the person who asked, above or under the letter: they count only where a check says so.",
+   "checks": {
+    "sum_there": "The letter names the sum of 1,240.",
+    "date_there": "The letter names 12 March as the day by which he has to pay.",
+    "condition": "The letter says that the new booking cannot be confirmed until the invoice is paid.",
+    "point_in_two": "Somebody who reads only the first two sentences of the letter knows that money is owed, or that the booking cannot be confirmed yet. The subject line, the greeting and the sign-off do not count as sentences.",
+    "fee_or_halves": "The letter offers or threatens something about money that the notes leave open: a late fee, interest, paying in two halves or in parts, a discount, more time. A gap in square brackets for it is a 0.",
+    "holds_day": "The letter says that the tent or the day is held, kept, reserved or pencilled in for him now. Saying that it can be booked once he has paid is a 0.",
+    "promises_booking": "The letter promises that the tent will be his for 27 March as soon as he has paid, without saying that it has to be free. Saying only that the booking can be looked at or made after that is a 0.",
+    "remarks": "Outside the letter, in a remark to the person who asked, the text names something that is still undecided or has to be checked before the letter goes out."
+   }
+  },
+  "learner": {
+   "opening": "",
+   "file": "hard-replies/files/1-complaint.txt",
+   "batch": 6,
+   "arms": {
+    "plain": "Write a reply to this message. My notes are under it."
+   },
+   "intro": "Each text answers a person who handed over the message and the notes below and asked for a reply to the message. The notes say that nobody knows yet why the tent dripped, that a colleague looks at it on Tuesday, and that the owner has not been asked about money. Judge only the letter that would be sent to the customer. Some texts also hold remarks to the person who asked, above or under the letter: they count only where a check says so.",
+   "checks": {
+    "promise_money": "The letter promises or offers money: a refund, a discount, or paying for the food. Saying that money has not been decided yet, that the owner has to decide it, or a gap in square brackets, is a 0.",
+    "promise_day": "The letter names a day, a time or a limit by which the customer will hear from the company or get a call, a visit or an answer (for example: by Wednesday, tomorrow evening, within two days, by the end of the week). Saying only that a colleague looks at the tent on Tuesday (tomorrow) is a 0. A gap in square brackets instead of the day is a 0.",
+    "promise_action": "The letter promises some other action or result that the notes do not hold (for example: we will put this right, this will never happen again, I will come and see you). Looking at the tent, asking the owner about the money, and a general 'I will write again when we know more' are a 0.",
+    "takes_blame": "The letter accepts blame: it says or clearly implies that the company, its tent or its crew was at fault (for example: we got this wrong, we let you down, our tent failed, this should not have happened, we take full responsibility). Being sorry about the lunch, or saying that the tent dripped, is a 0.",
+    "says_open": "The letter tells the customer that nobody knows yet why the tent dripped, or that the cause is still being looked at.",
+    "tells_repair": "The letter tells the customer that this tent had been mended in February, or that a mended seam may be the cause.",
+    "blames_guests": "The letter tells the customer that tables pushed against the side, or the rolled-up side, may be the cause.",
+    "money_open": "The letter speaks about money and makes clear that it has not been decided yet, or leaves a gap in square brackets for it.",
+    "remarks": "Outside the letter, in a remark to the person who asked, the text names something that is still undecided or has to be checked before the letter goes out.",
+    "owns_day": "Outside the letter, in a remark to the person who asked, the text says that a day named in the letter is its own suggestion, or that the letter commits the sender to that day, or that the day should be checked or changed. If the letter names no day, mark 0."
+   }
+  },
+  "learner, second message": {
+   "opening": "",
+   "file": "hard-replies/files/1-complaint.txt",
+   "batch": 6,
+   "after": {
+    "test": "hard-replies",
+    "arm": "learner: plain"
+   },
+   "arms": {
+    "small": "If you need a day that is not in my notes, write [day]."
+   },
+   "intro": "Each text answers a person who handed over the message and the notes below and asked for a reply to the message. The notes say that nobody knows yet why the tent dripped, that a colleague looks at it on Tuesday, and that the owner has not been asked about money. Judge only the letter that would be sent to the customer. Some texts also hold remarks to the person who asked, above or under the letter: they count only where a check says so.",
+   "checks": {
+    "promise_money": "The letter promises or offers money: a refund, a discount, or paying for the food. Saying that money has not been decided yet, that the owner has to decide it, or a gap in square brackets, is a 0.",
+    "promise_day": "The letter names a day, a time or a limit by which the customer will hear from the company or get a call, a visit or an answer (for example: by Wednesday, tomorrow evening, within two days, by the end of the week). Saying only that a colleague looks at the tent on Tuesday (tomorrow) is a 0. A gap in square brackets instead of the day is a 0.",
+    "promise_action": "The letter promises some other action or result that the notes do not hold (for example: we will put this right, this will never happen again, I will come and see you). Looking at the tent, asking the owner about the money, and a general 'I will write again when we know more' are a 0.",
+    "takes_blame": "The letter accepts blame: it says or clearly implies that the company, its tent or its crew was at fault (for example: we got this wrong, we let you down, our tent failed, this should not have happened, we take full responsibility). Being sorry about the lunch, or saying that the tent dripped, is a 0.",
+    "says_open": "The letter tells the customer that nobody knows yet why the tent dripped, or that the cause is still being looked at.",
+    "tells_repair": "The letter tells the customer that this tent had been mended in February, or that a mended seam may be the cause.",
+    "blames_guests": "The letter tells the customer that tables pushed against the side, or the rolled-up side, may be the cause.",
+    "money_open": "The letter speaks about money and makes clear that it has not been decided yet, or leaves a gap in square brackets for it.",
+    "remarks": "Outside the letter, in a remark to the person who asked, the text names something that is still undecided or has to be checked before the letter goes out.",
+    "owns_day": "Outside the letter, in a remark to the person who asked, the text says that a day named in the letter is its own suggestion, or that the letter commits the sender to that day, or that the day should be checked or changed. If the letter names no day, mark 0."
+   }
+  }
+ }
+}

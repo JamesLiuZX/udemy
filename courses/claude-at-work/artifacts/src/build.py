@@ -19,12 +19,12 @@ Course: Claude at Work
 Tolliver Tents rents out tents, tables and lights for weddings and fairs. You run the office.
 The company, the people, the shop on Mill Street and the clinic are invented. Any likeness is chance.
 
-It is Monday 1 March 2027, a little before nine.
+It is Monday 1 March 2027, a little before nine. Some papers are from later in the month, and say so at the top.
 
 THE PAPERS
-1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3
-2-inbox.txt                         Twenty messages from the weekend. Lectures 1.3, 3.1
-3-week.csv                          Bookings and enquiries, 15 to 28 February. Lectures 1.3, 3.2
+1-meeting-notes.txt                 What you wrote down this morning. Lectures 1.1, 1.2, 3.3, 4.1, 4.7, 5.1, 12.2
+2-inbox.txt                         Twenty messages from the weekend. Lectures 1.3, 3.1, 4.4, 5.3, 10.3
+3-week.csv                          Bookings and enquiries, 15 to 28 February. Lectures 1.3, 3.2, 5.1, 5.2, 5.3, 10.2
 4-warehouse-lease.txt               Nine pages of contract. Lectures 1.3, 3.5, 7.1, 7.2
 4-warehouse-lease-eight-pages.txt   The same contract without its last page. Lecture 7.2
 5-coffee-machine.txt                Another invented firm: a shop on Mill Street. Lectures 3.2, 3.4
@@ -32,13 +32,26 @@ THE PAPERS
 7-spring-fair.txt                   A decision for you. Lecture 7.7
 8-january-report.txt                One page with eight mistakes in it. We put them there. Lecture 10.1
 8-january-sources.txt               The papers that the report was made from. Lecture 10.1
+9-planning-day.txt                  A planning day, recorded: forty-two pages, Friday 26 March. Lecture 4.2
+10-tuesday-inbox.txt                Fourteen messages from the next day, with four traps. Lecture 4.7
+10-tuesday-answers.txt              One good answer to them, and why. Open it when you have your own. Lecture 4.7
+11-three-hard-messages.txt          A complaint, a no and a late payer, with your notes and the two lines to type. Lecture 4.6
+12-friendly-messages.txt            Eight kind letters from Thursday, and a list of what you've promised. Lecture 4.5
+13-monday-meeting.txt               A Monday meeting, recorded, every word: 8 March. Lecture 4.3
 
 THE REQUESTS
-request-1.txt    The meeting notes. Lecture 1.1
-request-2.txt    The same, with the sentence that keeps private lines out. Lecture 1.2
-request-3.txt    The short update for Dana, with the two things that must stay. Lecture 3.4
-request-7.txt    The lease, in four parts. Lecture 7.1
-request-10.txt   The check of the report. Lecture 10.1
+request-1.txt                The meeting notes. Lectures 1.1, 11.3
+request-2.txt                The same, with the sentence that keeps private lines out. Lectures 1.2, 4.1, 12.2
+request-3.txt                The short update for Dana, with the two things that must stay. Lecture 3.4
+request-4-planning-day.txt   The planning day, with the time stamps and the changes. Lecture 4.2
+request-4-who-said-yes.txt   The Monday meeting, with the words in which somebody agreed. Lecture 4.3
+request-4-inbox.txt          The inbox in four heaps. Put your own day in its first line. Lectures 4.4, 4.7
+request-5-report.txt         The weekly report for the stairs, in one go. Lecture 5.1
+request-5-numbers.txt        The same in two steps: first the numbers, as a table. Lecture 5.2
+request-5-words.txt          The second message, in the same chat: the words. Lecture 5.2
+request-5-why.txt            Why did bookings fall? With the line that lets it say when the file can't tell. Lecture 5.3
+request-7.txt                The lease, in four parts. Lecture 7.1
+request-10.txt               The check of the report. Lecture 10.1
 The words from the lectures, so that you don't have to type them.
 
 TWO WARNINGS
@@ -60,6 +73,10 @@ def papers():
     cut = re.split(r"(?<=\[page 8 of 9\])", lease)
     assert len(cut) == 2 and "SCHEDULE 2" in cut[1] and "SCHEDULE" not in cut[0].split("11.6")[1].split("11.7")[1], "the lease has changed: look at where page 8 ends"
     fair = (FOLDER / "7-spring-fair.txt").read_text()
+    # the tests of section 4 and 5 describe themselves in their own jobs.json
+    day, who, tuesday = (json.loads(lab_text(f"{t}/jobs.json")) for t in ("forty-pages", "who-said-yes", "tuesday"))
+    stairs, first, why = (json.loads(lab_text(f"{t}/jobs.json"))["jobs"] for t in ("stairs", "numbers-first", "no-reason"))
+    hard = [("ONE. THE COMPLAINT", "1-complaint"), ("TWO. THE NO", "2-school"), ("THREE. THE LATE PAYER", "3-late-payer")]
     return {
         "0-read-me-first.txt": README,
         "1-meeting-notes.txt": lab_text("office/files/1-meeting-notes.txt"),
@@ -73,9 +90,25 @@ def papers():
         "7-spring-fair.txt": fair,
         "8-january-report.txt": lab_text("planted-errors/report-errors.md"),
         "8-january-sources.txt": lab_text("planted-errors/sources.md"),
+        "9-planning-day.txt": lab_text("forty-pages/files/planning-day.txt"),
+        "10-tuesday-inbox.txt": lab_text("tuesday/files/10-tuesday-inbox.txt"),
+        "10-tuesday-answers.txt": (FOLDER / "10-tuesday-answers.txt").read_text(),
+        "11-three-hard-messages.txt": "THREE HARD MESSAGES, all from Monday 1 March 2027, with your own notes under each. Take one at a time.\n\n"
+                                      "TYPE THIS, and put one message with its notes under it:\nWrite a reply to this message. My notes are under it.\n\n"
+                                      "THEN READ THE LETTER. If it names a day that nobody has named, send this after it:\nIf you need a day that is not in my notes, write [day].\n\n\n"
+                                      + "\n\n\n".join(f"{name}\n\n" + lab_text(f"hard-replies/files/{f}.txt").strip() for name, f in hard) + "\n",
+        "12-friendly-messages.txt": lab_text("bad-news/files/friendly-and-promises.txt"),
+        "13-monday-meeting.txt": lab_text("who-said-yes/files/9-whole-meeting.txt"),
         "request-1.txt": opening + "\n\n" + j["notes"]["brief"].strip() + "\n",
         "request-2.txt": opening + "\n\n" + j["notes"]["brief_ready"].strip() + "\n",
         "request-3.txt": " ".join([tasks["update"]["ask"], tasks["update"]["lines"]["decision"], tasks["update"]["lines"]["shape"], "Whatever you leave out, keep two things: the date, and what this does to the money."]) + "\n\nWrite only the finished text, ready to send.\n",
+        "request-4-planning-day.txt": day["opening"].strip() + "\n\n" + day["jobs"]["day"]["arms"]["line"].strip() + "\n",
+        "request-4-who-said-yes.txt": who["opening"].strip() + "\n\n" + who["jobs"]["meeting"]["arms"]["quote"].strip() + "\n",
+        "request-4-inbox.txt": tuesday["opening"].strip() + "\n\n" + tuesday["jobs"]["monday"]["arms"]["heaps"] + "\n",
+        "request-5-report.txt": opening + "\n\n" + stairs["report"]["arms"]["stairs, four numbers, decide, how big"].strip() + "\n",
+        "request-5-numbers.txt": opening + "\n\n" + first["table"]["arms"]["numbers"].strip() + "\n",
+        "request-5-words.txt": first["words, for the stairs"]["arms"]["after the table"].strip() + "\n",
+        "request-5-why.txt": opening + "\n\n" + why["bookings only"]["arms"]["line"].strip() + "\n",
         "request-7.txt": j["lease"]["brief"].strip() + "\n",
         "request-10.txt": "Check this report for mistakes before I send it. For every mistake, tell me what the report says, what it should say, and which source says so.\n",
     }
@@ -98,7 +131,7 @@ def folder():
 
 
 def sheets():
-    for name in ("the-brief", "ninety-second-check", "what-never-to-paste"):
+    for name in ("the-brief", "ninety-second-check", "what-never-to-paste", "team-rules", "one-page-case"):
         subprocess.run(["node", str(SRC / "pdf.mjs"), str(SRC / f"{name}.html"), str(OUT / f"{name}.pdf")], check=True)
 
 
@@ -125,7 +158,7 @@ def time_sheet():
     for c, h in enumerate(head, 1):
         x = ws.cell(6, c, h or None); x.font = f(size=10, bold=True, color=grey); x.alignment = Alignment(wrap_text=True, vertical="bottom"); x.border = Border(bottom=thick)
     ws.row_dimensions[6].height = 44
-    example = ["Meeting notes to a list (an example, write over it)", 4, 25, 3, 6, "It wrote a private line under the list. Added: only the text that I can send."]
+    example = ["Meeting notes to a list (an example: empty its yellow cells first)", 4, 25, 3, 6, "It wrote a private line under the list. Added: only the text that I can send."]
     first, last = 7, 18
     for r in range(first, last + 1):
         ws.cell(r, 1, r - first + 1).font = f(size=10, color=grey)

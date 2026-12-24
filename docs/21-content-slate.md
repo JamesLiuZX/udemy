@@ -13,7 +13,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds almost 2,800 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds almost 5,000 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 
@@ -167,7 +167,7 @@ Their counts are good outside witnesses for ours. Open the page behind them befo
 
 | Our piece | What others counted | Their page |
 | --- | --- | --- |
-| F4, clip `short-sunday`, lectures 4.4 and 4.5 | The best AI did well on 33 of 45 tries at a busy inbox, and a missed urgent deadline was the commonest hard fail | https://artificialanalysis.ai/articles/aa-inboxbench |
+| F4, clip `short-sunday`, lecture 4.4 | The AI that passed the most runs passed 35 of 45 at a busy inbox (the winner by the site's own measure: 33), and a missed urgent deadline was the commonest hard fail | https://artificialanalysis.ai/articles/aa-inboxbench |
 | A8, clip `short-eight-mistakes`, lectures 10.1 and 10.2 | In 54 of every 100 code reviews the AI skipped files, and its report gave no sign of it | https://tararesearch.org/overclaim-index |
 | A4, lecture 3.5 | When the top AI of the test had no right answer, it gave a wrong one 31 times in every 100 | https://artificialanalysis.ai/evaluations/omniscience |
 

@@ -1,0 +1,3 @@
+Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
+
+Sort these messages into four heaps. Now: what I lose if I wait until lunch. Today. This week. No answer needed. One line for each message: its number, who it is from, and what I have to do. "Today" and "tomorrow" in a message count from the day it was sent, so give me real dates and times. If a deadline has already passed, say so, and put it after the ones that I can still meet.

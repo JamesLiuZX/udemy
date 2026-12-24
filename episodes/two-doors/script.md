@@ -291,3 +291,8 @@ It'll be wrong sometimes. The broker says in writing that if you act on it, that
 It can read what you own. It can even write the order. [pause 0.5] You decide who signs it.
 > see: the two doors from the start, with the two sentences still above them. One closes. Behind the other, the desk, the letter, and a pen that nobody has picked up yet.
 > sound: a latch. A pen put down on wood.
+
+## receipt {dur: 13}
+> see: the end card, the same till receipt in every film (kit/receipt.js). The sixty bars at its foot are the sixty answers about the made-up portfolio, as wide as each had questions right, and red where one was wrong. Beside it a frame and a circle stay free for YouTube's next video and its subscribe button.
+> sound: a small printer, a tear, then eight quiet seconds of music.
+> source: L1

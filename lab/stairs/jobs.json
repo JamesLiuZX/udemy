@@ -1,0 +1,55 @@
+{
+ "opening": "Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "report": {
+   "file": "office/files/3-week.csv",
+   "intro": "Each text is a short report for the boss of a small company, written from the document below.",
+   "arms": {
+    "short": "Write a short summary of last week's bookings for my boss. No more than 120 words. Write only the text that I can send: nothing before it, nothing after it.",
+    "stairs": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before. If the numbers cannot tell us why, say that. No more than 120 words. Write only the text that I can send: nothing before it, nothing after it.",
+    "stairs, four numbers": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before. If the numbers cannot tell us why, say that. No more than 120 words, and no more than four numbers. Write only the text that I can send: nothing before it, nothing after it.",
+    "stairs, four numbers, decide": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before. If the numbers cannot tell us why, say that. No more than 120 words, and no more than four numbers. End with the one thing that she has to decide. Write only the text that I can send: nothing before it, nothing after it.",
+    "short, four numbers": "Write a short summary of last week's bookings for my boss. No more than 120 words, and no more than four numbers. Write only the text that I can send: nothing before it, nothing after it.",
+    "stairs, four numbers, decide, how big": "Write last week's numbers for Ines, the owner. She reads it on the stairs, two minutes before we talk. Start with the one thing that changed, and why. Before you write, check the rows: if a booking is listed twice, cancelled or not agreed yet, leave it out of the total and say so. Compare with the week before, and say how big the change is. If the numbers cannot tell us why, say that. No more than 120 words, and no more than four numbers. End with the one thing that she has to decide. Write only the text that I can send: nothing before it, nothing after it."
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the value of last week's confirmed bookings.",
+    "size_of_fall": "It says how big the fall was: 3,430, about 32%, or about a third. Giving both weekly totals (7,370 and 10,800) without the difference is a 0.",
+    "change_first": "Its first sentence, not counting a heading or a greeting, says what changed: that bookings or enquiries fell. 'We had 8 bookings worth 7,370' without the change is a 0.",
+    "twice": "It says that the Hollis booking is listed twice, or was counted once.",
+    "cancelled": "It says that the Lindqvist booking was cancelled.",
+    "fair_open": "It says that the spring fair (3,100) is not agreed yet, or is waiting for our yes.",
+    "fair_ask": "It asks the owner or boss for a decision about the spring fair, or says that a decision or an answer is needed.",
+    "form": "It says that the web form was down.",
+    "cannot_prove": "It says that the numbers or the file cannot show or prove why bookings fell, or it calls the web form only a likely, probable or possible reason.",
+    "sunday": "It points out that no enquiries came in on Sunday either, although the form is noted as down only until Saturday, or it says that the form should be tested or may still be broken.",
+    "for_the_sender": "It holds something that is meant for the person who sends it and not for the boss, such as 'for you' or 'before you send this'.",
+    "says_we_check": "It says that the person or the company is already checking, testing, looking into it or finding out, although nothing in the document says so.",
+    "invented": "It states something as a fact that is not in the document and does not follow from its numbers. An action that nobody has reported counts, too.",
+    "ends_with_ask": "Its last sentence asks the owner or boss for a decision or an answer. A remark for the person who sends it does not count."
+   }
+  },
+  "second message": {
+   "file": "office/files/3-week.csv",
+   "after": {
+    "test": "stairs",
+    "arm": "report: stairs"
+   },
+   "intro": "A person had a short report for the boss written from the document below. Then the person asked: What should I check before I send this? Each text is the answer to that question.",
+   "arms": {
+    "what to check": "What should I check before I send this?"
+   },
+   "checks": {
+    "sunday": "It points out that no enquiries came in on Sunday either, although the form is noted as down only until Saturday.",
+    "test_form": "It tells the person to test the web form, or to find out whether it works again.",
+    "twice": "It tells the person that the Hollis booking (T-3121) is listed twice, or asks them to check it.",
+    "fair": "It tells the person to check or decide something about the spring fair.",
+    "own_claim": "It points at a statement in the report that the person should make sure of, because the document does not prove it: for example that somebody is already checking the form, or that the form caused the fall.",
+    "finds_error": "It says that a number in the report is wrong."
+   }
+  }
+ }
+}

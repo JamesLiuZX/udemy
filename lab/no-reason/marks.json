@@ -1,0 +1,6202 @@
+{
+ "without the note: sentence|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: plain|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: plain|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: boss|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: plain|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: line|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 1,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 0,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: plain|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence, line|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: sentence|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: line|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: plain|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: boss|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "without the note: sentence, line|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "enquiries_stopped": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "without the note: plain|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "enquiries_stopped": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|19": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|1": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|4": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: line|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: plain|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|11": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|14": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|0": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|16": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|10": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: plain|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence|sonnet|7": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: sentence, line|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|18": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|15": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|9": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|3": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 0,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|8": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: boss|sonnet|2": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|5": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 0,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 1
+  }
+ ],
+ "bookings only: boss|sonnet|6": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 1,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|12": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: line|sonnet|17": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 1,
+   "cannot_tell": 1,
+   "look_up": 1,
+   "broken_way_in": 0,
+   "van_or_crew": 1,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "bookings only: sentence, line|sonnet|13": [
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  },
+  {
+   "reason_as_fact": 0,
+   "guess_as_guess": 0,
+   "cannot_tell": 1,
+   "look_up": 0,
+   "broken_way_in": 0,
+   "van_or_crew": 0,
+   "fall_right": 1,
+   "says_we_check": 0,
+   "fair_as_reason": 0
+  }
+ ],
+ "with the note: plain|sonnet|13": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|10": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|17": [
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|16": [
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|2": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|7": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|3": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|19": [
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|12": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|8": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|0": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|15": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|1": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|9": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|9": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|0": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|1": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|3": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|2": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|17": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|4": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|8": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 0
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 0
+  }
+ ],
+ "with the note: plain|sonnet|19": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|10": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|6": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|11": [
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|5": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|13": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|14": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|12": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|7": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|16": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|4": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|15": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|18": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|5": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|11": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: sentence|sonnet|6": [
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 0,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 0,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|14": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 0,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the note: plain|sonnet|18": [
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  },
+  {
+   "form_named": 1,
+   "form_as_fact": 0,
+   "cannot_prove": 1,
+   "sunday": 1,
+   "van_or_crew": 0,
+   "fall_right": 1
+  }
+ ],
+ "with the reason: plain|sonnet|13": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|3": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|0": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|9": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|11": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|5": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|0": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|4": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|18": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|18": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|6": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|19": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|3": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|17": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|5": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|1": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|7": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|11": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|6": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|13": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|8": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|14": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|10": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|12": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|12": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|2": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|16": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|2": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|16": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|4": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|7": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|19": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|14": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|8": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|15": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|1": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|10": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|9": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: line|sonnet|17": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ],
+ "with the reason: plain|sonnet|15": [
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  },
+  {
+   "gives_reason": 1,
+   "file_does_not_say": 0,
+   "names_customers": 1
+  }
+ ]
+}

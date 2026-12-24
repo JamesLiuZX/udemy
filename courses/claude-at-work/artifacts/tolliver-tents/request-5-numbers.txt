@@ -1,0 +1,3 @@
+Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.
+
+Don't write the report yet. First give me the numbers that you would use, as a table: each number, how you worked it out, and which rows are in it. Then list every row that you left out, and why.

@@ -260,3 +260,8 @@ This coin made forty-four percent last year.
 > see: the first shot again, same desk, same light. The coin stands on its edge. On the last line the other forty-nine roll quietly into the frame around it.
 > sound: one coin, then forty-nine.
 > source: L1
+
+## receipt {dur: 13}
+> see: the end card, the same till receipt in every film (kit/receipt.js). It climbs out of the lower edge line by line and is torn off. The fifty bars at its foot are the fifty coins, as wide as their first year was good, number thirty in orange. Beside it a frame and a circle stay free for YouTube's next video and its subscribe button.
+> sound: a small printer, a tear, then eight quiet seconds of music.
+> source: L1

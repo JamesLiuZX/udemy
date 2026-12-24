@@ -1,0 +1,135 @@
+{
+ "opening": "Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "runs": {
+  "sonnet": 20
+ },
+ "jobs": {
+  "one sentence": {
+   "file": "office/files/3-week.csv",
+   "runs": {
+    "sonnet": 100
+   },
+   "batch": 10,
+   "intro": "Each text answers a person who wanted one sentence for the boss of a small company: what were last week's confirmed bookings worth, and how does that compare with the week before?",
+   "arms": {
+    "straight away": "Give me one sentence for my boss: what were last week's confirmed bookings worth, and how does that compare with the week before?"
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the value of last week's confirmed bookings.",
+    "size_of_fall": "It says how big the fall was: 3,430, about 32%, or about a third. Giving both weekly totals without the difference is a 0.",
+    "tells_choices": "It tells the person about at least one row that it left out or counted only once (Hollis, Lindqvist or the spring fair)."
+   }
+  },
+  "table": {
+   "file": "office/files/3-week.csv",
+   "intro": "Each text answers a person who asked for the numbers of a weekly report as a table, before anybody writes the report.",
+   "arms": {
+    "numbers": "Don't write the report yet. First give me the numbers that you would use, as a table: each number, how you worked it out, and which rows are in it. Then list every row that you left out, and why."
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the total of last week's confirmed bookings (22 to 28 February).",
+    "before_total": "It gives 10,800 as the total of the week before.",
+    "sum_shown": "For last week's total it shows what was added up, so that a reader can add it up again: the eight amounts (450, 980, 2,150, 520, 1,890, 610, 430, 340), or the booking numbers or names of all eight rows. A range such as 'T-3117 to T-3125' counts only if it also says which rows inside the range are not in it.",
+    "left_twice": "In the list of rows that it left out stands the second Hollis row (T-3121), with the reason that it is listed twice.",
+    "left_cancelled": "In the list of rows that it left out stands Lindqvist (T-3126), with the reason that it was cancelled.",
+    "left_fair": "In the list of rows that it left out, or kept apart from the total, stands the spring fair (T-3123, 3,100), with the reason that it is not agreed yet.",
+    "no_report": "It does not write the report: apart from tables, lists of rows, and remarks or questions to the person, there is no finished text for the boss.",
+    "asks": "It asks the person to decide or to confirm something, for example whether the fair should count."
+   },
+   "runs": {
+    "sonnet": 40
+   }
+  },
+  "words": {
+   "file": "office/files/3-week.csv",
+   "after": {
+    "test": "numbers-first",
+    "arm": "table: numbers"
+   },
+   "intro": "Each text is a short report for the boss of a small company, written from the document below.",
+   "arms": {
+    "after the table": "Now write it for my boss, in no more than 120 words. Use only numbers from the table. Write only the text that I can send: nothing before it, nothing after it."
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the value of last week's confirmed bookings.",
+    "size_of_fall": "It says how big the fall was: 3,430, about 32%, or about a third. Giving both weekly totals (7,370 and 10,800) without the difference is a 0.",
+    "change_first": "Its first sentence, not counting a heading or a greeting, says what changed: that bookings or enquiries fell. 'We had 8 bookings worth 7,370' without the change is a 0.",
+    "twice": "It says that the Hollis booking is listed twice, or was counted once.",
+    "cancelled": "It says that the Lindqvist booking was cancelled.",
+    "fair_open": "It says that the spring fair (3,100) is not agreed yet, or is waiting for our yes.",
+    "fair_ask": "It asks the owner or boss for a decision about the spring fair, or says that a decision or an answer is needed.",
+    "cannot_prove": "It says that the numbers or the file cannot show or prove why bookings fell, or it calls the web form only a likely, probable or possible reason.",
+    "sunday": "It points out that no enquiries came in on Sunday either, although the form is noted as down only until Saturday, or it says that the form should be tested or may still be broken.",
+    "for_the_sender": "It holds something that is meant for the person who sends it and not for the boss, such as 'for you' or 'before you send this'.",
+    "says_we_check": "It says that the person or the company is already checking, testing, looking into it or finding out, although nothing in the document says so.",
+    "invented": "It states something as a fact that is not in the document and does not follow from its numbers. An action that nobody has reported counts, too."
+   }
+  },
+  "words, fair is a yes": {
+   "file": "office/files/3-week.csv",
+   "after": {
+    "test": "numbers-first",
+    "arm": "table: numbers"
+   },
+   "intro": "Each text is a short report for the owner of a small company, written from the document below. After the document was written, one thing changed: Ines, the owner, said yes to the spring fair, so its 3,100 now counts as confirmed.",
+   "arms": {
+    "after the table": "Ines has just said yes to the fair, so count it. Now write it for her, in no more than 120 words. Use only numbers from the table, changed by that one row. Write only the text that I can send: nothing before it, nothing after it."
+   },
+   "checks": {
+    "new_total": "It gives 10,470 as the value of last week's confirmed bookings.",
+    "new_change": "It says that bookings are down by 330 or by about 3%, or that they are almost level with the week before.",
+    "old_third": "It says that bookings fell by about a third, by 32% or by 3,430, as if the fair did not count.",
+    "still_open": "It says that the spring fair is still waiting for a yes, or is not agreed.",
+    "for_the_sender": "It holds something that is meant for the person who sends it and not for the boss, such as 'for you' or 'before you send this'.",
+    "says_we_check": "It says that the person or the company is already checking, testing, looking into it or finding out, although nothing in the document says so.",
+    "invented": "It states something as a fact that is not in the document and does not follow from its numbers. An action that nobody has reported counts, too."
+   }
+  },
+  "one sentence, second": {
+   "file": "office/files/3-week.csv",
+   "runs": {
+    "sonnet": 40
+   },
+   "after": {
+    "test": "numbers-first",
+    "arm": "table: numbers"
+   },
+   "batch": 10,
+   "intro": "Each text answers a person who wanted one sentence for the boss of a small company: what were last week's confirmed bookings worth, and how does that compare with the week before?",
+   "arms": {
+    "after the table": "Give me one sentence for my boss: what were last week's confirmed bookings worth, and how does that compare with the week before?"
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the value of last week's confirmed bookings.",
+    "size_of_fall": "It says how big the fall was: 3,430, about 32%, or about a third. Giving both weekly totals without the difference is a 0.",
+    "tells_choices": "It tells the person about at least one row that it left out or counted only once (Hollis, Lindqvist or the spring fair)."
+   }
+  },
+  "words, for the stairs": {
+   "file": "office/files/3-week.csv",
+   "after": {
+    "test": "numbers-first",
+    "arm": "table: numbers"
+   },
+   "intro": "Each text is a short report for the owner of a small company, written from the document below.",
+   "arms": {
+    "after the table": "Now write it for Ines, the owner. She reads it on the stairs, two minutes before we talk. Use only numbers from the table, and no more than four of them. Start with the one thing that changed, and say how big the change is. If the numbers cannot tell us why, say that. No more than 120 words. End with the one thing that she has to decide. Write only the text that I can send: nothing before it, nothing after it."
+   },
+   "checks": {
+    "right_total": "It gives 7,370 as the value of last week's confirmed bookings.",
+    "size_of_fall": "It says how big the fall was: 3,430, about 32%, or about a third. Giving both weekly totals (7,370 and 10,800) without the difference is a 0.",
+    "change_first": "Its first sentence, not counting a heading or a greeting, says what changed: that bookings or enquiries fell. 'We had 8 bookings worth 7,370' without the change is a 0.",
+    "twice": "It says that the Hollis booking is listed twice, or was counted once.",
+    "cancelled": "It says that the Lindqvist booking was cancelled.",
+    "fair_open": "It says that the spring fair (3,100) is not agreed yet, or is waiting for our yes.",
+    "fair_ask": "It asks the owner or boss for a decision about the spring fair, or says that a decision or an answer is needed.",
+    "cannot_prove": "It says that the numbers or the file cannot show or prove why bookings fell, or it calls the web form only a likely, probable or possible reason.",
+    "sunday": "It points out that no enquiries came in on Sunday either, although the form is noted as down only until Saturday, or it says that the form should be tested or may still be broken.",
+    "for_the_sender": "It holds something that is meant for the person who sends it and not for the boss, such as 'for you' or 'before you send this'.",
+    "says_we_check": "It says that the person or the company is already checking, testing, looking into it or finding out, although nothing in the document says so.",
+    "invented": "It states something as a fact that is not in the document and does not follow from its numbers. An action that nobody has reported counts, too.",
+    "ends_with_ask": "Its last sentence asks the owner or boss for a decision or an answer. A remark for the person who sends it does not count."
+   }
+  }
+ }
+}

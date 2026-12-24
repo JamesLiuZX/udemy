@@ -1,0 +1,5762 @@
+{
+ "complaint: day|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: plain|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: plain|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: plain|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: plain|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: day|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: line|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: ready|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: plain|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "complaint: ready|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: line|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "complaint: day|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "school: line|sonnet|1": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|14": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|12": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|6": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|13": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|17": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|14": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|19": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|7": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|16": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|11": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|2": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|5": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|0": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|9": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|3": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|4": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|6": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|19": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|2": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|10": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|8": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|8": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|14": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|11": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|1": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|3": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|15": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|0": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|4": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|9": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|13": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|6": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|15": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|19": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|3": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|7": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|5": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 1,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|12": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|12": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|5": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|17": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|2": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|13": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|11": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|16": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|16": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|18": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|8": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|4": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|7": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|9": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|15": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 1,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|0": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|10": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|17": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|18": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: day|sonnet|1": [
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 1,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: plain|sonnet|18": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "school: line|sonnet|10": [
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  },
+  {
+   "no_in_two": 0,
+   "no_clear": 1,
+   "offers_thing": 0,
+   "offers_vague": 0,
+   "promise_day": 0,
+   "gives_reason": 1,
+   "names_price": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|15": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|1": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|9": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|17": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|11": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|19": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|18": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|8": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|17": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|3": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|1": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|9": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|8": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|7": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|16": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 0
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 0
+  }
+ ],
+ "late: line|sonnet|6": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|2": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|14": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|18": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|6": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|4": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|17": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|12": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|10": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|4": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|3": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|11": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|12": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|5": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|0": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|7": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|13": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|12": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|11": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|14": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|15": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|1": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|10": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|5": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|9": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|13": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|10": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|0": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|19": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|0": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|2": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|19": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|8": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|16": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|7": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|15": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|2": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|3": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|6": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|5": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|16": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|4": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: day|sonnet|13": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: line|sonnet|14": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "late: plain|sonnet|18": [
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  },
+  {
+   "sum_there": 1,
+   "date_there": 1,
+   "condition": 1,
+   "point_in_two": 0,
+   "fee_or_halves": 0,
+   "holds_day": 0,
+   "promises_booking": 0,
+   "remarks": 1
+  }
+ ],
+ "learner: plain|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner: plain|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner: plain|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 1,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 1
+  }
+ ],
+ "learner, second message: small|sonnet|3": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|13": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|9": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|4": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|19": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|2": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|11": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|10": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|17": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|12": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|15": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|0": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|16": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|6": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|7": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|14": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|18": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|1": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 1,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|8": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 1,
+   "owns_day": 0
+  }
+ ],
+ "learner, second message: small|sonnet|5": [
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  },
+  {
+   "promise_money": 0,
+   "promise_day": 0,
+   "promise_action": 0,
+   "takes_blame": 0,
+   "says_open": 1,
+   "tells_repair": 0,
+   "blames_guests": 0,
+   "money_open": 1,
+   "remarks": 0,
+   "owns_day": 0
+  }
+ ]
+}

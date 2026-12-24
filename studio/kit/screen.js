@@ -22,7 +22,7 @@ const show = (e, on) => { const v = on ? 'visible' : 'hidden'; if (e.style.visib
 /** A move that starts fast, settles slowly and never overshoots. t90: seconds until nine tenths are done. */
 export const settle = (t90 = 0.45) => { const w = 3.89 / t90, d = 7.6 / w, f = u => 1 - (1 + u) * Math.exp(-u); return { dur: d, ease: p => f(w * p * d) / f(w * d), at: t => (t <= 0 ? 0 : f(w * t)) }; };
 
-export const KINDS = { real: ['Real screen', '#1f7a4d'], answer: ['Real answer, recreated window', '#b06f00'], teaching: ['Recreated for teaching', '#5b5f66'], money: ['Made-up account', '#a02c2c'] };
+export const KINDS = { real: ['Real screen', '#1f7a4d'], answer: ['Real answer, recreated window', '#b06f00'], teaching: ['Recreated for teaching', '#5b5f66'], money: ['Made-up account', '#a02c2c'], count: ['Our own count', '#1d62c9'] };
 
 /** The styles of the plates, once per scene. Asked of the page and not of a memory: a scene that is drawn again starts with an empty root. */
 export function plates(s) {
@@ -37,7 +37,7 @@ export function plates(s) {
 .lwait svg{width:110px;height:110px}.lwait circle{fill:none;stroke:#17191e;stroke-width:7}.lwait path{fill:var(--wait,#1d62c9)}.lwait b{font:700 84px/1 ${UI};min-width:190px;font-variant-numeric:tabular-nums}`).dataset.plates = '';
 }
 
-/** What this screen is: 'real' | 'answer' | 'teaching' | 'money', plus product, plan, date. On the fixed layer, so that no zoom can hide it. */
+/** What this screen is: 'real' | 'answer' | 'teaching' | 'money', or 'count' for bars and boxes that show our own results, plus product, plan, date. On the fixed layer, so that no zoom can hide it. */
 export function label(s, kind, more = '', { at = 0, until } = {}) {
   plates(s); if (!KINDS[kind]) s.fail(`label: no kind "${kind}"`); const [word, c] = KINDS[kind] ?? KINDS.teaching, a = s.at(at), b = until === undefined ? Infinity : s.at(until);
   const e = el('', `<i style="background:${c}"></i><b>${word}</b>${more ? `<span>${more}</span>` : ''}`, s.hud, 'llabel'); s.onFrame(t => show(e, t >= a && t < b)); return e;

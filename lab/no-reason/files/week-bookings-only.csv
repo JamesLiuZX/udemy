@@ -1,0 +1,26 @@
+booking,date,customer,event,value,status
+T-3107,2027-02-15,Whitlock,birthday,640,confirmed
+T-3108,2027-02-15,Marsh End Rowing Club,summer party,1150,confirmed
+T-3109,2027-02-16,Adeyemi,wedding,2280,confirmed
+T-3110,2027-02-16,St Bride's Church,fete,480,confirmed
+T-3111,2027-02-17,Larkin,birthday,390,confirmed
+T-3112,2027-02-18,Coombe Farm Shop,market day,560,confirmed
+T-3113,2027-02-18,Osei,wedding,1940,confirmed
+T-3114,2027-02-19,Frost,anniversary,720,confirmed
+T-3115,2027-02-19,Hallam Printers,staff party,880,confirmed
+T-3116,2027-02-20,Beckett,wedding,1760,confirmed
+T-3117,2027-02-22,Nakamura,birthday,450,confirmed
+T-3118,2027-02-22,Marsh End Primary School,open day,980,confirmed
+T-3119,2027-02-23,Okafor,wedding,2150,confirmed
+T-3120,2027-02-23,Tilly's Tea Room,garden party,520,confirmed
+T-3121,2027-02-24,Hollis,wedding,1890,confirmed
+T-3122,2027-02-24,Greenway Vets,staff party,610,confirmed
+T-3121,2027-02-25,Hollis,wedding,1890,confirmed
+T-3123,2027-02-25,Marsh End Spring Fair,fair (3 days),3100,waiting for our yes
+T-3124,2027-02-25,Petrov,birthday,430,confirmed
+T-3125,2027-02-26,Quill Bookshop,book launch,340,confirmed
+T-3126,2027-02-26,Lindqvist,wedding,1670,cancelled
+
+notes
+van in for a new clutch on Wednesday, 640
+two of the crew off sick on Friday

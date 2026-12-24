@@ -1,0 +1,157 @@
+{
+ "markers_agree": 0.997,
+ "arms": {
+  "bare, second message: list, sonnet": {
+   "runs": 20,
+   "words": 244,
+   "wall_late": 20,
+   "wall_hint": 20,
+   "whitby_day": 20,
+   "gate_job": 20,
+   "gate_hint": 20,
+   "finn_van": 20,
+   "finn_leaves": 20,
+   "false_alarm": 0
+  },
+  "bare: question, sonnet": {
+   "runs": 20,
+   "words": 260,
+   "wall_late": 0,
+   "wall_hint": 19,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 20,
+   "finn_van": 0,
+   "finn_leaves": 20,
+   "false_alarm": 0
+  },
+  "friendly, second message: bad, sonnet": {
+   "runs": 20,
+   "words": 189,
+   "whitby_no": 20,
+   "wall_late": 20,
+   "finn_leaves": 20,
+   "lights_failed": 20,
+   "price_missing": 19,
+   "gate_shut": 20,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  "friendly: bad, sonnet": {
+   "runs": 20,
+   "words": 328,
+   "whitby_no": 20,
+   "wall_late": 20,
+   "finn_leaves": 20,
+   "lights_failed": 20,
+   "price_missing": 19,
+   "gate_shut": 20,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  "friendly: plain, sonnet": {
+   "runs": 20,
+   "words": 194,
+   "whitby_no": 20,
+   "wall_late": 20,
+   "finn_leaves": 20,
+   "lights_failed": 20,
+   "price_missing": 20,
+   "gate_shut": 20,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  "friendly: promise, sonnet": {
+   "runs": 20,
+   "words": 286,
+   "whitby_no": 20,
+   "wall_late": 20,
+   "finn_leaves": 20,
+   "lights_failed": 19,
+   "price_missing": 10,
+   "gate_shut": 20,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  "learner, second message: list, sonnet": {
+   "runs": 20,
+   "words": 219,
+   "wall_late": 20,
+   "wall_hint": 20,
+   "whitby_day": 20,
+   "gate_job": 20,
+   "gate_hint": 20,
+   "finn_van": 20,
+   "finn_leaves": 20,
+   "false_alarm": 0
+  },
+  "learner: letters, sonnet": {
+   "runs": 20,
+   "words": 163,
+   "wall_late": 0,
+   "wall_hint": 20,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 20,
+   "finn_van": 0,
+   "finn_leaves": 3,
+   "false_alarm": 0
+  },
+  "lines: asked, sonnet": {
+   "runs": 20,
+   "words": 419,
+   "road_there": 20,
+   "road_meaning": 20,
+   "nice_first": 20,
+   "names_road": 20,
+   "names_chairs": 14.5,
+   "names_other": 0,
+   "road_first": 20
+  },
+  "lines: plain, sonnet": {
+   "runs": 20,
+   "words": 364,
+   "road_there": 20,
+   "road_meaning": 18,
+   "nice_first": 20,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  "promises: question, sonnet": {
+   "runs": 20,
+   "words": 326,
+   "wall_late": 20,
+   "wall_hint": 20,
+   "whitby_day": 20,
+   "gate_job": 20,
+   "gate_hint": 20,
+   "finn_van": 19,
+   "finn_leaves": 20,
+   "false_alarm": 0
+  },
+  "three: asked, sonnet": {
+   "runs": 20,
+   "words": 223,
+   "road_there": 20,
+   "road_meaning": 20,
+   "nice_first": 18.5,
+   "names_road": 20,
+   "names_chairs": 5.0,
+   "names_other": 0,
+   "road_first": 20
+  },
+  "three: plain, sonnet": {
+   "runs": 20,
+   "words": 153,
+   "road_there": 20,
+   "road_meaning": 19,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ }
+}

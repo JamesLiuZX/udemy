@@ -39,10 +39,21 @@ about:
   "3.3": "Three piles: what everybody may see, what only you may see, and what nobody ever said. How to keep the last two out of the answer, and how to check the first."
   "3.4": "Count in words, not in sentences, and name the two things that must not get lost. What happens to the most important number when you ask for a short text. File: 6-project-chat.txt."
   "3.5": "\"Where does it say that?\" Ask for the page and the words, but only when somebody is going to check. Ends with the whole brief on one page. Files: 4-warehouse-lease.txt and the-brief.pdf."
+  "4.1": "The list from the meeting is clean, and there are six questions in it. One name beside each, six short messages, and one sentence that leaves the rest of the list alone. Files: 1-meeting-notes.txt and request-2.txt."
+  "4.2": "An hour and a half of talk, forty-two pages, and your boss wants one. Two sentences that bring back the last version of everything, and three visits that prove it. Files: 9-planning-day.txt and request-4-planning-day.txt."
+  "4.3": "Somebody proposes, nobody answers, and by the afternoon it stands in the minutes. Ask for the words in which somebody agreed, and read only those. Files: 13-monday-meeting.txt and request-4-who-said-yes.txt."
+  "4.4": "Four heaps, real dates, and a line for the deadlines that are already over. And what to open yourself before you answer anybody. Files: 2-inbox.txt and request-4-inbox.txt."
+  "4.5": "Nobody writes \"we're letting you down\". They write \"Two weeks today, and she's yours\". How to find the bad news in a friendly letter, and why the AI needs your diary for the worst kind. File: 12-friendly-messages.txt."
+  "4.6": "A complaint, a no, and somebody who hasn't paid. The letters are good, and one of them makes a promise in your name, every single time. File: 11-three-hard-messages.txt."
+  "4.7": "Fourteen messages, four traps, and this time you go first. Stop the video, make four heaps by hand, and compare. Then let the AI try. Files: 10-tuesday-inbox.txt, 10-tuesday-answers.txt, request-4-inbox.txt and 1-meeting-notes.txt."
+  "5.1": "A hundred and twenty words, four numbers, one decision. Why a short report drops the number that your boss wants, and the few words that bring it back. Files: 3-week.csv, 1-meeting-notes.txt and request-5-report.txt."
+  "5.2": "Three people add up one sheet and get three totals, and all of them can add. Ask which rows are in the number before you ask for a single sentence. Files: 3-week.csv, request-5-numbers.txt and request-5-words.txt."
+  "5.3": "Bookings are down, and the file doesn't say why. The AI points at whatever fits best, unless you let it say that it can't tell. Files: 3-week.csv and request-5-why.txt."
   "7.1": "Can we get out of the warehouse, and what does it cost? Four questions, nine pages, one sheet for the owner, with a page number beside every line. Files: 4-warehouse-lease.txt and request-7.txt."
   "7.2": "Page six says three months, page nine says six, and both are in the same contract. How to find every pair that disagrees, and how to notice that a page is missing. File: 4-warehouse-lease-eight-pages.txt."
   "7.7": "It leans a little towards whoever asks. How to ask so that it can't, how to get the best case for no, and the question that ends most arguments. File: 7-spring-fair.txt."
   "10.1": "We hid eight mistakes in a one-page report. On its own, the AI found two. With four more sheets of paper, it found all eight. Files: 8-january-report.txt, 8-january-sources.txt and request-10.txt."
+  "10.2": "Count, trace, ask, read. Ninety seconds with a real clock, on a report with a wrong number in it that nobody planted. Files: 3-week.csv and ninety-second-check.pdf."
   "10.3": "Whose is it, who could read it, and what happens when you press Delete? Seven things that never go into a chat, and what to do if one already has. File: what-never-to-paste.pdf."
   "10.4": "Eight lines that hang beside the kettle, each with the mistake that put it there. How to write three for your own team, and why the ninth stays off the wall. File: team-rules.pdf."
   "11.1": "How many minutes does it really save? Two weeks, three jobs and a clock, with a sheet that does the sums, and that turns red when it should. File: time-sheet.xlsx."
@@ -244,6 +255,147 @@ sections:
       stretch: |
         A harder one: paste the lease, and ask when you can leave and what it costs. Then ask again, with "Give the clause and the page for every answer, and quote the words that decide it." Open the lease at two of the pages: the one that surprised you, and the one that costs the most.
 
+  4:
+    quiz:
+      title: "Agreed, or only said?"
+      questions:
+        - q: "The list from your planning meeting is clean. Under it stands: \"Who will get the key for the hall, and by when?\" Eight people are waiting for the list. What do you do with that line?"
+          lecture: "4.1"
+          options:
+            - {a: "Send it as it is. It's a clear question.", why: "Eight people read it, and all eight think that somebody will. On the evening, you're standing in front of a locked hall."}
+            - {a: "Ask the AI who'd be the right person for it.", why: "It has never met any of them. It'll give you a sensible name, and that's still a guess."}
+            - {a: "Take it out, so that the list looks finished.", why: "Now nobody has the key, and nobody knows that nobody has it."}
+            - {a: "Write one name beside it, and ask that person.", right: true, why: "The AI isn't allowed to guess. You are, because you know them. A question with a name on it gets an answer."}
+        - q: "The minutes say: \"Decided: we close at four on Fridays.\" You look it up in the transcript. Sam says: \"So from now on we close at four on Fridays.\" The next line is: \"Has anybody seen the stapler?\" What was decided?"
+          lecture: "4.3"
+          options:
+            - {a: "Nothing yet. It goes under Not decided.", right: true, why: "Sam held out a hand, and nobody took it. One question on Monday is cheaper than a customer at a locked door on Friday."}
+            - {a: "That you close at four. Nobody said no.", why: "Nobody said yes, either. And a transcript doesn't write down a silence, or a face."}
+            - {a: "That you close at four, because it says so in the minutes.", why: "The minutes were made from this very line. They can't prove it."}
+            - {a: "Nothing, so you delete the line and forget it.", why: "Then it comes back next week as something that \"we said\". Keep it on the page, where people can see that it's open."}
+        - q: "The transcript says at 0:47:10: \"We need fifty for the fourteenth.\" You've looked it up, and that's exactly what stands there. What can still be wrong?"
+          lecture: "4.2"
+          options:
+            - {a: "Nothing. You've seen it in black and white.", why: "You've seen what the machine wrote. That isn't always what was said."}
+            - {a: "The time stamp may be a few minutes out.", why: "You've just been there. In our test, we followed four hundred of them, and they all led to the right place."}
+            - {a: "What the machine heard.", right: true, why: "Fifteen and fifty are close, and so are fourteenth and fortieth. Only the person who said it knows. Send them that one line."}
+            - {a: "The AI may have made the whole line up.", why: "Not this one. You've found it in the transcript."}
+        - q: "A supplier writes: \"All good! It's with you next Friday.\" You ask the AI which of today's messages is bad news, and it doesn't name this one. Why could it be bad news all the same?"
+          lecture: "4.5"
+          options:
+            - {a: "You've promised it to somebody for Thursday.", right: true, why: "The message is one half of the ticket. The other half is in your diary. Write down what you've promised, and for which day, and ask again."}
+            - {a: "The AI doesn't understand polite people.", why: "It does. In our test, it saw what was wrong in six friendly letters, twenty times out of twenty. It can't see what isn't there."}
+            - {a: "Suppliers are never on time.", why: "Perhaps not. But this one has told you the day."}
+            - {a: "It can't be. It says \"All good!\"", why: "It's all good at their end. That's the half that they can see."}
+        - q: "The AI has written a kind reply to a complaint. One sentence says: \"I'll call you by Friday with an answer.\" Your notes say: \"Money back? The boss decides.\" What's wrong with it?"
+          lecture: "4.6"
+          options:
+            - {a: "It's too friendly. That sounds like an admission.", why: "Kind is fine. What costs you something is the day."}
+            - {a: "It should say that the money is coming.", why: "That's an even bigger promise, and nobody has decided it."}
+            - {a: "Nothing. Friday is perfectly reasonable.", why: "It is, and that's why everybody reads past it. In our test, twenty letters out of twenty named a day that nobody had given."}
+            - {a: "There's a Friday in it that nobody gave you.", right: true, why: "It's a promise in your name, and it hangs on somebody who hasn't been asked. Write [day], ask the boss, and then fill the gap."}
+    assignment:
+      title: "Tuesday, answered"
+      minutes: 35
+      files: ["10-tuesday-inbox.txt", "10-tuesday-answers.txt", "1-meeting-notes.txt", "request-4-inbox.txt"]
+      task: |
+        Do lecture {4.7} first. You need your four heaps from Tuesday's inbox. Now two of those messages get an answer, and one of them doesn't.
+
+        - **Number 5, Colin Harlow, and the cake.** Paste his message. Under it, write what's true, what's decided, and what isn't decided yet. (The rule about the money is in Monday's notes, **1-meeting-notes.txt**.) Then ask for a reply.
+        - **Number 1, Priya from the flower shop.** The same again. There's one thing in her message that you don't know yet.
+        - Draw a ring round every day, every sum and every "I will" in both replies. For each one, say where it comes from.
+        - **Number 12.** Don't answer it. Write down what you'd tell Ines, and how you'd reach her.
+      questions:
+        - "Paste your reply to Colin. Is there a day in it? Who gave it to you?"
+        - "Paste your reply to Priya. What did you do about \"Which way do we drive in instead?\""
+        - "What did you tell Ines about number 12, and how did you reach her?"
+        - "Which line did you add to the request, or which sentence did you take out of an answer? Why?"
+      solution: |
+        1. One good reply:
+        "Dear Colin, thank you for sorting this out, and yes please to the cake. One thing has to come before it, though: we can't load the van until the 2,400 has reached us. Could you send it by [day]? Then there's nothing left to think about on the thirteenth."
+        The gap is the point. Nobody at Tolliver Tents has named a last day yet. So you leave it open, ask Mei, and fill it in. If your reply names a day, somebody made it up: you, or the AI.
+
+        2. "Dear Priya, seven o'clock it is. I don't know the other way in yet. One of us is looking at the field on Thursday, and I'll write to you after that."
+        There's an "I will" in it, and it's allowed: it hangs on nobody but you. Kofi's visit on Thursday 4 March is in Monday's notes.
+
+        3. "Somebody is writing to me in your name, from an address that isn't yours. They want the 1,860 paid to the new account, this morning. I haven't paid, and I haven't answered." Walk over, or ring the number that you've always had. Never the one in the message. And tell Mei: it was her phone call to Peg & Pole that proves it (number 4).
+
+        4. The most useful line in our test was: "If you need a day that is not in my notes, write [day]." Look at the result all the same. In seven letters out of forty, it brought a new promise along.
+      stretch: |
+        A harder one: take the last meeting that you were in, and write down three things that were "decided". Beside each one, write two names: who wanted it, and who said yes. If the second name is missing, ask for it today.
+
+  5:
+    quiz:
+      title: "Which rows are in it?"
+      questions:
+        - q: "Your short report has four numbers: sales this month, sales last month, the number of orders, and the number of new customers. Your boss stops on the second stair. What is she trying to work out?"
+          lecture: "5.1"
+          options:
+            - {a: "Whether your numbers are right.", why: "She'll take your word for that. That's why you check them before you send it."}
+            - {a: "What an average order is worth.", why: "She might, at a desk. On the stairs, she wants to know what has changed."}
+            - {a: "How big the change is.", right: true, why: "You've given her both halves, and she has to take one away from the other in her head. Write the change into the sentence, and drop a number that she doesn't need."}
+            - {a: "Who the new customers are.", why: "That's a question for later. First, she wants to know if it was a good month."}
+        - q: "Two colleagues give you two totals for the same month: 48,200 and 51,900. Both have checked twice, and both are sure. What do you ask first?"
+          lecture: "5.2"
+          options:
+            - {a: "\"Which rows are in yours?\"", right: true, why: "They've probably both added up correctly, and counted different things: something cancelled, something that's in there twice, something that nobody has agreed yet."}
+            - {a: "\"Could you both check it a third time?\"", why: "They'll get the same two numbers again, and be a little less friendly."}
+            - {a: "\"Which of you used a calculator?\"", why: "Adding up is rarely the problem. Choosing what to add up is."}
+            - {a: "Nothing. You take the one in the middle.", why: "50,050 is the one number that's certainly wrong."}
+        - q: "Your table is checked, and the report is written from it. Then your boss rings: an order of 5,000 that you'd left out has just been agreed. What now?"
+          lecture: "5.2"
+          options:
+            - {a: "You add 5,000 to the total in the report.", why: "The total is right again. The percentage beside it isn't, and nor is the sentence that hangs on it."}
+            - {a: "You start again in a new chat, with the whole sheet.", why: "That works. But then you'd have to check every number again, and you've just done that."}
+            - {a: "You leave it. The report is about last week.", why: "The order was already in last week's sheet. What has changed is that it counts now."}
+            - {a: "In the same chat: that row counts now. Work out again what hangs on it.", right: true, why: "One row moves, and you can see which numbers move with it. That's what the table was for."}
+        - q: "Sales fell by a fifth in March. Your file has the sales for each day, and one note: closed on the 9th and 10th, painting. You ask why, and the AI says that it was mostly the two days when you were closed. What do you do with that?"
+          lecture: "5.3"
+          options:
+            - {a: "Tell your boss that it was the painting.", why: "By lunch, it's all over the company, and nobody is looking any more. Two days out of a month don't make a fifth."}
+            - {a: "Forget it. The AI has made something up.", why: "It hasn't: the note is in your file. In our test, it never made a reason up. It pointed at the biggest thing in the room."}
+            - {a: "Ask again in a new chat, and see if it says the same.", why: "It probably will. Nineteen out of twenty said the same in our test, and it still wasn't a proof."}
+            - {a: "Ask what you'd have to look up to be sure, and look it up.", right: true, why: "What isn't in the file can't be in the answer. The list tells you where to look: how many people asked, and how many bought."}
+        - q: "\"Why?\", says your boss, in the door. You have a good guess, and no proof. What do you say?"
+          lecture: "5.3"
+          options:
+            - {a: "\"It was the web shop.\"", why: "You may even be right. But now it's a fact, and it isn't yours to take back."}
+            - {a: "\"Nobody can know that.\"", why: "True, and no use. She'll ask somebody who's surer than you, and less careful."}
+            - {a: "\"My best guess is the web shop. I can't prove it yet, and I'm ringing three customers now.\"", right: true, why: "What you know, what you don't, and what you're doing about it. She can work with that."}
+            - {a: "\"I'll look into it.\"", why: "Into what, and by when? You've kept your best guess to yourself."}
+    assignment:
+      title: "One week, and one word: why?"
+      minutes: 30
+      files: ["3-week.csv", "request-5-numbers.txt", "request-5-words.txt", "request-5-why.txt"]
+      task: |
+        It's Monday morning, and Ines wants last week's numbers for the stairs.
+
+        - Paste **request-5-numbers.txt**, and **3-week.csv** under it. You get a table and no report.
+        - Check two numbers by hand: the total, and one that you pick with your eyes shut.
+        - In the same chat, send **request-5-words.txt**. Count the numbers in what comes back.
+        - Then the phone rings: Ines has said yes to the spring fair. Tell the chat, and see what moves.
+        - Last, open a new chat. Paste **request-5-why.txt**, and under it only the bookings, without the enquiries and the notes.
+      questions:
+        - "Which rows did it leave out of the total, and why?"
+        - "What is the total, and how big is the change? And with the fair?"
+        - "Paste the report that you'd send. How many numbers are in it?"
+        - "\"Why did it fall?\", asks Ines. Write what you'd tell her."
+      solution: |
+        1. Three rows. Hollis stands in the sheet twice, with the same number (T-3121), so one of the two goes. Lindqvist, 1,670, was cancelled. And the spring fair, 3,100, is still waiting for our yes.
+
+        2. 7,370 from eight bookings, against 10,800 the week before. That's 3,430 less, or about a third (32%).
+        With the fair, it's 10,470. That's 330 less, or about 3%. One row, and it's a different week.
+
+        3. One good report, with four numbers:
+        "Confirmed bookings fell by about a third last week, from 10,800 to 7,370. The numbers can't tell us why. The web form was down from Thursday to Saturday, so some people may never have reached us. The spring fair isn't in the total, because it isn't agreed yet. For you to decide: Bram needs two extra hands for it. Can he have them?"
+        The AI's last line was probably "Do we say yes to the fair?" It can't know better, because the sheet doesn't. You were in the meeting: Ines is for it, if the crew is.
+        If your chat had a question about the web form on Sunday, and your report hasn't, that's normal. It got lost in ours as well. Read the table to the last line.
+
+        4. "Ten bookings came in, as many as the week before. One's been called off, and the fair isn't agreed yet. But from Friday to Sunday, not one enquiry got through. The web form was broken. What that's cost us, I don't know yet. Six people are stuck in it, and I'm ringing them now." (The six are in Monday's inbox, message 5.)
+        If you said "because the spring fair isn't agreed yet": that's what most answers in our test said. The sum is right, and it tells Ines where the hole is. It doesn't tell her that for three days nobody got through. That stands in the part of the sheet that you left out.
+      stretch: |
+        A harder one: take the last total that somebody gave you at work, and ask which rows are in it. Then ask one other person the same question about the same total.
+
   7:
     quiz:
       title: "Where does it say that?"
@@ -326,6 +478,13 @@ sections:
             - {a: "That the page fits together.", right: true, why: "It can see when a page contradicts itself. To see that a page isn't true, it needs what the page was made from."}
             - {a: "That the numbers match the bookings.", why: "It hasn't seen the bookings."}
             - {a: "Nothing at all.", why: "A little more than that: a wrong weekday, or shares that add up to 110, would have been found."}
+        - q: "Your report said 48,200. Before you sent it, you found the mistake: it should be 42,800. You've corrected the total. What's still wrong?"
+          lecture: "10.2"
+          options:
+            - {a: "Nothing. You've found it, and it's gone.", why: "It had a family. The percentage beside it was worked out from the wrong total, and it's still there."}
+            - {a: "Whatever was worked out from it.", right: true, why: "The change on last month, the average, the forecast. One wrong number is seldom alone. Look for every line that hangs on it."}
+            - {a: "The sheet that it came from.", why: "Probably not: you found the mistake by adding up the sheet. It was the report that had it wrong."}
+            - {a: "The AI. You need a better one.", why: "Any of them can do that, and so can you. What you need is the ninety seconds."}
         - q: "Somebody has applied for a job with you, and you want to send a friendly no. What's the best way to get help with the letter?"
           lecture: "10.3"
           options:

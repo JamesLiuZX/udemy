@@ -5,7 +5,7 @@ published, with the losers left in.
 
 **House rules**
 
-1. The plan is written and committed before the first run. It says what we count and what would prove us wrong.
+1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The ten tests of 24 December were not: their plans say so.)
 2. Every run is kept in `runs.jsonl`, the bad ones too. Nothing is dropped unless the plan said so.
 3. Sample data only. Invented people, invented companies, invented messages. Real numbers carry a source and a date.
 4. We say how many times we ran it, on what, and on which day. A small test is called small.
@@ -20,7 +20,7 @@ published, with the losers left in.
 | [`short`](short/) | Five ways to ask for a short text | 75 | "Eight sentences" is as long as no limit at all. Ask for words | No |
 | [`missing-page`](missing-page/) | The last page of a contract never got scanned. Does the AI notice? | 140 | Two of three models: every time. But all 60 plain answers gave the (wrong) date first and the warning later | Mostly |
 | [`clash`](clash/) | Page 6 says three months. Page 9 says six. Can one sentence find all such pairs? | 60 | All four pairs, in 60 of 60 runs. And a loose end in our lease that we had not seen ourselves | Half |
-| [`planted-errors`](planted-errors/) | Eight mistakes in a report | 240 | With the sources: all eight, in 119 of 120 runs. Without them: two | Half |
+| [`planted-errors`](planted-errors/) | Eight mistakes in a report | 300 | With the sources: all eight, in 149 of 150 runs. Without them: two | Half |
 | [`long-list`](long-list/) | Paste a longer and longer list. When does the total go wrong? | 144 | Right to the cent in 116 of 120. The misses were small, and looked right | No |
 | [`portfolio-check`](portfolio-check/) | The same messy broker statement, again and again | 120 | The sums were right. One missing row, our own accident, was noticed by 5 of 60 plain answers | Half |
 | [`look-inside`](look-inside/) | Seven questions about a portfolio, one missing number, one planted lie | 180 | Two of three models: perfect. The smallest forgot what sits inside the funds | Mostly not |
@@ -29,13 +29,26 @@ published, with the losers left in.
 | [`interview-help`](interview-help/) | What does the AI make up when it writes your answer? | 180 | Hardly any numbers. Small extras in two of three answers | Half |
 | [`today`](today/) | A message from Sunday says "today". It's Monday. Does the AI notice? | 120 | Not once in 40 plain answers. One line repairs it: 39 of 40. Our own answer sheet had it wrong too | Yes |
 | [`old-file`](old-file/) | Two price lists for the same tent. Which price does it give you? | 60 | No year on the files: it says that they disagree, 30 of 30. A year in the name: the new price, 30 of 30 | Half |
+| [`forty-pages`](forty-pages/) | A transcript of 42 pages. What does the AI miss, and does it help to cut the text up? | 120 | Nothing: all twelve decisions, 20 of 20. But no plain list says what was changed. Cut into four, 8 of 20 lists put the biggest job on the wrong day | No |
+| [`who-said-yes`](who-said-yes/) | Six things sound agreed, and nobody agreed. Do they come back as decisions? | 500 | From a transcript: 0 of 240 with the two larger models. The smallest believes whoever sounds sure. From our own notes: all five, 20 of 20 | No |
+| [`second-pass`](second-pass/) | Put six answers into a finished list. Does it leave the rest alone? | 40 | "Put them in.": a third of the old lines came back in other words. "And change nothing else": not one | Yes |
+| [`tuesday`](tuesday/) | "In the order of the deadlines", or four heaps? And a second inbox with four new traps | 140 | By deadline, the top of the list was already over, 19 of 20. All four traps in one answer: 0 from the inbox alone, 5 with Monday's notes, 40 of 40 with the four heaps and the notes | Half |
+| [`bad-news`](bad-news/) | Friendly messages that hide bad news. Does a summary lose it? | 260 | No: all six hidden pieces, 20 of 20. But ask for the list and the bad news in one request, and the list goes flat. Which message changes a promise? From the letters alone the late wall is never seen (0 of 40), with a list of six promises always (60 of 60) | No |
+| [`hard-replies`](hard-replies/) | A complaint, a no, a late payer. What does the AI promise in your name? | 240 | The plain letters were good, and all 40 answers to the complaint promised a day that nobody had named. Our careful line ended that, and put holes into 40 of 40 letters to two messages that had needed nothing. The small line "write [day]", sent after the letter, mended it in 20 of 20 | Half |
+| [`stairs`](stairs/) | A report of 120 words. What falls out? | 140 | Twelve numbers in a hundred words. "No more than four numbers" held in 80 of 80, and threw out the one that mattered: from 16 of 20 to 0. Six more words brought it back | Half |
+| [`numbers-first`](numbers-first/) | The numbers as a table first, then the words | 240 | The table was complete and right in 40 of 40, and the words kept to it. But the total was right without it, too: 100 of 100 | Half |
+| [`no-reason`](no-reason/) | Bookings fell, and nothing in the file says why. Does the AI say so? | 280 | With nothing but the bookings: 1 of 20. In 19 of 20 it named the biggest open booking instead. With one more line 20 of 20 said so, and 19 asked for the very table that we had cut out. It never made up a reason | No |
+| [`own-mistake`](own-mistake/) | The report has a wrong total. Which question finds it? | 120 | Any of three, in the same chat: 60 of 60. In a new chat 19 of 20, and once "I found no mistakes" | No |
 
-That is 2,783 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
+That is 4,923 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
 (`one-line`, the update), a row that we forgot to number (`portfolio-check`),
-and an answer sheet that misread the word "today" (`office`, found and tested in `today`).
+an answer sheet that misread the word "today" (`office`, found and tested in `today`), a plan that called a good guess "the true reason" (`no-reason`),
+and a column "something else is wrong" that was only a number until we had the sentences listed (`forty-pages`).
 
 **How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
-Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat. The runs go
+Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat.
+The exceptions are second messages (some runs in `bad-news`, `hard-replies`, `stairs`, `numbers-first` and `own-mistake`): there the chat goes on from a saved answer, word for word.
+One test cuts a long text into parts (`forty-pages`): there, one answer is five messages. The runs go
 through the Claude Code command line at medium effort, not through the Claude app, so the app may behave a little differently.
 Models are the ones current on the day in the folder's plan. Repeat the tests later and you will get other numbers.
 That is normal, and it is one of the lessons.
@@ -43,4 +56,9 @@ That is normal, and it is one of the lessons.
 ```bash
 python3 lab/run.py office one-line short              # names of folders. Does only the runs that are missing
 python3 lab/mark.py office one-line short             # blind marking, then results.json in each folder
+python3 lab/week-count.py stairs numbers-first no-reason      # words, numbers and wrong totals, counted by program
+python3 lab/pick.py --check courses episodes          # is every real answer that we show still letter for letter the saved one?
 ```
+
+A test can describe itself in `lab/<name>/jobs.json`: file, requests, checks, opening. `run.py <name>` and `mark.py <name>` read the same file.
+`LAB_AT_ONCE=4` in front of `mark.py` keeps it to four calls at a time.

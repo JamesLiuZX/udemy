@@ -153,7 +153,7 @@ function desk(s, ep, wall) {
     cursor: o => cursor(s, o),
 
     // ---------------------------------------------------------------- honest labels and signs
-    /** What this screen is: 'real' | 'answer' | 'teaching' | 'money', plus product, plan, date. A zoom cannot hide it. */
+    /** What this screen is: 'real' | 'answer' | 'teaching' | 'money', or 'count' for bars and boxes that show our own results, plus product, plan, date. A zoom cannot hide it. */
     label: (...a) => screens.label(s, ...a),
     /** Where are we: "Step 2 of 4 Paste". Top right, changes on the cut. */
     step: (...a) => screens.step(s, ...a),

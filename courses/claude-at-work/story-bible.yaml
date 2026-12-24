@@ -65,10 +65,10 @@ week_22_to_28_february:
   enquiries_by_day: {this_week: [8, 7, 9, 2, 0, 0, 0], week_before: [7, 8, 6, 9, 8, 12, 9]}   # Monday to Sunday. The form was down until Saturday, and Sunday is 0 as well
   confirmed_by_days: {monday_to_wednesday: [6600, 4940], thursday_to_sunday: [770, 5860]}   # this week, the week before
   came_in: "Ten bookings in both weeks, 12,140 against 10,800. What is missing is one that was cancelled and one that waits for our yes"
-  why_it_fell: "Not settled, and nothing in the files settles it. The broken form is the best guess (lecture 5.3). Never call it the reason"
+  why_it_fell: "The sum is clear: of last week's ten bookings, one was cancelled and the fair isn't agreed yet. What the broken form has cost, nobody knows, and nothing in the files settles it. Never call the form the reason. The fair is only where the hole is (lecture 5.3)"
   form: "Down from Thursday to Saturday (note under the sheet). Fixed on Saturday morning (message 5), broke again the same day (notes of the Monday meeting), and Asha chases Owen. Six enquiries were stuck, with phone numbers, and nobody has answered them yet"
   three_sums: "Luca counts every row, 14,030. Bram counts the fair, 10,470. Mei counts what is agreed, 7,370 (lecture 5.2)"
-  yes_to_the_fair: "Only supposed in lecture 5.2 ('let's say she rings'). In the story the fair stays open until 7.7"
+  yes_to_the_fair: "At the Monday meeting Ines said yes, if the crew is all right with it, and Bram wants two extra hands. So the report of lecture 5.1 ends on 'can he have them?'. In 5.2 the yes is only supposed ('let's say she rings'). In the story the fair stays open until 7.7"
 
 lease:
   unit: "Unit 7, Marsh End Yard"
@@ -132,7 +132,7 @@ january_report:                       # lab/planted-errors
 hard_messages:                        # lecture 4.6, file 11-three-hard-messages.txt. All three came on Monday 1 March 2027
   Ruth Amberley: "Her father's eightieth, Saturday 27 February: the small tent, 420, paid. Forty people, food for 380. From about one o'clock it dripped on the salmon. Nobody knows why yet: the seam that Kofi mended on 5 February, or tables pushed against the rolled-up side. Kofi looks on Tuesday 2 March. Money back: Ines decides, and nobody has asked her"
   Nell Prior: "Head teacher, Marsh End Primary School. Wants the big tent for nothing on Saturday 19 June. The answer is no. Twenty chairs or a discount is only Luca's idea"
-  Gil Rowe: "Coombe Farm Shop, fourth year, always pays, always late. Invoice 2198, the Christmas market, 1,240, due on 15 January, two reminders. He pays by Friday 12 March, and there is no new booking before that. Wants the small tent on Saturday 27 March"
+  Gil Rowe: "Coombe Farm Shop, fourth year, always pays, always late. Invoice 2198, the Christmas market, 1,240, due on 15 January, two reminders. He pays by Friday 12 March, and there is no new booking before that. Wants the small tent on Saturday 27 March. T-3112 in 3-week.csv (market day, 560, came in on 18 February) is an older booking for another day"
 
 tuesday_inbox:                        # lecture 4.7, file 10-tuesday-inbox.txt. Tuesday 2 March 2027, 08:40
   Station Garage: "Pete. His 'tomorrow at ten', written on Monday evening, is Tuesday 2 March. Ring before nine"
@@ -151,9 +151,9 @@ thursday_letters:                     # lecture 4.5, file 12-friendly-messages.t
   Mrs Ellery: "The lights failed at her party on Saturday 27 February"
   Lark Telecom: "The old phone plan becomes 'Comfort' on 1 April. No price is given"
   Marsh End Yard: "New surface. The gate is shut from Friday 19 March and opens on Monday 22 March"
-  Abi Novak: "Saturday 14 August, the small tent, 60 guests, deposit paid"
+  Abi Novak: "Saturday 14 August, the small tent, 60 guests, deposit paid. T-3092 in 8-january-sources.txt, a wedding, 2,150"
   Lena: "Marsh End Library, Friday 9 April, 40 chairs. On 8 March it becomes 30 more (lab/who-said-yes)"
-  Marsh End Bowls Club: "Saturday 20 March, spring supper, 60 chairs by ten in the morning. Their first booking ever. Asha's 'It's their first time' on 8 March is about the same club, and the 12th of June"
+  Marsh End Bowls Club: "Saturday 20 March, spring supper, 60 chairs by ten in the morning. Not the Dunmore Bowls Club (T-3083, 12 June, 640), which is the club in the Monday meeting of 8 March"
 
 two_weeks_with_a_clock:               # lectures 11.1 and 11.2, page D07. Every minute here is an invented example
   when: "By hand 8 to 12 March 2027, with the AI 15 to 19 March"

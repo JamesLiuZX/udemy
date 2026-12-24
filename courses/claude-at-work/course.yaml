@@ -137,7 +137,7 @@ freshness_watch:
   - {lecture: "2.3", why: "how projects and files look"}
   - {lecture: "2.4", why: "four other products"}
   - {lecture: "9.1", why: "scheduled tasks: name, plan and limits"}
-  - {lecture: "4.4", why: "the e-mail trial and the outside inbox test: does each page still say it?"}
+  - {lecture: "4.4", why: "the e-mail trial, the outside inbox test and the help page about connectors: does each page still say it?"}
   - {lecture: "10.3", why: "who can open the chats, and what delete does: seven pages of three makers"}
   - {lecture: "11.1", why: "the study with the programmers: its own page calls it out of date, and a newer count may come"}
   - {lecture: "11.2", why: "price and smallest size of the Team plan, also on page D07"}
@@ -214,9 +214,9 @@ sections:
     title: "Reports and Slides"
     goal: "Workflow 3, the weekly report. Workflow 4, a memo turned into five slides."
     lectures:
-      - {id: "5.1", title: "Workflow 3: the report your boss reads on the stairs", duration: 4, status: planned}
-      - {id: "5.2", title: "Numbers first, words second", duration: 4, status: planned}
-      - {id: "5.3", title: "When the numbers cannot tell you why", duration: 4, status: planned}
+      - {id: "5.1", title: "Workflow 3: the report your boss reads on the stairs", duration: 3, status: planned}
+      - {id: "5.2", title: "Numbers first, words second", duration: 3, status: planned}
+      - {id: "5.3", title: "When the numbers cannot tell you why", duration: 3, status: planned}
       - {id: "5.4", title: "Four weeks in a row: a report that remembers", duration: 6, status: planned}
       - {id: "5.5", title: "Workflow 4: a memo becomes five slides", duration: 8, status: planned}
       - {id: "5.6", title: "One message per slide, and the slide you delete", duration: 6, status: planned}

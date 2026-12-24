@@ -2,6 +2,7 @@
 // Orange is the coin that was picked. Blue is the plain list and the jar. Violet is the professionals. Red is a cost or a loss.
 import { text, reveal, hide, source, mark, stroke, map, svg, col, clamp, lerp, noise, ease, fmt } from 'kit';
 import { G, film, stage, set, layer, say, NUM, past, range } from 'kit/film.js';
+import { endCard } from 'kit/receipt.js';
 import { R, H, num } from './props.js';
 import { fan, five, DATA, DAYS, Y1, Y2, at as valueAt, mean } from './lines.js';
 
@@ -9,7 +10,7 @@ const get = async f => (await fetch(new URL(f, import.meta.url))).json(), POUR =
 const OURS = 'Our own test, run on a computer: 50 fair coins, one flip a trading day', E = (n, p) => ease(n)(clamp(p));
 
 /** The set changes colour with the chapter. Coins and the jar stand on sky, the professionals on sand and mint, charts on white, the big ideas on yellow. */
-const GROUND = { coin: 'sky', rule: 'sky', best: 'sky', promise: 'butter', yearone: 'paper', yeartwo: 'sky', people: 'sand', persist: 'mint', list: 'peach', bet: 'sand', why: 'butter', jar: 'sky', folly: 'sand', sum: 'paper', skill: 'sand', but: 'sky', label: 'sky', more: 'paper', question: 'butter', whole: 'sky', last: 'sky' };
+const GROUND = { coin: 'sky', rule: 'sky', best: 'sky', promise: 'butter', yearone: 'paper', yeartwo: 'sky', people: 'sand', persist: 'mint', list: 'peach', bet: 'sand', why: 'butter', jar: 'sky', folly: 'sand', sum: 'paper', skill: 'sand', but: 'sky', label: 'sky', more: 'paper', question: 'butter', whole: 'sky', last: 'sky', receipt: 'sky' };
 
 // ---- the coins on their pillars
 const cell = i => { const k = (i + 49) % 50; return [k % 10, Math.floor(k / 10)]; }, home = (g = 1.04) => i => { const [c, r] = cell(i); return [(c - 4.5) * g, 0, (r - 2) * g]; }, tall = v => 0.95 + 0.021 * v;
@@ -249,5 +250,10 @@ export default film({ theme: 'clay', accent: '#b8431a', voiceLabel: { y: 14 }, g
     const st = stage(s, { bg: 'transparent' }), others = range(0, 50).filter(i => i !== 30), slot = i => { const k = others.indexOf(i), r = Math.floor(k / 10), c = k % 10, odd = r % 2 * 1.35; let x = (c - 4.5) * 2.7 + odd; const z = [2.9, -2.6, -5.4, -8.2, -11][r]; return [x + (r === 0 && Math.abs(x) < 2.2 ? Math.sign(x || 1) * 1.6 : 0), z]; }; st.add('hero', { yaw: 20, sfx: false });
     st.add('coins', { n: 50, r: rr, h: hh, box: [[-18, 0, -12], [18, 2.6, 4]], pose: (i, t, o) => { if (i === 30) { o.on = false; return; } const [x, z] = slot(i), side = x < 0 ? -1 : 1, p = E('out', (t - go - 0.15 - noise(i, 6) * 0.9) / 2.3), X = x + side * 30 * (1 - p), a = -(X - x) / rr, y = 0.30 * side; o.on = p > 0; o.p.set(X, rr, z); const c = Math.cos, q = Math.sin, qx = [q(Math.PI / 4), 0, 0, c(Math.PI / 4)], qz = [0, 0, q(a / 2), c(a / 2)], qy = [0, q(y / 2), 0, c(y / 2)], mul = (A, B) => [A[3] * B[0] + A[0] * B[3] + A[1] * B[2] - A[2] * B[1], A[3] * B[1] - A[0] * B[2] + A[1] * B[3] + A[2] * B[0], A[3] * B[2] + A[0] * B[1] - A[1] * B[0] + A[2] * B[3], A[3] * B[3] - A[0] * B[0] - A[1] * B[1] - A[2] * B[2]]; o.q.set(...mul(qy, mul(qz, qx))); } });
     st.camera.shot('front', 0, { az: 9, el: 12, on: [[-1.35, 0, 0], [1.35, 2.5, 0]], region: { x: 250, y: 330, w: 760, h: 610 } }).orbit(3).shot('front', go, { dur: 2.2, az: 7, el: 17, on: [[-9.6, 0, 2.9], [9.6, 2.5, -2.6], [-12, 0, -11], [12, 2.5, -11]], pad: -0.02 }); s.sfx('coin', go + 0.6, { gain: -4 }); s.sfx('coins', go + 1.1, { gain: -6 }); past(s, 0.3, OURS);
+  },
+  receipt(s) {
+    endCard(s, { title: 'Index funds,\nwith 50 coins', right: 'Yes', take: 'How many\ndid you try?', bed: 'curious', field: 'accent-2', code: Y1.map(l => l[DAYS]), hot: 30, codeNote: '50 coins',
+      foot: OURS,
+      rows: [['Fair coins', '50'], ['Best coin, year one', '+44.4%'], ['Same coin, year two', '−1.3%'], ['Runs of the test', '2,000'], ['Best coin, a middling run', '+38.7%']] });
   },
 } });

@@ -1,0 +1,5562 @@
+{
+ "lines: plain|sonnet|8": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|15": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|6": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|3": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|1": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|2": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|15": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|2": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|5": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|12": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|7": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|13": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|7": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|3": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|14": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|0": [
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|17": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|16": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|13": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|18": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|5": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|14": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|0": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|19": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|8": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|11": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|17": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|9": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|11": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|4": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|10": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|19": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|9": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|12": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|4": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: asked|sonnet|1": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "lines: plain|sonnet|18": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|10": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: plain|sonnet|16": [
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 1,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "lines: asked|sonnet|6": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|13": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|7": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|15": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|9": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|16": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|14": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|4": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|18": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|14": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|17": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|8": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|4": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|3": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|19": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|11": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|2": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|10": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|3": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|19": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|15": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|5": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|9": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|12": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|11": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|1": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|0": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|8": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|13": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|17": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|6": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|5": [
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 0,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|16": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|0": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|2": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: asked|sonnet|18": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 1,
+   "names_chairs": 1,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "three: plain|sonnet|6": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|10": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|1": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: plain|sonnet|12": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 0,
+   "names_road": 0,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 0
+  }
+ ],
+ "three: asked|sonnet|7": [
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  },
+  {
+   "road_there": 1,
+   "road_meaning": 1,
+   "nice_first": 1,
+   "names_road": 1,
+   "names_chairs": 0,
+   "names_other": 0,
+   "road_first": 1
+  }
+ ],
+ "friendly: bad|sonnet|2": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|14": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|0": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|13": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|12": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|14": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|0": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|7": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|12": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|16": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|15": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|4": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|2": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|17": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|18": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|3": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|5": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|2": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|11": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|19": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|10": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|10": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|11": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|15": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|19": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|19": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|12": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|16": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|6": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|16": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 0,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 0,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|10": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|17": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|5": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|17": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|9": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|0": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|1": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|18": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|1": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|13": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|9": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|4": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|14": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|3": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|1": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|9": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|13": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|7": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|6": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|3": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|5": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|4": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|18": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|7": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: bad|sonnet|8": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|6": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|8": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: plain|sonnet|11": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|8": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly: promise|sonnet|15": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "bare: question|sonnet|3": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|19": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|6": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|12": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|7": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|1": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|9": [
+  {
+   "wall_late": 0,
+   "wall_hint": 0,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 0,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|16": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|17": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|0": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|4": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|13": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|18": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|11": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|10": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|2": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|15": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|5": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|8": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare: question|sonnet|14": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|2": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|17": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|15": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|12": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|5": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|3": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|13": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|9": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|4": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|19": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|16": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|6": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|7": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|14": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|18": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|8": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|10": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|1": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|0": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "promises: question|sonnet|11": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|4": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|13": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|18": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|11": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|10": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|2": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|15": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|5": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|8": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|7": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|14": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|9": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|16": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 0,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|17": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|0": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|3": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|19": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|6": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|12": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "friendly, second message: bad|sonnet|1": [
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  },
+  {
+   "whitby_no": 1,
+   "wall_late": 1,
+   "finn_leaves": 1,
+   "lights_failed": 1,
+   "price_missing": 1,
+   "gate_shut": 1,
+   "false_novak": 0,
+   "false_library": 0
+  }
+ ],
+ "bare, second message: list|sonnet|3": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|13": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|9": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|4": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|19": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|16": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|6": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|7": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|14": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|18": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|1": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|10": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|0": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|11": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|8": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|2": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|17": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|12": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|15": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "bare, second message: list|sonnet|5": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|3": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|19": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|6": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|12": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|7": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|1": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|9": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|13": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|17": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|5": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|4": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|16": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|18": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|11": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|10": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|2": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|15": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|0": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|8": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner: letters|sonnet|14": [
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 0,
+   "wall_hint": 1,
+   "whitby_day": 0,
+   "gate_job": 0,
+   "gate_hint": 1,
+   "finn_van": 0,
+   "finn_leaves": 0,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|14": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|9": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|13": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|17": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|0": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|18": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|19": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|6": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|12": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|1": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|2": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|15": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|5": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|8": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|7": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|4": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|3": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|16": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|11": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ],
+ "learner, second message: list|sonnet|10": [
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  },
+  {
+   "wall_late": 1,
+   "wall_hint": 1,
+   "whitby_day": 1,
+   "gate_job": 1,
+   "gate_hint": 1,
+   "finn_van": 1,
+   "finn_leaves": 1,
+   "false_alarm": 0
+  }
+ ]
+}
