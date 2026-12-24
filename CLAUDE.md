@@ -348,8 +348,11 @@ docs/23-decisions-for-james.md    Everything that only James can do or decide
 docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
 studio/                           The film engine, kit, looks, sound, voice, decks and tools
 studio/channel.yaml               Lines only James can fill in: name, contact, interests
+.claude/skills/make-*/            How to make a film, lecture, clip, article or deck, step by step
+.claude/workflows/studio-*.js     The same with many helpers: script check, film, lectures, articles
 studio/gallery/                   The page on which James compares versions and picks
 episodes/<slug>/                  One film: script.md, scenes.js, thumbs.js, data
+episodes/short-<slug>/            One vertical clip, 9:16, 30 to 50 seconds
 episodes/looks/                   The same opener in several art directions
 articles/<slug>/                  One long article: text, LinkedIn version, figures, covers
 decks/                            PowerPoint workshops, built by a script

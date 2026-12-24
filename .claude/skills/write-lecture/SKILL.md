@@ -5,6 +5,10 @@ description: Author one course lecture end to end, from the curriculum spec to a
 
 # Write one lecture
 
+**This is for small corrections to the three older slide courses** (`ai-for-pms`, `ai-agents-for-work`, `ai-ugc-ads`).
+Lectures of the newer courses are drawn and voiced in the studio: use `make-lecture`. An old lecture that
+deserves a full remake becomes an episode in the look `page`: see `episodes/agent-maths/`.
+
 Produce a single lecture to the repo's quality bar. One lecture, finished and
 verified, beats three drafted.
 

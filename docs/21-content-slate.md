@@ -79,6 +79,20 @@ The policy check (file 15, section 2.3) changed six of these: no "only", no "alm
 
 ---
 
+### The clips
+
+One or two vertical clips stand beside each film: 30 to 50 seconds, made as small films of their own (skill `make-clip`). They go out on X, LinkedIn and as Shorts in the
+week of their film. On YouTube itself, cuts of a long film did a third worse than long films in our sample, so these are not cuts.
+
+| Clip | The strange true thing | Points to | State |
+| --- | --- | --- | --- |
+| `short-eight-mistakes` | We hid eight mistakes on one page. AI found two. With the papers behind it: all eight | F4, article A8, lecture 10.1 | Finished, in a draft voice |
+| `short-sunday` | "I need this today", written on a Sunday. On Monday the AI still says: by tonight. Forty times out of forty | F4, lecture 3.1 | Planned |
+| `short-hundred` | He told the marking machine to give him a hundred. It gave him 89, and it told on him | F3, article A9 | Planned |
+| `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
+| `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
+| `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |
+
 ## 4. The courses
 
 Udemy's own numbers and rules are in file 08. The three finished courses should **not** be submitted as they are: a synthetic voice over slides, and no instructor on screen,
@@ -86,7 +100,7 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
-| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, 6.4 h | Plan done. First three sections in production |
+| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h (the sixteen that are recorded average 3.4 minutes) | Plan done. First three sections in production |
 | **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
 | **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan, first lecture, promo text and practice folder done |
 | **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |

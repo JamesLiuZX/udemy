@@ -1,0 +1,99 @@
+---
+name: make-film
+description: Make one YouTube film in the studio, from a row of the slate to a finished video with sound, thumbnails and upload text. Use when asked for the next video, to continue, repair or re-render a film in episodes/, or when James has recorded his own voice for a film.
+---
+
+# Make one film
+
+One finished film beats three half ones. Take the slug from the user, or the first
+row of the film table in `docs/21-content-slate.md` that is not finished.
+
+Read before the first edit: `docs/20-studio-v2.md` (engine, kit, looks), `docs/22-script-craft.md`
+(how we write), and for money, crypto or law `docs/research-2026-12/15-policy-and-compliance.md`.
+The model of a finished film is `episodes/fifty-coins/`.
+
+## 1. The promise, before any scene
+
+Write one sentence: what does the viewer know or have at the end? Then three titles and one
+thumbnail idea. The rules per lane are in `docs/research-2026-12/05-creators-packaging.md`.
+If you cannot draw the thumbnail as one object or one face with four words, the idea is not ready.
+
+## 2. The evidence
+
+- Every number, quotation, price and rule gets a line under `sources:` in the front matter, opened
+  by you in this session. Prices and buttons of AI tools go stale in weeks: look again.
+- Does the film say what an AI does? Then test it. `lab/README.md` has the house rules:
+  plan first, sample data only, many runs, blind marking, losers left in.
+  `python3 lab/run.py <test>` and `python3 lab/mark.py <test>`.
+- Nothing about James is invented: no stories, no clients, no credentials. What only he can say
+  is a note line under the passage: `> james: [INSTRUCTOR-INPUT: ...]`. Never inside spoken text.
+
+## 3. The script
+
+`episodes/<slug>/script.md`, 1,500 to 2,100 words. Three things per scene: what is said, `> see:`
+what is seen, `> source:` where it comes from. "Text appears" is not something seen.
+
+```bash
+python3 studio/tools/qc.py episodes/<slug>
+```
+
+A pass has one expected fail, `verified: false`, plus open slots that wait for James. Then have it
+checked by people who did not write it: the workflow `studio-script-doctor` (a fact checker and a
+cold reader work apart, an editor applies what holds up). Without that workflow do both reads
+yourself, one after the other: first every claim at its source, then once through as a tired
+stranger who may click away.
+
+## 4. A draft voice
+
+```bash
+HF_HUB_OFFLINE=1 /home/user/.venvs/audio/bin/python studio/audio/voice.py episodes/<slug> --check
+```
+
+It prints the share of words that came out wrong, and passages that are too short or too long.
+Repair stubborn words with `{shown|spoken}` or `studio/audio/lexicon.yaml`. Never delete
+`build/voice/`: each passage is kept there.
+
+## 5. The pictures
+
+Choose a look from the table in the guide that the last film did not use. Decide on one master
+picture that returns and grows, and carries a third to a half of the film.
+
+The workflow `studio-film` does this step: a director draws the whole film, then a fresh
+reviewer watches and repairs. Its arguments are explained at the top of
+`.claude/workflows/studio-film.js`. By hand: write `scenes.js` act by act, never the whole film at once.
+
+```bash
+node studio/engine/lint.mjs episodes/<slug> --scene a,b      # 0 errors before you look
+node studio/engine/render.mjs episodes/<slug> --sheet --step 3 --scene a,b
+node studio/tools/twice.mjs episodes/<slug>                  # must report 0 different
+```
+
+Look at one contact sheet for every three scenes, write down everything that is weak, repair it
+in one go. Do not look at frames one at a time.
+
+## 6. Render
+
+```bash
+nohup python3 studio/tools/make.py episodes/<slug> > /tmp/<slug>.log 2>&1 &
+node studio/tools/stills.mjs episodes/<slug> --scenes thumbs.js
+python3 studio/tools/publish.py episodes/<slug>              # build/upload.md
+```
+
+Only one render at a time on 4 cores: about 10 frames a second for flat looks, 1 to 3 for real 3D.
+A render that was cut off goes on where it stopped. After a small repair use `--redo a,b`.
+Then look at one overview of the finished film, once.
+
+## 7. When James has recorded
+
+Put his files in `episodes/<slug>/recordings/` and run step 4 again. The studio finds every
+passage, keeps the last good take, and re-times the film. It lists `NOT READ YET` and
+`READ DIFFERENTLY`. Then step 6. Films about money, crypto or law go out in his voice only.
+
+## 8. Close it
+
+- Update the row in `docs/21-content-slate.md` and what waits for James in `docs/23-decisions-for-james.md`.
+- Put the film into `studio/gallery/gallery.yaml` and run `python3 studio/tools/gallery.py`.
+- Commit the script, scenes, data and thumbnails' source. Never `build/`. Land on `main` as CLAUDE.md says.
+- Never upload, post or send anything. James does that, with the "AI use" box ticked.
+
+Say honestly what you did not check: a film nobody has listened to on headphones is not finished.

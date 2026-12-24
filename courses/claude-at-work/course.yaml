@@ -69,7 +69,7 @@ pricing:
   launch: 19.99
   standard: 19.99      # three growing Claude courses list at 19.99 (file 08, section 3.2)
 primary_keywords: [Claude, Claude AI, AI at work, office productivity, AI for beginners]
-free_preview_lectures: ["1.1", "1.2", "1.3", "3.1"]
+free_preview_lectures: ["1.1", "1.2", "1.3", "3.1", "10.1"]    # 16 minutes. Udemy asks for ten, the best sellers give 15 to 25 (file 08)
 
 # --- Compliance -------------------------------------------------------------
 ai_disclosure: "This course contains the use of artificial intelligence."
@@ -110,33 +110,36 @@ artifacts:
 
 # =============================================================================
 # CURRICULUM: 12 sections, 63 lectures. `planned` lectures have a title and a
-# goal, and no script yet.
+# goal, and no script yet. The sixteen that are recorded carry their real length,
+# 3.4 minutes on average. They came out a third shorter than planned, so expect
+# four to four and a half hours for the whole course, and never promise "six hours"
+# in the listing. Length does not decide rank on Udemy (file 08, section 4).
 # =============================================================================
 sections:
   - id: 1
     title: "One Real Win"
     goal: "A finished message from a messy page in the first ten minutes, and the first mistake caught."
     lectures:
-      - {id: "1.1", title: "Messy notes to a message you can send", duration: 4}
-      - {id: "1.2", title: "The line it should not have written", duration: 4}
-      - {id: "1.3", title: "Four jobs, two hundred runs: the map", duration: 4}
+      - {id: "1.1", title: "Messy notes to a message you can send", duration: 2}
+      - {id: "1.2", title: "The line it should not have written", duration: 3}
+      - {id: "1.3", title: "Four jobs, two hundred runs: the map", duration: 3}
   - id: 2
     title: "Setup"
     goal: "The right plan, four settings, one folder. Nothing private goes in before this is done."
     lectures:
-      - {id: "2.1", title: "Setup: what you need and what it costs", duration: 4}
-      - {id: "2.2", title: "Four settings to check before you paste anything", duration: 4}
+      - {id: "2.1", title: "Setup: what you need and what it costs", duration: 3}
+      - {id: "2.2", title: "Four settings to check before you paste anything", duration: 3}
       - {id: "2.3", title: "One project for one company: meet Tolliver Tents", duration: 4}
-      - {id: "2.4", title: "The same steps in ChatGPT, Copilot and Gemini", duration: 4}
+      - {id: "2.4", title: "The same steps in ChatGPT, Copilot and Gemini", duration: 3}
   - id: 3
     title: "The Brief"
     goal: "Four lines that turn a chat answer into finished work, and the proof of which ones matter."
     lectures:
-      - {id: "3.1", title: "What a plain question already gets right", duration: 6}
-      - {id: "3.2", title: "Line one: who reads it, and what they decide", duration: 6}
-      - {id: "3.3", title: "Line two: what you hand over, and what you hold back", duration: 6}
-      - {id: "3.4", title: "Line three: the shape of the finished thing", duration: 6}
-      - {id: "3.5", title: "Line four: the check, and the gaps", duration: 6}
+      - {id: "3.1", title: "What a plain question already gets right", duration: 4}
+      - {id: "3.2", title: "Line one: who reads it, and what they decide", duration: 4}
+      - {id: "3.3", title: "Line two: what you hand over, and what you hold back", duration: 3}
+      - {id: "3.4", title: "Line three: the shape of the finished thing", duration: 3}
+      - {id: "3.5", title: "Line four: the check, and the gaps", duration: 3}
   - id: 4
     title: "Meetings and Inbox"
     goal: "Workflow 1, notes to decisions and owners. Workflow 2, a sorted inbox and three hard replies."
@@ -177,13 +180,13 @@ sections:
     title: "Long Documents and Research"
     goal: "Workflow 7, a contract with page references. Workflow 8, a brief whose sources you opened."
     lectures:
-      - {id: "7.1", title: "Workflow 7: nine pages, four answers, every page number", duration: 7}
-      - {id: "7.2", title: "Page 6 says three months. Page 9 says six", duration: 5}
+      - {id: "7.1", title: "Workflow 7: nine pages, four answers, every page number", duration: 4}
+      - {id: "7.2", title: "Page 6 says three months. Page 9 says six", duration: 4}
       - {id: "7.3", title: "What to ask when you are not a lawyer", duration: 6, status: planned}
       - {id: "7.4", title: "Two versions, one changed line", duration: 5, status: planned}
       - {id: "7.5", title: "Workflow 8: a research brief with sources you opened", duration: 8, status: planned}
       - {id: "7.6", title: "Old, wrong, or selling something: grade the source", duration: 6, status: planned}
-      - {id: "7.7", title: "Make it argue the other side", duration: 6}
+      - {id: "7.7", title: "Make it argue the other side", duration: 3}
       - {id: "7.8", title: "Your turn: should Tolliver buy a second van?", duration: 6, status: planned}
   - id: 8
     title: "Make It Sound Like You"
@@ -207,7 +210,7 @@ sections:
     title: "Check It, and Keep It Private"
     goal: "A ninety-second check, and a one-page rule sheet on what to paste and what never to paste."
     lectures:
-      - {id: "10.1", title: "Eight planted mistakes: what it finds, and what it misses", duration: 7}
+      - {id: "10.1", title: "Eight planted mistakes: what it finds, and what it misses", duration: 4}
       - {id: "10.2", title: "The ninety-second check", duration: 6, status: planned}
       - {id: "10.3", title: "What never to paste, and who can read your chats", duration: 6, status: planned}
       - {id: "10.4", title: "One page of rules for your team", duration: 6, status: planned}

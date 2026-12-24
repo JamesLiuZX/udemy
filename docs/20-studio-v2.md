@@ -12,6 +12,22 @@ episodes/<slug>/
   build/           generated, never committed
 ```
 
+## Ask for it in one line
+
+The way of working is written down as skills. Type the name, or just say what you want:
+
+| Say | What happens |
+| --- | --- |
+| `/make-film` | one YouTube film, from a row of the slate to the finished video |
+| `/make-lecture` | one or more lectures of a studio course |
+| `/make-clip` | one vertical clip, 30 to 50 seconds |
+| `/make-article` | one long X article with figures, covers and a LinkedIn version |
+| `/make-deck` | a PowerPoint workshop with notes |
+
+Behind them stand four workflows in `.claude/workflows/`, for work that is too big for one pair of eyes: `studio-script-doctor` (a fact checker and a
+cold reader work apart, an editor applies what holds up), `studio-film` (a director, then a reviewer), `studio-lectures` (several directors in lanes) and
+`studio-articles` (write, check, draw, look). They use many tokens. Say "use a workflow" when you want them.
+
 ## The loop
 
 ```bash
@@ -191,6 +207,15 @@ the file list, the inbox) is in `courses/claude-at-work/shared.js`, so that it l
 - **Close views.** Window width times zoom stays under 1920, or every line is cut. Make the window narrower instead of the view closer.
 - **Marks end.** A ring or highlight gets `until` when its window goes or changes, or it stays behind in the air.
 - **Phrases are whole words as they are spoken:** `s.at("One booking's")`, not `s.at('One booking')`.
+- **The pen knows the letters and signs of an English keyboard.** It has no sign for multiply, euro or accents and writes a question mark. The checker says so: use a word or draw it.
+- **Tilted paper carries no marks.** A ring or highlight is measured on the straight page and lands beside the word.
+
+## Vertical clips (9:16)
+
+A clip is its own small film of 30 to 50 seconds, never a cropped one. The pattern is `episodes/short-eight-mistakes/`, the recipe with all sizes is
+the skill `make-clip`. In short: `format: '9:16'` in the script and in `scenes.js`, the plate at y 112, the picture between 196 and 1340, burnt-in captions at
+y 1392, nothing below 1560. The checker also reports what a caption covers. The looks marker, riso, ledger and miniature measure the stage
+themselves; swiss is still fixed to 16:9 in many places.
 
 ## Slides (`studio/decks`)
 

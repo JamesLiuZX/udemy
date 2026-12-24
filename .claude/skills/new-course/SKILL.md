@@ -5,6 +5,23 @@ description: Scaffold and position a second or third course in this repo, reusin
 
 # Start a new course
 
+**Since December 2026 a new course is made in the studio** (`docs/20-studio-v2.md`), with the skill
+`make-lecture`. The models are `courses/claude-at-work/` (in production), `courses/investing-research/` and
+`courses/digital-money/` (planned, first lecture written). What to make next, and why: `docs/21-content-slate.md`.
+What sells on Udemy today, with numbers: `docs/research-2026-12/08-udemy-market.md`. Where that file and the older
+advice below disagree, the file is right: 5 to 8 hours or less, lectures of 3 to 7 minutes, a free preview of 15 to 25
+minutes with one finished result, the AI sentence first and last in the description, subtitle 120 characters, title 60.
+
+What a studio course needs before its second lecture is drawn:
+
+1. `course.yaml` with a plan of every lecture, and `story-bible.yaml` with the one invented company that runs through it.
+2. The tests in `lab/` that nobody else has, so that the course can show a score instead of a promise.
+3. The practice folder, built by a script in `artifacts/src/`, with a `0-read-me-first.txt` that says what belongs to which lecture.
+4. The first three lectures finished and looked at, because they are the free preview and the pattern for the rest.
+5. The promo film (70 to 110 seconds) in `promo/`.
+
+The rest of this page is the older recipe for slide courses. Its questions in step 1 still hold.
+
 The pipeline is course-agnostic. A new course is a new `courses/<slug>/`
 directory, not new machinery. Do not fork or duplicate `pipeline/` or `theme/`.
 
