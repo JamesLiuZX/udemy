@@ -25,21 +25,6 @@ g = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(g)     # its helpers know how to make pictures and the pages with every spoken word
 
 
-def video(src, dst, rate):
-    """720p in two passes at a fixed rate: a white board with little on it needs very little, and quiet moments pay for the busy ones."""
-    if g.fresh(src, dst):
-        return
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    tmp, log = dst.with_suffix(".part.mp4"), str(dst.with_suffix(".pass"))
-    head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", "scale=-2:720:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
-            "-b:v", int(rate), "-maxrate", int(rate * 6), "-bufsize", int(rate * 24), "-pix_fmt", "yuv420p", "-passlogfile", log]
-    g.run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null")
-    g.run(*head, "-pass", 2, "-ac", "1", "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", tmp)
-    for q in dst.parent.glob(dst.stem + ".pass*"):
-        q.unlink()
-    tmp.replace(dst)
-
-
 def pages(src, name):
     """A PDF or a sheet as pictures, one for each page."""
     stamp, have = g.OUT / "img" / f"{name}.stamp", sorted((g.OUT / "img").glob(f"{name}-p*.webp"))
@@ -120,7 +105,7 @@ def main():
                 if master.exists() and g.probe(master) > 0:
                     if not a.data:
                         print(f"  {i} ...", flush=True)
-                        video(master, small, rate)
+                        g.board(master, small, rate)
                     if small.exists():
                         row["video"], row["poster"] = g.keep(small), g.poster(str(master.relative_to(ROOT)), key, l.get("poster", 6))
             items.append(row)

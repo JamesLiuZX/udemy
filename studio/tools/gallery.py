@@ -47,7 +47,22 @@ def keep(dst):
     return dst.relative_to(OUT).as_posix()
 
 
-def film(src, name, height=720, tries=(23, 27)):
+def board(src, dst, rate):
+    """720p in two passes at a fixed rate: a white board with little on it needs very little, and quiet moments pay for the busy ones."""
+    if fresh(src, dst):
+        return
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp, log = dst.with_suffix(".part.mp4"), str(dst.with_suffix(".pass"))
+    head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", "scale=-2:720:flags=lanczos", "-c:v", "libx264", "-preset", "slow", "-tune", "animation",
+            "-b:v", int(rate), "-maxrate", int(rate * 6), "-bufsize", int(rate * 24), "-pix_fmt", "yuv420p", "-passlogfile", log]
+    run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null")
+    run(*head, "-pass", 2, "-ac", "1", "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", tmp)
+    for q in dst.parent.glob(dst.stem + ".pass*"):
+        q.unlink()
+    tmp.replace(dst)
+
+
+def film(src, name, height=720, tries=(23, 27), most=LIMIT, lesson=False):
     """A small copy that every browser plays. Tries good quality first and only squeezes when the file would be too big."""
     src = ROOT / src
     if not src.exists():
@@ -57,15 +72,17 @@ def film(src, name, height=720, tries=(23, 27)):
     if not fresh(src, dst):
         dst.parent.mkdir(parents=True, exist_ok=True)
         long, tmp = probe(src), dst.with_suffix(".part.mp4")
-        rate = int(min(2600e3, (LIMIT * 8 / long - 112e3) * 0.96)); heavy = src.stat().st_size * 8 / long > 4e6
-        if heavy:       # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
-            rate, log = int((LIMIT * 8 / long - 88e3) * 0.97), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
+        rate = int(min(2600e3, (most * 8 / long - 112e3) * 0.96)); heavy = src.stat().st_size * 8 / long > 4e6
+        if lesson:      # a white board
+            board(src, tmp2 := dst.with_suffix(".lesson.mp4"), 250e3); tmp2.replace(tmp); tries = ()
+        elif heavy:     # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
+            rate, log = int((most * 8 / long - 88e3) * 0.97), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
                 "-tune", "animation", "-b:v", rate, "-maxrate", max(rate * 5, 1500e3), "-bufsize", 6e6, "-pix_fmt", "yuv420p", "-passlogfile", log]
             run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null"); run(*head, "-pass", 2, "-c:a", "aac", "-b:a", "88k", "-movflags", "+faststart", tmp); [q.unlink() for q in dst.parent.glob(dst.stem + ".pass*")]
         for crf in () if heavy else tries:
             run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", crf,
                 "-maxrate", rate, "-bufsize", rate * 4, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", tmp)
-            if tmp.stat().st_size <= LIMIT:
+            if tmp.stat().st_size <= most:
                 break
         if tmp.stat().st_size > 32e6:
             sys.exit(f"{name}: {tmp.stat().st_size / 1e6:.0f} MB, more than one file may have")
@@ -256,7 +273,7 @@ def words(path, name):
 
 def moving(kind, x):
     """A film, a lecture or an opener: the small copy, a still picture and what the list says about it."""
-    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), (27, 30) if kind == "lecture" else (23, 27))      # there are over thirty lectures: the page has to carry them all
+    v = film(x["video"], f"{kind}-{x['id']}", x.get("height", 720), most=9e6 if kind == "look" else LIMIT, lesson=kind == "lecture")      # one page holds 256 MiB in all
     out = {k: v2 for k, v2 in x.items() if k not in ("video", "poster", "still", "script", "thumbs", "height")}
     if x.get("script") and (ROOT / x["script"]).exists():
         m = front(x["script"])
