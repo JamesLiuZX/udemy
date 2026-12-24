@@ -125,6 +125,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 | --- | --- |
 | Put text on screen, bring it in, take it out | `text`, `reveal(s, el, at, {mode: rise, words, chars, pop, slide, wipe, blur, stretch, fade})`, `hide` |
 | Words land as spoken | `speak(s, el, 'from phrase', {mode: rise, pop, ink, type})` |
+| A text that edits itself | `editText(s, before, after, at, {x, y, w, cls})`: weak words are struck out, kept words travel, new ones arrive |
 | Numbers | `counter`, `odometer`, `swap` (replace a word), `fmt.usd() .pct() .short` |
 | Pen marks | `mark(s, el, at, {kind: highlight, underline, double, circle, box, strike, bracket, tick, cross})`, `arrow`, `callout`, `stroke` |
 | Charts from data | `lineChart` (`draw`, `drawTo`, `domain`, `focus`, `point`, `band`, `ref`), `barChart` (`grow`, `focus`, `scale`, `order`, `value`), `units`, `splitBar`, `timeline` |

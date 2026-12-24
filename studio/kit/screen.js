@@ -24,10 +24,9 @@ export const settle = (t90 = 0.45) => { const w = 3.89 / t90, d = 7.6 / w, f = u
 
 export const KINDS = { real: ['Real screen', '#1f7a4d'], answer: ['Real answer, recreated window', '#b06f00'], teaching: ['Recreated for teaching', '#5b5f66'], money: ['Made-up account', '#a02c2c'] };
 
-const styled = new WeakSet();
-/** The styles of the plates, once per scene. */
+/** The styles of the plates, once per scene. Asked of the page and not of a memory: a scene that is drawn again starts with an empty root. */
 export function plates(s) {
-  if (styled.has(s)) return; styled.add(s);
+  if (s.root.querySelector('style[data-plates]')) return;
   s.css(`.llabel{position:absolute;left:56px;top:14px;height:46px;display:flex;align-items:center;gap:14px;padding:0 20px 0 16px;border-radius:12px;background:#fff;color:#16171a;box-shadow:0 0 0 2px rgba(20,22,26,.16);font:500 28px/1 ${UI};font-variation-settings:normal;letter-spacing:0;z-index:75;white-space:nowrap}
 .llabel i{width:16px;height:16px;border-radius:50%}.llabel b{font-weight:700}
 .llabel.lstep{left:auto;right:56px}
@@ -35,7 +34,7 @@ export function plates(s) {
 .lkeys .cap{min-width:104px;height:104px;padding:0 30px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-radius:20px;background:#fff;color:#16171a;font:650 50px/1 ${UI};box-shadow:0 0 0 3px #17191e,0 8px 0 #17191e}
 .lkeys .say{font:600 42px/1 ${UI};color:#fff;background:#17191e;border-radius:16px;padding:22px 28px;margin-left:12px}
 .lwait{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:26px;background:#fff;color:#17191e;border-radius:22px;padding:20px 38px 20px 24px;box-shadow:0 0 0 3px #17191e;z-index:61;font-variation-settings:normal}
-.lwait svg{width:110px;height:110px}.lwait circle{fill:none;stroke:#17191e;stroke-width:7}.lwait path{fill:var(--wait,#1d62c9)}.lwait b{font:700 84px/1 ${UI};min-width:190px;font-variant-numeric:tabular-nums}`);
+.lwait svg{width:110px;height:110px}.lwait circle{fill:none;stroke:#17191e;stroke-width:7}.lwait path{fill:var(--wait,#1d62c9)}.lwait b{font:700 84px/1 ${UI};min-width:190px;font-variant-numeric:tabular-nums}`).dataset.plates = '';
 }
 
 /** What this screen is: 'real' | 'answer' | 'teaching' | 'money', plus product, plan, date. On the fixed layer, so that no zoom can hide it. */

@@ -4,7 +4,7 @@
 //   node studio/engine/lint.mjs episodes/<slug> [--step 0.5] [--scene id] [--format 9:16] [--json]
 //
 // ERROR  scene code failed, a spoken phrase or a target is missing, a sound is missing, an image is missing
-// ERROR  text cut off by the frame or by its own box, text on top of other text, text under 28 px (22 inside software)
+// ERROR  a font that the studio does not have, text cut off by the frame or by its own box, text on top of other text, text under 28 px (22 inside software)
 // WARN   labels under 40 px (36 on chart axes), contrast under 4.5 to 1, more than 14 words of designed text at once,
 //        text gone before it can be read (0.35 s a word plus 0.5), nothing changes for more than 4 s, empty frames, dashes
 // Also prints how often the picture is really new. The limits come from docs/research-2026-12/06-creators-craft.md, 5.11 and 11.
@@ -16,6 +16,7 @@ const require = createRequire(import.meta.url), { chromium } = require(path.join
 const PROBE = `(() => {
   const st = document.getElementById('stage'), S = st.getBoundingClientRect(), out = [], k = S.width / ep.W;
   const lum = c => { const v = c.map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+  const have = window.__fam ||= new Set([...document.fonts].map(f => f.family.replace(/["']/g, '').toLowerCase()));      // a face that is not installed falls back to another one, and nobody notices
   const dot = window.__dot ||= new OffscreenCanvas(1, 1).getContext('2d', { willReadFrequently: true });
   const rgba = s => { const m = /rgba?\\(([^)]+)\\)/.exec(s); if (!m && /^(oklab|oklch|lab|lch|color)\\(/.test(s)) { dot.clearRect(0, 0, 1, 1); dot.fillStyle = s; dot.fillRect(0, 0, 1, 1); const d = dot.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; } if (!m) return [0,0,0,1]; const p = m[1].split(/[ ,\\/]+/).map(Number); return [p[0], p[1], p[2], p[3] ?? 1]; };
   for (const root of st.querySelectorAll('.scene, #over')) { if (root.classList.contains('scene') && root.style.visibility === 'hidden') continue;
@@ -26,7 +27,7 @@ const PROBE = `(() => {
       let bg = null; for (let q = e; q; q = q.parentElement) { const v = rgba(getComputedStyle(q).backgroundColor); if (v[3] > .9) { bg = v; break; } if (getComputedStyle(q).backgroundImage !== 'none') break; }
       const fg = rgba(e instanceof SVGElement ? cs.fill : cs.color); let ct = null; if (bg) { const a = lum(fg) + .05, z = lum(bg) + .05; ct = a > z ? a / z : z / a; }
       const key = block || e, id = seen.get(key) ?? (seen.set(key, seen.size), seen.size - 1);
-      out.push({ t: tx.slice(0, 90), x: (V.l - S.left) / k, y: (V.t - S.top) / k, w: (V.r - V.l) / k, h: (V.b - V.t) / k, fx: (b.left - S.left) / k, fw: b.width / k, px: parseFloat(cs.fontSize) * m / k, o, ct, g: (root.dataset.scene || 'over') + ':' + id, svg: e instanceof SVGElement, ui: !!e.closest('.win,.phone,.toast,.evidence,.docpage,.grid,.ui'), clip: clip && { l: (clip.l - S.left) / k, t: (clip.t - S.top) / k, r: (clip.r - S.left) / k, b: (clip.b - S.top) / k, ui: clip.ui }, hud: !!e.closest('.hud'), cls: (e.className.baseVal ?? e.className) + '' }); } }
+      const fam = cs.fontFamily.split(',')[0].replace(/["']/g, '').trim().toLowerCase(); out.push({ nf: have.has(fam) || /^(sans-serif|serif|monospace|system-ui|ui-|katex)/.test(fam) ? '' : fam, t: tx.slice(0, 90), x: (V.l - S.left) / k, y: (V.t - S.top) / k, w: (V.r - V.l) / k, h: (V.b - V.t) / k, fx: (b.left - S.left) / k, fw: b.width / k, px: parseFloat(cs.fontSize) * m / k, o, ct, g: (root.dataset.scene || 'over') + ':' + id, svg: e instanceof SVGElement, ui: !!e.closest('.win,.phone,.toast,.evidence,.docpage,.grid,.ui'), clip: clip && { l: (clip.l - S.left) / k, t: (clip.t - S.top) / k, r: (clip.r - S.left) / k, b: (clip.b - S.top) / k, ui: clip.ui }, hud: !!e.closest('.hud'), cls: (e.className.baseVal ?? e.className) + '' }); } }
   return out; })()`;
 
 async function main() {
@@ -40,6 +41,7 @@ async function main() {
     for (let t = s.a + 0.25; t < s.b - 0.05; t += step) {
       await pg.evaluate(async x => { await __prepare(x, x); await __seek(x); }, t); const T = await pg.evaluate(PROBE), at = +(t - s.a).toFixed(2);
       for (const x of T) {
+        if (x.nf) add('ERROR', s.id, at, `the font "${x.nf}" is not in the studio: "${x.t.slice(0, 40)}" is set in something else`);
         const fine = /^(src|sim|voice-label)\b/.test(x.cls) || x.hud; if (x.t.length > 1 && x.px < (x.ui ? 21.5 : 27)) add('ERROR', s.id, at, `text ${x.px.toFixed(0)}px on screen is unreadable on a phone: "${x.t}"`); else if (x.t.length > 2 && !x.ui && !fine && x.px < (x.svg ? 35 : 39)) add('WARN', s.id, at, `small text ${x.px.toFixed(0)}px: "${x.t}"`);
         const inside = x.x > -4 && x.y > -4 && x.x + x.w < info.W + 4 && x.y + x.h < info.H + 4, off = x.x > info.W || x.y > info.H || x.x + x.w < 0 || x.y + x.h < 0; if (!inside && !off && !x.ui && x.o > 0.9) add('EDGE', s.id, at, `text cut by the frame edge: "${x.t}"`);
         if (x.clip && !x.clip.ui && x.o > .9 && (x.fx + x.fw > x.clip.r + 6 || x.fx < x.clip.l - 6)) add('EDGE', s.id, at, `text cut by its box: "${x.t}"`);

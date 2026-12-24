@@ -1,5 +1,5 @@
 // Bench for kit/screen.js: a recording made from screenshots taken by hand, a chat window that is nobody's product, a real terminal session.
-import { screens, recording, chat, cursor } from 'kit';
+import { screens, recording, chat, cursor, editText } from 'kit';
 export default { transition: 'cut', scenes: {
   async hand(s) {
     const app = await recording(s, '/episodes/_kit/screen/assets/rec/hand', { start: 'start' });
@@ -14,5 +14,8 @@ export default { transition: 'cut', scenes: {
   },
   async term(s) {
     const q = await s.load(fetch('/episodes/_kit/screen/assets/term.json').then(r => r.json())); screens.terminal(s, q, 0.4, { cuts: [[4, 6, 0.8]] }); screens.label(s, 'real', 'Our own count. Waiting time cut');
+  },
+  edit(s) {
+    editText(s, 'Hi team, I just wanted to quickly check in about the lanterns. It would be great if somebody could maybe look into the missing fifty by Friday.', 'Hi team, the lanterns: \n fifty are missing. Luca, can you find fifty by Friday 5 March?', 1.2, { x: 200, y: 260, w: 1500, cls: 't-h2' });
   },
 } };

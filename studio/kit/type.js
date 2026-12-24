@@ -112,3 +112,28 @@ export function source(s, html, at = 0.4, { until, x = 64, y, r, plate } = {}) {
   s.hud.appendChild(el); s.tl.from(el, { opacity: 0, x: -14, duration: 0.5 }, s.at(at)); if (until !== undefined) s.tl.to(el, { opacity: 0, duration: 0.25 }, s.at(until)); return el;
 }
 const px2 = v => (typeof v === 'number' ? v + 'px' : v);
+
+// the longest run of words that both versions share
+const shared = (a, b) => {
+  const L = Array.from({ length: a.length + 1 }, () => new Uint16Array(b.length + 1)), out = [];
+  for (let i = a.length; i--;) for (let j = b.length; j--;) L[i][j] = a[i] === b[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  for (let i = 0, j = 0; i < a.length && j < b.length;) a[i] === b[j] ? out.push([i++, j++]) : L[i + 1][j] >= L[i][j + 1] ? i++ : j++;
+  return out;
+};
+/**
+ * A text that edits itself: the weak words are struck out and vanish, the words worth keeping travel to their new places, the new ones arrive.
+ *   const e = editText(s, 'I just wanted to quickly check ...', 'Can you confirm ...', '#edit', { x: 200, y: 300, w: 1500, cls: 't-h2' });
+ * Returns { el, end }. A word can carry markup if it has no blank in it: '<b>Friday</b>'. Lines: write a lone \n between two words.
+ * If fewer than a fifth of the words survive it fails: words would fly everywhere. Show the two versions side by side then.
+ */
+export function editText(s, before, after, at, { x, y, w, h, cls = 't-h2', parent, style = '', el, cut = 'bad', fresh = 'good', ink = 'ink', hold = 1, dur = 0.7, sfx = true } = {}) {
+  const box = el || text(s, '', { x, y, w, h: h ?? 10, cls, parent, style }), t0 = s.at(at), swap = t0 + hold, words = q => q.trim().split(/[ \t]+/), A = words(before), B = words(after), same = shared(A, B);
+  if (same.filter(([i]) => A[i] !== '\n').length < 0.2 * Math.min(A.length, B.length)) s.fail(`editText: only ${same.length} of ${A.length} words survive. Show both versions side by side`);
+  const lay = list => { const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;top:0;right:0'; box.append(d); return list.map(q => { if (q === '\n') { const br = document.createElement('br'); d.append(br); return br; } const e = document.createElement('span'); e.style.cssText = 'display:inline-block;white-space:pre'; e.innerHTML = q; d.append(e, ' '); return e; }); };
+  const from = new Map(same.map(([i, j]) => [j, i])), stay = new Set(same.map(q => q[0])), a = lay(A), b = lay(B), real = e => e.tagName !== 'BR'; let k = 0, last = swap + dur;
+  a.forEach((e, i) => { if (!real(e)) return; if (stay.has(i)) return s.tl.set(e, { autoAlpha: 0 }, swap); const q = t0 + k++ * 0.03; s.tl.to(e, { color: col(cut), textDecorationLine: 'line-through', textDecorationThickness: '0.09em', duration: 0.01 }, q).to(e, { autoAlpha: 0, duration: 0.2, ease: 'none' }, swap - 0.1); }); k = 0;
+  b.forEach((e, j) => { if (!real(e)) return;
+    if (!from.has(j)) { const q = swap + dur * 0.7 + k++ * 0.03; last = Math.max(last, q + 0.22); return s.tl.fromTo(e, { autoAlpha: 0, color: col(fresh) }, { autoAlpha: 1, duration: 0.22, ease: 'none' }, q).to(e, { color: col(ink), duration: 0.5 }, swap + dur + 1.1); }
+    const o = a[from.get(j)]; s.tl.fromTo(e, { x: o.offsetLeft - e.offsetLeft, y: o.offsetTop - e.offsetTop, autoAlpha: 0 }, { autoAlpha: 1, duration: 0.001 }, swap).to(e, { x: 0, y: 0, duration: dur, ease: 'power3.inOut' }, swap + 0.02); });
+  if (sfx) { s.sfx('pencil', t0, { gain: -4 }); s.sfx('swipe', swap + dur * 0.4, { gain: -6 }); } return { el: box, end: last };
+}
