@@ -30,7 +30,7 @@ export function args(argv) {
 }
 
 export const CHROME = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--font-render-hinting=none', '--disable-lcd-text',
-  '--force-color-profile=srgb', '--hide-scrollbars', '--disable-frame-rate-limit', '--disable-gpu-vsync', '--disable-background-timer-throttling', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required'];
+  '--force-color-profile=srgb', '--hide-scrollbars', '--disable-frame-rate-limit', '--disable-gpu-vsync', '--disable-background-timer-throttling', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required', '--js-flags=--expose-gc'];     // gc: see __seek in player.html
 
 /** Start Chromium at a picture density. The density has to be a launch flag: pictures are taken through our own connection, which does not know the page's setting. */
 export const launch = (scale = 1) => chromium.launch({ args: scale === 1 ? CHROME : [...CHROME, `--force-device-scale-factor=${scale}`] });

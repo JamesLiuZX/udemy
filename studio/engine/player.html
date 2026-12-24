@@ -34,7 +34,8 @@ try {
   await document.fonts.ready;
   const changed = watchChanges(document.getElementById('stage'));
   window.__prepare = (a, b) => ep.prepare(a, b);
-  window.__seek = async t => { await ep.seek(t); return changed(); };      // false: the frame is identical to the last one
+  let seeks = 0;                                                             // every change leaves an old picture of the canvas behind (8 MB each): without this, a fast move fills the machine's memory
+  window.__seek = async t => { if (window.gc && ++seeks % 32 === 0) gc(); await ep.seek(t); return changed(); };      // false: the frame is identical to the last one
   window.__events = async (moves = false) => {
     const sfx = [], music = [], blur = [], live3d = [];                       // live3d: scenes in which every moment is a whole 3D frame
     for (const s of ep.scenes) {
