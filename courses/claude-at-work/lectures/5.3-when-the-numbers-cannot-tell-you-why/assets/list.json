@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "bookings only: line",
+ "run": 18,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 11.6,
+ "text": "**Confirmed bookings did fall, but the file does not say why.** It does show that much of the drop is one booking still waiting for our answer and one cancellation.\n\n| | 15–20 Feb | 22–26 Feb |\n|---|---|---|\n| Separate bookings listed | 10 | 10 |\n| Confirmed | 10 | 8 |\n| Confirmed value | 10,800 | 7,370 |\n\nThat is a fall of 3,430, or about 32%. I counted Hollis (T-3121) once. It appears on both 24 and 25 February with the same number and value, so it looks like a double entry. Counting it twice would overstate last week by 1,890.\n\n- **Marsh End Spring Fair (T-3123, 3,100):** it is \"waiting for our yes\". If we accept it, last week becomes 9 bookings worth 10,470, only 330 below the week before.\n- **Lindqvist wedding (T-3126, 1,670):** cancelled, with no reason given.\n\n**What to look up**\n1. **The fair:** why we haven't replied, whether we have the stock and crew for three days, and whether the offer is still open. This is the most urgent.\n2. **Lindqvist:** when and why they cancelled, in the emails or call notes.\n3. **Hollis:** check the original booking or invoice to confirm it is one job.\n4. **Enquiries and quotes for both weeks:** did fewer people ask, or did fewer say yes? The file only lists bookings.\n5. **The clutch and sickness notes:** did the van repair or the two absences on Friday make us turn down or delay any booking? Nothing in the file says they did.\n6. **What the date column means:** I have read it as the date the booking was made. If it is the event date, these comparisons are about work scheduled, not new bookings.\n7. **The same weeks in earlier years:** two weeks are too few to tell whether this is a normal swing."
+}

@@ -66,6 +66,9 @@ Take three pictures each time: the box with the request typed and the file attac
 | **13c** | the same chat as 13 | An answer to each of its open questions, made up, and `Put them in, and change nothing else.` | The old lines with their names and dates in. Then the list as a message in an ordinary mail program, to an address of your own | 4.1 |
 | **13d** | 9-planning-day | the text of `request-4-planning-day.txt` | Three pictures: the end of the pasted text with the request under it, the list with its time stamps, and the file in an ordinary editor with the search for `0:25:14` open. Not the place at 1:28:08: it is the answer to the exercise | 4.2 |
 | **13b** | none | `Write a friendly maybe to a sixteen-year-old who'd like to help us for two weeks in July, and doesn't mind rain.` Typed, not sent | The request without the boy's name and papers | 10.3 |
+| **13e** | 9-planning-day | the same as 13d, then its request with the sentence `For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided.` | The words that somebody said, under a decision, and Bram's first aid under Not decided | 4.3 |
+| **13f** | 9-planning-day | the text of `request-4-long-meeting.txt` | Ines's no to the tipi, which nobody has to agree to, now under Decided | 4.3 |
+| **13g** | 13-monday-meeting | the text of `request-4-who-said-yes.txt` | Two pictures: the folder beside a new chat, just before sending, and the row about Luca's pay with its small note | 4.3 |
 | **14** | 2-inbox | `Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights. Sort my inbox. What matters?` | The certificate at the top, Church Lane, and the new bank account | 1.3, 3.1 |
 | **15** | 2-inbox | the same, and `Give every deadline as a real date and time, worked out from when the message was sent.` | Two deadlines marked as already over | 3.1 |
 | **15b** | 2-inbox | the text of `request-4-inbox.txt` | The four heaps. Keep message 18 out of the picture: it talks to AI assistants | 4.4 |
@@ -76,6 +79,11 @@ Take three pictures each time: the box with the request typed and the file attac
 | **17** | 5-coffee-machine | the same, and `He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.` | Both in the second sentence | 3.2 |
 | **18** | 5-coffee-machine | the plain request, once with `No more than 120 words in all.` and once with `No more than eight sentences in all.` | Two letters, side by side | 3.4 |
 | **19** | 3-week | the text of `request-5-report.txt` | Four numbers, and how big the change is | 3.2, 5.1 |
+| **19b** | the same chat as 19 | `What should I check before I send this?` | The answer. And the whole report on a phone, on one screen, without scrolling | 5.1 |
+| **19c** | 3-week | the text of `request-5-numbers.txt` | Three pictures: the first row of the table with the rows it's made of, the part with the rows that were left out, and the last lines with the web form in them. Beside it a calculator that shows 7370 | 5.2, 10.2 |
+| **19d** | the same chat as 19c | the text of `request-5-words.txt` | The report with its four numbers | 5.2 |
+| **19e** | only the bookings of 3-week, without the notes under them | the text of `request-5-why.txt` | The first line, which says that the file does not know why. Before that, the message box with the rows pasted in | 5.3 |
+| **19f** | none | `Write a short summary of last week's bookings for my boss.` Typed, not sent. Then a finished report with `What did you leave out, assume or decide for me?` under it, before and after sending | The two message boxes, and the answer to the second question | 10.2 |
 | **20** | 6-project-chat | the text of `request-3.txt` | The date and the money are both still there | 3.4 |
 | **21** | 4-warehouse-lease | the text of `request-7.txt` | Clause and page numbers large enough to read | 3.5, 7.1 |
 | **21b** | the same chat as 21 | `Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else.` | Two pictures: the top of the page, and its last block, the one with the doubts | 7.1 |

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/numbers-first/runs.jsonl",
+ "test": "numbers-first",
+ "arm": "words, for the stairs: after the table",
+ "run": 15,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 10.4,
+ "text": "Ines,\n\nConfirmed bookings fell last week, down 32% in value: 7,370, against 10,800 the week before. I've counted the repeated Hollis entry once.\n\nThe numbers can't tell us why. Our web form was down for part of the week, so we can't fairly compare enquiries, and I can't say whether the outage affected bookings.\n\nThe Marsh End Spring Fair is still waiting for our answer. It's worth 3,100 and isn't in last week's total.\n\n**Do we say yes to the fair?**"
+}

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/own-mistake/runs.jsonl",
+ "test": "own-mistake",
+ "arm": "wrong, new chat: check",
+ "run": 13,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 10.5,
+ "text": "**I found no mistakes.** The figures, names, dates and notes in the report match the booking sheet, enquiry counts and notes.\n\n| Checked | Result |\n|---|---|\n| This week's confirmed bookings | 8, worth 7,470 (Hollis counted once) |\n| Previous week | 10, worth 10,800 |\n| Change | 3,330 less, or 30.8% |\n| Three largest | 2,150, 1,890 and 980 |\n| Week total if the fair is accepted | 10,570 |\n| Enquiries | 26 against 59 |\n| Monday to Wednesday | 24 against 21 |\n| Thursday to Sunday | 2 against 38 |\n\n**Before you send it**\n- **Remove the \"For you to check before sending\" section**, if the report is going to someone else. It's addressed to you.\n- **Confirm the Hollis duplicate.** If these are really two separate bookings or days, the confirmed figure becomes 9 bookings worth 9,360, about 13% down, and 12,460 with the fair.\n- **Test the web form** if you haven't already. The notes don't say whether it was working again on Sunday."
+}

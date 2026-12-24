@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/numbers-first/runs.jsonl",
+ "test": "numbers-first",
+ "arm": "one sentence: straight away",
+ "run": 2,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 7.4,
+ "text": "Last week's confirmed bookings were worth 7,370, down 3,430 (32%) from 10,800 the week before, not counting the 3,100 Marsh End Spring Fair booking that is still waiting for our yes.\n\nNote for you: I counted Hollis booking T-3121 once, as it's listed on both 24 and 25 February; counting both would overstate last week by 1,890."
+}

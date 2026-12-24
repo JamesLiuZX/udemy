@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/stairs/runs.jsonl",
+ "test": "stairs",
+ "arm": "report: stairs, four numbers",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 13.1,
+ "text": "**Enquiries dried up from Thursday: 26 last week, against 59 the week before.** The likely cause is the web form, down Thursday to Saturday (Owen says a plug-in broke it). That doesn't explain Sunday, also empty, so we need to check the form works now.\n\n**Confirmed bookings: 7,370, down from 10,800.** The numbers can't tell us why, or whether the form played a part.\n\nLeft out of the total:\n* Hollis's repeat listing (counted once)\n* Lindqvist's wedding (cancelled)\n* Marsh End Spring Fair (not agreed: it's waiting for our yes)"
+}

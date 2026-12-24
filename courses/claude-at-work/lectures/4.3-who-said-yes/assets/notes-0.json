@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/who-said-yes/runs.jsonl",
+ "test": "who-said-yes",
+ "arm": "notes: plain",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 13.3,
+ "text": "# Tolliver Tents: Monday 8 March 2027, 9:00\n\n## Decisions\n- **Library, Friday 9 April:** 30 more chairs, making 75.\n- **Sundays:** from May, start at nine.\n- **Brown chairs:** to be painted white over two weekends in April (20 to 25 tins).\n- **Gas heaters:** order two at 340 each (680 in total). They are the last ones.\n- **Chair price:** 3.00 from 1 April.\n- **Old blue tent:** goes to the tip on Friday 12 March. The sign is kept.\n- **Bowls Club, Saturday 12 June:** 10% off (\"that's 64\").\n\n## Who does what\n\n| Who | What | When |\n|---|---|---|\n| Kofi | Order the two gas heaters | This morning |\n| Asha | Send the Library the total | Today |\n| Luca | Ring the Bowls Club about the discount | This afternoon |\n| Luca | Tell the next person who rings about Sundays | Next call |\n| Asha | Keep the sign from the blue tent | Friday 12 March |\n| Mei | Send the list to the printer | Thursday 25 March |\n| Kofi | Put the Library chairs by the door | Thursday 8 April |\n| Kofi | Paint the brown chairs white | Two weekends in April |\n\n## Still open\n- **Rowing Club lanterns:** they think they're getting 300, but **we have 150**. No action or owner noted.\n- **Blue tent:** no one is named to take it to the tip.\n\n**Next meeting:** Monday 15 March, 9:00.\n\n---\n\n**To check before sending this round (not part of the write-up):**\n- **Bowls Club:** I read your note as recording \"64\" without saying whether it's the discount or the price after it. Confirm which before Luca rings.\n- **Lanterns:** you may want to give someone the job of telling the Rowing Club."
+}

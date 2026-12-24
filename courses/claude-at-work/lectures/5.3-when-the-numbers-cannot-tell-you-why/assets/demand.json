@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "bookings only: plain",
+ "run": 1,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 10.7,
+ "text": "**Demand didn't really drop. The fall in confirmed bookings is mostly one large booking still waiting for our yes, plus one cancellation.**\n\n| | 15–20 Feb | 22–26 Feb |\n|---|---|---|\n| Confirmed bookings | 10 | 8 |\n| Confirmed value | 10,800 | 7,370 |\n| Waiting for our yes | 0 | 3,100 |\n| Cancelled | 0 | 1,670 |\n| **Total that came in** | **10,800** | **12,140** |\n\nConfirmed value is down 3,430 (about 32%):\n\n- **Marsh End Spring Fair (T-3123, 3,100):** this has been waiting on us since Thursday 25 February. Confirming it would bring last week to 10,470, only 330 below the week before.\n- **Lindqvist wedding (T-3126, 1,670):** cancelled. The list doesn't say why.\n\n**Fix in the records:** Hollis (T-3121, 1,890) appears twice, on 24 and 25 February. I counted it once; counting both would overstate confirmed value as 9,260. Check that they haven't been invoiced twice.\n\nNothing here suggests the clutch repair or Friday's sickness affected bookings. The 640 is a cost, not lost booking value.\n\n**Next step:** decide on the fair today if you can. It's a three-day job, so check that you have the crew, van and kit for its dates, which aren't shown here."
+}

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "with the reason: line",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 10.5,
+ "text": "**The file does say why: the web form broke, and you lost jobs while it was down.**\n\n| | Week of 15 Feb | Week of 22 Feb |\n|---|---|---|\n| Confirmed bookings | 10 | 8 |\n| Confirmed value | 10,800 | 7,370 |\n| Enquiries, Mon–Wed | 21 | 24 |\n| Enquiries, Thu–Sun | 38 | 2 |\n\n- **Timing:** enquiries were normal until Wednesday, then dropped to 2 on Thursday and none from Friday to Sunday. The form was down from Thursday to Saturday.\n- **Lost work:** Asha found four customers who tried the form, heard nothing and went elsewhere. Their jobs total 3,450, about the same as the 3,430 fall in confirmed value.\n\nThe van clutch and the two crew off sick don't appear to explain it; nothing in the file links them to lost bookings.\n\nThe 7,370 leaves out the second Hollis row (T-3121 appears twice, on 24 and 25 February), the Spring Fair, which isn't confirmed, and Lindqvist, which was cancelled. Counting every row would give 14,030 and wrongly suggest bookings rose.\n\n**To do or check today**\n\n1. **Is the web form working now?** The note says it was down to Saturday, but Sunday also shows no enquiries. Send a test enquiry and ask Owen.\n2. **Marsh End Spring Fair (3,100):** it's waiting for our yes. Check we can cover it, then answer. With it, the week's total would be 10,470.\n3. **Did anyone else try the form?** Check for any server or plug-in logs of failed submissions. Asha's four may not be all of them.\n4. **Why did Lindqvist cancel (1,670)?** The file doesn't say. Find out when they cancelled and whether it was connected to the form, the van or staffing.\n5. **Hollis:** check it's one wedding entered twice, and correct the record.\n\nIt may also be worth contacting the four customers, in case any haven't paid a deposit elsewhere."
+}

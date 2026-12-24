@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/stairs/runs.jsonl",
+ "test": "stairs",
+ "arm": "second message: what to check",
+ "run": 3,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 14.4,
+ "text": "Check these, in this order:\n\n1. **Is the web form working now?** Send a test enquiry. It was reported down Thursday to Saturday, but Sunday also shows zero. If it's still broken, fix that first and tell Ines.\n2. **Is Hollis one booking?** T-3121 appears on 24 and 25 February with the same value, so I counted it once. If they're two real bookings, last week becomes 9 bookings worth 9,260.\n3. **What's the answer on the Spring Fair?** Ines may ask about it on the spot. At 3,100 it would take last week to 10,470, still below the week before.\n4. **What did Owen see?** Ask when the form went down and came back, and whether any blocked enquiries can be recovered. The timing fits the drop, but it doesn't show how many enquiries were lost.\n\nThe totals and enquiry counts in the draft match your rows. I took the date column to be when each booking was made; if it's something else, the weekly comparison needs redoing."
+}

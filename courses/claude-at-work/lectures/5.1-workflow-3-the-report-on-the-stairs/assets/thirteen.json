@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/stairs/runs.jsonl",
+ "test": "stairs",
+ "arm": "report: stairs",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 8.6,
+ "text": "**Enquiries fell from 59 to 26, mainly from Thursday.** The web form was down Thursday to Saturday (Owen says a plug-in broke it). Thursday to Sunday brought 2, against 38 the week before. Sunday's zero is unexplained, so we should check the form works.\n\n**Confirmed bookings: 8, worth 7,370**, down from 10, worth 10,800 (down 32%). The numbers can't tell us why, or whether the form outage contributed.\n\nLeft out:\n* Hollis's second listing (1,890)\n* Lindqvist, cancelled (1,670)\n* Marsh End Spring Fair (3,100), **waiting for our yes**\n\nAlso: van clutch on Wednesday (640); two crew off sick Friday."
+}

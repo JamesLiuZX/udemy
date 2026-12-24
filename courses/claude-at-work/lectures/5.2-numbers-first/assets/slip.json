@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "bookings only: sentence",
+ "run": 3,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 6.0,
+ "text": "Confirmed bookings fell from 10 worth 10,800 to 8 worth 7,270 (week of 22 February against week of 15 February), mainly because the 3,100 Marsh End Spring Fair booking is still waiting for our yes and Lindqvist's 1,670 wedding is cancelled.\n\n(Not for her: Hollis's T-3121 is listed twice, so I counted it once.)"
+}

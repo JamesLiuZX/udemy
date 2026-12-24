@@ -186,7 +186,7 @@ Transitions: `cut` (default), `fade`, `dip`, `push`, `zoom` ({x, y}), `wipe`, `i
 Read the file for exact options; each is short and commented. `d3`, `three`, `gsap`, `rough`, `topojson`, `freehand` are importable by name.
 If the kit lacks something, build it inside the episode first. Move it to the kit only when a second scene needs it.
 
-## Seven looks, and what each is for
+## Eight looks, and what each is for
 
 | Look | Import | Ground | Use it for | A finished example |
 | --- | --- | --- | --- | --- |
@@ -196,7 +196,13 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 | **ledger** | `kit/looks/ledger.js`, `ledger-art.js` | an investigator's desk, paper, stamps, string | documents, court cases, history | `episodes/looks/ledger.js` |
 | **riso** | `film` from `kit/looks/riso.js`, drawings in `riso-art.js` | white paper, two printed inks | people, voices, scores; faster and rougher than swiss | `episodes/ai-interview/` |
 | **page** | `kit/looks/page.js`, theme `page` | white paper, printed ink | an old course lecture made again, in that course's own look | `episodes/agent-maths/scenes.js` |
+| **kitchen** | `kitchen`, `shot` and the rest from `episodes/learn-with-ai/world.js`, theme `kitchen` | a blue and white checked tablecloth from above and from the side | learning, habits, anything you can show with things from a cupboard | `episodes/learn-with-ai/` |
 | **miniature** | `kit/looks/miniature.js` with `assets/sprites` | coloured table, long lens | short openers, covers, thumbnails | `episodes/looks/miniature.js` |
+
+**How the kitchen was built, because the next world can be built the same way.** The things were modelled in Blender and photographed once, from above and from the side, with their shadows
+(`studio/blender/table.py`; one thing = one function in `studio/blender/objects/kitchen_*.py`). The cloth and the wall were woven by a program (`studio/blender/cloth.py`). In the browser they are flat pictures that move
+like stop motion: the clock of the things ticks twelve times a second, only the camera glides. That costs almost nothing to render, because most frames equal the one before, and it looks like a real table.
+To run Blender's Python: `pip install bpy` in a virtual environment of its own (about 1 GB on disk), then `python -W ignore studio/blender/table.py --draft --sheet`.
 
 One film, one look. Read the header of the look's file and its example before you write a line. The older `base` theme is for benches only.
 

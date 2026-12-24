@@ -6,6 +6,7 @@ duration_target: 4
 fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
+reads: [why]
 allow: [Ines, Owen, Tolliver]
 downloads: ["3-week.csv", "2-inbox.txt", "request-5-why.txt"]
 sources:

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "bookings only: line",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 14.1,
+ "text": "**The file does not say why.** It does show that confirmed bookings fell, but the number that came in did not.\n\n| Week | Bookings in file | Confirmed | Confirmed value |\n|---|---|---|---|\n| 15–21 Feb | 10 | 10 | 10,800 |\n| 22–28 Feb | 10 | 8 | 7,370 |\n\nThat is 3,430 (about 32%) less confirmed value. I counted Hollis (T-3121) once, although it is listed on both 24 and 25 February, and I took the date column to be when each booking was made.\n\nThe gap comes from two entries:\n- **Marsh End Spring Fair (T-3123), 3,100:** waiting for *our* yes. If you accept it, last week becomes 9 confirmed worth 10,470, only 330 below the week before.\n- **Lindqvist wedding (T-3126), 1,670:** cancelled.\n\n**What to look up**\n1. **The fair:** why haven't we said yes, who decides, and when do they need an answer? Check the three days against stock, crew and van availability. **This is the one to do first.**\n2. **Lindqvist:** when and why did they cancel? Look for an email or call note, and check whether a deposit is due either way.\n3. **Hollis:** is the second T-3121 line a duplicate entry, an amendment or a second event? If it's a second event, add 1,890 and one booking to last week.\n4. **Van and crew:** the notes mention a clutch repair (640) on Wednesday and two crew off sick on Friday, but not which week, or any effect on bookings. Check whether either delayed replies or meant turning work away.\n5. **Enquiries and quotes:** the file has no record of enquiries that didn't become bookings, so check the inbox and phone log.\n6. **Normal variation:** compare with other weeks and the same week last year. Two weeks aren't enough to show a trend."
+}

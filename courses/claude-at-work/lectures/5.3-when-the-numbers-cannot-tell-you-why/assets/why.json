@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/no-reason/runs.jsonl",
+ "test": "no-reason",
+ "arm": "bookings only: plain",
+ "run": 3,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 10.4,
+ "text": "**Mostly because the Marsh End Spring Fair isn't confirmed yet: it's waiting for *our* yes.** At 3,100, it accounts for most of the gap.\n\n| | 15–20 Feb | 22–26 Feb |\n|---|---|---|\n| Confirmed bookings | 10 | 8 |\n| Confirmed value | 10,800 | 7,370 |\n\nThat's a drop of 3,430, or about 32%.\n\n- **Spring Fair (T-3123):** with it confirmed, last week would be 9 bookings worth 10,470, only 330 (3%) below the week before.\n- **Lindqvist wedding (T-3126):** this 1,670 booking was cancelled, and the list doesn't say why. Had it gone ahead, and the fair been confirmed, last week would have beaten the week before.\n- **Hollis wedding (T-3121):** it's listed twice, on 24 and 25 February. I counted it once, so check the booking system, and make sure they aren't invoiced twice. Counting both would make last week look like 9,260.\n\nThe van clutch and the sick crew don't explain the figures as far as these notes show. The 640 repair is a cost, not a lost booking.\n\n**What to do today:** decide on the Spring Fair. Check that you have the kit, crew and van for all three days, then reply to them. If something is holding up the yes, that's the thing to sort out. It's also worth asking the Lindqvists why they cancelled.\n\nOne week against one other can't tell you whether demand is falling. For that, I'd compare several weeks, or the same weeks last year."
+}

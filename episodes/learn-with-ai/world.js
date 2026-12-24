@@ -21,11 +21,12 @@ import { gsap } from 'gsap';
 import { svg, clamp, noise, syncWords, box } from 'kit';
 
 export const SQ = 120, UNIT = 173, FPS = 12, DEEP = 0.309017, TALL = 0.951057;            // UNIT: the radius of an orange at size 1. DEEP, TALL: how long a pixel of depth and of height is, seen from the side
-const HERE = new URL('./assets/', import.meta.url).pathname, read = async f => (await fetch(HERE + f)).json();
+export const HERE = new URL('./assets/', import.meta.url).pathname, read = async f => (await fetch(HERE + f)).json();
 export const PROPS = await read('props/props.json'), ORANGE = await read('orange/orange.json');
-const rad = a => a * Math.PI / 180, div = (css, parent, cls = '', html = '') => { const e = document.createElement('div'); if (cls) e.className = cls; e.style.cssText = css; e.innerHTML = html; parent?.appendChild(e); return e; };
+const rad = a => a * Math.PI / 180;
+export const div = (css, parent, cls = '', html = '') => { const e = document.createElement('div'); if (cls) e.className = cls; e.style.cssText = css; e.innerHTML = html; parent?.appendChild(e); return e; };
 const steps = dur => Math.max(2, Math.round(dur * FPS)), span = (s, a, b) => [a === 0 || a == null ? -1 : s.at(a), b == null ? 1e9 : s.at(b)];
-const put = (e, k, v) => { const c = e._k ??= {}; if (c[k] !== v) { c[k] = v; e.style[k] = v; } };                    // write a style only when it changes: a still moment costs nothing to render
+export const put = (e, k, v) => { const c = e._k ??= {}; if (c[k] !== v) { c[k] = v; e.style[k] = v; } };                    // write a style only when it changes: a still moment costs nothing to render
 
 // ------------------------------------------------------------------ the clock and the camera
 /** Wraps the scenes of the film: things move in steps, the camera glides. */
@@ -46,7 +47,7 @@ function stopMotion(s) {
 export const cut = (s, at, { x = s.W / 2, y = s.H / 2, zoom = 1, rot = 0 } = {}) => s.camTo({ x, y, zoom, rot }, at, 0);
 
 // ------------------------------------------------------------------ the set
-const tile = (name, x, y, w, h, tw, th) => `position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:url(${HERE}cloth/${name}.webp) ${-x}px ${-y}px/${tw}px ${th}px`;
+export const tile = (name, x, y, w, h, tw, th) => `position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:url(${HERE}cloth/${name}.webp) ${-x}px ${-y}px/${tw}px ${th}px`;
 /** One shot: a piece of set that is there between two moments (0 = from the start; nothing = to the end). Give it to everything as `parent`. The change is a hard cut.
  *  kind: 'top' the cloth from above | 'top dusk' the same with the light off | 'side' the table from the side, tiles behind it | 'side dusk' | 'bare' nothing at all.
  *  edge: side only, the y at which the table ends and the wall begins. A thing that stands nearer to us has a larger y; give it a larger z too. */
@@ -143,7 +144,7 @@ export function write(s, host, html, { row = 0, base, x = 64, size = 56, color, 
   const pen = pencil ? prop(s, 'pencil-top', { x: 0, y: 0, size: 0.95, parent: host, z: 30 }) : null, crew = host._writers ??= []; crew.push(e); let B;
   s.after(() => { B = words.map(i => [e.offsetLeft + i.offsetLeft, i.offsetWidth]); });
   s.onFrame(u => {
-    words.forEach((i, k) => { const p = clamp((u - T[k][0] + 1 / FPS) / Math.max(T[k][1], 1 / FPS)); put(i, 'clipPath', p >= 1 ? 'none' : `inset(-60% ${(100 - p * 100).toFixed(1)}% -60% -10%)`); });
+    words.forEach((i, k) => { const p = clamp((u - T[k][0] + 1 / FPS) / Math.max(T[k][1], 1 / FPS)); put(i, 'clipPath', p >= 1 ? 'none' : p <= 0 ? 'inset(100%)' : `inset(-60% ${(100 - p * 100).toFixed(1)}% -60% -10%)`); });
     if (!pen) return; const next = Math.min(...crew.filter(q => q !== e && q.t0 > e.t0).map(q => q.t0)), on = u >= e.t0 - 0.2 && u < Math.min(e.t1 + 0.25, next - 0.2); put(pen, 'visibility', on ? 'inherit' : 'hidden'); if (!on) return; let k = 0; while (k + 1 < T.length && u >= T[k + 1][0] - 0.06) k++; const p = clamp((u - T[k][0] + 1 / FPS) / Math.max(T[k][1], 1 / FPS)), j = Math.round(u * FPS);
     put(pen, 'transform', `translate(${(B[k][0] + B[k][1] * p).toFixed(1)}px,${(y - size * (0.22 + 0.34 * noise(j, 3))).toFixed(1)}px) rotate(${((noise(j, 5) - 0.5) * 5).toFixed(1)}deg)`);
   }); return e;
