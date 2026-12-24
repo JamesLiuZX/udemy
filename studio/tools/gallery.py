@@ -53,8 +53,12 @@ def film(src, name, height=720, tries=(23, 27)):
     if not fresh(src, dst):
         dst.parent.mkdir(parents=True, exist_ok=True)
         long, tmp = probe(src), dst.with_suffix(".part.mp4")
-        rate = int(min(2600e3, (LIMIT * 8 / long - 112e3) * 0.96))
-        for crf in tries:
+        rate = int(min(2600e3, (LIMIT * 8 / long - 112e3) * 0.96)); heavy = src.stat().st_size * 8 / long > 4e6
+        if heavy:       # a film with printed grain: two passes, so that quiet scenes give their bits to the busy ones
+            rate, log = int((LIMIT * 8 / long - 88e3) * 0.97), str(dst.with_suffix(".pass")); head = ["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"hqdn3d=4:3:6:6,scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
+                "-tune", "animation", "-b:v", rate, "-maxrate", max(rate * 5, 1500e3), "-bufsize", 6e6, "-pix_fmt", "yuv420p", "-passlogfile", log]
+            run(*head, "-pass", 1, "-an", "-f", "null", "/dev/null"); run(*head, "-pass", 2, "-c:a", "aac", "-b:a", "88k", "-movflags", "+faststart", tmp); [q.unlink() for q in dst.parent.glob(dst.stem + ".pass*")]
+        for crf in () if heavy else tries:
             run("ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"scale=-2:{height}:flags=lanczos", "-c:v", "libx264", "-preset", "medium", "-tune", "animation", "-crf", crf,
                 "-maxrate", rate, "-bufsize", rate * 4, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", tmp)
             if tmp.stat().st_size <= LIMIT:
