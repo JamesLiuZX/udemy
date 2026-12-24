@@ -43,7 +43,7 @@ copy:
     Don't tell me. Ask me one question at a time.
     If I leave something out, say so, and ask me for it.
 lane: ai
-what_this_is: "The answers are real, from our own tests with Claude, and the method is linked below. We tested what the AI does, not how much you learn. AI tools change quickly and make mistakes: check what matters with one good source."
+what_this_is: "The answers are real, from our own tests with Claude: how we tested stands below, under Sources. We tested what the AI does, not how much you learn. AI tools change quickly and make mistakes: check what matters with one good source."
 fps: 30
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
 voices:

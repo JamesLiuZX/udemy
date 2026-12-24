@@ -3,7 +3,7 @@ title: "Don't ask an AI: is that right?"
 titles: ["Don't ask an AI: is that right?", "We left half of it out. The AI said: yes", "What's missing? Don't fill it in. Ask me."]
 promise: "One question that shows you the hole in what you know, instead of closing it for you."
 lane: ai
-what_this_is: "The answers are real, from our own tests with Claude, and the method is linked below. We tested what the AI does, not how much anybody learns from it."
+what_this_is: "The answers are real, from our own tests with Claude: how we tested stands below, under Sources. We tested what the AI does, not how much anybody learns from it."
 format: "9:16"
 verified: false
 points_to: "Film 6 (learn-with-ai), scenes right and hole"

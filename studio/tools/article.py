@@ -186,7 +186,7 @@ def build(d: Path, a, rep):
     sources = "".join(f'<li><a href="{html.escape(src[k]["url"])}">{html.escape(src[k]["what"])}</a></li>' for k in used)
     post = lambda t: f'<div class="post">{html.escape(str(t).strip())}</div>'
     quote = lambda q: f'<p><strong>{html.escape(q["kind"].capitalize())}</strong>{(" with " + html.escape(str(q["picture"])) + ".png") if q.get("picture") else ""}</p>' + post(q["text"])
-    li = (d / "linkedin.md").read_text(encoding="utf-8").strip() if (d / "linkedin.md").exists() else ""; up = meta.get("portrait")
+    li = (d / "linkedin.md").read_text(encoding="utf-8").strip() if (d / "linkedin.md").exists() else ""; up = meta.get("portrait"); li = f"{li}\n\n{publish.closing_linkedin(meta)}" if li else ""
     paste = to_html(bs, src, "slot") + "<h3>Sources</h3><ul>" + sources + "</ul>"
     (out / "index.html").write_text(PAGE.format(title=html.escape(meta["title"]), title_js=html.escape(json.dumps(meta["title"])), words=f"{n:,}", mins=max(1, round(n / 230)), dek=html.escape(str(meta.get("dek", ""))), cover=f'<img class="cover" src="pictures/{covers[0]}.png" alt="">' if covers else "",
         body=to_html(bs, src), sources=sources, titles="".join(f"<li>{html.escape(str(t))}</li>" for t in meta.get("titles") or []), teaser=post(meta.get("teaser", "")), quotes="".join(quote(q) for q in meta.get("quotes") or []),

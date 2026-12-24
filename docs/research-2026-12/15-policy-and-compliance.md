@@ -362,6 +362,8 @@ Long:  [Name] is responsible for this article. Claude, an AI model, helped with 
        write to [address]. We correct in public and say what changed.
 ```
 
+*What the tools print since the evening of 24 December 2026.* The long forms of C and E promise that a person checked every fact and opened every source. Whoever watches a film and signs it has not done that, so `studio/tools/publish.py` now prints what is true on that day: "[Name] read every line of this article and answers for what it says. Claude, an AI model, did most of the research and wrote the draft. The sources are linked where they are used, so that you can check them too." Films say the same in one sentence, and every LinkedIn post ends with the lines of 4.9 in that spirit. Whoever has really opened every source may say so again.
+
 *Check:* E must be literally true. EU guidance says that a check of spelling and grammar does not count, and that a later rewrite by AI cancels the sign-off [E9]. Keep a dated note of who checked what.
 
 ### 4.3 Money

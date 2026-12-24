@@ -33,7 +33,7 @@ pinned: |
 
   TRANSCRIPT
 
-  Every source is in the description. If you find a mistake, tell me: we correct in public and say what changed.
+  Every source is in the description. If you find a mistake, tell us: we correct in public and say what changed.
 lane: career
 fps: 30
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }

@@ -27,8 +27,8 @@ WHAT_IT_IS = {   # section 4.3 to 4.6: (one line, whole paragraph)
     "crypto": ("General education about how digital assets work. It is not an offer, and not an invitation to buy, sell or trade. You can lose everything you put in.",
                "This is general education about how digital assets work. It is not an offer, an advertisement for any service, or an invitation to buy, sell or trade. Prices can fall to zero. If a firm that holds your assets fails, there may be no scheme that pays you back. Rules differ by country: check your regulator's own list before you deal with any firm. Nobody named here paid for this, saw it first or approved it. {licences}"),
     "career": ("The candidates are invented. The scores come from our own test. No result is promised.",
-               "The people in this film are invented. The scores come from our own test, and the method is linked below. No company named here took part, paid or approved. We can't promise a job, an interview or a pay rise."),
-    "ai": ("Invented company, invented people. Our own test, and the method is linked below.", "The company and the people in this film are invented. The answers are real, from our own test, and the method is linked below. AI tools change quickly and make mistakes: check before you send."),
+               "The people in this film are invented. The scores come from our own test: how we tested stands below, under Sources. No company named here took part, paid or approved. We can't promise a job, an interview or a pay rise."),
+    "ai": ("Invented company, invented people. Real answers, from our own test.", "The company and the people in this film are invented. The answers are real, from our own test: how we tested stands below, under Sources. AI tools change quickly and make mistakes: check before you send."),
     "law": ("General information, not legal advice. Laws differ by country and by contract, and rulings can be changed on appeal.",
             "This is general information, checked in {checked}. It is not legal advice. Laws differ by country and by contract, and rulings can be changed on appeal. The rulings are linked, so that you can read them yourself."),
 }
@@ -50,9 +50,15 @@ def opening(meta):
 def closing(meta):
     """The last lines of an article."""
     k, own = lines(meta); n, out = CHANNEL["name"], []
-    out.append(f"**Who answers for this.** {n} is responsible for this article. Claude, an AI model, helped with the research and the draft. {n} read every line, opened every source, and answers for what it says. If you find a mistake, write to {CHANNEL['contact']}. We correct in public and say what changed.")
+    out.append(f"**Who answers for this.** {n} read every line of this article and answers for what it says. Claude, an AI model, did most of the research and wrote the draft. The sources are linked where they are used, so that you can check them too. If you find a mistake, write to {CHANNEL['contact']}. We correct in public and say what changed.")
     out.append(tidy(" ".join([*([CHANNEL["interests"][k]] if k in ("ai", "career") else []), INDEPENDENT, *(a for a, _ in own), f"Facts checked in {checked(meta)}."])))
     return out
+
+
+def closing_linkedin(meta):
+    """The last lines of a LinkedIn post: whose views these are, what the AI did and, about money, what he owns. A post stands alone, without the article's last lines."""
+    k = kind(meta); own = f" {CHANNEL['interests'][k]} Education, not advice." if k in ("money", "crypto") else ""
+    return f"These are my own views.{own} Claude, an AI model, did most of the research and wrote the first draft. I read every line, and I answer for it."
 
 
 def slots(text): return sorted(set(SLOT.findall(text)))
@@ -65,8 +71,8 @@ def describe(d: Path):
     raw = (d / "script.md").read_text(encoding="utf-8"); meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.S).group(1)); n = CHANNEL["name"]; t = d / "build/timing.json"
     spoken = (json.loads(t.read_text()).get("voice") if t.exists() else None) or meta.get("voice") or {}; own = spoken.get("engine") == "recorded" and not spoken.get("mixed"); k = kind(meta); mine = meta.get("what_this_is") if k in ("ai", "career") else None      # a film without invented people writes its own paragraph; the ones about money stay as they are
     what = [("", mine) if mine else WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
-    made = (f"The voice in this film is {n}'s own, and {n} checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model." if own else
-            f"The voice in this film is computer generated. {n} is responsible for the film and checked every fact in it. Claude, an AI model, helped with the research, the script and the drawings. The music was written as computer code by an AI model.")
+    made = (f"The voice in this film is {n}'s own, and {n} answers for every line. Claude, an AI model, did most of the research, the script and the drawings. The music was written as computer code by an AI model." if own else
+            f"The voice in this film is computer generated. {n} read every line of it and answers for the film. Claude, an AI model, did most of the research, the script and the drawings. The music was written as computer code by an AI model.")
     if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")
     ch, tm = [], json.loads(t.read_text()) if t.exists() else {}; short_one = 0 < tm.get("duration", 0) < 180      # a clip or a trailer: no chapters, no thumbnails to test
     if tm and meta.get("chapters"):
@@ -85,7 +91,7 @@ def describe(d: Path):
     desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", f"FILES\n{str(meta['files']).strip()}\n{CHANNEL['files_page']}" if meta.get("files") else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
                                    f"CORRECTIONS\nNone so far. Found one? {CHANNEL['contact']}", INDEPENDENT + " Product names belong to their owners. We use them only to say which product we mean.", "I never message viewers first, I have no trading group, and I never sell a coin. Anybody who says so is not me." if k in ("money", "crypto") else ""] if x)
     pinned = ("Two things. I never message anybody first, and I don't sell signals, coins or places in a group: anybody who does is not me. And I don't answer questions about your own money here, because I don't know you. General questions are welcome."
-              if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell me: we correct in public and say what changed."))
+              if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell us: we correct in public and say what changed."))
     if len(desc) > 5000: problems.append(f"the description has {len(desc)} characters; YouTube stops at 5,000. Shorten the sources' texts")
     for b in ("<", ">"):
         if b in desc: problems.append(f"YouTube refuses the character {b} in a description")

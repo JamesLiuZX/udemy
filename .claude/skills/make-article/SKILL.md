@@ -21,7 +21,7 @@ The measure is saves per 1,000 views; five is good (`docs/research-2026-12/07-x-
 ## 2. Files
 
 `articles/<slug>/` holds `article.md` (the format is explained at the top of `studio/tools/article.py`),
-`linkedin.md` (a native rewrite, 150 to 230 words), `notes.md` (a brief for every picture, what James
+`linkedin.md` (a native rewrite, 150 to 230 words; the page adds the last lines: whose views, what the AI did, what he owns), `notes.md` (a brief for every picture, what James
 has to decide, what goes stale), and `figures.js`, `figures-tall.js`, `covers.js`.
 
 ```bash

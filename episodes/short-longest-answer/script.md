@@ -3,7 +3,7 @@ title: "Always take the longest answer"
 titles: ["Always take the longest answer", "How to pass an AI's quiz without reading the question", "We counted 600 quiz questions that an AI wrote"]
 promise: "Why a quiz from an AI tells you less than your score says, and what to ask for in its place."
 lane: ai
-what_this_is: "The quiz questions are real: an AI wrote them for our own test, and the method is linked below. We tested the quizzes, not how much anybody learns from them."
+what_this_is: "The quiz questions are real: an AI wrote them for our own test. How we tested stands below, under Sources. We tested the quizzes, not how much anybody learns from them."
 format: "9:16"
 verified: false
 points_to: "Film 6 (learn-with-ai), article A11 (take-the-longest-answer)"
