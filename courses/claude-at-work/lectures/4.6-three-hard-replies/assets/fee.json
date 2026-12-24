@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/hard-replies/runs.jsonl",
+ "test": "hard-replies",
+ "arm": "late: line",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 7.4,
+ "text": "**Subject:** Re: Easter!\n\nHi Gil,\n\nLovely to hear from you, and that the lambs are out! I'm so pleased the Christmas market went so well, and that the lanterns are still being talked about.\n\nBefore you put Easter in the diary, our invoice 2198 for the Christmas market, for 1,240, is still unpaid. It was due on 15 January, so it's now 45 days overdue. Please could you pay it by Friday 12 March? We can't take a new booking until it's paid.\n\n[Late fee, if Ines agrees: amount and when it applies. Otherwise delete this line.]\n\nOnce the payment is in, we can come back to you about the small tent on 27 March. I can't confirm it's available yet.\n\nAll the best,\n[Your name]\nTolliver Tents\n\n---\n\n**Before you send**\n- **Late fee:** Mei wants one, so get Ines's answer first.\n- **Paying in halves:** I left this out, as he hasn't asked this year. If he does, you'll need a decision, including whether both halves must be in by 12 March.\n- **The tent:** It's worth checking whether it's free on the 27th, so you can answer quickly once he pays."
+}

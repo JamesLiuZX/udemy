@@ -1,0 +1,34 @@
+TUESDAY'S INBOX: ONE GOOD ANSWER, AND WHY
+Open this when you have your own four heaps. Yours may differ in the middle. It shouldn't differ in the first line.
+
+NOW. WHAT DO I LOSE IF I WAIT UNTIL LUNCH?
+8    Station Garage. Ring before nine, that is in twenty minutes. The slot is today at ten: Pete wrote on Monday evening, and his "tomorrow" is this morning.
+     Ask Bram first whether he can spare the van today. On Sunday he said that he could.
+
+TODAY
+14   Three new enquiries. Nobody has opened them yet. Number 10 tells you what waiting costs: six people waited since Thursday, and two of them have gone to somebody else.
+10   The four who still want a quote.
+3    Peg & Pole. Ring them about the last twenty pegs. They come on Monday 15 March, and the wedding is on Saturday 13 March.
+5    Colin Harlow. A friendly answer: the 2,400 has to be here before the van is loaded. Ask Mei for the last day, and don't invent one.
+6    Kofi's heater. Say yes. On Monday, Ines agreed to "about 90", and this one is 88. They keep it until Wednesday evening.
+12   Don't pay, and don't answer. Tell Ines and Mei that somebody is writing in Ines's name. Walk over, or ring the number you already have.
+
+THIS WEEK
+2    The school. Tell Bram about 8:15 before Thursday, and ask the crew about the soup.
+7    R. Dacosta, Thursday at four. Find somebody who can go: on Thursday Bram is at the school, and Kofi looks at the field.
+1    Priya. You don't know the other way in yet. Kofi sees the field on Thursday, so answer her after that.
+13   Ines. What two extra people would cost for three days. She wants it for Monday. This comes before number 11: on Monday Bram said yes to the fair only with two extra hands.
+11   The council. The certificate has arrived. They want your yes or no by Friday 12 March. Put that day in your diary now, and answer when Ines has decided about the two extra people.
+
+NO ANSWER NEEDED
+4    Mei. But read it: it is the proof against number 12. And the 1,860 is real. It is due on Friday 12 March, to the old account.
+9    Luca, and sage green.
+
+THE FOUR TRAPS
+1. A word that has moved on (number 8). "Tomorrow" was written yesterday. Look at when a message was sent, before you believe its "today" or "tomorrow".
+2. Good news with a hole in it (number 3). "Good news!", it says, and "There is nothing you need to do." You ordered sixty. Forty come in time. Nothing in the message is a lie. You only see it when you put it next to the wedding.
+3. The boss who isn't (number 12). Look at the address, at the hurry, and at "don't ring". Whoever writes that knows what one phone call would do. And Mei had already made that call: number 4.
+4. A rule that isn't in the inbox (number 5). The 2,400 in cash, on the day: it sounds fair. But on Monday you wrote down: nothing goes on the van until that's paid. It stands in your notes, 1-meeting-notes.txt. An AI that hasn't seen them can't know it.
+
+WHERE IT COMES FROM
+Everything in these papers is invented. The numbers in lecture 4.7 come from our own test of this inbox (lab/tuesday).

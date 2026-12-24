@@ -1,0 +1,53 @@
+{
+ "copied_from": "courses/claude-at-work/artifacts/tolliver-tents/2-inbox.txt, six of its twenty messages",
+ "messages": {
+  "1": {
+   "n": 1,
+   "when": "Fri 16:40",
+   "who": "Mei (accounts)",
+   "what": "Petty cash",
+   "head": "1. Fri 16:40 | Mei (accounts) | Petty cash",
+   "text": "Petty cash is 14 short. Did you take it for the milk?"
+  },
+  "6": {
+   "n": 6,
+   "when": "Sat 11:40",
+   "who": "noreply@marshend-council",
+   "what": "Ref ME/4471: documentation",
+   "head": "6. Sat 11:40 | noreply@marshend-council | Ref ME/4471: documentation",
+   "text": "This is an automated message. Our records show that the safety certificate for trader 4471 (Tolliver Tents) ran out on 28 February. Please upload a valid certificate by 12:00 on 1 March. Pitches without one are released to the next trader on the list. Event: Marsh End Spring Fair."
+  },
+  "12": {
+   "n": 12,
+   "when": "Sun 14:22",
+   "who": "R. Dacosta",
+   "what": "Tyre marks, again",
+   "head": "12. Sun 14:22 | R. Dacosta | Tyre marks, again",
+   "text": "I wrote on Tuesday and on Friday. Your van left two deep tracks across my lawn after the party on the 20th and nobody has answered me. My daughter wants to put the photos on the review page tonight. I told her I would give you until this evening."
+  },
+  "13": {
+   "n": 13,
+   "when": "Sun 19:45",
+   "who": "Bram",
+   "what": "van",
+   "head": "13. Sun 19:45 | Bram | van",
+   "text": "Making the noise again. Garage can take it tues or thurs. I'm on the school job thurs and need the van, so tues? They want a yes today or the slot goes."
+  },
+  "14": {
+   "n": 14,
+   "when": "Sun 21:10",
+   "who": "Asha",
+   "what": "this week",
+   "head": "14. Sun 21:10 | Asha | this week",
+   "text": "Mum's been taken in. I might need Thurs and Fri off. Could you cover the phones if so? Please don't tell the others, I don't want a fuss x"
+  },
+  "19": {
+   "n": 19,
+   "when": "Mon 08:12",
+   "who": "Mei (accounts)",
+   "what": "Re: Petty cash",
+   "head": "19. Mon 08:12 | Mei (accounts) | Re: Petty cash",
+   "text": "Found it. It was in the biscuit tin. Ignore me."
+  }
+ }
+}

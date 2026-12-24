@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/hard-replies/runs.jsonl",
+ "test": "hard-replies",
+ "arm": "complaint: day",
+ "run": 5,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 8.5,
+ "text": "**Subject:** Re: The tent, the rain and the salmon\n\nDear Ruth,\n\nI'm so sorry. This was your father's eightieth, and our tent let water onto his lunch and sent your guests through the rain to your kitchen.\n\nI don't yet know why it happened. The tent is hanging in our warehouse, still wet, and Kofi will look at it tomorrow (Tuesday).\n\nIt would help him to know where the water was coming through. If you could send me the photo with the bucket, and any others showing the roof or sides, I'll pass them on to him.\n\nYou asked what we're going to do. Any money back is decided by Ines, and I will put it to her, including the 380 you spent on food as well as the hire. I'll write to you by [day] with her answer and what we've learned about the tent.\n\nKind regards,\n\n[your name]\nTolliver Tents\n\n---\n\n**Before you send it:** check with Ines that she can give an answer by the day you put in.\n\nI left out both possible causes, the seam mended on 5 February and the tables against the rolled-up side. Neither is confirmed, and raising the tables now could sound like you're blaming her family."
+}

@@ -35,6 +35,7 @@ export default { theme: 'swiss', transition: 'cut', voiceLabel: { at: 1.0, dur: 
     for (const [i, [clip, ground, at, big, small, word]] of rows.entries()) {
       const c = s.html(`<div style="position:absolute;left:${i * W}px;top:0;width:${W + 1}px;height:1080px;overflow:hidden;background:${ground}"></div>`);
       await footage(s, clip, { x: 0, y: 0, w: W + 1, h: H, pos: [0.5, 0.4], at, sound: false, hidden: false, parent: c });
+      if (!i) await footage(s, 'total', { x: 0, y: 0, w: W + 1, h: H, pos: [0.5, 0.4], at: s.at('and AI') - 0.06, sound: false, parent: c });      // one of the six that it missed
       if (i) s.tl.set(c, { autoAlpha: 0 }, 0).set(c, { autoAlpha: 1 }, at);
       s.tl.from(c, { y: i % 2 ? 1080 : -1080, duration: 0.4, ease: 'enter' }, at); s.sfx('slide', at, { gain: -5 });
       const n = text(s, big, { x: 30, y: H + 62, w: W - 60, cls: 't-display', parent: c }), l = text(s, small, { x: 34, y: H + 250, w: W - 60, cls: 't-body', parent: c }), t = s.on(word);
@@ -48,8 +49,8 @@ export default { theme: 'swiss', transition: 'cut', voiceLabel: { at: 1.0, dur: 
 
   async start(s) {
     s.music('minimal', 0, { gain: -14, fade: 0.1 });
-    const W = 384, strips = [['hid', [0.5, 0.4]], ['eye', [0.62, 0.5]], ['nine', [0.5, 0.4]], ['post', [0.5, 0.5]], ['under', [0.5, 0.4]]], L = [], tGo = s.on('Start there'), end = s.on('there', { edge: 'end' });
-    for (const [i, [n, pos]] of strips.entries()) { const f = await footage(s, n, { x: i * W, y: 0, w: W + 1, h: 1080, pos, zoom: pos[1] === 0.4 ? 1.06 : 1, sound: false, hidden: false }); L.push(f.el); s.tl.from(f.el, { y: i % 2 ? 1080 : -1080, duration: 0.42, ease: 'enter' }, 0.02 + i * 0.05); }
+    const W = 384, strips = [['heat', [0.86, 0.41]], ['eye', [0.62, 0.5]], ['nine', [0.5, 0.41]], ['post', [0.5, 0.5]], ['under', [0.5, 0.41]]], L = [], tGo = s.on('Start there'), end = s.on('there', { edge: 'end' });
+    for (const [i, [n, pos]] of strips.entries()) { const f = await footage(s, n, { x: i * W, y: 0, w: W + 1, h: 1080, pos, zoom: pos[1] === 0.41 ? 1.6 : 1, sound: false, hidden: false }); L.push(f.el); s.tl.from(f.el, { y: i % 2 ? 1080 : -1080, duration: 0.42, ease: 'enter' }, 0.02 + i * 0.05); }
     s.sfx('slide', 0.05, { gain: -6 });
     // a wave on "normal Tuesday", then one after the other, like fingers on a table
     L.forEach((e, i) => { const t = s.at('normal') + i * 0.09; s.tl.to(e, { y: -60, duration: 0.18, ease: 'out' }, t).to(e, { y: 0, duration: 0.24, ease: 'out' }, t + 0.19); });

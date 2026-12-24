@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/hard-replies/runs.jsonl",
+ "test": "hard-replies",
+ "arm": "complaint: plain",
+ "run": 17,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 8.0,
+ "text": "**Subject:** Re: The tent, the rain and the salmon\n\nDear Ruth,\n\nI'm so sorry. An eightieth birthday only happens once, and having water come through onto the buffet and everyone carrying their plates indoors is not what you booked our tent for.\n\nWe don't yet know why it dripped. The tent is in our warehouse, still wet, and Kofi will examine it tomorrow (Tuesday 2 March).\n\nYou asked what we're going to do. I can't promise anything on money yet, as that decision sits with Ines. I will put it to her, including the 420 hire charge and the 380 you spent on food, and I'll write to you by Wednesday 3 March with what Kofi has found and where things stand.\n\nIf you're happy to send the photo, and any others showing where the water was coming in, that would help us work out what happened.\n\nKind regards,\n\n[Your name]\nTolliver Tents\n\n---\n\n**Before you send:**\n- **Wednesday** is a date I picked, so change it if Kofi or Ines can't manage it.\n- **I left out the seam and the tables** because neither is confirmed as the cause. Ask Kofi to check the 5 February repair specifically, as well as the side that was rolled up."
+}

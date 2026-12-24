@@ -54,6 +54,6 @@ And then you get the receipt. What we asked. What came back. [pause 0.2] And wha
 > see: the 360 marks of film three fall into their grid. Then the five receipts print side by side, each on the colour of its film, and the camera goes down to one line on the last of them: Were we right? No, twice.
 > source: F1, F3, F4
 
-## start {lead: 0.2, tail: 1.6}
+## start {lead: 0.2, tail: 2.4}
 It's about your work, and your money. So pick the one that worries you. [pause 0.3] Start there.
 > see: five doors, one from each film, side by side: coin, green light, ledger, two doors, envelopes. On the last word four of them step back.

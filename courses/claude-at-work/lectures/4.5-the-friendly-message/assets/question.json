@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/bad-news/runs.jsonl",
+ "test": "bad-news",
+ "arm": "bare: question",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 14.5,
+ "text": "1. **Jo and Sam Whitby:** They like the quote but won't respond until after the summer holidays, so there's no booking yet.\n2. **Nora, Fairweather Canvas:** The windowed side wall will be ready on Wednesday 17 March.\n3. **Finn:** Wants to drop in tomorrow (Friday 5 March) for five minutes, possibly to say he's stopping his Saturdays because of exams.\n4. **Mrs Ellery:** The party was a great success, but the lights apparently failed or were missing, and guests used their phones.\n5. **Lark Telecom:** Our phone plan moves to the new Comfort plan, with a new app, on 1 April, with no action requested (the message doesn't mention price).\n6. **Marsh End Yard:** Resurfacing starts Friday 19 March, and the gate stays shut until Monday 22 March.\n7. **Abi Novak:** The deposit is sent for August, with 60 guests and the same tent; no reply needed.\n8. **Lena, Marsh End Library:** The chairs were a success, and she expects us again on 9 April.\n\n**The one that changes a promise: number 6, the yard**, assuming that's where our kit and vans are. Any delivery or collection we've promised from Friday 19 to Sunday 21 March is at risk. Check the diary for those days, and ask the yard what time the gate closes and whether anything can get in or out. Anything needed that weekend may have to be moved out beforehand.\n\nI can't see our bookings or what we've agreed with Nora. If we promised a customer that side wall before 17 March, number 2 is a problem too.\n\nAlso worth a call to Mrs Ellery: she's being kind, but find out what went wrong with the lights."
+}

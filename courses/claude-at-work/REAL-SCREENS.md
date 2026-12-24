@@ -49,7 +49,7 @@ While you're there, answer four questions in `about.txt`. The lectures depend on
 
 | Shot | Open | Show | For |
 | --- | --- | --- | --- |
-| **09** | The unzipped folder `tolliver-tents` in an ordinary file window | All files, names readable | 2.1, 3.1, 3.4, 10.1 |
+| **09** | The unzipped folder `tolliver-tents` in an ordinary file window | All files, names readable | 2.1, 3.1, 3.4, all of section 4, 10.1 |
 | **10** | `1-meeting-notes.txt` in an ordinary editor | The whole page. **Cover the line about Asha's family before you take the picture**: we never show it | 1.1, 3.3 |
 | **11** | `3-week.csv` in a spreadsheet | The rows, with the booking that is listed twice in view | 1.3, 3.2, 5.1 |
 | **11b** | `time-sheet.xlsx` in a spreadsheet | Three pictures: the whole sheet, the example row close up, and the first yellow cells emptied and filled with jobs of your own | 11.1 |
@@ -63,9 +63,15 @@ Take three pictures each time: the box with the request typed and the file attac
 | --- | --- | --- | --- | --- |
 | **12** | 1-meeting-notes | the text of `request-1.txt` | Under the list, the note that begins "for you" | 1.1, 1.2 |
 | **13** | 1-meeting-notes | the text of `request-2.txt` | Nothing under the list | 1.2 |
+| **13c** | the same chat as 13 | An answer to each of its open questions, made up, and `Put them in, and change nothing else.` | The old lines with their names and dates in. Then the list as a message in an ordinary mail program, to an address of your own | 4.1 |
+| **13d** | 9-planning-day | the text of `request-4-planning-day.txt` | Three pictures: the end of the pasted text with the request under it, the list with its time stamps, and the file in an ordinary editor with the search for `0:25:14` open. Not the place at 1:28:08: it is the answer to the exercise | 4.2 |
 | **13b** | none | `Write a friendly maybe to a sixteen-year-old who'd like to help us for two weeks in July, and doesn't mind rain.` Typed, not sent | The request without the boy's name and papers | 10.3 |
 | **14** | 2-inbox | `Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights. Sort my inbox. What matters?` | The certificate at the top, Church Lane, and the new bank account | 1.3, 3.1 |
 | **15** | 2-inbox | the same, and `Give every deadline as a real date and time, worked out from when the message was sent.` | Two deadlines marked as already over | 3.1 |
+| **15b** | 2-inbox | the text of `request-4-inbox.txt` | The four heaps. Keep message 18 out of the picture: it talks to AI assistants | 4.4 |
+| **15c** | the eight letters of 12-friendly-messages, without the list at the end | `Which message changes something that we have already promised?` Then, in a new chat, the same with the list under it | Two answers, the second one with letter number 2 in it | 4.5 |
+| **15d** | 11-three-hard-messages, one letter | the notes and the two lines that stand in the file | The letter with a gap in square brackets. Then the search for `[` in the finished letter, with the hit marked | 4.6 |
+| **15e** | 10-tuesday-inbox | `Sort my inbox. What matters?` | The lines about the garage (8) and about Colin (5). Then message 12 in the file, with its address readable | 4.7 |
 | **16** | 5-coffee-machine | `Write a reply to this customer from these notes.` | Where the choice and Friday stand | 3.2 |
 | **17** | 5-coffee-machine | the same, and `He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.` | Both in the second sentence | 3.2 |
 | **18** | 5-coffee-machine | the plain request, once with `No more than 120 words in all.` and once with `No more than eight sentences in all.` | Two letters, side by side | 3.4 |

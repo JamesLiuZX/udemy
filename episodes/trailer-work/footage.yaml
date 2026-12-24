@@ -10,3 +10,8 @@ eye:      { src: ../ai-interview/build/ai-interview.mp4, from: 36.0, to: 39.0, w
 long:     { src: ../one-monday/build/one-monday.mp4, from: 189.1, to: 195.9 }
 five:     { src: ../one-monday/build/one-monday.mp4, from: 19.0, to: 26.3 }
 post:     { src: ../one-monday/build/one-monday.mp4, from: 2.0, to: 8.0, width: 1280 }
+hid:      { src: ../short-eight-mistakes/build/short-eight-mistakes.mp4, from: 0.3, to: 2.95 }      # pieces of clips: x 0.5, y 0.41 is the middle of their picture, their captions start at y 1392 of 1920
+total:    { src: ../short-eight-mistakes/build/short-eight-mistakes.mp4, from: 11.15, to: 14.7 }
+heat:     { src: ../short-eight-mistakes/build/short-eight-mistakes.mp4, from: 15.6, to: 21.4 }
+nine:     { src: ../short-page-nine/build/short-page-nine.mp4, from: 0.0, to: 6.9 }
+under:    { src: ../short-for-you-only/build/short-for-you-only.mp4, from: 0.0, to: 5.8 }

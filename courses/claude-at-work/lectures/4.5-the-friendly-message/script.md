@@ -7,6 +7,7 @@ fps: 30
 look: marker
 voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Nora, "Nora's", Harlow]
+reads: [sweet, lights, list]
 downloads: ["12-friendly-messages.txt"]
 sources:
   T1: {what: "Our own test, 24 December 2026, the current Sonnet, 20 runs for each request, marked blind, twice. Monday's inbox in one line for each message, and in three sentences: the closed road is there in 40 of 40. Eight friendly letters in one line each: all six hidden pieces of bad news are passed on in 20 of 20, and no alarm about the two that are simply nice. With 'which of them is bad news that doesn't say so?' in the same request, the answer still finds them, but under the list. In the list itself the late wall, the leaving helper and the missing price stand in 0 of 20 (against 20 of 20); the shut gate still stands there. The same question in a second message, after the plain list: the list keeps all six. The same letters without two dates, and 'which message changes something that we have already promised?': the wedding is named in 0 of 40 answers. 36 of them put the yard first, and 39 say: look at number 2 as well, if you have promised that wall to somebody. With a list of six promises, under the letters or in a second message: the wall and the wedding, the shut gate and the sixty chairs, the couple and their own day in 60 of 60 each. Twenty of the 40 and twenty of the 60 are the exercise of this lecture, word for word", where: "lab/bad-news/RESULTS.md, lab/bad-news/runs.jsonl", accessed: 2026-12-24}

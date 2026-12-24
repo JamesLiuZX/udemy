@@ -18,6 +18,7 @@ THE PAPERS
 8-january-report.txt                One page with eight mistakes in it. We put them there. "Eight planted mistakes"
 8-january-sources.txt               The papers that the report was made from. The same lecture
 9-planning-day.txt                  A planning day, recorded: forty-two pages, Friday 26 March. Lecture 4.2
+                                    (No page numbers in a text file: search for the time stamp. Page 3 starts near 0:04:40, page 33 near 1:15:40)
 10-tuesday-inbox.txt                Fourteen messages from the next day, with four traps. Lecture 4.7
 10-tuesday-answers.txt              One good answer to them, and why. Open it when you have your own. Lecture 4.7
 11-three-hard-messages.txt          A complaint, a no and a late payer, with your notes and the two lines to type. Lecture 4.6

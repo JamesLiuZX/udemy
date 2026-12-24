@@ -49,7 +49,7 @@ export function goodbye(s, L, tGo, end) {
   L.forEach((e, i) => s.tl.to(e, { y: i % 2 ? 1100 : -1100, duration: 0.4, ease: 'exit' }, tGo - 0.12 + i * 0.03)); s.root.style.background = '#fdfdfb'; s.sfx('whoosh', tGo + 0.1, { gain: -6 });
   const c = s.html('<div style="position:absolute;left:200px;top:320px;width:440px;height:440px;z-index:-1"></div>'); sign(c, { size: 440, ground: '#d8401f' });
   const say = (t, y, at) => { const e = text(s, t, { x: 740, y, w: 1120, cls: 't-display' }); e.style.cssText += ';font:800 118px/1 Archivo;letter-spacing:-.02em;z-index:-1'; return e; };
-  const a = say('We run the test.', 392), b = say('You get the receipt.', 540); s.tl.from(c, { scale: 0.2, rotation: -30, duration: 0.45, ease: 'snap' }, tGo + 0.18).from(a, { x: 900, duration: 0.4, ease: 'enter' }, tGo + 0.32).from(b, { x: 900, duration: 0.4, ease: 'enter' }, end + 0.2); s.sfx('stamp', tGo + 0.26, { gain: -5 });
+  const a = say('We run the test.', 392), b = say('You get the receipt.', 540); s.tl.from(c, { scale: 0.2, rotation: -30, duration: 0.45, ease: 'snap' }, tGo + 0.18).from(a, { x: 1190, duration: 0.4, ease: 'enter' }, tGo + 0.32).from(b, { x: 1190, duration: 0.4, ease: 'enter' }, end + 0.2).set([a, b], { autoAlpha: 0 }, 0).set(a, { autoAlpha: 1 }, tGo + 0.32).set(b, { autoAlpha: 1 }, end + 0.2); s.sfx('stamp', tGo + 0.26, { gain: -5 });
 }
 
 export default { theme: 'swiss', transition: 'cut', voiceLabel: { at: 6.0, dur: 6.5 }, scenes: {

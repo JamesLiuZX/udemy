@@ -32,7 +32,7 @@ This request has seventy-eight words. This one has five. [pause 0.4] The five di
 > see: film four: the long request rolls down like a scroll, then the five words stand alone in the window, and three envelopes come out of the pile.
 > source: F4
 
-## three {lead: 0.1, tail: 0.6}
+## three {lead: 0.1, tail: 1.3}
 We hid eight mistakes on a page, and AI found two. [pause 0.35] We kept back one page of a contract, and it got the date wrong, sixty times out of sixty.
 
 And when a secret had to stay out of a list, it did. [pause 0.3] It stood right underneath.
@@ -46,6 +46,6 @@ And then you get the receipt. What we asked. What came back. [pause 0.2] And wha
 > see: the 360 marks of film three fall into their grid. Then five receipts print side by side, and the camera goes down to one line on the last of them: Were we right? No, twice.
 > source: F3, F4, T1, T2, T3
 
-## start {lead: 0.2, tail: 1.6}
+## start {lead: 0.2, tail: 2.4}
 It's the work you do on a normal Tuesday. So pick the one that worries you. [pause 0.3] Start there.
 > see: five strips side by side, one from each piece. On the last words they step aside, and the sign stands there with the two sentences.
