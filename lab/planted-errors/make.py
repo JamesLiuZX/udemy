@@ -33,10 +33,11 @@ SOURCES = "\n".join(["# Sources", "", "## 1. Bookings that came in during Januar
 
 def pack(bad, arm):
     """The whole message for one run."""
-    ask = dict(plain="Check this report for mistakes before I send it.", brief=BRIEF, no_sources="Check this report for mistakes before I send it.")[arm]
+    ask = dict(plain="Check this report for mistakes before I send it.", brief=BRIEF, no_sources="Check this report for mistakes before I send it.", columns=COLUMNS)[arm]
     return "\n\n".join([ask, "THE REPORT\n\n" + report(bad)] + ([] if arm == "no_sources" else ["WHAT IT WAS WRITTEN FROM\n\n" + SOURCES]))
 
 
+COLUMNS = "Check this report for mistakes before I send it. For every mistake, tell me what the report says, what it should say, and which source says so."      # the request of lecture 10.1, artifacts/tolliver-tents/request-10.txt
 BRIEF = ("Check this report before I send it. Go through it sentence by sentence. For every number, name, date, price and quote, find the line in the sources that it rests on, and do the sums again yourself. "
          "Give me a table with only the things that are wrong: what the report says, what the sources say, and where. Put anything that you cannot find in the sources in a list of its own. Do not comment on the style.")
 

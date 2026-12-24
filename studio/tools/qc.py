@@ -144,6 +144,14 @@ def run_course(path: Path, release=False):
             e = check_script(folders[lid], rep, course)
             if e: done.append(e)
         elif l.get("status") != "planned": rep.fail(f"[{lid}] is in course.yaml but has no folder in lectures/.")
+    first = course.get("first_edition")           # a smaller course that can go on sale while the rest is made
+    if first:
+        got = [e for e in done if e["id"] in first["lectures"]]; names = {lid for lid, _ in plan}
+        for k, most in (("title", 60), ("subtitle", 120)):
+            if len(str(first.get(k, ""))) > most: rep.fail(f"first edition: {k} is {len(first[k])} characters; Udemy allows {most}.")
+        old.check_policy({**course, **{k: first[k] for k in ("description", "outcomes") if k in first}}, rep)
+        if set(first["lectures"]) - names: rep.fail(f"first edition: unknown lectures {sorted(set(first['lectures']) - names)}.")
+        print(f"\n  first edition: {len(got)} of {len(first['lectures'])} lectures written, {sum(e['voiced'] for e in got)} recorded, {sum(e['minutes'] for e in got):.0f} minutes")
     for a in course.get("artifacts", []):
         f = a.get("file") if isinstance(a, dict) else None
         if f and not ((path / f).exists() or (path / "artifacts" / f).exists()): rep.fail(f"artifact missing: {f}")

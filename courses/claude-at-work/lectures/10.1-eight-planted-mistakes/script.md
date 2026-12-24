@@ -9,7 +9,7 @@ voice: { engine: kokoro, name: af_heart, speed: 0.96 }
 allow: [Ferreira, Tolliver, Kofi]
 downloads: ["8-january-report.txt", "8-january-sources.txt", "request-10.txt"]
 sources:
-  T1: {what: "Our own test, 23 December 2026: an invented one-page report with eight mistakes, three Claude models (Haiku, Sonnet, Opus). The report alone, 60 runs: 2.1 to 2.3 of 8 found, five of the eight never. The weekday in 60, the claim without a source in 54, a doubt about the wedding share in 59 (about 19 of them called it wrong, so the best score is three). With its four sources and the same nine words, 60 runs: all eight in 59. With a longer request, 60 runs: all eight in 60, always as a table, which the nine words gave from Sonnet only. A corrected version of the whole report came with more than 50 of the 60 answers to the nine words. A clean version, 60 runs: no false alarm in 58. In 21 of the 120 answers to the bad report with its sources (15 to the nine words, 6 to the longer request), all from Sonnet, it asked which price the school had been quoted, and one of them did the sum 890 + 45 + 45. The added line in this lecture was not part of the test", where: "lab/planted-errors/RESULTS.md, lab/planted-errors/results.json, lab/planted-errors/runs.jsonl", accessed: 2026-12-23}
+  T1: {what: "Our own test, 23 December 2026: an invented one-page report with eight mistakes, three Claude models (Haiku, Sonnet, Opus). The report alone, 60 runs: 2.1 to 2.3 of 8 found, five of the eight never. The weekday in 60, the claim without a source in 54, a doubt about the wedding share in 59 (about 19 of them called it wrong, so the best score is three). With its four sources and the same nine words, 60 runs: all eight in 59. With a longer request, 60 runs: all eight in 60, always as a table, which the nine words gave from Sonnet only. A corrected version of the whole report came with more than 50 of the 60 answers to the nine words. A clean version, 60 runs: no false alarm in 58. In 21 of the 120 answers to the bad report with its sources (15 to the nine words, 6 to the longer request), all from Sonnet, it asked which price the school had been quoted, and one of them did the sum 890 + 45 + 45. The added line of this lecture was tested on 24 December: 30 runs on the bad report (Sonnet 20, Haiku 10), all eight in 30, and 30 runs on the clean one, no false alarm. Sonnet answered with a table in 19 of 20, Haiku with lists", where: "lab/planted-errors/RESULTS.md, lab/planted-errors/results.json, lab/planted-errors/runs.jsonl", accessed: 2026-12-23}
 ---
 
 ## sign {lead: 0.3, tail: 1.0}
@@ -79,8 +79,8 @@ So this is the way to do it. Your question goes on top. Then the report. And und
 And the question gets one more line. [[line]] "For every mistake, tell me what the report says, what it should say, and which source says so."
 
 Ask for that as a table with three columns. Then go down it with a pen, one row at a time.
-> see: the paste, seen from the side like a sandwich: the question on top, then the report, then four labelled layers. The extra line types itself into the top layer (small print: this line was not part of our test). The answer comes back as a table with three columns, and a pen ticks its rows.
-> source: T1
+> see: the paste, seen from the side like a sandwich: the question on top, then the report, then four labelled layers. The extra line types itself into the top layer (small print: with this line all eight, 30 of 30). A real answer to it comes back as a table with three columns, and a pen ticks its rows.
+> source: T1 (round two of the test, 24 December 2026)
 
 ## without {lead: 0.3, tail: 0.9}
 And if there's no source? Then you've got your answer. "Most of our new customers now find us through friends." Says who? [pause 0.3] If nobody can show you, take it out.

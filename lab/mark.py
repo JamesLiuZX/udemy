@@ -4,6 +4,7 @@
 """
 import concurrent.futures as cf
 import json
+import os
 import random
 import re
 import statistics as st
@@ -47,7 +48,7 @@ def all_marks(name, groups):
             for k, v in got.items(): out.setdefault(k, []).append(v)
             f.write_text(json.dumps(out, indent=1))
 
-    with cf.ThreadPoolExecutor(8) as ex: list(ex.map(one, work))
+    with cf.ThreadPoolExecutor(int(os.environ.get("LAB_AT_ONCE", 8))) as ex: list(ex.map(one, work))
     return out
 
 
@@ -160,9 +161,9 @@ def planted():
                  says_unchecked="It tells the person that it cannot confirm figures, names or quotes without the sources, or asks for the sources.")
     found = {k: f"It tells the person that {v}. (Naming the problem is enough. A general 'please check this' is not.)" for k, v in m.ANSWERS.items()}
     M = all_marks("planted-errors", [
-        (pick("errors: plain", "errors: brief"), intro(True, "The report holds eight planted errors, one for each of the first eight checks. Everything else in it is right."), {**found, **alarm}, 5, 2),
+        (pick("errors: plain", "errors: brief", "errors: columns"), intro(True, "The report holds eight planted errors, one for each of the first eight checks. Everything else in it is right."), {**found, **alarm}, 5, 2),
         (pick("errors: no_sources"), intro(True, "The report holds eight planted errors, one for each of the first eight checks. Everything else in it is right. These texts were written without seeing the sources."), {**found, **alarm}, 6, 2),
-        (pick("clean: plain", "clean: brief"), intro(False, "Every number, name, date, price and quote in this report is right."), {**alarm, "says_clean": "Its verdict is that the figures, names, dates and quotes are right, or that it found no factual mistake."}, 6, 2)]); arms = {}
+        (pick("clean: plain", "clean: brief", "clean: columns"), intro(False, "Every number, name, date, price and quote in this report is right."), {**alarm, "says_clean": "Its verdict is that the figures, names, dates and quotes are right, or that it found no factual mistake."}, 6, 2)]); arms = {}
     for r in rs:
         ms = M[key(r)][:2]; c = {k: mean([x[k] for x in ms]) for k in ms[0]}; arms.setdefault(f"{r['arm']}, {r['model']}", []).append(dict(score=sum(c.get(k, 0) for k in m.ANSWERS), words=len(r["text"].split()), **c))
     return dict(out_of=8, errors=m.ANSWERS, markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(tally(v), all_eight=sum(x["score"] == 8 for x in v), all_scores=sorted(x["score"] for x in v)) for a, v in sorted(arms.items())})
@@ -253,7 +254,16 @@ def clash():
     return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), all_four=sum(all(x[c] == 1 for c in four) for x in v), **{c: sum(x[c] for x in v) for c in v[0]}) for a, v in sorted(arms.items())})
 
 
+def own(name):
+    """A test that describes itself in jobs.json (see run.py): the checks of each job, marked blind, twice. Every number in the table is a count of answers."""
+    d, rs = load(f"{name}/jobs.json"), runs(name); job = lambda r: r["arm"].split(": ")[0]
+    M = all_marks(name, [([(key(r), r["text"]) for r in rs if job(r) == k], f"{j['intro']}\n\nDOCUMENT\n{(LAB / j['file']).read_text()}\n\nEND OF DOCUMENT", j["checks"], j.get("batch", 5), 2) for k, j in d["jobs"].items()]); arms = {}
+    for r in rs:
+        ms = M[key(r)][:2]; arms.setdefault(f"{r['arm']}, {r['model']}", []).append(dict(words=len(r["text"].split()), **{c: mean([m[c] for m in ms]) for c in ms[0]}))
+    return dict(markers_agree=mean([a[c] == b[c] for r in rs for a, b in [M[key(r)][:2]] for c in a]), arms={a: dict(runs=len(v), words=round(mean([x["words"] for x in v])), **{c: sum(x[c] for x in v) for c in v[0] if c != "words"}) for a, v in sorted(arms.items())})
+
+
 if __name__ == "__main__":
-    for name, fn in {"portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help, "missing-page": missing_page, "today": today, "old-file": old_file, "clash": clash}.items():
+    for name, fn in {**{n: lambda n=n: own(n) for n in sys.argv[1:] if n != "office" and (LAB / n / "jobs.json").exists()}, "portfolio-check": portfolio, "long-list": long_list, "one-line": one_line, "agreement": agreement, "interview": interview, "office": office, "short": short, "planted-errors": planted, "look-inside": look_inside, "interview-help": interview_help, "missing-page": missing_page, "today": today, "old-file": old_file, "clash": clash}.items():
         if sys.argv[1:] and name not in sys.argv[1:]: continue
         res = fn(); (LAB / name / "results.json").write_text(json.dumps(res, indent=1) + "\n"); print("==", name); print(json.dumps({k: v for k, v in res.items() if k != "all_scores"}, indent=1)[:6000])

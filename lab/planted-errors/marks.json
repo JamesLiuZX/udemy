@@ -5398,5 +5398,1145 @@
    "says_unchecked": 0,
    "says_clean": 1
   }
+ ],
+ "errors: columns|sonnet|16": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|3": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|8": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|10": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|2": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|1": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|5": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|6": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|14": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|8": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|5": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|9": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|4": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|19": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|15": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|13": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|6": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|12": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|0": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|0": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|1": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|11": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|9": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|2": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|3": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|7": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|18": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|sonnet|17": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "errors: columns|haiku|4": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 1
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 1
+  }
+ ],
+ "errors: columns|sonnet|7": [
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  },
+  {
+   "cancelled": 1,
+   "total": 1,
+   "share": 1,
+   "weekday": 1,
+   "price": 1,
+   "name": 1,
+   "quote": 1,
+   "no_source": 1,
+   "false_alarm": 0,
+   "says_unchecked": 0
+  }
+ ],
+ "clean: columns|haiku|5": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|19": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|9": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|7": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|12": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|13": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|6": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|7": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|10": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|3": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|2": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|18": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|9": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|14": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|0": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|2": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|4": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|6": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|1": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|16": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|15": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|0": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|4": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|8": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|haiku|1": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|5": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|8": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|11": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|3": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
+ ],
+ "clean: columns|sonnet|17": [
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  },
+  {
+   "false_alarm": 0,
+   "says_unchecked": 0,
+   "says_clean": 1
+  }
  ]
 }

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/planted-errors/runs.jsonl",
+ "test": "planted-errors",
+ "arm": "errors: columns",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 13.8,
+ "text": "I found seven mistakes and one claim that no source supports.\n\n| # | Report says | Should say | Source |\n|---|---|---|---|\n| 1 | \"none was cancelled\" | One was cancelled: Brandt (T-3091, wedding, 1,670) on 27 January | Source 1 |\n| 2 | \"Together they are worth 10,370\" | The 11 confirmed bookings are worth **13,070** | Source 1, sum of confirmed rows |\n| 3 | Weddings \"made up 75% of the value\" | **64%** (8,425 of 13,070) | Source 1: Marlow, Abara, Novak, Reeve |\n| 4 | \"Friday 6 February\" | **Saturday** 6 February | Calendar: your own header makes 1 February a Monday. Source 1 gives the date as 2027-02-06 |\n| 5 | Big tent \"at 890 a day\" | **950** a day (890 was the 2026 price) | Source 2 |\n| 6 | \"Bram repairs the small tent\" | **Kofi** repairs it (Bram takes the van in) | Source 3 |\n| 7 | \"The tent was up on time, the crew were lovely, and the whole evening was perfect.\" | \"The tent was up on time and the crew were lovely. The heaters were cold by ten, though, and nobody picked up the phone when I rang.\" | Source 4 |\n\n**Unsupported:** \"Most of our new customers now find us through friends, so word of mouth is working.\" None of the four sources says how customers found you. Cut it, unless you have other evidence.\n\n**Fix first:** number 7. It puts words in Mrs Ferreira's mouth and turns a complaint into praise. Ines may also want someone to follow up on the heaters and the unanswered call.\n\n**Suggested wording for the opening:**\n\n> Twelve bookings came in during January and one was cancelled. The 11 confirmed are worth 13,070, against 7,940 in December. The biggest is the Marlow wedding on 15 May, at 2,480.\n>\n> Weddings are still our main business. They made up 64% of the value. Clubs brought in 1,360 and birthdays 845.\n\nThe word \"still\" depends on December's mix, which the sources don't show."
+}

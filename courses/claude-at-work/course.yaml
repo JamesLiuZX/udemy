@@ -64,6 +64,52 @@ outcomes:
   - "Read a long contract with page references, and find the clause that changes another clause"
   - "Check any AI answer in ninety seconds, and know what never to paste"
 
+# --- A first edition ---------------------------------------------------------
+# Our proposal to James (decisions.md in the private HQ repository): these 33 lectures, about two hours, go on sale
+# first, and the rest follows as monthly updates. The page promises only what is there. If he says yes, these lines
+# replace the ones above and Udemy gets the listed lectures. Udemy shows no ids, so nothing has to be renamed.
+first_edition:
+  title: "Claude at Work: From Messy Request to Finished File"
+  subtitle: "Meeting notes, inbox, weekly report, contract: four office jobs, finished and checked. Every test shown. No code."
+  lectures: ["1.1", "1.2", "1.3", "2.1", "2.2", "2.3", "2.4", "3.1", "3.2", "3.3", "3.4", "3.5", "4.1", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7",
+             "5.1", "5.2", "5.3", "7.1", "7.2", "7.7", "10.1", "10.2", "10.3", "10.4", "11.1", "11.2", "11.3", "12.2"]
+  section_titles: {5: "The Weekly Report", 7: "The Contract"}     # 12.2 closes section 11: "Bonus Lecture" has to be the last one
+  description: |
+    This course contains the use of artificial intelligence.
+
+    **You asked an AI for help, got something bland, and did the job yourself.** This course is for you.
+
+    You will finish four jobs that fill an office week: the notes after a meeting, a full inbox, the weekly report and a long contract. You start with a mess: scribbled notes, twenty unread messages, a week of bookings that doesn't add up, a lease of nine pages. You end with something you can send.
+
+    **By the end you will have:**
+
+    - Four saved workflows: notes to one clean message, an inbox to four heaps, a week's numbers to a report, a contract to answers with page numbers
+    - A short brief that you can reuse for any job, and the four lines in it that do the work
+    - A check of ninety seconds that catches the mistakes AI makes
+    - A rule sheet on what never to paste, and one page of rules for a team
+    - Your own before-and-after time sheet, and a one-page case for your boss
+
+    **What makes it different.** We ran these four jobs two hundred times before we filmed them, and you see the scores. A plain question already gets most of the work right. This course is about the rest: the private line that turned up in every answer, the page number that was missing, the sum that got cut to save space. You see each of them happen, and you learn the sentence that stops it.
+
+    **One small company runs through the whole course.** Tolliver Tents rents out tents, tables and lights. It is invented, and so is its chaos. You get all of its files, so you can do every job yourself, with nothing private at risk.
+
+    **What this course will not do.** It is not a tour of buttons, because buttons move every month. It has no lectures on slides, on spreadsheet formulas or on tasks that run by themselves. And it will not promise you ten hours a week. You will measure your own.
+
+    **What you need:** a computer, a browser and a Claude account. Everything works on the plan that costs nothing, with waiting times when you reach the limit. No code anywhere. If your company only allows ChatGPT, Copilot or Gemini, lecture 2.4 shows where the same steps live.
+
+    **Who is teaching:** [INSTRUCTOR-INPUT: two true sentences about James's own work with AI in an office, approved by him]
+
+    Last checked: January 2027.
+
+    This course contains the use of artificial intelligence.
+  outcomes:
+    - "Turn messy meeting notes into a message that names every decision, owner and date"
+    - "Sort a full inbox in thirty minutes and spot the message that hides bad news or a trick"
+    - "Write a weekly report from raw numbers, without a claim that the numbers can't carry"
+    - "Read a long contract with page references, and find the clause that changes another clause"
+    - "Check any AI answer in ninety seconds, and know what never to paste"
+    - "Show your boss, on one page and in your own minutes, what it is worth"
+
 # --- Commercial -------------------------------------------------------------
 pricing:
   launch: 19.99
@@ -75,7 +121,7 @@ free_preview_lectures: ["1.1", "1.2", "1.3", "3.1", "10.1"]    # 16 minutes. Ude
 ai_disclosure: "This course contains the use of artificial intelligence."
 human_voice_required: ["promo"]     # recommended: James on camera for the promo and the section openers
 compliance_notes:
-  - "The description says 'the first four jobs fifty times each': lab/office holds 200 runs of four jobs (40 each, and 80 of the notes job). Change the sentence if the lab changes. Never say 'every workflow'."
+  - "The description says 'the first four jobs two hundred times': lab/office holds 200 runs of four jobs (40 each, and 80 of the notes job). Change the sentence if the lab changes. Never say 'every workflow'."
   - "The lease is invented. Lecture 7.3 says plainly that this is not legal advice."
   - "One lecture has Setup in its title and states every cost. The last lecture is called exactly 'Bonus Lecture'. (Udemy rules P8 and P9.)"
 
