@@ -362,6 +362,7 @@ courses/<slug>/pictures/<id>.yaml Extra pictures for such a lecture, written as 
 .claude/skills/make-*/            How to make a film, lecture, clip, article or deck, step by step
 .claude/workflows/studio-*.js     The same with many helpers: script check, film, lectures, articles
 studio/gallery/                   The page on which James compares versions and picks
+studio/classroom/                 The course as a learner meets it, with a sign-off and a note beside each piece (studio/tools/classroom.py)
 studio/kit/footage.js             Pieces of finished films, or a person's own phone video, inside a scene (studio/tools/footage.py)
 episodes/trailer/                 One minute about the channel, cut from the films; last to be rendered
 episodes/<slug>/                  One film: script.md, scenes.js, thumbs.js, data

@@ -85,6 +85,7 @@ next. Write `{4.7}` for the number of a lecture: an edition with fewer lectures 
 ```bash
 python3 studio/tools/qc.py --course courses/<course>          # also counts where the right answers stand, and how long they are
 python3 studio/tools/udemy.py courses/<course> [--first]      # build/udemy/<course>/index.html: every field with a copy button, and a folder of files in order
+python3 studio/tools/classroom.py courses/<course> [--first]  # build/classroom/<course>/index.html: the course as a learner meets it, for James to watch, tick and comment
 ```
 
 A course can go on sale smaller: `first_edition:` in `course.yaml` names its lectures, with its own

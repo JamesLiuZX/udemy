@@ -323,7 +323,19 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 `python3 studio/tools/gallery.py` puts everything that exists on one page (`build/gallery/`): the same opener in each look on one player, films, lectures, slides, articles with
 their covers. James picks there, and the picks are kept. What stands in it is listed in `studio/gallery/gallery.yaml`.
 `build/gallery/calls.json` lists the files that changed since the last upload, in portions that the upload accepts. After uploading them run it once more with `--sent`, or the next
-list is wrong.
+list is wrong. One such page holds 256 MiB, so a whole course has a page of its own:
+
+## The classroom
+
+```bash
+python3 studio/tools/classroom.py courses/claude-at-work --first      # build/classroom/claude-at-work/, --data for the texts alone
+```
+
+The course as a learner meets it: every lecture with its words, files, quizzes and exercises, in the order and with the numbers of that edition. James takes his own course
+there before anybody else does. Beside each piece he can tick that he stands behind it and write down what has to change, and one button copies all of that as a text for the next
+session. A tick on that page is not the signature: `verified: true` goes into a script only when he says so himself, in his own message.
+The videos on it are small copies (720p, two passes, the rate worked out from the length of the whole edition). What goes to Udemy is the full file from `make.py`.
+A paper or a sheet becomes pictures there, and a folder opens as a list.
 
 ## Sound by meaning
 

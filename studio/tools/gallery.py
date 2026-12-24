@@ -302,15 +302,15 @@ def main():
     for k in ("next", "older"):       # the first lectures of the planned courses, and what can become of the older ones
         data[k] = [y for x in G.get(k, []) if (y := moving("lecture", x))["video"]] if do("next") else old.get(k, [])
     data["clips"] = [y for x in G.get("clips", []) if (y := moving("clip", x))["video"]] if do("clips") else old.get("clips", [])
-    every = [moving("lecture", x) for x in G.get("lectures", [])] if do("course") else []
-    data["lectures"] = [y for y in every if y["video"]] if do("course") else old.get("lectures", [])
-    data["waiting"] = [{"name": y["name"], "words": y["words"]} for y in every if not y["video"]] if do("course") else old.get("waiting", [])      # written and recorded, not rendered yet: they can be read
+    data["lectures"] = [y for x in G.get("lectures", []) if (y := moving("lecture", x))["video"]] if do("course") else old.get("lectures", [])
     data["sheets"] = [{**x, "img": q} for x in G.get("sheets", []) if (q := picture(x["img"], f"sheet-{x['id']}", 1300))] if do("next") else old.get("sheets", [])
     ch, first = G.get("channel") or {}, (yaml.safe_load((ROOT / "courses/claude-at-work/course.yaml").read_text(encoding="utf-8")).get("first_edition") or {}).get("lectures", [])
     data["channel"] = {"names": ch.get("names", []), "banners": choice(ch.get("banners", []), "banner", 2000), "signs": choice(ch.get("signs", []), "sign", 196)} if do("channel") else old.get("channel")
     data["pictures"] = choice(G.get("course_pictures", []), "course", 900) if do("course") else old.get("pictures", [])
     data["sheet"] = upload_sheet("claude-at-work") if do("course") else old.get("sheet")
-    data["course"] = {"first": len(first), "shown": sum(str(x["id"]).replace("-", ".") in set(map(str, first)) for x in data["lectures"])}
+    room = ROOT / "build/classroom/claude-at-work/course.json"      # the whole course has a page of its own (studio/tools/classroom.py); this one links to it
+    shown = sum(bool(i.get("video")) for s in json.loads(room.read_text(encoding="utf-8"))["sections"] for i in s["items"]) if room.exists() else 0
+    data["course"] = {"first": len(first), "shown": shown, "room": G.get("classroom")}
     data["decks"] = [y for d in G.get("decks", []) if (y := deck(d))] if do("deck") else old.get("decks", [])
     data["articles"] = [y for a in G.get("articles", []) if (y := article(a))] if do("articles") else old.get("articles", [])
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
