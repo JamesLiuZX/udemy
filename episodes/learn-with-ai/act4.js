@@ -3,12 +3,12 @@
 // The jokes are all made of things: a tea towel that hides a question, a weevil on every mistake, a book that lies in a phone's way, a parasol that finds no place on the equator, an orange that peels itself.
 import { gsap } from 'gsap';
 import { screens, source, svg } from 'kit';
-import { shot, cut, prop, roll, card, sheet, write, scribble, label, calendar, phone, stand, patch, come, slide, leave, hop, appear as shown, gone as hidden, onOrange, tile, read, div, put, PROPS, ORANGE, SQ, UNIT, FPS, noise, clamp } from './world.js';
-import { lines, setting, question, inHead, needle, WEEK } from './things.js';
+import { shot, cut, prop, roll, card, sheet, write, scribble, label, calendar, phone, stand, come, slide, leave, hop, appear as shown, gone as hidden, onOrange, tile, read, div, put, HERE, PROPS, ORANGE, SQ, UNIT, FPS, noise, clamp } from './world.js';
+import { lines, setting, question, inHead, needle, WEEK, hairless } from './things.js';
 
 const DATA = await read('../data.json'), DAY = '24 December 2026';
-/** The next of the twelve pictures a second. A shot and its camera change on the same one. */
-const G = (s, a) => Math.ceil(s.at(a) * FPS - 1e-3) / FPS, F = 1 / FPS;
+/** The next of the twelve pictures a second, and a hair before it: what starts exactly on a picture looks different when you come to it from behind. A shot and its camera change on the same one. */
+const onTick = t => Math.ceil(t * FPS - 1e-3) / FPS - 0.002, G = (s, a) => onTick(s.at(a)), F = 1 / FPS;
 const jump = (s, t, view) => cut(s, Math.max(0, t - 0.004), view);
 /** There, and not there, a hair before that picture is taken: or a thing that has to come with a cut is one picture late. */
 const appear = (s, e, at, until) => shown(s, e, s.at(at) - 0.004, until === undefined ? undefined : s.at(until) - 0.004), gone = (s, e, at) => hidden(s, e, s.at(at) - 0.004);
@@ -39,7 +39,7 @@ const right = (s, row, at, w = 150) => { scribble(s, row, 'tick', { x: -26, y: -
 
 function quiz(s) {
   s.music('curious', 0.1, { section: 'B', gain: -14, fade: 0.3 });
-  const two = G(s, 'Ten questions'), three = G(s, 'We had'), four = G(s, "Here's one"), five = G(s, 'this one'), six = G(s, 'and always'), seven = G(s, 'you get half'), eight = G(s, 'answer has'), [bread, bill] = DATA.shown;
+  const two = G(s, 'Ten questions'), three = G(s, 'sixty'), four = G(s, "Here's one"), five = G(s, 'this one'), six = G(s, 'nothing at all'), seven = G(s, 'you get half'), eight = G(s, 'Our guess'), [bread, bill] = DATA.shown;
 
   // the idea: the request goes off
   const A = shot(s, 0, two), p = phone(s, { x: 960, y: 1452, size: 3.5, rot: 0.8, px: 78, parent: A }), m = p.ask('Make me a multiple-choice quiz from this page: <span style="color:#6c789b">[...]</span>', 0.08, { type: 1.4 }); s.tl.to(m, { keyframes: { y: [-16, -5, 0], easeEach: 'none' }, duration: 3 * F, ease: 'none' }, 1.75); s.sfx('send', 1.75, { gain: -10 });
@@ -47,7 +47,7 @@ function quiz(s) {
   // ten questions, four answers each: a quiz, laid out on the squares
   const B = shot(s, two, three), first = DATA.quizzes.find(q => q.page === 'bread' && q.model === 'haiku' && q.run === 2), rows4 = G(s, 'four answers'); jump(s, two, { x: 960, y: 480, zoom: 1.42 });
   for (let i = 0; i < 10; i++) {
-    const x = 360 + i * SQ; come(s, sheet(s, { x: x + 7, y: 127, w: 106, h: 106, rot: (noise(i, 4) - 0.5) * 4, parent: B, html: String(i + 1), css: `display:grid;place-content:center;font:400 72px/1 ${SERIF};letter-spacing:-.03em` }), two + 0.02 + i * F * 0.92, { sfx: null });
+    const x = 360 + i * SQ; come(s, sheet(s, { x: x + 7, y: 127, w: 106, h: 106, rot: (noise(i, 4) - 0.5) * 4, parent: B, html: String(i + 1), css: `display:grid;place-content:center;font:400 72px/1 ${SERIF};letter-spacing:-.03em;font-feature-settings:'lnum'` }), two + 0.02 + i * F * 0.92, { sfx: null });
     first.q[i].len.forEach((n, j) => { const e = sheet(s, { x: x + 9, y: 252 + j * 96, w: 102, h: 78, rot: (noise(i, j + 9) - 0.5) * 3, parent: B, html: `<div style="position:absolute;left:12px;top:31px;height:16px;width:${(78 * n / Math.max(...first.q[i].len)).toFixed(0)}px;background:#8a97bc"></div>` }); come(s, e, rows4 + j * 3 * F + (i % 2) * F, { sfx: i || j ? null : 'paper-flip', gain: -11 }); });
   }
 
@@ -78,7 +78,7 @@ function quiz(s) {
   field(s, K, all, { x: X0, y: Y0, at: half, dur: 1.0 });
   label(s, 'one square: 10 questions', { cx: 1448, cy: 76, size: 40, parent: K, z: 8 });
   label(s, '51.5% <small>the longest</small>', { x: 836, y: 744, size: 96, parent: K, z: 9, at: s.at('of them right', { edge: 'end', offset: 0.1 }), sfx: null });
-  const v = svg('svg', { style: 'position:absolute;left:0;top:0;overflow:visible;z-index:12', width: 4, height: 4 }, K), ln = svg('path', { d: `M${X0 + 358},96 C${X0 + 362},300 ${X0 + 357},520 ${X0 + 361},764`, fill: 'none', stroke: '#1e3c8c', 'stroke-width': 10, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': '1 2' }, v), tl = s.at(luck); s.tl.fromTo(ln, { strokeDashoffset: 1, autoAlpha: 0 }, { strokeDashoffset: 0, autoAlpha: 1, duration: 0.5, ease: 'none' }, tl); s.sfx('pencil', tl, { gain: -8 });
+  const v = svg('svg', { style: 'position:absolute;left:0;top:0;overflow:visible;z-index:12', width: 4, height: 4 }, K), ln = svg('path', { d: `M${X0 + 358},96 C${X0 + 362},300 ${X0 + 357},520 ${X0 + 361},764`, fill: 'none', stroke: '#1e3c8c', 'stroke-width': 10, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': '1 2' }, v), tl = s.at(luck); appear(s, ln, tl); s.tl.fromTo(ln, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.5, ease: 'none', autoRound: false }, tl); s.sfx('pencil', tl, { gain: -8 });      // autoRound: GSAP would round the way, which is 1 long, to nothing or all of it
   label(s, '25% <small>luck</small>', { x: 316, y: 754, size: 72, parent: K, z: 9, at: 'a quarter', sfx: null });
 
   // why: a wrong answer can be short. A true one unfolds
@@ -91,7 +91,7 @@ function quiz(s) {
 function field(s, parent, all, { x, y, cols = 24, rows = 25, w = 60, h = 24, at, dur }) {
   const S = 2, c = Object.assign(document.createElement('canvas'), { width: (cols * w + 40) * S, height: (rows * h + 40) * S }); c.style.cssText = `position:absolute;left:${x - 20}px;top:${y - 20}px;width:${cols * w + 40}px;height:${rows * h + 40}px`; parent.appendChild(c); const g = c.getContext('2d'); let was = -9;
   const paint = n => { g.setTransform(S, 0, 0, S, 0, 0); g.clearRect(0, 0, cols * w + 40, rows * h + 40); all.forEach((o, i) => {
-    const col = Math.floor(i / rows), row = i % rows, turned = col < n - 1, edge = col === n - 1 || col === n - 2 && n < cols, hit = o.hit >= 0.5 || i < 309, W = w - 5, H = edge ? 6 : h - 4.5, m = Math.max(...o.len);
+    const col = Math.floor(i / rows), row = i % rows, turned = col < n - 1, edge = col === n - 1 || col === n - 2 && n < cols, hit = i < 309, W = w - 5, H = edge ? 6 : h - 4.5, m = Math.max(...o.len);
     g.save(); g.translate(20 + col * w + w / 2, 20 + row * h + h / 2); g.rotate((noise(i, 5) - 0.5) * 0.05); g.shadowColor = 'rgba(26,40,74,.34)'; g.shadowBlur = 3 * S; g.shadowOffsetX = 1.4 * S; g.shadowOffsetY = 2 * S; g.fillStyle = turned && hit ? '#d9601a' : '#fdfdfb'; g.fillRect(-W / 2, -H / 2, W, H); g.shadowColor = 'transparent';
     if (!edge) { if (turned && hit) { g.strokeStyle = '#fff'; g.lineWidth = 3; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-8, 0); g.lineTo(-2.5, 5); g.lineTo(8, -5.5); g.stroke(); }
       else o.len.forEach((k, j) => { g.fillStyle = o.longest[0] === j ? (turned ? '#8a97bc' : '#d9601a') : '#c9d3e8'; g.fillRect(-W / 2 + 4, -H / 2 + 2.6 + j * 4, (W - 8) * k / m, 2.6); }); }
@@ -112,7 +112,7 @@ function unfold(s, parent, head, folds, { x, y, size, z = 9, hop: jumpAt }) {
 /** One picture after the other: e gets the next set of properties at every tick of the clock. */
 const frames = (s, e, at, list, every = 1) => { const t = Math.max(0.002, s.at(at)); list.forEach((v, i) => v && s.tl.set(e, v, t + i * every * F)); return e; };
 /** A weevil: a mistake that has crept in. path: [[at, x, y, heading], ...]: it walks from point to point, nose first, and sits still where two points are the same. */
-function weevil(s, path, { size = 1, parent, z = 40, until, tick = true } = {}) {
+function weevil(s, path, { size = 1, parent, z = 40, until, tick = false } = {}) {
   const e = div(`position:absolute;left:0;top:0;width:0;height:0;z-index:${z}`, parent), legs = ['beetle-1', 'beetle-2', 'beetle-3'].map(n => prop(s, n, { x: 0, y: 0, size, parent: e })), P = path.map(([a, ...r]) => [s.at(a), ...r]), end = until === undefined ? 1e9 : s.at(until), way = i => { const a = P[i], b = P[i + 1]; return b && Math.hypot(b[1] - a[1], b[2] - a[2]) > 2; }, turn = i => { for (; i >= 0; i--) { if (P[i][3] !== undefined) return P[i][3]; if (way(i)) return Math.atan2(P[i + 1][1] - P[i][1], P[i][2] - P[i + 1][2]) * 180 / Math.PI; } return 0; };
   s.onFrame(t => {
     const on = t >= P[0][0] - 1e-3 && t < end - 1e-3; put(e, 'visibility', on ? 'inherit' : 'hidden'); if (!on) { for (const l of legs) put(l, 'visibility', 'hidden'); return; } let i = 0; while (i + 1 < P.length && t >= P[i + 1][0] - 1e-3) i++;
@@ -129,7 +129,7 @@ function page(s, { x = 160, y = 40, rot = -0.8, parent, z, ...how } = {}) {
   const e = sheet(s, { x, y, ...PAGE, rot, parent, z, ...how, css: 'overflow:hidden' }), hand = (html, top, size) => { const q = div(`left:66px;top:${top}px;font-size:${size}px;line-height:1.5`, e, 'k-row', html); q.dataset.lint = 'off'; for (const u of q.querySelectorAll('u')) { u.style.textDecoration = 'none'; u.style.display = 'inline-block'; } return q; };
   div('position:absolute;left:1034px;top:392px;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle closest-side,transparent 82%,rgba(122,74,32,.16) 85%,rgba(112,64,24,.42) 91%,rgba(122,74,32,.20) 94%,transparent 97%);-webkit-mask-image:conic-gradient(#000 0 58%,rgba(0,0,0,.35) 66%,#000 80%);mask-image:conic-gradient(#000 0 58%,rgba(0,0,0,.35) 66%,#000 80%)', e); for (const [a, b, r] of [[980, 830, 15], [948, 868, 7], [1010, 884, 5], [1532, 470, 8]]) div(`position:absolute;left:${a}px;top:${b}px;width:${r * 2}px;height:${r * 1.8}px;border-radius:50%;background:rgba(122,74,32,.30)`, e);
   div('position:absolute;left:50%;top:0;bottom:0;width:34px;background:linear-gradient(90deg,transparent,rgba(26,40,74,.07) 48%,rgba(255,255,255,.8) 52%,transparent)', e);
-  const T = hand('My notes: why there are seasons', 24, 60); T.style.color = '#16244a'; e.lines = NOTES.map((l, i) => hand(l, 146 + i * 82, 42)); e.bad = e.lines.flatMap(l => { const u = l.querySelector('u'); return u ? [{ x: l.offsetLeft + u.offsetLeft + u.offsetWidth / 2, y: l.offsetTop + u.offsetTop + u.offsetHeight / 2, w: u.offsetWidth }] : []; }); return e;
+  const T = hand('My notes: why there are seasons', 24, 60); T.style.color = '#16244a'; e.lines = NOTES.map((l, i) => hand(l, 146 + i * 82, 40)); e.bad = e.lines.flatMap(l => { const u = l.querySelector('u'); return u ? [{ x: l.offsetLeft + u.offsetLeft + u.offsetWidth / 2, y: l.offsetTop + u.offsetTop + u.offsetHeight / 2, w: u.offsetWidth }] : []; }); return e;
 }
 const at = (P, b) => [P._x + b.x, P._y + b.y];
 
@@ -138,7 +138,7 @@ function notes(s) {
   const two = G(s, 'We planted'), closer = G(s, 'mistakes'), far = G(s, 'in ours'), three = G(s, 'and asked'), four = G(s, 'The two bigger'), five = G(s, 'The smallest'), close = G(s, 'at least one'), six = G(s, 'eight times'), seven = G(s, 'begin like'), eight = G(s, 'wrong'), nine = G(s, 'not one');
 
   // the page: somebody was here with a cup, and somebody else was under it
-  const A = shot(s, 0, two), P = page(s, { parent: A }); jump(s, 0, { x: 886, y: 452, zoom: 1.3 }); const cx = P._x + 1269, cy = P._y + 627;
+  const A = shot(s, 0, two), P = page(s, { parent: A }); jump(s, 0, { x: 965, y: 472, zoom: 1.2 }); const cx = P._x + 1269, cy = P._y + 627;
   weevil(s, [[0, cx - 10, cy + 20, -20], ['trap', cx - 10, cy + 20, -20], [s.at('trap') + 0.55, cx - 10, cy + 20, 14], [s.at('trap') + 1.3, cx + 330, cy - 760]], { size: 1.15, parent: A }); const cup = prop(s, 'cup', { x: cx, y: cy, size: 0.95, parent: A, z: 50 }); slide(s, cup, { x: cx + 760, y: cy + 160, rot: 14 }, 'trap', { dur: 0.5, sfx: 'china', gain: -12 });
   // three words, three weevils
   const B = shot(s, two, three), Q = page(s, { parent: B }), W = Q.bad.map(b => at(Q, b)), view = i => ({ x: W[i][0] + 6, y: W[i][1] + 34, zoom: 3.7, rot: -0.8 }); jump(s, two, view(0)); jump(s, closer, view(1)); jump(s, far, view(2));
@@ -198,7 +198,7 @@ function limits(s) {
   s.camTo({ x: 960, y: 560, zoom: 0.94, rot: 0 }, 0, 0); s.camTo(FAR, 0.15, 2.15, 'inout'); label(s, 'not tested: you', { cx: 4170, cy: -1010, size: 250, rot: -1.5, parent: A, z: 6, at: s.at('you', { n: 2 }), sfx: 'knock', gain: -14 });
   // over there: what the others tested. And how far that is from here
   const X = 7560, Y = -640, I = div('position:absolute;left:0;top:0', A); appear(s, I, two); [0, 1, 2, 3, 4, 5, 6].forEach(i => prop(s, 'sugar', { x: X - 620 + i * 122, y: Y + 210, size: 1.2, parent: I, z: 4 })); [0, 1, 2, 3].forEach(i => prop(s, 'sugar', { x: X - 620 + i * 122, y: Y + 400, size: 1.2, parent: I, z: 4 }));
-  sheet(s, { x: X - 560, y: Y - 330, w: 560, h: 370, rot: -3, parent: I, z: 3, html: 'mashua', css: `display:grid;place-content:center;font:400 118px/1 ${SERIF};letter-spacing:-.02em` }).dataset.lint = 'off'; prop(s, 'boat', { x: X + 360, y: Y - 190, size: 0.92, parent: I, z: 5 }); const C = calendar(s, { x: X + 330, y: Y + 20, w: 330, h: 400, days: [WEEK[7]], rot: 3, parent: I, z: 5 }); C.dataset.lint = 'off'; scribble(s, C, 'ring', { x: 62, y: 104, w: 208, h: 180 }, 0, { width: 12, dur: 0.01, sfx: null });
+  sheet(s, { x: X - 560, y: Y - 330, w: 560, h: 370, rot: -3, parent: I, z: 3, html: 'mashua', css: `display:grid;place-content:center;font:400 118px/1 ${SERIF};letter-spacing:-.02em` }).dataset.lint = 'off'; prop(s, 'boat', { x: X + 360, y: Y - 190, size: 0.92, parent: I, z: 5 }); const C = calendar(s, { x: X + 330, y: Y + 20, w: 330, h: 400, days: [['', '8', 'day']], rot: 3, parent: I, z: 5 }); C.dataset.lint = 'off';
   label(s, 'tested: learning', { cx: X - 160, cy: Y - 1010, size: 250, rot: 1, parent: I, z: 7 });
   s.camTo({ x: X, y: Y + 10, zoom: 0.94 }, two - 0.004, 0); s.camTo({ x: 4290, y: -330, zoom: 0.21 }, none - 0.1, 1.5, 'inout');
   // round the card: one maker, one question, one day
@@ -208,11 +208,11 @@ function limits(s) {
   const d = calendar(s, { x: 2330, y: 660, w: 470, h: 570, days: [['Thursday', '24', 'December 2026']], rot: 3, parent: A, z: 5 }); d.dataset.lint = 'off'; come(s, d, s.at('one day') - 0.12, { from: 'right', dist: 2200, dur: 0.42, sfx: null }); label(s, 'one day', { cx: 2560, cy: 1420, rot: 1, ...near, at: 'one day' });
 
   // an answer with something in it. It is passed on, and a good old book lies in its way
-  const B = shot(s, four, null); s.camTo({ x: 960, y: 540, zoom: 1, rot: 0 }, four - 0.004, 0);
+  const B = shot(s, four, null); jump(s, four, { x: 520, y: 580, zoom: 1.75 }); jump(s, G(s, 'you pass'));
   const q = phone(s, { x: 452, y: 690, size: 1.62, rot: 0, parent: B, z: 5 }); q.view.style.background = '#fff'; const text = div('position:absolute;inset:0', q.view); [[86, 74, 80, 52], [88, 70, 84, 78, 36], [66, 84, 58]].reduce((y, part) => { part.forEach((w, i) => div(`position:absolute;left:8%;top:${y + i * 5.4}%;width:${w * 0.94}%;height:2.3%;border-radius:9px;background:#aab6d3`, text)); return y + part.length * 5.4 + 3.4; }, 11);
   const bx = 1400; s.tl.to(q, { x: 236, duration: check - pass - 0.02, ease: 'none' }, pass); s.sfx('paper-slide', pass, { gain: -14 }); const book = prop(s, 'book', { x: bx, y: 520, size: 0.98, parent: B, z: 9 }), sl = book.spot('label'); div(`position:absolute;left:${sl.x}px;top:${sl.y}px;width:${sl.w}px;height:${sl.h}px;display:grid;place-content:center;font:400 56px/1 ${SERIF};letter-spacing:-.01em;color:#3a3323`, book, '', 'Astronomy'); come(s, book, check - 2 * F, { from: 'drop', turn: 4, sfx: 'thump-deep', gain: -4 });
   frames(s, q, check + F, [{ x: 246, rotation: 0.6 }, { x: 214, rotation: -0.9 }, { x: 226, rotation: 0.3 }, { x: 222, rotation: 0 }]);
-  weevil(s, [[wrong, 452 + 250, 1010, -28], [wrong + 0.7, 452 + 36, 560, -28], [wrong + 0.75, 452 + 36, 560, -28]], { parent: B, size: 1.5, z: 6, until: pass });
+  weevil(s, [[wrong, 452 + 250, 1010, -28], [wrong + 0.7, 452 + 36, 560, -28], [wrong + 0.75, 452 + 36, 560, -28]], { parent: B, size: 1.5, z: 6, until: pass, tick: true });
   weevil(s, [[pass, 0, 0, -28], [check + 0.55, 0, 0, -28], [check + 0.85, 0, 0, -96], [check + 0.95, 0, 0], [check + 2.0, -900, -170]], { parent: rider(s, q, 452 + 36, 560, B), size: 1.5, tick: false });
 }
 /** Something that rides on another thing: its place moves as that thing moves. */
@@ -237,14 +237,14 @@ function cost(s) {
   const race = G(s, "It's slower"), harvard = G(s, 'In physics'), dials = G(s, 'learned more'), shop = G(s, 'So if you'), keep = G(s, 'Keep the three'), last = G(s, 'How your pension');
 
   // the price tag on the card
-  const A = shot(s, 0, race), L = lines(s, { x: -60, y: 210, have: 6, parent: A, rot: -1.6 }); L.dataset.lint = 'off'; jump(s, 0, { x: 960, y: 540, zoom: 1.1 }); const T = div('position:absolute;left:1010px;top:190px;width:760px;height:340px;z-index:9;transform-origin:88px 170px;filter:drop-shadow(2px 3px 2px rgba(26,40,74,.3)) drop-shadow(9px 13px 12px rgba(26,40,74,.26))', A); T._r = 7;
+  const A = shot(s, 0, race), L = lines(s, { x: 70, y: 210, have: 6, parent: A, rot: -1.6 }); L.dataset.lint = 'off'; jump(s, 0, { x: 960, y: 540, zoom: 1.1 }); const T = div('position:absolute;left:1010px;top:190px;width:760px;height:340px;z-index:9;transform-origin:88px 170px;filter:drop-shadow(2px 3px 2px rgba(26,40,74,.3)) drop-shadow(9px 13px 12px rgba(26,40,74,.26))', A); T._r = 7;
   div('position:absolute;inset:0;background:#f7e6c4;clip-path:polygon(0 50%,17% 0,100% 0,100% 100%,17% 100%)', T); div('position:absolute;left:66px;top:148px;width:44px;height:44px;border-radius:50%;background:#fdfdfb;box-shadow:0 0 0 11px #d9601a,inset 3px 4px 5px rgba(26,40,74,.5)', T); const w = svg('svg', { style: 'position:absolute;left:0;top:0;overflow:visible', width: 4, height: 4 }, T); svg('path', { d: 'M88,170 C10,90 -90,40 -150,96 C-200,150 -120,214 -40,196 C10,186 50,176 88,170', fill: 'none', stroke: '#1e3c8c', 'stroke-width': 7 }, w);
   write(s, T, 'not free', { base: 214, x: 176, size: 128, at: 'price', dur: 0.42, gain: -9 }); const tag = s.at('of this'); appear(s, T, tag); frames(s, T, tag, [{ rotation: -34, scale: 1.12 }, { rotation: 24, scale: 1 }, { rotation: -6 }, { rotation: 14 }, { rotation: 4 }, { rotation: 7 }]);
 
   // it's slower, and it feels worse
   const B = shot(s, race, harvard), greek = (view, list) => list.forEach(([x, y, w]) => div(`position:absolute;left:${x}%;top:${y}%;width:${w}%;height:2.6%;border-radius:9px;background:#aab6d3`, view)); jump(s, race); for (const [name, cy] of [['just ask', 268], ['three lines', 772]]) label(s, name, { cx: 286, cy, size: 82, parent: B, z: 3 });
   const p = phone(s, { x: 790, y: 270, size: 0.56, parent: B, z: 6 }), go = race + 0.1; p.view.style.background = '#fff'; greek(p.view, [[9, 13, 74], [9, 20, 66], [9, 27, 80], [9, 34, 44], [9, 45, 76], [9, 52, 70], [9, 59, 82], [9, 66, 38]]); frames(s, p, go, [{ x: -24 }, { x: 60, rotation: -3 }, { x: 330 }, { x: 800 }, { x: 1500 }]); gone(s, p, go + 5 * F); s.sfx('whoosh-soft', go + F, { gain: -9 });
-  const bump = s.on('worse'); [[1428, 690], [1440, 852]].forEach(([x, y], i) => { const q = prop(s, 'sugar', { x, y, size: 1.25, rot: i ? 5 : -4, parent: B, z: 4 }); frames(s, q, bump, [{ x: 18 }, { x: 30, rotation: i ? 13 : -12 }, { x: 27 }]); }); roll(s, [[0, 790], [race + 0.05, 790], [race + 0.7, 940], [race + 0.98, 958], [bump, 1128], [bump + 0.42, 972], [harvard, 1040]], { y: 770, size: 1.28, parent: B, z: 5, sfx: null }); s.sfx('roll', race + 0.1, { gain: -10 }); s.sfx('knock', bump, { gain: -6 });
+  const bump = s.on('worse'); [[1428, 690], [1440, 852]].forEach(([x, y], i) => { const q = prop(s, 'sugar', { x, y, size: 1.25, rot: i ? 5 : -4, parent: B, z: 4 }); frames(s, q, bump, [{ x: 18 }, { x: 30, rotation: i ? 13 : -12 }, { x: 27 }]); }); roll(s, [[0, 790], [race + 0.05, 790], [race + 0.7, 940], [race + 0.98, 958], [bump, 1128], [bump + 0.42, 972], [harvard, 1040]], { y: 770, size: 1.28, parent: B, z: 5, sfx: null }); s.sfx('roll', race + 0.1, { gain: -10 }); s.sfx('knock', bump, { gain: -6 }); jump(s, G(s, 'and it feels'), { x: 1136, y: 742, zoom: 1.66 });
 
   // the same orange on both scales, and two answers
   const C = shot(s, harvard, shop, 'side', { edge: 500 }); jump(s, harvard); const S = scales(s, C, 790);
@@ -257,12 +257,12 @@ function cost(s) {
   // the shop door: one glance, done
   const D = shot(s, shop, keep, 'side', { edge: 968 }), shut = s.at('shuts'); jump(s, shop); const H = div('position:absolute;left:960px;top:58px;width:0;height:0;z-index:4', D), cord = svg('svg', { style: 'position:absolute;left:0;top:0;overflow:visible', width: 4, height: 4 }, H); svg('path', { d: 'M-420,190 L0,0 L420,190', fill: 'none', stroke: '#3d4b74', 'stroke-width': 7, 'stroke-linejoin': 'round' }, cord);
   const board = div('position:absolute;left:-520px;top:180px;width:1040px;height:318px', H), face = (html, css, on) => div(`position:absolute;inset:0;display:grid;place-content:center;font:400 250px/1 ${SERIF};letter-spacing:.02em;box-shadow:2px 3px 4px rgba(26,40,74,.3),10px 16px 26px rgba(26,40,74,.3);${css}${on ? '' : ';visibility:hidden'}`, board, '', html), open = face('OPEN', 'background:#fdfdfb;color:#1e3c8c', true), closed = face('SHUT', 'background:#1e3c8c;color:#fdfdfb', false);
-  prop(s, 'pin-blue', { x: 960, y: 58, size: 1.7, parent: D, z: 6 }); frames(s, H, shop, [{ rotation: -7 }, { rotation: -5 }, { rotation: 3.4 }, { rotation: 5 }, { rotation: 1 }, { rotation: -2.6 }, { rotation: -1 }, { rotation: 1.2 }, { rotation: 0 }]); frames(s, board, shut - F, [{ scaleX: 0.62 }, { scaleX: 0.08 }, { scaleX: 0.66 }, { scaleX: 1 }]); gone(s, open, shut + F); appear(s, closed, shut + F); frames(s, H, shut + 3 * F, [{ rotation: 1.6 }, { rotation: -0.8 }, { rotation: 0 }]); s.sfx('paper-flip', shut - F, { gain: -6 });
+  hairless(prop(s, 'pin-blue', { x: 960, y: 58, size: 1.7, parent: D, z: 6 })); frames(s, H, shop, [{ rotation: -7 }, { rotation: -5 }, { rotation: 3.4 }, { rotation: 5 }, { rotation: 1 }, { rotation: -2.6 }, { rotation: -1 }, { rotation: 1.2 }, { rotation: 0 }]); frames(s, board, shut - F, [{ scaleX: 0.62 }, { scaleX: 0.08 }, { scaleX: 0.66 }, { scaleX: 1 }]); gone(s, open, shut + F); appear(s, closed, shut + F); frames(s, H, shut + 3 * F, [{ rotation: 1.6 }, { rotation: -0.8 }, { rotation: 0 }]); s.sfx('paper-flip', shut - F, { gain: -6 });
   const T2 = sheet(s, { x: 566, y: 600, w: 790, h: 316, rot: -1.2, parent: D, z: 3, html: '<span>9 to <b style="font-weight:400">6</b></span>', css: `display:grid;place-content:center;font:400 236px/1 ${SERIF};letter-spacing:-.02em;color:#16244a;font-feature-settings:'lnum'` }); for (const [x, r] of [[-46, -38], [716, 34]]) div(`position:absolute;left:${x}px;top:-16px;width:128px;height:44px;background:rgba(247,230,196,.86);box-shadow:1px 2px 3px rgba(26,40,74,.22);transform:rotate(${r}deg)`, T2);
   scribble(s, T2, 'ring', T2.querySelector('b'), s.at('just ask') + 0.12, { width: 15, dur: 0.25, pad: 12, gain: -4 });
 
   // a year goes by, and the card is still there
-  const E = shot(s, keep, last), YEAR = [['Sunday', 'January 2027'], ['Wednesday', 'March 2027'], ['Monday', 'May 2027'], ['Saturday', 'July 2027'], ['Friday', 'September 2027'], ['Wednesday', 'November 2027'], ['Monday', 'January 2028']]; jump(s, keep); const K = lines(s, { x: -250, y: 96, have: 6, parent: E, rot: -2.2, z: 2 }); K.dataset.lint = 'off'; come(s, K, keep + 0.04, { from: 'left', dist: 1500, dur: 0.42, turn: 3, gain: -11 });
+  const E = shot(s, keep, last), YEAR = [['Sunday', 'January 2027'], ['Wednesday', 'March 2027'], ['Monday', 'May 2027'], ['Saturday', 'July 2027'], ['Friday', 'September 2027'], ['Wednesday', 'November 2027'], ['Monday', 'January 2028']]; jump(s, keep); const K = lines(s, { x: -30, y: 96, have: 6, parent: E, rot: -2.2, z: 2 }); K.dataset.lint = 'off'; come(s, K, keep + 0.04, { from: 'left', dist: 1500, dur: 0.42, turn: 3, gain: -11 });
   const Y = calendar(s, { x: 1090, y: 34, w: 750, h: 890, days: YEAR.map(([d, m]) => [d, '3', m]), rot: 1.6, parent: E, z: 6 }); for (let i = 0; i < 6; i++) Y.leaves[i].dataset.lint = 'off', Y.tear(s.at('want to know', { n: 2 }) - 0.72 + i * 2 * F, { sfx: i ? null : 'paper-tear', gain: -8 }); scribble(s, Y.leaves[6], 'under', Y.leaves[6].children[0], s.at('year', { edge: 'end' }) - 0.2, { width: 11, dur: 0.25, sfx: null });
 
   // line one, filled in with something else
@@ -293,7 +293,7 @@ function head(s, parent, name, { x, y, r, z = 12, at }) {
 
 function again(s) {
   s.musicStop(0.05, { fade: 0.2 }); s.music('lift', 'If you had', { gain: -15, fade: 0.6 });
-  const so = G(s, 'So'), why = G(s, 'Why is it'), wait = Math.ceil((s.at('than in winter', { edge: 'end' }) + 0.1) * FPS) / FPS, SEC = Math.max(1.5, s.at('It leans') - 0.39 - wait), bell = wait + SEC, over = Math.ceil((bell + 0.12) * FPS) / FPS, rest = G(s, 'If you had'), week = G(s, 'Ask yourself');
+  const so = G(s, 'So'), why = G(s, 'Why is it'), wait = onTick(s.at('than in winter', { edge: 'end' }) + 0.1), SEC = Math.max(1.5, s.at('It leans') - 0.39 - wait), bell = wait + SEC, over = onTick(bell + 0.12), rest = G(s, 'If you had'), week = G(s, 'Ask yourself');
 
   // one more look at the pension. Then the first picture of the film comes back, with one thing more: the card, face down
   for (const e of pension(s, shot(s, 0, so)).children) e.dataset.lint = 'off'; jump(s, 0, PENSION);
@@ -306,17 +306,18 @@ function again(s) {
 
   // late in the pause: the orange takes up its place, and three things help without a word
   const body = o.children[1], turn = Math.round((bell - 2.35) * FPS) / FPS; frames(s, body, turn, [{ rotation: -9 }, { rotation: -21 }, { rotation: -34 }, { rotation: -31 }]); const K = skewer(s, A, { ...spot, at: turn + 4 * F, under: 4 }); K.go(turn + 4 * F, [-2.6, -1.1, -0.2, 0.06, 0]);
-  patch(s, A, { x: SQ, y: SQ, w: 2 * SQ, h: 2 * SQ, at: turn + 1.08 }).style.filter = 'brightness(1.11) saturate(1.15)'; pinRing(s, A, { ...spot, at: turn + 1.72, z: 10 });
+  appear(s, div(`position:absolute;left:${SQ}px;top:${SQ}px;width:${2 * SQ}px;height:${2 * SQ}px;background:linear-gradient(#ffd766,#ffd766),url(${HERE}cloth/top.webp) ${-SQ}px ${-SQ}px/960px 960px;background-blend-mode:color;box-shadow:0 0 0 4px rgba(255,246,214,.95),0 0 46px 14px rgba(255,204,104,.62)`, A), turn + 1.08); pinRing(s, A, { ...spot, at: turn + 1.72, z: 10 });
 
   // the answers: the card is turned over, and three of its rows are ticked
-  const flip = (at, show) => { frames(s, flap, at, [{ scaleX: 0.66, y: -26, rotation: show ? 3 : 0 }, { scaleX: 0.07, y: -44, rotation: show ? 2 : 1 }, { scaleX: 0.7, y: -24, rotation: show ? -1.6 : 2.4 }, { scaleX: 1, y: 0, rotation: show ? -0.6 : 1.6 }]); s.tl.set(front, { visibility: show ? 'inherit' : 'hidden' }, at + 2 * F); s.tl.set(back, { visibility: show ? 'hidden' : 'inherit' }, at + 2 * F); s.sfx('paper-flip', at + F, { gain: -4 }); };
+  const turns = [], flip = (at, show) => { frames(s, flap, at, [{ scaleX: 0.66, y: -26, rotation: show ? 3 : 0 }, { scaleX: 0.07, y: -44, rotation: show ? 2 : 1 }, { scaleX: 0.7, y: -24, rotation: show ? -1.6 : 2.4 }, { scaleX: 1, y: 0, rotation: show ? -0.6 : 1.6 }]); turns.push([at + 2 * F, show]); s.sfx('paper-flip', at + F, { gain: -4 }); };
+  s.onFrame(t => { let up = false; for (const [a, v] of turns) if (t >= a - 1e-3) up = v; put(front, 'visibility', up ? 'inherit' : 'hidden'); put(back, 'visibility', up ? 'hidden' : 'inherit'); });
   const mid = KX + 480 * k; jump(s, over, { x: mid, y: KY + 280 * k + 20, zoom: 2.72 }); flip(over, true);
   [['leans', 1, 480], ['steeper', 2, 566], ['longer', 3, 520]].forEach(([w, i, x], n) => { const u = s.on(w); scribble(s, H, 'tick', { x: 742, y: H.base(i) - 92, w: 132, h: 98 }, u, { width: 19, dur: 0.17, sfx: null }); s.sfx('ding', u, { gain: -15, rate: [1, 1.122, 1.26][n] }); });
 
   // enough for today
   jump(s, rest); prop(s, 'cup', { x: 1322, y: 338, size: 0.86, rot: -8, parent: A, z: 12, at: s.at('enough for') + 0.02, from: 'right', dist: 1100, dur: 0.42, turn: 4, sfx: 'china', gain: -10 });
   // and in a week, from the beginning: face down, and the calendar on it
-  jump(s, week, { x: mid + 4, y: 790, zoom: 1.92 }); flip(week + F, false); const C = calendar(s, { x: mid - 168, y: 578, w: 336, h: 412, days: WEEK, rot: -1.4, parent: A, z: 9, at: week + 7 * F, from: 'drop', sfx: null }); C.leaves.slice(0, 7).forEach((q, i) => { q.dataset.lint = 'off'; C.tear(s.at('in a week') - 0.06 + i * F, { sfx: i ? null : 'paper-tear', gain: -8 }); }); scribble(s, C, 'ring', { x: 56, y: 112, w: 224, h: 182 }, s.at('week', { edge: 'end' }) + 0.02, { width: 12, dur: 0.25, gain: -7 });
+  jump(s, week, { x: mid + 4, y: 790, zoom: 1.92 }); flip(week + F, false); const C = calendar(s, { x: mid - 168, y: 578, w: 336, h: 412, days: WEEK, rot: -1.4, parent: A, z: 9, at: week + 7 * F, from: 'drop', sfx: null }); C.leaves.slice(0, 7).forEach((q, i) => { q.dataset.lint = 'off'; C.tear(s.at('in a week') - 0.06 + i * F, { sfx: i ? null : 'paper-tear', gain: -8 }); }); scribble(s, C, 'ring', { x: 56, y: 112, w: 224, h: 182 }, s.at('week', { edge: 'end' }) + 0.02, { width: 12, dur: 0.25, gain: -7, color: '#1e3c8c' });
 }
 const KEPT = ['closer to the Sun', 'a tilt', 'steeper light', 'longer days'];
 
@@ -332,7 +333,7 @@ const SPIRAL = (() => {
 
 function take(s) {
   s.music('warm', 0.2, { gain: -14, fade: 0.6 });
-  const pin = s.at('Singapore'), shade = s.at("hasn't got"), off = s.at('summer'), whirl = Math.ceil((s.at('Why not', { edge: 'end' }) - 0.36) * FPS) / FPS, three = G(s, 'The three lines'), put_ = G(s, 'Put Singapore'), whole = G(s, 'and answer'), eat = Math.ceil((s.on('asks') + 0.22) * FPS) / FPS;
+  const pin = s.at('Singapore'), shade = s.at("hasn't got"), off = s.on('summer') + 0.16, whirl = onTick(s.at('Why not', { edge: 'end' }) - 0.36), three = G(s, 'The three lines'), put_ = G(s, 'Put Singapore'), whole = G(s, 'and answer'), eat = onTick(s.on('asks') + 0.22);
 
   // a third pin, on the pen line round the middle of the orange. A parasol looks in, and isn't needed
   const A = shot(s, 0, three, 'side', { edge: 640 }); jump(s, 0); const mid = [930, 556], size = 2.16, dk = UNIT / ORANGE['stand-day'].R * size, dc = ORANGE['stand-day'], O = stand(s, 'day', { x: mid[0] - (dc.centre[0] - dc.foot[0]) * dk, y: mid[1] - (dc.centre[1] - dc.foot[1]) * dk, size, parent: A, z: 6 });
@@ -344,7 +345,7 @@ function take(s) {
   frames(s, um, off, [{ y: 10, scaleY: 0.86 }, { y: -90, scaleY: 1.06, rotation: -8 }, { x: -90, y: -210, rotation: -20, scaleY: 1 }, { x: -250, y: -300, rotation: -44 }, { x: -470, y: -270, rotation: -78 }, { x: -760, y: -120, rotation: -120 }, { x: -1130, y: 190, rotation: -168 }]); gone(s, um, off + 7 * F); s.sfx('whoosh-soft', off + F, { gain: -9 });
 
   // the card with the three lines, whole, pinned at the top. Then line one is changed for Singapore
-  const B = shot(s, three, eat), M = lines(s, { have: 6, parent: B, rot: -0.6 }), top = s.at('at the top'); jump(s, three); const nail = prop(s, 'pin-red', { x: 970, y: 118, size: 3.4, parent: B, z: 30 }); come(s, nail, top - F, { from: 'drop', turn: 0, sfx: 'cork', gain: -6 }); frames(s, M, top + F, [{ rotation: -1.1 }, { rotation: -0.4 }, { rotation: -0.6 }]);
+  const B = shot(s, three, eat), M = lines(s, { have: 6, parent: B, rot: -0.6 }), top = s.at('at the top'); jump(s, three); const nail = hairless(prop(s, 'pin-red', { x: 970, y: 118, size: 3.4, parent: B, z: 30 })); come(s, nail, top - F, { from: 'drop', turn: 0, sfx: 'cork', gain: -6 }); frames(s, M, top + F, [{ rotation: -1.1 }, { rotation: -0.4 }, { rotation: -0.6 }]);
   const [r0, r1, r2] = M.rows, left = (r, word) => r.offsetLeft + r.word(word).offsetLeft, end = r => r.offsetLeft + r.offsetWidth, tapes = [[0, left(r0, 'why') - 10, end(r0) + 40], [1, left(r1, 'in') - 14, end(r1) + 30], [2, left(r2, 'because') - 10, end(r2) + 30]].map(([row, a, b], i) => { const y = M.base(row), e = div(`position:absolute;left:${a}px;top:${y - 84}px;width:${b - a}px;height:102px;background:linear-gradient(#a9c3ea,#a9c3ea) 0 84px/100% 2.5px no-repeat #fffefb;box-shadow:0 1px 2px rgba(26,40,74,.34),2px 4px 8px rgba(26,40,74,.20)`, M); e._r = 0; come(s, e, put_ - F + i * 2 * F, { from: 'right', dist: 1300, dur: 0.25, turn: 1, sfx: i ? null : 'paper-slide', gain: -9 }); gsap.set(e, { rotation: [0.3, -0.25, 0.2][i] }); e._r = [0.3, -0.25, 0.2][i]; const r = M.rows[row], n = r.words.indexOf(r.word(['why', 'in', 'because'][i])); r.words.slice(n).forEach(w => gone(s, w, put_ - F + i * 2 * F + 0.25)); return e; });
   [3, 4, 5].forEach(i => { M.rows[i].dataset.lint = 'off'; }); for (const e of M.children) if (/^[123]$/.test(e.textContent)) e.dataset.lint = 'off';
   jump(s, put_, { x: 815, y: 386, zoom: 1.6 }); const sg = write(s, M, 'why Singapore', { row: 0, x: left(r0, 'why'), size: 58, at: s.at('Singapore', { n: 2 }), dur: 0.34, gain: -9 }), no = write(s, M, "hasn't got a summer.", { row: 1, x: 150, size: 58, at: s.at('line one') - 0.02, dur: 0.7, sfx: null });

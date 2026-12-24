@@ -9,6 +9,7 @@ promise: "After this you will be able to explain the seasons to anybody, and you
 verified: false
 reads: [sydney, hole, open, again]
 duration_target: 10
+calm: 24
 chapters:
   ask: "Why is it warmer in summer?"
   school: "What happens when the AI is taken away?"
@@ -212,7 +213,7 @@ Couldn't the AI just test you? Ten questions, four answers each. We had sixty of
 
 Here's one, and we've covered up the question. [pause 0.3] Take the longest answer. [pause 1.4] Right. And this one? [pause 1.2] Right again.
 
-If you know nothing at all, and always take the longest, you get half of them right. By pure luck, it'd be a quarter. [pause 0.3] The right answer has to be true, and that takes more words.
+If you know nothing at all, and always take the longest, you get half of them right. By pure luck, it'd be a quarter. [pause 0.3] Our guess: the right answer has to be true, and that takes more words.
 > see: a real quiz card with a tea towel over the question, four real options below, of very different lengths. A finger takes the longest; the towel is pulled away: "Why does slowly risen dough taste better?" A second card, a third. Then 600 small options as bars, the longest of each four coloured, and half of these get a tick. Label: Our own count, 24 December 2026, 60 quizzes, 600 questions: 51.5 percent.
 > sound: a towel pulled off, twice. Ticks.
 > source: L3

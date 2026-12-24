@@ -90,7 +90,7 @@ def make(ep: Path, a, lufs):
         save("lint", pic)
     if a.until == "lint": return "ok"
 
-    snd = digest([b / "narration.wav", ROOT / "studio/audio/mix.py", ROOT / "studio/audio/sfx/index.json"]) + str(lufs)
+    snd = digest([b / "narration.wav", ROOT / "studio/audio/mix.py", ROOT / "studio/audio/sfx/index.json"]) + str(lufs) + "".join(re.findall(r"(?m)^calm:.*", (ep / "script.md").read_text(encoding="utf-8")))
     if run(["node", "studio/engine/render.mjs", rel, "--events"]): return "sound cues failed"
     snd += digest([b / "events.json"])
     if done.get("mix") != snd or not (b / "mix.wav").exists():

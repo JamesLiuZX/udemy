@@ -49,7 +49,7 @@ const why = (s, parent, { x, y, px = 260, rot = 0, z = 12 }) => {
 const loose = H => { const w = H.rows[1].words.at(-1), q = div('display:inline-block', null, '', '?'); w.textContent = w.textContent.replace('?', ''); w.append(q); return q; };
 const NEAR = { x: 690, y: 568, zoom: 3.6 };      // "a tilt?" and the two empty rules below it, when the card lies at 480, 200
 /** The card as it is after "No", seen from so near that only "a tilt?" is left of it. */
-const tilt = (s, parent) => { const H = inHead(s, { have: [0, 1], struck: true, parent }); H.rows[0].style.visibility = 'hidden'; whole(s, H.rows); cut(s, 0, NEAR); return H; };
+const tilt = (s, parent) => { const H = inHead(s, { have: [0, 1], struck: true, gap: true, parent }); H.rows[0].style.visibility = 'hidden'; whole(s, H.rows); cut(s, 0, NEAR); return H; };
 
 /** The card with the sentence that is true and has a hole in it. It lies dead straight, because of the hole. */
 const HOLE = { x: 460, y: 521, w: 1000, h: 338, r: 65 };      // the inside of the pastry cutter at size 1.7
@@ -87,10 +87,10 @@ function half(s, parent, beach) {
 function sydney(s) {
   s.musicStop(0.05, { fade: 0.2 });
   // 1. What came back. The two guesses, large, and a paper that is pushed out from below; your turn: the timer; then the paper is printed line after line, and climbs over the guess that it is about.
-  const A = shot(s, 0, "It's winter"), H = inHead(s, { x: 150, y: 76, rot: -0.7, have: [0, 1], parent: A, z: 2 }), Y0 = 566, S = printed(slip(s, real(s, AUS.text, QUESTION), { x: 110, y: 640, w: 1500, size: 104, parent: A, z: 4 })), L = [...S.querySelectorAll('.line')]; S.style.height = '1600px';
+  const A = shot(s, 0, "It's winter"), H = inHead(s, { x: 150, y: 76, rot: -0.7, have: [0, 1], gap: true, parent: A, z: 2 }), Y0 = 566, S = printed(slip(s, real(s, AUS.text, QUESTION), { x: 110, y: 640, w: 1500, size: 104, parent: A, z: 4 })), L = [...S.querySelectorAll('.line')]; S.style.height = '1600px';
   const push = (y, at) => slide(s, S, { y }, at, { dur: 0.17, ease: 'none', boil: 0, sfx: null }); come(s, S, s.at('came') - 0.08, { from: 'down', dist: 300, dur: 0.25, turn: 0, sfx: 'typewriter-return', gain: -12 }); push(592, 'a real'); push(Y0, 'yourself'); S.say("Let's test", 'in Australia');
   const feeds = ["When it's", 'in places', 'or North', 'what season', 'in Australia'].map((w, i) => { const t = s.at(w) - 0.17; push(Y0 - 130 * (i + 1), t); return t + 0.17; }); gone(s, H.rows[1], feeds[1]); gone(s, H.rows[0], feeds[2]); gone(s, H, feeds[3]);
-  whole(s, H.rows); cut(s, 0, { x: 690, y: 400, zoom: 1.6 }); cut(s, s.arrive('so try'), { x: 1768, y: 308, zoom: 2.2 }); cut(s, s.at("Let's test") - 0.1);
+  whole(s, H.rows); cut(s, 0, { x: 690, y: 400, zoom: 1.6 }); cut(s, s.arrive('try it'), { x: 1768, y: 308, zoom: 2.2 }); cut(s, s.at("Let's test") - 0.1);
   hop(s, H.rows[0], 'your guess', { by: 0.09, sfx: null }); screens.label(s, 'answer', 'Claude Sonnet, 24 December 2026', { at: s.at("Let's test") - 0.1, until: "It's winter" });
   // 2. Your turn: the question as large as it goes, and the timer.
   const T = timer(s, { x: 1768, y: 304, size: 0.92, rot: 6, parent: A, z: 6, at: s.arrive('try it'), gain: -11 }), run = s.at('Australia', { edge: 'end' }) + 0.02, len = 2.75, near = beat(s, 'what season'); T.wind(s.at('yourself') + 0.1, len, { dur: 0.42 });
@@ -114,13 +114,13 @@ function sydney(s) {
   const beach = shot(s, 'on the beach', "the other half's", 'bare'), coat = shot(s, "the other half's", 'So can it', 'bare'); half(s, beach, true); const cold = half(s, coat, false); shake(s, cold.hat, 'coat', 5, 9); shake(s, cold.ball, 'coat', 3, 9); cut(s, 'on the beach');
 
   // 5. Can it be the distance? The guess waits. Then one stroke, and time to look at it.
-  const back_ = s.at("hasn't told") - 0.3, D = shot(s, 'So can it', back_), G = inHead(s, { have: [0, 1], parent: D }), U = timer(s, { x: 1128, y: 604, size: 0.5, rot: -6, parent: D, z: 6 }), no = s.on('No'), wait = 2.4; gsap.set(U.dial, { rotation: wait * 40 }); cut(s, 'So can it', { x: 835, y: 440, zoom: 2.2 }); U.run(no - wait, wait); heard(s, no, { gain: -3 }, () => G.strike(no, { dur: 0.25, width: 11, gain: -3 }));
+  const back_ = s.at("hasn't told") - 0.3, D = shot(s, 'So can it', back_), G = inHead(s, { have: [0, 1], gap: true, parent: D }), U = timer(s, { x: 1278, y: 612, size: 0.47, rot: -6, parent: D, z: 6 }), no = s.on('No'), wait = 2.4; gsap.set(U.dial, { rotation: wait * 40 }); cut(s, 'So can it', { x: 912, y: 458, zoom: 1.98 }); U.run(no - wait, wait); heard(s, no, { gain: -3 }, () => G.strike(no, { dur: 0.25, width: 11, gain: -3 }));
 
   // 6. It hasn't told us: there is nothing on the back either. It only asked.
   const E = shot(s, back_, 'that breaks'), front = printed(slip(s, QUESTION, { x: 210, y: 70, w: 1500, size: 104, parent: E })), back = sheet(s, { x: 210, y: 70, w: 1500, h: 870, parent: E }), q = front.querySelector('.q'), flip = (from, to, at) => { const t = s.at(at); s.tl.to(from, { keyframes: { scaleX: [0.7, 0.3, 0.03], easeEach: 'none' }, duration: 3 * TICK, ease: 'none' }, t); s.tl.set(from, { autoAlpha: 0 }, t + 3 * TICK); s.tl.set(to, { autoAlpha: 1, scaleX: 0.03 }, t + 3 * TICK); s.tl.to(to, { keyframes: { scaleX: [0.3, 0.7, 1], easeEach: 'none' }, duration: 3 * TICK, ease: 'none' }, t + 3 * TICK); s.sfx('paper-flip', t, { gain: -14 }); };
   gsap.set(back, { autoAlpha: 0 }); cut(s, back_); flip(front, back, "hasn't told"); flip(back, front, s.at('It only') - 0.2); scribble(s, front, 'ring', { get x() { return q.offsetLeft + 10; }, get y() { return q.offsetTop + 12; }, get w() { return q.offsetWidth - 2; }, get h() { return q.offsetHeight - 22; } }, 'asked the', { width: 12, pad: 9, gain: -9 });
   screens.label(s, 'answer', 'Claude Sonnet, 24 December 2026', { at: back_, until: 'that breaks' });
-  const F = shot(s, 'that breaks', null), K = inHead(s, { x: 330, y: 230, rot: -1, have: [0, 1], struck: true, parent: F, z: 3 }), Q = printed(slip(s, QUESTION, { x: 1200, y: 110, w: 1500, size: 104, rot: 1.4, parent: F, z: 5 })), hit = s.on('breaks'); Q.dataset.lint = 'off'; cut(s, 'that breaks', { x: 900, y: 520, zoom: 1.2 });
+  const F = shot(s, 'that breaks', null), K = inHead(s, { x: 330, y: 230, rot: -1, have: [0, 1], struck: true, gap: true, parent: F, z: 3 }), Q = printed(slip(s, QUESTION, { x: 1200, y: 110, w: 1500, size: 104, rot: 1.4, parent: F, z: 5 })), hit = s.on('breaks'); Q.dataset.lint = 'off'; cut(s, 'that breaks', { x: 900, y: 520, zoom: 1.2 });
   come(s, Q, hit - 0.17, { from: 'right', dist: 1100, dur: 0.25, turn: 3, sfx: null }); slide(s, K, { x: 248, y: 268, rot: -7 }, hit, { dur: 0.25, ease: 'out', boil: 2, sfx: 'thump', gain: -9 });
 }
 
@@ -275,7 +275,7 @@ function holeScene(s) {
   screens.label(s, 'answer', 'Claude Sonnet, 24 December 2026. Shortened', { at: ai, until: 'The two bigger' });
 
   // 3. Three pans: with line three, and without it. The camera goes from the small one back to the bigger ones: that is the advice.
-  const when = s.at('And when'), D = shot(s, 'The two bigger', when), P = pans(s, D, { x: 900, y: 400, k: 1.15, at: s.at('The two bigger') }), score = (p, n, of, at, px) => p.serve(`<div style="margin-top:-.2em">${n}<div data-lint="off" style="font-size:.5em;line-height:1;letter-spacing:-.01em">${of}</div></div>`, at, { px }), every = s.at('every time'), small = s.arrive('The smallest'), pick = s.at('Pick a');
+  const when = s.at('And when'), D = shot(s, 'The two bigger', when), P = pans(s, D, { x: 900, y: 400, k: 1.15, at: s.at('The two bigger') - 0.36, step: 0.17 }), score = (p, n, of, at, px) => p.serve(`<div style="margin-top:-.2em">${n}<div data-lint="off" style="font-size:.5em;line-height:1;letter-spacing:-.01em">${of}</div></div>`, at, { px }), every = s.at('every time'), small = s.arrive('The smallest'), pick = s.at('Pick a');
   score(P[0], '3 or 4', 'of 10', s.at('misses'), 66); const big = [score(P[1], '20', 'of 20', every, 126), score(P[2], '10', 'of 10', every + 0.2, 160)], low = (p, html, at, y, until, sfx = null) => label(s, html, { cx: p.mid[0], cy: y, size: 50, parent: D, z: 9, at, until, sfx, gain: -14 });
   low(P[1], '<small>without line three:</small> 17 or 18', s.at('nearly every'), 790, small); low(P[2], '<small>without:</small> 10', s.at('nearly every') + 0.35, 790, small); low(P[0], '<small>without line three:</small> none', s.at('needs it'), 668, pick + 0.6, 'pop-low');
   cut(s, 'The two bigger', { x: 1290, y: 520, zoom: 1.3 }); cut(s, small, { x: 258, y: 500, zoom: 1.85 }); s.camTo({ x: 1290, y: 520, zoom: 1.3 }, pick, 0.75); [P[1], P[2]].forEach((p, i) => [p, big[i]].forEach((e, k) => hop(s, e, pick + 0.62 + i * 0.17, { by: 0.09, sfx: k || i ? null : 'pop-low', gain: -10 })));

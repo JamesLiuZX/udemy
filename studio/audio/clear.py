@@ -52,7 +52,7 @@ def index(speech, noise):
 def buses(folder, calm=None):
     b = Path(folder) / "build"; timing = json.loads((b / "timing.json").read_text()); n = int(round(timing["duration"] * SR))
     ev = json.loads((b / "events.json").read_text()); ev = {"sfx": ev, "music": []} if isinstance(ev, list) else ev
-    few = calm if calm is not None else 4 if "lectures" in Path(folder).resolve().parts else 0
+    few = M.often(folder, calm)
     if few and ev["sfx"]: ev["sfx"] = M.calm(ev["sfx"], timing["duration"], few)
     v = M.read(b / "narration.wav", stereo=False); v = v * float(M.db(-20.0 - M.loudness(v)))
     voice = M.voice_chain(v, timing.get("voice", {}).get("chain", {})); voice = voice * float(M.db(-17.0 - M.loudness(voice)))

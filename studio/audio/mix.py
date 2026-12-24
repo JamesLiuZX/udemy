@@ -13,7 +13,7 @@ true-peak limiter. Targets: -14 LUFS for YouTube and X, -16 for Udemy, true peak
 """
 from __future__ import annotations
 
-import argparse, json, sys, zlib
+import argparse, json, re, sys, zlib
 from math import gcd
 from pathlib import Path
 
@@ -186,8 +186,15 @@ def music_bus(events, n, voice):
 SMALL = {"marker", "swipe", "tick", "pencil", "key", "key-space", "key-enter", "data", "click", "click-soft", "scroll", "pop", "pop-low", "switch", "latch", "toggle", "count", "typewriter", "typewriter-return", "sugar", "timer", "cork"}
 
 
+def often(folder, given=None):
+    """How many moments a minute sound as directed: the option, else a line `calm: 24` in the script's header, else 4 for a lecture and all (0) for a film."""
+    if given is not None: return given
+    f = Path(folder) / "script.md"; m = re.search(r"(?m)^calm:\s*([\d.]+)", f.read_text(encoding="utf-8").split("\n---", 1)[0]) if f.exists() else None
+    return float(m[1]) if m else 4 if "lectures" in Path(folder).resolve().parts else 0
+
+
 def calm(events, seconds, per_minute, lower=-10.0):
-    """A lesson keeps quiet under the words. The few strongest moments of every minute sound as directed, everything else (each stroke
+    """A lesson keeps quiet under the words, and so does a film with a sound for every small thing. The few strongest moments of every minute sound as directed, everything else (each stroke
     of the pen, each key) stays, but far back, so that it reads as the room and not as an effect. Sounds within a third of a second are one moment."""
     moments = []
     for e in sorted((dict(e) for e in events if not e["name"].startswith("amb-")), key=lambda e: e["t"]):
@@ -201,7 +208,7 @@ def calm(events, seconds, per_minute, lower=-10.0):
     for m in moments:
         if id(m) not in loud:
             for e in m: e["gain"] = e.get("gain", 0) + lower
-    print(f"  a lesson: {len(kept)} of {len(moments)} moments sound as directed, the others {-lower:.0f} dB lower")
+    print(f"  calm: {len(kept)} of {len(moments)} moments sound as directed, the others {-lower:.0f} dB lower")
     return [e for e in events if e["name"].startswith("amb-")] + [e for m in moments for e in m]
 
 
@@ -261,12 +268,12 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode"); ap.add_argument("--lufs", type=float, default=-14.0); ap.add_argument("--no-music", action="store_true")
     ap.add_argument("--no-sfx", action="store_true"); ap.add_argument("--stems", action="store_true"); ap.add_argument("--out", default="mix.wav"); ap.add_argument("--tag", default="")
     ap.add_argument("--music-gain", type=float, default=0.0); ap.add_argument("--sfx-gain", type=float, default=0.0)
-    ap.add_argument("--calm", type=float, help="how many moments a minute keep their full sound; 0: all. Default: 4 in a lecture, all in a film"); a = ap.parse_args()
+    ap.add_argument("--calm", type=float, help="how many moments a minute keep their full sound; 0: all. Default: `calm:` in the script, else 4 in a lecture and all in a film"); a = ap.parse_args()
     b = Path(a.episode) / "build"; pre = a.tag + "-" if a.tag else ""
     timing = json.loads((b / f"{pre}timing.json").read_text()); n = int(round(timing["duration"] * SR))
     ev = json.loads((b / "events.json").read_text()) if (b / "events.json").exists() else {"sfx": [], "music": []}
     if isinstance(ev, list): ev = {"sfx": ev, "music": []}
-    few = a.calm if a.calm is not None else 4 if "lectures" in Path(a.episode).resolve().parts else 0
+    few = often(a.episode, a.calm)
     if few and ev["sfx"]: ev["sfx"] = calm(ev["sfx"], timing["duration"], few)
     v = read(b / f"{pre}narration.wav", stereo=False)
     has_voice = np.abs(v).max() > 1e-4
