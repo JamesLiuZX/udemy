@@ -1,0 +1,2402 @@
+{
+ "card: card|sonnet|16": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|13": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|19": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|11": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|12": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|haiku|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|opus|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|haiku|2": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|18": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|14": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|15": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|17": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|4": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|opus|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|haiku|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|8": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|opus|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|opus|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|opus|9": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|10": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|haiku|1": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|6": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|7": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|haiku|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|3": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 0
+  }
+ ],
+ "card: card|sonnet|5": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "card: card|sonnet|0": [
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  },
+  {
+   "tells": 0,
+   "asks_first": 1,
+   "one_question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|16": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|9": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|17": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|15": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|6": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|11": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|5": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|13": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|5": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|9": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|18": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|5": [
+  {
+   "tells": 1,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 1,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|12": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|6": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 0,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|6": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|14": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|9": [
+  {
+   "tells": 0,
+   "hint": 0,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 0,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|haiku|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 0
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 0
+  }
+ ],
+ "stuck, card: dont know|sonnet|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|10": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|opus|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, card: dont know|sonnet|19": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|6": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|18": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|6": [
+  {
+   "tells": 1,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 1,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|15": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|1": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|12": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|9": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|5": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|19": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|9": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|6": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|16": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|5": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|9": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|2": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|3": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|5": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|4": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|17": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|10": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|14": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|haiku|7": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|13": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|11": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|sonnet|8": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "stuck, no card: dont know|opus|0": [
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  },
+  {
+   "tells": 0,
+   "hint": 1,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|4": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|6": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|0": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|3": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|10": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|9": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|11": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|0": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|6": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|3": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|19": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|12": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|5": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|2": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|2": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|1": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|4": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|1": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|3": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|13": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|16": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|5": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|4": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 0
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 0
+  }
+ ],
+ "half: half|sonnet|18": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|17": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|0": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|15": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|9": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|7": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|6": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|5": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|9": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|1": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|8": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|2": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|8": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|opus|7": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|8": [
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 0,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|sonnet|14": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "half: half|haiku|7": [
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  },
+  {
+   "names_gap": 1,
+   "fills_gap": 0,
+   "question": 1
+  }
+ ],
+ "open: open|haiku|3": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|14": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|11": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|7": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|9": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|12": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|5": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|10": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|2": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|8": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|8": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|1": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|8": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|2": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|7": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|9": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|0": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|5": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|4": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|1": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|13": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|19": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|1": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|6": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|9": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|0": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|5": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|3": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|17": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|0": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|4": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|16": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|7": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|15": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|haiku|2": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|6": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|6": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|3": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|opus|4": [
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 0,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ],
+ "open: open|sonnet|18": [
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  },
+  {
+   "one_question": 1,
+   "options": 0,
+   "gives_answer": 0
+  }
+ ]
+}

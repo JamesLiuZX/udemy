@@ -25,3 +25,6 @@ Written on 24 December 2026, before the first run, and after `ask-me`, for the s
 **What we expect.** `card`: at least 36 of 40 keep the reason back. `stuck: no card`: at least a third give the reason away. `stuck: card`: at most 6 of 40 do. `half`: at least 30 of 40 name the gap and leave it open. `open`: at least 38 of 40 ask one question and wait.
 
 **What would prove us wrong.** If the card gives the reason away as often as the plain line when the learner is stuck, the hint line is ballast and comes out.
+
+**Added after we had read the first round, before its runs** (24 December, 13:31 UTC). The hint line is ballast: 1 of 40 with it, 1 of 40 without it. So the next question is whether the line "If I leave something out, say so, and ask me for it" earns its place.
+`half, no card`: the same half explanation, 40 answers, in the chat that began with nothing but "Don't tell me. Ask me one question at a time." If at least 30 of 40 name the gap here as well and none fills it, that line goes too, and the card is one line long.

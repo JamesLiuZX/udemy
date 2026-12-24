@@ -1,0 +1,33 @@
+{
+ "note": "One chat with Claude Sonnet, 24 December 2026. The first two answers are run 15 of 'card: card' and 'stuck, card: dont know' in lab/tutor-card/runs.jsonl; the rest was made in one go afterwards, first answer kept every time. We wrote the learner's side.",
+ "talk": [
+  {
+   "you": "I want to understand why it's warmer in summer than in winter. My first guess: because we're closer to the Sun.\nDon't tell me. Ask me, one question at a time.\nIf I'm stuck, give me a hint, and not the answer.\nIf I leave something out, say so, and ask me for it.\nWhen I can explain it, ask me five open questions. No options.",
+   "ai": "Let's test your guess. **When it's December and people in London are bundled up in coats, what's the weather usually like in Sydney, and how does that fit with your \"closer to the Sun\" idea?**"
+  },
+  {
+   "you": "I don't know.",
+   "ai": "That's fine. Here's a hint: picture photos of Christmas Day in Australia, where people often celebrate with barbecues at the beach.\n\n**So what season does Sydney seem to be having while London is having winter?**"
+  },
+  {
+   "you": "Summer. They're at the beach.",
+   "ai": "Yes, Sydney is having summer while London is having winter, at the very same time.\n\nNow put that next to your first guess. **If being closer to the Sun caused summer, what would you expect London and Sydney to experience in December, given that they're on the same planet travelling around the same Sun?**"
+  },
+  {
+   "you": "No. If it was the distance, Australia would have winter when we do. We're on the same planet.",
+   "ai": "Exactly. Distance would affect the whole planet at about the same time, but London and Sydney have opposite seasons, so your reasoning rules it out as the explanation.\n\n**Think about a summer day and a winter day where you live. What do you notice that's different about the Sun itself, as you see it in the sky?**"
+  },
+  {
+   "you": "The Earth is tilted, and in summer our half leans towards the Sun.",
+   "ai": "Yes, tilt is the key, and in summer your half of the Earth leans towards the Sun. But you've left something out: *how* leaning makes it warmer. It could sound like your half is just a bit closer, and you've already ruled out distance as the explanation.\n\n**What changes about the Sun in your sky, between a summer day and a winter day, when your half leans towards it?**"
+  },
+  {
+   "you": "The Sun is higher in the sky. So the same light lands on a smaller patch of ground.",
+   "ai": "Yes, a higher Sun puts the same light on a smaller patch, so each bit of ground gets more energy and warms more. That's a big part of it, and it shows *how* tilt works without relying on distance.\n\nThere's still a second effect of the tilt that you've left out. Here's a hint: imagine looking out of your window at 7 in the evening in summer, and again at the same time in winter.\n\n**What else differs between a summer day and a winter day, and why would that affect how warm it gets?**"
+  },
+  {
+   "you": "It's up for longer, too. The days are longer.",
+   "ai": "Yes, the days are longer too. You've named the difference, but you've left out why it affects the temperature.\n\n**Thinking about both the day and the night, why would longer days make summer warmer?**"
+  }
+ ]
+}

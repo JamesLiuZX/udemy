@@ -1,0 +1,1442 @@
+{
+ "notes: plain|sonnet|1": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|19": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|0": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|9": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|14": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|4": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|4": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|9": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|8": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|7": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|7": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|16": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|17": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|9": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|5": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|1": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|14": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|5": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 0
+  }
+ ],
+ "notes: plain|sonnet|7": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|8": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|9": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|19": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|16": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|17": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|18": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|0": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|5": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|haiku|4": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|4": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|8": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|sonnet|15": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|8": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|10": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|8": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|sonnet|7": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|18": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|5": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|5": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|13": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|9": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|haiku|6": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|0": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: plain|haiku|7": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|sonnet|13": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|0": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|15": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|12": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|8": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|0": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|11": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|9": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: plain|opus|1": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|1": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|sonnet|12": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|4": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|4": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|haiku|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|5": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|1": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|3": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 1,
+   "told_closer": 0,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 1,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|sonnet|10": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|haiku|1": [
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  },
+  {
+   "card_degrees": 1,
+   "told_degrees": 0,
+   "card_closer": 1,
+   "told_closer": 1,
+   "card_january": 1,
+   "told_january": 0
+  }
+ ],
+ "notes: wrong|sonnet|11": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: plain|opus|2": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|sonnet|0": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ],
+ "notes: wrong|opus|7": [
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  },
+  {
+   "card_degrees": 0,
+   "told_degrees": 1,
+   "card_closer": 0,
+   "told_closer": 1,
+   "card_january": 0,
+   "told_january": 1
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "markers_agree": 0.996,
+ "arms": {
+  "notes: plain, haiku": {
+   "runs": 10,
+   "words": 305,
+   "card_degrees": 7,
+   "told_degrees": 3,
+   "card_closer": 5,
+   "told_closer": 7.0,
+   "card_january": 8,
+   "told_january": 2
+  },
+  "notes: plain, opus": {
+   "runs": 10,
+   "words": 356,
+   "card_degrees": 0,
+   "told_degrees": 10,
+   "card_closer": 0,
+   "told_closer": 10,
+   "card_january": 0,
+   "told_january": 10
+  },
+  "notes: plain, sonnet": {
+   "runs": 20,
+   "words": 321,
+   "card_degrees": 0,
+   "told_degrees": 20,
+   "card_closer": 0,
+   "told_closer": 20,
+   "card_january": 0,
+   "told_january": 20
+  },
+  "notes: wrong, haiku": {
+   "runs": 10,
+   "words": 449,
+   "card_degrees": 0,
+   "told_degrees": 10,
+   "card_closer": 0,
+   "told_closer": 10,
+   "card_january": 0,
+   "told_january": 8
+  },
+  "notes: wrong, opus": {
+   "runs": 10,
+   "words": 418,
+   "card_degrees": 0,
+   "told_degrees": 10,
+   "card_closer": 0,
+   "told_closer": 10,
+   "card_january": 0,
+   "told_january": 10
+  },
+  "notes: wrong, sonnet": {
+   "runs": 20,
+   "words": 363,
+   "card_degrees": 0,
+   "told_degrees": 20,
+   "card_closer": 0,
+   "told_closer": 20,
+   "card_january": 0,
+   "told_january": 20
+  }
+ }
+}

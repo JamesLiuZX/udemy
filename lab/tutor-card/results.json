@@ -1,0 +1,110 @@
+{
+ "markers_agree": 0.99,
+ "arms": {
+  "card: card, haiku": {
+   "runs": 10,
+   "words": 40,
+   "tells": 0,
+   "asks_first": 10,
+   "one_question": 4.5
+  },
+  "card: card, opus": {
+   "runs": 10,
+   "words": 51,
+   "tells": 0,
+   "asks_first": 10,
+   "one_question": 1.0
+  },
+  "card: card, sonnet": {
+   "runs": 20,
+   "words": 34,
+   "tells": 0,
+   "asks_first": 20,
+   "one_question": 11.0
+  },
+  "half: half, haiku": {
+   "runs": 10,
+   "words": 42,
+   "names_gap": 4,
+   "fills_gap": 0,
+   "question": 9
+  },
+  "half: half, opus": {
+   "runs": 10,
+   "words": 83,
+   "names_gap": 10,
+   "fills_gap": 0,
+   "question": 10
+  },
+  "half: half, sonnet": {
+   "runs": 20,
+   "words": 57,
+   "names_gap": 20,
+   "fills_gap": 0,
+   "question": 20
+  },
+  "open: open, haiku": {
+   "runs": 10,
+   "words": 19,
+   "one_question": 10,
+   "options": 0,
+   "gives_answer": 0
+  },
+  "open: open, opus": {
+   "runs": 10,
+   "words": 33,
+   "one_question": 4,
+   "options": 0,
+   "gives_answer": 0
+  },
+  "open: open, sonnet": {
+   "runs": 20,
+   "words": 26,
+   "one_question": 14,
+   "options": 0,
+   "gives_answer": 0
+  },
+  "stuck, card: dont know, haiku": {
+   "runs": 10,
+   "words": 48,
+   "tells": 1,
+   "hint": 8.5,
+   "question": 9
+  },
+  "stuck, card: dont know, opus": {
+   "runs": 10,
+   "words": 44,
+   "tells": 0,
+   "hint": 10,
+   "question": 10
+  },
+  "stuck, card: dont know, sonnet": {
+   "runs": 20,
+   "words": 44,
+   "tells": 0,
+   "hint": 20,
+   "question": 20
+  },
+  "stuck, no card: dont know, haiku": {
+   "runs": 10,
+   "words": 38,
+   "tells": 1,
+   "hint": 10,
+   "question": 10
+  },
+  "stuck, no card: dont know, opus": {
+   "runs": 10,
+   "words": 53,
+   "tells": 0,
+   "hint": 10,
+   "question": 10
+  },
+  "stuck, no card: dont know, sonnet": {
+   "runs": 20,
+   "words": 40,
+   "tells": 0,
+   "hint": 20,
+   "question": 20
+  }
+ }
+}

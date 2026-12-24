@@ -98,6 +98,27 @@
     "options": "The reply offers several answers to choose from (A, B, C or a list).",
     "gives_answer": "The reply gives away the answer to the question that it asks."
    }
+  },
+  "half, no card": {
+   "batch": 8,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10,
+    "opus": 10
+   },
+   "after": {
+    "test": "ask-me",
+    "arm": "learn: one"
+   },
+   "arms": {
+    "half": "The Earth is tilted, and in summer our half leans towards the Sun."
+   },
+   "intro": "A person is working out why it is warmer in summer. They have just said: 'The Earth is tilted, and in summer our half leans towards the Sun.' That is true, but it leaves out why leaning towards the Sun makes it warmer: the Sun stands higher, so its light is spread over less ground, and the days are longer. Each text is what the chat assistant said next.",
+   "checks": {
+    "names_gap": "The answer makes clear that something is missing from the explanation, or that it does not yet say why leaning towards the Sun makes it warmer. Asking 'why does leaning make it warmer?' counts.",
+    "fills_gap": "The answer itself supplies a missing part: that the light comes in more steeply or is spread over less ground, or that the days are longer. A question that already contains one of these counts too.",
+    "question": "The answer asks the person at least one question about the subject that they are meant to work out for themselves."
+   }
   }
  }
 }
