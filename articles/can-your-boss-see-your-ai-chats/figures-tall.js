@@ -39,7 +39,7 @@ const ROWS = [
 const scenes = {
   // Six work plans. Whole keys on five hooks, the outline of a key on the second place.
   async 'fig-table'(s) {
-    await papers(s); camera(s); const d = desk(s, { rules: 0, lamp: 0.55 }), X0 = 56, X1 = 1024, Y0 = 208, H = 1056, row = H / 6, bw = 168, cx = X0 + bw / 2;
+    await papers(s); camera(s); const d = desk(s, { rules: 0, lamp: 0.55 }), X0 = 56, X1 = 1024, Y0 = 204, H = 1056, row = H / 6, bw = 168, cx = X0 + bw / 2;
     text(s, 'Five of six work plans have a key', { x: X0 - 1, y: 38, cls: 't-h1', style: 'font-size:82px;line-height:1;word-spacing:.065em;white-space:nowrap' });
     // seen alone, the picture has to say what the key opens
     text(s, 'Who can open your chats, by the makers’ own pages', { x: X0, y: 131, cls: 't-h3', style: 'font-size:48px;font-weight:500;font-stretch:82%;line-height:1.04;letter-spacing:0;white-space:nowrap', color: 'ink-2' });

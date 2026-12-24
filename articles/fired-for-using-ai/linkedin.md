@@ -4,11 +4,11 @@ One was a legal officer in Beijing, the other a sales director in Moscow. Both h
 
 One has her job back.
 
-We put eight cases side by side, from Beijing to Curaçao, about people who were fired after using AI. Four workers won. Four lost.
+We put eight cases side by side, from Beijing to Curaçao, about people who were fired after using AI. Four workers won. Four lost. Then we found seven more, in Spain and Brazil, and only one of those workers won.
 
-Nobody lost only for using AI. Those who lost had also mailed company files to a private address, claimed travel that was not theirs to claim, or kept a quarrel going.
+Nobody lost only for using AI. Those who lost had also, for example, mailed company files to a private address, claimed travel that was not theirs to claim, or kept a quarrel going.
 
-In the four that the workers won, the firm could not show a clear rule or a proper warning.
+In the first four that the workers won, the firm could not show a clear rule or a proper warning.
 
 So try this on your own firm. Has anybody ever told you:
 
@@ -22,4 +22,4 @@ One warning. A missing rule helps less than you hope. Common sense still counts,
 
 How many of the three could you answer?
 
-(The full piece, with all eight cases, the sources and a list to copy, is in the first comment. It is not legal advice.)
+(The full piece, with all the cases, the sources and a list to copy, is in the first comment. It is not legal advice.)

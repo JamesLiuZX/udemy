@@ -27,15 +27,15 @@ export default film({ theme: 'swiss', ground: { 'fig-cases': PAPER, 'fig-twins':
       ['Sydney*: at least 17 emails to managers', 'He kept refusing to accept the findings.'],
     ], all = [...won, ...lost], S = { bold: squeeze(all.map(q => q[0]), W, 46, { wt: 780 }), plain: squeeze(all.map(q => q[1]), W, 44, { wt: 480 }) };
 
-    headline(s, 'Eight fired after using AI.', L, 36, W, 52); headline(s, 'Four won.', L, 118, undefined, 84, { S: 109 });
+    headline(s, 'Eight fired after using AI.', L, 36, W, 52); headline(s, 'What decided it?', L, 118, undefined, 84, { S: 109 });
     verdict(g, 230, 520, BLUE, 'The worker won', won, S); verdict(g, 750, 520, DARK, 'The employer won', lost, S);
-    line(g, '* From news reports. We read the other six.', L, 1325, 44);
+    { const f = '* From news reports. Found later: seven more, one won.'; line(g, f, L, 1325, 44, { S: squeeze([f], W, 44) }); }
   },
 
   // ---------------------------------------------------------------- one road that forks: right under the first question that has two answers.
   // Up to there a question stands once, for both. After the fork every road carries its own.
   'fig-twins'(s) {
-    const g = sheet(s), R = MID + 40, COL = 1080 - L - R, Y0 = 142, FORK = 734, END = 1266;
+    const g = sheet(s), R = MID + 40, COL = 1080 - L - R, Y0 = 142, FORK = 738, END = 1266;
     const rows = [
       ['Signed secrecy papers?', 'yes', 'yes'], ['Work data in an outside AI?', 'yes', 'yes'], ['A rule that named AI?', 'none known', 'none known'],
       ['Managers had recommended it?', 'yes', 'not mentioned'], ['Shown to be secret?', 'no', 'yes, a signed list'], ['Other leaks?', 'none mentioned', 'two'],
@@ -45,7 +45,7 @@ export default film({ theme: 'swiss', ground: { 'fig-cases': PAPER, 'fig-twins':
     headline(s, 'Two uploads, two endings', L, 46, W, 62);
     for (const [x, name] of [[L, 'Beijing'], [R, 'Moscow']]) line(g, name, x - 4, Y0 + 88, 76, { wt: 800, S: 104 });
     rows.forEach(([q, a, b], i) => {
-      const ask = i < 3 ? Y0 + 162 + i * 134 : i === 3 ? FORK - 22 : FORK + 146 + (i - 4) * 132, say = i === 3 ? FORK + 73 : ask + 59, on = [i > 3 ? PAPER : INK, i > 2 ? PAPER : INK];
+      const ask = i < 3 ? Y0 + 162 + i * 134 : i === 3 ? FORK - 26 : FORK + 146 + (i - 4) * 132, say = i === 3 ? FORK + 73 : ask + 59, on = [i > 3 ? PAPER : INK, i > 2 ? PAPER : INK];
       for (const x of i > 3 ? [L, R] : [L]) line(g, q, x, ask, 46, { wt: 500, S: 100, fill: on[0] });
       line(g, a, L, say, 62, { wt: 800, S, fill: on[1] }); line(g, b, R, say, 62, { wt: 800, S, fill: on[1] });
     });

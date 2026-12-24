@@ -76,7 +76,7 @@ All in file 15, section 6: to your employer (6.2), seven questions for one hour 
 - [ ] **Who owns your tokenised stock:** we read one prospectus out of 73.
 - [ ] **Your AI agrees with you:** some findings were made after the test was planned. The notes say which. Decide whether to publish the raw answers.
 - [ ] **Can your boss see your AI chats:** open the four OpenAI pages again on the day. A lawyer reads the part on law.
-- [ ] **Fired for using AI:** open the Sydney appeal, [2026] FWCFB 159, by hand. It could change "four won, four lost". The translations are ours.
+- [ ] **Fired for using AI:** open the Sydney appeal, [2026] FWCFB 159, by hand. Trade press says that he was refused on 2 July 2026. The translations are ours, from five languages.
 - [ ] **The one-page pay rise:** goes out in January or February, when people ask.
 - [ ] **Two indexes, the same top ten:** MSCI asks for written permission to show its weights. We show names and totals only.
 

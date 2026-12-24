@@ -113,7 +113,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A3** | You bought a tokenised stock. What do you own? | Crypto | Four boxes, five terms of service, read at source | F2 |
 | **A4** | Don't tell your AI what you're hoping for | AI | Six decisions, told by both sides, 180 runs | C1, section 3 |
 | **A5** | Can your boss see your AI chats? | AI and work | One table, eight products, from the vendors' own pages | C1, section 10 |
-| **A6** | Fired for using AI: what eight cases show | AI and work | Eight rulings, read at the courts' own pages, side by side | Reserve film |
+| **A6** | Fired for using AI: what 15 cases show | AI and work | 15 rulings on people fired after using AI: eight read closely, six of them in the courts' own files, and seven in short | Reserve film |
 | **A7** | Same person, same interview: 90 points or 36 | Career | Eleven interview answers, marked 360 times | F3 |
 | **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |

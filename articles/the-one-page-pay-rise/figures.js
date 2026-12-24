@@ -7,11 +7,11 @@ import * as A from 'kit/looks/ledger-art.js';
 
 // One accent: the bigger rise. In fig-pot and fig-questions that is Robin, in fig-move the people who changed jobs. All the rest is white paper, grey and ink.
 // The ground is the yellow of a writing pad: the other article in this look (can-your-boss-see-your-ai-chats) has the pale green desk.
-export const RED = '#e5492b', GREY = '#918b77', INK = '#17191b', SOFT = '#4b4534', GROUND = '#efdf9f';
+export const RED = '#e5492b', GREY = '#92938f', INK = '#17191b', SOFT = '#46443a', GROUND = '#fff0ae';
 /** A bare desk for a still picture: no rules, no lamp, so nothing on it is a gradient. */
 export async function table(s) { await papers(s); camera(s); return desk(s, { ground: GROUND, rules: 0, lamp: 0 }); }
 /** Headline in wood type, as large as the width allows. y is the top of the capitals. Word by word: the face is so narrow that its own spaces close up. gap: between two words, in em. */
-export const head = (d, str, x, y, w, most, gap = 0.25) => {
+export const head = (d, str, x, y, w, most, gap = 0.21) => {
   const all = str.split(' '), em = all.map(q => A.measure(q, { size: 100 }).w / 100), size = Math.min(most, Math.floor(w / (em.reduce((a, b) => a + b) + gap * (all.length - 1)))); let at = x;
   all.forEach((q, i) => { const p = A.press(q, { size, k: 2, wear: 0.02, edge: 0.35, mottle: 0.1, seed: 3 + i }); d.add(p, { x: at - 10, y: y - 10 - (p.asc - 0.688 * size), px: 0, py: 0, blend: 'multiply' }); at += (em[i] + gap) * size; });
 };
@@ -29,7 +29,7 @@ const PACKET = { w: 106, h: 92, step: 126, slip: 82, k: 0.108 };              //
 const EVEN = 1260, ROBIN = 3000, EACH = (12600 - ROBIN) / 9;                   // the share each of the nine gives up, EVEN - EACH, is one slice on Robin's slip
 /** An envelope with money in it. x: its left edge, y: its mouth, from which the money is measured. */
 function packet(d, x, y, money, hot, i) {
-  const { w, h, slip, k } = PACKET, m = money * k, c = hot ? { back: '#a53216', slip: RED, body: '#cf3d20', side: 'rgba(95,22,6,.20)', seam: '#8d2a12' } : { back: '#d3cab0', slip: GREY, body: '#fdfcf7', side: 'rgba(70,58,20,.08)', seam: '#bdb69f' }, at = { px: 0, py: 0 };
+  const { w, h, slip, k } = PACKET, m = money * k, c = hot ? { back: '#a53216', slip: RED, body: '#cf3d20', side: 'rgba(95,22,6,.20)', seam: '#8d2a12' } : { back: '#d8d5ca', slip: GREY, body: '#fefdf9', side: 'rgba(50,46,30,.08)', seam: '#bebbb0' }, at = { px: 0, py: 0 };
   d.add(A.sheet(`pot-back|${hot}`, w, h + 9, { stock: c.back, k: 2, curl: 0, seed: 3 }), { x, y: y - 9, ...at });
   d.add(A.sheet(`pot-slip|${money}|${i % 3}`, slip, m + 44, { stock: c.slip, k: 2, curl: 0, seed: 5 + i % 3 }, hot ? g => { g.fillStyle = '#8d2a12'; range(1, 10).forEach(n => g.fillRect(0, n * (EVEN - EACH) * k - 1.5, slip, 3)); } : undefined), { x: x + (w - slip) / 2, y: y - m, ...at, dark: 0.55 });
   d.add(A.sheet(`pot-body|${hot}|${i % 3}`, w, h, { stock: c.body, k: 2, curl: 0, seed: 8 + i % 3 }, g => {

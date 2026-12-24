@@ -35,7 +35,7 @@ const place = n => [Math.ceil(n / ROWS), (n - 1) % ROWS + 1];      // filled col
 
 export default film({ theme: 'swiss', ground: { 'fig-asked': PAPER, 'fig-rare': PAPER }, scenes: {
   'fig-asked'(s) {
-    const g = sheet(s), H = 148, top = [262, 524, 786], word = i => top[i] - 24, num = i => top[i] + H / 2 + 35;
+    const g = sheet(s), H = 140, top = [272, 530, 788], word = i => top[i] - 24, num = i => top[i] + H / 2 + 35;
     headline(s, 'He asked about 50,000. He got 7,542.', L, 56, W, 80);
     const bar = (i, a, b, fill) => field(g, L + px(a), top[i], px(b - a), H, fill), say = (i, str) => line(g, str, L, word(i), 72, { wt: 600 });
     const value = (i, str, x, o) => line(g, str, x, num(i), 102, { wt: 800, S: 88, ...o });

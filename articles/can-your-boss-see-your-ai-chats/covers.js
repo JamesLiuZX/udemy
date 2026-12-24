@@ -49,16 +49,16 @@ const at = (cx, cy, rx, ry, deg) => `${(cx + rx * Math.cos(deg * Math.PI / 180))
   round = (x0, y0, x1, y1, r) => `M${x0 + r},${y0} L${x1 - r},${y0} Q${x1},${y0} ${x1},${y0 + r} L${x1},${y1 - r} Q${x1},${y1} ${x1 - r},${y1} L${x0 + r},${y1} Q${x0},${y1} ${x0},${y1 - r} L${x0},${y0 + r} Q${x0},${y0} ${x0 + r},${y0} Z`,
   ellipse = (x, y, rx, ry) => `M${x - rx},${y} A${rx},${ry} 0 1 1 ${x + rx},${y} A${rx},${ry} 0 1 1 ${x - rx},${y} Z`;
 const keyBoard = board(b => {
-  b.cam(0, { x: 1000, y: 400, z: 1, r: 0 }, 0); b.add().felt('M-90,-90 L2090,-90 L2090,890 L-90,890 Z', '#2b70b2', { gap: 88, a: -31, slop: 10 });      // it lies on the company's blue
-  const g = b.add(1000, 372, { r: -4 }), W = 16, GOLD = '#f2b52b', cy = -30;
+  b.cam(0, { x: 1000, y: 400, z: 1, r: 0 }, 0); b.add().mask('M-90,-90 L2090,-90 L2090,890 L-90,890 Z', { c: '#4683bd' }).felt('M-90,-90 L2090,-90 L2090,890 L-90,890 Z', '#2b70b2', { gap: 130, w: 141, a: -31, slop: 8 });      // it lies on the company's blue
+  const g = b.add(1000, 372, { r: -4 }), W = 16, GOLD = '#f2b52b', UNDER = { c: '#f7cb6b' }, cy = -30;
   const bubble = d => { const [rx, ry] = [296 - d, 226 - d]; return `M${at(-440, cy, rx, ry, 100)} A${rx},${ry} 0 1 0 ${at(-440, cy, rx, ry, 135)} Q-648,214 ${-690 + d * 1.6},${276 - d} Q-572,262 ${at(-440, cy, rx, ry, 100)} Z`; }, head = bubble(0),
     shank = `M-70,${cy - 36} L700,${cy - 36} Q742,${cy - 36} 742,${cy} Q742,${cy + 36} 700,${cy + 36} L-70,${cy + 36} Z`, bit = 'M438,6 L438,222 L508,222 L508,156 L546,156 L546,222 L640,222 L640,122 L602,122 L602,78 L640,78 L640,6 Z',
     rings = [round(-160, cy - 88, -108, cy + 88, 20), round(-98, cy - 62, -64, cy + 62, 15), round(662, cy - 56, 698, cy + 56, 15)];
   g.add(24, 34).mask([head, shank, bit, ...rings].join(' '), { c: 'ink', alpha: 0.3 });
-  g.add().mask(bit).felt(bit, GOLD, { a: 90, gap: 27, slop: 4 }).pen(bit, W);
-  g.add().mask(shank).felt(shank, GOLD, { a: 0, gap: 25, slop: 4 }).pen(shank, W).pen(`M-40,${cy + 15} L400,${cy + 14}`, 7).pen(`M450,${cy + 14} L560,${cy + 15}`, 7).pen(`M-36,${cy - 18} L330,${cy - 19}`, 9, { c: 'white' });
-  for (const r of rings) g.add().mask(r).felt(r, GOLD, { a: 90, gap: 22, slop: 3 }).pen(r, W - 2);
-  g.add().mask(head).felt(bubble(9), 'red', { a: -38, gap: 34, inset: 19, slop: 3 }).pen(head, W + 2).pen('M-668,-86 C-646,-156 -590,-204 -512,-222', 15, { c: 'white' }).pen('M-684,-22 C-685,-34 -684,-44 -682,-52', 15, { c: 'white' });
+  g.add().mask(bit, UNDER).felt(bit, GOLD, { a: 90, gap: 27, slop: 4 }).pen(bit, W);
+  g.add().mask(shank, UNDER).felt(shank, GOLD, { a: 0, gap: 25, slop: 4 }).pen(shank, W).pen(`M-40,${cy + 15} L400,${cy + 14}`, 7).pen(`M450,${cy + 14} L560,${cy + 15}`, 7).pen(`M-36,${cy - 18} L330,${cy - 19}`, 9, { c: 'white' });
+  for (const r of rings) g.add().mask(r, UNDER).felt(r, GOLD, { a: 90, gap: 22, slop: 3 }).pen(r, W - 2);
+  g.add().mask(head, { c: '#e4795f' }).felt(bubble(9), 'red', { a: -38, gap: 34, inset: 19, slop: 3 }).pen(head, W + 2).pen('M-668,-86 C-646,-156 -590,-204 -512,-222', 15, { c: 'white' }).pen('M-684,-22 C-685,-34 -684,-44 -682,-52', 15, { c: 'white' });
   for (const x of [-568, -440, -312]) g.add().mask(ellipse(x, cy, 38, 38), { c: 'white' }).pen(ellipse(x, cy, 38, 38), 12);
 }, { dots: 0, drift: 0 });
 

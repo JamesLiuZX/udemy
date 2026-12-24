@@ -1,18 +1,18 @@
 ---
-title: "Fired for using AI: what eight cases show"
+title: "Fired for using AI: what 15 cases show"
 titles:
-  - "Eight people were fired after using AI. Four won"
+  - "15 people were fired after using AI. Five won"
   - "Did anybody at work ever tell you the AI rules?"
   - "We searched 2,449 rulings for people fired for using AI"
-dek: "Four won, four lost, and nobody lost only for using AI. What decided each case, three questions for your own firm, and a list to copy."
+dek: "Five won, ten lost, and nobody lost only for using AI. What decided the cases, three questions for your own firm, and a list to copy."
 lane: ai at work
 shape: case
 verified: false
 cover: cover-box
 covers: [cover-plane, cover-rulebook]
-teaser: "Two women put company data into an AI tool. One worked in Beijing, one in Moscow. Both had signed secrecy papers. Both were fired. One has her job back. In a few hours: eight cases side by side, and what decided them."
+teaser: "Two women put company data into an AI tool. One worked in Beijing, one in Moscow. Both had signed secrecy papers. Both were fired. One has her job back. In a few hours: 15 cases, and what decided them."
 quotes:
-  - {kind: proof, picture: fig-cases, text: "We found eight people who were fired after using AI, and fought it. Four of them won. Only one of the eight was fired for the AI alone, and she got her job back."}
+  - {kind: proof, picture: fig-cases, text: "We know of 15 people who were fired after using AI, and fought it. Five won. The ten who lost had all done something else as well. These are the eight cases that we read most closely."}
   - {kind: idea, picture: fig-twins, text: "Treat a chatbot that your firm has not approved as somebody outside the firm. If you would not email the page to a stranger, do not paste it."}
   - {kind: news, text: "7 December 2026: a Dutch appeal court awards 45,000 euros, before tax, to a man fired eight days after he showed colleagues an AI tool with company papers in it. His director was in the room. The firm had other complaints too. It had not made its rules clear enough."}
   - {kind: limit, picture: fig-rare, text: "How often does this reach a judge? We searched 2,449 employment rulings from 2025 and 2026 in the Dutch courts' database. In seven, about five people, an employer held the use of an AI tool against somebody it had fired. A quiet settlement leaves no trace there."}
@@ -42,6 +42,11 @@ sources:
   S22: {what: "European Central Bank, euro reference rates, 23 December 2026 (7.1575 yuan to the euro)", url: "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html", accessed: 2026-12-23}
   S23: {what: "Bank of Russia, official rates for 24 December 2026 (88.0125 roubles to the euro)", url: "https://www.cbr.ru/eng/currency_base/daily/", accessed: 2026-12-23}
   S24: {what: "OpenAI, Introducing ChatGPT, 30 November 2022", url: "https://openai.com/index/chatgpt/", accessed: 2026-12-23}
+  S25: {what: "ADSLZone (a Spanish technology site) on the ruling of the high court of Castilla y León of 25 May 2026, published 30 November 2026 (in Spanish)", url: "https://www.adslzone.net/noticias/ia/justicia-despido-usar-chatgpt-trabajo-sin-permiso/", accessed: 2026-12-24}
+  S26: {what: "g1 (a Brazilian news site) on four dismissals with ChatGPT at their centre, 12 December 2026 (in Portuguese)", url: "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/12/conversas-com-chatgpt-viram-provas-em-processos-trabalhistas-e-ajudam-a-manter-demissoes-por-justa-causa.ghtml", accessed: 2026-12-24}
+  S27: {what: "g1 on the first ruling in the case of the changed medical note, 12 December 2026 (in Portuguese)", url: "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/empresa-acessa-conversas-pessoais-de-funcionaria-gravida-no-chatgpt-e-a-demite-por-justa-causa-justica-mantem-decisao.ghtml", accessed: 2026-12-24}
+  S28: {what: "Labour court of Brasília, first ruling of 30 July 2026, with the names removed (in Portuguese)", url: "https://arq.migalhas.com.br/arquivos/2026/8/4D8C4684057908_GerentequeusavaChatGPTparaburl.pdf", accessed: 2026-12-24}
+  S29: {what: "OnNotice (Australian trade press): permission to appeal refused in the Sydney case, decision of 2 July 2026", url: "https://onnotice.com.au/news/fair-work-commission-full-bench-refuses-former-fujifilm-worker-permission-to-appeal-unfair-dismissal-decision/", accessed: 2026-12-24}
 ---
 
 In July 2024, a legal officer in Beijing [put a table from work into an AI tool](S1), to get some slides done faster. The next year, a sales director in Moscow [put her firm's sales reports into DeepSeek](S2), a Chinese chatbot.
@@ -50,15 +55,15 @@ Both had signed secrecy papers. Both were fired.
 
 One has her job back. The other lost, and that ruling [has been in force since 14 August 2026](S3).
 
-What made the difference? We looked for people who were fired after using AI, in [2,449 employment rulings from the Dutch courts' database](S18) and in court files and news reports from elsewhere. We found eight.
+What made the difference? We looked for people who were fired after using AI, in [2,449 employment rulings from the Dutch courts' database](S18) and in court files and news reports from elsewhere. We found eight, and then seven more.
 
-You get what decided each case, three questions for your own firm, and a list to copy. You do not get legal advice.
+You get what decided each of the eight, the other seven in short, three questions for your own firm, and a list to copy. You do not get legal advice.
 
 ## Nobody lost only for using AI
 
 ![Eight people who were fired after using AI, and what decided each case.](fig-cases)
 
-Four workers won and four lost. Those who lost had all done something else as well. They had mailed company files to a private address, claimed travel that was not theirs to claim, or kept a quarrel going.
+Of these eight, four won and four lost. Those who lost had all done something else as well. They had mailed company files to a private address, claimed travel that was not theirs to claim, or kept a quarrel going.
 
 **Only one of the eight was fired for the AI alone. She got her job back.**
 
@@ -156,6 +161,24 @@ The tribunal upheld that. What counted was **the whole pattern**: he would not a
 
 The firm had never explicitly warned him. That counted in his favour, but not enough.
 
+## Then we found seven more
+
+While we checked these eight, we searched again, in about ten languages. One more case turned up in Spain and six in Brazil. One ruling we read ourselves. The others we know only from news reports.
+
+One of the seven workers won. She was 16, and four months into a job in a shop. She had [used ChatGPT at home](S26) to edit a petition to bring back a colleague who had been sacked. Too hard a punishment, the court said, for somebody so young and so new.
+
+**The nearest anybody came to losing over AI was in Spain.** A programmer [used AI tools for months](S25), against a ban in writing. But he had also broken the firm's security rules and shopped in working hours, and the ruling does not say that the AI alone would have been enough.
+
+In the other five, the chatbot was mostly how it was done, or how it came out:
+
+- A bank's program code, [sent to a private address](S26) and put into ChatGPT.
+- A question about [which illnesses bring the most days off](S26).
+- [A medical note](S27) with a new date and time.
+- [A doctored photo](S28) of a burger order that had gone out incomplete.
+- A seminar that a secretary [would rather have summed up](S26), after late mornings, absences and deleted files.
+
+So we count five who won and ten who lost. **Those are not your odds.** The count depends on which courts anybody can search.
+
 ## One question turns up in all eight
 
 **Could this person have known?**
@@ -222,7 +245,7 @@ SEVEN CHECKS FOR USING AI AT WORK
 
 The last line comes from another Dutch ruling, in Utrecht, on 24 February 2026. A man's lawyer told the judge that the 50,000 euros he wanted [had been named by ChatGPT](S9). It was not clear from which facts, the judge wrote. For that part he got 5,000.
 
-## What eight cases cannot tell you
+## What these cases cannot tell you
 
 **How often this happens.** In seven of the [2,449 Dutch rulings](S18), by our count, an employer held the use of an AI tool against somebody it had fired. That is five people. The courts [do not publish every ruling](S21), and a quiet settlement leaves no trace at all.
 
@@ -234,13 +257,13 @@ The last line comes from another Dutch ruling, in Utrecht, on 24 February 2026. 
 
 **What would happen where you live.** In every American state except Montana, an employer can end a job [at any time, for any reason that is not illegal](S19). A signed contract, a union agreement or a public job can change that. "Nobody told me" may not help there.
 
-**How it ends.** Leeuwarden [can still go to the highest court](S6). The man in Sydney appealed, a search result says. We could not open that decision.
+**How it ends.** Leeuwarden [can still go to the highest court](S6). The man in Sydney asked to appeal, and trade press reports say that [he was refused on 2 July 2026](S29).
 
-The pattern is our own reading, and Tilburg fits it least: the wording of a letter decided that one. A ninth ruling could spoil it.
+The pattern is our own reading, and Tilburg fits it least: the wording of a letter decided that one. The next ruling could spoil it.
 
 ## Question three applies to us too
 
-We used one. Claude searched the database, read the rulings and helped with the draft. The translations from Dutch, Russian and Chinese are Claude's, and no native speaker has checked them. Every source was opened in December 2026.
+We used one. Claude searched the database, read the rulings and helped with the draft. The translations from Dutch, Russian, Chinese, Spanish and Portuguese are Claude's, and no native speaker has checked them. Every source was opened in December 2026.
 
 We left out the names of people and firms.
 
