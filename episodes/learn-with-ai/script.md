@@ -2,9 +2,9 @@
 id: learn-with-ai
 title: "How to Learn Anything With AI: 3 Lines and an Orange"
 titles:
+  - "How to Learn Anything With Claude: A Guide, Explained With an Orange"
   - "How to Learn Anything With AI: 3 Lines and an Orange"
-  - "How to Learn Anything With AI (Don't Let It Answer)"
-  - "48% Better, Then 17% Worse: How to Learn With AI"
+  - "48% Better, Then 17% Worse: Learning With AI, Explained"
 promise: "After this you will be able to explain the seasons to anybody, and you will have three lines that make an AI ask you instead of telling you."
 verified: false
 reads: [sydney, hole, open, again]
@@ -198,7 +198,7 @@ Steeper light, and more hours of it. [pause 0.35] That's summer. [pause 0.3] It 
 ## week {lead: 0.4, tail: 0.6}
 Now you know it. [pause 0.3] Or it feels that way. And in a week?
 
-In one experiment, students learned forty words of Swahili. Mashua: boat. Some kept testing themselves on every word. Others dropped a word from the tests as soon as they knew it. That day, nearly everybody had all forty.
+In one experiment, students learned forty words of Swahili. {Mashua|[Mashua](/mɑʃˈuɑ/)}: boat. Some kept testing themselves on every word. Others dropped a word from the tests as soon as they knew it. That day, nearly everybody had all forty.
 
 A week later, the first lot still knew about thirty-two. [pause 0.3] The others, about fourteen. And what had both of them expected? The same: about half. [pause 0.3] They couldn't feel the difference.
 

@@ -53,7 +53,7 @@ films:
     video: episodes/fifty-coins/build/fifty-coins.mp4
     poster: 26
     thumbs: [episodes/fifty-coins/build/thumbs/thumb-suit.png, episodes/fifty-coins/build/thumbs/thumb-jar.png, episodes/fifty-coins/build/thumbs/thumb-line.png]
-    when: "Week of 11 January, once it is cleared"
+    when: "Week of 18 January, once it is cleared"
     made: "Real 3D, rendered frame by frame. The coin test is our own: fifty coins, two years, then 2,000 repeats."
   - id: ai-interview
     lane: "Career"
@@ -120,7 +120,7 @@ articles: [fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who
 todo:
   - {what: "Get the first article out", why: "Read “Eight hidden mistakes” on this page. Then tell Claude the name you publish under, an address for corrections, and that you stand behind it. Text and pictures are ready to paste. It needs no recording and no letter.", when: "Any day", time: "15 minutes"}
   - {what: "Make the udemy repository private", why: "Anybody can read it today, and the course you want to sell is in it. On GitHub: Settings, General, Danger Zone.", when: "This week", time: "1 minute"}
-  - {what: "Send the one letter", why: "It asks about AI at work and about investing in two parts, so the first part can be answered at once. The letter and the list of titles are ready.", when: "Before 11 January", time: "10 minutes"}
-  - {what: "Decide whether you record yourself", why: "The computer voice stays for AI at work. Views on money under your name should come in your own voice. It is also the biggest gain in quality that is left.", when: "Before the film on index funds, 11 January", time: "30 minutes a film"}
+  - {what: "Send the one letter", why: "It asks about AI at work and about investing in two parts, so the first part can be answered at once. The letter and the list of titles are ready.", when: "Before 18 January", time: "10 minutes"}
+  - {what: "Decide whether you record yourself", why: "The computer voice stays for AI at work. Views on money under your name should come in your own voice. It is also the biggest gain in quality that is left.", when: "Before the film on index funds, 18 January", time: "30 minutes a film"}
   - {what: "Read and sign each script", why: "Udemy turns away courses with no teacher in them. No person has read these yet.", when: "Before each piece", time: "10 minutes a script"}
   - {what: "Put on headphones once", why: "The sound was measured. Nobody has heard it.", when: "Before the first film", time: "10 minutes"}

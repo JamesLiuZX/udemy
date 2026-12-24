@@ -315,6 +315,10 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 - **Give one job the right of way** with `echo -12 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here.
 - **The same frame twice must be the same picture.** `node studio/tools/twice.mjs episodes/<slug>` draws frames in two different orders and compares them. It has to report
   0 different. Scenes are mounted, removed and mounted again: keep nothing in module variables, ask `s.root`.
+- **Which finished videos are out of date?** When the kit has changed since a video was rendered, `python3 studio/tools/stale.py <folder>` draws its frames again, compares them with the
+  finished file and names the scenes that differ, with the `--redo` command for only those. In the first five lectures and the promo it named 5 of 56 scenes.
+- **Watch it by machine first.** `python3 studio/tools/watch.py <folders or videos>` checks what makes a video look broken: a frame off its time, a sound longer than the picture, the wrong
+  loudness, a board that stands empty. It can't tell you whether a film is good. That takes a person with headphones.
 - **What a frame costs** (processor time, 24 December 2026): a lecture about 170 ms, a printed look with grain about 290 ms. With four free cores a lecture of three and a half minutes
   takes about five minutes, a film of ten minutes about half an hour. Reading the pixels straight out of the canvas instead of photographing the page gave the same picture, bit for bit: a third
   cheaper for the printed look, no gain for lectures. It isn't built in.

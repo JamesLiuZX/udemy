@@ -363,6 +363,8 @@ courses/<slug>/pictures/<id>.yaml Extra pictures for such a lecture, written as 
 .claude/workflows/studio-*.js     The same with many helpers: script check, film, lectures, articles
 studio/gallery/                   The page on which James compares versions and picks
 studio/tools/kit.py               One numbered folder and zip per piece for the day of release; dates and clearances in studio/release.yaml
+studio/tools/watch.py             Finished videos, checked by machine: clock, sound, loudness, empty moments
+studio/tools/stale.py             Which scenes of a finished video look different with today's kit, and how to redo only those
 studio/classroom/                 The course as a learner meets it, with a sign-off and a note beside each piece (studio/tools/classroom.py)
 studio/kit/footage.js             Pieces of finished films, or a person's own phone video, inside a scene (studio/tools/footage.py)
 episodes/trailer/                 One minute about the channel, cut from the films; last to be rendered
@@ -399,16 +401,15 @@ Chromium on purpose, so there is no dependency tree to rot.
 
 **The studio, as of 2026-12-24.** The state of every film, lecture and article is in
 `docs/21-content-slate.md`; keep that file current and this paragraph short. There are
-five films in draft voices, a one-minute trailer cut from them, six vertical clips, ten
-articles with pictures, two PowerPoint talks, and one old lecture remade
-(`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of a two-hour first
-edition are written and recorded, with quizzes, assignments and the upload sheet; the
-drawing is being finished section by section. Two more courses are planned
+five films in draft voices and a sixth being drawn (`episodes/learn-with-ai`), a one-minute
+trailer cut from them, six vertical clips, ten articles with pictures, two PowerPoint talks,
+and one old lecture remade (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of
+a two-hour first edition are written, recorded and drawn, with quizzes, assignments and the
+upload sheet. Two more courses are planned
 (`courses/investing-research`, `courses/digital-money`), each with its first lecture drawn.
 Behind all of it stand 32 tests of our own (`lab/README.md`). Nothing is published.
 
 Finished videos are not in git: render them with `python3 studio/tools/make.py <folder>`.
-To see which lecture still has no pictures: `ls courses/claude-at-work/lectures/*/scenes.js`.
 Next: James's answers in `docs/23-decisions-for-james.md`.
 
 **The three older courses.** As of 2026-10-20 everything is on `main`. Three courses are fully written,

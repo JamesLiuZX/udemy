@@ -47,6 +47,7 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F3** | **AI interviews, scored** | A scorecard | One story told nine ways and a second one twice, marked 360 times | 10:41 | Finished, in a draft voice. Not before 1 January 2027 |
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:43 | Finished, in draft voices |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
+| **F6** | **How to learn anything with AI** | An orange on a skewer | Four tests of our own: just asked, the AI told us everything 40 times out of 40; with three lines, never. And 60 quizzes, counted | 9:00 | Recorded, being drawn. Needs no clearance |
 
 **The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (48 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (52 seconds, from all five films, once the money films are cleared).
 
@@ -64,6 +65,7 @@ YouTube lets a channel test three titles or thumbnails against each other, once 
 | F3 | How to Answer an AI Interview in 2027: Full Guide (Tested 360 Times) · 2 | Same Person, Same Job, 90 or 36: AI Interviews Explained · 1 | AI Interviews Explained: 11 Answers, Scored 360 Times · 1 |
 | F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude at Work: 4 Office Jobs, 200 Tests, Misses Included · 1 |
 | F5 | Claude + Interactive Brokers Tutorial for Beginners: What You Sign, Explained · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 2 |
+| F6 | How to Learn Anything With Claude: A Guide, Explained With an Orange · 3 | How to Learn Anything With AI: 3 Lines and an Orange · 0 | 48% Better, Then 17% Worse: Learning With AI, Explained · 2 |
 
 The policy check (file 15, section 2.3) changed six of these: no "only", no "almost everyone", no "Claude for Work", because that is the name of a product, and nobody else's name in front of our scores.
 
@@ -78,6 +80,7 @@ The policy check (file 15, section 2.3) changed six of these: no "only", no "alm
 | F3 | The same person, the same job. One answer scores ninety. One scores thirty-six | Two answers side by side, the needle drops |
 | F4 | Twenty messages, eight fifty in the morning, thirty minutes | The inbox, and the one that cannot wait |
 | F5 | "Two official sentences about the same product. One says the AI never sends an order. The other says it can trade without asking." | Two pages, one line lit on each |
+| F6 | "Why is it warmer in summer than in winter? Say it out loud. Nobody's listening." | An orange rolls onto a kitchen table, the question writes itself, and an egg timer gives you three seconds |
 
 ---
 
@@ -94,6 +97,8 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-for-you-only` | The AI kept the secret out of the list. Then it wrote it underneath. 40 times out of 40 | F4, lecture 1.2 | Finished, in a draft voice |
 | `short-page-nine` | We kept one page of a contract back. The AI's date was three months too late, 60 times out of 60, and it told us last that a page was missing | F4, lectures 7.1 and 7.2 | Finished, in a draft voice |
 | `short-your-boss` | Twenty AI bosses read our page. Twelve stopped at the same three words | Lecture 11.2, article A9 | Finished, in a draft voice |
+| `short-longest-answer` | You know nothing, and you always take the longest answer. You get half of the quiz right | F6, article A11 | Next |
+| `short-warmer` | The question that 21 of 23 people at Harvard got wrong, with five seconds to answer it yourself | F6 | Next |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |
@@ -105,7 +110,7 @@ is the pattern that Udemy's reviewers now decline. Their content is good raw mat
 
 | Order | Course | For | Size | State |
 | --- | --- | --- | --- | --- |
-| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h. **First edition: 33 lectures, two hours** | All 33 scripts of the first edition written, all recorded, practice for every section, upload sheet ready. Pictures in production |
+| **C1** | **Claude at Work: From Messy Request to Finished File** | Any office worker who tried AI, got bland answers, and went back | 12 sections, 63 lectures, about 4 h. **First edition: 33 lectures, two hours** | All 33 lectures of the first edition written, recorded and drawn, practice for every section, upload sheet ready. The last videos are being rendered |
 | **C2** | **Investing Research With Claude: Check It, Then Decide** | Ordinary investors with a broker app | 9 sections, 53 lectures, 5 h | Plan and promo text done, first lecture drawn, practice folder built (33 files) |
 | **C3** | **Digital Money and Tokenisation, Without the Hype** | Bank, finance and tech staff who keep hearing the words | 9 sections, 50 lectures, 5 h | Plan and promo text done, first lecture drawn, practice folder written down |
 | **C4** | **Real Office Work With Microsoft Copilot** | People whose company allows nothing else | 6 sections, 3 h | Idea. It reuses the jobs of C1 |
@@ -144,6 +149,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A8** | Eight hidden mistakes: AI found two, then all eight | AI | Which mistakes it finds, and which it cannot | C1, section 10 |
 | **A9** | The one-page case for your next pay rise | Career | A filled-in page and a blank one | none |
 | **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
+| **A11** | Always take the longest answer | AI and learning | 60 quizzes that an AI wrote, counted: the longest of four answers was right in 51.5% of 600 questions | F6 |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 
@@ -156,13 +162,13 @@ Dates are suggestions. One long piece a week is enough, and a missed week is bet
 | Week of | Film | Article | Why then |
 | --- | --- | --- | --- |
 | 4 January 2027 | F3, interviews | A9, pay rise | People change jobs and talk about pay. Colorado's right to a human review starts on 1 January |
-| 11 January | F1, index funds | A2, coins | New-year money plans |
-| 18 January | none | A5, boss and chats | |
+| 11 January | F6, learn anything | A11, the longest answer | New-year plans to learn something. Both need nobody's permission |
+| 18 January | F1, index funds | A2, coins | New-year money plans. Only when it is cleared, and in James's own voice |
 | 25 January | F4, Claude at work | A8, planted mistakes | The shop window for C1 |
 | 1 February | none | A7, interview scores | |
 | 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
 | 15 February | F2, Apple register | A3, tokenised stock | Only when it is cleared |
-| After that | Reserves | A4, A6, A10 | |
+| After that | Reserves | A4, A5, A6, A10 | A5 (boss and chats) is ready for any week that falls out |
 
 **One calendar with "Would You Let AI ____?"** (the sister site, https://jamesliuzx.github.io/linkedin-operator-notes/). It posts on LinkedIn on Monday, Wednesday and
 Friday at most, and three posts a week are enough for one person's readers. So a piece from here takes one of those days, usually Wednesday, and never adds a fourth. Links go from
