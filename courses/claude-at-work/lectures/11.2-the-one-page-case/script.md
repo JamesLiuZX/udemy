@@ -12,6 +12,7 @@ sources:
   T1: {what: "Our own test, 23 December 2026: an AI plays a finance director who is fair, tired and looking for a reason to say no, and it is asked to quote the one line that it would attack first. It reads an invented email that asks for more pay. One line in it says that AI saves about 6 hours a week. In 10 of 10 replies that is the line it quotes, and all ten ask where the hours went. The words on screen are from the version called usual, reply number 5. One Claude model (Sonnet). A machine playing a finance director is not a finance director", where: "articles/the-one-page-pay-rise/test/runs.jsonl, run.py", accessed: 2026-12-24}
   T2: {what: "The filled-in page for Tolliver Tents: every minute, date and sum on it is an invented example. 16 x 4 + 20 x 4 = 144 minutes = 2.4 hours a month. The complaint (20 by hand, 4 asking, 20 checking) is done by hand again, so it is not in the sum. Our own sum, not on the page: 50 a month for 2.4 hours is about 21 for each hour", where: "courses/claude-at-work/artifacts/src/one-page-case.html", accessed: 2026-12-24}
   T3: {what: "The practice inbox, message 12, Sunday 28 February: a customer has written on Tuesday and on Friday about two deep tracks across the lawn, and nobody has answered", where: "courses/claude-at-work/artifacts/tolliver-tents/2-inbox.txt", accessed: 2026-12-24}
+  T4: {what: "Our own test, 24 December 2026: the filled-in page of this lecture, without the names, and the request that stands on it. Twenty answers from the current Sonnet: 12 quote 'That's put right.' first, 3 the sentence after it, 5 the hours. Then the same page with two dates instead of those words: again 20 of 20 found a line, 11 the promise for the future, 9 the hours a month. The answer on screen is real, word for word: run 4", where: "lab/boss/RESULTS.md, lab/boss/runs.jsonl", accessed: 2026-12-24}
   S1: {what: "Claude's prices: Team plan, 25 US dollars a seat a month when paid monthly, 20 on a yearly plan, before tax, for 2 to 150 people. Two seats for three months: 150", url: "https://claude.com/pricing", accessed: 2026-12-24}
 ---
 
@@ -68,8 +69,11 @@ And move the request to the top. Ines reads on the stairs.
 ## boss {lead: 0.3, tail: 0.9}
 Before she gets it, let the AI play Ines. Take the names out, paste it in, and say: [[say]] "You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?"
 
-Mend that line, do it once more, and stop. You've told it to find something, so it always will.
-> see: the page goes into the chat, and Ines' pencil comes out of the screen and taps on one line. The line is mended. The pencil comes back and taps on the next one. At the third time the laptop is shut on the pencil.
+We tried that on this page, twenty times. Twelve of them stopped at the same three words. [[put]] "That's put right." [pause 0.4] They had a point: it doesn't say when. [[dates]] So now there are two dates in it.
+
+Then we asked twenty more, and not one was happy. They'd all found another line. So mend the first one, and stop. [pause 0.3] You've told it to find something, so it always will.
+> see: the page goes into the chat, and Ines' pencil comes out of the screen. Then one of the real answers, with "That's put right." in it, and the line on the page is struck out and written again, with two dates. Small, beside it: twenty answers, twelve of them lit. Label: real answer, recreated window, Claude Sonnet, 24 December 2026. Then the laptop: the pencil taps on the next line, and on the next, until the lid is shut on it.
+> source: T4
 > made-up data
 
 ## turn {lead: 0.3, tail: 0.8}

@@ -7,6 +7,7 @@ export const meta = {
 // args: { course: 'claude-at-work', lanes: [ [ [ {folder, note}, {folder, note} ], [ ... ] ], [ ... ] ], patterns: ['1.3-...', '1.2-...'], extra: '' }
 // A lane is a list of jobs done one after another, a job is one or two lectures for one director. Three lanes are the most that 4 cores can carry.
 // note: which practice files and test results the lecture uses, and what its master picture could be.
+// What it cost in December 2026: thirteen lectures of 3 to 4 minutes, 7 directors in three lanes, 2.05 million tokens, about 160,000 a lecture. 5 hours 40 minutes on a busy machine with 4 cores.
 const RESULT = { type: 'object', required: ['lectures'], properties: { lectures: { type: 'array', items: { type: 'object', required: ['folder', 'what', 'checks', 'weak', 'script_problems', 'screens', 'james'], properties: {
   folder: { type: 'string' },
   what: { type: 'string', description: 'the lecture in five lines: the master picture, how it changes, the three best shots' },

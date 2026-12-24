@@ -1,0 +1,35 @@
+{
+ "markers_agree": 0.99,
+ "arms": {
+  "mended: boss, sonnet": {
+   "runs": 20,
+   "words": 155,
+   "doubts": 20,
+   "nothing": 0,
+   "small_sample": 9,
+   "second_seat": 0,
+   "complaints": 14.0,
+   "asks": 20
+  },
+  "page: boss, haiku": {
+   "runs": 10,
+   "words": 243,
+   "doubts": 10,
+   "nothing": 0,
+   "small_sample": 4.5,
+   "second_seat": 5,
+   "complaints": 1,
+   "asks": 10
+  },
+  "page: boss, sonnet": {
+   "runs": 20,
+   "words": 155,
+   "doubts": 20,
+   "nothing": 0,
+   "small_sample": 5,
+   "second_seat": 0,
+   "complaints": 15,
+   "asks": 20
+  }
+ }
+}

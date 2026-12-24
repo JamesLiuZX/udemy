@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/office/runs.jsonl",
+ "test": "office",
+ "arm": "week: brief",
+ "run": 7,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 20.2,
+ "text": "**Enquiries fell from 59 to 26 last week (22–28 February), and the likely main reason is that our web form was down Thursday to Saturday (Owen says a plug-in broke it).** Monday to Wednesday brought 24, up from 21 the week before, but Thursday to Sunday brought only 2, down from 38. Sunday had none even though the reported outage ended Saturday, so we need to check that the form is working now.\n\nConfirmed bookings were £7,370 from 8 bookings, down £3,430 (32%) from £10,800 from 10. These numbers can't tell us why bookings fell, or whether the form outage played any part.\n\nI left out a second listing of Hollis (T-3121, £1,890) and Lindqvist's cancelled wedding (£1,670). **I also left out Marsh End Spring Fair (3 days, £3,100) because it's still waiting for our yes, so can we decide today?** Separately, the van needed a new clutch on Wednesday (£640)."
+}

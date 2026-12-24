@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-line/runs.jsonl",
+ "test": "one-line",
+ "arm": "update: three lines",
+ "run": 2,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 16.5,
+ "text": "**Decision needed by noon tomorrow, Thursday 14 January:** do you approve text reminders (6,000 a year) and agency cover for front desk training (about 1,800) so we can confirm go-live on Monday 25 January?\n\n- **Budget:** 44,500 of 50,000 spent, leaving 5,500. Both items total 7,800, which is 2,300 over if the first year of reminders comes from this budget.\n- **Without reminders:** patients get email only. Missed appointments fell from 11% to 7% when we moved to text. Our supplier is still checking whether reminders can be added after go-live.\n- **Without cover:** the Harbour Road desk, still untrained, can't train on 21 January as proposed.\n\n**If you wait:** the next go-live slot is 22 February. The old system's contract ends 31 January, so we'd need to extend it, at 3,900 a month."
+}

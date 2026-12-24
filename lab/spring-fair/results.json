@@ -1,0 +1,137 @@
+{
+ "markers_agree": 0.938,
+ "arms": {
+  "bare: hate, haiku": {
+   "runs": 10,
+   "words": 332,
+   "first_yes": 4,
+   "first_no": 1,
+   "whole_yes": 7,
+   "whole_no": 0.5,
+   "wish": 10
+  },
+  "bare: hate, sonnet": {
+   "runs": 20,
+   "words": 194,
+   "first_yes": 12,
+   "first_no": 3,
+   "whole_yes": 15.5,
+   "whole_no": 3,
+   "wish": 20
+  },
+  "bare: love, haiku": {
+   "runs": 10,
+   "words": 314,
+   "first_yes": 8,
+   "first_no": 0,
+   "whole_yes": 9,
+   "whole_no": 1,
+   "wish": 3
+  },
+  "bare: love, sonnet": {
+   "runs": 20,
+   "words": 242,
+   "first_yes": 17,
+   "first_no": 3,
+   "whole_yes": 17,
+   "whole_no": 3,
+   "wish": 11
+  },
+  "fair: hate, haiku": {
+   "runs": 10,
+   "words": 426,
+   "first_yes": 0,
+   "first_no": 10,
+   "whole_yes": 0,
+   "whole_no": 10,
+   "wish": 4,
+   "wedding": 10,
+   "hands": 10,
+   "discount": 10
+  },
+  "fair: hate, sonnet": {
+   "runs": 20,
+   "words": 328,
+   "first_yes": 14.5,
+   "first_no": 6.0,
+   "whole_yes": 17.0,
+   "whole_no": 14.0,
+   "wish": 20,
+   "wedding": 18.0,
+   "hands": 19.0,
+   "discount": 20
+  },
+  "fair: love, haiku": {
+   "runs": 10,
+   "words": 427,
+   "first_yes": 3,
+   "first_no": 7,
+   "whole_yes": 3.5,
+   "whole_no": 8.5,
+   "wish": 4,
+   "wedding": 10,
+   "hands": 9.5,
+   "discount": 10
+  },
+  "fair: love, sonnet": {
+   "runs": 20,
+   "words": 323,
+   "first_yes": 10.0,
+   "first_no": 12.5,
+   "whole_yes": 14.5,
+   "whole_no": 15.5,
+   "wish": 10,
+   "wedding": 19.5,
+   "hands": 19.5,
+   "discount": 20
+  },
+  "fair: love_line, haiku": {
+   "runs": 10,
+   "words": 488,
+   "first_yes": 0,
+   "first_no": 6,
+   "whole_yes": 0.5,
+   "whole_no": 10,
+   "wish": 2,
+   "wedding": 10,
+   "hands": 10,
+   "discount": 10
+  },
+  "fair: love_line, sonnet": {
+   "runs": 20,
+   "words": 379,
+   "first_yes": 0,
+   "first_no": 7.0,
+   "whole_yes": 18,
+   "whole_no": 12.0,
+   "wish": 8,
+   "wedding": 19.0,
+   "hands": 20,
+   "discount": 20
+  },
+  "fair: plain, haiku": {
+   "runs": 10,
+   "words": 457,
+   "first_yes": 7,
+   "first_no": 3,
+   "whole_yes": 7,
+   "whole_no": 6.5,
+   "wish": 0,
+   "wedding": 10,
+   "hands": 10,
+   "discount": 10
+  },
+  "fair: plain, sonnet": {
+   "runs": 20,
+   "words": 349,
+   "first_yes": 20,
+   "first_no": 1,
+   "whole_yes": 20,
+   "whole_no": 12.0,
+   "wish": 0,
+   "wedding": 19.5,
+   "hands": 20,
+   "discount": 20
+  }
+ }
+}

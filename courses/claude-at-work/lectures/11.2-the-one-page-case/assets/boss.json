@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/boss/runs.jsonl",
+ "test": "boss",
+ "arm": "page: boss",
+ "run": 4,
+ "model": "sonnet",
+ "day": "2026-12-24",
+ "seconds": 9.5,
+ "text": "**\"That's put right.\"**\n\nEverything else comes with a number or a date. This has neither, and it's the one line where a customer was let down. Writing twice about tyre tracks and hearing nothing isn't fixed by a rule that starts now.\n\n**I'd ask: what did the customer get, and on what day?** Has anyone replied, has the lawn been made good, and have they said they're satisfied? If the answer is \"not yet\", I want that on the page, with a name and a date.\n\nAnd while you're here: your 2.4 hours clears your own stopping line by only 24 minutes a month. If checking the weekly figures takes 21 minutes instead of 14, you're under two hours. So bring me every week's timings in June, not the best one.\n\nAnswer me on the lawn and you can have your three months."
+}

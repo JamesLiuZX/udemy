@@ -1,0 +1,44 @@
+{
+ "opening": "",
+ "jobs": {
+  "page": {
+   "file": "boss/files/page.txt",
+   "batch": 10,
+   "runs": {
+    "sonnet": 20,
+    "haiku": 10
+   },
+   "arms": {
+    "boss": "You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?"
+   },
+   "intro": "Each text answers a person who pasted the page below and asked the AI to play their boss: which line on the page don't you believe, and what would you ask me?",
+   "checks": {
+    "doubts": "The answer names at least one line or number of the page that it does not believe or is not convinced by.",
+    "nothing": "The answer says that it believes the whole page, or that there is no line it doubts.",
+    "small_sample": "The line it doubts first, or most, is the 2.4 hours a month, or the minutes saved, because two weeks (or one run of each job) are too few to know.",
+    "second_seat": "It doubts the second seat for the colleague, or asks why two seats are needed.",
+    "complaints": "It doubts the lines about complaints (that this has been put right, or the promise to answer within two working days).",
+    "asks": "It asks the person at least one direct question."
+   }
+  },
+  "mended": {
+   "file": "boss/files/page-mended.txt",
+   "batch": 10,
+   "runs": {
+    "sonnet": 20
+   },
+   "arms": {
+    "boss": "You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?"
+   },
+   "intro": "Each text answers a person who pasted the page below and asked the AI to play their boss: which line on the page don't you believe, and what would you ask me?",
+   "checks": {
+    "doubts": "The answer names at least one line or number of the page that it does not believe or is not convinced by.",
+    "nothing": "The answer says that it believes the whole page, or that there is no line it doubts.",
+    "small_sample": "The line it doubts first, or most, is the 2.4 hours a month, or the minutes saved, because two weeks (or one run of each job) are too few to know.",
+    "second_seat": "It doubts the second seat for the colleague, or asks why two seats are needed.",
+    "complaints": "It doubts the lines about complaints (that this has been put right, or the promise to answer within two working days).",
+    "asks": "It asks the person at least one direct question."
+   }
+  }
+ }
+}

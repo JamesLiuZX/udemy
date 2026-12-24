@@ -160,7 +160,7 @@ two_weeks_with_a_clock:               # lectures 11.1 and 11.2, page D07. Every 
   list_after_the_meeting: {by_hand: 25, asking: 3, checking: 6, saved: 16, times_a_month: 4}
   the_weeks_figures: {by_hand: 40, asking: 6, checking: 14, saved: 20, times_a_month: 4}
   answer_to_a_complaint: {by_hand: 20, asking: 4, checking: 20, saved: -4, state: "Average of three. Done by hand again, so it is not in the sum"}
-  saved_a_month: "144 minutes, 2.4 hours, from the first two jobs. It goes into complaints: R. Dacosta wrote on Tuesday 23 and Friday 26 February about tyre tracks on the lawn, and nobody answered (inbox, message 12). Somebody rang back on Monday 1 March (10-tuesday-inbox.txt, message 7). From now on the office answers a complaint within two working days, by hand"
+  saved_a_month: "144 minutes, 2.4 hours, from the first two jobs. It goes into complaints: R. Dacosta wrote on Tuesday 23 and Friday 26 February about tyre tracks on the lawn, and nobody answered (inbox, message 12). Somebody rang back on Monday 1 March (10-tuesday-inbox.txt, message 7), and on Thursday 4 March the tracks were filled. Both dates stand on the page since our own test: twelve of twenty AI bosses had stopped at 'That's put right.' (lab/boss). From now on the office answers a complaint within two working days, by hand"
   mistake_caught: "15 March: the week's total was 100 too high. Found by adding up the sheet"
   page_for_ines: "Monday 22 March 2027: a company account for Claude, two seats (the office, and Mei, who will time her own jobs), three months, 150 in all. On Monday 21 June they look again, and under two hours a month they stop. The better reason: the papers belong in the company's account. Her answer is not told"
 

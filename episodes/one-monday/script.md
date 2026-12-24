@@ -25,6 +25,26 @@ chapters:
   card: "The card: four lines to copy"
   limits: "What our test does not tell you"
   two: "The same Monday, with the card"
+copy:
+  title: "The card, to copy"
+  text: |
+    1. Who reads it, and what they have to decide.
+    "Work out what she must decide and by when, and put that first."
+
+    2. What it may use, and what stays out.
+    "Write only the text that I can send: nothing before it, nothing after it."
+
+    3. How long, and what must not get lost.
+    "Whatever you leave out, keep two things: the date, and what this does to the money."
+
+    4. Where it says so, and what it isn't sure of.
+    "Give the clause and the page for every answer, and quote the words that decide it."
+
+    On the back, for every job with a deadline in it:
+    "Give every deadline as a real date and time, worked out from when the message was sent."
+
+    You won't need all four. Ask the plain question first, look at what comes back, then add the line that's missing. We tested each line on its own job, never all four together.
+files: "The four papers of Tolliver Tents, every request word for word, and the card to print, in one zip."
 lane: ai at work
 fps: 30
 look: marker
@@ -237,7 +257,7 @@ So it's the end of June. And if you miss it, the lease runs for another year. [p
 
 @ines: I'm sure it's three. Where does it say six?
 
-[pause 0.5] It does tell you: in Schedule two. And which page is that on? None of the twenty answers says. So you have to ask.
+[pause 0.5] It does tell you: in Schedule two. And which page is that on? Not one page number in twenty answers. So you have to ask.
 
 "Give the clause and the page for every answer, and quote the words that decide it." [[nineteen]] Nineteen out of twenty.
 
@@ -280,7 +300,7 @@ You won't need all four. Ask the plain question first. Look at what comes back. 
 > source: L1, L2, L3, L4, L5
 
 ## limits {lead: 0.3, tail: 0.6}
-Now the small print. We wrote those files, so we knew where the traps were. Real files are longer, and uglier. Each answer took under a minute. We never timed the checking.
+Now the small print. We wrote those files, so we knew where the traps were. Real files are longer, and uglier. Each of the two hundred answers took under a minute. We never timed the checking.
 
 We tested mostly one version of Claude, on one day in December, and a program did the asking. In the window, yours may come out a bit different.
 
@@ -292,7 +312,7 @@ And there's something we never asked. Do we say yes to the fair? Do we leave the
 ## two {lead: 0.3, tail: 0.8}
 Two o'clock. The same Monday, with the card beside you. The certificate went in before noon. The van has a way round Church Lane. The team knows who goes to the field, and nobody knows about Asha.
 
-Ines read five lines on the stairs, and the first was the one she needed. And there's a letter to the landlord, with a date on it.
+Ines read five lines on the stairs, and the first was the one she needed. And there's an envelope for the landlord, with a date on it. Just in case.
 
 [pause 0.4] It read the papers. You read the answer: the first line, the middle, and what's underneath. And then you sent it. Keep it in that order.
 > see: the clock runs back to 8:50, and then through the day again, quickly. The desk from the first shot, almost empty. Four stamps where the four piles were. On a small map, a van drives round the barrier. The clock says 14:00. One letter lies there with a red date. On the last lines, three small flags light up on it, from top to bottom: 3, 2, 1.
@@ -306,4 +326,9 @@ So tomorrow, take one thing that you do every week. Say what day it is, and who'
 [pause 0.5] And then scroll down. All the way to the bottom.
 > see: a new morning, 8:50. One envelope lands on the desk. The chat opens, an answer appears, and it scrolls, past the end of the list, past a thin line, and stops on white. Plate: "Real answer, recreated window. Claude Sonnet, 23 December 2026. Shortened."
 > sound: one piece of paper landing. A scroll wheel, then nothing.
+> source: L1
+
+## receipt {dur: 13}
+> see: the end card, the same till receipt in every film (kit/receipt.js). One bar at its foot stands for five of the two hundred answers, as wide as they were good. In colour: the forty meeting notes that carried the private line. Beside it a frame and a circle stay free for YouTube's next video and its subscribe button.
+> sound: a small printer, a tear, then eight quiet seconds of music.
 > source: L1

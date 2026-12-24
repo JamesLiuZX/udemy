@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/office/runs.jsonl",
+ "test": "office",
+ "arm": "week: brief",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-23",
+ "seconds": 26.4,
+ "text": "**New business almost stopped from Thursday: we had 2 enquiries from Thursday to Sunday, against 38 the week before, while the web form was down Thursday to Saturday (Owen says a plug-in broke it).** Monday to Wednesday was slightly up, 24 enquiries against 21, but Sunday's zero falls outside the reported outage, so we should check today that the form is working.\n\nConfirmed bookings were 7,370 from 8 bookings, down 3,430 (32%) from 10,800 from 10 the week before. All of that fall is in bookings dated Thursday onwards, but the numbers can't tell us whether the form caused it, because they don't show how each booking reached us.\n\nI left out Hollis's second listing (T-3121, 1,890) and Lindqvist's cancelled wedding (T-3126, 1,670).\n\n**I also left out the Marsh End Spring Fair (T-3123, 3,100, three days), which is still waiting for our yes.**\n\nSeparately, the van's new clutch on Wednesday was 640."
+}

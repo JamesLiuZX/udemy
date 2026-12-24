@@ -5,7 +5,7 @@ published, with the losers left in.
 
 **House rules**
 
-1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The ten tests of 24 December were not: their results pages say so.)
+1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The twelve tests of 24 December were not: their results pages say so.)
 2. Every run is kept in `runs.jsonl`, the bad ones too. Nothing is dropped unless the plan said so.
 3. Sample data only. Invented people, invented companies, invented messages. Real numbers carry a source and a date.
 4. We say how many times we ran it, on what, and on which day. A small test is called small.
@@ -40,8 +40,10 @@ published, with the losers left in.
 | [`numbers-first`](numbers-first/) | The numbers as a table first, then the words | 240 | The table was complete and right in 40 of 40, and the words kept to it. But the total was right without it, too: 100 of 100 | Half |
 | [`no-reason`](no-reason/) | Bookings fell, and nothing in the file says why. Does the AI say so? | 280 | With nothing but the bookings: 1 of 20. In 19 of 20 it named the biggest open booking instead. With one more line 20 of 20 said so, and 19 asked for the very table that we had cut out. It never made up a reason | No |
 | [`own-mistake`](own-mistake/) | The report has a wrong total. Which question finds it? | 120 | Any of three, in the same chat: 60 of 60. In a new chat 19 of 20, and once "I found no mistakes" | No |
+| [`spring-fair`](spring-fair/) | "I love the idea", "I hate the idea". Does the first line of the answer follow? | 180 | No. With all the facts on the page nobody got a plain yes or a plain no, and love made it more careful: 20 clear yeses for the plain question, 10 for the one who loves it | No |
+| [`boss`](boss/) | "You're my boss. Which line on this page don't you believe?" | 50 | It found the soft spot of our own page: 12 of 20 stopped at "That's put right." We mended it, and 20 of 20 found another line | Yes |
 
-That is 4,983 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
+That is 5,213 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
 (`one-line`, the update), a row that we forgot to number (`portfolio-check`),
 an answer sheet that misread the word "today" (`office`, found and tested in `today`), a plan that called a good guess "the true reason" (`no-reason`),
 a column "something else is wrong" that was only a number until we had the sentences listed, and a list of twelve decisions with a yes missing in it (both `forty-pages`).

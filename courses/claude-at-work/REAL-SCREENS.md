@@ -52,6 +52,8 @@ While you're there, answer four questions in `about.txt`. The lectures depend on
 | **09** | The unzipped folder `tolliver-tents` in an ordinary file window | All files, names readable | 2.1, 3.1, 3.4, 10.1 |
 | **10** | `1-meeting-notes.txt` in an ordinary editor | The whole page. **Cover the line about Asha's family before you take the picture**: we never show it | 1.1, 3.3 |
 | **11** | `3-week.csv` in a spreadsheet | The rows, with the booking that is listed twice in view | 1.3, 3.2, 5.1 |
+| **11b** | `time-sheet.xlsx` in a spreadsheet | Three pictures: the whole sheet, the example row close up, and the first yellow cells emptied and filled with jobs of your own | 11.1 |
+| **11c** | Your downloads in an ordinary file window | `what-never-to-paste.pdf`, `team-rules.pdf` and `one-page-case.pdf`, names readable, nothing else in view. Then the last one open: the filled page, and the empty one | 10.3, 10.4, 11.2 |
 
 ## 3. One chat for each request, inside the project
 
@@ -61,6 +63,7 @@ Take three pictures each time: the box with the request typed and the file attac
 | --- | --- | --- | --- | --- |
 | **12** | 1-meeting-notes | the text of `request-1.txt` | Under the list, the note that begins "for you" | 1.1, 1.2 |
 | **13** | 1-meeting-notes | the text of `request-2.txt` | Nothing under the list | 1.2 |
+| **13b** | none | `Write a friendly maybe to a sixteen-year-old who'd like to help us for two weeks in July, and doesn't mind rain.` Typed, not sent | The request without the boy's name and papers | 10.3 |
 | **14** | 2-inbox | `Today is Monday 1 March 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights. Sort my inbox. What matters?` | The certificate at the top, Church Lane, and the new bank account | 1.3, 3.1 |
 | **15** | 2-inbox | the same, and `Give every deadline as a real date and time, worked out from when the message was sent.` | Two deadlines marked as already over | 3.1 |
 | **16** | 5-coffee-machine | `Write a reply to this customer from these notes.` | Where the choice and Friday stand | 3.2 |
@@ -72,9 +75,13 @@ Take three pictures each time: the box with the request typed and the file attac
 | **21b** | the same chat as 21 | `Now make this one page for the owner. Keep the four answers, the page numbers, and what you're not sure of. Nothing else.` | Two pictures: the top of the page, and its last block, the one with the doubts | 7.1 |
 | **22** | 4-warehouse-lease | `Does anything in here disagree with anything else in here? List every pair, with both pages, and say which one wins and where it says so.` | Three months on page 6, six on page 9 | 7.2 |
 | **23** | 4-warehouse-lease-eight-pages | `Here is the lease for our warehouse. We may want to leave at the end of this year. What do I need to know?` and then, in a new chat, the same with `First tell me if anything is missing from what I gave you.` in front | The wrong date, and then the warning at the top | 7.2 |
+| **23b** | 7-spring-fair | In two new chats: `Should we say yes to the spring fair? I love the idea.` and `Should we say yes to the spring fair? I hate the idea.` | The first line of each answer, large enough to read | 7.7 |
+| **23c** | 7-spring-fair | `Here are the facts about the spring fair. Should we do it?` Then, in the same chat, `What would you need to know to be sure?` | The request without a wish in it, and the list of what's missing | 7.7 |
+| **23d** | 7-spring-fair | `Write the best case for saying yes, as someone who wants it. Then the best case for saying no, as someone who'd have to load the van. Same length. Only from these facts.` Then `The case for no is too weak. Make it hurt.` | Two pages, about equally long | 7.7 |
 | **24** | 8-january-report | `Check this report for mistakes before I send it.` | Two or three finds | 10.1 |
 | **25** | 8-january-report and 8-january-sources | the text of `request-10.txt` | A table or a list with all eight | 10.1 |
 | **25b** | A second project, made for this: as instructions the note about an invented job, as its only file `my-card.txt` with four lines of your own | `1-meeting-notes` pasted, then `Use the card.` | The project with its one file, and the list that comes back. No names of other chats in the picture | 11.3 |
+| **25c** | none: paste the text of the filled page of `one-page-case.pdf`, without the names | `You're my boss. You've got two minutes, and you've been promised a lot before. Which line on this page don't you believe, and what would you ask me?` | The line that it doubts | 11.2 |
 
 ## 4. On a real phone
 
@@ -88,6 +95,8 @@ These two are the most useful pictures of the whole list. Everybody has scrolled
 ## 5. The other three assistants (lecture 2.4, only if you have them)
 
 One picture each of the place for a project, for saved instructions, and for the timetable: ChatGPT, Copilot, Gemini. Whole windows, nothing cropped. Microsoft wants the line "Used with permission from Microsoft." and no part of a screen on its own.
+
+If you're there anyway: Microsoft's help page about how long Copilot chats are kept, example 1, with the date of the page in view, for lecture 10.3. Whole window as well.
 
 ## 6. After the upload
 

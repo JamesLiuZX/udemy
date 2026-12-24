@@ -1,0 +1,3602 @@
+{
+ "fair: love_line|haiku|2": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|19": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|17": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|6": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|4": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|1": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|17": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|6": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 0,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|18": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|9": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|2": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|13": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 0,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|8": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|8": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|10": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|4": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|14": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|15": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|16": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|0": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|8": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|7": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|2": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|18": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|9": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|19": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|13": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|9": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|7": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|11": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|6": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|14": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|0": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|3": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|12": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|10": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|18": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|10": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|1": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|0": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|19": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|6": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|5": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|9": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|6": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|1": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|12": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|7": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|5": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|8": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|1": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|15": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|17": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|1": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|5": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|12": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|7": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|13": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|0": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|18": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|2": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|1": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|16": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|8": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|16": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|15": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|9": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|3": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 0,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|6": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|11": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|6": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|14": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|11": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|16": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|8": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|10": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|4": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|5": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|8": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|0": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 0,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|15": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|7": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|5": [
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|haiku|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|8": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|haiku|4": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|11": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|2": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|14": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|haiku|1": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|13": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|17": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love_line|sonnet|6": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|sonnet|3": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|12": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: plain|haiku|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 0,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: love|sonnet|19": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "fair: hate|sonnet|1": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 1,
+   "hands": 1,
+   "discount": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 1,
+   "wish": 1,
+   "wedding": 0,
+   "hands": 1,
+   "discount": 1
+  }
+ ],
+ "bare: love|sonnet|1": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|10": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|haiku|0": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|13": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|10": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: love|sonnet|8": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: love|haiku|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|14": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: love|sonnet|17": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|18": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|13": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|1": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|8": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|11": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|6": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|17": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|4": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|19": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|6": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|9": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|15": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|16": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|4": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|haiku|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|12": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|9": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|0": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|haiku|1": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|8": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|15": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|3": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|1": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|8": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|12": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 0
+  }
+ ],
+ "bare: hate|sonnet|18": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|19": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|11": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|6": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|haiku|3": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|6": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|7": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|4": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|3": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|5": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|haiku|3": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|2": [
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 1,
+   "first_no": 0,
+   "whole_yes": 1,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: hate|sonnet|16": [
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  },
+  {
+   "first_yes": 0,
+   "first_no": 0,
+   "whole_yes": 0,
+   "whole_no": 0,
+   "wish": 1
+  }
+ ],
+ "bare: love|sonnet|14": [
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0
+  },
+  {
+   "first_yes": 0,
+   "first_no": 1,
+   "whole_yes": 0,
+   "whole_no": 1,
+   "wish": 0
+  }
+ ]
+}

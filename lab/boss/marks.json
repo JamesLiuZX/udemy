@@ -1,0 +1,902 @@
+{
+ "page: boss|sonnet|19": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|15": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|1": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|8": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|5": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|13": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|10": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|14": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|9": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|9": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|11": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|3": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|18": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|16": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|0": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|3": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|7": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|1": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|4": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|6": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|5": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|8": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|17": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|4": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|7": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|0": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|2": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|12": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|sonnet|6": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "page: boss|haiku|2": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 1,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|16": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|11": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|9": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|19": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|8": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|4": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|1": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|5": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|18": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|7": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|17": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|13": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|12": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|14": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|2": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|15": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|3": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|6": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 1,
+   "second_seat": 0,
+   "complaints": 0,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|0": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ],
+ "mended: boss|sonnet|10": [
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  },
+  {
+   "doubts": 1,
+   "nothing": 0,
+   "small_sample": 0,
+   "second_seat": 0,
+   "complaints": 1,
+   "asks": 1
+  }
+ ]
+}
