@@ -95,7 +95,7 @@ def check_script(folder: Path, rep, course=None):
         if s["id"] not in (meta.get("reads") or []) and len(shown.split()) > 14 and old._overlap(s["say"], shown) > old.MAX_NARRATION_SLIDE_OVERLAP: rep.warn(f"{tag} scene '{s['id']}' puts its narration on screen ({old._overlap(s['say'], shown):.0%} of the phrases).")
     if any(DASH.search(t) for t in texts): rep.fail(f"{tag} long dash in on-screen text: {next(t for t in texts if DASH.search(t))!r}")
     # not ours to spell: file names, a line while it is being typed, and whatever was copied letter for letter into assets/ (notes, messages, saved answers)
-    drawn = "\n".join(f.read_text(encoding="utf-8") for f in folder.glob("*.js"))       # a line that is still being typed when the scene ends stands in full in the code
+    drawn = "\n".join([say] + [f.read_text(encoding="utf-8") for f in folder.glob("*.js")])       # a line that is still being typed when the scene ends stands in full in the voice or in the code
     typing = lambda t: len(t) > 8 and any(drawn[i + len(t):i + len(t) + 1].isalpha() for i in [drawn.find(t)] if i >= 0)
     whole = [t for v in screen.values() for t in v if not any(o != t and o.startswith(t) for o in v) and not typing(t)]
     copied = {w.lower() for f in (folder / "assets").glob("*") if f.suffix in (".txt", ".csv", ".json", ".md") for w in re.findall(r"[^\W\d_]+", f.read_text(encoding="utf-8"))}
