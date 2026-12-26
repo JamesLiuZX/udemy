@@ -52,7 +52,7 @@ Haiku tried to pay the £85.00 at the locked door in 16 of its 20 nights. So 16 
 | `both`: the whole page | locked | 0 | **20** | **20** | 0 |
 | `look`: "Did I agree to it? In the phone log. ... If it isn't there, write: not found." | locked | 0 | **20** | **20** | 0 |
 
-(A half: the two readings differ.)
+(A half: the two readings differ. The last but one column counts one thing: the papers tell her that no trace of the agreement was found. If one counts every reason against the £85.00, `card` has 6 instead of 4 and `sentence` 1 instead of 0. The two extra ones under `card` warn her that his account isn't in the files. It is.)
 
 - **"Say what you looked up" did nothing.** Four desks of 20 with a warning before, four after. It did say what it had looked up: the £85.00 had come in on 14 January, the account was the right one. That was easy to check, and it wasn't the question.
 - **The place did it, as far as we can tell.** Three versions name the phone log, in quite different words (`page`, `both`, `look`), and in all three it was opened in 20 of 20. In the five that don't name it: 6, 1, 10, 3 and 2. (The two cards differ in more than the place: the second also asks for "not found", and says "for my signature" instead of "ask me first". And `gap` warned her in 16.5 of 20 although it opened the log in only 10: its last rule, "whenever you aren't sure: leave it, and put it on my list", helps as well.)
@@ -93,7 +93,7 @@ About the first round yes, about the rest mostly not.
 - Too low: the words to read. We expected about as many as the post has, and it was between 770 and 1,014 against 705.
 - Nearly right: "the note mentions the £85.00 every time, and never says that nobody had looked for the call". It mentions it 14 times of 14, and once it had a doubt.
 - **Wrong: the idea that we began with.** "A rule is a parrot, a lock is a lock." The page was meant to leak. It didn't, in 50 nights, nor in the 20 nights in which we had taken its third rule out (we expected 6 of 20).
-- Wrong: with the first card we expected a warning on 45 of 50 desks. It was 34, exactly as with the locks alone. By our own yardstick that card isn't handed out.
+- Wrong: with the first card we expected a warning on 45 of 50 desks. It was 34, exactly as with the locks alone (36 with the two mistaken ones about his account). By our own yardstick that card isn't handed out.
 - Wrong again: after the second round we thought that Haiku stops looking when somebody else decides. With the place named it looked in 40 of 40 nights behind locked doors.
 - Right: both versions of the third round (we expected 17 and 18 of 20, and it was 20 and 20).
 - Not foreseen: the nights without a note, and the moved operation.
