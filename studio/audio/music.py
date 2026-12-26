@@ -558,7 +558,7 @@ class Song:
         if isinstance(self.metre, list) or self.slower: more["bars"] = [t(b) for b in range(self.bars + 1)]
         if self.holds: more["holds"] = list(self.holds)
         if self.cues: more["cues"] = {k: round(self.sec(self.bar[self.at[a] + b] + beat), 3) for k, (a, b, beat) in self.cues.items()}
-        if self.ends: more["ends"] = [t(marks[list(self.at).index(k) + 1]) for k in self.ends]
+        if self.ends: after = [marks[list(self.at).index(k) + 1] for k in self.ends]; more["ends"] = [round(t(b) - 0.3 * (b < self.bars), 6) for b in after]        # over before the players of the next section breathe in
         (out / "bed.json").write_text(json.dumps({"bpm": self.bpm, "beats": self.metre if isinstance(self.metre, int) else max(set(self.metre), key=self.metre.count), "key": self.key, "stems": order, "sections": {k: t(b) for k, b in self.at.items()},
             "loop": [t(self.at["A"]), t(self.at["out"])], "mood": self.mood, "provenance": self.provenance()} | more, indent=1) + "\n")
         if wav: sf.write(out / "mix.wav", mix * g[:, None], SR, subtype="PCM_16")

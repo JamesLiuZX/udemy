@@ -13,11 +13,12 @@ fieldnotes   The Field Guide. Five quick notes that flit from one instrument to 
 
 What a scene can ask for:
 
-    s.music('omnibus', t)                               the intro, then A B C round and round
-    s.music('omnibus', t, { section: 'short' })         eight bars with an ending of their own, for a ride between two films
+    s.music('omnibus', t, { fade: .05 })                the intro, then A B C round and round. Every intro begins with a stroke: a long fade would swallow it
+    s.music('omnibus', t, { section: 'short', fade: .05 })   eight bars with an ending of their own, for a ride between two films
     s.music('lanterns', t, { section: 'C*' })           with a star: this section alone goes round, as long as the scene lasts
     s.music('parlour', t, { hit: ['last', 'phrase'] })  the last chord falls on that word, and then it is over
     s.musicStems('phrase', { lead: 0 }, 2)              a player stops for a while
+    s.music('fiveday', t, { section: 'C*', stems: { drums: 0, keys: 0 } })      the hand alone, without the machine that comes back at the end of C
 
 Besides the sections, hit knows single moments: `last` in every bed, `wait` in omnibus (the bus stands), `wrong` in fieldnotes (the wrong
 note), `so` in parlour (the fiddle comes in with that word), `snip` in fiveday (the thread is cut), `short_wait` and `short_last`.
@@ -443,19 +444,22 @@ def lanterns():
 def fiveday():
     """Five beats, one for every working day, two and three. Patches of different length are cut from one tune: the kalimba's is five beats
     long, the marimba's three, the guitar's four, and after sixty beats, which is one time round A, all three edges lie on each other. In B
-    they are sewn together: from the outside in, the tune comes down a scale and the bass goes up one, until the seam is closed."""
-    s = Song("fiveday", 132, "intro:4 A:12 B:8 C:8 out:4", "C major, with a B flat in the lining", "steady, warm, handmade; a week going through a sewing machine", seed=61, slope=-1.9, reach=2.5, swing=0.53, metre=5, slower=(33 * 5, 35 * 5, 1.5), mono=("bass", "drums"), holds=("B",), cues=dict(last=("out", 2, 0), snip=("out", 3, 2)))
+    they are sewn together: from the outside in, the tune comes down a scale and the bass goes up one, until the seam is closed. Before
+    every new section all others stop on the third beat, and the kalimba says the end of the tune, D C A, alone over the machine."""
+    s = Song("fiveday", 132, "intro:4 A:12 B:8 C:8 out:4", "C major, with a B flat in the lining", "steady, warm, handmade; a week going through a sewing machine", seed=61, slope=-1.9, reach=2.5, swing=0.53, metre=5, slower=(33 * 5, 35 * 5, 1.5), mono=("bass", "drums"), holds=("A", "B", "C"), cues=dict(last=("out", 2, 0), snip=("out", 3, 2)))
     A, B, C, O = (s.at[k] for k in ("A", "B", "C", "out")); L = s.line
 
     def patch(text, length, first, bars, vel, origin=A):
         """A pattern of `length` beats, counted from the first beat of a section, heard only in `bars` bars from `first`."""
         one = line(text, 0, vel, beats=length); a, b = s.bar[first], s.bar[first + bars]; return [(s.bar[origin] + k * length + n[0], *n[1:]) for k in range(-60, 80) for n in one if a - 1e-6 <= s.bar[origin] + k * length + n[0] < b - 1e-6]
 
+    def stop(notes): door = [s.bar[x - 1] + 2 for x in (B, C)]; return [(n[0], min([n[1]] + [d - n[0] for d in door if n[0] < d]), *n[2:]) for n in notes if not any(d - 1e-6 <= n[0] < d + 3 - 1e-6 for d in door)]
+
     # ---- the tune: E G, D C A. Two days uphill, three days down
     kal = "E4:1 G4:.5 -:.5 D5:1.5! C5:.5? A4:1 |"; thumb = "-:1.5 C4:.5? -:.5 G3:.5? -:1.5 C4:.5? |"
-    kl = patch(kal, 5, 1, 3, .58) + patch(thumb, 5, 2, 2, .5) + patch(kal, 5, A, 12, .62) + patch(thumb, 5, A, 12, .52) + patch(kal, 5, C + 6, 2, .58) + patch(thumb, 5, C + 6, 2, .5)
+    kl = patch(kal, 5, 1, 3, .58) + patch(thumb, 5, 2, 2, .5) + patch(kal, 5, A, 12, .62) + patch(thumb, 5, A, 12, .52) + patch(kal, 5, C - 1, 1, .62) + patch(thumb, 5, C - 1, 1, .52) + patch(kal, 5, C + 6, 2, .58) + patch(thumb, 5, C + 6, 2, .5)
     V = ["A3 C4 E4 G4", "Bb3 D4 F4 G4", "A3 C4 D4 G4", "A3 C4 D4 F4", "G3 C4 D4 E4", "A3 C4 D4 F4", "G3 B3 D4 E4", "A3 C4 D4 E4"]
-    for i, c in enumerate(V):
+    for i, c in enumerate(V[:-1]):
         k = chord(c); kl += [(s.bar[B + i] + b, .5, k[j], v * .60) for b, j, v in ((0, 1, 1), (.5, 0, .6), (1, 2, .85), (1.5, 1, .55), (2, 3, 1.05), (2.5, 0, .55), (3, 2, .7), (3.5, 3, .9), (4, 1, .75), (4.5, 0, .55))]
     kl += L("E4:1 G4:.5 -:.5 D5:1.5 C5:.5? A4:1 | E4:1 G4 C5:1.5 A4:.5? G4:1 | D4:1 E4 G4:1? -:2 |", O, .58)
     k_ = s.play(kl, tine, wide=0.30, pan=-0.16, jitter=0.007); s.add("keys", verb(verb(fx(cut(k_, 150), peak(1500, -3, .8), high(6000, 3)), "cloth", -10), "plate", -20), -8.5)
@@ -463,15 +467,15 @@ def fiveday():
     # ---- marimba, three beats: the head of the tune, two octaves down. In B it holds the seam
     mar = patch("E3:1 G3 D4:.5 C4? |", 3, A + 1, 11, .62)
     for i, c in enumerate(V): k = chord(c); mar += [(s.bar[B + i] + b, .5, p - 12 * (p > 64), v * .62) for b, js, v in ((1, (0, 2), .8), (2.5, (1, 3), .7), (4, (0, 2), .8)) for p in (k[j] for j in js)]
-    m_ = struck(s, mar, 12, jitter=0.007, strum=0.003); s.add("texture", verb(width(fx(cut(m_, 110, 5200), peak(260, 1, 1), peak(1500, -4, .8)), 0.8), "cloth", -9), -11)
+    m_ = struck(s, stop(mar), 12, jitter=0.007, strum=0.003); s.add("texture", verb(width(fx(cut(m_, 110, 5200), peak(260, 1, 1), peak(1500, -4, .8)), 0.8), "cloth", -9), -11)
 
     # ---- the guitar, four beats: the tail of the tune turned over. In B it has the whole tune, in C it is alone, as a hand is
     gt = patch("A3:1.5 G3:.5? C4:1 E4 |", 4, A + 5, 7, .60)
     gt += L("""A4:1 C5 G5:1.5! F5:.5? D5:1 | G4:1 Bb4 F5:1.5! D5:.5? C5:1 | G4:1 C5 E5:1.5! D5:.5? C5:1 | F4:1 A4 D5:1.5! C5:.5? A4:1 |
-        E4:1 G4 D5:1.5! C5:.5? A4:1 | E4:1 F4 C5:1.5! A4:.5? G4:1 | D4:1 G4 B4:1.5! A4:.5? G4:1 | D4:1 E4 A4:1.5 G4:.5? E4:1? |""", B, .66)
+        E4:1 G4 D5:1.5! C5:.5? A4:1 | E4:1 F4 C5:1.5! A4:.5? G4:1 | D4:1 G4 B4:1.5! A4:.5? G4:1 | D4:1 E4 -:3 |""", B, .66)
     gt += L("E4:2 G4:3 | D5:3 C5:1? A4? | E4:2 G4:3 | C5:3 A4:1? G4? | D4:2 F4:3 | E4:3 D4:1? C4? | D4:2? E4:3? | -:5 |", C, .58) + [(s.bar[C + i], 4.6, pitch(p), .5) for i, p in enumerate("C3 G2 A2 E3 F2 A2 G2".split())] + [(s.bar[C + i] + 1, 3.6, pitch(p), .34) for i, p in enumerate("G3 B3 C4 G3 A3 G3".split())]
     gt += L("E4:1 G4 D5:1.5 C5:.5? A4:1 | E4:1 G4 C5:1.5 A4:.5? G4:1 | (C3 G3 D4 E4):5 |", O, .58)
-    g_ = struck(s, gt, 24, jitter=0.010, late=0.004, strum=0.035); s.add("lead", verb(verb(width(fx(cut(g_, 85), peak(230, 1.5, 1), peak(1900, -8, .45), high(7000, 5)), 0.8), "cloth", -10), "plate", -18), -9)
+    g_ = struck(s, stop(gt), 24, jitter=0.010, late=0.004, strum=0.035); s.add("lead", verb(verb(width(fx(cut(g_, 85), peak(230, 1.5, 1), peak(1900, -8, .45), high(7000, 5)), 0.8), "cloth", -10), "plate", -18), -9)
 
     # ---- the floor changes under patterns that do not: three bars, two, three, two and two
     plan = "- - - F2 F2 A2 A2 A2 D2 D2 Bb1 G1".split(); lo = []
@@ -479,7 +483,7 @@ def fiveday():
         if p != "-": r = pitch(p); lo += [(s.bar[A + i], 1.5, r, .72), (s.bar[A + i] + 2, 1.3, r, .6), (s.bar[A + i] + 3.5, .4, r + 7, .45), (s.bar[A + i] + 4, .8, r + 12 if i % 2 else r, .5)]
     for i, p in enumerate("F2 G2 A2 Bb2 C3 D3 E3 G1".split()): r = pitch(p); lo += [(s.bar[B + i], 1.6, r, .8), (s.bar[B + i] + 2, 1.4, r, .7), (s.bar[B + i] + 3.5, .4, r - 5 if r > 45 else r + 7, .5), (s.bar[B + i] + 4, .85, r + 12 if r < 36 else r, .55)]
     lo += L("C2:2 G2:1.5? C2:1.5 | F2:2 C3:1.5? F2:1.5 | C2:4 -:1 |", O, .72)
-    s.add("bass", fx(cut(s.play(lo, bass, mono=True, jitter=0.006, late=0.003, bite=0.22, sag=0.6, top=650, rel=0.10) + 0.6 * struck(s, lo, 32, jitter=0.006, line=True), 34, 1600), peak(100, 2, .9), peak(300, -1, 1)), -9)
+    lo = stop(lo); s.add("bass", fx(cut(s.play(lo, bass, mono=True, jitter=0.006, late=0.003, bite=0.22, sag=0.6, top=650, rel=0.10) + 0.6 * struck(s, lo, 32, jitter=0.006, line=True), 34, 1600), peak(100, 2, .9), peak(300, -1, 1)), -9)
 
     # ---- the machine: heel, toe, heel, toe, so that a bar of five starts on the other foot every time
     run = [b for b in range(s.bar[0], s.bar[C])] + [b for b in range(s.bar[C + 6], s.bar[O + 3])]; soft = lambda b: .55 if b < s.bar[1] else .7 * max(.35, 1 - max(0, b - s.bar[O + 2]) * .13)

@@ -153,27 +153,31 @@ def music_bus(events, n, voice):
         stop = next((x for x in events if x["op"] == "stop" and x["t"] >= t0 and (k + 1 == len(plays) or x["t"] <= plays[k + 1]["t"])), None)
         end = stop["t"] if stop else (plays[k + 1]["t"] if k + 1 < len(plays) else n / SR)
         fade_out = (stop or (plays[k + 1] if k + 1 < len(plays) else {})).get("fade", 1.2)
+        name = e.get("section") or ""; start = m.get("sections", {}).get(name.rstrip("*"), 0.0); lo, hi = m.get("loop", [0, bed.len / SR]); fade_in = float(e.get("fade", 0.8))
+        own = next((x for x in m.get("ends", []) if 0 < start - x < min(0.5, t0)), None)
+        if own is not None and not name.endswith("*"): t0, start, fade_in = t0 - (start - own), own, min(fade_in, start - own)      # right behind an ending something begins of its own: with the breath before it, and its first stroke whole
         t1 = min(n / SR, end + fade_out); L = int((t1 - t0) * SR)
         if L <= 0: continue
-        name = e.get("section") or ""; start = m.get("sections", {}).get(name.rstrip("*"), 0.0); lo, hi = m.get("loop", [0, bed.len / SR])
         if name.endswith("*"):                       # 'C*': this section alone goes round, until the next call for music
             lo, hi = start, min(t for t in [*m["sections"].values(), bed.len / SR] if t > start); bed.meta = m | {"loop": [lo, hi]}
-        loops, last = 0 if start >= hi else None, bed.over(start)
+        loops, last, quiet = 0 if start >= hi else None, bed.over(start), 0
         if e.get("hit"):                             # choose the in-point so that a section lands exactly on a cue
             target = (m["sections"] | m.get("cues", {}))[e["hit"][0]]
             start = target - (e["hit"][1] - t0); loops, last = 0 if target >= hi else None, bed.over(target)      # a hit on "out" goes round until then and lands on the ending
+            own = [x for x in m.get("ends", []) if x <= target]
+            if own and start < own[-1]: quiet, start, loops = int((own[-1] - start) * SR), own[-1], 0        # what comes after an ending has a beginning of its own: nothing sounds before it
             while start < 0: start += hi - lo; loops = None if loops is None else loops + 1
         overall = np.full(L, float(e.get("gain", 0)), np.float32); cur = float(e.get("gain", 0))
         levels = {s: np.full(L, float((e.get("stems") or {}).get(s, 1.0)), np.float32) for s in bed.stems}
         for x in events:
-            if not (t0 <= x["t"] < t1): continue
+            if not (e["t"] <= x["t"] < t1): continue
             r0, r1 = x["t"] - t0, x["t"] - t0 + x.get("dur", 0.6)
             if x["op"] == "gain": ramp(L, r0, r1, cur, x["db"], overall); cur = x["db"]
             if x["op"] == "stems":
                 for s, v in x["levels"].items():
                     if s in levels: ramp(L, r0, r1, levels[s][min(L - 1, int(r0 * SR))], v, levels[s])
-        mix = sum(bed.lay(s, start, L, loops, last) * levels[s][:, None] for s in bed.stems)
-        g = db(overall)[:, None]; fi, fo = int(e.get("fade", 0.8) * SR), int(fade_out * SR)
+        mix = sum(np.pad(bed.lay(s, start, max(0, L - quiet), loops, last), ((min(L, quiet), 0), (0, 0))) * levels[s][:, None] for s in bed.stems)
+        g = db(overall)[:, None]; fi, fo = int(fade_in * SR), int(fade_out * SR)
         env = np.ones(L, np.float32)
         if fi: env[:fi] *= np.sin(np.linspace(0, np.pi / 2, min(fi, L)))[: L]
         if fo and end < n / SR + 0.01: env[-fo:] *= np.cos(np.linspace(0, np.pi / 2, min(fo, L)))[-min(fo, L):]

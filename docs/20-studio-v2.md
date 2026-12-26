@@ -433,7 +433,11 @@ Fifty of them are the noises of five worlds (a ticket punch, a needle, a small c
 A room (`amb-...`) plays once: lay it again every `loop` seconds, and the copies melt into each other. A new sound gets its recipe in that file, then `sfx.py --add DIR` builds it and touches nothing that exists.
 Music beds: `curious` (the default),
 `pulse` (tools), `warm` (money in real life), `lift` (the turn), `tension`, `minimal` (one quiet sentence), `lofi` (long tutorials), `archive` (history).
-Each bed is six stems, so `s.musicStems(at, { drums: 0 })` can take a layer away. The mixer lays quiet room tone under everything.
+Five more belong to the five films with a world of their own: `omnibus` (the office form), `parlour` (the photo album), `lanterns` (the paper house), `fiveday` (the quilt)
+and `fieldnotes` (the field guide). How a scene calls them stands at the top of `studio/audio/worlds.py`: one section that goes round (`section: 'C*'`), a last chord that falls on
+a word (`hit: ['last', 'phrase']`), a wrong note, a bus that waits. Start them with a short fade, because every intro begins with a stroke.
+Each bed is five or six stems, so `s.musicStems(at, { drums: 0 })` can take a layer away. Take one away where a sound does the same thing: no second clock over a clock,
+no typing over a typewriter. The mixer lays quiet room tone under everything.
 
 A computer voice is named on screen in the first ten seconds by itself (`voiceLabel` in the film sets its text and place).
 

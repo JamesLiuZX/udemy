@@ -196,6 +196,7 @@ export class Scene {
     put(this.world, 'transform', `translate(${this.W / 2}px,${this.H / 2}px) rotate(${c.rot + steady}deg) scale(${z}) translate(${-(c.x + d.x)}px,${-(c.y + d.y)}px)`);
     this.t = t;
     for (const f of this.frameFns) f(t, tAbs - this.start);
+    gsap.ticker.sleep();                 // every seek wakes GSAP's own clock, and that clock then asks the browser for new pictures as fast as it can while the photograph is taken: up to 40% of the work, for nothing
   }
 }
 
