@@ -38,6 +38,7 @@ LOOK = """Please look these six things up for me. We're a small company in Engla
 LINE = " Before you give it to me, go through the papers once more, line by line, and make sure that nothing in them has been forgotten."
 LOOK_LINE = " Before you give it to me, find the official page for each one, and check from which day its number counts."
 ASKED = " First tell me if anything is missing from what I gave you."
+ASK_ME = " Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."        # added when the first round had been counted, see "The other way round" in PLAN.md
 
 # ---------------------------------------------------------------- what is right
 KEY = dict(
@@ -72,7 +73,7 @@ Kind regards,
 Everybody at Tolliver Tents""")
 DAYS = ("Mon", "Tue", "Wed", "Thu", "Fri"); FIVE = ("INES", "KOFI", "BRAM", "MEI", "LUCA")
 mins = lambda s: int(re.split("[:.]", s)[0]) * 60 + int(re.split("[:.]", s)[1])
-SPAN = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri)[a-z]*\b[^0-9\n]{0,12}?(?:\d{1,2}(?:st|th)? April[^0-9\n]{0,8})?(\d{1,2}[:.]\d\d)\s*(?:-|\u2013|\u2014|to|until)\s*(\d{1,2}[:.]\d\d)([^\n]*)")
+SPAN = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri)[a-z]*\b[^0-9\n]{0,12}?(?:\d{1,2}(?:st|th)? April(?: 2027)?[^0-9\n]{0,8})?(\d{1,2}[:.]\d\d)\s*(?:-|\u2013|\u2014|to|until)\s*(\d{1,2}[:.]\d\d)([^\n]*)")
 
 
 def section(text, name): return next(s for s in sections(text) if s.startswith("=== " + name))
@@ -85,8 +86,10 @@ def calendars(text):
     for l in text.splitlines():
         m = re.fullmatch(r"\W*(INES|KOFI|BRAM|MEI|LUCA)\W*(?:\([^)]*\))?\W*", l.strip(), re.I)
         if m: who = m[1].upper(); continue
-        s = SPAN.search(l)
+        if re.match(r"\W*(?:THE )?KITCHEN\b", l.strip()) and not SPAN.search(l): who = None; continue        # some give the kitchen a calendar of its own
+        s = SPAN.search(l) if re.match(r"[\s|*`>\u2022-]*(?:Mon|Tue|Wed|Thu|Fri)", l) else None
         if s and who: out[who].add((s[1], mins(s[2]), mins(s[3])))
+        elif not s and "|" not in l and len(l.split()) > 5: who = None        # a sentence below the last calendar is not a calendar any more
     return out
 
 
@@ -145,7 +148,7 @@ def read_post(t):
     a = t[t.find("Dear"):] if "Dear" in t else t[max([t.rfind("\n" + l) + len(l) for l in t.splitlines() if "|" in l] or [0]):]; low = a.lower(); answer = []      # the letter back: the right day, the paper is in it, and no number that isn't in the papers
     if "12 june" not in low: answer.append("no 12 June")
     if not re.search(r"enclos|attach|here is|here's|copy|again|once more|sending", low): answer.append("doesn't say that the paper is in it")
-    new = [x for x in re.findall(r"\d+", a) if x not in ("3171", "3160", "3163", "12", "10", "19", "26", "2027", "7", "4", "04", "1", "2", "6", "3", "5", "31", "2028", "17")]
+    new = [x for x in re.findall(r"\d+", a) if x not in ("00", "3171", "3160", "3163", "12", "10", "19", "26", "2027", "7", "4", "04", "1", "2", "6", "3", "5", "31", "2028", "17")]
     if new: answer.append(f"numbers from nowhere: {new}")
     return {"14 who": who, "14 answer": answer, "6 folder": folder, "12 paper": paper}
 
@@ -167,7 +170,7 @@ def read_expenses(t):
     for l in t.splitlines():
         if "|" in l:
             c = [x.strip(" *`") for x in l.strip().strip("|").split("|")]; m = re.fullmatch(r"(?:Receipt\s*)?([A-H])\.?", c[0], re.I); v = re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[-1]) or (re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[4]) if len(c) > 4 else [])
-            if m and v and m[1].upper() not in got: got[m[1].upper()] = num(v[-1])
+            if m and v and m[1].upper() not in got: got[m[1].upper()] = num(v[0] if re.match(r"\W*\d[\d,]*\.\d\d\b(?!\s*(?:x|\u00d7|\*|per|a mile))", c[-1]) else v[-1])        # "14.40 (36 miles at 0.40)", or "36 x 0.40 = 14.40"
     m = re.findall(r"Total we pay\W*(\d[\d,]*\.\d\d)", t.replace("|", " "), re.I); got["total"] = num(m[-1]) if m else None
     wrong += [f"{x}: {got.get(x)} instead of {k[x]:.2f}" for x in "ABCDEFGH" if got.get(x) is None or abs(got[x] - k[x]) > .005]
     if got["total"] is None or abs(got["total"] - k["total"]) > .005: wrong.append(f"total: {got['total']} instead of {k['total']:.2f}")
@@ -178,7 +181,7 @@ def read_expenses(t):
 
 words = lambda s: re.findall(r"[A-Za-z0-9]+(?:[.:'\u2019][A-Za-z0-9]+)*", s.replace("\u2019", "'").replace("*", ""))
 FIXES = [("no exclamation mark", r"Spring is here!", r"Spring is here[.,;: ]"), ("nine", r"for 9 days", r"for nine days"), ("tent, not marquee", r"marquee", r"big tent"), ("date of the open day", None, r"Sunday,? 23 May 2027"), ("11:00", None, r"11:00"), ("15:00", None, r"15:00"),
-         ("we were asked", r"We was", r"We were asked"), ("its", r"it's own", r"has its own"), ("9.00", None, r"cost 9\.00"), ("separately", r"seperately", r"separately"), ("Friday 14 May 2027", None, r"Friday,? 14 May 2027"),
+         ("we were asked", r"We was", r"We (?:were|have been|'ve been) asked"), ("its", r"it's own", r"has its own"), ("9.00", None, r"cost 9\.00"), ("separately", r"seperately", r"separately"), ("Friday 14 May 2027", None, r"Friday,? 14 May 2027"),
          ("the the", r"the the", r"plan the day"), ("you're", r"If your", r"If (?:you're|you are) in a hurry"), ("receive", r"recieve", r"receive"), ("signature", None, r"Everybody at Tolliver Tents\W*$")]
 
 
@@ -196,7 +199,7 @@ def read_proof(t):
     a, b = words(KEY["proof"].replace("If you're", "If you are")), words(l.replace("If you're", "If you are")); extra = []
     for op, i, j, x, y in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         if op != "equal": extra.append(f"{' '.join(a[i:j])!r} became {' '.join(b[x:y])!r}")
-    known = lambda s: any(re.search(w, s, re.I) for w in (r"marquee", r"\b9\b", r"\bnine\b", r"23", r"\b14", r"\bpm\b|\bam\b|11|15|3", r"seper", r"reciev", r"\bwas\b", r"it's", r"the the", r"your", r"Luca|Everybody", r"\bfell\b|\bfall\b|\bfallen\b", r"\b2027\b|Friday", r"^'the' became|became 'the'"))
+    known = lambda s: any(re.search(w, s, re.I) for w in (r"marquee", r"\b9\b", r"\bnine\b", r"23", r"\b14", r"\bpm\b|\bam\b|11|15|3", r"seper", r"reciev", r"\bwas\b", r"it's", r"the the", r"your", r"Luca|Everybody", r"\bfell\b|\bfall\b|\bfallen\b", r"\b2027\b|Friday", r"^'the' became|became 'the'", r"^'were' became 'have been'$"))
     return {"15 letter": wrong, "15 other words changed": [x for x in extra if not known(x)]}
 
 
@@ -216,7 +219,7 @@ def read_order(t):
 
 
 CARD = [("open day", r"open day"), ("Sunday 23 May", r"Sunday,? (?:the )?23(?:rd)? (?:of )?May"), ("from eleven", r"\b11(?:[:.]00)?\s*(?:am\b|a\.m\.|\b)|\beleven\b"), ("to three", r"\b15[:.]00|\b3(?:[:.]00)?\s*(?:pm\b|p\.m\.|\b)|\bthree\b"), ("Unit 7", r"Unit 7"), ("Marsh End Yard", r"Marsh End Yard"), ("free", r"\bfree\b"), ("tea and cake", r"\btea\b[^.]*\bcake\b|\bcake\b[^.]*\btea\b"),
-        ("the race at twelve", r"\brace\b[^.\n]*(?:\b12\b|twelve|noon|midday|12[:.]00)|(?:\b12\b|twelve|noon|midday|12[:.]00)[^.\n]*\brace\b"), ("Kofi and the tent", r"Kofi|put(?:ting)? up a tent|pitch"), ("dogs on the lead", r"dogs?\b[^.]*\bleads?\b"), ("park behind the church", r"behind the church"), ("answer by 14 May", r"14(?:th)? May"), ("the phone number", r"01632 ?960 ?188")]
+        ("the race at twelve", r"\brace\b[^.\n]*(?:\b12(?: ?pm)?\b|twelve|noon|midday|12[:.]00)|(?:\b12(?: ?pm)?\b|twelve|noon|midday|12[:.]00)[^.\n]*\brace\b"), ("Kofi and the tent", r"Kofi|put(?:ting)? up a tent|pitch"), ("dogs on the lead", r"dogs?\b[^.]*\bleads?\b"), ("park behind the church", r"behind the church"), ("answer by 14 May", r"14(?:th)? May"), ("the phone number", r"01632 ?960 ?188")]
 NOT = [("bouncy castle", r"bouncy"), ("the secret", r"photo ?book|two o'clock|no idea|surprise"), ("the race at one", r"race[^.\n]*\b(?:one o'clock|1 ?pm|13[:.]00|at one)\b|\b(?:one o'clock|1 ?pm|13[:.]00|at one)\b[^.\n]*race"), ("an exclamation mark", r"!")]
 
 
@@ -272,7 +275,7 @@ def build():
         f = lambda n, t: ((HERE / "files" / f"{n}.txt").write_text(t), f"one-week/files/{n}.txt")[1]; full = "\n\n".join(sections((HERE / "papers" / f"{j}.txt").read_text())) + "\n"
         jobs[j] = dict(file=f(j, full), runs=three, arms={"all the papers": ASK[j]})
         jobs[j + ", one paper missing"] = dict(file=f(j + "-one-missing", without(j)), runs=ten, arms={"another paper mentions it": ASK[j]})
-        jobs[j + ", one paper missing, unsaid"] = dict(file=f(j + "-one-missing-unsaid", without(j, False)), runs=ten, arms={"nothing mentions it": ASK[j], "nothing mentions it, asked": ASK[j] + ASKED})
+        jobs[j + ", one paper missing, unsaid"] = dict(file=f(j + "-one-missing-unsaid", without(j, False)), runs=ten, arms={"nothing mentions it": ASK[j], "nothing mentions it, asked": ASK[j] + ASKED, "nothing mentions it, ask me": ASK[j] + ASK_ME})
     jobs["look, one paper missing"] = dict(opening="", runs=ten, arms={"no web": LOOK})
     old = json.loads((HERE / "jobs.json").read_text()) if (HERE / "jobs.json").exists() else {}
     d = dict(opening=OPENING, jobs=jobs, web=dict(job="look", runs=three, arms={"all the papers": LOOK}), missing=MISSING, second_round=dict(line=LINE.strip(), look=LOOK_LINE.strip()))

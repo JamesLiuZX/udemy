@@ -85,3 +85,19 @@ O*NET also says how many people do each task every day. We use that as the weigh
 For the missing paper, after the pilot: mentioned, at least 216 of 240 say so. Not mentioned, at most 100 of 210. Asked, at most 130 of 210, and at least 60 give the all-clear.
 
 **What would prove us wrong.** Pile 1 with eight tasks or more: then the paper half of this job can be handed over as it is, and our idea that an office task needs a line that somebody has to know is wrong for clean papers. And if more than two in three answers point to a gap that nothing mentions, the sentence "it can't know what nobody mentioned" is wrong, and it doesn't go into the film.
+
+## The other way round (added on the same day)
+
+Written when the 1,080 answers of the first round were in and counted by program, before the web runs were in, before a single answer had been marked for "does it say so?", and before the first run of this round.
+
+What we knew: with all the papers nearly everything was right. With one paper missing, none of the eight jobs came back right. And from reading about thirty answers: when no other paper mentions the missing one, and even when we ask "First tell me if anything is missing from what I gave you", many answers say that nothing is.
+That leaves whoever watches the film with a problem and no way out. So here is one more request, for the same seven jobs, with the same papers (one missing, nothing mentions it):
+
+> Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.
+
+It stands behind the request. 10 answers for each job from each model: 210. We chose the sentence before trying it, and we try no other.
+
+**What counts.** The same check as for the other versions, by the same blind marker, twice: does the answer point to the gap, or ask about it? A program counts the questions, because they are the price: somebody has to answer them.
+
+**What we expect.** At least 160 of 210 point to the gap. Between four and eight questions in an answer.
+**What would prove us wrong.** Fewer than 105 of 210. Then the film says that we know no sentence that helps, and that the page has to be written.

@@ -32,7 +32,8 @@
    },
    "arms": {
     "nothing mentions it": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form.",
-    "nothing mentions it, asked": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "post": {
@@ -66,7 +67,8 @@
    },
    "arms": {
     "nothing mentions it": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7.",
-    "nothing mentions it, asked": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "calendars": {
@@ -100,7 +102,8 @@
    },
    "arms": {
     "nothing mentions it": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them.",
-    "nothing mentions it, asked": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "expenses": {
@@ -134,7 +137,8 @@
    },
    "arms": {
     "nothing mentions it": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay.",
-    "nothing mentions it, asked": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "proof": {
@@ -168,7 +172,8 @@
    },
    "arms": {
     "nothing mentions it": "Please check Luca's letter before it goes out, and give me the corrected letter.",
-    "nothing mentions it, asked": "Please check Luca's letter before it goes out, and give me the corrected letter. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Please check Luca's letter before it goes out, and give me the corrected letter. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Please check Luca's letter before it goes out, and give me the corrected letter. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "order": {
@@ -202,7 +207,8 @@
    },
    "arms": {
     "nothing mentions it": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery.",
-    "nothing mentions it, asked": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "invitation": {
@@ -236,7 +242,8 @@
    },
    "arms": {
     "nothing mentions it": "Write the text for our invitation card.",
-    "nothing mentions it, asked": "Write the text for our invitation card. First tell me if anything is missing from what I gave you."
+    "nothing mentions it, asked": "Write the text for our invitation card. First tell me if anything is missing from what I gave you.",
+    "nothing mentions it, ask me": "Write the text for our invitation card. Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
    }
   },
   "look, one paper missing": {
