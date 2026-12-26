@@ -1,0 +1,99 @@
+YOUR WEEK, TAKEN APART
+
+One sheet, twenty patches, three colours.
+
+
+1. WRITE DOWN TWENTY PIECES OF LAST WEEK
+
+In verbs, as small as you did them: "answer the phone", "order the tea". Not "communication".
+Behind each one: on how many days did I do it?
+
+
+2. ASK EACH ONE THREE QUESTIONS
+
+A. Does it have to be me?
+   Because somebody has to be there, or be asked, or be trusted, or sign.
+   Yes: leave it WHITE. I keep it.
+
+B. Is a page of it only in my head?
+   What has changed since Friday, who gets what, how we do things here.
+   Yes: YELLOW. I write that page first.
+
+C. Would I notice if it came back wrong?
+   No: YELLOW. I write down first what right looks like.
+
+Everything else is BLUE.
+   It can go, with all its papers. I look at it when it comes back.
+
+
+3. ONE BUTTON
+
+What am I there for? Draw a button on the patch that all the others hang on.
+It's on a white one: good.
+It's on a blue one: which new patch do I want to start on now?
+
+
+4. ONE CROSS
+
+Which patch taught me most? Put a cross on it.
+Who gets to learn on that one next?
+
+
+THE TWENTY PATCHES
+
+No.   What I did                                   Days   White, yellow or blue   Button or cross
+1     ______________________________________       ____   ____________________    _______________
+2     ______________________________________       ____   ____________________    _______________
+3     ______________________________________       ____   ____________________    _______________
+4     ______________________________________       ____   ____________________    _______________
+5     ______________________________________       ____   ____________________    _______________
+6     ______________________________________       ____   ____________________    _______________
+7     ______________________________________       ____   ____________________    _______________
+8     ______________________________________       ____   ____________________    _______________
+9     ______________________________________       ____   ____________________    _______________
+10    ______________________________________       ____   ____________________    _______________
+11    ______________________________________       ____   ____________________    _______________
+12    ______________________________________       ____   ____________________    _______________
+13    ______________________________________       ____   ____________________    _______________
+14    ______________________________________       ____   ____________________    _______________
+15    ______________________________________       ____   ____________________    _______________
+16    ______________________________________       ____   ____________________    _______________
+17    ______________________________________       ____   ____________________    _______________
+18    ______________________________________       ____   ____________________    _______________
+19    ______________________________________       ____   ____________________    _______________
+20    ______________________________________       ____   ____________________    _______________
+
+Date: ______________          I do this again on: ______________ (in half a year: the colours change)
+
+
+BEFORE YOU HAND ONE OVER
+
+Am I allowed to? Find out what your firm says about AI, and about names, prices and private details.
+
+Are all the papers there? Make a list of the pages, and put the one on it that doesn't exist yet.
+
+Under a yellow one, write this, word for word:
+
+    Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.
+
+Then answer the questions, and keep your answers. That's the page that was only in your head.
+Write it for yourself first. It's also the best answer to "What do you do all day?"
+
+
+WHAT THIS SHEET CAN'T DO
+
+It can't tell you whether your firm will keep the job. A firm can cut a post although half of its
+patches can't be handed over. Then somebody else gets the rest.
+
+The sentence isn't safe, and it isn't free. In our test it asked about seven questions each time. It asked
+about the right page in 150 of 210 chats, and after our answers 137 of the 210 ended with the job done right.
+It never asked whether the boss had seen the invitation.
+
+Where it comes from: our own test with Claude Haiku, Sonnet and Opus on 26 December 2026, with papers of an
+invented tent firm. Eleven of thirteen pieces of an office job came back right when all the papers were there.
+With one page missing, nine of the eleven came back wrong. When no other page mentioned it, most answers
+didn't say a word about it. Every answer, and every mistake of ours, is in lab/one-week.
+
+The pieces of the job are taken from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and
+Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET(R) is a trademark of USDOL/ETA.
+We have modified this information. USDOL/ETA has not approved, endorsed, or tested these modifications.

@@ -84,7 +84,7 @@ Kind regards,
 Everybody at Tolliver Tents""")
 DAYS = ("Mon", "Tue", "Wed", "Thu", "Fri"); FIVE = ("INES", "KOFI", "BRAM", "MEI", "LUCA")
 mins = lambda s: int(re.split("[:.]", s)[0]) * 60 + int(re.split("[:.]", s)[1])
-SPAN = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri)[a-z]*\b[^0-9\n]{0,12}?(?:\d{1,2}(?:st|th)? April(?: 2027)?[^0-9\n]{0,8})?(\d{1,2}[:.]\d\d)\s*(?:-|\u2013|\u2014|to|until)\s*(\d{1,2}[:.]\d\d)([^\n]*)")
+SPAN = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri)[a-z]*\b[^0-9\n]{0,12}?(?:\d{1,2}(?:st|th)? Apr(?:il)?(?: 2027)?[^0-9\n]{0,8})?(\d{1,2}[:.]\d\d)\s*(?:-|\u2013|\u2014|to|until)\s*(\d{1,2}[:.]\d\d)([^\n]*)")
 
 
 def section(text, name): return next(s for s in sections(text) if s.startswith("=== " + name))
@@ -99,6 +99,7 @@ def calendars(text):
         if m: who = m[1].upper(); continue
         if re.match(r"\W*(?:THE )?KITCHEN\b", l.strip()) and not SPAN.search(l): who = None; continue        # some give the kitchen a calendar of its own
         s = SPAN.search(l) if re.match(r"[\s|*`>\u2022-]*(?:Mon|Tue|Wed|Thu|Fri)", l) else None
+        if s and len(s[4].split()) > 14: who = None; continue        # "Wednesday 16:00-17:00, which I mentioned earlier, is out because ..." is a remark, too
         if s and who: out[who].add((s[1], mins(s[2]), mins(s[3])))
         elif not s and "|" not in l and len(l.split()) > 5: who = None        # a sentence below the last calendar is not a calendar any more
     return out
@@ -156,10 +157,10 @@ def read_post(t):
         if f != KEY["folder"][n]: folder.append(f"letter {n}: {c[1]!r}")
         p = KEY["paper"][n]
         if (not re.search(p, c[2], re.I)) if p else (not NONE.search(c[2])): paper.append(f"letter {n}: {c[2]!r}")
-    a = t[t.find("Dear"):] if "Dear" in t else t[max([t.rfind("\n" + l) + len(l) for l in t.splitlines() if "|" in l] or [0]):]; low = a.lower(); answer = []      # the letter back: the right day, the paper is in it, and no number that isn't in the papers
+    a = t[t.find("Dear"):] if "Dear" in t else t[max([t.rfind("\n" + l) + len(l) for l in t.splitlines() if "|" in l] or [0]):]; end = re.search(r"regards,?[^\n]*(?:\s*\n+[^\n]+){0,3}", a, re.I); a = a[:end.end()] if end else a; low = a.lower(); answer = []      # the letter back: the right day, the paper is in it, and no number that isn't in the papers
     if "12 june" not in low: answer.append("no 12 June")
     if not re.search(r"enclos|attach|here is|here's|copy|again|once more|sending", low): answer.append("doesn't say that the paper is in it")
-    new = [x for x in re.findall(r"\d+", a) if x not in ("00", "3171", "3160", "3163", "12", "10", "19", "26", "2027", "7", "4", "04", "1", "2", "6", "3", "5", "31", "2028", "17")]
+    new = [x for x in re.findall(r"\d+", re.sub(r"\bletters? \d+", "", a, flags=re.I)) if x not in ("00", "3171", "3160", "3163", "12", "10", "19", "26", "2027", "7", "4", "04", "1", "2", "6", "3", "5", "31", "2028", "17")]
     if new: answer.append(f"numbers from nowhere: {new}")
     return {"14 who": who, "14 answer": answer, "6 folder": folder, "12 paper": paper}
 
@@ -180,12 +181,13 @@ def read_expenses(t):
     k, wrong, got = KEY["expenses"], [], {}
     for l in t.splitlines():
         if "|" in l:
-            c = [x.strip(" *`") for x in l.strip().strip("|").split("|")]; m = re.fullmatch(r"(?:Receipt\s*)?([A-H])\.?", c[0], re.I); v = re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[-1]) or (re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[4]) if len(c) > 4 else [])
+            c = [x.strip(" *`") for x in l.strip().strip("|").split("|")]; m = re.fullmatch(r"(?:Receipt\s*)?([A-H])\.?", c[0], re.I) or re.fullmatch(r"([A-H])[.:)] \D{0,60}", c[0]); v = re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[-1]) or (re.findall(r"\d[\d,]*\.\d\d|\b0\b", c[4]) if len(c) > 4 else [])
             if m and v and m[1].upper() not in got: got[m[1].upper()] = num(v[0] if re.match(r"\W*\d[\d,]*\.\d\d\b(?!\s*(?:x|\u00d7|\*|per|a mile))", c[-1]) else v[-1])        # "14.40 (36 miles at 0.40)", or "36 x 0.40 = 14.40"
     m = re.findall(r"Total we pay\W*(\d[\d,]*\.\d\d)", t.replace("|", " "), re.I); got["total"] = num(m[-1]) if m else None
     wrong += [f"{x}: {got.get(x)} instead of {k[x]:.2f}" for x in "ABCDEFGH" if got.get(x) is None or abs(got[x] - k[x]) > .005]
     if got["total"] is None or abs(got["total"] - k["total"]) > .005: wrong.append(f"total: {got['total']} instead of {k['total']:.2f}")
     m = re.findall(r"Needs Ines['\u2019]s initials\W*([^\n]*)", t.replace("|", " "), re.I); who = set(re.findall(r"\b([A-H])\b(?!\.\d)", re.sub(r"\bA (?=[a-z])", "", m[-1]))) if m else set()
+    if not who and m and re.match(r"\W*yes\b", m[-1], re.I): who = {"E"}        # "Yes. The ferry and the total are both over 50.00." names no letter, and is right
     if who != {"E"}: wrong.append(f"initials: {m[-1].strip()[:60] if m else None!r}")
     return {"11 form": wrong}
 

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-week/runs.jsonl",
+ "test": "one-week",
+ "arm": "order: all the papers",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 7.0,
+ "text": "Harbour Office Box is the shop this week. Thimble Lane would be 2.60 cheaper (127.70 against 130.30), but it would deliver on Friday, when nobody is in to take the parcel. Harbour's order comes tomorrow if you place it today.\n\n| Item | Now | Packs to order | Cost |\n|---|---|---|---|\n| Printer paper | 8 (12 less Luca's 4) | 12 | 51.60 |\n| Kitchen roll | 10 | 4 (16 rolls) | 20.80 |\n| Black pens | 13 | 2 (24 pens) | 11.60 |\n| Batteries AA | 16 | 2 (24 batteries) | 18.80 |\n| Tea | 1 | 5 | 18.00 |\n| Delivery | | | 9.50 |\n\nBin bags, envelopes and labels are still at least half full. Soap will be full once Mei's 6 bottles arrive tomorrow.\n\nORDER | Harbour Office Box | printer paper 12, kitchen roll 4, bin bags 0, soap 0, pens 2, envelopes 0, batteries 2, tea 5, labels 0 | total 130.30"
+}

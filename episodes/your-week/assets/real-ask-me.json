@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/one-week/runs.jsonl",
+ "test": "one-week",
+ "arm": "order, one paper missing, unsaid: nothing mentions it, ask me",
+ "run": 9,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 7.7,
+ "text": "Before I start, here's what the papers don't tell me:\n\n1. **Has anything changed since Friday's count?** For example, a weekend job that used batteries or bin bags, stock kept in a van or another room, or something already ordered or bought.\n2. **Is anything unusual coming up before the next order?** A big booking or a mailing could mean we need more of something, even if it isn't below half yet.\n3. **Can everything wait until Friday?** There was only 1 box of tea and 2 bottles of soap on Friday. If something would run out first, Harbour's next-day delivery might matter more than price.\n4. **Will someone be in to take the delivery**, both tomorrow and on Friday?\n5. **Is there any reason not to use either shop this week?** For example, an unpaid account, something out of stock, a bad past delivery, or prices that have changed since these were written down.\n6. **Does the office have any habits the sheet leaves out?** Perhaps a particular tea or pen people insist on, something that always runs short, or a spending limit that needs someone's approval.\n\n\"No\" or \"don't know\" is fine for any of them. If there's nothing to add, I'll work from the count and prices as written."
+}

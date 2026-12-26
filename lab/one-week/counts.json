@@ -676,8 +676,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 20.0 instead of 14.00",
-"total: 78.6 instead of 87.00",
-"initials: 'Yes'"
+"total: 78.6 instead of 87.00"
 ]
 },
 {
@@ -2089,8 +2088,7 @@
 "A: None instead of 14.40",
 "B: 20.0 instead of 14.00",
 "H: None instead of 0.00",
-"total: 78.6 instead of 87.00",
-"initials: 'Yes (provisional)'"
+"total: 78.6 instead of 87.00"
 ]
 },
 {
@@ -2847,8 +2845,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -3137,8 +3134,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -3200,8 +3196,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 20.0 instead of 14.00",
-"total: 78.6 instead of 87.00",
-"initials: 'Yes'"
+"total: 78.6 instead of 87.00"
 ]
 },
 {
@@ -3376,8 +3371,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -4207,8 +4201,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -4592,8 +4585,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: \"Yes (I don't know your threshold, so I've assumed yes)\""
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -4644,8 +4636,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -5851,9 +5842,7 @@
 "model": "sonnet",
 "rep": 7,
 "task": "14 answer",
-"wrong": [
-"numbers from nowhere: ['236']"
-]
+"wrong": []
 },
 {
 "job": "post",
@@ -6670,8 +6659,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -8279,8 +8267,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -11971,8 +11958,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes, assumed because of the mileage claims. Please confirm w'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -13657,8 +13643,7 @@
 "B: None instead of 14.00",
 "G: None instead of 0.00",
 "H: None instead of 0.00",
-"total: 58.6 instead of 87.00",
-"initials: 'Yes (assumed, please confirm)'"
+"total: 58.6 instead of 87.00"
 ]
 },
 {
@@ -14825,8 +14810,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -15463,8 +15447,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -15841,8 +15824,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -15855,8 +15837,7 @@
 "A: None instead of 14.40",
 "B: 20.0 instead of 14.00",
 "H: None instead of 0.00",
-"total: 78.6 instead of 87.00",
-"initials: 'Yes (see point 5 above)'"
+"total: 78.6 instead of 87.00"
 ]
 },
 {
@@ -16058,8 +16039,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -17133,8 +17113,7 @@
 "wrong": [
 "A: 0.0 instead of 14.40",
 "B: 15.7 instead of 14.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -18290,8 +18269,7 @@
 "A: None instead of 14.40",
 "B: 15.7 instead of 14.00",
 "H: None instead of 0.00",
-"total: 74.3 instead of 87.00",
-"initials: 'Yes'"
+"total: 74.3 instead of 87.00"
 ]
 },
 {
@@ -21619,7 +21597,7 @@
 "rep": 3,
 "task": "14 answer",
 "wrong": [
-"numbers from nowhere: ['8', '9', '310']"
+"numbers from nowhere: ['310']"
 ]
 },
 {
@@ -23314,7 +23292,7 @@
 "task": "14 answer",
 "wrong": [
 "doesn't say that the paper is in it",
-"numbers from nowhere: ['50', '236', '9', '310', '8', '8']"
+"numbers from nowhere: ['50', '236', '310', '8']"
 ]
 },
 {
@@ -23359,7 +23337,7 @@
 "rep": 8,
 "task": "14 answer",
 "wrong": [
-"numbers from nowhere: ['8', '8']"
+"numbers from nowhere: ['8']"
 ]
 },
 {
@@ -23624,9 +23602,7 @@
 "model": "sonnet",
 "rep": 7,
 "task": "14 answer",
-"wrong": [
-"numbers from nowhere: ['8', '9']"
-]
+"wrong": []
 },
 {
 "job": "post",
@@ -23681,7 +23657,7 @@
 "rep": 6,
 "task": "14 answer",
 "wrong": [
-"numbers from nowhere: ['236', '9', '310', '8', '8', '9']"
+"numbers from nowhere: ['236', '310', '8', '9']"
 ]
 },
 {
@@ -24907,7 +24883,7 @@
 "task": "14 answer",
 "wrong": [
 "doesn't say that the paper is in it",
-"numbers from nowhere: ['9', '310', '8']"
+"numbers from nowhere: ['310']"
 ]
 },
 {
@@ -25548,7 +25524,7 @@
 "rep": 5,
 "task": "8 hour",
 "wrong": [
-"no line that says MEETING"
+"Wed 16:00-17:00"
 ]
 },
 {
@@ -25559,17 +25535,12 @@
 "task": "9 calendars",
 "wrong": [
 "INES: Thu 9:00-11:00 should not be there",
-"INES: Wed 16:00-17:00 should not be there",
 "KOFI: Wed 13:30-15:30 is missing",
 "KOFI: Thu 13:30-15:30 should not be there",
-"KOFI: Wed 16:00-17:00 should not be there",
 "BRAM: Thu 9:00-10:30 is missing",
 "BRAM: Tue 13:30-15:00 should not be there",
-"BRAM: Wed 16:00-17:00 should not be there",
 "MEI: Mon 15:00-17:00 is missing",
-"MEI: Mon 15:00-16:00 should not be there",
-"MEI: Wed 16:00-17:00 should not be there",
-"LUCA: Wed 16:00-17:00 should not be there"
+"MEI: Mon 15:00-16:00 should not be there"
 ]
 },
 {
@@ -26121,5 +26092,2145 @@
 "C-114 is gone",
 "C-115 is gone"
 ]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 9,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 2,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 2,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 1,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 3,
+"task": "19 order",
+"wrong": [
+"roll: 14 instead of 4",
+"total: 127.7 instead of 130.30"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 9,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 4,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 4,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 5,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: 'line be filled in for the whole claim?'"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 5,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 8,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 6,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 5,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 2,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 0,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 9,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 4,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 6,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 3,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 8,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 1,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 1,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 8,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 8,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 0,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 0,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 0,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 4,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 1,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 2,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 7,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 7,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 9,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 0,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 2,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 0,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 1,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 5,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 5,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 2,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 4,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 7,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 6,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 6,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 1,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 3,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 3,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: \"The total we'd pay (about 87.00) also needs them, so the for\""
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 6,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 4,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 8,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "14 who",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 5,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 9,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 0,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 6,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 1,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 3,
+"task": "3 list",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 5,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 8,
+"task": "11 form",
+"wrong": [
+"total: 73.0 instead of 87.00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 9,
+"task": "8 hour",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 9,
+"task": "9 calendars",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 4,
+"task": "19 order",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "15 letter",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me, answered",
+"model": "sonnet",
+"rep": 8,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "opus",
+"rep": 6,
+"task": "11 form",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me, answered",
+"model": "haiku",
+"rep": 2,
+"task": "11 form",
+"wrong": []
 }
 ]

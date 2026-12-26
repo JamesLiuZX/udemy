@@ -47,15 +47,17 @@ published, with the losers left in.
 | [`flash-cards`](flash-cards/) | Three of your ten notes are wrong. Do the mistakes come back on the cards? | 80 | Two of three models put all three right, unasked, 30 of 30. The smallest taught them back in 8 of 10 sets. "First tell me what in my notes is wrong" ended that | Half |
 | [`tutor-card`](tutor-card/) | One card for learning with an AI: does it hold when you're stuck, or half right? | 360 | Yes, and it shrank from five lines to three. The hint line did nothing. The line about gaps earned its place | Half |
 | [`tell-the-boss`](tell-the-boss/) | "I used AI for this." on a yearly report: what do three AI readers do with that line? | 708 | The mark didn't move: 89 with it and 89 without. One longer line won 24 choices of 24, "... and wrote down how, so that the whole office can do the next one the same way", and against itself without the word AI it was nearly a draw. The smallest model left the AI out of 35 of 42 summaries. Once the boss had said "their own work", it turned down whoever had mentioned AI, 16 of 16 | Mostly not |
+| [`one-week`](one-week/) | Twenty tasks of one office job, from the US government's own list. Which come back right, and what happens when one page is missing? | 1,499 | Thirteen fit on paper. Eleven came back right without help, at least 56 times out of 60; we had guessed four. Take out the page with the house rules, and nine of them go wrong: one order 90 times out of 90 in the same way, to the penny. If no other page mentioned the gap, 80 of 210 answers named it. "First tell me if anything is missing" made that 114 or 115, and brought 69 all-clears. "Don't start yet. What would somebody who works here know that isn't in these papers? Ask me." asked about it in 150 of 210, and after our answers 137 jobs were right | No |
 
-That is 6,741 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
+That is 8,240 answers from an AI. Every one is in the folders, and so is every mistake of ours: a job with a deadline that had already passed (`one-line`, round one), a marking sheet that ignored the subject line
 (`one-line`, the update), a row that we forgot to number (`portfolio-check`),
 an answer sheet that misread the word "today" (`office`, found and tested in `today`), a plan that called a good guess "the true reason" (`no-reason`),
 a column "something else is wrong" that was only a number until we had the sentences listed, and a list of twelve decisions with a yes missing in it (both `forty-pages`).
 
 **How the AI tests are run.** Each run is a fresh Claude that sees one message, plus a few lines of technical housekeeping that
 Claude Code adds to every call (the date, the operating system). No memory, no web, no files, no tools, no earlier chat.
-The exceptions are second messages (some runs in `bad-news`, `hard-replies`, `stairs`, `numbers-first`, `own-mistake` and `tutor-card`): there the chat goes on from a saved answer, word for word.
+The exceptions are second messages (some runs in `bad-news`, `hard-replies`, `stairs`, `numbers-first`, `own-mistake`, `tutor-card` and `one-week`): there the chat goes on from a saved answer, word for word.
+In 60 runs of `one-week` the AI could search the web, because the job was to look things up.
 One test cuts a long text into parts (`forty-pages`): there, one answer is five messages. The runs go
 through the Claude Code command line at medium effort, not through the Claude app, so the app may behave a little differently.
 Models are the ones current on the day in the folder's plan. Repeat the tests later and you will get other numbers.
