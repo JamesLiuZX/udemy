@@ -33,7 +33,16 @@ export const CHROME = ['--use-angle=swiftshader', '--enable-unsafe-swiftshader',
   '--force-color-profile=srgb', '--hide-scrollbars', '--disable-frame-rate-limit', '--disable-gpu-vsync', '--disable-background-timer-throttling', '--allow-file-access-from-files', '--autoplay-policy=no-user-gesture-required', '--js-flags=--expose-gc'];     // gc: see __seek in player.html
 
 /** Start Chromium at a picture density. The density has to be a launch flag: pictures are taken through our own connection, which does not know the page's setting. */
-export const launch = (scale = 1) => chromium.launch({ args: scale === 1 ? CHROME : [...CHROME, `--force-device-scale-factor=${scale}`] });
+export const launch = async (scale = 1) => { const b = await chromium.launch({ args: scale === 1 ? CHROME : [...CHROME, `--force-device-scale-factor=${scale}`] }); handOn(); return b; };
+
+/** A browser opens a session of its own, so it loses the right of way that a queue has given to its shell ("echo -9 > /proc/self/autogroup"). Hand it on to everything we have started. Linux only; elsewhere nothing happens. */
+function handOn() {
+  try {
+    const nice = +(fs.readFileSync('/proc/self/autogroup', 'utf8').match(/nice (-?\d+)/)?.[1] ?? 0), kids = {}; if (!nice) return;
+    for (const p of fs.readdirSync('/proc').filter(x => /^\d+$/.test(x))) try { const s = fs.readFileSync(`/proc/${p}/stat`, 'utf8'); (kids[s.slice(s.lastIndexOf(')') + 2).split(' ')[1]] ??= []).push(p); } catch { /* it has just ended */ }
+    for (const todo = [process.pid]; todo.length;) { const p = todo.pop(); todo.push(...kids[p] ?? []); try { fs.writeFileSync(`/proc/${p}/autogroup`, String(nice)); } catch { /* the same */ } }
+  } catch { /* no such file on this system */ }
+}
 
 export async function openPage(browser, url, W, H, scale = 1) {
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: scale });

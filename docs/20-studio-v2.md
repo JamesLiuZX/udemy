@@ -340,7 +340,10 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
 - **Memory.** One browser needs about 1 GB in 3D. Use `--workers 3` there, and never run the voice at the same time as a 3D film. 16 GB is not much.
   The mixer works in pieces of twenty seconds and needs about 1.5 GB for a film of ten minutes.
 - **No short time limits.** On a busy machine a still can take a minute. Send long jobs to the background with `nohup`, and never wrap one in `timeout 30`.
-- **Give one job the right of way** with `echo -12 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here.
+- **Give one job the right of way** with `echo -9 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here. The renderer hands the number on to its
+  browsers (since 26 December 2026: before, a browser opened a session of its own and lost it, and a film that should have come first got a tenth of the machine).
+- **One voice and one render at a time.** Two queues, each a shell script that takes the next folder from a text file, are quicker than five jobs side by side, and nothing dies for want of memory.
+  Start a queue with `nohup setsid <script> > log 2>&1 &`: an ordinary background job of a session is ended after two hours.
 - **The same frame twice must be the same picture.** `node studio/tools/twice.mjs episodes/<slug>` draws frames in two different orders and compares them. It has to report
   0 different. Scenes are mounted, removed and mounted again: keep nothing in module variables, ask `s.root`.
 - **Which finished videos are out of date?** When the kit has changed since a video was rendered, `python3 studio/tools/stale.py <folder>` draws its frames again, compares them with the
