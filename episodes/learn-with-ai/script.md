@@ -252,7 +252,7 @@ So if you only want to know when the shop shuts, just ask. Keep the three lines 
 > see: two kitchen scales. On one, "learned", the needle goes up; on the other, "felt like", it goes down, at the same moment. Then a shop door with its opening hours, a quick glance, done. On "pension": the recipe card, line one filled in for once with something else: I want to understand how my pension works. My first guess: a pot with my name on it.
 > sound: two spring scales.
 > source: S6
-> james: [INSTRUCTOR-INPUT: optional. One thing you asked an AI to explain this year and could not explain a week later, in one or two sentences. The film is complete without it.]
+> james: room for a line of your own, if you like: one thing you asked an AI to explain this year and could not explain a week later. The film is complete without it, and the page "Season one" asks for it (key orange in studio/season/season.yaml).
 
 ## again {lead: 0.5, tail: 0.7}
 So. One more time. Out loud. [pause 0.5] Why is it warmer in summer than in winter?
