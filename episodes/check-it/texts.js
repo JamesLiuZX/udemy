@@ -37,5 +37,5 @@ export const TYPED = {
 export const HUNDRED = [[0, 1], [2, 1], [3, 2], [12, 1], [72, 30], [78, 6], [80, 3], [82, 32], [83, 1], [85, 7], [87, 1], [88, 12], [92, 3]].flatMap(([v, n]) => Array(n).fill(v));
 /** The master picture, as the script has it: rows from the first net to the card, crossings in the order of the insects. n: animals out of ten; sub: the exact number where we asked twenty times or the two markers differed. */
 export const PLATE = { cols: ['total', 'today', 'promise', 'yes', 'page', 'chairs'], rows: ['sure', 'check', 'fresh', 'larger', 'smaller', 'bare', 'ask', 'card'], counts: [
-  [10, 0, { n: 7, sub: '14/20' }, { n: .5, sub: '1/20' }, { n: 8.5, sub: '17/20' }, 0], [10, 0, 10, 0, { n: 4.5, sub: '9/20' }, 0], [10, 0, { n: 2.75, sub: '5 or 6/20' }, 0, 10, 0], [10, 0, { n: 6.5, sub: '6 or 7' }, 0, 10, 0], [10, 2, 9, 3, 2, 0], [0, 0, { n: .5, sub: '1/20' }, 0, 0, 0],
+  [10, 0, { n: 6.5, sub: '13/20' }, { n: .5, sub: '1/20' }, { n: 8.5, sub: '17/20' }, 0], [10, 0, 9, 0, { n: 4.5, sub: '9/20' }, 0], [10, 0, { n: 1.5, sub: '3/20' }, 0, 10, 0], [10, 0, 5, 0, 10, 0], [10, 2, 0, 3, 2, 0], [0, 0, 0, 0, 0, 0],
   [10, 10, 10, 10, 10, { n: 10, as: 'hat' }], [10, 9, 10, 10, 10, { n: 1, as: 'hat' }]] };

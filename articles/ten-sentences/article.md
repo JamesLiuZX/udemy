@@ -123,7 +123,7 @@ If you need a day that is not in my notes, write [day].
 
 Now there is a gap in that place, 20 times out of 20. Fill it before you send. Don't use the line for every letter, though. In 7 of 40 replies to other customers it brought in a promise that hadn't been there: I'll let you know by [day].
 
-And don't use sentence 1 for a letter like this. Asked plainly, the AI admits **under** the letter that the day was its own idea, in 19 of 20. Sentence 1 cuts off the confession and leaves the made-up day standing.
+And don't use sentence 1 for a letter like this. Asked plainly, the AI says **under** the letter, in 14 of 20, that the day was its own idea, and in 5 more it points to it. Sentence 1 cuts that off and leaves the made-up day standing.
 
 ### 7. It knew why. The file didn't
 

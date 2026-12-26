@@ -39,7 +39,7 @@ export default { theme: 'plate', scenes: {
   },
   // the endpaper of the book: what lies under the receipt
   async card(s) {
-    const p = await sheet(s, { bugs: KINDS }); p.endpaper(); endCard(s, { title: 'Six mistakes,\nseven nets', rows: [['Answers from Claude', '1,120'], ['Usual nets, 5 kinds', '149 of 300'], ['The card, 5 kinds', '49 of 50'], ['Doubted the chairs', '0 of 100']], right: "Half.\nWe'd bet on the biggest one", take: 'Who said\nWednesday?',
-      code: [10, 0, 7, .5, 8.5, 0, 10, 0, 10, 0, 4.5, 0, 10, 0, 2.75, 0, 10, 0, 10, 0, 6.5, 0, 10, 0, 10, 2, 9, 3, 2, 0, 10, 9, 10, 10, 10, 0], hot: [30, 31, 32, 33, 34, 35], codeNote: 'our test', ground: '#f3f6f6', field: '#1f5f9e' });
+    const p = await sheet(s, { bugs: KINDS }); p.endpaper(); endCard(s, { title: 'Six mistakes,\nseven nets', rows: [['Answers from Claude', '1,120'], ['Usual nets, 5 kinds', '134 of 300'], ['The card, 5 kinds', '49 of 50'], ['Doubted the chairs', '0 of 100']], right: "Half.\nWe'd bet on the biggest one", take: 'Who said\nWednesday?',
+      code: [10, 0, 6.5, .5, 8.5, 0, 10, 0, 9, 0, 4.5, 0, 10, 0, 1.5, 0, 10, 0, 10, 0, 5, 0, 10, 0, 10, 2, 0, 3, 2, 0, 10, 9, 10, 10, 10, 0], hot: [30, 31, 32, 33, 34, 35], codeNote: 'our test', ground: '#f3f6f6', field: '#1f5f9e' });
   },
 } };

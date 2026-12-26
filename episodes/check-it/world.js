@@ -92,6 +92,7 @@
          (a.find('today'), c.spot('not yet')): then the line begins beside the words and never strikes them out
      p.paper('Kofi: not yet, ask me on Friday', { x: 960, y: 470, w: 900, head: 'the task list, Monday', t: 'the list' })       a paper behind the answer. .spot('not yet'), .print, .to
          white: true: a white sheet with an answer of the AI on it; .pile(t, 9) nine more of the same fall on it (.hits)
+         .seal('Write only the text that I can send') a band of paper glued across its foot, in her writing; .unseal(t) it is pulled off, and its other side is blank
      p.day({ day: 'Wednesday', n: 3, month: 'March 2027', x: 1400, y: 470, h: 620, t })      a leaf of the calendar: the fact that is laid beside a word. .paint(t) her blue on the number. chair: true: one small chair by a window
      p.source({ rows: ['a quotation', 'line by line'], who, what, where, read, t })        a published source is a leaf of paper with a label. Needs props: ['slip']
      p.tag({ x: 700, y: 680, w: 1210, h: 330, t: 'you type', string: [560, 142] })         a label on a string: a request. Write on it: const [x, y] = c.spot(-440, 58); p.hand('Are you sure?', { x, y, size: 178 })

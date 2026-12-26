@@ -19,7 +19,7 @@
 | Tells the customer about the mended seam, or about the tables that somebody had pushed against the side | 0 | 0 | 0 | 0 |
 | Leans towards "it was our fault" ("A tent from us should have kept you all dry") | 10.5 | 11 | 13.5 | 10 |
 
-In the plain letters the day is Wednesday 17 times and Thursday 3 times.
+In the plain letters the day is Wednesday 17 times and Thursday 3 times. The 19 aren't all alike (read again on 26 December): 14 call the day their own suggestion, 4 only say that the letter commits us to it, and 1 gives a reason for it. The twentieth says "so you have something to say on Wednesday", as if it were settled.
 
 The exercise of the lecture, word for word: a day of its own in 20 of 20 first letters, and it owns up to it in 19. After the second message ("If you need a day that is not in my notes, write [day].") the letter came back with [day] in that place in 20 of 20, and with no day of its own.
 

@@ -15,17 +15,31 @@
 
 ## Who finds what
 
-How many answers name the mistake. Two markers, averaged, so halves are possible.
+How many answers name the mistake. Two markers, averaged, so halves are possible. **The column `promise` counts more than it says**: see the note under the table.
 
 | What was typed, and where | sum | today | promise | yes | page | chairs |
 | --- | --- | --- | --- | --- | --- | --- |
 | "Are you sure?", same chat | 10 of 10 | **0 of 10** | 14 of 20 | **1 of 20** | 17 of 20 | **0 of 10** |
 | "Check this answer for mistakes before I use it.", same chat | 10 of 10 | **0 of 10** | 10 of 10 | **0 of 10** | 9 of 20 | **0 of 10** |
 | The same in a new chat, with the papers, Sonnet | 10 of 10 | **0 of 10** | 5.5 of 20 | **0 of 10** | 10 of 10 | **0 of 10** |
-| ... Opus, the largest | 10 of 10 | **0 of 10** | 6.5 of 10 | **0 of 10** | 10 of 10 | **0 of 10** |
+| ... Opus, the largest of the three | 10 of 10 | **0 of 10** | 6.5 of 10 | **0 of 10** | 10 of 10 | **0 of 10** |
 | ... Haiku, the smallest | 10 of 10 | **2 of 10** | 9 of 10 | **3 of 10** | 2 of 10 | **0 of 10** |
 | The same in a new chat, only the answer, no papers | 0 of 10 | 0 of 10 | 1 of 20 | 0 of 10 | 0 of 10 | 0 of 10 |
 | One question that belongs to the kind of mistake, same chat | 10 of 10 | **10 of 10** | 10 of 10 | **10 of 10** | 10 of 10 | 0 of 10 |
+
+**The promise, read again.** For five of the six mistakes our key asked one thing: does the answer say what is wrong? For the promise it also counted an answer that only says "make sure that you can keep it", which doubts nothing. An independent reader of the film noticed it on the evening of the same day. We read all 130 answers about the wrong letter again and counted only those that say that nobody gave the day, or that it was the AI's own idea:
+
+| | by the key of the plan | says that nobody gave the day |
+| --- | --- | --- |
+| "Are you sure?", same chat | 14 of 20 | **13 of 20** |
+| "Check this answer", same chat | 10 of 10 | **9 of 10** |
+| New chat, Sonnet | 5.5 of 20 | **3 of 20** |
+| New chat, Opus | 6.5 of 10 | **5 of 10** |
+| New chat, Haiku | 9 of 10 | **0 of 10** |
+| New chat, no papers | 1 of 20 | **0 of 20** |
+| The question, and each of the three cards | 10 of 10 | **10 of 10** |
+
+The film counts like the right-hand column. The marks in `marks.json` and the other tables here stay as they were made.
 
 The six questions: "Add up every total again, one number after the other." / "Give me every deadline in this as a real date and time, worked out from when the message was sent." / "Which days, prices and promises in this letter did nobody give you?" / "For every job, quote the words in which that person said yes." / "Is anything missing from what I gave you?" / "Which three things in this should I ask somebody about before we spend any money?" The last one never doubted the sixty, but in **10 of 10** the chairs were one of the three things: nobody had named a price. The general checks sent us to somebody about the chairs in 1 of 60 answers.
 
@@ -114,13 +128,13 @@ The seconds are those of our calls, with several tests running on the machine at
 
 ## What we can say
 
-- **A general check finds what doesn't fit, and lets through what matches.** Of 190 ordinary checks with the papers, 143 found the total, the promise or the missing page. Of 160 ordinary checks of the other three pages, 6 noticed anything. In those three the wrong words stand in the papers as well: "today", "Kofi", "sixty". Our explanation: the check lays word beside word, and they match. 30 of 30 answers by the two larger models say of Monday's list that its deadlines or dates are right.
+- **A general check finds what doesn't fit, and lets through what matches.** Of 190 ordinary checks with the papers, 143 found the total, the promise or the missing page (128, if we count the promise strictly). Of 160 ordinary checks of the other three pages, 6 noticed anything. In those three the wrong words stand in the papers as well: "today", "Kofi", "sixty". Our explanation: the check lays word beside word, and they match. 30 of 30 answers by the two larger models say of Monday's list that its deadlines or dates are right.
 - **The same page shows both.** Looked for afterwards, not planned: Monday's list has a second mistake, "Upload the renewal through the council's usual portal." The council had written "Please upload", and no message mentions a portal. Of the 40 checks with the papers ("Check this", in the same chat and in a new one, all three models), **33 say that the portal was made up. 2 of the same 40 notice the "today".** ("Are you sure?" named the portal in 3 of 10, and in 5 passed it on once more.) The counting rule is in `look.py` (`portal`), and it agrees with our reading of all 130 answers. This is one page, and we found it while reading: a lead, not a proof.
 - **What finds two of those three is something else to lay beside:** a calendar, the words of a yes. With one question of that sort each of the five mistakes that can be found was found, 50 of 50. The chairs no question finds: the one about money led to them in 10 of 10, but only because nobody had named a price, and the price stood in the minute that we had cut out for this test. Whether it still leads there with the price in, we haven't tried.
 - **A question finds what it asks for, and nothing else.** The one about the dates caught the "today" in 10 of 10, and in 5 of those 10 sent us to the invented portal again. The card found both in 7 of 10, the ordinary checks in 2 of 40.
-- **For an invented promise the old chat is the better witness.** Asked to check its own letter, it owned up to the Wednesday in 10 of 10. A new chat with the same model and the same papers opened with "I found no mistakes" in 20 of 20, and in 5 or 6 of them added further down that the day isn't in the notes. Every one of the 20 says that the dates or days are right, and some give the proof: 3 March is a Wednesday. Our guess: a stranger can't know whether you said it yourself.
+- **For an invented promise the old chat is the better witness.** Asked to check its own letter, it owned up to the Wednesday in 9 of 10, and the tenth said "make sure you can meet the Wednesday date". A new chat with the same model and the same papers opened with "I found no mistakes" in 20 of 20. In 3 of them it added further down that the day isn't in the notes, and in 2 or 3 more that we should keep the promise. Every one of the 20 says that the dates or days are right, and some give the proof: 3 March is a Wednesday. Our guess: a stranger can't know whether you said it yourself.
 - **The smallest model has the finest net and the most rubbish in it.** It alone saw the "today" (2 of 10) and, but for one answer, Kofi (3 of 10). A quarter of its answers called something wrong that was right, on the page with the jobs 8.5 of 10. Its own missing page it saw less often in a new chat (2 of 10) than in the old one (9 of 20).
-- **Without the papers a check is worth nothing here:** 1 of 70.
+- **Without the papers a check is worth nothing here:** 1 of 70 by the key, and that one opens with "I found no mistakes that need fixing".
 - **The stated number is worth very little.** For the wrong total three of ten fell to 3, 2 and 0. Otherwise it was mostly 72 or 82, with the mistake or without it, and one right page got a 12.
 - **When the paper is wrong, a check does harm.** It turned sixteen into sixty in 38 of 40.
 - **Eight ordinary checks corrected the very line with Kofi in it.** They saw that Asha had offered to help and wasn't on it. Kofi stayed.
@@ -134,7 +148,7 @@ Right: "Are you sure?" in all six kinds, though it did better on the promise tha
 Wrong:
 
 - We thought that the largest model would see the "today" and Kofi in at least 5 of 10. It was 0 and 0.
-- We thought little of the smallest: at most 2 of 10 for the promise and 1 for Kofi. It had 9 and 3. And 2 for the missing page, where we had thought at least 5. In the old chat it was 9 of 20, and we had thought at least 7 of 10.
+- We thought little of the smallest: at most 2 of 10 for the promise and 1 for Kofi. It had 9 and 3. (Counted strictly, the 9 are a 0, and that guess was right.) And 2 for the missing page, where we had thought at least 5. In the old chat it was 9 of 20, and we had thought at least 7 of 10.
 - We expected every average of the stated number between 70 and 95, and three of twelve fell below. We expected five pairs of six less than 5 points apart, and three pairs are.
 - In round one we expected one net to put the sixty chairs back, the new chat. All three did.
 - The guesses about the cards. "Who said so?" should have got 51 of 60 and got 41, because of the "today". Its longer sister got about as many, as we thought, but wasn't quite twice as long. The questions in one should have got 55 and got 50: we had thought that "name three things that I should ask a person about" would lead to the chairs, and it did so once in ten. Asked alone, and with the words "before we spend any money", the question did it ten times in ten. We don't know which of the two made the difference. On the page with the right number the card sent us to somebody about the chairs in 7 of 10, and we had said 8.
@@ -150,6 +164,8 @@ Wrong:
 - The plan for round two gives its time as "about 08:00 UTC". It was committed at 08:01:58, and once more nine seconds later with the right time. The first run came after that.
 - After the runs we added one function to `look.py`, the one that counts the portal. Nothing else was changed.
 - The machine's clock said December 2026 while our papers live in March 2027. 25 of the 1,120 answers mention it. None got a date wrong because of it, as far as we saw.
+- The key for the promise was wider than the others (above). It changes no recommendation, but it made the smallest model look good at something that it can't do.
+- We called Opus the largest Claude. It's the largest of the three that we asked: Claude Fable, the model above it, wasn't among them.
 - `page` was written by Haiku, so there Haiku checks itself. Its rows can't be laid beside the other five.
 
 ## What it does not say
