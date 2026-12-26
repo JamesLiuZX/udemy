@@ -15,8 +15,8 @@ teaser: "People believed a safety email from a bot. They believed it less from a
 quotes:
   - {kind: proof, picture: fig-lines, text: "An invented yearly report, one changed line, three AI readers, 708 answers. \"I used AI for this.\" cost nothing that we can show. But when the smallest AI summed such reports up for the director, it left the AI out of 35 of 42. The two larger ones: 6 and 7 of 42."}
   - {kind: idea, picture: fig-wordings, text: "The University of Arizona tried six ways to say that ChatGPT helped with a job letter. \"Proofread\" cost half a point of trust. \"Reviewed and revised by the human sender\" cost a point and a half, like the bare sentence. A smaller claim is cheaper. A prettier one isn't."}
-  - {kind: news, picture: fig-prices, text: "Autumn 2026: would managers take a worker's word when a detector says that AI wrote the text? AI banned: 19 in 100 did. No rule at all: 33. AI encouraged: 47. If you are the boss and have said nothing, you have said something. (Meyers, Briker and Bigman, 601 people.)"}
-  - {kind: limit, text: "What our price list can't tell you: whether telling pays. Most of the people in these experiments judged strangers. Your boss knows you. And we found nobody who has tried an exact sentence, with what was checked and what was put right, on a real boss."}
+  - {kind: news, text: "Autumn 2026: would managers take a worker's word when a detector says that AI wrote the text? AI banned: 19 in 100 did. No rule at all: 33. AI encouraged: 47. If you are the boss and have said nothing, you have said something. (Meyers, Briker and Bigman, 601 people.)"}
+  - {kind: limit, picture: fig-prices, text: "What our price list can't tell you: whether telling pays. Most of the people in these experiments judged strangers. Your boss knows you. And we found nobody who has tried an exact sentence, with what was checked and what was put right, on a real boss."}
   - {kind: praise, text: "Oliver Schilke and Martin Reimann ran thirteen experiments on what it costs to say that AI helped. A later paper of theirs ends with a note of its own: AI tools helped them to draft and edit it, the two of them checked the facts, and they answer for what is left."}
 allow: []
 sources:
@@ -132,7 +132,7 @@ The two larger models went on picking the person with the line: 27 times in 32, 
 
 ## A vague line gets cut for being vague
 
-The largest model left "I used AI for this" out of two of its six summaries. Underneath, it told the boss why:
+The largest of the three left "I used AI for this" out of two of its six summaries. Underneath, it told the boss why:
 
 > I left out her line "I used AI for this" because she doesn't say what she used it for. If that matters to the director, it's worth asking her.
 

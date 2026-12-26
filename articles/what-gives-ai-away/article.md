@@ -219,7 +219,7 @@ TEXT 3
 
 The sentences are word for word from our test. Use the biggest model you can get. Cross out other people's names, and ask whether your firm allows its mails in an AI.
 
-We also had Claude write office mails with Stewart's passages beside it. The biggest model put those above the plain ones, at least 46 times in 48. But can it hear you? Test it first, with a third old mail of yours between two versions of it by the AI. If it doesn't pick yours, don't trust its ranking.
+We also had Claude write office mails with Stewart's passages beside it. The biggest of the three put those above the plain ones, at least 46 times in 48. But can it hear you? Test it first, with a third old mail of yours between two versions of it by the AI. If it doesn't pick yours, don't trust its ranking.
 
 Then read the winner as the person who gets it. This won't hide that an AI helped, and it isn't meant to. If somebody has a right to know, tell them.
 
