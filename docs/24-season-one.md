@@ -1,4 +1,4 @@
-# Season one: eight weeks that need only a signature
+# Season one: nine weeks that need only a signature
 
 Written by Claude on 26 December 2026, after James said "you decide the roadmap and direction". It replaces sections 6 and 7 of `21-content-slate.md` where the two disagree.
 Every choice here can be taken back with one sentence from him.
@@ -39,7 +39,7 @@ One film and one article a week. Everything in this table needs James's reading 
 morning in New York and early afternoon in London. They stand in `studio/season/season.yaml`.
 
 **One sitting is enough for all of it.** YouTube takes a day and an hour for every video and keeps it private until then ([its help page](https://support.google.com/youtube/answer/1270709)).
-LinkedIn does the same, up to three months ahead ([its help page](https://www.linkedin.com/help/linkedin/answer/a1347212)). So James doesn't have to be there on eight Tuesdays. `python3 studio/tools/kit.py --season`
+LinkedIn does the same, up to three months ahead ([its help page](https://www.linkedin.com/help/linkedin/answer/a1347212)). So James doesn't have to be there on nine Tuesdays. `python3 studio/tools/kit.py --season`
 makes one folder per piece and one list with the day and the hour of each. Only the long articles on X have to go up by hand on their day.
 
 **The money films (F1, F5, F2) are extra.** When one of them is cleared and James has read it aloud, it takes a Wednesday of its own. No date depends on them any more.
@@ -119,7 +119,7 @@ It stays on this machine and on a private page until James says that it may go u
 
 ## 6. Where James signs
 
-One private page, "Season one" (its address is in the private HQ repository): eight weeks as eight frames on a photographer's contact sheet. Under each frame the film, the article and the clips of that week, one tick each and a field for what he wants changed. His three lines for `studio/channel.yaml` stand at the top. One button copies everything as a text for the next session, and that text is his signature. It is built by `studio/tools/season.py` from `studio/season/season.yaml`.
+One private page, "Season one" (its address is in the private HQ repository): nine weeks as nine frames on a photographer's contact sheet. Under each frame the film, the article and the clips of that week, one tick each and a field for what he wants changed. His three lines for `studio/channel.yaml` stand at the top. One button copies everything as a text for the next session, and that text is his signature. It is built by `studio/tools/season.py` from `studio/season/season.yaml`.
 The older page, the screening room, keeps everything that is not in the season.
 
 ---

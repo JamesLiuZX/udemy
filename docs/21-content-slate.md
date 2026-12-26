@@ -1,7 +1,7 @@
 # The content slate
 
 What we make first, for whom, and why. Written by Claude in December 2026 from the research in `docs/research-2026-12/` and from our own tests in `lab/`.
-**The first eight weeks, with a day and an hour for every piece, are in `docs/24-season-one.md`.** This file holds the whole list, and the state of each piece.
+**The first nine weeks, with a day and an hour for every piece, are in `docs/24-season-one.md`.** This file holds the whole list, and the state of each piece.
 James decides what goes out and when. Nothing here is published until he says so.
 
 ---
