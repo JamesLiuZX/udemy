@@ -36,8 +36,10 @@ The way of working is written down as skills. Type the name, or just say what yo
 | `/make-article` | one long X article with figures, covers and a LinkedIn version |
 | `/make-deck` | a PowerPoint workshop with notes |
 
-Behind them stand four workflows in `.claude/workflows/`, for work that is too big for one pair of eyes: `studio-script-doctor` (a fact checker and a
-cold reader work apart, an editor applies what holds up), `studio-film` (a director, then a reviewer), `studio-lectures` (several directors in lanes) and
+Behind them stand six workflows in `.claude/workflows/`, for work that is too big for one pair of eyes. In the order in which a film needs them:
+`studio-scripts` (one lead per film runs a test of our own and writes the script from what came out), `studio-worlds` (one art director per film builds the
+material, the people, the lettering and the master picture before anything is drawn), `studio-script-doctor` (a fact checker and a cold reader work apart,
+an editor applies what holds up) and `studio-film` (a director, then a reviewer). Beside them `studio-lectures` (several directors in lanes) and
 `studio-articles` (write, check, draw, look). They use many tokens. Say "use a workflow" when you want them.
 
 ## The loop

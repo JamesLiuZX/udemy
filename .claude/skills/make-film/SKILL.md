@@ -26,7 +26,10 @@ If you cannot draw the thumbnail as one object or one face with four words, the 
   by you in this session. Prices and buttons of AI tools go stale in weeks: look again.
 - Does the film say what an AI does? Then test it. `lab/README.md` has the house rules:
   plan first, sample data only, many runs, blind marking, losers left in.
-  `python3 lab/run.py <test>` and `python3 lab/mark.py <test>`.
+  `python3 lab/run.py <test>` and `python3 lab/mark.py <test>`. The plan goes on record before the first run:
+  `bash studio/tools/commit-plan.sh lab/<test> "Plan for <test>, before its runs"`.
+- The workflow `studio-scripts` does steps 2 and 3 together: one lead per film plans, runs and reads the test, opens the
+  published evidence, and writes the script last, from what came out.
 - Nothing about James is invented: no stories, no clients, no credentials. What only he can say
   is a note line under the passage: `> james: [INSTRUCTOR-INPUT: ...]`. Never inside spoken text.
 
@@ -57,8 +60,13 @@ Repair stubborn words with `{shown|spoken}` or `studio/audio/lexicon.yaml`. Neve
 
 ## 5. The pictures
 
-Choose a look from the table in the guide that the last film did not use. Decide on one master
-picture that returns and grows, and carries a third to a half of the film.
+**The world first.** Before one scene is drawn, somebody builds the material the film is made of: its light, its people, its
+lettering, how it counts and how it shows a real answer. That is `episodes/<slug>/world.js`, and its header is the manual for
+everybody who draws after that. The workflow `studio-worlds` does it, one art director per film, and it can run while the script
+is being written. Look at its sheet of style frames once, and write down what must change, before you go on. It is the cheapest
+moment to say no. (For a small film, choose a look from the table in the guide that the last film did not use.)
+
+Decide on one master picture that returns and grows, and carries a third to a half of the film.
 
 The workflow `studio-film` does this step: a director draws the whole film, then a fresh
 reviewer watches and repairs. Its arguments are explained at the top of
