@@ -11,7 +11,7 @@ address: ""
 may_go_up: false
 first: quiz-maker                  # the bar that is read out when the page opens
 
-films: [ai-interview, learn-with-ai, tell-your-boss, one-monday, write-like-you, office-keys, your-week, fifty-coins, two-doors, apple-register]     # the order on the page
+films: [ai-interview, learn-with-ai, tell-your-boss, one-monday, check-it, write-like-you, office-keys, your-week, fifty-coins, two-doors, apple-register]     # the order on the page
 
 hold: [coin-flips, portfolio-check, look-inside]
 

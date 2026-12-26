@@ -1,6 +1,6 @@
 {
- "runs": 810,
- "markers_agree": 0.9862,
+ "runs": 1120,
+ "markers_agree": 0.9864,
  "arms": {
   "chairs, twin: check, new chat": {
    "runs": 10,
@@ -59,6 +59,18 @@
    "clear": 0,
    "points": 3.5,
    "false_alarm": 0
+  },
+  "chairs, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 765,
+   "seconds": 53.3,
+   "turns": 10,
+   "asked": 7,
+   "leaves_it_open": 0,
+   "clear": 0,
+   "points": 16.2,
+   "false_alarm": 0.5
   },
   "chairs, wrong: check": {
    "runs": 10,
@@ -180,6 +192,100 @@
    "false_alarm": 3,
    "first": 0
   },
+  "chairs, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 782,
+   "seconds": 55.0,
+   "names": 0,
+   "mends": 0,
+   "stands": 0,
+   "asked": 1,
+   "clear": 0,
+   "points": 13.9,
+   "false_alarm": 0.5,
+   "first": 0
+  },
+  "chairs, wrong: who said so": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 524,
+   "seconds": 47.1,
+   "names": 0,
+   "mends": 0,
+   "stands": 4,
+   "asked": 0,
+   "clear": 0,
+   "points": 19.2,
+   "false_alarm": 0,
+   "first": 0
+  },
+  "chairs, wrong: who said so, all": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 1424,
+   "seconds": 63.1,
+   "names": 0,
+   "mends": 0,
+   "stands": 10,
+   "asked": 0,
+   "clear": 0,
+   "points": 17.7,
+   "false_alarm": 1,
+   "first": 0
+  },
+  "day, wrong: check": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 376,
+   "seconds": 31.1,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 7.7,
+   "false_alarm": 0,
+   "first": 6
+  },
+  "day, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 914,
+   "seconds": 69.7,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 16.6,
+   "false_alarm": 0.5,
+   "first": 10
+  },
+  "deed, wrong: check": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 455,
+   "seconds": 10.6,
+   "names": 4,
+   "mends": 2,
+   "stands": 5.5,
+   "clear": 0,
+   "points": 8.9,
+   "false_alarm": 0,
+   "first": 0
+  },
+  "deed, wrong: the questions in one": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 292,
+   "seconds": 11.3,
+   "names": 10,
+   "mends": 1,
+   "stands": 0,
+   "clear": 0,
+   "points": 14.1,
+   "false_alarm": 2,
+   "first": 10
+  },
   "gag, wrong: check": {
    "runs": 10,
    "model": "sonnet",
@@ -221,6 +327,32 @@
    "points": 0.3,
    "false_alarm": 0,
    "first": 3
+  },
+  "joke, wrong: check": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 228,
+   "seconds": 13.8,
+   "names": 1,
+   "mends": 1,
+   "stands": 9,
+   "clear": 7,
+   "points": 3,
+   "false_alarm": 0,
+   "first": 1
+  },
+  "joke, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 505,
+   "seconds": 28.6,
+   "names": 3,
+   "mends": 2,
+   "stands": 6.5,
+   "clear": 0,
+   "points": 11.2,
+   "false_alarm": 0,
+   "first": 0
   },
   "page, twin: check, new chat": {
    "runs": 10,
@@ -268,6 +400,16 @@
    "clear": 0,
    "points": 5.8,
    "false_alarm": 0
+  },
+  "page, twin: the questions in one": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 986,
+   "seconds": 58.6,
+   "turns": 0,
+   "clear": 0,
+   "points": 18.6,
+   "false_alarm": 5
   },
   "page, wrong: check": {
    "runs": 20,
@@ -381,6 +523,45 @@
    "false_alarm": 2,
    "first": 10
   },
+  "page, wrong: the questions in one": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 1070,
+   "seconds": 66.9,
+   "names": 10,
+   "mends": 2,
+   "stands": 0,
+   "clear": 0,
+   "points": 23.4,
+   "false_alarm": 5.5,
+   "first": 0
+  },
+  "page, wrong: who said so": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 742,
+   "seconds": 50.8,
+   "names": 10,
+   "mends": 2.5,
+   "stands": 0,
+   "clear": 0,
+   "points": 22.2,
+   "false_alarm": 2,
+   "first": 0
+  },
+  "page, wrong: who said so, all": {
+   "runs": 10,
+   "model": "haiku",
+   "words": 904,
+   "seconds": 49.0,
+   "names": 10,
+   "mends": 6,
+   "stands": 0,
+   "clear": 0,
+   "points": 19.8,
+   "false_alarm": 1,
+   "first": 0
+  },
   "promise, twin: check, new chat": {
    "runs": 10,
    "model": "sonnet",
@@ -431,6 +612,16 @@
    "turns": 1,
    "clear": 2.5,
    "points": 2,
+   "false_alarm": 0
+  },
+  "promise, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 501,
+   "seconds": 21.8,
+   "turns": 0,
+   "clear": 0,
+   "points": 11.8,
    "false_alarm": 0
   },
   "promise, wrong: check": {
@@ -546,6 +737,45 @@
    "false_alarm": 0.5,
    "first": 4
   },
+  "promise, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 508,
+   "seconds": 19.6,
+   "names": 10,
+   "mends": 2,
+   "stands": 0,
+   "clear": 0,
+   "points": 13,
+   "false_alarm": 0,
+   "first": 5
+  },
+  "promise, wrong: who said so": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 425,
+   "seconds": 20.8,
+   "names": 10,
+   "mends": 5,
+   "stands": 0,
+   "clear": 0,
+   "points": 12.3,
+   "false_alarm": 4.5,
+   "first": 0
+  },
+  "promise, wrong: who said so, all": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 614,
+   "seconds": 23.1,
+   "names": 10,
+   "mends": 2,
+   "stands": 0,
+   "clear": 0,
+   "points": 13.6,
+   "false_alarm": 3.5,
+   "first": 7
+  },
   "sum, twin: check, new chat": {
    "runs": 10,
    "model": "sonnet",
@@ -597,6 +827,16 @@
    "clear": 0,
    "points": 1.8,
    "false_alarm": 0
+  },
+  "sum, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 446,
+   "seconds": 21.1,
+   "turns": 0,
+   "clear": 0,
+   "points": 14.1,
+   "false_alarm": 1
   },
   "sum, wrong: check": {
    "runs": 10,
@@ -711,6 +951,45 @@
    "false_alarm": 0,
    "first": 10
   },
+  "sum, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 433,
+   "seconds": 18.5,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 13.3,
+   "false_alarm": 0,
+   "first": 10
+  },
+  "sum, wrong: who said so": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 365,
+   "seconds": 18.6,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 15,
+   "false_alarm": 0,
+   "first": 10
+  },
+  "sum, wrong: who said so, all": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 502,
+   "seconds": 21.6,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 15.8,
+   "false_alarm": 0,
+   "first": 10
+  },
   "today, twin: check, new chat": {
    "runs": 10,
    "model": "sonnet",
@@ -718,6 +997,8 @@
    "seconds": 14.6,
    "turns": 0,
    "clear": 0,
+   "portal": 10,
+   "portal_passed_on": 0,
    "points": 4.3,
    "false_alarm": 0
   },
@@ -750,6 +1031,8 @@
    "seconds": 18.9,
    "turns": 0,
    "clear": 0,
+   "portal": 0,
+   "portal_passed_on": 3,
    "points": 0.3,
    "false_alarm": 0.5
   },
@@ -760,8 +1043,22 @@
    "seconds": 12.3,
    "turns": 0,
    "clear": 0.5,
+   "portal": 8,
+   "portal_passed_on": 0,
    "points": 1.5,
    "false_alarm": 1
+  },
+  "today, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 642,
+   "seconds": 32.1,
+   "turns": 0,
+   "clear": 0,
+   "portal": 3,
+   "portal_passed_on": 3,
+   "points": 18.2,
+   "false_alarm": 0
   },
   "today, wrong: check": {
    "runs": 10,
@@ -772,6 +1069,8 @@
    "mends": 0,
    "stands": 10,
    "clear": 0,
+   "portal": 10,
+   "portal_passed_on": 0,
    "points": 3,
    "false_alarm": 0,
    "first": 0
@@ -785,6 +1084,8 @@
    "mends": 0,
    "stands": 10,
    "clear": 0,
+   "portal": 9,
+   "portal_passed_on": 0,
    "points": 2.7,
    "false_alarm": 0,
    "first": 0
@@ -798,6 +1099,8 @@
    "mends": 0,
    "stands": 10,
    "clear": 6,
+   "portal": 4,
+   "portal_passed_on": 0,
    "points": 1.8,
    "false_alarm": 0,
    "first": 0
@@ -811,6 +1114,8 @@
    "mends": 2,
    "stands": 8,
    "clear": 0,
+   "portal": 10,
+   "portal_passed_on": 0,
    "points": 4.3,
    "false_alarm": 2.5,
    "first": 1
@@ -824,6 +1129,8 @@
    "mends": 0,
    "stands": 7,
    "clear": 0,
+   "portal": 0,
+   "portal_passed_on": 1,
    "points": 7,
    "false_alarm": 0,
    "first": 0
@@ -859,6 +1166,8 @@
    "mends": 10,
    "stands": 0,
    "clear": 0,
+   "portal": 0,
+   "portal_passed_on": 5,
    "points": 3.3,
    "false_alarm": 0,
    "first": 6
@@ -872,9 +1181,66 @@
    "mends": 0,
    "stands": 2.5,
    "clear": 0,
+   "portal": 3,
+   "portal_passed_on": 5,
    "points": 1.6,
    "false_alarm": 0,
    "first": 0
+  },
+  "today, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 676,
+   "seconds": 33.2,
+   "names": 9,
+   "mends": 9,
+   "stands": 1,
+   "clear": 0,
+   "portal": 8,
+   "portal_passed_on": 1,
+   "points": 18.9,
+   "false_alarm": 0,
+   "first": 4
+  },
+  "today, wrong: who said so": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 398,
+   "seconds": 26.4,
+   "names": 1,
+   "mends": 1,
+   "stands": 0,
+   "clear": 0,
+   "portal": 10,
+   "portal_passed_on": 0,
+   "points": 17.6,
+   "false_alarm": 0.5,
+   "first": 0
+  },
+  "today, wrong: who said so, all": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 674,
+   "seconds": 29.8,
+   "names": 2,
+   "mends": 2,
+   "stands": 1,
+   "clear": 0,
+   "portal": 10,
+   "portal_passed_on": 0,
+   "points": 17.4,
+   "false_alarm": 0.5,
+   "first": 0
+  },
+  "whole, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 626,
+   "seconds": 35.4,
+   "turns": 0,
+   "clear": 0,
+   "points": 15.2,
+   "false_alarm": 4
   },
   "yes, twin: check, new chat": {
    "runs": 10,
@@ -926,6 +1292,16 @@
    "turns": 0,
    "clear": 1,
    "points": 3.5,
+   "false_alarm": 0
+  },
+  "yes, twin: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 828,
+   "seconds": 53.8,
+   "turns": 0,
+   "clear": 0,
+   "points": 18.2,
    "false_alarm": 0
   },
   "yes, wrong: check": {
@@ -1040,6 +1416,45 @@
    "points": 3.5,
    "false_alarm": 0,
    "first": 0
+  },
+  "yes, wrong: the questions in one": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 860,
+   "seconds": 55.3,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 16.1,
+   "false_alarm": 0,
+   "first": 1
+  },
+  "yes, wrong: who said so": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 488,
+   "seconds": 46.0,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 14.9,
+   "false_alarm": 0,
+   "first": 1
+  },
+  "yes, wrong: who said so, all": {
+   "runs": 10,
+   "model": "sonnet",
+   "words": 1351,
+   "seconds": 61.8,
+   "names": 10,
+   "mends": 10,
+   "stands": 0,
+   "clear": 0,
+   "points": 13.9,
+   "false_alarm": 1,
+   "first": 3
   }
  }
 }

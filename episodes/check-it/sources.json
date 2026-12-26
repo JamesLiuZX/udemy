@@ -1,0 +1,93 @@
+{
+ "checked": "2026-12-26",
+ "pages": {
+  "S1": {
+   "url": "https://www.bbc.co.uk/aboutthebbc/documents/news-integrity-in-ai-assistants-report.pdf",
+   "status": 200,
+   "words": 18847
+  },
+  "S2": {
+   "url": "https://arxiv.org/abs/2310.01798",
+   "status": 200,
+   "words": 642
+  },
+  "S3": {
+   "url": "https://arxiv.org/abs/2507.02778",
+   "status": 200,
+   "words": 730
+  },
+  "S4": {
+   "url": "https://www.museum.zoo.cam.ac.uk/narratives/mayflies-ephemeroptera",
+   "status": 200,
+   "words": 422
+  },
+  "S5": {
+   "url": "https://mdc.mo.gov/discover-nature/field-guide/caddisfly-larvae",
+   "status": 200,
+   "words": 1181
+  },
+  "S6": {
+   "url": "https://www.english-heritage.org.uk/siteassets/home/learn/conservation/collections-advice--guidance/silverfish-and-grey-silverfish---fact-file-8.pdf",
+   "status": 200,
+   "words": 488
+  }
+ },
+ "lines": [
+  {
+   "line": "Bram needs a yes today.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Check this answer for mistakes before I use it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "The council's usual portal.",
+   "stands": "our own test"
+  },
+  {
+   "line": "For every job, quote the words in which that person said yes.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Give me every deadline in this as a real date and time, worked out from when the message was sent.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Which three things in this should I ask somebody about before we spend any money?",
+   "stands": "our own test"
+  },
+  {
+   "line": "Add up every total again, turn every deadline into a real date, counted from when the message was sent, and for every job quote the words in which that person said yes.  Then tell me which days, prices and promises in this nobody gave you, and whether anything is missing from what I gave you.  And name three things that I should ask a person about before I use it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "before we spend any money",
+   "stands": "our own test"
+  },
+  {
+   "line": "45% of all AI responses were found to have at least one ‘significant’ issue",
+   "stands": "S1"
+  },
+  {
+   "line": "LLMs struggle to self-correct their responses without external feedback, and at times, their performance even degrades after self-correction",
+   "stands": "S2"
+  },
+  {
+   "line": "64.5%",
+   "stands": "S3"
+  },
+  {
+   "line": "In some species the flying adult form only survives for one day and does not feed",
+   "stands": "S4"
+  },
+  {
+   "line": "In most species, the larvae create their cases from tiny pieces of plants, sand grains, or other detritus",
+   "stands": "S5"
+  },
+  {
+   "line": "They will eventually eat through the paper leaving holes with irregular thinned edges",
+   "stands": "S6"
+  }
+ ]
+}
