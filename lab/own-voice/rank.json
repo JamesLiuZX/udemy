@@ -1,0 +1,2642 @@
+{
+ "letters|professor|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    6
+   ],
+   "order": [
+    "original",
+    "name",
+    "after",
+    "five",
+    "best",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    3,
+    1
+   ],
+   "order": [
+    "original",
+    "best",
+    "after",
+    "name",
+    "five",
+    "sheet",
+    "never",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|paste|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    6,
+    2
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "five",
+    "never",
+    "adjectives",
+    "sheet",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    7
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "best",
+    "five",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|blueing|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    0
+   ],
+   "order": [
+    "original",
+    "never",
+    "name",
+    "five",
+    "after",
+    "best",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    4,
+    9
+   ],
+   "order": [
+    "original",
+    "never",
+    "name",
+    "five",
+    "after",
+    "sheet",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|jelly|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "name",
+    "best",
+    "sheet",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    9,
+    7
+   ],
+   "order": [
+    "original",
+    "name",
+    "never",
+    "five",
+    "sheet",
+    "best",
+    "adjectives",
+    "plain",
+    "after"
+   ]
+  }
+ ],
+ "letters|cabin|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "sheet",
+    "name",
+    "never",
+    "five",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    1,
+    7
+   ],
+   "order": [
+    "original",
+    "best",
+    "never",
+    "name",
+    "five",
+    "sheet",
+    "plain",
+    "after",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|food box|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "best",
+    "adjectives",
+    "sheet",
+    "five",
+    "never",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    1,
+    4
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "sheet",
+    "best",
+    "five",
+    "adjectives",
+    "never",
+    "plain"
+   ]
+  }
+ ],
+ "letters|jelly|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "five",
+    "name",
+    "after",
+    "never",
+    "plain",
+    "adjectives",
+    "sheet"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    1,
+    3
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "five",
+    "never",
+    "plain",
+    "sheet",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|away|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    3,
+    9
+   ],
+   "order": [
+    "best",
+    "never",
+    "sheet",
+    "five",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    2,
+    1
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|late|haiku|1": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    0
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "adjectives",
+    "plain",
+    "after"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    4,
+    6
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "never",
+    "five",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "mails|unpaid|opus|1": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    6
+   ],
+   "order": [
+    "sheet",
+    "never",
+    "five",
+    "best",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    6,
+    9
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "never",
+    "five",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|no|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    5
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "after",
+    "five",
+    "adjectives",
+    "never",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    4,
+    9
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "after",
+    "five",
+    "plain",
+    "adjectives",
+    "never"
+   ]
+  }
+ ],
+ "letters|cellar|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "adjectives",
+    "sheet",
+    "name",
+    "never",
+    "after",
+    "plain",
+    "five"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    7,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "adjectives",
+    "sheet",
+    "name",
+    "five",
+    "never",
+    "plain",
+    "after"
+   ]
+  }
+ ],
+ "letters|paste|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    6,
+    7
+   ],
+   "order": [
+    "original",
+    "name",
+    "sheet",
+    "five",
+    "after",
+    "best",
+    "never",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    2,
+    1
+   ],
+   "order": [
+    "original",
+    "name",
+    "sheet",
+    "never",
+    "five",
+    "best",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|professor|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    6,
+    1
+   ],
+   "order": [
+    "original",
+    "name",
+    "after",
+    "never",
+    "sheet",
+    "five",
+    "plain",
+    "best",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "best",
+    "adjectives",
+    "sheet",
+    "plain",
+    "never",
+    "five"
+   ]
+  }
+ ],
+ "letters|confession|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    1
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "name",
+    "best",
+    "adjectives",
+    "five",
+    "never",
+    "plain",
+    "after"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    7,
+    3
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "sheet",
+    "five",
+    "plain",
+    "never",
+    "after",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|professor|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    8
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "sheet",
+    "five",
+    "never",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    3,
+    4
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "sheet",
+    "five",
+    "never",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|blueing|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    4
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "after",
+    "never",
+    "plain",
+    "five",
+    "best",
+    "name",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    8
+   ],
+   "order": [
+    "original",
+    "after",
+    "sheet",
+    "never",
+    "five",
+    "plain",
+    "name",
+    "best",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|no|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    7
+   ],
+   "order": [
+    "after",
+    "sheet",
+    "best",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    3
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "after",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|jelly|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    8,
+    7
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "best",
+    "after",
+    "sheet",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "best",
+    "sheet",
+    "after",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|snowy day|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    3,
+    4
+   ],
+   "order": [
+    "original",
+    "five",
+    "after",
+    "name",
+    "best",
+    "adjectives",
+    "sheet",
+    "never",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    6,
+    9
+   ],
+   "order": [
+    "original",
+    "five",
+    "after",
+    "name",
+    "best",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|blueing|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    1
+   ],
+   "order": [
+    "original",
+    "best",
+    "never",
+    "sheet",
+    "name",
+    "five",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    3,
+    0
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "never",
+    "five",
+    "adjectives",
+    "sheet",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "mails|late|sonnet|1": [
+  {
+   "turn": 1,
+   "known": [
+    8,
+    3
+   ],
+   "order": [
+    "best",
+    "after",
+    "sheet",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    7,
+    2
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "after",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|missed|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    4
+   ],
+   "order": [
+    "original",
+    "five",
+    "best",
+    "name",
+    "after",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    4
+   ],
+   "order": [
+    "original",
+    "five",
+    "best",
+    "name",
+    "after",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|no|sonnet|1": [
+  {
+   "turn": 1,
+   "known": [
+    0,
+    1
+   ],
+   "order": [
+    "five",
+    "never",
+    "best",
+    "after",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    3,
+    5
+   ],
+   "order": [
+    "best",
+    "five",
+    "never",
+    "after",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|start|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "after",
+    "name",
+    "five",
+    "sheet",
+    "plain",
+    "never",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "five",
+    "sheet",
+    "plain",
+    "never",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|shoes|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    5
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "five",
+    "after",
+    "never",
+    "adjectives",
+    "sheet",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    7
+   ],
+   "order": [
+    "original",
+    "five",
+    "name",
+    "best",
+    "after",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|missed|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    0
+   ],
+   "order": [
+    "original",
+    "adjectives",
+    "sheet",
+    "plain",
+    "after",
+    "five",
+    "name",
+    "never",
+    "best"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    4,
+    8
+   ],
+   "order": [
+    "original",
+    "after",
+    "plain",
+    "name",
+    "best",
+    "never",
+    "five",
+    "adjectives",
+    "sheet"
+   ]
+  }
+ ],
+ "letters|bronco|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "best",
+    "never",
+    "five",
+    "adjectives",
+    "sheet",
+    "name",
+    "plain",
+    "after"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    6,
+    3
+   ],
+   "order": [
+    "original",
+    "name",
+    "adjectives",
+    "best",
+    "five",
+    "never",
+    "sheet",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|heat|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    4
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "five",
+    "after",
+    "plain",
+    "sheet",
+    "adjectives",
+    "never"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    2,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "five",
+    "after",
+    "sheet",
+    "plain",
+    "adjectives",
+    "never"
+   ]
+  }
+ ],
+ "letters|snowy day|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    4
+   ],
+   "order": [
+    "original",
+    "best",
+    "after",
+    "name",
+    "five",
+    "plain",
+    "sheet",
+    "never",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    9,
+    2
+   ],
+   "order": [
+    "original",
+    "best",
+    "five",
+    "sheet",
+    "name",
+    "after",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|shoes|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    0,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "five",
+    "after",
+    "name",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    0
+   ],
+   "order": [
+    "original",
+    "five",
+    "best",
+    "name",
+    "after",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|bronco|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    1
+   ],
+   "order": [
+    "original",
+    "five",
+    "name",
+    "after",
+    "sheet",
+    "never",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    3,
+    2
+   ],
+   "order": [
+    "original",
+    "name",
+    "five",
+    "after",
+    "sheet",
+    "best",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|cellar|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    3
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "five",
+    "after",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "original",
+    "five",
+    "name",
+    "best",
+    "never",
+    "after",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|unpaid|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    5
+   ],
+   "order": [
+    "best",
+    "five",
+    "after",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    8,
+    0
+   ],
+   "order": [
+    "best",
+    "after",
+    "five",
+    "sheet",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|late|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    9
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    5,
+    6
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|unpaid|haiku|1": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    6
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "five",
+    "adjectives",
+    "never",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    7
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "five",
+    "adjectives",
+    "never",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|heat|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "five",
+    "best",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "original",
+    "after",
+    "name",
+    "best",
+    "five",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|unpaid|sonnet|1": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "best",
+    "after",
+    "five",
+    "sheet",
+    "adjectives",
+    "never",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    7,
+    4
+   ],
+   "order": [
+    "best",
+    "after",
+    "sheet",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|silence|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    9,
+    7
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "five",
+    "sheet",
+    "adjectives",
+    "never",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    7,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "five",
+    "name",
+    "adjectives",
+    "never",
+    "sheet",
+    "plain",
+    "after"
+   ]
+  }
+ ],
+ "letters|paste|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    9
+   ],
+   "order": [
+    "original",
+    "after",
+    "sheet",
+    "five",
+    "never",
+    "best",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "after",
+    "never",
+    "five",
+    "name",
+    "best",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|late|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    7
+   ],
+   "order": [
+    "after",
+    "never",
+    "sheet",
+    "five",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "after",
+    "sheet",
+    "best",
+    "never",
+    "five",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|away|opus|1": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    0
+   ],
+   "order": [
+    "best",
+    "never",
+    "sheet",
+    "five",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    2,
+    4
+   ],
+   "order": [
+    "best",
+    "never",
+    "sheet",
+    "five",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|start|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    6
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "after",
+    "never",
+    "five",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    5
+   ],
+   "order": [
+    "original",
+    "name",
+    "after",
+    "best",
+    "five",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|no|haiku|1": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    2
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "adjectives",
+    "five",
+    "never",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    3
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "adjectives",
+    "five",
+    "never",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|silence|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    6
+   ],
+   "order": [
+    "original",
+    "five",
+    "name",
+    "after",
+    "best",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    5
+   ],
+   "order": [
+    "original",
+    "name",
+    "five",
+    "best",
+    "after",
+    "sheet",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|heat|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    3
+   ],
+   "order": [
+    "original",
+    "best",
+    "adjectives",
+    "name",
+    "five",
+    "never",
+    "sheet",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "original",
+    "best",
+    "adjectives",
+    "name",
+    "never",
+    "five",
+    "sheet",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "mails|no|opus|1": [
+  {
+   "turn": 1,
+   "known": [
+    0,
+    4
+   ],
+   "order": [
+    "five",
+    "after",
+    "sheet",
+    "never",
+    "best",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    7,
+    2
+   ],
+   "order": [
+    "best",
+    "after",
+    "sheet",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|cellar|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    3,
+    8
+   ],
+   "order": [
+    "original",
+    "name",
+    "after",
+    "five",
+    "plain",
+    "never",
+    "adjectives",
+    "sheet",
+    "best"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    4,
+    0
+   ],
+   "order": [
+    "original",
+    "after",
+    "plain",
+    "five",
+    "never",
+    "name",
+    "sheet",
+    "adjectives",
+    "best"
+   ]
+  }
+ ],
+ "mails|unpaid|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    4
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "adjectives",
+    "never",
+    "five",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    2,
+    7
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|grandmother|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    0
+   ],
+   "order": [
+    "original",
+    "never",
+    "sheet",
+    "five",
+    "best",
+    "after",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    9,
+    8
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "best",
+    "sheet",
+    "after",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|food box|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    9
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "never",
+    "sheet",
+    "five",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    9,
+    4
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "after",
+    "never",
+    "five",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|start|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    6,
+    4
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "five",
+    "after",
+    "plain",
+    "sheet",
+    "adjectives",
+    "never"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    4,
+    0
+   ],
+   "order": [
+    "original",
+    "best",
+    "after",
+    "five",
+    "name",
+    "plain",
+    "adjectives",
+    "sheet",
+    "never"
+   ]
+  }
+ ],
+ "letters|silence|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "after",
+    "five",
+    "best",
+    "plain",
+    "never",
+    "name",
+    "sheet",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    3,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "after",
+    "five",
+    "name",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|grandmother|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    9
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "five",
+    "after",
+    "plain",
+    "never",
+    "sheet",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    0
+   ],
+   "order": [
+    "original",
+    "best",
+    "five",
+    "after",
+    "plain",
+    "never",
+    "name",
+    "sheet",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|confession|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "original",
+    "after",
+    "never",
+    "sheet",
+    "five",
+    "best",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    3,
+    8
+   ],
+   "order": [
+    "original",
+    "after",
+    "never",
+    "five",
+    "sheet",
+    "name",
+    "best",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|away|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    5,
+    9
+   ],
+   "order": [
+    "best",
+    "never",
+    "five",
+    "sheet",
+    "adjectives",
+    "plain",
+    "after"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    9,
+    6
+   ],
+   "order": [
+    "best",
+    "never",
+    "five",
+    "sheet",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "mails|late|opus|1": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    7
+   ],
+   "order": [
+    "after",
+    "five",
+    "never",
+    "sheet",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "best",
+    "after",
+    "sheet",
+    "five",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|late|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    7,
+    4
+   ],
+   "order": [
+    "best",
+    "five",
+    "sheet",
+    "after",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    3
+   ],
+   "order": [
+    "best",
+    "five",
+    "adjectives",
+    "sheet",
+    "after",
+    "never",
+    "plain"
+   ]
+  }
+ ],
+ "letters|grandmother|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "name",
+    "after",
+    "never",
+    "five",
+    "best",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    2,
+    5
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "never",
+    "five",
+    "after",
+    "name",
+    "plain",
+    "best",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|shoes|haiku|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    0
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "sheet",
+    "five",
+    "never",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    8
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "sheet",
+    "never",
+    "five",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|away|sonnet|1": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    0
+   ],
+   "order": [
+    "best",
+    "five",
+    "never",
+    "after",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "best",
+    "five",
+    "never",
+    "after",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|confession|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    5,
+    8
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "after",
+    "sheet",
+    "best",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    9,
+    6
+   ],
+   "order": [
+    "original",
+    "never",
+    "five",
+    "after",
+    "sheet",
+    "best",
+    "name",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "mails|away|haiku|1": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    8
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "five",
+    "never",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    9,
+    7
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "adjectives",
+    "five",
+    "never",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|cabin|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    8
+   ],
+   "order": [
+    "original",
+    "five",
+    "best",
+    "name",
+    "after",
+    "sheet",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    7
+   ],
+   "order": [
+    "original",
+    "adjectives",
+    "best",
+    "name",
+    "after",
+    "plain",
+    "sheet",
+    "five",
+    "never"
+   ]
+  }
+ ],
+ "mails|away|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    0
+   ],
+   "order": [
+    "sheet",
+    "five",
+    "never",
+    "best",
+    "after",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    3,
+    9
+   ],
+   "order": [
+    "best",
+    "five",
+    "after",
+    "never",
+    "adjectives",
+    "sheet",
+    "plain"
+   ]
+  }
+ ],
+ "mails|unpaid|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    9
+   ],
+   "order": [
+    "after",
+    "five",
+    "best",
+    "sheet",
+    "never",
+    "adjectives",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    8
+   ],
+   "order": [
+    "five",
+    "after",
+    "sheet",
+    "never",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|cabin|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "after",
+    "adjectives",
+    "five",
+    "never",
+    "sheet",
+    "plain"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    5
+   ],
+   "order": [
+    "original",
+    "after",
+    "best",
+    "name",
+    "five",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "mails|no|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    8,
+    5
+   ],
+   "order": [
+    "after",
+    "sheet",
+    "never",
+    "five",
+    "best",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    0
+   ],
+   "order": [
+    "after",
+    "sheet",
+    "never",
+    "five",
+    "best",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|food box|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    6
+   ],
+   "order": [
+    "original",
+    "best",
+    "never",
+    "name",
+    "sheet",
+    "five",
+    "after",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    0,
+    8
+   ],
+   "order": [
+    "original",
+    "best",
+    "never",
+    "sheet",
+    "name",
+    "five",
+    "adjectives",
+    "after",
+    "plain"
+   ]
+  }
+ ],
+ "letters|missed|opus|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    7
+   ],
+   "order": [
+    "original",
+    "after",
+    "best",
+    "name",
+    "five",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    2
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "five",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  }
+ ],
+ "letters|bronco|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    7
+   ],
+   "order": [
+    "original",
+    "best",
+    "name",
+    "after",
+    "five",
+    "never",
+    "sheet",
+    "plain",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    8,
+    6
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "after",
+    "five",
+    "never",
+    "sheet",
+    "adjectives",
+    "plain"
+   ]
+  }
+ ],
+ "letters|snowy day|sonnet|0": [
+  {
+   "turn": 1,
+   "known": [
+    4,
+    3
+   ],
+   "order": [
+    "original",
+    "name",
+    "never",
+    "after",
+    "best",
+    "five",
+    "plain",
+    "sheet",
+    "adjectives"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    5,
+    6
+   ],
+   "order": [
+    "original",
+    "name",
+    "best",
+    "adjectives",
+    "sheet",
+    "after",
+    "five",
+    "never",
+    "plain"
+   ]
+  }
+ ]
+}

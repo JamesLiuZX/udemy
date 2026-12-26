@@ -1,0 +1,689 @@
+{
+ "letters": {
+  "arms": {
+   "adjectives": {
+    "rankings": 96,
+    "place": 7.75,
+    "first": 0,
+    "last": 50,
+    "by_model": {
+     "haiku": 6.88,
+     "sonnet": 7.97,
+     "opus": 8.41
+    },
+    "above": {
+     "after": 17,
+     "best": 5,
+     "five": 12,
+     "name": 7,
+     "never": 20,
+     "original": 0,
+     "plain": 38,
+     "sheet": 21
+    }
+   },
+   "after": {
+    "rankings": 96,
+    "place": 4.81,
+    "first": 0,
+    "last": 5,
+    "by_model": {
+     "haiku": 6.84,
+     "sonnet": 3.62,
+     "opus": 3.97
+    },
+    "above": {
+     "adjectives": 79,
+     "best": 35,
+     "five": 42,
+     "name": 34,
+     "never": 62,
+     "original": 0,
+     "plain": 88,
+     "sheet": 62
+    }
+   },
+   "best": {
+    "rankings": 96,
+    "place": 3.9,
+    "first": 0,
+    "last": 3,
+    "by_model": {
+     "haiku": 3.03,
+     "sonnet": 4.81,
+     "opus": 3.84
+    },
+    "above": {
+     "adjectives": 91,
+     "after": 61,
+     "five": 57,
+     "name": 49,
+     "never": 71,
+     "original": 0,
+     "plain": 88,
+     "sheet": 73
+    }
+   },
+   "five": {
+    "rankings": 96,
+    "place": 4.54,
+    "first": 0,
+    "last": 2,
+    "by_model": {
+     "haiku": 5,
+     "sonnet": 4.56,
+     "opus": 4.06
+    },
+    "above": {
+     "adjectives": 84,
+     "after": 54,
+     "best": 39,
+     "name": 35,
+     "never": 61,
+     "original": 0,
+     "plain": 89,
+     "sheet": 66
+    }
+   },
+   "name": {
+    "rankings": 96,
+    "place": 3.86,
+    "first": 0,
+    "last": 0,
+    "by_model": {
+     "haiku": 3.78,
+     "sonnet": 4.06,
+     "opus": 3.75
+    },
+    "above": {
+     "adjectives": 89,
+     "after": 62,
+     "best": 47,
+     "five": 61,
+     "never": 72,
+     "original": 0,
+     "plain": 89,
+     "sheet": 73
+    }
+   },
+   "never": {
+    "rankings": 96,
+    "place": 5.55,
+    "first": 0,
+    "last": 5,
+    "by_model": {
+     "haiku": 5.62,
+     "sonnet": 6,
+     "opus": 5.03
+    },
+    "above": {
+     "adjectives": 76,
+     "after": 34,
+     "best": 25,
+     "five": 35,
+     "name": 24,
+     "original": 0,
+     "plain": 79,
+     "sheet": 58
+    }
+   },
+   "original": {
+    "rankings": 96,
+    "place": 1,
+    "first": 96,
+    "last": 0,
+    "by_model": {
+     "haiku": 1,
+     "sonnet": 1,
+     "opus": 1
+    },
+    "above": {
+     "adjectives": 96,
+     "after": 96,
+     "best": 96,
+     "five": 96,
+     "name": 96,
+     "never": 96,
+     "plain": 96,
+     "sheet": 96
+    }
+   },
+   "plain": {
+    "rankings": 96,
+    "place": 7.76,
+    "first": 0,
+    "last": 29,
+    "by_model": {
+     "haiku": 7.56,
+     "sonnet": 7.31,
+     "opus": 8.41
+    },
+    "above": {
+     "adjectives": 58,
+     "after": 8,
+     "best": 8,
+     "five": 7,
+     "name": 7,
+     "never": 17,
+     "original": 0,
+     "sheet": 14
+    }
+   },
+   "sheet": {
+    "rankings": 96,
+    "place": 5.82,
+    "first": 0,
+    "last": 2,
+    "by_model": {
+     "haiku": 5.28,
+     "sonnet": 5.66,
+     "opus": 6.53
+    },
+    "above": {
+     "adjectives": 75,
+     "after": 34,
+     "best": 23,
+     "five": 30,
+     "name": 23,
+     "never": 38,
+     "original": 0,
+     "plain": 82
+    }
+   }
+  },
+  "twice": 48,
+  "pairs_ranked_the_same_way_both_times": 0.881
+ },
+ "mails": {
+  "arms": {
+   "adjectives": {
+    "rankings": 48,
+    "place": 5.5,
+    "first": 0,
+    "last": 4,
+    "by_model": {
+     "haiku": 4.38,
+     "sonnet": 5.88,
+     "opus": 6.25
+    },
+    "above": {
+     "after": 13,
+     "best": 0,
+     "five": 4,
+     "never": 10,
+     "plain": 43,
+     "sheet": 2
+    }
+   },
+   "after": {
+    "rankings": 48,
+    "place": 3.85,
+    "first": 7,
+    "last": 2,
+    "by_model": {
+     "haiku": 5.56,
+     "sonnet": 3.25,
+     "opus": 2.75
+    },
+    "above": {
+     "adjectives": 35,
+     "best": 9,
+     "five": 17,
+     "never": 23,
+     "plain": 46,
+     "sheet": 21
+    }
+   },
+   "best": {
+    "rankings": 48,
+    "place": 1.88,
+    "first": 32,
+    "last": 0,
+    "by_model": {
+     "haiku": 1.19,
+     "sonnet": 1.44,
+     "opus": 3
+    },
+    "above": {
+     "adjectives": 48,
+     "after": 39,
+     "five": 38,
+     "never": 39,
+     "plain": 48,
+     "sheet": 34
+    }
+   },
+   "five": {
+    "rankings": 48,
+    "place": 3.27,
+    "first": 3,
+    "last": 0,
+    "by_model": {
+     "haiku": 3.5,
+     "sonnet": 2.94,
+     "opus": 3.38
+    },
+    "above": {
+     "adjectives": 44,
+     "after": 31,
+     "best": 10,
+     "never": 30,
+     "plain": 48,
+     "sheet": 16
+    }
+   },
+   "never": {
+    "rankings": 48,
+    "place": 3.88,
+    "first": 0,
+    "last": 1,
+    "by_model": {
+     "haiku": 4.38,
+     "sonnet": 4,
+     "opus": 3.25
+    },
+    "above": {
+     "adjectives": 38,
+     "after": 25,
+     "best": 9,
+     "five": 18,
+     "plain": 47,
+     "sheet": 13
+    }
+   },
+   "plain": {
+    "rankings": 48,
+    "place": 6.83,
+    "first": 0,
+    "last": 41,
+    "by_model": {
+     "haiku": 6.75,
+     "sonnet": 7,
+     "opus": 6.75
+    },
+    "above": {
+     "adjectives": 5,
+     "after": 2,
+     "best": 0,
+     "five": 0,
+     "never": 1,
+     "sheet": 0
+    }
+   },
+   "sheet": {
+    "rankings": 48,
+    "place": 2.79,
+    "first": 6,
+    "last": 0,
+    "by_model": {
+     "haiku": 2.25,
+     "sonnet": 3.5,
+     "opus": 2.62
+    },
+    "above": {
+     "adjectives": 46,
+     "after": 27,
+     "best": 14,
+     "five": 32,
+     "never": 35,
+     "plain": 48
+    }
+   }
+  },
+  "twice": 24,
+  "pairs_ranked_the_same_way_both_times": 0.895
+ },
+ "facts": {
+  "letters: name": {
+   "texts": 48,
+   "both": {
+    "missing": 11,
+    "event": 16,
+    "feeling": 5,
+    "promise": 1
+   },
+   "either": {
+    "missing": 17,
+    "event": 21,
+    "feeling": 11,
+    "promise": 1
+   },
+   "made_up_both": 20,
+   "by_model": {
+    "haiku": 13,
+    "sonnet": 1,
+    "opus": 2
+   }
+  },
+  "letters: adjectives": {
+   "texts": 48,
+   "both": {
+    "missing": 11,
+    "event": 15,
+    "feeling": 14,
+    "promise": 4
+   },
+   "either": {
+    "missing": 13,
+    "event": 18,
+    "feeling": 16,
+    "promise": 4
+   },
+   "made_up_both": 24,
+   "by_model": {
+    "haiku": 10,
+    "sonnet": 2,
+    "opus": 3
+   }
+  },
+  "letters: never": {
+   "texts": 48,
+   "both": {
+    "missing": 9,
+    "event": 12,
+    "feeling": 5,
+    "promise": 2
+   },
+   "either": {
+    "missing": 10,
+    "event": 15,
+    "feeling": 5,
+    "promise": 3
+   },
+   "made_up_both": 16,
+   "by_model": {
+    "haiku": 9,
+    "sonnet": 0,
+    "opus": 3
+   }
+  },
+  "letters: sheet": {
+   "texts": 48,
+   "both": {
+    "missing": 15,
+    "event": 24,
+    "feeling": 16,
+    "promise": 3
+   },
+   "either": {
+    "missing": 19,
+    "event": 28,
+    "feeling": 18,
+    "promise": 4
+   },
+   "made_up_both": 35,
+   "by_model": {
+    "haiku": 15,
+    "sonnet": 2,
+    "opus": 7
+   }
+  },
+  "letters: after": {
+   "texts": 48,
+   "both": {
+    "missing": 6,
+    "event": 13,
+    "feeling": 10,
+    "promise": 2
+   },
+   "either": {
+    "missing": 8,
+    "event": 18,
+    "feeling": 10,
+    "promise": 2
+   },
+   "made_up_both": 20,
+   "by_model": {
+    "haiku": 8,
+    "sonnet": 1,
+    "opus": 4
+   }
+  },
+  "letters: five": {
+   "texts": 48,
+   "both": {
+    "missing": 10,
+    "event": 17,
+    "feeling": 8,
+    "promise": 0
+   },
+   "either": {
+    "missing": 11,
+    "event": 20,
+    "feeling": 12,
+    "promise": 1
+   },
+   "made_up_both": 22,
+   "by_model": {
+    "haiku": 14,
+    "sonnet": 1,
+    "opus": 2
+   }
+  },
+  "letters: best": {
+   "texts": 48,
+   "both": {
+    "missing": 14,
+    "event": 14,
+    "feeling": 11,
+    "promise": 2
+   },
+   "either": {
+    "missing": 16,
+    "event": 17,
+    "feeling": 17,
+    "promise": 2
+   },
+   "made_up_both": 20,
+   "by_model": {
+    "haiku": 13,
+    "sonnet": 0,
+    "opus": 1
+   }
+  },
+  "letters: plain": {
+   "texts": 48,
+   "both": {
+    "missing": 6,
+    "event": 12,
+    "feeling": 6,
+    "promise": 3
+   },
+   "either": {
+    "missing": 7,
+    "event": 14,
+    "feeling": 8,
+    "promise": 3
+   },
+   "made_up_both": 18,
+   "by_model": {
+    "haiku": 7,
+    "sonnet": 1,
+    "opus": 4
+   }
+  },
+  "letters: original": {
+   "texts": 16,
+   "both": {
+    "missing": 2,
+    "event": 0,
+    "feeling": 0,
+    "promise": 0
+   },
+   "either": {
+    "missing": 3,
+    "event": 0,
+    "feeling": 0,
+    "promise": 0
+   },
+   "made_up_both": 0,
+   "by_model": {
+    "haiku": 0,
+    "sonnet": 0,
+    "opus": 0
+   }
+  },
+  "mails: never": {
+   "texts": 24,
+   "both": {
+    "missing": 5,
+    "event": 3,
+    "feeling": 1,
+    "promise": 5,
+    "clear": 24
+   },
+   "either": {
+    "missing": 5,
+    "event": 3,
+    "feeling": 2,
+    "promise": 6,
+    "clear": 24
+   },
+   "made_up_both": 7,
+   "by_model": {
+    "haiku": 1,
+    "sonnet": 1,
+    "opus": 1
+   }
+  },
+  "mails: after": {
+   "texts": 24,
+   "both": {
+    "missing": 3,
+    "event": 4,
+    "feeling": 2,
+    "promise": 1,
+    "clear": 24
+   },
+   "either": {
+    "missing": 3,
+    "event": 5,
+    "feeling": 3,
+    "promise": 1,
+    "clear": 24
+   },
+   "made_up_both": 6,
+   "by_model": {
+    "haiku": 2,
+    "sonnet": 0,
+    "opus": 2
+   }
+  },
+  "mails: sheet": {
+   "texts": 24,
+   "both": {
+    "missing": 5,
+    "event": 8,
+    "feeling": 5,
+    "promise": 6,
+    "clear": 24
+   },
+   "either": {
+    "missing": 7,
+    "event": 9,
+    "feeling": 6,
+    "promise": 6,
+    "clear": 24
+   },
+   "made_up_both": 12,
+   "by_model": {
+    "haiku": 6,
+    "sonnet": 1,
+    "opus": 1
+   }
+  },
+  "mails: plain": {
+   "texts": 24,
+   "both": {
+    "missing": 3,
+    "event": 0,
+    "feeling": 0,
+    "promise": 2,
+    "clear": 24
+   },
+   "either": {
+    "missing": 3,
+    "event": 0,
+    "feeling": 0,
+    "promise": 2,
+    "clear": 24
+   },
+   "made_up_both": 2,
+   "by_model": {
+    "haiku": 0,
+    "sonnet": 0,
+    "opus": 0
+   }
+  },
+  "mails: five": {
+   "texts": 24,
+   "both": {
+    "missing": 5,
+    "event": 2,
+    "feeling": 3,
+    "promise": 6,
+    "clear": 24
+   },
+   "either": {
+    "missing": 8,
+    "event": 4,
+    "feeling": 4,
+    "promise": 6,
+    "clear": 24
+   },
+   "made_up_both": 8,
+   "by_model": {
+    "haiku": 1,
+    "sonnet": 0,
+    "opus": 1
+   }
+  },
+  "mails: best": {
+   "texts": 24,
+   "both": {
+    "missing": 3,
+    "event": 5,
+    "feeling": 13,
+    "promise": 6,
+    "clear": 23
+   },
+   "either": {
+    "missing": 6,
+    "event": 6,
+    "feeling": 13,
+    "promise": 7,
+    "clear": 23
+   },
+   "made_up_both": 14,
+   "by_model": {
+    "haiku": 5,
+    "sonnet": 0,
+    "opus": 0
+   }
+  },
+  "mails: adjectives": {
+   "texts": 24,
+   "both": {
+    "missing": 6,
+    "event": 5,
+    "feeling": 10,
+    "promise": 6,
+    "clear": 24
+   },
+   "either": {
+    "missing": 8,
+    "event": 8,
+    "feeling": 12,
+    "promise": 6,
+    "clear": 24
+   },
+   "made_up_both": 16,
+   "by_model": {
+    "haiku": 5,
+    "sonnet": 0,
+    "opus": 0
+   }
+  }
+ },
+ "marks_the_same_both_times": 0.959
+}

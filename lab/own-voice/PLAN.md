@@ -47,3 +47,22 @@ In all 9 sheets, 9 lists, 28 times the question who wrote this, 384 letters, 168
 **What would prove us wrong.** We believe that a voice lives in the small words and in the things one never does, and that an AI takes these from samples and not from a description. If `five` is not nearer to her than `plain` (more than 5 in 100 swaps give the same gap), the samples do not teach the small words. If `sheet` does as well as `five`, a description is enough. If `never` does no better than `five`, the list of nevers is ballast. If `best` does as well as `five`, it does not matter which passages one takes.
 
 **Afterwards.** The page that a viewer is told to make gets tested as a whole before anybody copies it. Its wording and what we expect of it will be added below, with the time, before its runs.
+
+## Round two: the page, tested as a whole
+
+Added on 26 December 2026 at 07:11 UTC. We had seen all results of round one. No run of round two had been made, except six pilot runs for the wording (`pilot.jsonl`, "page (round two)"). They showed no fault.
+
+**What round one said, in short.** The real letter came first in 96 of 96 blind rankings. Among the office messages, `best` came first in 32 of 48. But it wore her lines like a costume ("Are you thinking your message is lost, like the Babes in the Wood?"), and 14 of its 24 messages state something that was not in the notes (`plain`: 2 of 24). `adjectives` was no better than `plain` in the letters. `never` was below `five`. We then looked up every line of the nine lists in her two whole books (`nevers.py`, not planned before): of 76 lines that a program can look up, 45 are wrong.
+
+**The page.** Two versions, word for word in `notes.json`:
+
+- `page`: `best`, and then "Borrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise."
+- `page and list`: the same, and between the passages and these two sentences "And this is what I never do." with a checked list. Every model makes its list from the five best passages, with the same recipe as before. We strike every line that a program cannot look up, and every line that is wrong in her books (she does it eight times or more in 75,143 words).
+
+**Runs.** The same 16 letters and 4 messages, 48 and 24 answers for each version: 144. Three lists. And 26 times the question who wrote this to Haiku, for the sixteen real letters and the ten passages that the judge sees, because Opus knows her book and Haiku may not.
+
+**How we judge.** A new blind ranking with `page`, `page and list`, `best`, `five`, `sheet`, `plain`, and the real letter: Opus twice, and the letters once more by Haiku. The facts are marked twice as before. In the same groups 48 old messages (`best`, `plain`) are marked again, to see whether the marker has become milder.
+
+**What we expect.** Lines of five words or more from the passages in at most 1 of 24 messages (`best`: 7). Something made up in at most 5 of 24 messages (`best`: 14, `plain`: 2). In the ranking of the messages `page` lies above `five` in at least 30 of 48 and below `best`. In the letters it does as well as `best` (above it in 40 to 56 of 96). The checked list adds nothing: `page and list` above `page` in at most 52 of 96 letters and 26 of 48 messages. Haiku puts the real letter first in at least 36 of 48.
+
+**What would prove us wrong.** If `page` lies below `five`, the two sentences cost the voice that the picking brought. If it still makes something up in 10 or more of 24, a sentence does not hold a storyteller back. If `page and list` lies above `page` in more than 58 of 96 letters and 29 of 48 messages, the list belongs on the page after all. Otherwise the viewer is spared the work.

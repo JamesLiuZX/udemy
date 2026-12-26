@@ -1,0 +1,352 @@
+{
+ "words": 75143,
+ "sentences": 4181,
+ "lines": 81,
+ "a_program_can_see": 76,
+ "wrong": 45,
+ "never_at_all": 8,
+ "lists": {
+  "haiku set 1": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "terrible",
+    5
+   ],
+   [
+    "plain",
+    3
+   ],
+   [
+    "lamp",
+    9
+   ],
+   [
+    "calm",
+    1
+   ],
+   [
+    "a sentence begins with Inside",
+    1
+   ]
+  ],
+  "opus set 3": [
+   [
+    "dash",
+    156
+   ],
+   [
+    "colon",
+    31
+   ],
+   [
+    "contractions other than don't and isn't",
+    489
+   ],
+   [
+    "sentences under five words",
+    171
+   ],
+   [
+    "not this, then that",
+    1
+   ],
+   [
+    "a label and a colon",
+    1
+   ],
+   [
+    "the speaker after the quotation",
+    95
+   ],
+   [
+    "quotation marks around a word that is not speech",
+    149
+   ],
+   [
+    "finally, eventually, actually, in the end",
+    13
+   ],
+   [
+    "a passage ends on a phrase without a verb",
+    null
+   ]
+  ],
+  "sonnet set 2": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "brackets",
+    4
+   ],
+   [
+    "a sentence begins with So",
+    76
+   ],
+   [
+    "a sentence begins with Soon, Now or Meanwhile",
+    43
+   ],
+   [
+    "a sentence begins with Because, While or To",
+    22
+   ],
+   [
+    "it's, there's, they're, I'll",
+    118
+   ],
+   [
+    "a fond word between commas",
+    4
+   ],
+   [
+    "a name, then a noun without who was",
+    6
+   ],
+   [
+    "a noun and an -ing word after a comma",
+    5
+   ],
+   [
+    "weren't at the end",
+    0
+   ]
+  ],
+  "opus set 2": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "a dash with a space on each side",
+    0
+   ],
+   [
+    "I'll, it's, they're, we'd",
+    173
+   ],
+   [
+    "sentences of four words or fewer",
+    171
+   ],
+   [
+    "a passage ends with a verdict",
+    null
+   ],
+   [
+    "an -ing phrase after a comma",
+    124
+   ],
+   [
+    "a sentence begins with Meanwhile, While or Now",
+    26
+   ],
+   [
+    "too, also",
+    115
+   ],
+   [
+    "not ... at all",
+    6
+   ]
+  ],
+  "haiku set 3": [
+   [
+    "think, guess",
+    118
+   ],
+   [
+    "I'll, wouldn't",
+    41
+   ],
+   [
+    "single quotation marks for speech",
+    4
+   ],
+   [
+    "tomorrow in one word",
+    1
+   ],
+   [
+    "ash hoppers, smokehouses in other spelling",
+    0
+   ],
+   [
+    "a sentence that is a question",
+    131
+   ]
+  ],
+  "opus set 1": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "dash",
+    156
+   ],
+   [
+    "sentences under seven words",
+    421
+   ],
+   [
+    "a passage ends on a sentence under ten words",
+    111
+   ],
+   [
+    "a sentence begins with Then",
+    76
+   ],
+   [
+    "a sentence begins with Instead or Inside",
+    1
+   ],
+   [
+    "not this, then that",
+    1
+   ],
+   [
+    "they'd, I'll, it's",
+    173
+   ],
+   [
+    "she told us, between commas",
+    10
+   ],
+   [
+    "finally, real",
+    31
+   ]
+  ],
+  "sonnet set 3": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "dash",
+    156
+   ],
+   [
+    "no comma before and in a list",
+    23
+   ],
+   [
+    "I'll, you'd, we'll",
+    173
+   ],
+   [
+    "the speaker after the quotation",
+    95
+   ],
+   [
+    "she told me, after the words",
+    10
+   ],
+   [
+    "a sentence begins with By then, Even so, Soon, Before long",
+    25
+   ],
+   [
+    "you for anybody",
+    null
+   ],
+   [
+    "a short sentence that only sets up the next",
+    null
+   ],
+   [
+    "someone, tomorrow in one word",
+    1
+   ]
+  ],
+  "haiku set 2": [
+   [
+    "miraculous",
+    0
+   ],
+   [
+    "constantly",
+    1
+   ],
+   [
+    "cent",
+    2
+   ],
+   [
+    "consider",
+    2
+   ],
+   [
+    "prospect",
+    8
+   ],
+   [
+    "objected",
+    2
+   ],
+   [
+    "abandoned",
+    0
+   ],
+   [
+    "gaping",
+    0
+   ],
+   [
+    "a sentence begins with Because",
+    1
+   ],
+   [
+    "a sentence begins with Meanwhile",
+    0
+   ]
+  ],
+  "sonnet set 1": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "sentences of seven words or fewer",
+    577
+   ],
+   [
+    "a sentence begins with Then",
+    76
+   ],
+   [
+    "a sentence begins with Inside, Above or Where",
+    10
+   ],
+   [
+    "the speaker in the middle of reported speech",
+    10
+   ],
+   [
+    "a passage ends on four words",
+    22
+   ],
+   [
+    "a passage opens with a feeling",
+    null
+   ],
+   [
+    "the trouble was that",
+    1
+   ],
+   [
+    "a sentence begins with As for",
+    0
+   ],
+   [
+    "you'd",
+    4
+   ]
+  ]
+ }
+}

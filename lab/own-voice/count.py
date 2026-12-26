@@ -84,7 +84,7 @@ def copied(R):
     best = [toks(t) for t in P["best"].values()]; sets = {s: [toks(x["text"]) for x in v] for s, v in P["sets"].items()}; out = {}
     for r in R:
         part, arm = r["arm"].split(": "); w = toks(bare(r["text"])); notes = [toks(x) for x in D[part][r["item"]]] if r["item"] in D.get(part, {}) else []; known = lambda n: set().union(*(runs_of(x, n) for x in notes))
-        given = best if arm == "best" else sets[r["set"]] if r.get("set") else best + [x for v in sets.values() for x in v]; hit = (runs_of(w, 5) & set().union(*(runs_of(x, 5) for x in given))) - known(5)
+        given = best if arm in ("best", "page", "page and list") else sets[r["set"]] if r.get("set") else best + [x for v in sets.values() for x in v]; hit = (runs_of(w, 5) & set().union(*(runs_of(x, 5) for x in given))) - known(5)
         o = out.setdefault(r["arm"], dict(texts=0, borrowed=0, from_original=0, lines=collections.Counter())); o["texts"] += 1; o["borrowed"] += bool(hit); o["lines"].update(" ".join(h) for h in hit)
         if part == "letters": o["from_original"] += bool((runs_of(w, 6) & runs_of(toks(P["letters"][r["item"]]), 6)) - known(6))
     return {a: dict(o, lines=o["lines"].most_common(8)) for a, o in out.items()}

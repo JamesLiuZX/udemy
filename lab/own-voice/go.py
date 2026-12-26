@@ -3,6 +3,7 @@
     python3 lab/own-voice/go.py makes            the voice sheets, the lists of what she never does, and the question who wrote this
     python3 lab/own-voice/go.py main             the letters and the mails (needs the sheets and the lists)
     python3 lab/own-voice/go.py main --dry       only says what is still to do
+    python3 lab/own-voice/go.py second           round two: the lists from the five best, the page, the page with the checked list, and who Haiku knows
 
 A set is one of three times five passages, drawn by dice. A model writes with the sheet and the list it made itself from the same set.
 """
@@ -32,11 +33,19 @@ def message(part, item, arm, model, s, have):
     """The message for one run: the request, the voice, the notes. ("after" is a second message, see jobs.)"""
     n = len(P["letters"][item].split()) if part == "letters" else 0; ask_ = D["ask"][part].format(n=5 * round(n / 5)); notes = "My notes:\n\n" + bullets(D[part][item])
     got = lambda what: re.split(r"WHAT I NEVER DO\W*", have[(f"makes: {what}", f"set {s}", model, 0)]["text"])[-1].strip()       # of the comparison only the list is used
-    voice = D["arms"][arm].format(best=BEST, five=FIVE[s], **({"sheet": got("sheet")} if arm == "sheet" else {}), **({"never": got("never")} if arm == "never" else {}))
+    voice = D["arms"][arm].format(best=BEST, five=FIVE[s], **({"sheet": got("sheet")} if arm == "sheet" else {}), **({"never": got("never")} if arm == "never" else {}), **({"checked": checked()[model]} if arm == "page and list" else {}))
     return "\n\n".join(x for x in (ask_, voice, notes) if x)
 
 
+def checked():
+    """Round two: the list that each model made from the five best passages, without the lines that her books prove wrong and without those that a program cannot look up (nevers.py)."""
+    f = HERE / "checked.json"; return {m: bullets(v["kept"]) for m, v in json.loads(f.read_text()).items()} if f.exists() else {}
+
+
 def jobs(phase, have):
+    if phase == "second":
+        for m in MODELS: yield dict(arm="makes: never", item="best", set="", model=m, rep=0, prompt=D["makes"]["never"].format(five=BEST))
+        for k, x in [*P["letters"].items(), *((f"judge {i}", x["text"]) for i, x in enumerate(P["judge"]))]: yield dict(arm="makes: who", item=k, set="", model="haiku", rep=0, prompt=D["makes"]["who"].format(text=x))      # is there a judge who does not know her?
     if phase == "makes":
         for m in MODELS:
             for s in FIVE:
@@ -46,8 +55,9 @@ def jobs(phase, have):
             yield dict(arm="makes: who", item="best", set="", model=m, rep=0, prompt=D["makes"]["who"].format(text=BEST))
         for k, t in P["letters"].items(): yield dict(arm="makes: who", item=k, set="", model="opus", rep=0, prompt=D["makes"]["who"].format(text=t))      # does the judge know the real letters?
         return
+    page = ("page", "page and list") if checked() else ("page",)
     for part, reps in (("letters", 1), ("mails", 2)):
-        arms = [a for a in D["arms"] if part == "letters" or a != "name"]
+        arms = page if phase == "second" else [a for a in D["arms"] if a not in ("page", "page and list") and (part == "letters" or a != "name")]
         for i, item in enumerate(D[part]):
             for m in MODELS:
                 for r in range(reps):
@@ -74,7 +84,7 @@ def run(todo, f="runs.jsonl", at_once=4):
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("phase", choices=("makes", "main")); a.add_argument("--dry", action="store_true"); a.add_argument("--at-once", type=int, default=4); o = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("phase", choices=("makes", "main", "second")); a.add_argument("--dry", action="store_true"); a.add_argument("--at-once", type=int, default=4); o = a.parse_args()
     for _ in range(2):                                     # twice: a second message needs the first answer
         have = saved(); todo = [j for j in jobs(o.phase, have) if key(j) not in have]; print(o.phase, len(todo), "to do", flush=True)
         if o.dry or not todo: break

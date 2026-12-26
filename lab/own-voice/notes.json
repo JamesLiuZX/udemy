@@ -11,7 +11,9 @@
   "sheet": "Write it in my voice. This sheet says how I write.\n\n{sheet}",
   "never": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{five}\n\nAnd this is what I never do.\n\n{never}",
   "after": "Now make it sound like me. Here are five passages that I have written.\n\n{five}\n\nWrite only the finished text.",
-  "name": "Write it in the voice of Elinore Pruitt Stewart, who wrote \"Letters of a Woman Homesteader\"."
+  "name": "Write it in the voice of Elinore Pruitt Stewart, who wrote \"Letters of a Woman Homesteader\".",
+  "page": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise.",
+  "page and list": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}\n\nAnd this is what I never do.\n\n{checked}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise."
  },
  "makes": {
   "sheet": "Here are five passages that I have written.\n\n{five}\n\nMake a voice sheet from them: one page that tells somebody who has never read me how I write, so that they can write a message that sounds like me. Write only the sheet.",

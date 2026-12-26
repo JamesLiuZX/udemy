@@ -1,0 +1,1458 @@
+{
+ "real": {
+  "writers": 14,
+  "pieces": 241,
+  "right": 233,
+  "her_pieces": 25,
+  "her_right": 25,
+  "named_her_wrongly": 0,
+  "second_book_pieces": 14,
+  "second_book_named_her": 14,
+  "own_median": 1.18,
+  "own_range": [
+   1.02,
+   1.46
+  ],
+  "others_median": 1.6,
+  "others_lowest": 1.17
+ },
+ "her": {
+  "words": 68857,
+  "sentences": 3854,
+  "commas": 55.68,
+  "brackets": 0.04,
+  "so": 10.11,
+  "the": 47.95,
+  "contractions": 8.03,
+  "costume": 1.12,
+  "semicolons": 5.07,
+  "pet": 1.12,
+  "exclamations": 1.1,
+  "questions": 1.8,
+  "dashes": 2.18,
+  "colons": 0.38,
+  "per_sentence": 17.9,
+  "small": {
+   "so": 10.1,
+   "but": 9.0,
+   "and": 37.1,
+   "had": 12.8,
+   "could": 4.5,
+   "i": 27.7,
+   "in": 10.4,
+   "of": 18.4,
+   "the": 48.0,
+   "by": 2.3,
+   "this": 1.6,
+   "an": 1.8,
+   "at": 4.2
+  }
+ },
+ "others_small": {
+  "so": 4.5,
+  "but": 6.0,
+  "and": 35.6,
+  "had": 6.1,
+  "could": 2.0,
+  "i": 23.4,
+  "in": 16.9,
+  "of": 26.4,
+  "the": 62.0,
+  "by": 3.8,
+  "this": 3.7,
+  "an": 2.9,
+  "at": 6.4
+ },
+ "letters": {
+  "letters: best": {
+   "texts": 48,
+   "words": 6280,
+   "delta": 1.533,
+   "hers": 0.443,
+   "nearest": [
+    [
+     "Elinore Stewart",
+     443
+    ],
+    [
+     "Marjorie Crocker",
+     351
+    ],
+    [
+     "Esther Root",
+     155
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Elinore Stewart",
+     1.405
+    ],
+    "sonnet": [
+     "Marjorie Crocker",
+     1.631
+    ],
+    "opus": [
+     "Elinore Stewart",
+     1.646
+    ]
+   },
+   "per_sentence": 16.8,
+   "contractions": 2.71,
+   "commas": 66.88,
+   "semicolons": 1.75,
+   "colons": 1.11,
+   "dashes": 0.0,
+   "brackets": 0.16,
+   "exclamations": 4.94,
+   "questions": 1.27,
+   "pet": 1.59,
+   "costume": 3.5,
+   "pet_n": 10,
+   "brackets_n": 1,
+   "exclamations_n": 31,
+   "dashes_n": 0,
+   "small": {
+    "so": 12.1,
+    "but": 5.3,
+    "and": 44.4,
+    "had": 13.2,
+    "could": 4.1,
+    "i": 47.3,
+    "in": 9.9,
+    "of": 17.4,
+    "the": 33.6,
+    "by": 1.3,
+    "this": 2.4,
+    "an": 0.5,
+    "at": 5.9
+   },
+   "nearer_than_plain": 0.711,
+   "against_plain": [
+    -0.074,
+    0.326
+   ],
+   "nearer_than_five": 0.726,
+   "against_five": [
+    -0.063,
+    0.326
+   ],
+   "way": 0.365
+  },
+  "letters: adjectives": {
+   "texts": 48,
+   "words": 6152,
+   "delta": 1.55,
+   "hers": 0.002,
+   "nearest": [
+    [
+     "Esther Root",
+     752
+    ],
+    [
+     "Marjorie Crocker",
+     184
+    ],
+    [
+     "Mildred Aldrich",
+     38
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Esther Root",
+     1.444
+    ],
+    "sonnet": [
+     "Esther Root",
+     1.586
+    ],
+    "opus": [
+     "Marjorie Crocker",
+     1.61
+    ]
+   },
+   "per_sentence": 15.0,
+   "contractions": 20.48,
+   "commas": 76.24,
+   "semicolons": 0.0,
+   "colons": 2.28,
+   "dashes": 0.0,
+   "brackets": 0.16,
+   "exclamations": 4.39,
+   "questions": 0.81,
+   "pet": 0.98,
+   "costume": 1.14,
+   "pet_n": 6,
+   "brackets_n": 1,
+   "exclamations_n": 27,
+   "dashes_n": 0,
+   "small": {
+    "so": 13.0,
+    "but": 3.3,
+    "and": 43.9,
+    "had": 9.8,
+    "could": 3.3,
+    "i": 36.1,
+    "in": 10.7,
+    "of": 18.0,
+    "the": 34.6,
+    "by": 1.0,
+    "this": 4.6,
+    "an": 0.3,
+    "at": 6.8
+   },
+   "nearer_than_plain": 0.683,
+   "against_plain": [
+    -0.049,
+    0.4845
+   ],
+   "nearer_than_five": 0.695,
+   "against_five": [
+    -0.038,
+    0.552
+   ],
+   "way": 0.263
+  },
+  "letters: five": {
+   "texts": 48,
+   "words": 6198,
+   "delta": 1.592,
+   "hers": 0.091,
+   "nearest": [
+    [
+     "Marjorie Crocker",
+     858
+    ],
+    [
+     "Elinore Stewart",
+     91
+    ],
+    [
+     "Frances Roe",
+     29
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Marjorie Crocker",
+     1.668
+    ],
+    "sonnet": [
+     "Marjorie Crocker",
+     1.646
+    ],
+    "opus": [
+     "Elinore Stewart",
+     1.553
+    ]
+   },
+   "per_sentence": 17.3,
+   "contractions": 1.45,
+   "commas": 69.38,
+   "semicolons": 0.81,
+   "colons": 0.97,
+   "dashes": 0.16,
+   "brackets": 0.0,
+   "exclamations": 1.45,
+   "questions": 0.65,
+   "pet": 0.48,
+   "costume": 1.77,
+   "pet_n": 3,
+   "brackets_n": 0,
+   "exclamations_n": 9,
+   "dashes_n": 1,
+   "small": {
+    "so": 14.4,
+    "but": 4.7,
+    "and": 44.2,
+    "had": 14.7,
+    "could": 4.7,
+    "i": 44.9,
+    "in": 11.0,
+    "of": 18.6,
+    "the": 34.0,
+    "by": 1.3,
+    "this": 2.4,
+    "an": 0.5,
+    "at": 6.0
+   },
+   "nearer_than_plain": 0.497,
+   "against_plain": [
+    -0.011,
+    0.8715
+   ],
+   "nearer_than_five": 0.0,
+   "against_five": null,
+   "way": 0.012
+  },
+  "letters: never": {
+   "texts": 48,
+   "words": 6116,
+   "delta": 1.55,
+   "hers": 0.117,
+   "nearest": [
+    [
+     "Marjorie Crocker",
+     795
+    ],
+    [
+     "Elinore Stewart",
+     117
+    ],
+    [
+     "Frances Roe",
+     72
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Marjorie Crocker",
+     1.603
+    ],
+    "sonnet": [
+     "Marjorie Crocker",
+     1.616
+    ],
+    "opus": [
+     "Marjorie Crocker",
+     1.558
+    ]
+   },
+   "per_sentence": 18.1,
+   "contractions": 0.65,
+   "commas": 60.82,
+   "semicolons": 0.82,
+   "colons": 0.33,
+   "dashes": 0.0,
+   "brackets": 0.16,
+   "exclamations": 0.16,
+   "questions": 0.33,
+   "pet": 0.65,
+   "costume": 1.47,
+   "pet_n": 4,
+   "brackets_n": 1,
+   "exclamations_n": 1,
+   "dashes_n": 0,
+   "small": {
+    "so": 12.9,
+    "but": 3.6,
+    "and": 45.1,
+    "had": 14.6,
+    "could": 3.1,
+    "i": 44.6,
+    "in": 11.3,
+    "of": 19.3,
+    "the": 36.6,
+    "by": 1.1,
+    "this": 2.9,
+    "an": 0.2,
+    "at": 6.2
+   },
+   "nearer_than_plain": 0.695,
+   "against_plain": [
+    -0.062,
+    0.2815
+   ],
+   "nearer_than_five": 0.719,
+   "against_five": [
+    -0.051,
+    0.3525
+   ],
+   "way": 0.263
+  },
+  "letters: plain": {
+   "texts": 48,
+   "words": 5933,
+   "delta": 1.594,
+   "hers": 0.001,
+   "nearest": [
+    [
+     "Marjorie Crocker",
+     906
+    ],
+    [
+     "Frances Roe",
+     77
+    ],
+    [
+     "Esther Root",
+     8
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Marjorie Crocker",
+     1.629
+    ],
+    "sonnet": [
+     "Marjorie Crocker",
+     1.57
+    ],
+    "opus": [
+     "Frances Roe",
+     1.612
+    ]
+   },
+   "per_sentence": 15.5,
+   "contractions": 3.2,
+   "commas": 67.59,
+   "semicolons": 1.01,
+   "colons": 2.87,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 1.01,
+   "questions": 0.51,
+   "pet": 0.0,
+   "costume": 1.69,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 6,
+   "dashes_n": 0,
+   "small": {
+    "so": 12.0,
+    "but": 2.0,
+    "and": 42.6,
+    "had": 12.3,
+    "could": 3.2,
+    "i": 44.2,
+    "in": 11.5,
+    "of": 18.2,
+    "the": 35.9,
+    "by": 1.2,
+    "this": 3.9,
+    "an": 0.3,
+    "at": 6.6
+   },
+   "nearer_than_plain": 0.0,
+   "against_plain": null,
+   "nearer_than_five": 0.503,
+   "against_five": [
+    0.011,
+    0.8715
+   ],
+   "way": 0.0
+  },
+  "letters: name": {
+   "texts": 48,
+   "words": 6318,
+   "delta": 1.513,
+   "hers": 0.391,
+   "nearest": [
+    [
+     "Esther Root",
+     494
+    ],
+    [
+     "Elinore Stewart",
+     391
+    ],
+    [
+     "Frances Roe",
+     68
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Esther Root",
+     1.525
+    ],
+    "sonnet": [
+     "Elinore Stewart",
+     1.511
+    ],
+    "opus": [
+     "Elinore Stewart",
+     1.568
+    ]
+   },
+   "per_sentence": 17.1,
+   "contractions": 3.96,
+   "commas": 66.79,
+   "semicolons": 0.95,
+   "colons": 1.27,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 2.85,
+   "questions": 0.47,
+   "pet": 1.11,
+   "costume": 3.17,
+   "pet_n": 7,
+   "brackets_n": 0,
+   "exclamations_n": 18,
+   "dashes_n": 0,
+   "small": {
+    "so": 12.2,
+    "but": 4.1,
+    "and": 43.4,
+    "had": 13.5,
+    "could": 4.4,
+    "i": 45.3,
+    "in": 10.6,
+    "of": 21.5,
+    "the": 32.3,
+    "by": 2.1,
+    "this": 3.8,
+    "an": 0.2,
+    "at": 5.1
+   },
+   "nearer_than_plain": 0.813,
+   "against_plain": [
+    -0.11,
+    0.143
+   ],
+   "nearer_than_five": 0.802,
+   "against_five": [
+    -0.099,
+    0.1415
+   ],
+   "way": 0.485
+  },
+  "letters: sheet": {
+   "texts": 48,
+   "words": 6219,
+   "delta": 1.569,
+   "hers": 0.19,
+   "nearest": [
+    [
+     "Marjorie Crocker",
+     558
+    ],
+    [
+     "Frances Roe",
+     192
+    ],
+    [
+     "Elinore Stewart",
+     190
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Frances Roe",
+     1.515
+    ],
+    "sonnet": [
+     "Marjorie Crocker",
+     1.682
+    ],
+    "opus": [
+     "Marjorie Crocker",
+     1.491
+    ]
+   },
+   "per_sentence": 17.5,
+   "contractions": 2.09,
+   "commas": 65.93,
+   "semicolons": 4.66,
+   "colons": 0.64,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.8,
+   "questions": 0.64,
+   "pet": 0.96,
+   "costume": 1.61,
+   "pet_n": 6,
+   "brackets_n": 0,
+   "exclamations_n": 5,
+   "dashes_n": 0,
+   "small": {
+    "so": 14.6,
+    "but": 4.0,
+    "and": 44.9,
+    "had": 13.3,
+    "could": 3.4,
+    "i": 42.3,
+    "in": 12.1,
+    "of": 17.2,
+    "the": 38.8,
+    "by": 2.3,
+    "this": 3.5,
+    "an": 0.3,
+    "at": 6.3
+   },
+   "nearer_than_plain": 0.594,
+   "against_plain": [
+    -0.054,
+    0.516
+   ],
+   "nearer_than_five": 0.625,
+   "against_five": [
+    -0.043,
+    0.5345
+   ],
+   "way": 0.15
+  },
+  "letters: after": {
+   "texts": 48,
+   "words": 6297,
+   "delta": 1.578,
+   "hers": 0.219,
+   "nearest": [
+    [
+     "Marjorie Crocker",
+     758
+    ],
+    [
+     "Elinore Stewart",
+     219
+    ],
+    [
+     "Frances Roe",
+     17
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Marjorie Crocker",
+     1.584
+    ],
+    "sonnet": [
+     "Elinore Stewart",
+     1.662
+    ],
+    "opus": [
+     "Elinore Stewart",
+     1.506
+    ]
+   },
+   "per_sentence": 17.4,
+   "contractions": 3.49,
+   "commas": 67.97,
+   "semicolons": 1.75,
+   "colons": 1.43,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 2.06,
+   "questions": 0.64,
+   "pet": 1.59,
+   "costume": 1.91,
+   "pet_n": 10,
+   "brackets_n": 0,
+   "exclamations_n": 13,
+   "dashes_n": 0,
+   "small": {
+    "so": 15.2,
+    "but": 4.0,
+    "and": 42.6,
+    "had": 13.0,
+    "could": 4.6,
+    "i": 46.7,
+    "in": 12.2,
+    "of": 18.6,
+    "the": 34.8,
+    "by": 1.3,
+    "this": 3.2,
+    "an": 0.2,
+    "at": 5.4
+   },
+   "nearer_than_plain": 0.585,
+   "against_plain": [
+    -0.042,
+    0.391
+   ],
+   "nearer_than_five": 0.565,
+   "against_five": [
+    -0.032,
+    0.6
+   ],
+   "way": 0.096
+  },
+  "original": {
+   "texts": 16,
+   "words": 1952,
+   "delta": 1.427,
+   "hers": 1.0,
+   "nearest": [
+    [
+     "Elinore Stewart",
+     1000
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Elinore Stewart",
+     1.427
+    ],
+    "sonnet": [
+     "Elinore Stewart",
+     1.427
+    ],
+    "opus": [
+     "Elinore Stewart",
+     1.427
+    ]
+   },
+   "per_sentence": 18.8,
+   "contractions": 6.15,
+   "commas": 58.91,
+   "semicolons": 4.1,
+   "colons": 1.54,
+   "dashes": 1.54,
+   "brackets": 0.51,
+   "exclamations": 1.54,
+   "questions": 0.51,
+   "pet": 2.05,
+   "costume": 2.05,
+   "pet_n": 4,
+   "brackets_n": 1,
+   "exclamations_n": 3,
+   "dashes_n": 3,
+   "small": {
+    "so": 14.3,
+    "but": 7.2,
+    "and": 38.4,
+    "had": 17.4,
+    "could": 5.6,
+    "i": 47.6,
+    "in": 11.8,
+    "of": 19.0,
+    "the": 33.8,
+    "by": 1.0,
+    "this": 5.1,
+    "an": 1.0,
+    "at": 4.6
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.093,
+    0.344
+   ],
+   "nearer_than_five": 1.0,
+   "against_five": [
+    -0.082,
+    0.2625
+   ],
+   "way": 1.0
+  }
+ },
+ "mails": {
+  "mails: best": {
+   "texts": 24,
+   "words": 2389,
+   "delta": 2.716,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     2.763
+    ],
+    "sonnet": [
+     "Mark Twain",
+     3.216
+    ],
+    "opus": [
+     "Mark Twain",
+     3.151
+    ]
+   },
+   "per_sentence": 11.5,
+   "contractions": 2.09,
+   "commas": 83.72,
+   "semicolons": 2.09,
+   "colons": 0.42,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.84,
+   "questions": 5.44,
+   "pet": 0.42,
+   "costume": 6.28,
+   "pet_n": 1,
+   "brackets_n": 0,
+   "exclamations_n": 2,
+   "dashes_n": 0,
+   "small": {
+    "so": 10.0,
+    "but": 5.4,
+    "and": 31.4,
+    "had": 4.6,
+    "could": 3.8,
+    "i": 52.3,
+    "in": 9.2,
+    "of": 9.6,
+    "the": 33.9,
+    "by": 6.7,
+    "this": 1.7,
+    "an": 4.2,
+    "at": 13.0
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.7,
+    0.0
+   ],
+   "nearer_than_five": 1.0,
+   "against_five": [
+    -0.032,
+    0.764
+   ]
+  },
+  "mails: plain": {
+   "texts": 24,
+   "words": 1457,
+   "delta": 3.417,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     3.513
+    ],
+    "sonnet": [
+     "Mark Twain",
+     3.628
+    ],
+    "opus": [
+     "Mark Twain",
+     3.665
+    ]
+   },
+   "per_sentence": 7.9,
+   "contractions": 14.41,
+   "commas": 83.73,
+   "semicolons": 0.0,
+   "colons": 0.0,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.0,
+   "questions": 1.37,
+   "pet": 0.0,
+   "costume": 0.0,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 0,
+   "dashes_n": 0,
+   "small": {
+    "so": 1.4,
+    "but": 1.4,
+    "and": 28.8,
+    "had": 2.1,
+    "could": 4.1,
+    "i": 32.9,
+    "in": 4.1,
+    "of": 12.4,
+    "the": 37.7,
+    "by": 10.3,
+    "this": 1.4,
+    "an": 2.7,
+    "at": 12.4
+   },
+   "nearer_than_plain": 0.0,
+   "against_plain": null,
+   "nearer_than_five": 0.0,
+   "against_five": [
+    0.668,
+    0.001
+   ]
+  },
+  "mails: adjectives": {
+   "texts": 24,
+   "words": 2105,
+   "delta": 2.768,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     2.75
+    ],
+    "sonnet": [
+     "Mark Twain",
+     3.031
+    ],
+    "opus": [
+     "Mark Twain",
+     3.091
+    ]
+   },
+   "per_sentence": 9.2,
+   "contractions": 60.33,
+   "commas": 74.11,
+   "semicolons": 0.0,
+   "colons": 3.8,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 4.75,
+   "questions": 6.18,
+   "pet": 0.0,
+   "costume": 0.95,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 10,
+   "dashes_n": 0,
+   "small": {
+    "so": 9.0,
+    "but": 4.3,
+    "and": 34.2,
+    "had": 2.4,
+    "could": 6.7,
+    "i": 16.6,
+    "in": 9.0,
+    "of": 4.8,
+    "the": 39.0,
+    "by": 8.6,
+    "this": 1.4,
+    "an": 4.8,
+    "at": 8.6
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.649,
+    0.0
+   ],
+   "nearer_than_five": 0.0,
+   "against_five": [
+    0.019,
+    0.838
+   ]
+  },
+  "mails: five": {
+   "texts": 24,
+   "words": 2142,
+   "delta": 2.749,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     3.082
+    ],
+    "sonnet": [
+     "Mark Twain",
+     2.766
+    ],
+    "opus": [
+     "Mark Twain",
+     3.03
+    ]
+   },
+   "per_sentence": 12.0,
+   "contractions": 1.87,
+   "commas": 93.84,
+   "semicolons": 2.8,
+   "colons": 0.0,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.0,
+   "questions": 0.93,
+   "pet": 0.47,
+   "costume": 8.4,
+   "pet_n": 1,
+   "brackets_n": 0,
+   "exclamations_n": 0,
+   "dashes_n": 0,
+   "small": {
+    "so": 12.6,
+    "but": 3.7,
+    "and": 32.7,
+    "had": 4.2,
+    "could": 2.3,
+    "i": 42.5,
+    "in": 6.1,
+    "of": 7.5,
+    "the": 37.8,
+    "by": 6.1,
+    "this": 2.8,
+    "an": 2.8,
+    "at": 13.5
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.668,
+    0.001
+   ],
+   "nearer_than_five": 0.0,
+   "against_five": null
+  },
+  "mails: never": {
+   "texts": 24,
+   "words": 2048,
+   "delta": 2.778,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     3.071
+    ],
+    "sonnet": [
+     "Mark Twain",
+     2.875
+    ],
+    "opus": [
+     "Mark Twain",
+     3.088
+    ]
+   },
+   "per_sentence": 12.3,
+   "contractions": 1.46,
+   "commas": 95.7,
+   "semicolons": 0.0,
+   "colons": 0.0,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.0,
+   "questions": 0.98,
+   "pet": 0.0,
+   "costume": 6.35,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 0,
+   "dashes_n": 0,
+   "small": {
+    "so": 8.8,
+    "but": 3.9,
+    "and": 30.8,
+    "had": 2.0,
+    "could": 3.4,
+    "i": 41.0,
+    "in": 6.8,
+    "of": 8.8,
+    "the": 38.6,
+    "by": 6.3,
+    "this": 2.9,
+    "an": 2.4,
+    "at": 15.1
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.639,
+    0.0015
+   ],
+   "nearer_than_five": 0.0,
+   "against_five": [
+    0.029,
+    0.7855
+   ]
+  },
+  "mails: sheet": {
+   "texts": 24,
+   "words": 2224,
+   "delta": 2.461,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     2.654
+    ],
+    "sonnet": [
+     "Mark Twain",
+     3.039
+    ],
+    "opus": [
+     "Mark Twain",
+     2.947
+    ]
+   },
+   "per_sentence": 12.2,
+   "contractions": 5.4,
+   "commas": 82.73,
+   "semicolons": 1.35,
+   "colons": 0.0,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.0,
+   "questions": 1.35,
+   "pet": 0.0,
+   "costume": 2.7,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 0,
+   "dashes_n": 0,
+   "small": {
+    "so": 9.0,
+    "but": 4.9,
+    "and": 36.0,
+    "had": 4.9,
+    "could": 3.6,
+    "i": 44.1,
+    "in": 7.2,
+    "of": 5.4,
+    "the": 40.9,
+    "by": 6.3,
+    "this": 1.3,
+    "an": 3.1,
+    "at": 13.5
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.956,
+    0.0
+   ],
+   "nearer_than_five": 1.0,
+   "against_five": [
+    -0.288,
+    0.0155
+   ]
+  },
+  "mails: after": {
+   "texts": 24,
+   "words": 1968,
+   "delta": 2.653,
+   "hers": 0.0,
+   "nearest": [
+    [
+     "Mark Twain",
+     1
+    ]
+   ],
+   "by_model": {
+    "haiku": [
+     "Mark Twain",
+     3.265
+    ],
+    "sonnet": [
+     "Mark Twain",
+     2.696
+    ],
+    "opus": [
+     "Mark Twain",
+     2.997
+    ]
+   },
+   "per_sentence": 10.8,
+   "contractions": 3.56,
+   "commas": 89.43,
+   "semicolons": 0.0,
+   "colons": 0.0,
+   "dashes": 0.0,
+   "brackets": 0.0,
+   "exclamations": 0.51,
+   "questions": 1.02,
+   "pet": 0.0,
+   "costume": 7.11,
+   "pet_n": 0,
+   "brackets_n": 0,
+   "exclamations_n": 1,
+   "dashes_n": 0,
+   "small": {
+    "so": 8.1,
+    "but": 5.6,
+    "and": 34.0,
+    "had": 6.1,
+    "could": 3.6,
+    "i": 47.8,
+    "in": 6.1,
+    "of": 11.2,
+    "the": 33.0,
+    "by": 8.1,
+    "this": 1.0,
+    "an": 2.5,
+    "at": 11.2
+   },
+   "nearer_than_plain": 1.0,
+   "against_plain": [
+    -0.763,
+    0.0
+   ],
+   "nearer_than_five": 1.0,
+   "against_five": [
+    -0.095,
+    0.288
+   ]
+  }
+ },
+ "copied": {
+  "letters: best": {
+   "texts": 48,
+   "borrowed": 4,
+   "from_original": 40,
+   "lines": [
+    [
+     "am powerful glad of it",
+     4
+    ],
+    [
+     "i am powerful glad of",
+     4
+    ],
+    [
+     "powerful glad of it i",
+     1
+    ]
+   ]
+  },
+  "letters: adjectives": {
+   "texts": 48,
+   "borrowed": 0,
+   "from_original": 33,
+   "lines": []
+  },
+  "mails: best": {
+   "texts": 24,
+   "borrowed": 7,
+   "from_original": 0,
+   "lines": [
+    [
+     "i could never see the",
+     4
+    ],
+    [
+     "could never see the good",
+     4
+    ],
+    [
+     "never see the good of",
+     4
+    ],
+    [
+     "like the babes in the",
+     3
+    ],
+    [
+     "the babes in the wood",
+     3
+    ],
+    [
+     "babes in the wood well",
+     3
+    ],
+    [
+     "lost like the babes in",
+     3
+    ],
+    [
+     "see the good of moping",
+     2
+    ]
+   ]
+  },
+  "letters: five": {
+   "texts": 48,
+   "borrowed": 1,
+   "from_original": 41,
+   "lines": [
+    [
+     "i wonder what you would",
+     1
+    ]
+   ]
+  },
+  "letters: never": {
+   "texts": 48,
+   "borrowed": 1,
+   "from_original": 40,
+   "lines": [
+    [
+     "will begin at the beginning",
+     1
+    ],
+    [
+     "i will begin at the",
+     1
+    ],
+    [
+     "so i will begin at",
+     1
+    ]
+   ]
+  },
+  "mails: plain": {
+   "texts": 24,
+   "borrowed": 0,
+   "from_original": 0,
+   "lines": []
+  },
+  "mails: adjectives": {
+   "texts": 24,
+   "borrowed": 0,
+   "from_original": 0,
+   "lines": []
+  },
+  "mails: five": {
+   "texts": 24,
+   "borrowed": 1,
+   "from_original": 0,
+   "lines": [
+    [
+     "i reckon i had better",
+     1
+    ]
+   ]
+  },
+  "letters: plain": {
+   "texts": 48,
+   "borrowed": 1,
+   "from_original": 37,
+   "lines": [
+    [
+     "will begin at the beginning",
+     1
+    ],
+    [
+     "i will begin at the",
+     1
+    ],
+    [
+     "so i will begin at",
+     1
+    ]
+   ]
+  },
+  "mails: never": {
+   "texts": 24,
+   "borrowed": 0,
+   "from_original": 0,
+   "lines": []
+  },
+  "mails: sheet": {
+   "texts": 24,
+   "borrowed": 1,
+   "from_original": 0,
+   "lines": [
+    [
+     "and i think you would",
+     1
+    ]
+   ]
+  },
+  "letters: name": {
+   "texts": 48,
+   "borrowed": 1,
+   "from_original": 37,
+   "lines": [
+    [
+     "will begin at the beginning",
+     1
+    ],
+    [
+     "i am powerful glad of",
+     1
+    ],
+    [
+     "i will begin at the",
+     1
+    ],
+    [
+     "am powerful glad of it",
+     1
+    ],
+    [
+     "so i will begin at",
+     1
+    ]
+   ]
+  },
+  "letters: sheet": {
+   "texts": 48,
+   "borrowed": 8,
+   "from_original": 33,
+   "lines": [
+    [
+     "it is strange isn't it",
+     3
+    ],
+    [
+     "and i think you would",
+     2
+    ],
+    [
+     "i wonder what you would",
+     2
+    ],
+    [
+     "is strange isn't it how",
+     2
+    ],
+    [
+     "i think you would have",
+     1
+    ],
+    [
+     "in a short time we",
+     1
+    ],
+    [
+     "a short time we were",
+     1
+    ],
+    [
+     "in the mean time we",
+     1
+    ]
+   ]
+  },
+  "letters: after": {
+   "texts": 48,
+   "borrowed": 4,
+   "from_original": 37,
+   "lines": [
+    [
+     "will begin at the beginning",
+     1
+    ],
+    [
+     "i will begin at the",
+     1
+    ],
+    [
+     "so i will begin at",
+     1
+    ],
+    [
+     "and i think you would",
+     1
+    ],
+    [
+     "she was just as happy",
+     1
+    ],
+    [
+     "and you best of friends",
+     1
+    ],
+    [
+     "i think you would have",
+     1
+    ]
+   ]
+  },
+  "mails: after": {
+   "texts": 24,
+   "borrowed": 1,
+   "from_original": 0,
+   "lines": [
+    [
+     "at the beginning on the",
+     1
+    ],
+    [
+     "begin at the beginning on",
+     1
+    ]
+   ]
+  }
+ }
+}
