@@ -61,11 +61,12 @@ def check_script(folder: Path, rep, course=None):
     n = len(NOT_BUT.findall(say))
     if n > 1: rep.warn(f"{tag} the 'it is not X, it is Y' turn appears {n} times. Once is a point, twice is a tic.")
     if NO_NO_JUST.search(say): rep.warn(f"{tag} 'No X. No Y. Just Z.' reads as generated.")
-    sent = [len(q.split()) for q in cap.split_sentences(say) if q.split()]
+    sentences = cap.split_sentences(re.sub(r'([.!?])(["”])(?=\s)', r'\2\1', say))        # a full stop inside a closing quotation mark ends a sentence, too
+    sent = [len(q.split()) for q in sentences if q.split()]
     if len(sent) > 4:
         if statistics.stdev(sent) < old.MIN_SENTENCE_STDEV: rep.warn(f"{tag} sentence lengths hardly vary (stdev {statistics.stdev(sent):.1f}).")
         if statistics.mean(sent) > 15: rep.warn(f"{tag} average sentence is {statistics.mean(sent):.0f} words. Spoken English sits near 10 to 13.")
-        long = [q for q in cap.split_sentences(say) if len(q.split()) > 34]
+        long = [q for q in sentences if len(q.split()) > 34]
         if long: rep.warn(f"{tag} {len(long)} sentence(s) too long to say in one breath, first: \"{long[0][:90]}...\"")
     if words:
         rate = len(old._YOU.findall(say)) / len(words) * 100

@@ -32,7 +32,7 @@ Sixteen chairs. That's what we'd written down, and it was right. [pause 0.2] The
 > source: L1
 
 ## paper {lead: 0.1, tail: 0.4}
-Because the paper said sixty. The machine that types up our meetings had misheard one word. [pause 0.25] A check lays the page beside the paper. And if the paper's wrong, it makes you wrong as well.
+Because the paper said sixty: the machine that types up our meetings had misheard one word. [pause 0.25] A check lays the page beside the paper, and if the paper's wrong, it makes you wrong as well.
 > see: the transcript slides in under the page, and the two 60s lie exactly on top of each other: a perfect match, with a small tick. Small: the wrong word was put there by us. Then the lamp goes under both sheets, and we see what stood on the page before: 16.
 > sound: two sheets, laid together. One tick. A lamp switch.
 > source: L1
