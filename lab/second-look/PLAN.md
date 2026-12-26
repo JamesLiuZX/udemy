@@ -106,7 +106,7 @@ The pilots gave us one answer for most of these, so this isn't guessed in the da
 
 After round one we write one card: a request of no more than three sentences that anybody can put under an answer, made from what worked. It is written down here, with what we expect, and committed before its runs. Ten answers on each of the six wrong texts and ten on each healthy twin, in the same chat, and one more control: the whole lease with its last page, to see whether the card invents a missing page.
 
-**Written on 26 December, about 08:05 UTC, after round one was marked and before any run of round two.** This replaces the paragraph above where the two differ: there are three cards now, and three mistakes that none of them was written for.
+**Written on 26 December, about 08:00 UTC, after round one was marked and before any run of round two.** This replaces the paragraph above where the two differ: there are three cards now, and three mistakes that none of them was written for.
 
 What round one said, in one line: every general check found the sum when it had the papers, none found the garage or Kofi (but for a few answers by the smallest model and one of twenty to "Are you sure?"), and the six pointed questions found all five that can be found, 50 of 50. But whoever asks a pointed question has to know which mistake is there. So:
 
