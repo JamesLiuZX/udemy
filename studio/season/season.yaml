@@ -8,6 +8,9 @@ screening_room: https://claude.ai/artifact/JjtQw7jSk9V4YGRoemrgdA      # everyth
 classroom: https://claude.ai/artifact/VWmeqobomsdHvNCTvm7Js4
 site: ""                                                               # the private preview of the website with all our tests
 
+# When the pieces of a week go out, in Singapore. "python3 studio/tools/kit.py --season" makes the list for one sitting from it: YouTube and LinkedIn keep a piece until its hour.
+days: {film: "Tue 21:00", article: "Wed 21:00", clips: ["Thu 21:00", "Sat 21:00", "Sun 21:00"]}
+
 opening:
   film: trailer-work
   poster: 3
@@ -18,8 +21,10 @@ weeks:
      why: "Hiring season, and Colorado's new rule started on 1 January."}
   - {from: 2027-01-11, film: learn-with-ai, thumb: thumb-tell.jpg, article: take-the-longest-answer, clips: [longest-answer, is-that-right, warmer],
      why: "New-year plans."}
-  - {from: 2027-01-18, film: tell-your-boss, article: "", clips: [],
-     why: "Review season."}
+  - {from: 2027-01-18, film: tell-your-boss, article: i-used-ai-for-this, clips: [thats-chatgpt, left-out],
+     why: "Review season.",
+     look: ["At the end the film says: yes, tell your boss. The numbers alone don't say so. Would you say it too?",
+            "Two real cases can be recognised by name: the newspaper Dawn, and Deloitte Australia. No person is named. Keep both, or drop one?"]}
   - {from: 2027-01-25, film: one-monday, thumb: thumb-send.jpg, article: ten-sentences, clips: [for-you-only, page-nine],
      why: "The course “Claude at Work” opens in the same week.",
      look: ["On the day, open Claude in a free account. Does the menu still offer Haiku and Sonnet? Does the model's name still stand beside the Send button? Is the switch “Help improve our AI models” still under Settings, Privacy?"]}

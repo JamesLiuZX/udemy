@@ -35,6 +35,13 @@ One film and one article a week. Everything in this table needs James's reading 
 | 22 February | **The free course: AI at work, the whole map**, about 100 minutes | A7, 90 points or 36 | It joins the films of the season. One chapter in it is new: F11 |
 | 1 March | **F11, a field guide to AI's mistakes**, now on its own | A4, your AI agrees with you | The same chapter as a film of its own, for people who search for how to check an AI |
 
+**Days and hours:** the film on Tuesday, the article on Wednesday, the clips on Thursday, Saturday and Sunday, each at 21:00 in Singapore. That is
+morning in New York and early afternoon in London. They stand in `studio/season/season.yaml`.
+
+**One sitting is enough for all of it.** YouTube takes a day and an hour for every video and keeps it private until then ([its help page](https://support.google.com/youtube/answer/1270709)).
+LinkedIn does the same, up to three months ahead ([its help page](https://www.linkedin.com/help/linkedin/answer/a1347212)). So James doesn't have to be there on eight Tuesdays. `python3 studio/tools/kit.py --season`
+makes one folder per piece and one list with the day and the hour of each. Only the long articles on X have to go up by hand on their day.
+
 **The money films (F1, F5, F2) are extra.** When one of them is cleared and James has read it aloud, it takes a Wednesday of its own. No date depends on them any more.
 
 Articles left over for a week that falls out: A4 (your AI agrees with you), A5 (can your boss see your chats), A6 (fired for using AI, once James has read it with care: it is about law).
@@ -148,3 +155,18 @@ James can overturn any of them. Until he does, they stand, and nobody asks him a
 ## 9. How we will know
 
 The same numbers as before (`21-content-slate.md`, section 8). One more: **by 28 February the channel has eight films, or this plan was wrong.** If James has signed fewer than four pieces by the end of January, the problem isn't the supply of films, and the next session should stop making them and find out what stands in his way.
+
+---
+
+## 9. The day to be honest: Sunday, 31 January 2027
+
+The sister project "Would You Let AI ____?" has fixed this day for itself, and the studio takes the same one. It is decided now, so that nobody has to argue about it then.
+By that Sunday four films of the season should be out: F3, F6, F7 and F4.
+
+| Films out | What the next session does |
+| --- | --- |
+| Three or four | The season goes on. The first new film after it answers something that a viewer asked |
+| One or two | No new film. One piece a week from now on, the film alone, and all the help goes into getting the next one out |
+| None | The studio stops. No session makes another film, and none asks James for a signature again. Everything stays where it is, finished and dated: the season can go out a year later, or the course alone |
+
+**Until then nothing else is built.** When the five new films and the free course are finished, a session only repairs, answers, opens the sources once more on the day of release, and prepares the next upload. Views decide nothing before 1 March: the free course is a slow burner, and one good week says little.

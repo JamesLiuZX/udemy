@@ -4,6 +4,7 @@
 
 episodes/ai-interview:   { not_before: 2027-01-01, why: "it speaks of the Colorado law in the present tense, and that starts on this day" }
 episodes/short-hundred:  { not_before: 2027-01-01, why: "it belongs to the film about AI interviews" }
+episodes/whole-map:      { not_before: 2027-02-22, why: "it joins the films of the season, and each of them goes out on its own first" }
 episodes/fifty-coins:    { clearance: true, own_voice: true }
 episodes/apple-register: { clearance: true, own_voice: true }
 episodes/two-doors:      { clearance: true, own_voice: true }

@@ -4,6 +4,7 @@
     python3 studio/tools/kit.py episodes/one-monday articles/eight-hidden-mistakes     -> build/kits/<name>/ and build/kits/<name>.zip
     python3 studio/tools/kit.py --all                                                  every film, clip, trailer and article that exists
     python3 studio/tools/kit.py --all --list                                           only say what each of them still waits for
+    python3 studio/tools/kit.py --season                                               every piece of the season, and one page with the day and the hour of each: one sitting loads all of it
 
 A film, clip or trailer:  0 Open this first · 1 the video · 2 captions · 3 thumbnails · 4 texts to paste · 5 files for viewers
 An article:               0 Open this first · 1 the article, with copy buttons · its pictures · a sheet to print, where there is one
@@ -14,7 +15,7 @@ Page 0 is for a browser: the steps for the day, and every text with a copy butto
 from __future__ import annotations
 
 import argparse, html, json, re, shutil, subprocess, sys, zipfile
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import yaml
@@ -150,12 +151,14 @@ def make(d: Path, only_list=False):
     x = (article if rel.startswith("articles/") else film)(d, work)
     if not x:
         shutil.rmtree(work)
-        return print(f"  no video yet: {rel}")
+        print(f"  no video yet: {rel}")
+        return None
     todo = waits(d, gate(d), x["texts"])
     label = name_ok(f"{'DRAFT ' if todo else ''}{x['kind']}, {d.name}")
     print(f"  {label}: " + ("ready" if not todo else ", ".join(short for short, _ in todo)))
     if only_list:
-        return shutil.rmtree(work)
+        shutil.rmtree(work)
+        return label, todo
     (work / "0 Open this first.html").write_text(first_page({**x, "rel": rel}, todo, work), encoding="utf-8")
     for old in OUT.glob(f"*{x['kind']}, {d.name}*"):
         shutil.rmtree(old) if old.is_dir() else old.unlink()
@@ -165,6 +168,51 @@ def make(d: Path, only_list=False):
         for f in sorted(folder.iterdir()):
             for g in sorted(f.iterdir()) if f.is_dir() else [f]:
                 z.write(g, f"{label}/{f.name}/{g.name}" if f.is_dir() else f"{label}/{f.name}")
+    return label, todo
+
+
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+HOW = [("The films and clips, on YouTube", "Create, Upload videos, choose file 1. On the last page choose Schedule: the day, the hour, and Singapore as the time zone. Until then nobody but you can see the video.",
+        "https://support.google.com/youtube/answer/1270709"),
+       ("If YouTube stops you", "There is a limit for uploads in one day, and YouTube doesn't say how high it is. Go on the next day: nothing is lost.", "https://support.google.com/youtube/answer/9890437"),
+       ("The articles, on LinkedIn", "Paste the LinkedIn version, add the upright picture, and press the small clock at the bottom. It takes any time from ten minutes to three months ahead.", "https://www.linkedin.com/help/linkedin/answer/a1347212"),
+       ("The articles, on X", "X has no date for a long article. This one stays a job for the day itself, about three minutes.", "https://help.x.com/en/using-x/articles")]
+
+
+def season(only_list=False):
+    """The pieces of the season in the order in which they go out: [(day, hour, folder, what it is)], and one page for one sitting."""
+    S = yaml.safe_load((ROOT / "studio/season/season.yaml").read_text(encoding="utf-8"))
+    when = lambda monday, text: (monday + timedelta(days=DAYS.index(text.split()[0])), text.split()[1])
+    rows, first = [], S["weeks"][0]["from"]
+    rows.append((first, "as soon as the channel is open", f"episodes/{S['opening']['film']}", "The channel's trailer"))
+    for w in S["weeks"]:
+        rows.append((*when(w["from"], S["days"]["film"]), f"episodes/{w['film']}", "The film of the week"))
+        if w.get("article"):
+            rows.append((*when(w["from"], S["days"]["article"]), f"articles/{w['article']}", "The article"))
+        rows += [(*when(w["from"], t), f"episodes/short-{c}", "A clip") for c, t in zip(w.get("clips") or [], S["days"]["clips"])]
+    e, out, week = html.escape, [], None
+    for d, hour, folder, what in rows:
+        p = ROOT / folder
+        there = (p / ("article.md" if folder.startswith("articles/") else "script.md")).exists()
+        x = make(p, only_list) if there else None
+        title = front(p / ("article.md" if folder.startswith("articles/") else "script.md"))["title"] if there else p.name
+        if d.isocalendar()[1] != week:
+            week = d.isocalendar()[1]
+            out.append(f"<h2>Week of {day(d - timedelta(days=d.weekday()))}</h2>")
+        state = "still being made" if not x else "ready" if not x[1] else "waits for " + ", ".join(short for short, _ in x[1])
+        link = f'<a href="../{e(x[0]).replace(" ", "%20")}/0%20Open%20this%20first.html">{e(title)}</a>' if x else e(title)
+        out.append(f'<label><input type="checkbox"{"" if x and not x[1] else " disabled"}><b>{f"{d:%A}, {day(d)}, {hour}" if ":" in hour else hour.capitalize()}</b>. {e(what)}: {link}<br><span class="sub">{e(state)}</span></label>')
+    if only_list:
+        return
+    how = "".join(f'<li><b>{e(h)}.</b> {e(t)} <a href="{u}">The page that says so</a></li>' for h, t, u in HOW)
+    folder = OUT / "Season one"
+    shutil.rmtree(folder, ignore_errors=True)
+    folder.mkdir(parents=True)
+    (folder / "0 Open this first.html").write_text(
+        f'<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Season one, in one sitting</title><style>{STYLE}label{{padding:10px 0;border-bottom:1px solid #cfd9de}}</style><main>'
+        f'<h1>Season one, in one sitting</h1><p class="sub">Every hour is an hour in Singapore. Put together on {day(date.today())}. A line without a box to tick still waits for something.</p>'
+        f'<section class="open ready"><h2>How one sitting is enough</h2><ol>{how}</ol></section>{"".join(out)}</main></html>', encoding="utf-8")
+    print("  Season one: the list for one sitting")
 
 
 def main():
@@ -172,10 +220,14 @@ def main():
     ap.add_argument("pieces", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--season", action="store_true")
     a = ap.parse_args()
+    if a.season:
+        OUT.mkdir(parents=True, exist_ok=True)
+        return season(a.list)
     wrong = [k for k in RELEASE if not (ROOT / k).is_dir()]
     if wrong:
-        sys.exit(f"studio/release.yaml names a folder that is not there: {', '.join(wrong)}")
+        print(f"  studio/release.yaml names a folder that is not there (yet): {', '.join(wrong)}")
     pieces = [Path(p).resolve() for p in a.pieces]
     if a.all:
         pieces = [f.parent for g in ("episodes/*/script.md", "articles/*/article.md") for f in sorted(ROOT.glob(g)) if f.parent.name not in ("_smoke", "looks", "agent-maths")]
