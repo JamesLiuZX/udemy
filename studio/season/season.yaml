@@ -28,8 +28,11 @@ weeks:
   - {from: 2027-01-25, film: one-monday, thumb: thumb-send.jpg, article: ten-sentences, clips: [for-you-only, page-nine],
      why: "The course “Claude at Work” opens in the same week.",
      look: ["On the day, open Claude in a free account. Does the menu still offer Haiku and Sonnet? Does the model's name still stand beside the Send button? Is the switch “Help improve our AI models” still under Settings, Privacy?"]}
-  - {from: 2027-02-01, film: write-like-you, article: "", clips: [], why: ""}
-  - {from: 2027-02-08, film: office-keys, article: "", clips: [], why: ""}
+  - {from: 2027-02-01, film: write-like-you, article: what-gives-ai-away, clips: [],
+     why: "The most asked question about AI and writing, tested on the letters of a real woman from 1909."}
+  - {from: 2027-02-08, film: office-keys, article: the-drawer-it-left-shut, clips: [phone-log, no-note],
+     why: "AI that works by itself is coming into offices. This is the film for somebody who has never seen it do that.",
+     look: ["On the day, open the settings of one connector in your own Claude. Are the four choices still called Always allow, Needs approval, Always ask and Blocked? And does your plan have Always ask by now?"]}
   - {from: 2027-02-15, film: your-week, article: eight-hidden-mistakes, clips: [ninety-times, lift-operator, eight-mistakes],
      why: "The question that everybody has, with one week of an office job behind it.",
      look: ["Do the film's exercise once yourself: ten things you did last week, three questions each. Does it tell you something? If not, say so, and the last third gets rewritten."]}

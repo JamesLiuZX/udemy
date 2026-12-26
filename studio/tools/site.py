@@ -177,6 +177,15 @@ def also(name, rows, jobs):
     for job, say in (t["say"] if t else {}).items():
         for arm, m, r in text:
             if arm == t["arm"].format(job): k = (t["after"].format(job), m, r); yield dict(arm=arm, model=m, rep=r, prompt=say, before=[(jobs[k]["prompt"], text[k])])
+    if name == "office-keys":      # whole nights with tools (lab/office-keys/night.py): the same request, with one of eight sets of rules in it
+        A = json.loads((LAB / name / "arms.json").read_text(encoding="utf-8"))
+        for arm, m, r in text: more = A["arms"][arm]["more"]; yield dict(arm=arm, model=m, rep=r, prompt=A["request"].replace("{more}", more and "\n\n" + more), role=A["system"])
+
+
+def steps(r):
+    """Where it worked with tools: every step that it took before its answer, without the papers that it was shown."""
+    line = lambda c: f"{c['n']}. {c['tool'].replace('_', ' ')}" + "".join(f"; {k.replace('_', ' ')}: {v}" for k, v in c["args"].items()) + (f" [the door was locked: {c['answer']}]" if c["locked"] else "")
+    return "\n".join(map(line, r["calls"]))
 
 
 def answers(name):
@@ -205,11 +214,11 @@ def answers(name):
         k = f"{r['arm']}|{r['model']}|{r['rep']}"; j = jobs.get((r["arm"], r["model"], r["rep"])); mine = sheet.get(k); before = j.get("before", ()) if j else ()
         key = json.dumps([r["arm"], j["prompt"] if j else None, [b for b, _ in before]]); c = None
         if key not in seen:
-            seen[key] = len(asked); asked.append(dict(arm=r["arm"], say=cut(j["prompt"]) if j else [], before=[cut(b) for b, _ in before], parts=[cut(p) for p in j.get("parts", [])] if j else []))
+            seen[key] = len(asked); asked.append(dict(arm=r["arm"], say=cut(j["prompt"]) if j else [], before=[cut(b) for b, _ in before], parts=[cut(p) for p in j.get("parts", [])] if j else [], **(dict(role=j["role"]) if j and j.get("role") else {})))
         if mine:
             if mine not in checks: checks.append(mine)
             c = checks.index(mine)
-        out.append([seen[key], MODELS.get(r["model"], r["model"]), r["rep"] + 1, r.get("day", ""), r.get("seconds"), len(r["text"].split()), r["text"], c, [[m.get(x) for x in mine] for m in marks.get(k, [])][:2] if mine else [], *([[a for _, a in before]] if before else [r["parts"]] if r.get("parts") else [])])
+        out.append([seen[key], MODELS.get(r["model"], r["model"]), r["rep"] + 1, r.get("day", ""), r.get("seconds"), len(r["text"].split()), r["text"], c, [[m.get(x) for x in mine] for m in marks.get(k, [])][:2] if mine else [], *([[a for _, a in before]] if before else [r["parts"]] if r.get("parts") else [steps(r)] if r.get("calls") else [])])
     order = {a: i for i, a in enumerate(dict.fromkeys(j[0] for j in jobs))}; by = sorted(range(len(asked)), key=lambda i: (order.get(asked[i]["arm"], 99), i)); said = [json.loads(f.read_text(encoding="utf-8")) for f in (LAB / "office/jobs.json", LAB / name / "jobs.json") if f.exists()]
     for i, t in zip(by, told([asked[i] for i in by], [o.strip() for d in said for o in (d.get("opening", ""), *(j.get("opening", "") for j in d.get("jobs", {}).values()))])): asked[i]["short"] = t; out.sort(key=lambda x: (order.get(asked[x[0]]["arm"], 99), x[0], ["Sonnet", "Haiku", "Opus"].index(x[1]) if x[1] in ("Sonnet", "Haiku", "Opus") else 9, x[2]))
     return dict(papers=papers, asked=asked, checks=[list(c.values()) for c in checks], answers=out, matched=sum((r["arm"], r["model"], r["rep"]) in jobs for r in rows))
