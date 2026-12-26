@@ -54,7 +54,7 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F9** | **Claude with the office keys** | A paper house at night | One evening's post, 330 nights, every door written down. The well-known tricks failed. "As agreed on the phone" got through | about 13 min | Script final, being checked |
 | **F10** | **Will AI take your job?** | A quilt of one working week | The official list of one office job, 20 of its tasks tried: 1,290 answers, and what happens to each when one page is missing | about 14 min | Script final and checked |
 | **F11** | **How to check what an AI tells you** | A naturalist's field guide | The mistakes in our own saved answers, and which way of checking catches which | about 13 min | Test finished, script being written |
-| **The free course** | **How to use Claude AI at work, full course** | One bus line, drawn with one line | Eight of the films above, joined by a bus ride. An inspector asks one question at every stop | about 100 min | Joints written except one |
+| **The free course** | **How to use Claude AI at work, full course** | One bus line, bent from one piece of wire | Eight of the films above, joined by a bus ride. An inspector asks one question at every stop | about 100 min | Script of the joints final, being drawn |
 
 **The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (48 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (52 seconds, from all five films, once the money films are cleared).
 
