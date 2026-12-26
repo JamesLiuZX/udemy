@@ -19,7 +19,7 @@ function banner(b, i, name, size) {
   g.add().mask(strip(12, 20), { c: LOW }); g.add().solid(strip(), 9);
   const p = g.add(); p.write(name, { x: 960, y: 552, size, align: 'center' }); p.write('We run the test. You get the receipt.', { x: 960, y: 634, size: 62, face: 'note', align: 'center' });
   // and the desk under it
-  O.mug(g.add(250, 985, { k: 1.5 })); O.calculator(g.add(560, 885, { k: 1.05 }), { text: '6,033' }); O.paperBall(g.add(810, 955, { k: 1.4 })); O.magnifier(g.add(1110, 875, { k: 1.1 }), { eye: true }).look(-1, -6, -8); O.padlock(g.add(1390, 905, { k: 1.15 })); O.jigsaw(g.add(1650, 905, { k: 1 }), { s: 150 });
+  O.mug(g.add(250, 985, { k: 1.5 })); O.calculator(g.add(560, 885, { k: 1.05 }), { text: '10,637' }); O.paperBall(g.add(810, 955, { k: 1.4 })); O.magnifier(g.add(1110, 875, { k: 1.1 }), { eye: true }).look(-1, -6, -8); O.padlock(g.add(1390, 905, { k: 1.15 })); O.jigsaw(g.add(1650, 905, { k: 1 }), { s: 150 });
 }
 const NAMES = [['drawn-tuesday', 'Tested on a Tuesday', 112], ['drawn-twice', 'Marked Twice', 158]];
 export default lesson({ dots: 0, voiceLabel: false, board(b) { NAMES.forEach(([, n, size], i) => banner(b, i, n, size)); }, scenes: Object.fromEntries(NAMES.map(([id], i) => [id, (s, d) => { d.start(960 + i * 3000, 540, 1); }])) });

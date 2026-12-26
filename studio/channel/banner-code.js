@@ -19,7 +19,7 @@ const banner = (name, size, line = 'We run the test. You get the receipt.') => s
     .tv{position:absolute;left:566px;width:1000px;font:500 21px/26px 'IBM Plex Mono';color:#5b5f66;white-space:pre} .tv b{font-weight:600;color:${INK}} .tv em{font-style:normal;font-weight:600;color:#b93a17}`);
   s.html('<div class="bg"></div>'); bars(s, all); const n = v => count(all, v);
   const row = x => { const l = x.name.replace(/-/g, ' '), v = { right: 'we were right', partly: 'partly', wrong: 'we were wrong' }[x.verdict], m = x.answers.toLocaleString('en-GB'); return `<b>${l}</b> ${'.'.repeat(44 - l.length - m.length)} ${m}   ${x.verdict === 'wrong' ? `<em>${v}</em>` : v}`; };       // only a television shows these lines
-  s.html(`<div class="tv" style="top:22px">${all.slice(0, 12).map(row).join('\n')}</div><div class="tv" style="top:${SAFE.y + SAFE.h + 22}px">${all.slice(12, 25).map(row).join('\n')}</div>`);
+  s.html(`<div class="tv" style="top:22px">${all.slice(0, 12).map(row).join('\n')}</div><div class="tv" style="top:${SAFE.y + SAFE.h + 22}px">${[...all.slice(12, 24).map(row), ...(all.length > 24 ? [`... and ${all.length - 24} more`] : [])].join('\n')}</div>`);
   s.html(`<div class="plate"><div class="nm">${name}</div><div class="ln">${line}</div><div class="no"><span>${all.length} tests so far</span><span><i style="background:${INK}"></i>right ${n('right')}</span><span><i style="background:linear-gradient(${INK} 50%,${RED} 50%)"></i>partly ${n('partly')}</span><span><i style="background:${RED}"></i>wrong ${n('wrong')}</span></div></div>`);
 }));
 
