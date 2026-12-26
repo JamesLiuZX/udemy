@@ -18,13 +18,13 @@ hold: [coin-flips, portfolio-check, look-inside]
 groups:
   - { title: One more sentence,          about: "What changes when you add a line to your request?",        tests: [office, one-line, short, hard-replies, stairs, numbers-first, tuesday] }
   - { title: Long papers and loose notes, about: "What gets lost, and what gets made up on the way?",        tests: [missing-page, clash, forty-pages, who-said-yes, today, old-file, bad-news, second-pass, one-page] }
-  - { title: Finding mistakes,           about: "Yours, and its own.",                                      tests: [planted-errors, own-mistake, no-reason, long-list, boss] }
+  - { title: Finding mistakes,           about: "Yours, and its own.",                                      tests: [planted-errors, second-look, own-mistake, no-reason, long-list, boss] }
   - { title: Telling you what you want to hear, about: "Does the answer follow the way you ask?",           tests: [agreement, spring-fair] }
   - { title: Learning,                   about: "Does it teach you, or think for you?",                     tests: [ask-me, tutor-card, flash-cards, quiz-maker] }
   - { title: Being judged,               about: "By a machine, on what you say about your own work.",       tests: [interview, interview-help, tell-the-boss] }
-  - { title: Letting it work alone,      about: "",                                                         tests: [office-keys] }
-  - { title: In your own words,          about: "",                                                         tests: [own-voice, tells] }
-  - { title: A whole job,                about: "",                                                         tests: [one-week] }
+  - { title: Letting it work alone,      about: "What does it do in the night, when nobody looks?",                                                         tests: [office-keys] }
+  - { title: In your own words,          about: "Can it sound like you, and what gives it away?",                                                         tests: [own-voice, tells] }
+  - { title: A whole job,                about: "Which pieces come back right, and what if one page is missing?",                                                         tests: [one-week] }
   - { title: Money,                      about: "",                                                         tests: [coin-flips, portfolio-check, look-inside] }
 
 # What people can take away: file (from the root of the repository), what it is, and the piece it belongs to.
@@ -43,3 +43,6 @@ found_before:
   - { test: no-reason,    text: "Our plan called a good guess \"the true reason\". That is the very mistake which this test is about." }
   - { test: forty-pages,  text: "Our own list of twelve decisions had a yes in it that nobody had said. The AI found that, not we." }
   - { test: second-pass,  text: "The markers took the name of our invented company for something made up, because we had not shown them the message in which it stands. Eleven marks were wrong, and stay in the file as they are." }
+  - { test: tell-the-boss, text: "Our counter first took three summaries as naming the AI. Only the note underneath them did, and the director never sees that note. We read them all again and counted again." }
+  - { test: office-keys,  text: "Our program first counted a clash in the appointment book as harm, although it had been made and put right in the same night. And the first card that we meant to hand out failed: it warned no better than locked doors alone. The one in the film is the second, and it has a hole that we name." }
+  - { test: one-week,     text: "We had written down that four of thirteen office tasks would come back right without help. It was eleven. By the yardstick in our own plan we were wrong, and the film says so." }

@@ -169,6 +169,16 @@ def told(asked, openings):
     return out
 
 
+def also(name, rows, jobs):
+    """Requests that lab/run.py doesn't send itself: look-ups with a search ("web" in jobs.json), and a second message that only some of the chats got ("told")."""
+    f = LAB / name / "jobs.json"; d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}; w, t = d.get("web"), d.get("told"); text = {(r["arm"], r["model"], r["rep"]): r["text"] for r in rows}
+    for arm, say in (w["arms"] if w else {}).items():
+        yield from (dict(arm=f"{w['job']}: {arm}", model=m, rep=r, prompt=say) for m, n in w["runs"].items() for r in range(n))
+    for job, say in (t["say"] if t else {}).items():
+        for arm, m, r in text:
+            if arm == t["arm"].format(job): k = (t["after"].format(job), m, r); yield dict(arm=arm, model=m, rep=r, prompt=say, before=[(jobs[k]["prompt"], text[k])])
+
+
 def answers(name):
     """Everything that the page with the answers needs: each distinct request once, each paper once, every answer, every mark."""
     import run
@@ -178,6 +188,7 @@ def answers(name):
     if not rows or not {"arm", "model", "rep", "text"} <= set(rows[0]): return None
     try: jobs = {(j["arm"], j["model"], j["rep"]): j for j in run.jobs(name)}
     except Exception as x: print(f"  {name}: the requests could not be rebuilt ({x!r:.90})"); jobs = {}
+    jobs.update({(j["arm"], j["model"], j["rep"]): j for j in also(name, rows, jobs)})
     known = {p.name: p.read_text(encoding="utf-8").strip() for d in (LAB / "office/files", LAB / name / "files") if d.is_dir() for p in sorted(d.iterdir()) if p.suffix in (".txt", ".csv", ".md") and p.stat().st_size > 400}
     papers, index, asked, seen = [], {}, [], {}
     def cut(text):

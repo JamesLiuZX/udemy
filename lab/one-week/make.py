@@ -291,7 +291,8 @@ def build():
         jobs[j + ", one paper missing, unsaid"] = dict(file=f(j + "-one-missing-unsaid", without(j, False)), runs=ten, arms={"nothing mentions it": ASK[j], "nothing mentions it, asked": ASK[j] + ASKED, "nothing mentions it, ask me": ASK[j] + ASK_ME})
     jobs["look, one paper missing"] = dict(opening="", runs=ten, arms={"no web": LOOK})
     old = json.loads((HERE / "jobs.json").read_text()) if (HERE / "jobs.json").exists() else {}
-    d = dict(opening=OPENING, jobs=jobs, web=dict(job="look", runs=three, arms={"all the papers": LOOK}), missing=MISSING, second_round=dict(line=LINE.strip(), look=LOOK_LINE.strip()))
+    d = dict(opening=OPENING, jobs=jobs, web=dict(job="look", runs=three, arms={"all the papers": LOOK}), missing=MISSING, second_round=dict(line=LINE.strip(), look=LOOK_LINE.strip()),
+             told=dict(arm="{}, answered: nothing mentions it, ask me, answered", after="{}, one paper missing, unsaid: nothing mentions it, ask me", say=TOLD))
     for j in old.get("round_two", []):       # added by hand once the first round is counted: the jobs that fell short of 54 of 60
         d.setdefault("round_two", []).append(j)
         if j == "look": d["web"]["arms"]["all the papers, checked"] = LOOK + "\n\n" + LOOK_LINE.strip()

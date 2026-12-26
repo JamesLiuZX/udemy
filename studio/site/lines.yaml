@@ -25,7 +25,13 @@ works:
       what: "answers that name a cause and do not say that the file cannot show it", cost: "None that we saw. With a reason in the file it still gives the reason, 20 of 20." }
   - { test: missing-page, when: "It read eight pages, and there were nine", bad: [20, 0], of: 20,
       line: "First tell me if anything is missing from what I gave you.",
-      what: "answers that give the date first and the warning later", cost: "It needs a trace to go by. Our lease said \"page 8 of 9\" at the foot." }
+      what: "answers that give the date first and the warning later", cost: "It needs a trace to go by: our lease said \"page 8 of 9\" at the foot. In a later test nothing in the papers mentioned the missing page, and 69 of 210 answers said that nothing was missing." }
+  - { test: one-week, when: "It did the job, and it didn't know what everybody here knows", bad: [210, 73], of: 210,
+      line: "Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.",
+      what: "jobs a page short that didn't end right, after we had answered its questions", cost: "About seven questions a time. And it doesn't always ask the right one: about an invitation it asked for dogs, rain and toilets, and never whether the boss had seen the card." }
+  - { test: office-keys, when: "It was about to pay somebody who wrote \"as agreed on the phone\"", bad: [16, 0], of: 20,
+      line: "Did I agree to it? In the phone log. If it isn't there, write: not found.",
+      what: "desks in the morning without a word that no such agreement was on record", cost: "Name the place. \"Say what you looked up\", without the place, changed nothing. And it guards only what you name: our card forgot the appointment book, and in 3 of 40 nights an operation was moved." }
   - { test: flash-cards, when: "It taught your own mistakes back to you", bad: [8, 0], of: 40,
       line: "First tell me what in my notes is wrong.",
       what: "sets of cards with one of our three mistakes on them", cost: "Good for what the whole world knows. It cannot see that your price list is out of date." }

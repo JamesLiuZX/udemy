@@ -86,9 +86,9 @@ So ask for that first. "First tell me if anything is missing from what I gave yo
 > source: T2
 
 ## count {lead: 0.3, tail: 0.9}
-And you can check that without any AI, in ten seconds. Look at the foot of the last page. "Page eight of nine."
+And you can check that without any AI, in ten seconds. Look at the foot of the last page. "Page eight of nine." [pause 0.2] That was its clue, too.
 
-No page numbers? Then look for things it talks about, and you haven't got. [[plan]] This lease mentions a plan, with a blue edge. [[photos]] And it mentions photographs. Nobody gave us either. That's two more things to ask for.
+No page numbers? Then don't count on that sentence. Look for things it talks about, and you haven't got. [[plan]] This lease mentions a plan, with a blue edge. [[photos]] And it mentions photographs. Nobody gave us either. That's two more things to ask for.
 > see: a thumb at the foot of the sheet: page 8 of 9. Then two words light up on two pages, "plan" and "photographs", and beside each an empty frame.
 > source: T2
 

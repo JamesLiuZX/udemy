@@ -151,6 +151,8 @@ First tell me if anything is missing from what I gave you.
 
 The warning now stands before the date, 20 times out of 20. It needs a trace to go by: our lease said "page 8 of 9" at the foot.
 
+In a later test we took a page out of seven piles of office papers, and nothing in the rest mentioned it. Then 69 of 210 answers told us that nothing was missing.
+
 ### 9. It taught our own mistakes back to us
 
 Ten notes about the seasons, three of them wrong on purpose. Turn them into flashcards, please.
