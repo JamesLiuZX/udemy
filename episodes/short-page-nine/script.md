@@ -38,7 +38,7 @@ So put one sentence in front of your question. First tell me if anything is miss
 > source: L1
 
 ## after {lead: 0.1, tail: 0.5}
-Then the warning came first, twenty times out of twenty. The wrong day still stood below it. But by then you've got up, and you're looking for page nine.
-> see: the scroll again, turned round: the missing page stands at the top, as a big empty frame with a 9 in it. The red hand lifts the cushion, and there it is. It drops onto the pile, and the calendar behind it says 30 June: the clip can start again.
+Then the warning came first, twenty times out of twenty. It did have a clue: page eight says eight of nine. The wrong day still stood below the warning. But by then you've got up, and you're looking for page nine.
+> see: the scroll again, turned round: the missing page stands at the top, as a big empty frame with a 9 in it. On "eight of nine" the foot of the page in the pile. The red hand lifts the cushion, and there it is. It drops onto the pile, and the calendar behind it says 30 June: the clip can start again.
 > sound: the same thud as at the start, once.
 > source: L1
