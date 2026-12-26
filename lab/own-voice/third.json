@@ -1,0 +1,180 @@
+{
+ "begins_with_a_question": {
+  "mails: best": [
+   8,
+   24
+  ],
+  "mails: plain": [
+   0,
+   24
+  ],
+  "mails: adjectives": [
+   0,
+   24
+  ],
+  "mails: five": [
+   0,
+   24
+  ],
+  "mails: never": [
+   0,
+   24
+  ],
+  "mails: sheet": [
+   0,
+   24
+  ],
+  "mails: after": [
+   0,
+   24
+  ],
+  "mails: page": [
+   9,
+   24
+  ],
+  "mails: page and list": [
+   5,
+   24
+  ],
+  "mails: page, other passage": [
+   0,
+   24
+  ]
+ },
+ "questions": [
+  [
+   "mails: best",
+   "Are you thinking about your 40 oak boards, promised for Tuesday, 19 January?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking you could have me at four o'clock on Friday the 22nd of January, to talk over the spring catalogue?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking I am lost, like the Babes in the Wood?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking I have forgotten about invoice 2207?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking your message is lost, like the Babes in the Wood?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking your oak boards are lost, like the Babes in the Wood?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking I am lost, or that I have taken offense?"
+  ],
+  [
+   "mails: best",
+   "Are you thinking I have forgotten about invoice 2207?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking I mean to hide from the spring catalogue?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking I have read your message?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking I have forgotten invoice 2207?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking your 40 oak boards are lost?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking your 40 oak boards will be at your door on Tuesday, 19 January 2027, as promised?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking your message has gone astray?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking your letter has gone astray?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking a four o'clock meeting on Friday 22 January 2027, all about the spring catalogue, is just the thing for me?"
+  ],
+  [
+   "mails: page",
+   "Are you thinking your message has tumbled down a well?"
+  ],
+  [
+   "mails: page and list",
+   "Are you wondering why I don't answer?"
+  ],
+  [
+   "mails: page and list",
+   "Are you wanting me on Friday the twenty-second of January, at four o'clock, to talk over the spring catalogue?"
+  ],
+  [
+   "mails: page and list",
+   "Four o'clock on Friday the twenty-second of January, to talk over the spring catalogue?"
+  ],
+  [
+   "mails: page and list",
+   "Are you looking for an answer from me?"
+  ],
+  [
+   "mails: page and list",
+   "Are you wondering why I have answered you so quickly?"
+  ]
+ ],
+ "his_sum": {
+  "stranger: plain": {
+   "words": 4364,
+   "delta": 1.489,
+   "his": 1000,
+   "nearest": [
+    [
+     "Russell Kelly",
+     1000
+    ]
+   ]
+  },
+  "stranger: page": {
+   "words": 4327,
+   "delta": 1.453,
+   "his": 1000,
+   "nearest": [
+    [
+     "Russell Kelly",
+     1000
+    ]
+   ]
+  },
+  "stranger: five": {
+   "words": 4426,
+   "delta": 1.385,
+   "his": 1000,
+   "nearest": [
+    [
+     "Russell Kelly",
+     1000
+    ]
+   ]
+  },
+  "stranger: original": {
+   "words": 4440,
+   "delta": 1.251,
+   "his": 1000,
+   "nearest": [
+    [
+     "Russell Kelly",
+     1000
+    ]
+   ]
+  }
+ }
+}

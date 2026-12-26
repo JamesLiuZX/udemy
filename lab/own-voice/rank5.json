@@ -1,0 +1,542 @@
+{
+ "stranger|fight|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "original",
+    "page",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|fight|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    6
+   ],
+   "order": [
+    "five",
+    "page",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|plank|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    0
+   ],
+   "order": [
+    "original",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|lyon|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    2
+   ],
+   "order": [
+    "page",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|socks|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "five",
+    "original",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|sailor|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    1
+   ],
+   "order": [
+    "original",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|cow shed|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "plain",
+    "five",
+    "page"
+   ]
+  }
+ ],
+ "stranger|outfit|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    3
+   ],
+   "order": [
+    "five",
+    "page",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|rain|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    3
+   ],
+   "order": [
+    "page",
+    "plain",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "stranger|puffs|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    3
+   ],
+   "order": [
+    "page",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|outfit|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    4
+   ],
+   "order": [
+    "five",
+    "plain",
+    "page",
+    "original"
+   ]
+  }
+ ],
+ "stranger|lyon|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    0
+   ],
+   "order": [
+    "original",
+    "page",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|guard|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    4
+   ],
+   "order": [
+    "original",
+    "five",
+    "plain",
+    "page"
+   ]
+  }
+ ],
+ "stranger|puffs|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "original",
+    "page",
+    "plain",
+    "five"
+   ]
+  }
+ ],
+ "stranger|rain|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "page",
+    "plain",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "stranger|puffs|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    2
+   ],
+   "order": [
+    "original",
+    "page",
+    "plain",
+    "five"
+   ]
+  }
+ ],
+ "stranger|snorer|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    5
+   ],
+   "order": [
+    "five",
+    "page",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "stranger|sailor|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    7
+   ],
+   "order": [
+    "page",
+    "original",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|needle|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    7
+   ],
+   "order": [
+    "original",
+    "page",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|guard|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    7
+   ],
+   "order": [
+    "original",
+    "page",
+    "plain",
+    "five"
+   ]
+  }
+ ],
+ "stranger|sailor|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    1
+   ],
+   "order": [
+    "original",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|rain|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    1
+   ],
+   "order": [
+    "five",
+    "plain",
+    "page",
+    "original"
+   ]
+  }
+ ],
+ "stranger|needle|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    7
+   ],
+   "order": [
+    "five",
+    "original",
+    "plain",
+    "page"
+   ]
+  }
+ ],
+ "stranger|plank|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    2
+   ],
+   "order": [
+    "page",
+    "plain",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "stranger|socks|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    7
+   ],
+   "order": [
+    "original",
+    "page",
+    "plain",
+    "five"
+   ]
+  }
+ ],
+ "stranger|needle|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    0
+   ],
+   "order": [
+    "original",
+    "plain",
+    "five",
+    "page"
+   ]
+  }
+ ],
+ "stranger|fight|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    0
+   ],
+   "order": [
+    "five",
+    "page",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|socks|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    6
+   ],
+   "order": [
+    "page",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|cow shed|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    7
+   ],
+   "order": [
+    "original",
+    "five",
+    "plain",
+    "page"
+   ]
+  }
+ ],
+ "stranger|snorer|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "original",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|guard|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    4
+   ],
+   "order": [
+    "five",
+    "page",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|snorer|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    3
+   ],
+   "order": [
+    "plain",
+    "page",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "stranger|lyon|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    0
+   ],
+   "order": [
+    "page",
+    "plain",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "stranger|plank|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    4
+   ],
+   "order": [
+    "original",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|cow shed|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    7
+   ],
+   "order": [
+    "original",
+    "page",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "stranger|outfit|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    5
+   ],
+   "order": [
+    "plain",
+    "page",
+    "original",
+    "five"
+   ]
+  }
+ ]
+}

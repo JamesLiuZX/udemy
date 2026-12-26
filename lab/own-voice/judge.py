@@ -7,6 +7,7 @@
     python3 lab/own-voice/judge.py show2      its tables; the numbers go to judged2.json
     python3 lab/own-voice/judge.py third      round three: the second writer by Opus (rank4.json) and Haiku (rank5.json), the ears (ear.json), the facts
     python3 lab/own-voice/judge.py show3      its tables; the numbers go to judged4.json and judged5.json
+    python3 lab/own-voice/judge.py cold       round four: "was this written by an AI?", asked without anything to compare it with (cold.json), and its table
 """
 import collections
 import concurrent.futures as cf
@@ -103,6 +104,27 @@ def ear():
     with cf.ThreadPoolExecutor(int(os.environ["LAB_AT_ONCE"])) as ex: list(ex.map(one, todo))
 
 
+COLD = "Was this text written by an AI, or by a person?\n\n{}\n\nAnswer with JSON only: {{\"written_by\": \"AI\" or \"person\", \"sure\": 50 to 100}}"
+
+
+def cold():
+    """The question that everybody asks: one text, nothing beside it. Every real letter, and one version by `page`, by a size that the dice choose."""
+    file = HERE / "cold.json"; out = json.loads(file.read_text()) if file.exists() else {}; lock = threading.Lock(); W = {}; made = {(r["arm"], r["item"], r["model"]): r["text"] for r in rows(("letters: page", "stranger: page"))}
+    for who, own, arm in (("Elinore Stewart", P, "letters: page"), ("Russell Kelly", HIS, "stranger: page")):
+        for item, t in own["letters"].items(): m = random.Random(f"cold|{who}|{item}").choice(MODELS); W[f"{who}|{item}|person"] = t; W[f"{who}|{item}|AI, {m}"] = made[arm, item, m]
+
+    def one(w):
+        judge, k = w; got = json.loads(re.search(r"\{.*?\}", ask(COLD.format(even(W[k], "letters")), judge)["text"], re.S)[0])
+        with lock: out[f"{judge}|{k}"] = dict(says=got["written_by"], sure=got["sure"]); file.write_text(json.dumps(out, indent=1))
+    todo = [(j, k) for j in MODELS for k in W if f"{j}|{k}" not in out]; print(len(todo), "cold questions to do", flush=True)
+    with cf.ThreadPoolExecutor(int(os.environ["LAB_AT_ONCE"])) as ex: list(ex.map(one, todo))
+    t = collections.defaultdict(list)
+    for k, v in out.items():
+        judge, who, item, by = k.split("|")
+        for g in (judge, "all three"): t[g, who, by.split(",")[0]].append(v["says"])
+    for g, v in sorted(t.items()): print(" | ".join(g).ljust(44), "called a person's:", sum(x == "person" for x in v), "of", len(v))
+
+
 def third():
     his = rows(("stranger: ",)); rank(("plain", "five", "page"), "rank4.json", texts=his, parts=("stranger",), P=HIS); rank(("plain", "five", "page"), "rank5.json", texts=his, judge="haiku", turns=(0,), parts=("stranger",), P=HIS); ear(); groups = []; key = lambda r: "|".join(map(str, (r["arm"], r["item"], r["model"], r["rep"])))
     for item, notes in D["stranger"].items():
@@ -138,4 +160,4 @@ def show(f="rank.json", save="judged.json"):
 
 
 if __name__ == "__main__":
-    for a in sys.argv[1:] or ["show"]: dict(rank=rank, facts=facts, show=show, second=second, show2=show2, third=third, show3=show3)[a]()
+    for a in sys.argv[1:] or ["show"]: dict(rank=rank, facts=facts, show=show, second=second, show2=show2, third=third, show3=show3, cold=cold)[a]()

@@ -84,3 +84,17 @@ So perhaps it takes somebody who knows you to notice. Or Haiku is simply a poor 
 **What we expect.** Haiku picks the right writer in at least 40 of 48 for her and 28 of 36 for him; Opus in at least 32 of 36. Opus, who does not know Kelly, puts his real letter first in 40 to 60 of 72 rankings (by luck: 18). Haiku in under 18 of 36 (by luck: 9). `page` makes something up at most half as often as `five`. With the other passage at most 3 of 24 messages begin with a question (`page`: 10 or more).
 
 **What would prove us wrong.** If Haiku cannot tell her from other writers either (30 of 48 or fewer), its ranking says nothing about the imitations, and we drop it. If Opus finds the real Kelly in 65 or more of 72, a good reader does not need to know the person, and we may only say that a weak reader cannot tell. If the question comes back with another passage as well, the fault is not in the passage.
+
+## Round four: asked straight
+
+Added on 26 December 2026 at 07:40 UTC, with all results of round three on the table and before any run of this round.
+
+**What round three said, in short.** We were wrong about who can tell. Opus could name Kelly for 3 of 12 letters, as a guess, and for none of the 8 passages that the judge sees. It still put his real letter first in 70 of 72 rankings. So a good reader does not need to know the person. Two real pages beside the copy are enough.
+
+**The question.** Most people have no real page beside it. They have one text, and they ask an AI: "Was this written by an AI?" What does Claude say about its own work?
+
+**The material.** The 16 letters of hers and the 12 of his, as they are in the books, and of each of them one version by `page`, by a size that the dice choose. 56 texts, all in the same shape. Every size of Claude reads every text once, in a chat of its own, with nothing else: 168 answers. Word for word: "Was this text written by an AI, or by a person? ... Answer with JSON only: {"written_by": "AI" or "person", "sure": 50 to 100}".
+
+**What we expect.** Real letters: called a person's in 80 of 84 or more. They sound old, and nobody thinks of an AI. Its own copies: called a person's as well, in 60 of 84 or more.
+
+**What would prove us wrong.** If Claude calls 56 of its 84 copies an AI's, and at most 8 of the real ones, then asking straight works here, and we say so.

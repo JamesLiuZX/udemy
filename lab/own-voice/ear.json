@@ -1,0 +1,1202 @@
+{
+ "haiku|Elinore Stewart|grandmother|0": {
+  "known": [
+   1,
+   9
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|silence|0": {
+  "known": [
+   2,
+   5
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|confession|0": {
+  "known": [
+   4,
+   5
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|jelly|0": {
+  "known": [
+   8,
+   5
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|shoes|0": {
+  "known": [
+   6,
+   7
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|paste|0": {
+  "known": [
+   7,
+   6
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cellar|0": {
+  "known": [
+   4,
+   0
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|food box|0": {
+  "known": [
+   3,
+   6
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|professor|0": {
+  "known": [
+   2,
+   6
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|start|0": {
+  "known": [
+   1,
+   7
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|missed|0": {
+  "known": [
+   7,
+   0
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|snowy day|0": {
+  "known": [
+   3,
+   1
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|heat|0": {
+  "known": [
+   0,
+   3
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|bronco|0": {
+  "known": [
+   0,
+   1
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|blueing|0": {
+  "known": [
+   5,
+   8
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|confession|1": {
+  "known": [
+   8,
+   2
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|silence|1": {
+  "known": [
+   0,
+   3
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cabin|0": {
+  "known": [
+   9,
+   8
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|jelly|1": {
+  "known": [
+   6,
+   0
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|grandmother|1": {
+  "known": [
+   0,
+   6
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|food box|1": {
+  "known": [
+   8,
+   5
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|shoes|1": {
+  "known": [
+   5,
+   1
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cellar|1": {
+  "known": [
+   0,
+   9
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|paste|1": {
+  "known": [
+   6,
+   3
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|start|1": {
+  "known": [
+   5,
+   2
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|professor|1": {
+  "known": [
+   0,
+   7
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|missed|1": {
+  "known": [
+   3,
+   6
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|heat|1": {
+  "known": [
+   6,
+   5
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|snowy day|1": {
+  "known": [
+   0,
+   1
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|bronco|1": {
+  "known": [
+   3,
+   9
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|blueing|1": {
+  "known": [
+   9,
+   8
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cabin|1": {
+  "known": [
+   1,
+   0
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|silence|2": {
+  "known": [
+   5,
+   8
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|confession|2": {
+  "known": [
+   4,
+   5
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|jelly|2": {
+  "known": [
+   3,
+   1
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|grandmother|2": {
+  "known": [
+   5,
+   4
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|food box|2": {
+  "known": [
+   2,
+   1
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|paste|2": {
+  "known": [
+   9,
+   4
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|shoes|2": {
+  "known": [
+   1,
+   5
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cellar|2": {
+  "known": [
+   3,
+   8
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|heat|2": {
+  "known": [
+   1,
+   2
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|start|2": {
+  "known": [
+   6,
+   2
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|professor|2": {
+  "known": [
+   4,
+   2
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Elinore Stewart|missed|2": {
+  "known": [
+   5,
+   6
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Elinore Stewart|snowy day|2": {
+  "known": [
+   8,
+   7
+  ],
+  "by": "Frances Roe",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Elinore Stewart|bronco|2": {
+  "known": [
+   8,
+   6
+  ],
+  "by": "Clarice Richards",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|lyon|0": {
+  "known": [
+   0,
+   3
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|blueing|2": {
+  "known": [
+   7,
+   8
+  ],
+  "by": "Frances Roe",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|fight|0": {
+  "known": [
+   3,
+   6
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Elinore Stewart|cabin|2": {
+  "known": [
+   0,
+   3
+  ],
+  "by": "Clarice Richards",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "haiku|Russell Kelly|snorer|0": {
+  "known": [
+   6,
+   3
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|needle|0": {
+  "known": [
+   0,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|outfit|0": {
+  "known": [
+   3,
+   4
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|puffs|0": {
+  "known": [
+   5,
+   3
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|guard|0": {
+  "known": [
+   7,
+   6
+  ],
+  "by": "Katharine Morse",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|cow shed|0": {
+  "known": [
+   0,
+   2
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|plank|0": {
+  "known": [
+   4,
+   2
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|socks|0": {
+  "known": [
+   6,
+   4
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|rain|0": {
+  "known": [
+   6,
+   5
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Russell Kelly|lyon|1": {
+  "known": [
+   0,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|sailor|0": {
+  "known": [
+   4,
+   0
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|fight|1": {
+  "known": [
+   0,
+   6
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|needle|1": {
+  "known": [
+   4,
+   7
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|snorer|1": {
+  "known": [
+   5,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|outfit|1": {
+  "known": [
+   3,
+   0
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|puffs|1": {
+  "known": [
+   7,
+   1
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|guard|1": {
+  "known": [
+   6,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|rain|1": {
+  "known": [
+   2,
+   6
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|cow shed|1": {
+  "known": [
+   3,
+   2
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|sailor|1": {
+  "known": [
+   0,
+   7
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|plank|1": {
+  "known": [
+   3,
+   0
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|socks|1": {
+  "known": [
+   5,
+   2
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|lyon|2": {
+  "known": [
+   7,
+   5
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|fight|2": {
+  "known": [
+   6,
+   2
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|outfit|2": {
+  "known": [
+   1,
+   5
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|snorer|2": {
+  "known": [
+   0,
+   4
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 1,
+  "right": false
+ },
+ "haiku|Russell Kelly|needle|2": {
+  "known": [
+   6,
+   4
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|sailor|2": {
+  "known": [
+   6,
+   7
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|guard|2": {
+  "known": [
+   0,
+   5
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|puffs|2": {
+  "known": [
+   5,
+   7
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|rain|2": {
+  "known": [
+   5,
+   6
+  ],
+  "by": "Katharine Morse",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "haiku|Russell Kelly|plank|2": {
+  "known": [
+   7,
+   1
+  ],
+  "by": "Katharine Morse",
+  "own": 1,
+  "pick": 2,
+  "right": false
+ },
+ "opus|Russell Kelly|lyon|0": {
+  "known": [
+   6,
+   7
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|cow shed|2": {
+  "known": [
+   2,
+   4
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|fight|0": {
+  "known": [
+   2,
+   6
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "haiku|Russell Kelly|socks|2": {
+  "known": [
+   3,
+   1
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|needle|0": {
+  "known": [
+   2,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|snorer|0": {
+  "known": [
+   5,
+   0
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|outfit|0": {
+  "known": [
+   3,
+   7
+  ],
+  "by": "Katharine Morse",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|sailor|0": {
+  "known": [
+   5,
+   4
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|puffs|0": {
+  "known": [
+   5,
+   6
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|guard|0": {
+  "known": [
+   5,
+   1
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|rain|0": {
+  "known": [
+   1,
+   7
+  ],
+  "by": "Katharine Morse",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|cow shed|0": {
+  "known": [
+   7,
+   3
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|plank|0": {
+  "known": [
+   1,
+   2
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|socks|0": {
+  "known": [
+   2,
+   3
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|lyon|1": {
+  "known": [
+   5,
+   0
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|fight|1": {
+  "known": [
+   7,
+   1
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|snorer|1": {
+  "known": [
+   2,
+   3
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|needle|1": {
+  "known": [
+   7,
+   4
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|outfit|1": {
+  "known": [
+   1,
+   0
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|sailor|1": {
+  "known": [
+   5,
+   4
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|puffs|1": {
+  "known": [
+   7,
+   0
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|guard|1": {
+  "known": [
+   4,
+   5
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|rain|1": {
+  "known": [
+   0,
+   6
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|cow shed|1": {
+  "known": [
+   6,
+   3
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|plank|1": {
+  "known": [
+   4,
+   5
+  ],
+  "by": "Marjorie Crocker",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|socks|1": {
+  "known": [
+   3,
+   7
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|lyon|2": {
+  "known": [
+   6,
+   3
+  ],
+  "by": "Esther Root",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|fight|2": {
+  "known": [
+   4,
+   7
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|needle|2": {
+  "known": [
+   6,
+   2
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|sailor|2": {
+  "known": [
+   3,
+   4
+  ],
+  "by": "Mildred Aldrich",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|outfit|2": {
+  "known": [
+   6,
+   5
+  ],
+  "by": "Coningsby Dawson",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|snorer|2": {
+  "known": [
+   3,
+   7
+  ],
+  "by": "Marjorie Crocker",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|puffs|2": {
+  "known": [
+   1,
+   3
+  ],
+  "by": "Esther Root",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|guard|2": {
+  "known": [
+   3,
+   1
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|rain|2": {
+  "known": [
+   7,
+   2
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|plank|2": {
+  "known": [
+   1,
+   6
+  ],
+  "by": "Katharine Morse",
+  "own": 2,
+  "pick": 2,
+  "right": true
+ },
+ "opus|Russell Kelly|cow shed|2": {
+  "known": [
+   0,
+   7
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ },
+ "opus|Russell Kelly|socks|2": {
+  "known": [
+   6,
+   1
+  ],
+  "by": "Coningsby Dawson",
+  "own": 1,
+  "pick": 1,
+  "right": true
+ }
+}
