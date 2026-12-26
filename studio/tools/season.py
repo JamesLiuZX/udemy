@@ -11,7 +11,7 @@ stays on the older page, the screening room (studio/tools/gallery.py), whose too
 
 Publishing is a separate step: the folder goes to a private artifact, file by file; build/season/calls.json holds a division into calls.
 """
-import argparse, datetime, importlib.util, json, math, shutil, sys
+import argparse, datetime, importlib.util, json, math, shutil, subprocess, sys
 from pathlib import Path
 
 import yaml
@@ -55,6 +55,9 @@ def piece(kind, name, folder, quick, mb, height=720, thumb=None, poster=3):
 def article(slug):
     if not slug or not (ROOT / "articles" / slug / "article.md").exists():
         return None
+    # an article is finished when its page with the pictures is in git: until then somebody may still be drawing
+    if subprocess.run(["git", "ls-files", "--error-unmatch", f"articles/{slug}/index.html"], cwd=ROOT, capture_output=True).returncode:
+        return {"slug": slug, "title": G.front(f"articles/{slug}/article.md").get("title"), "making": True}
     a = G.article(slug)
     if a:
         a["cover"] = (a.pop("covers") or [{}])[0].get("img")

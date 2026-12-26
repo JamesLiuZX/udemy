@@ -130,7 +130,7 @@ const band = (id, title, text, ...kids) => E('section', { id }, E('div', { class
 /** One week: the film large, then the article and the clips. */
 function week(w, n) {
   const f = w.film, a = w.article;
-  w.open = f.making || w.clips.some(c => c.making);       // a week with something still being made cannot be signed as a whole
+  w.open = f.making || a?.making || w.clips.some(c => c.making);       // a week with something still being made cannot be signed as a whole
   const own = D.lines.filter(l => l.film === f.id);
   return E('section', { id: 'week-' + (n + 1), class: 'week' }, E('div', { class: 'in' },
     E('div', { class: 'head' }, E('p', { class: 'soft' }, `Week ${n + 1}, ${w.from} to ${w.to}` + (f.making ? '' : `. About ${w.minutes} minutes of your time`)), E('h2', {}, f.title || 'A new film, being made'), w.why && E('p', {}, w.why)),
@@ -139,7 +139,7 @@ function week(w, n) {
       f.making ? E('p', { class: 'soft' }, 'It turns up here when it is finished.') : sign('film', f, w.id),
       w.look.length && E('div', { class: 'look' }, E('p', {}, 'Only you can check this:'), ...w.look.map(t => E('p', { class: 'small' }, t))), ...own.map(line))),
     (a || w.clips.length) && E('div', { class: 'rest' },
-      a && E('div', { class: 'art txt' }, E('button', { type: 'button', class: 'cover', onclick: () => open(a.title, a.page) }, a.cover && E('img', { src: a.cover, alt: '', loading: 'lazy' }), E('h3', {}, a.title), E('span', { class: 'small soft' }, `The article, ${a.minutes} minutes to read. `, E('u', {}, 'Open it'))), sign('article', a, w.id)),
+      a && (a.making ? E('div', { class: 'art txt' }, E('h3', {}, a.title), E('p', { class: 'small soft' }, 'The article. Its pictures are being drawn. It turns up here when they are finished.')) : E('div', { class: 'art txt' }, E('button', { type: 'button', class: 'cover', onclick: () => open(a.title, a.page) }, a.cover && E('img', { src: a.cover, alt: '', loading: 'lazy' }), E('h3', {}, a.title), E('span', { class: 'small soft' }, `The article, ${a.minutes} minutes to read. `, E('u', {}, 'Open it'))), sign('article', a, w.id))),
       w.clips.length && E('div', { class: 'clips tall', tabindex: '0', 'aria-label': 'Clips of the week' }, ...w.clips.map(c => E('div', {}, player(c, c.title || ''), E('h3', {}, c.title || c.id), E('p', { class: 'small soft' }, c.seconds ? `Clip, ${clock(c.seconds)}` : 'Clip'), c.making ? null : sign('clip', c, w.id)))))));
 }
 

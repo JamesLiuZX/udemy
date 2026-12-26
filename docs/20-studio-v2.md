@@ -354,7 +354,9 @@ fit, small type and missing notes. The pattern to copy is `decks/claude-at-work/
   ones (that is the default when nothing changed), `--fresh` starts over, and after a small correction `--redo a,b` makes only the scenes `a` and `b`
   again and cuts the rest, frame for frame, out of the finished film (a scene added at the end counts too). Mix again first: the sound is laid under the whole film once more.
   A browser that dies is replaced and its piece is made again.
-- **Memory.** One browser needs about 1 GB in 3D. Use `--workers 3` there, and never run the voice at the same time as a 3D film. 16 GB is not much.
+- **Memory.** One browser needs about 1 GB in 3D. Use `--workers 3` there, and never run the voice at the same time as a 3D film. 16 GB is not much. The renderer looks at the free memory and starts fewer browsers when it is short.
+  Until 26 December 2026 the engine kept every scene that was over (its timeline and all its canvases), and a browser grew by about 100 MB a scene until the machine killed it. Now a scene
+  lets go of everything in `unmount()`. So a kit or a world may hang what it likes on the scene (`s.mine = …`), and it is gone when the scene is. What has to live longer belongs into the module.
   The mixer works in pieces of twenty seconds and needs about 1.5 GB for a film of ten minutes.
 - **No short time limits.** On a busy machine a still can take a minute. Send long jobs to the background with `nohup`, and never wrap one in `timeout 30`.
 - **Give one job the right of way** with `echo -9 > /proc/self/autogroup` at the start of its shell script. `nice` only counts inside one shell here. The renderer hands the number on to its
@@ -426,7 +428,7 @@ The free course is made of finished films with short joints between them. The jo
 
 `s.sfx(name, t)`: what `t` means depends on the sound. A **strike** lands at t (click, key, thump, hit, stamp, coin, knock, cash). A **run** starts at t
 (slide, count, scroll, pencil, marker, page, paper-slide, coins). A **pass** is loudest at t (whoosh, swipe, send). A **climb** ends at t (riser, reverse, swell).
-Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 127, each with a line (`use`) that says what it is and what t means.
+Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 128, each with a line (`use`) that says what it is and what t means.
 Fifty of them are the noises of five worlds (a ticket punch, a needle, a small crane: `studio/audio/sfx_worlds.py`). They belong to their own film, so take them for another only with a reason.
 A room (`amb-...`) plays once: lay it again every `loop` seconds, and the copies melt into each other. A new sound gets its recipe in that file, then `sfx.py --add DIR` builds it and touches nothing that exists.
 Music beds: `curious` (the default),

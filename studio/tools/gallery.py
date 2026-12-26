@@ -314,7 +314,7 @@ def moving(kind, x):
 
 def pack(limit=256 * 1048576):
     """Every file of the page, divided into calls that the server accepts (OUT/calls.json). Only what changed since --sent is in them."""
-    every = [f.relative_to(OUT).as_posix() for f in sorted(OUT.rglob("*")) if f.is_file() and f.name not in ("calls.json", "sent.json") and f.suffix not in (".stamp",) and ".part" not in f.name]
+    every = [f.relative_to(OUT).as_posix() for f in sorted(OUT.rglob("*")) if f.is_file() and f.name not in ("calls.json", "sent.json") and f.suffix not in (".stamp",) and ".part" not in f.name and ".pass" not in f.name]
     sent = json.loads((OUT / "sent.json").read_text()) if (OUT / "sent.json").exists() else {}
     digest = {f: hashlib.sha256((OUT / f).read_bytes()).hexdigest() for f in every}
     calls, now, size = [], [], 0

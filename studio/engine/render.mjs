@@ -90,7 +90,9 @@ async function main() {
   const timing = JSON.parse(fs.readFileSync(path.join(abs, o.timing && o.timing !== true ? o.timing : 'build/timing.json')));
   const { server, seen, url: base } = await serve();
   const url = episodeUrl(base, dir, o);
-  const scale = +(o.scale || 1), workers = +(o.workers || Math.min(4, os.cpus().length));
+  // A browser with its encoder needs about a gigabyte. When other work has taken the memory, fewer of them start: a killed browser costs more than a missing one.
+  const free = () => { try { return +/MemAvailable:\s+(\d+)/.exec(fs.readFileSync('/proc/meminfo', 'utf8'))[1] / 1048576; } catch { return 16; } };
+  const scale = +(o.scale || 1), workers = +(o.workers || Math.max(1, Math.min(4, os.cpus().length, Math.floor(free() - 0.8))));
   const probe = await launch(scale);
   const pg = await openPage(probe, url, 1920, 1080, scale);
   const info = await pg.evaluate(() => ({ W: ep.W, H: ep.H, duration: ep.duration, fps: ep.fps, scenes: ep.scenes.map(s => ({ id: s.id, start: s.start, end: s.end, tr: s.trans.dur })) }));

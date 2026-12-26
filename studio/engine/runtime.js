@@ -45,7 +45,7 @@ export class Scene {
     this.W = ep.W; this.H = ep.H; this.theme = ep.theme;
     this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.frameFns = []; this.waits = []; this.loads = []; this.afterFns = []; this.errors = [];
     this.rand = mulberry(hash(ep.slug + ':' + spec.id));
-    this.mounted = false;
+    this.mounted = false; this.own = new Set([...Object.keys(this), 'own', 'trans', 't']);      // what a scene has before it is built, and keeps after it is over
   }
 
   // ---------------------------------------------------------------- timing
@@ -147,7 +147,7 @@ export class Scene {
   // ---------------------------------------------------------------- engine
   async mount() {
     if (this.mounted) return;
-    this.mounted = true;
+    this.mounted = true; this.rand = mulberry(hash(this.ep.slug + ':' + this.id));      // the same dice every time: a scene that is opened again looks as it did before
     const r = this.root = document.createElement('section');
     r.className = 'scene'; r.dataset.scene = this.id;
     this.back = r.appendChild(Object.assign(document.createElement('div'), { className: 'back' }));
@@ -180,7 +180,13 @@ export class Scene {
     if (this.tl.duration() < this.dur) this.tl.set({}, {}, this.dur + 1);
     this.camMoves = gsap.getTweensOf([this.cam, this.driftV]).map(w => [w.startTime(), w.startTime() + w.duration()]).filter(([p, q]) => q > p);
   }
-  unmount() { if (!this.mounted) return; this.tl.kill(); this.root.remove(); this.mounted = false; this.frameFns = []; this.waits = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = []; for (const k of ['_ink', '_inkUnder', '_inkMul', '_norm']) delete this[k]; }
+  /** A scene that is over lets go of everything that it built: its timeline, its page, and whatever a kit or a world has hung on it. As long as one of them
+   *  is held, all its canvases stay in memory, and the browser grows by about 100 MB with every scene until the machine kills it. Its errors stay: the check reads them. */
+  unmount() {
+    if (!this.mounted) return; this.tl.kill(); this.tl.clear(); this.root.remove(); this.mounted = false;
+    this.frameFns = []; this.waits = []; this.loads = []; this.sfxEvents = []; this.musicEvents = []; this.blurs = []; this.afterFns = [];
+    for (const k of Object.keys(this)) if (!this.own.has(k)) delete this[k];
+  }
   apply(tAbs) {
     const t = Math.max(0, tAbs - this.start);
     this.tl.time(t || 1e-6, false);      // GSAP does nothing at 0 while it stands at 0: whatever is set there (hidden until its word) would be seen for the first frame of the scene
