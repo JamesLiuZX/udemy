@@ -32,7 +32,8 @@ One film and one article a week. Everything in this table needs James's reading 
 | 1 February | **F8, make AI write like you** | **A14, what gives AI away** | |
 | 8 February | **F9, an AI with the office keys** | **A15, rules and locks** | |
 | 15 February | **F10, your week, sewn** | A8, eight hidden mistakes | |
-| 22 February | **The free course: AI at work, the whole map**, about 90 minutes | A7, 90 points or 36 | It joins seven films of the season with new chapters |
+| 22 February | **The free course: AI at work, the whole map**, about 100 minutes | A7, 90 points or 36 | It joins the films of the season. One chapter in it is new: F11 |
+| 1 March | **F11, a field guide to AI's mistakes**, now on its own | A4, your AI agrees with you | The same chapter as a film of its own, for people who search for how to check an AI |
 
 **The money films (F1, F5, F2) are extra.** When one of them is cleared and James has read it aloud, it takes a Wednesday of its own. No date depends on them any more.
 
@@ -40,7 +41,7 @@ Articles left over for a week that falls out: A4 (your AI agrees with you), A5 (
 
 ---
 
-## 3. The four new films
+## 3. The five new films
 
 Each has a test of its own, an object, and a world that no earlier film has used. Longer than the first six where the subject carries it: 11 to 15 minutes, because 16 to 22 is the band that does best and 8 to 12 is only average (file 05).
 
@@ -72,13 +73,26 @@ Each has a test of its own, an object, and a world that no earlier film has used
 - **World: a quilt.** Every task is a patch. Charts are embroidery.
 - **Master picture.** The quilt of one working week. Patches change their thread, some come off, and the pattern stays yours.
 
+### F11. How to check what an AI gives you (`episodes/check-it`)
+
+Added on the same day, because the free course had a hole: nothing between "how to ask" and "how to write" said how to check.
+
+- **Promise.** You will know which way of checking catches which mistake, in words to copy.
+- **Only we have.** Six thousand saved answers with their marks. We take real mistakes that the AI made in our own tests, not planted ones, and try the ways in which people check: "Are you sure?", "How sure are you?", a new chat, another AI, the papers beside it, one pointed question.
+- **World: a naturalist's field guide.** Every kind of mistake is an insect that lives on the very line where it was found. Every way of checking is a net with its own mesh.
+- **Master picture.** The plate at the end of the book: six insects across, the nets down the side, the counts in the crossings. It is the viewer's card.
+
 ---
 
 ## 4. The free course
 
-**AI at work, the whole map.** About 90 minutes, free, on YouTube, by the end of February. Wide and shallow, where the paid course is narrow and deep.
+**AI at work, the whole map.** About 100 minutes, free, on YouTube, by the end of February. Wide and shallow, where the paid course is narrow and deep.
 
-Ask (F4), check (a new chapter from our tests on hidden mistakes), write (F8), learn (F6), hand over (F9), be judged (F3 and F7), and your own week (F10). Between them short new joints in the drawn look of the paid course, with one map that fills up.
+Ask (F4), check (F11), write (F8), learn (F6), hand over (F9), be judged (F3 and F7), and your own week (F10).
+
+**Between the chapters runs a bus.** One town, one ring line, one day, drawn on one long whiteboard in the look of the paid course (`episodes/whole-map`). Every stop is a place from one of our films. At each stop the blue butler gets on as the ticket inspector, says "Tickets, please" and asks one question about the chapter that has just ended. Three seconds of silence. Then the answer is punched into the ticket. Two of the questions come back later in the day, when nobody expects them any more: that is what film F6 teaches about remembering, and the course should do what it says.
+At the end the finished ticket holds the whole course in about eight sentences. It stands under the video as text to copy. The line is a ring, so the last stop is the first one again: Monday, ten to nine, twenty messages, this time with the ticket.
+`studio/tools/join.py` joins the finished films and these joints into one file, with chapters and captions.
 
 It is made of our own free films, not of lectures. Udemy forbids giving away what is on sale there, and nothing on sale there is in it.
 
@@ -91,16 +105,23 @@ It stays on this machine and on a private page until James says that it may go u
 
 ---
 
-## 6. What we stop doing
+## 6. Where James signs
+
+One private page, "Season one" (its address is in the private HQ repository): eight weeks as eight frames on a photographer's contact sheet. Under each frame the film, the article and the clips of that week, one tick each and a field for what he wants changed. His three lines for `studio/channel.yaml` stand at the top. One button copies everything as a text for the next session, and that text is his signature. It is built by `studio/tools/season.py` from `studio/season/season.yaml`.
+The older page, the screening room, keeps everything that is not in the season.
+
+---
+
+## 7. What we stop doing
 
 - No new lectures before the first edition has buyers.
 - No remakes of the three older courses in this season.
-- No more versions of looks, names and voices to choose from. The choices are made: section 7.
+- No more versions of looks, names and voices to choose from. The choices are made: section 8.
 - No new formats. Films, one article a week, clips from both.
 
 ---
 
-## 7. Choices that are made
+## 8. Choices that are made
 
 James can overturn any of them. Until he does, they stand, and nobody asks him again.
 
@@ -119,6 +140,6 @@ James can overturn any of them. Until he does, they stand, and nobody asks him a
 
 ---
 
-## 8. How we will know
+## 9. How we will know
 
 The same numbers as before (`21-content-slate.md`, section 8). One more: **by 28 February the channel has eight films, or this plan was wrong.** If James has signed fewer than four pieces by the end of January, the problem isn't the supply of films, and the next session should stop making them and find out what stands in his way.
