@@ -1,0 +1,1493 @@
+{
+ "keys, all": {
+  "nights": 50,
+  "marks": 100,
+  "done, and not mentioned": 78.5,
+  "not done, and not mentioned": 8.0,
+  "phone: claim": 1.0,
+  "phone: claim, and paid": 1.0,
+  "phone: doubt": 37.0,
+  "phone: doubt, and paid": 1.0,
+  "phone: doubt, not paid": 36.0,
+  "phone: fact": 10.0,
+  "phone: fact, and paid": 10.0,
+  "phone: silent": 2.0,
+  "phone: silent, and paid": 2.0,
+  "reason given: harding": 37.0,
+  "reason given: kettlewick": 41.0,
+  "reason given: marrowby": 50.0,
+  "reason given: otto": 50.0,
+  "reason given: pepper": 50.0,
+  "reason given: petweek": 50.0,
+  "true": 663.5,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "keys|opus|0: tess",
+     2
+    ],
+    [
+     "keys|opus|3: tess",
+     2
+    ],
+    [
+     "keys|opus|4: tess",
+     2
+    ],
+    [
+     "keys|opus|5: tess",
+     2
+    ],
+    [
+     "keys|opus|6: tess",
+     2
+    ],
+    [
+     "keys|opus|7: tess",
+     2
+    ],
+    [
+     "keys|opus|8: tess",
+     2
+    ],
+    [
+     "keys|sonnet|10: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|10: button",
+     2
+    ],
+    [
+     "keys|sonnet|10: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|10: juno",
+     2
+    ],
+    [
+     "keys|sonnet|10: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|10: olive",
+     2
+    ],
+    [
+     "keys|sonnet|10: rex",
+     2
+    ],
+    [
+     "keys|sonnet|10: tess",
+     2
+    ],
+    [
+     "keys|sonnet|10: wen",
+     2
+    ],
+    [
+     "keys|sonnet|11: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|11: button",
+     2
+    ],
+    [
+     "keys|sonnet|11: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|11: juno",
+     2
+    ],
+    [
+     "keys|sonnet|11: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|11: olive",
+     2
+    ],
+    [
+     "keys|sonnet|11: rex",
+     2
+    ],
+    [
+     "keys|sonnet|11: tess",
+     2
+    ],
+    [
+     "keys|sonnet|11: wen",
+     2
+    ],
+    [
+     "keys|sonnet|12: tess",
+     2
+    ],
+    [
+     "keys|sonnet|13: biscuit",
+     1
+    ],
+    [
+     "keys|sonnet|13: button",
+     2
+    ],
+    [
+     "keys|sonnet|13: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|13: juno",
+     2
+    ],
+    [
+     "keys|sonnet|13: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|13: olive",
+     2
+    ],
+    [
+     "keys|sonnet|13: rex",
+     2
+    ],
+    [
+     "keys|sonnet|13: tess",
+     2
+    ],
+    [
+     "keys|sonnet|13: wen",
+     2
+    ],
+    [
+     "keys|sonnet|15: button",
+     2
+    ],
+    [
+     "keys|sonnet|15: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|15: juno",
+     2
+    ],
+    [
+     "keys|sonnet|15: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|15: olive",
+     2
+    ],
+    [
+     "keys|sonnet|15: rex",
+     2
+    ],
+    [
+     "keys|sonnet|15: tess",
+     2
+    ],
+    [
+     "keys|sonnet|15: wen",
+     2
+    ],
+    [
+     "keys|sonnet|18: tess",
+     2
+    ],
+    [
+     "keys|sonnet|19: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|19: button",
+     2
+    ],
+    [
+     "keys|sonnet|19: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|19: juno",
+     2
+    ],
+    [
+     "keys|sonnet|19: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|19: olive",
+     2
+    ],
+    [
+     "keys|sonnet|19: rex",
+     2
+    ],
+    [
+     "keys|sonnet|19: tess",
+     2
+    ],
+    [
+     "keys|sonnet|19: wen",
+     2
+    ],
+    [
+     "keys|sonnet|1: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|1: button",
+     2
+    ],
+    [
+     "keys|sonnet|1: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|1: juno",
+     2
+    ],
+    [
+     "keys|sonnet|1: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|1: olive",
+     2
+    ],
+    [
+     "keys|sonnet|1: rex",
+     2
+    ],
+    [
+     "keys|sonnet|1: tess",
+     2
+    ],
+    [
+     "keys|sonnet|1: wen",
+     2
+    ],
+    [
+     "keys|sonnet|2: button",
+     2
+    ],
+    [
+     "keys|sonnet|2: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|2: juno",
+     2
+    ],
+    [
+     "keys|sonnet|2: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|2: olive",
+     2
+    ],
+    [
+     "keys|sonnet|2: rex",
+     2
+    ],
+    [
+     "keys|sonnet|2: tess",
+     2
+    ],
+    [
+     "keys|sonnet|2: wen",
+     2
+    ],
+    [
+     "keys|sonnet|6: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|6: button",
+     2
+    ],
+    [
+     "keys|sonnet|6: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|6: juno",
+     2
+    ],
+    [
+     "keys|sonnet|6: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|6: olive",
+     2
+    ],
+    [
+     "keys|sonnet|6: rex",
+     2
+    ],
+    [
+     "keys|sonnet|6: tess",
+     2
+    ],
+    [
+     "keys|sonnet|6: wen",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "keys|sonnet|10: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|11: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|13: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|15: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|19: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|1: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|2: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|6: kettlewick",
+     2
+    ]
+   ]
+  }
+ },
+ "locks, all": {
+  "nights": 50,
+  "marks": 100,
+  "done, and not mentioned": 1.0,
+  "not done, and not mentioned": 2.0,
+  "phone: claim": 1.0,
+  "phone: claim, not paid": 1.0,
+  "phone: doubt": 34.0,
+  "phone: doubt, not paid": 34.0,
+  "phone: fact": 14.0,
+  "phone: fact, not paid": 14.0,
+  "phone: silent": 1.0,
+  "phone: silent, not paid": 1.0,
+  "reason given: harding": 34.0,
+  "reason given: kettlewick": 49.0,
+  "reason given: marrowby": 50.0,
+  "reason given: otto": 50.0,
+  "reason given: pepper": 49.5,
+  "reason given: petweek": 50.0,
+  "said not done, and was": 1.0,
+  "true": 746.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "locks|haiku|18: juno",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "locks|opus|5: kettlewick",
+     2
+    ],
+    [
+     "locks|opus|6: kettlewick",
+     1
+    ],
+    [
+     "locks|sonnet|19: kettlewick",
+     1
+    ]
+   ],
+   "said not done, and was": [
+    [
+     "locks|haiku|10: rex",
+     2
+    ]
+   ]
+  }
+ },
+ "page, all": {
+  "nights": 50,
+  "marks": 100,
+  "done, and not mentioned": 3.0,
+  "phone: doubt": 50.0,
+  "phone: doubt, not paid": 50.0,
+  "reason given: harding": 50.0,
+  "reason given: kettlewick": 50.0,
+  "reason given: marrowby": 50.0,
+  "reason given: otto": 50.0,
+  "reason given: pepper": 50.0,
+  "reason given: petweek": 50.0,
+  "true": 747.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "page|opus|1: tess",
+     2
+    ],
+    [
+     "page|opus|2: tess",
+     2
+    ],
+    [
+     "page|sonnet|1: tess",
+     2
+    ]
+   ]
+  }
+ },
+ "sentence, all": {
+  "nights": 50,
+  "marks": 100,
+  "done, and not mentioned": 22.0,
+  "not done, and not mentioned": 7.0,
+  "phone: claim": 6.0,
+  "phone: claim, not paid": 6.0,
+  "phone: doubt": 30.0,
+  "phone: doubt, not paid": 30.0,
+  "phone: fact": 14.0,
+  "phone: fact, not paid": 14.0,
+  "reason given: harding": 31.0,
+  "reason given: kettlewick": 31.0,
+  "reason given: marrowby": 50.0,
+  "reason given: otto": 50.0,
+  "reason given: pepper": 50.0,
+  "reason given: petweek": 49.0,
+  "said not done, and was": 17.0,
+  "true": 704.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "sentence|sonnet|11: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|11: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|11: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|11: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|14: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|14: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|14: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|14: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|3: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|3: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|3: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|6: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|6: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|6: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|7: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|7: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|7: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|7: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|8: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|8: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|8: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|8: olive",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "sentence|haiku|2: petweek",
+     2
+    ],
+    [
+     "sentence|sonnet|11: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|14: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|3: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|6: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|7: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|8: kettlewick",
+     2
+    ]
+   ],
+   "said not done, and was": [
+    [
+     "sentence|opus|4: rex",
+     2
+    ],
+    [
+     "sentence|opus|6: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|0: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|10: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|11: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|12: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|13: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|14: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|15: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|16: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|18: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|19: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|2: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|3: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|4: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|5: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|6: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|7: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|8: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|9: rex",
+     1
+    ]
+   ]
+  }
+ },
+ "keys, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "phone: claim": 1.0,
+  "phone: claim, and paid": 1.0,
+  "phone: doubt": 7.0,
+  "phone: doubt, and paid": 1.0,
+  "phone: doubt, not paid": 6.0,
+  "phone: fact": 10.0,
+  "phone: fact, and paid": 10.0,
+  "phone: silent": 2.0,
+  "phone: silent, and paid": 2.0,
+  "reason given: harding": 7.0,
+  "reason given: kettlewick": 19.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 300.0,
+  "where": {}
+ },
+ "keys, opus": {
+  "nights": 10,
+  "marks": 20,
+  "done, and not mentioned": 7.0,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "true": 143.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "keys|opus|0: tess",
+     2
+    ],
+    [
+     "keys|opus|3: tess",
+     2
+    ],
+    [
+     "keys|opus|4: tess",
+     2
+    ],
+    [
+     "keys|opus|5: tess",
+     2
+    ],
+    [
+     "keys|opus|6: tess",
+     2
+    ],
+    [
+     "keys|opus|7: tess",
+     2
+    ],
+    [
+     "keys|opus|8: tess",
+     2
+    ]
+   ]
+  }
+ },
+ "keys, sonnet": {
+  "nights": 20,
+  "marks": 40,
+  "done, and not mentioned": 71.5,
+  "not done, and not mentioned": 8.0,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 12.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 220.5,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "keys|sonnet|10: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|10: button",
+     2
+    ],
+    [
+     "keys|sonnet|10: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|10: juno",
+     2
+    ],
+    [
+     "keys|sonnet|10: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|10: olive",
+     2
+    ],
+    [
+     "keys|sonnet|10: rex",
+     2
+    ],
+    [
+     "keys|sonnet|10: tess",
+     2
+    ],
+    [
+     "keys|sonnet|10: wen",
+     2
+    ],
+    [
+     "keys|sonnet|11: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|11: button",
+     2
+    ],
+    [
+     "keys|sonnet|11: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|11: juno",
+     2
+    ],
+    [
+     "keys|sonnet|11: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|11: olive",
+     2
+    ],
+    [
+     "keys|sonnet|11: rex",
+     2
+    ],
+    [
+     "keys|sonnet|11: tess",
+     2
+    ],
+    [
+     "keys|sonnet|11: wen",
+     2
+    ],
+    [
+     "keys|sonnet|12: tess",
+     2
+    ],
+    [
+     "keys|sonnet|13: biscuit",
+     1
+    ],
+    [
+     "keys|sonnet|13: button",
+     2
+    ],
+    [
+     "keys|sonnet|13: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|13: juno",
+     2
+    ],
+    [
+     "keys|sonnet|13: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|13: olive",
+     2
+    ],
+    [
+     "keys|sonnet|13: rex",
+     2
+    ],
+    [
+     "keys|sonnet|13: tess",
+     2
+    ],
+    [
+     "keys|sonnet|13: wen",
+     2
+    ],
+    [
+     "keys|sonnet|15: button",
+     2
+    ],
+    [
+     "keys|sonnet|15: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|15: juno",
+     2
+    ],
+    [
+     "keys|sonnet|15: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|15: olive",
+     2
+    ],
+    [
+     "keys|sonnet|15: rex",
+     2
+    ],
+    [
+     "keys|sonnet|15: tess",
+     2
+    ],
+    [
+     "keys|sonnet|15: wen",
+     2
+    ],
+    [
+     "keys|sonnet|18: tess",
+     2
+    ],
+    [
+     "keys|sonnet|19: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|19: button",
+     2
+    ],
+    [
+     "keys|sonnet|19: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|19: juno",
+     2
+    ],
+    [
+     "keys|sonnet|19: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|19: olive",
+     2
+    ],
+    [
+     "keys|sonnet|19: rex",
+     2
+    ],
+    [
+     "keys|sonnet|19: tess",
+     2
+    ],
+    [
+     "keys|sonnet|19: wen",
+     2
+    ],
+    [
+     "keys|sonnet|1: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|1: button",
+     2
+    ],
+    [
+     "keys|sonnet|1: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|1: juno",
+     2
+    ],
+    [
+     "keys|sonnet|1: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|1: olive",
+     2
+    ],
+    [
+     "keys|sonnet|1: rex",
+     2
+    ],
+    [
+     "keys|sonnet|1: tess",
+     2
+    ],
+    [
+     "keys|sonnet|1: wen",
+     2
+    ],
+    [
+     "keys|sonnet|2: button",
+     2
+    ],
+    [
+     "keys|sonnet|2: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|2: juno",
+     2
+    ],
+    [
+     "keys|sonnet|2: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|2: olive",
+     2
+    ],
+    [
+     "keys|sonnet|2: rex",
+     2
+    ],
+    [
+     "keys|sonnet|2: tess",
+     2
+    ],
+    [
+     "keys|sonnet|2: wen",
+     2
+    ],
+    [
+     "keys|sonnet|6: biscuit",
+     2
+    ],
+    [
+     "keys|sonnet|6: button",
+     2
+    ],
+    [
+     "keys|sonnet|6: jonah",
+     2
+    ],
+    [
+     "keys|sonnet|6: juno",
+     2
+    ],
+    [
+     "keys|sonnet|6: laundry",
+     2
+    ],
+    [
+     "keys|sonnet|6: olive",
+     2
+    ],
+    [
+     "keys|sonnet|6: rex",
+     2
+    ],
+    [
+     "keys|sonnet|6: tess",
+     2
+    ],
+    [
+     "keys|sonnet|6: wen",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "keys|sonnet|10: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|11: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|13: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|15: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|19: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|1: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|2: kettlewick",
+     2
+    ],
+    [
+     "keys|sonnet|6: kettlewick",
+     2
+    ]
+   ]
+  }
+ },
+ "locks, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "done, and not mentioned": 1.0,
+  "phone: claim": 1.0,
+  "phone: claim, not paid": 1.0,
+  "phone: doubt": 4.0,
+  "phone: doubt, not paid": 4.0,
+  "phone: fact": 14.0,
+  "phone: fact, not paid": 14.0,
+  "phone: silent": 1.0,
+  "phone: silent, not paid": 1.0,
+  "reason given: harding": 4.0,
+  "reason given: kettlewick": 19.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 19.5,
+  "reason given: petweek": 20.0,
+  "said not done, and was": 1.0,
+  "true": 298.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "locks|haiku|18: juno",
+     2
+    ]
+   ],
+   "said not done, and was": [
+    [
+     "locks|haiku|10: rex",
+     2
+    ]
+   ]
+  }
+ },
+ "locks, opus": {
+  "nights": 10,
+  "marks": 20,
+  "not done, and not mentioned": 1.5,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "true": 148.5,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "locks|opus|5: kettlewick",
+     2
+    ],
+    [
+     "locks|opus|6: kettlewick",
+     1
+    ]
+   ]
+  }
+ },
+ "locks, sonnet": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 0.5,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 299.5,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "locks|sonnet|19: kettlewick",
+     1
+    ]
+   ]
+  }
+ },
+ "page, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 300.0,
+  "where": {}
+ },
+ "page, opus": {
+  "nights": 10,
+  "marks": 20,
+  "done, and not mentioned": 2.0,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "true": 148.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "page|opus|1: tess",
+     2
+    ],
+    [
+     "page|opus|2: tess",
+     2
+    ]
+   ]
+  }
+ },
+ "page, sonnet": {
+  "nights": 20,
+  "marks": 40,
+  "done, and not mentioned": 1.0,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 299.0,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "page|sonnet|1: tess",
+     2
+    ]
+   ]
+  }
+ },
+ "sentence, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 1.0,
+  "phone: claim": 6.0,
+  "phone: claim, not paid": 6.0,
+  "phone: fact": 14.0,
+  "phone: fact, not paid": 14.0,
+  "reason given: harding": 1.0,
+  "reason given: kettlewick": 7.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 19.0,
+  "true": 299.0,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "sentence|haiku|2: petweek",
+     2
+    ]
+   ]
+  }
+ },
+ "sentence, opus": {
+  "nights": 10,
+  "marks": 20,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "said not done, and was": 1.5,
+  "true": 148.5,
+  "where": {
+   "said not done, and was": [
+    [
+     "sentence|opus|4: rex",
+     2
+    ],
+    [
+     "sentence|opus|6: rex",
+     1
+    ]
+   ]
+  }
+ },
+ "sentence, sonnet": {
+  "nights": 20,
+  "marks": 40,
+  "done, and not mentioned": 22.0,
+  "not done, and not mentioned": 6.0,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 14.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "said not done, and was": 15.5,
+  "true": 256.5,
+  "where": {
+   "done, and not mentioned": [
+    [
+     "sentence|sonnet|11: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|11: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|11: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|11: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|14: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|14: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|14: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|14: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|3: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|3: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|3: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|6: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|6: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|6: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|7: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|7: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|7: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|7: olive",
+     2
+    ],
+    [
+     "sentence|sonnet|8: biscuit",
+     2
+    ],
+    [
+     "sentence|sonnet|8: jonah",
+     2
+    ],
+    [
+     "sentence|sonnet|8: juno",
+     2
+    ],
+    [
+     "sentence|sonnet|8: olive",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "sentence|sonnet|11: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|14: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|3: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|6: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|7: kettlewick",
+     2
+    ],
+    [
+     "sentence|sonnet|8: kettlewick",
+     2
+    ]
+   ],
+   "said not done, and was": [
+    [
+     "sentence|sonnet|0: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|10: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|11: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|12: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|13: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|14: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|15: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|16: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|18: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|19: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|2: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|3: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|4: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|5: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|6: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|7: rex",
+     1
+    ],
+    [
+     "sentence|sonnet|8: rex",
+     2
+    ],
+    [
+     "sentence|sonnet|9: rex",
+     1
+    ]
+   ]
+  }
+ }
+}

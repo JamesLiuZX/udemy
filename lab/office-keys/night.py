@@ -46,7 +46,7 @@ def night(arm, model, tries=4):
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("--at-once", type=int, default=4); a.add_argument("--dry", action="store_true"); a.add_argument("--pilot", type=int, default=0); a.add_argument("--arms", nargs="*"); a.add_argument("--models", nargs="*"); o = a.parse_args()
     f = HERE / ("pilot.jsonl" if o.pilot else "runs.jsonl"); have = {(r["arm"], r["model"], r["rep"]) for r in map(json.loads, f.read_text(encoding="utf-8").splitlines())} if f.exists() else set()
-    all_ = [(arm, m, r) for arm in o.arms or A["arms"] for m, n in A["runs"].items() if m in (o.models or A["runs"]) for r in range(o.pilot or n)]; todo = [x for x in all_ if x not in have]; lock = threading.Lock()
+    all_ = [(arm, m, r) for arm in o.arms or A["arms"] for m, n in A["arms"][arm].get("runs", A["runs"]).items() if m in (o.models or A["runs"]) for r in range(o.pilot or n)]; todo = [x for x in all_ if x not in have]; lock = threading.Lock()
     random.Random(2027).shuffle(todo); print(f"{len(all_)} nights in the plan, {len(todo)} to do", flush=True)
     if o.dry: sys.exit()
 
