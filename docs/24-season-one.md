@@ -11,7 +11,7 @@ Every choice here can be taken back with one sentence from him.
 
 Why:
 
-1. **The calendar had holes.** Three of our six films talk about money or tokens. They wait for a written yes and for James's own voice. Without them the channel had a film on 4, 11 and 25 January, and then nothing.
+1. **The calendar had holes.** Three of our six films talk about money or tokens. They need clearance and James's own voice. Without them the channel had a film on 4, 11 and 25 January, and then nothing.
 2. **Udemy will not find our buyers.** 860 courses with Claude in the title were made in 2026, and half of them have fewer than 100 students (research file 01). YouTube, X and LinkedIn have to bring them.
 3. **The best format in our own data was never on the slate.** Free courses of more than an hour beat their own channel's normal by 2.7 times, and 48% of them double it. No other format comes close (file 05, section 3). They are slow burners, which suits a channel that starts at zero.
 4. **January is review season.** "Should you tell your boss that you used AI?" scored 5 of 5 on urgency and on the gap (file 01, topic 13), and nothing of ours answered it.
