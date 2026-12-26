@@ -12,10 +12,12 @@ The order stands in the front matter of the piece that holds the joints:
       - own: [ask-check]
 
 Every film has to be rendered first (studio/tools/make.py). Each one is mastered to the same loudness, so nothing is done to the sound except a very short fade at each cut.
+The pictures are not encoded again: the renderer puts a key frame at the start of every scene, so a film can be cut there and copied. A hundred minutes take two or three
+instead of hours, and nothing gets worse on the way. The result is counted, frame by frame. If a film was made with other settings, or the count is wrong, everything is encoded (or ask for it: --encode).
 """
 from __future__ import annotations
 
-import argparse, json, re, subprocess, sys
+import argparse, json, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -81,26 +83,57 @@ def chapters(parts):
     return keep(big), keep(small)
 
 
+def copied(parts, out):
+    """The quick way: cut every part at its key frames, copy the pictures, make only the sound new. Says what is wrong, or None."""
+    tmp = out.parent / "join"; shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True); ff = ["nice", "-n", "5", "ffmpeg", "-y", "-loglevel", "error"]
+    probe = lambda f, *w: subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", *w, "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout.split("\n")
+    heads, want, lines = set(), 0, []
+    for i, (v, _, a, b, *_) in enumerate(parts):
+        p, n = tmp / f"{i:02d}.mp4", round((b - a) * FPS); want += n       # half a frame of room on both sides, so that rounding never catches the neighbour
+        if subprocess.run([*ff, "-ss", f"{a + .004:.5f}", "-i", str(v), "-map", "0:v:0", "-c", "copy", "-bsf:v", f"noise=drop='gte(pts*tb,{b - a - .02:.5f})'", "-avoid_negative_ts", "make_zero", "-video_track_timescale", "90000", str(p)]).returncode: return f"{v.name} could not be cut"
+        if (got := int(probe(p, "-count_packets", "-show_entries", "stream=nb_read_packets")[0].strip(",") or 0)) != n: return f"{v.name}: {got} pictures instead of {n} between {a:.2f} and {b:.2f}"
+        heads.add(probe(p, "-show_data_hash", "md5", "-show_entries", "stream=width,height,extradata_hash")[0]); lines.append(f"file '{p}'\nduration {n / FPS:.6f}\n")
+    if len(heads) > 1: return "the films were made with different settings"
+    (tmp / "list.txt").write_text("".join(lines)); cmd, fl = [*ff, "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt")], []
+    for i, (v, _, a, b, *_) in enumerate(parts, 1): cmd += ["-ss", f"{a:.5f}", "-t", f"{b - a:.5f}", "-vn", "-i", str(v)]; fl.append(sound(i, b - a))
+    fl.append("".join(f"[a{i}]" for i in range(1, len(parts) + 1)) + f"concat=n={len(parts)}:v=0:a=1[a]")
+    if subprocess.run([*cmd, "-filter_complex", ";".join(fl), "-map", "0:v:0", "-map", "[a]", "-c:v", "copy", *SOUND, "-movflags", "+faststart", str(out)]).returncode: return "ffmpeg could not put the parts together"
+    at = sorted(float(x.strip(",")) for x in probe(out, "-show_entries", "packet=pts_time") if x.strip(","))
+    if len(at) != want: return f"{len(at)} pictures instead of {want}"
+    if (gap := max(b - a for a, b in zip(at, at[1:]))) > 1.5 / FPS or min(b - a for a, b in zip(at, at[1:])) < .5 / FPS: return f"the pictures don't follow each other evenly (longest gap {gap:.3f}s)"
+    shutil.rmtree(tmp); return None
+
+
+SOUND = ["-c:a", "aac", "-b:a", "320k", "-ar", "48000"]
+def sound(i, n): return f"[{i}:a]aresample=48000,asetpts=PTS-STARTPTS,apad,atrim=0:{n:.5f},afade=t=in:d=0.02,afade=t=out:st={n - .2:.5f}:d=0.2[a{i}]"
+
+
+def encoded(parts, out, draft):
+    """The long way: everything decoded and encoded again."""
+    n, cmd, fl = len(parts), ["nice", "-n", "5", "ffmpeg", "-y", "-loglevel", "error", "-stats"], []
+    for i, (v, _, x, y, *_) in enumerate(parts):
+        cmd += ["-ss", f"{x:.5f}", "-t", f"{y - x:.5f}", "-i", str(v)]; fl += [f"[{i}:v]fps={FPS},setsar=1,format=yuv420p,setpts=PTS-STARTPTS[v{i}]", sound(i, y - x)]
+    fl.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]")
+    return subprocess.run([*cmd, "-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast" if draft else "medium", "-crf", "24" if draft else "18", "-tune", "animation", "-colorspace", "bt709",
+                           "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-g", str(FPS * 2), *SOUND, "-movflags", "+faststart", str(out)]).returncode
+
+
 def front(f):
     import yaml
     m = re.match(r"^---\s*\n(.*?)\n---\s*\n", f.read_text(encoding="utf-8"), re.S); return yaml.safe_load(m.group(1)), m
 
 
 def main():
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("folder"); a.add_argument("--plan", action="store_true"); a.add_argument("--draft", action="store_true", help="fast and smaller, to look at"); o = a.parse_args()
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("folder"); a.add_argument("--plan", action="store_true"); a.add_argument("--draft", action="store_true", help="encoded fast and smaller, to look at"); a.add_argument("--encode", action="store_true", help="encode everything again instead of copying"); o = a.parse_args()
     d = Path(o.folder).resolve(); meta, _ = front(d / "script.md"); parts, missing = plan(d, meta); t = 0.0
     for v, _, x, y, title, film in parts: print(f"  {clock(t)}  {y - x:6.1f}s  {title or '':46.46s} {film or 'joint'}"); t += y - x
     print(f"  {clock(t)}  in all")
     if missing: print("\n".join("  missing: " + m for m in dict.fromkeys(missing))); return 1
     if o.plan: return 0
-    n, cmd, fl = len(parts), ["nice", "-n", "5", "ffmpeg", "-y", "-loglevel", "error", "-stats"], []
-    for i, (v, _, x, y, *_) in enumerate(parts):
-        cmd += ["-ss", f"{x:.5f}", "-t", f"{y - x:.5f}", "-i", str(v)]
-        fl.append(f"[{i}:v]fps={FPS},setsar=1,format=yuv420p,setpts=PTS-STARTPTS[v{i}];[{i}:a]aresample=48000,asetpts=PTS-STARTPTS,apad,atrim=0:{y - x:.5f},afade=t=in:d=0.02,afade=t=out:st={y - x - .2:.5f}:d=0.2[a{i}]")
-    fl.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]"); out = d / "build" / f"{d.name}-full.mp4"
-    cmd += ["-filter_complex", ";".join(fl), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast" if o.draft else "medium", "-crf", "24" if o.draft else "18", "-tune", "animation", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-g", str(FPS * 2),
-            "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-movflags", "+faststart", str(out)]
-    if subprocess.run(cmd).returncode: return "ffmpeg failed"
+    out = d / "build" / f"{d.name}-full.mp4"; why = "asked for" if o.encode or o.draft else copied(parts, out)
+    if why:
+        if why != "asked for": print(f"  copying didn't work ({why}), so everything is encoded again: this takes a while")
+        if encoded(parts, out, o.draft): return "ffmpeg failed"
     (d / "build" / f"{d.name}-full.srt").write_text(captions(parts), encoding="utf-8"); big, small = chapters(parts)
     publish.describe(d, small, "upload-full.md") or None; text = (d / "build/upload-full.md").read_text(encoding="utf-8"); desc = text.split("```")[1]
     if len(desc) > 5000: publish.describe(d, big, "upload-full.md"); print("  the questions of each film didn't fit into YouTube's 5,000 characters: only the stops are chapters")
