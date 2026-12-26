@@ -1,10 +1,20 @@
 {
  "words": 75143,
  "sentences": 4181,
- "lines": 81,
- "a_program_can_see": 76,
- "wrong": 45,
- "never_at_all": 8,
+ "first_round": {
+  "lists": 9,
+  "lines": 81,
+  "a_program_can_see": 76,
+  "wrong": 45,
+  "never_at_all": 8
+ },
+ "second_round": {
+  "lists": 3,
+  "lines": 26,
+  "a_program_can_see": 21,
+  "wrong": 14,
+  "never_at_all": 4
+ },
  "lists": {
   "haiku set 1": [
    [
@@ -346,6 +356,116 @@
    [
     "you'd",
     4
+   ]
+  ],
+  "haiku best": [
+   [
+    "because",
+    98
+   ],
+   [
+    "since, for a reason",
+    null
+   ],
+   [
+    "stout, fool, pitied, eventually",
+    7
+   ],
+   [
+    "explains a story that she only names",
+    null
+   ],
+   [
+    "a comma before and in a list",
+    114
+   ],
+   [
+    "a sentence begins with an -ing word",
+    15
+   ]
+  ],
+  "opus best": [
+   [
+    "dash",
+    156
+   ],
+   [
+    "colon",
+    31
+   ],
+   [
+    "sentences under six words, outside of speech",
+    230
+   ],
+   [
+    "'d",
+    20
+   ],
+   [
+    "a comma after a short opening phrase of place or time",
+    38
+   ],
+   [
+    "a comma before and in a list",
+    114
+   ],
+   [
+    "a new paragraph for every speaker",
+    null
+   ],
+   [
+    "a sentence begins with So",
+    76
+   ],
+   [
+    "a comma and then which",
+    36
+   ],
+   [
+    "a passage ends on one word after a dash",
+    0
+   ]
+  ],
+  "sonnet best": [
+   [
+    "colon",
+    31
+   ],
+   [
+    "a dash that holds back a punchline",
+    null
+   ],
+   [
+    "numbers as digits, outside of dates, ages and footnotes",
+    2
+   ],
+   [
+    "a sentence without a verb",
+    null
+   ],
+   [
+    "a sentence begins with So",
+    76
+   ],
+   [
+    "a sentence begins with Still",
+    4
+   ],
+   [
+    "here's the thing",
+    0
+   ],
+   [
+    "'d",
+    20
+   ],
+   [
+    "plus",
+    0
+   ],
+   [
+    "which explained",
+    0
    ]
   ]
  }

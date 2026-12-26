@@ -13,7 +13,8 @@
   "after": "Now make it sound like me. Here are five passages that I have written.\n\n{five}\n\nWrite only the finished text.",
   "name": "Write it in the voice of Elinore Pruitt Stewart, who wrote \"Letters of a Woman Homesteader\".",
   "page": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise.",
-  "page and list": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}\n\nAnd this is what I never do.\n\n{checked}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise."
+  "page and list": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}\n\nAnd this is what I never do.\n\n{checked}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise.",
+  "page, other passage": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best2}\n\nBorrow my manner, but none of my lines. Say nothing that is not in my notes: no event, no feeling, no promise."
  },
  "makes": {
   "sheet": "Here are five passages that I have written.\n\n{five}\n\nMake a voice sheet from them: one page that tells somebody who has never read me how I write, so that they can write a message that sounds like me. Write only the sheet.",
@@ -176,6 +177,106 @@
    "First reminder 11 January: no answer, no payment.",
    "Pay by: Friday 29 January.",
    "Already paid? Then tell me the date, and I will look for it."
+  ]
+ },
+ "stranger": {
+  "lyon": [
+   "Five francs each (one dollar), for spending.",
+   "And a train ticket to Lyon. One depot of the Foreign Legion is there.",
+   "They say: training there, four or five months, then the front.",
+   "No guard with us. Nobody tried to check that we turned up in Lyon.",
+   "Heard: it was so before the war too. New men are trusted to get to the depot alone."
+  ],
+  "fight": [
+   "Saw a fight with interpreters.",
+   "A Greek and a Pole quarrelled. Nobody could follow it.",
+   "Neither spoke the other's language, and no French either.",
+   "Their countrymen were fetched. They had a little French, so French it was.",
+   "After the arrangements the two hit each other. Soon the interpreters too.",
+   "Very lively by the time the officers came.",
+   "Happens a lot here. Fun for us."
+  ],
+  "needle": [
+   "How the inoculation goes.",
+   "The doctor (French: le médecin) asks about throat, chest, bowels.",
+   "All fine: he takes the skin on the shoulder blade between thumb and first finger of his left hand and makes a fold.",
+   "My left shoulder four times. The right one seldom, and only near the end.",
+   "Needle in. To me: just under the skin.",
+   "Then the fluid. A small lump stays on the shoulder blade until it starts to work.",
+   "More each time. First time: about a tablespoon, my guess.",
+   "Over now, thank God. Could leave at any minute."
+  ],
+  "snorer": [
+   "Our squad: sixteen men, two rooms.",
+   "My room: two Americans (one is the Greek-American sailor), two Italians, one German-Swiss, a very good soldier, two Spaniards, one Arab.",
+   "One Spaniard: in prison twice before, now the third time, fifteen days.",
+   "One Italian: good soldier. The other one snores. Wakes us every night.",
+   "Last night: the sailor threw a shoe at him. It hit. He jumped awake, wanted to kill the sailor.",
+   "The snoring had made us all so angry that we only waited for a reason to attack him. He went back under his covers.",
+   "On the whole a fairly good room."
+  ],
+  "outfit": [
+   "Full set of clothes: one set of underclothes, two pairs of socks, one white cotton cap for sleeping, two pairs of shoes, one muffler, one jacket, looks like a smoking jacket.",
+   "Jackets: one size only, a small one. Hard for a big man to get in.",
+   "Not warm. Most men did not pack theirs. Mine: left in Lyon with the underclothes, no space in the sack.",
+   "Blue overalls, to go over the red trousers.",
+   "Mittens, one pair. Not much use."
+  ],
+  "sailor": [
+   "Our sailor: Pavelka. Used to tell stories every night, about his voyage on the ship Dirigo, Seattle to England, round Cape Horn.",
+   "Jack London: on the same ship, the voyage before.",
+   "Pavelka's voyage: 159 days.",
+   "After supper, at story time, he usually starts with the Dirigo again.",
+   "No longer gets past the first words. Talks a lot, as most sailors do. We are tired of the sea stories.",
+   "But: the four of us suit each other, no quarrels."
+  ],
+  "puffs": [
+   "The pilots: brave. The shooting (hardly a bombardment) does not seem to trouble them.",
+   "One fine afternoon, me in the first line: a French plane flew towards the enemy.",
+   "The Germans saw it and fired, three guns.",
+   "No clouds, so I counted the puffs of smoke. All round the plane. It flew on and got out of range behind the guns.",
+   "Sixty-eight shells in all. Puffs still to be counted fifteen minutes later.",
+   "Often ask myself: shells burst close to a plane and do not hurt it. Why does the shock not damage the fine parts?",
+   "No fight in the air seen yet. All of us hope for one."
+  ],
+  "guard": [
+   "First line: guard every second night. Cold, no great fun.",
+   "One night: guard with Larney, one to three in the morning.",
+   "In a trench at a right angle to the main one, about twenty feet from it. The ground is as high as our eyes.",
+   "Very hard to stay awake, nobody would think so.",
+   "Even so near the enemy: one wants to sleep, almost too strong to resist.",
+   "My guess: staring into the dark all the time works like a hypnotist. True or not, staying awake was hard.",
+   "All of us complain of it."
+  ],
+  "rain": [
+   "That night: the worst of all.",
+   "Rain came through steadily. The tent covers could not hold it any more, though we emptied them often.",
+   "Went to bed in the end. Almost a stream on my head. Overcoat over it, then fought with sleep.",
+   "Had nearly won. Heard shouting. Took it for applause at first, half asleep, then knew: something is wrong.",
+   "Awake at once. Head out, to see what was the matter. The stream drove it back under the coat."
+  ],
+  "cow shed": [
+   "Orders at last: pack everything, be ready to move in the night.",
+   "About midnight, April 24th: a French regiment took our place. We marched out of Verzenay.",
+   "Bad night: cold fog that goes through everything, and a fast march. Rather tired when we reached a small town, about five in the morning.",
+   "Our squad, the 15th (French: escouade): sent into a kind of cow shed. Ground very hard, very cold.",
+   "Lay down. Tired, but hardly any sleep, though we tried in the daytime as well.",
+   "Five in the afternoon: went to look at the town. Small, about six shops, full of soldiers."
+  ],
+  "plank": [
+   "Glad: my letter from Bouzy arrived.",
+   "Sorry for the handwriting. Written on a plank, two feet by four. Sat across it, feet in the air.",
+   "Your letter to me: people say the Germans will treat men of the Legion who are not French citizens as irregular soldiers. All of us Americans wanted to know about that.",
+   "Your advice for the case that we are caught: we will do as you say."
+  ],
+  "socks": [
+   "The packages from New York: here just now. Thanks.",
+   "Socks: much wanted, we are on our feet most of the time. Have plenty now, no more worry.",
+   "Soup cubes: good. We make soup every night before bed.",
+   "One tooth brush broken on the way. The other one: useful, mine from home is nearly worn out.",
+   "Combs: I keep them, but no use for them. In hot weather our hair is cut very short with the machine.",
+   "Some have their heads shaved. Too much, I think.",
+   "Short hair: a good idea, it is very warm here now."
   ]
  }
 }

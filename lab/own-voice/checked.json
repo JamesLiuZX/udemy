@@ -1,0 +1,46 @@
+{
+ "haiku": {
+  "kept": [
+   "I used \"stout,\" \"fool,\" \"pitied,\" and \"eventually\"; none of these appears in your five passages."
+  ],
+  "struck": [
+   "I used \"because\" to give a reason; none of your five passages contains \"because.\" [98 times in her books]",
+   "I used \"since\" to give a reason; none of your five passages contains \"since.\" [a program cannot look it up]",
+   "I glossed \"the Babes in the Wood\" as \"the children in the old story\"; you name references without explaining them. [a program cannot look it up]",
+   "I put a comma before \"and\" in a series of three (\"squirrels, more baked potatoes, and delicious black coffee\"); your passages contain no series of three items. [114 times in her books]",
+   "I opened a sentence with an -ing participle (\"Lying there, I began...\"); none of your five passages opens a sentence that way. [15 times in her books]"
+  ]
+ },
+ "opus": {
+  "kept": [
+   "A passage that ends on a one-word verdict after a dash: \"— delicious.\"; all of yours end inside a full clause."
+  ],
+  "struck": [
+   "Em dashes: one each in rewrites 1, 2, 4 and 5; your five have none. [156 times in her books]",
+   "Colons: \"a book agent: me\" and \"That's when it hit me: I was an idiot\"; you have none. [31 times in her books]",
+   "Narrated sentences under six words: \"Nothing.\", \"I waited in the doorway.\", \"But moping wouldn't help.\"; your only sentence that short is the spoken \"Well?\" [230 times in her books]",
+   "Contractions in 'd: \"he'd\" three times, \"we'd\" twice; you have none. [20 times in her books]",
+   "A comma after a short opening phrase of place or time: \"In Wyoming, quantity\"; you write \"In Wyoming quantity\" and \"At length a cloud\". [38 times in her books]",
+   "Three-item lists in the form A, B, and C: \"Squirrel, more baked potatoes, and black coffee\"; you have none. [114 times in her books]",
+   "A paragraph break for each speaker: rewrite 1 has four paragraphs; each of your passages is one block. [a program cannot look it up]",
+   "A sentence that begins with \"So\": \"So I stepped in\"; your \"so\" always comes mid-sentence. [76 times in her books]",
+   "A comma followed by \"which\": \"lower, which explained the bump\"; your only \"which\" is in \"through which\". [36 times in her books]"
+  ]
+ },
+ "sonnet": {
+  "kept": [
+   "Write numbers as digits (60, 24, 5, 30, 40, 10, 15).",
+   "Begin a sentence with \"Still,\" to turn from worry to action.",
+   "Announce a point before making it (\"Here's the thing about Wyoming\").",
+   "Join an extra item with \"plus\" (\"plus delicious black coffee\").",
+   "Explain a cause with a trailing \"which explained\" clause."
+  ],
+  "struck": [
+   "Use a colon (\"Imagine:\", \"Wyoming:\"). [31 times in her books]",
+   "Use a dash to hold back a punchline (\"in the pie—mainly because\"). [a program cannot look it up]",
+   "Narrate in a sentence with no verb (\"Nothing, except a deeper frown.\"). [a program cannot look it up]",
+   "Begin a sentence with \"So\" (\"So I stepped inside\"). [76 times in her books]",
+   "Contract \"had\" or \"would\" to 'd (\"I'd\", \"he'd\", \"we'd\"). [20 times in her books]"
+  ]
+ }
+}

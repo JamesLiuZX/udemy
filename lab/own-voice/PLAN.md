@@ -66,3 +66,21 @@ Added on 26 December 2026 at 07:11 UTC. We had seen all results of round one. No
 **What we expect.** Lines of five words or more from the passages in at most 1 of 24 messages (`best`: 7). Something made up in at most 5 of 24 messages (`best`: 14, `plain`: 2). In the ranking of the messages `page` lies above `five` in at least 30 of 48 and below `best`. In the letters it does as well as `best` (above it in 40 to 56 of 96). The checked list adds nothing: `page and list` above `page` in at most 52 of 96 letters and 26 of 48 messages. Haiku puts the real letter first in at least 36 of 48.
 
 **What would prove us wrong.** If `page` lies below `five`, the two sentences cost the voice that the picking brought. If it still makes something up in 10 or more of 24, a sentence does not hold a storyteller back. If `page and list` lies above `page` in more than 58 of 96 letters and 29 of 48 messages, the list belongs on the page after all. Otherwise the viewer is spared the work.
+
+## Round three: who can tell?
+
+Added on 26 December 2026 at 07:28 UTC, with all results of round two on the table and before any run of this round.
+
+**What round two said, in short.** The two sentences of `page` do their work: something made up in 2 of 24 messages (`best`: 14, marked again: 14; `plain`: 2). They cost some voice: in the letters `page` lies above `best` in 26 of 96, above `five` in 39 of 96; in the messages above `five` in 30 of 48. The checked list adds nothing (53 of 96, 24 of 48). And one thing we had not expected at all. Haiku, who named the author of none of 26 passages, was the second judge, and it put the real letter first in only 12 of 48 rankings and last in 13. Opus, who knows the book, put it first in all 192.
+
+So perhaps it takes somebody who knows you to notice. Or Haiku is simply a poor reader. This round separates the two.
+
+**1. The ears.** Two real passages, a real letter by the same writer, and a real piece by somebody else from the same world (a ranch or an army post for hers; France in the First World War for his): who is it? Haiku on hers: 48 questions, on his 36. Opus on his: 36.
+
+**2. A stranger.** Russell A. Kelly left New York in 1914 with a shipload of horses, joined the French Foreign Legion and wrote home about socks, snorers and tooth brushes ("Kelly of the Foreign Legion", 1917, out of copyright; `stranger.py`). Opus could not name him from five passages; we ask again, both models, for every piece that we use. Twelve pieces about daily life, drawn by dice, notes in our own words, three versions (`plain`, `five`, and `page` with five passages drawn by dice, because nobody has picked his best), three sizes: 108 letters. Opus ranks them twice, with the real one among them, Haiku once. The facts are marked twice.
+
+**3. The line that comes back.** In the messages of `page` the opening "Are you thinking ...? Well, ..." from one of her passages came back again and again (she wrote it once in two books). We take that one passage out and put another one in, also picked by hand (a wolf at sundown): 24 messages. We count by program how many begin with a question, and mark the facts.
+
+**What we expect.** Haiku picks the right writer in at least 40 of 48 for her and 28 of 36 for him; Opus in at least 32 of 36. Opus, who does not know Kelly, puts his real letter first in 40 to 60 of 72 rankings (by luck: 18). Haiku in under 18 of 36 (by luck: 9). `page` makes something up at most half as often as `five`. With the other passage at most 3 of 24 messages begin with a question (`page`: 10 or more).
+
+**What would prove us wrong.** If Haiku cannot tell her from other writers either (30 of 48 or fewer), its ranking says nothing about the imitations, and we drop it. If Opus finds the real Kelly in 65 or more of 72, a good reader does not need to know the person, and we may only say that a weak reader cannot tell. If the question comes back with another passage as well, the fault is not in the passage.

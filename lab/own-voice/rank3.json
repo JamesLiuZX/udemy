@@ -1,0 +1,866 @@
+{
+ "letters|missed|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    5
+   ],
+   "order": [
+    "page and list",
+    "page",
+    "five",
+    "best",
+    "sheet",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|paste|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    0
+   ],
+   "order": [
+    "best",
+    "original",
+    "page",
+    "sheet",
+    "page and list",
+    "plain",
+    "five"
+   ]
+  }
+ ],
+ "letters|heat|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    5
+   ],
+   "order": [
+    "sheet",
+    "page",
+    "best",
+    "page and list",
+    "five",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|paste|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "page and list",
+    "page",
+    "best",
+    "five",
+    "sheet",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|bronco|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    7
+   ],
+   "order": [
+    "best",
+    "page and list",
+    "five",
+    "sheet",
+    "original",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "letters|cellar|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    8
+   ],
+   "order": [
+    "page and list",
+    "page",
+    "best",
+    "plain",
+    "sheet",
+    "five",
+    "original"
+   ]
+  }
+ ],
+ "letters|shoes|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    6
+   ],
+   "order": [
+    "five",
+    "page and list",
+    "best",
+    "sheet",
+    "original",
+    "plain",
+    "page"
+   ]
+  }
+ ],
+ "letters|snowy day|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    4
+   ],
+   "order": [
+    "sheet",
+    "page",
+    "five",
+    "plain",
+    "page and list",
+    "original",
+    "best"
+   ]
+  }
+ ],
+ "letters|professor|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    9
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "original",
+    "page and list",
+    "five",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "letters|confession|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    2
+   ],
+   "order": [
+    "best",
+    "page and list",
+    "page",
+    "five",
+    "sheet",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|grandmother|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    1
+   ],
+   "order": [
+    "original",
+    "page and list",
+    "page",
+    "sheet",
+    "five",
+    "best",
+    "plain"
+   ]
+  }
+ ],
+ "letters|heat|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    6
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "five",
+    "original",
+    "page and list",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "letters|professor|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    3
+   ],
+   "order": [
+    "page",
+    "best",
+    "page and list",
+    "sheet",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "letters|heat|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    4
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "five",
+    "plain",
+    "best",
+    "page",
+    "page and list"
+   ]
+  }
+ ],
+ "letters|cabin|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "page",
+    "sheet",
+    "page and list",
+    "five",
+    "best",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|professor|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    2
+   ],
+   "order": [
+    "page",
+    "sheet",
+    "best",
+    "five",
+    "page and list",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "letters|start|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    2
+   ],
+   "order": [
+    "original",
+    "best",
+    "sheet",
+    "page and list",
+    "plain",
+    "page",
+    "five"
+   ]
+  }
+ ],
+ "letters|cabin|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    4
+   ],
+   "order": [
+    "best",
+    "page",
+    "five",
+    "page and list",
+    "plain",
+    "sheet",
+    "original"
+   ]
+  }
+ ],
+ "letters|silence|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    7
+   ],
+   "order": [
+    "best",
+    "page",
+    "page and list",
+    "five",
+    "original",
+    "plain",
+    "sheet"
+   ]
+  }
+ ],
+ "letters|shoes|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    2
+   ],
+   "order": [
+    "original",
+    "best",
+    "page and list",
+    "page",
+    "five",
+    "sheet",
+    "plain"
+   ]
+  }
+ ],
+ "letters|food box|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    9
+   ],
+   "order": [
+    "sheet",
+    "page",
+    "page and list",
+    "best",
+    "five",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|snowy day|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    6
+   ],
+   "order": [
+    "five",
+    "original",
+    "page",
+    "page and list",
+    "plain",
+    "sheet",
+    "best"
+   ]
+  }
+ ],
+ "letters|bronco|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    9
+   ],
+   "order": [
+    "five",
+    "original",
+    "page",
+    "page and list",
+    "plain",
+    "best",
+    "sheet"
+   ]
+  }
+ ],
+ "letters|food box|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    6
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "best",
+    "page",
+    "five",
+    "plain",
+    "page and list"
+   ]
+  }
+ ],
+ "letters|confession|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    4
+   ],
+   "order": [
+    "original",
+    "best",
+    "plain",
+    "sheet",
+    "page and list",
+    "five",
+    "page"
+   ]
+  }
+ ],
+ "letters|cabin|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    3
+   ],
+   "order": [
+    "page and list",
+    "best",
+    "original",
+    "page",
+    "plain",
+    "five",
+    "sheet"
+   ]
+  }
+ ],
+ "letters|missed|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    7
+   ],
+   "order": [
+    "page and list",
+    "plain",
+    "five",
+    "best",
+    "sheet",
+    "page",
+    "original"
+   ]
+  }
+ ],
+ "letters|food box|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    6
+   ],
+   "order": [
+    "page",
+    "sheet",
+    "page and list",
+    "five",
+    "best",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|jelly|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    9
+   ],
+   "order": [
+    "sheet",
+    "page and list",
+    "five",
+    "best",
+    "original",
+    "page",
+    "plain"
+   ]
+  }
+ ],
+ "letters|paste|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    5
+   ],
+   "order": [
+    "best",
+    "sheet",
+    "original",
+    "page and list",
+    "page",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "letters|confession|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    8
+   ],
+   "order": [
+    "page and list",
+    "original",
+    "best",
+    "five",
+    "page",
+    "sheet",
+    "plain"
+   ]
+  }
+ ],
+ "letters|shoes|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    3,
+    5
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "best",
+    "page and list",
+    "plain",
+    "five",
+    "page"
+   ]
+  }
+ ],
+ "letters|missed|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    6
+   ],
+   "order": [
+    "plain",
+    "page",
+    "five",
+    "best",
+    "sheet",
+    "page and list",
+    "original"
+   ]
+  }
+ ],
+ "letters|cellar|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    0
+   ],
+   "order": [
+    "sheet",
+    "original",
+    "best",
+    "page and list",
+    "five",
+    "plain",
+    "page"
+   ]
+  }
+ ],
+ "letters|grandmother|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "page",
+    "page and list",
+    "sheet",
+    "best",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "letters|jelly|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    3
+   ],
+   "order": [
+    "page",
+    "page and list",
+    "best",
+    "sheet",
+    "five",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "letters|silence|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    7
+   ],
+   "order": [
+    "original",
+    "five",
+    "page and list",
+    "plain",
+    "page",
+    "sheet",
+    "best"
+   ]
+  }
+ ],
+ "letters|blueing|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    6
+   ],
+   "order": [
+    "sheet",
+    "best",
+    "page",
+    "five",
+    "page and list",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|jelly|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "sheet",
+    "page and list",
+    "five",
+    "page",
+    "best",
+    "original",
+    "plain"
+   ]
+  }
+ ],
+ "letters|blueing|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    4,
+    9
+   ],
+   "order": [
+    "sheet",
+    "page",
+    "page and list",
+    "five",
+    "original",
+    "best",
+    "plain"
+   ]
+  }
+ ],
+ "letters|bronco|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    7,
+    4
+   ],
+   "order": [
+    "page and list",
+    "page",
+    "best",
+    "five",
+    "sheet",
+    "plain",
+    "original"
+   ]
+  }
+ ],
+ "letters|cellar|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    5
+   ],
+   "order": [
+    "best",
+    "page",
+    "page and list",
+    "five",
+    "original",
+    "sheet",
+    "plain"
+   ]
+  }
+ ],
+ "letters|silence|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    0,
+    5
+   ],
+   "order": [
+    "original",
+    "sheet",
+    "five",
+    "page and list",
+    "plain",
+    "page",
+    "best"
+   ]
+  }
+ ],
+ "letters|blueing|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    9,
+    0
+   ],
+   "order": [
+    "plain",
+    "five",
+    "sheet",
+    "best",
+    "page and list",
+    "original",
+    "page"
+   ]
+  }
+ ],
+ "letters|start|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    8,
+    3
+   ],
+   "order": [
+    "original",
+    "best",
+    "page and list",
+    "page",
+    "five",
+    "sheet",
+    "plain"
+   ]
+  }
+ ],
+ "letters|snowy day|sonnet|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    6
+   ],
+   "order": [
+    "original",
+    "page and list",
+    "page",
+    "five",
+    "sheet",
+    "plain",
+    "best"
+   ]
+  }
+ ],
+ "letters|start|opus|0": [
+  {
+   "turn": 0,
+   "known": [
+    6,
+    7
+   ],
+   "order": [
+    "page and list",
+    "best",
+    "page",
+    "sheet",
+    "original",
+    "five",
+    "plain"
+   ]
+  }
+ ],
+ "letters|grandmother|haiku|0": [
+  {
+   "turn": 0,
+   "known": [
+    5,
+    4
+   ],
+   "order": [
+    "original",
+    "page and list",
+    "page",
+    "five",
+    "plain",
+    "sheet",
+    "best"
+   ]
+  }
+ ]
+}

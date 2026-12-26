@@ -4,6 +4,7 @@
     python3 lab/own-voice/go.py main             the letters and the mails (needs the sheets and the lists)
     python3 lab/own-voice/go.py main --dry       only says what is still to do
     python3 lab/own-voice/go.py second           round two: the lists from the five best, the page, the page with the checked list, and who Haiku knows
+    python3 lab/own-voice/go.py third            round three: a second letter writer whom Opus does not know, and the page with another passage
 
 A set is one of three times five passages, drawn by dice. A model writes with the sheet and the list it made itself from the same set.
 """
@@ -22,6 +23,7 @@ from run import ask                                        # noqa: E402
 
 D, P = (json.loads((HERE / f).read_text()) for f in ("notes.json", "passages.json")); MODELS = ("haiku", "sonnet", "opus")
 passages = lambda texts: "\n\n".join(f"{i}. {t}" for i, t in enumerate(texts, 1)); FIVE = {s: passages([x["text"] for x in v]) for s, v in P["sets"].items()}; BEST = passages(P["best"].values())
+S = json.loads((HERE / "stranger.json").read_text()) if (HERE / "stranger.json").exists() else {}; BEST2 = passages([S["wolf"] if k == "lost" else v for k, v in P["best"].items()]) if S else ""      # round three
 bullets = lambda x: "\n".join("- " + l for l in x); key = lambda r: (r["arm"], r["item"], r["model"], r["rep"])
 
 
@@ -31,9 +33,10 @@ def pick_set(i, m, rep): return str(1 + (i + MODELS.index(m) + rep) % 3)        
 
 def message(part, item, arm, model, s, have):
     """The message for one run: the request, the voice, the notes. ("after" is a second message, see jobs.)"""
+    if part == "stranger": his = passages(S["sets"][s]); voice = {"plain": "", "five": D["arms"]["five"].format(five=his), "page": D["arms"]["page"].format(best=his)}[arm]; return "\n\n".join(x for x in (D["ask"]["letters"].format(n=5 * round(len(S["letters"][item].split()) / 5)), voice, "My notes:\n\n" + bullets(D["stranger"][item])) if x)
     n = len(P["letters"][item].split()) if part == "letters" else 0; ask_ = D["ask"][part].format(n=5 * round(n / 5)); notes = "My notes:\n\n" + bullets(D[part][item])
     got = lambda what: re.split(r"WHAT I NEVER DO\W*", have[(f"makes: {what}", f"set {s}", model, 0)]["text"])[-1].strip()       # of the comparison only the list is used
-    voice = D["arms"][arm].format(best=BEST, five=FIVE[s], **({"sheet": got("sheet")} if arm == "sheet" else {}), **({"never": got("never")} if arm == "never" else {}), **({"checked": checked()[model]} if arm == "page and list" else {}))
+    voice = D["arms"][arm].format(best=BEST, best2=BEST2, five=FIVE[s], **({"sheet": got("sheet")} if arm == "sheet" else {}), **({"never": got("never")} if arm == "never" else {}), **({"checked": checked()[model]} if arm == "page and list" else {}))
     return "\n\n".join(x for x in (ask_, voice, notes) if x)
 
 
@@ -43,6 +46,16 @@ def checked():
 
 
 def jobs(phase, have):
+    if phase == "third":
+        for m in ("haiku", "opus"):
+            for k, x in [*S["letters"].items(), *((f"his {i}", x) for i, x in enumerate(S["judge"])), *((f"his set {k}", passages(v)) for k, v in S["sets"].items())]: yield dict(arm="makes: who", item=k, set="", model=m, rep=0, prompt=D["makes"]["who"].format(text=x))
+        for i, item in enumerate(S["letters"]):
+            for j, m in enumerate(MODELS):
+                for arm in ("plain", "five", "page"): s = str(1 + (i + j) % 2); yield dict(arm=f"stranger: {arm}", item=item, set="" if arm == "plain" else s, model=m, rep=0, prompt=message("stranger", item, arm, m, s, have))
+        for i, item in enumerate(D["mails"]):
+            for m in MODELS:
+                for r in range(2): yield dict(arm="mails: page, other passage", item=item, set="", model=m, rep=r, prompt=message("mails", item, "page, other passage", m, "1", have))
+        return
     if phase == "second":
         for m in MODELS: yield dict(arm="makes: never", item="best", set="", model=m, rep=0, prompt=D["makes"]["never"].format(five=BEST))
         for k, x in [*P["letters"].items(), *((f"judge {i}", x["text"]) for i, x in enumerate(P["judge"]))]: yield dict(arm="makes: who", item=k, set="", model="haiku", rep=0, prompt=D["makes"]["who"].format(text=x))      # is there a judge who does not know her?
@@ -57,7 +70,7 @@ def jobs(phase, have):
         return
     page = ("page", "page and list") if checked() else ("page",)
     for part, reps in (("letters", 1), ("mails", 2)):
-        arms = page if phase == "second" else [a for a in D["arms"] if a not in ("page", "page and list") and (part == "letters" or a != "name")]
+        arms = page if phase == "second" else [a for a in D["arms"] if not a.startswith("page") and (part == "letters" or a != "name")]
         for i, item in enumerate(D[part]):
             for m in MODELS:
                 for r in range(reps):
@@ -84,7 +97,7 @@ def run(todo, f="runs.jsonl", at_once=4):
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("phase", choices=("makes", "main", "second")); a.add_argument("--dry", action="store_true"); a.add_argument("--at-once", type=int, default=4); o = a.parse_args()
+    a = argparse.ArgumentParser(); a.add_argument("phase", choices=("makes", "main", "second", "third")); a.add_argument("--dry", action="store_true"); a.add_argument("--at-once", type=int, default=4); o = a.parse_args()
     for _ in range(2):                                     # twice: a second message needs the first answer
         have = saved(); todo = [j for j in jobs(o.phase, have) if key(j) not in have]; print(o.phase, len(todo), "to do", flush=True)
         if o.dry or not todo: break

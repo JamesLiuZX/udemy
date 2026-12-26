@@ -8286,5 +8286,2885 @@
    "promise": 0,
    "clear": 1
   }
+ ],
+ "letters: page|silence|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|silence|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|silence|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|silence|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|silence|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|silence|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|confession|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1
+  }
+ ],
+ "letters: page|confession|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|confession|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1
+  }
+ ],
+ "letters: page|confession|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page|confession|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|confession|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|jelly|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|jelly|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|jelly|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|jelly|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|jelly|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|jelly|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|grandmother|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|grandmother|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|grandmother|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|grandmother|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|grandmother|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page|grandmother|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|paste|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|paste|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|paste|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|paste|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|paste|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|paste|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|shoes|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|shoes|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|shoes|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|shoes|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|shoes|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|shoes|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|food box|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|food box|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page|food box|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|food box|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|food box|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|food box|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cellar|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cellar|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cellar|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cellar|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cellar|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cellar|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|start|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|start|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|start|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|start|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|start|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|start|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|professor|opus|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|professor|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|professor|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|professor|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|professor|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|professor|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page|heat|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|heat|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|heat|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|heat|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|heat|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|heat|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|snowy day|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|snowy day|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|snowy day|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|snowy day|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|snowy day|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|snowy day|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|missed|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|missed|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|missed|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|missed|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|missed|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|missed|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|bronco|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|bronco|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|bronco|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|bronco|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|bronco|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|bronco|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cabin|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cabin|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cabin|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cabin|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|cabin|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|cabin|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|blueing|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|blueing|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|blueing|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|blueing|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page and list|blueing|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "letters: page|blueing|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0
+  }
+ ],
+ "mails: page and list|away|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|away|haiku|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|haiku|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|away|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|haiku|0": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|away|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|away|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|away|sonnet|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|haiku|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|away|opus|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|away|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|away|haiku|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|haiku|1": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|late|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|haiku|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|late|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|late|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|late|haiku|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|no|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|no|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|no|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|no|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|no|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|haiku|1": [
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 0
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 0
+  }
+ ],
+ "mails: page|no|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|no|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|no|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "again mails: best|no|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|sonnet|1": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|haiku|1": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|haiku|0": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 1,
+   "promise": 1,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|opus|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|opus|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|sonnet|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|haiku|0": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 1,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page and list|unpaid|sonnet|0": [
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 1,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "mails: page|unpaid|opus|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: plain|unpaid|haiku|1": [
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
+ ],
+ "again mails: best|unpaid|sonnet|1": [
+  {
+   "missing": 0,
+   "event": 1,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  },
+  {
+   "missing": 0,
+   "event": 0,
+   "feeling": 0,
+   "promise": 0,
+   "clear": 1
+  }
  ]
 }
