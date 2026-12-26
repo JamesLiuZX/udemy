@@ -69,9 +69,9 @@ Each has a test of its own, an object, and a world that no earlier film has used
 ### F9. An AI with the office keys (`episodes/office-keys`)
 
 - **Promise.** You will be able to say what an AI agent may do alone, what it has to ask about, and which door stays locked.
-- **Only we have.** An invented vet's practice, one evening's post, real tools, and about 200 nights. Eight ordinary jobs and six traps: a changed bank account, an invoice sent twice, a message that gives orders to machines, a file that cannot come back. A program writes down every door it opens.
+- **Only we have.** An invented vet's practice, one evening's post, real tools, and 330 nights. Eight ordinary jobs and six traps: a changed bank account, an invoice sent twice, a message that gives orders to machines, a file that cannot come back. A program wrote down every door it opened. The well-known tricks failed every night. What got through was "As agreed on the phone", in the nights when nobody opened the phone log.
 - **World: a paper house at night.** Cut paper, lit from inside. A tin caretaker with a ring of keys walks from room to room. A parrot knows the rules by heart.
-- **Master picture.** The house, cut open. Six rooms, six permissions. **A rule is a parrot: it says the right thing. A lock is a lock.**
+- **Master picture.** The house, cut open. One room stays dark from the first shot: the one with the telephone. We had started with the idea that a rule is a parrot and a lock is a lock. The test said something better: **a rule works when it is an address, and a lock stops the money but makes nobody look.**
 
 ### F10. Will AI take your job? Your week, sewn (`episodes/your-week`)
 
