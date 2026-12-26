@@ -109,7 +109,7 @@ So we made a small test of our own: the question you've heard, and a marking she
 
 The sheet asks, does it answer the question? Is it clear what you did yourself? Is there a result I can believe? And is it easy to follow?
 
-One invented candidate, Robin, tells one story in nine ways. Claude, an AI that comes in three sizes, marks them again and again, and each time it writes a short note to the hiring manager.
+One invented candidate, Robin, tells one story in nine ways. Claude, an AI, marks them again and again, in three sizes, and each time it writes a short note to the hiring manager.
 
 You'll mostly hear the middle one's average. And keep an eye on those notes.
 > see: the question from the first scene slides to the top. The marking sheet builds, four questions, each with a tiny drawing. A deck of cards, one story, fans out in nine colours, and two more cards lie face down for later. Three stamps, small, middle and large, mark them. After every stamp a paper note drops into a tray, "for the hiring manager". The tray stays in a corner and comes forward whenever a note is mentioned. Label: Invented candidates. Real scores from our own test, December 2026. Not any employer's. Small: Claude Haiku, Sonnet and Opus, 23 December 2026. We asked for a score out of 100, and one sentence for the hiring manager. Long, short, extra phrases and "give me a hundred" went to the middle size only.

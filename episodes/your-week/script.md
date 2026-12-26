@@ -136,7 +136,7 @@ So we built an office. Tolliver Tents rents out tents. The firm doesn't exist, b
 
 In Bram's envelope of receipts there's a beer, and a parking fine. In the notes for an invitation there's a present for Ines, the boss, and she has no idea. [pause 0.2] And one of this morning's letters is written in crayon. "Dear tent people, thank you for the tent. It did not fell down. Love, Posy, {6|six}."
 
-We handed each pile to Claude, an AI like ChatGPT, in its three sizes. Sixty times, and a fresh one every time. All the papers, and one plain question.
+We handed each pile to Claude, an AI like ChatGPT, in three sizes. Sixty times, and a fresh one every time. All the papers, and one plain question.
 > see: the envelopes are opened on the linen, and their papers unfold, each on its words. Bram's bill from The Old Ferry: soup 5.50, fish pie 10.20, beer 4.30; under it the parking fine, 35.00. Luca's notes, one line ringed in chalk: "NOT for the card: at two o'clock we give Ines the photo book. She has no idea". And letter 4 of the morning's post, a sheet in wax crayon, letter for letter: "Dear tent people, thank you for the tent. It did not fell down. Love, Posy, 6". Beside them, for whoever looks closely, the customer list with two J. Penroses, Mill Lane 3 and Station Road 8. Then three thimbles in three sizes, and sixty small stitches in a row. Small: Claude Haiku 5.5, Sonnet 5.6 and Opus 5.6, 26 December 2026, 20 answers from each for every pile. Tolliver Tents and everybody in it are invented.
 > sound: paper unfolding, three times. Wax crayon on paper. A quick run of sixty stitches.
 > source: L1

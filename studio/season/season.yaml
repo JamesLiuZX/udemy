@@ -30,8 +30,10 @@ weeks:
      look: ["On the day, open Claude in a free account. Does the menu still offer Haiku and Sonnet? Does the model's name still stand beside the Send button? Is the switch “Help improve our AI models” still under Settings, Privacy?"]}
   - {from: 2027-02-01, film: write-like-you, article: "", clips: [], why: ""}
   - {from: 2027-02-08, film: office-keys, article: "", clips: [], why: ""}
-  - {from: 2027-02-15, film: your-week, article: eight-hidden-mistakes, clips: [eight-mistakes, sunday], why: ""}
-  - {from: 2027-02-22, film: whole-map, article: ninety-points-or-thirty-six, clips: [],
+  - {from: 2027-02-15, film: your-week, article: eight-hidden-mistakes, clips: [ninety-times, lift-operator, eight-mistakes],
+     why: "The question that everybody has, with one week of an office job behind it.",
+     look: ["Do the film's exercise once yourself: ten things you did last week, three questions each. Does it tell you something? If not, say so, and the last third gets rewritten."]}
+  - {from: 2027-02-22, film: whole-map, article: ninety-points-or-thirty-six, clips: [sunday],
      why: "The films of the season as one free course, joined by a bus line."}
 
 # lines that only he can write; offer: our proposal, one tap takes it

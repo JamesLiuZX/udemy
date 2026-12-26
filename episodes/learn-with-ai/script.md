@@ -111,7 +111,7 @@ Mostly the ones who'd used it to explain things. Others had let it write. Their 
 > source: S4
 
 ## plain {lead: 0.3, tail: 0.6}
-So what does yours do, if you just ask? Claude comes in three sizes, and we asked them all. "I want to understand why it's warmer in summer than in winter. Can you help me?"
+So what does yours do, if you just ask? Claude comes in several sizes, and we asked three of them. "I want to understand why it's warmer in summer than in winter. Can you help me?"
 
 We asked that forty times. Every time, it explained the whole thing at once. [pause 0.25] Not once did it ask what you already think.
 
