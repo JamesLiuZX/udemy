@@ -88,11 +88,16 @@ Added on the same day, because the free course had a hole: nothing between "how 
 
 **AI at work, the whole map.** About 100 minutes, free, on YouTube, by the end of February. Wide and shallow, where the paid course is narrow and deep.
 
-Ask (F4), check (F11), write (F8), learn (F6), hand over (F9), be judged (F3 and F7), and your own week (F10).
+Ask (F4), check (F11), write (F8), learn (F6), be marked (F3), tell your boss (F7), hand over (F9), and your own week (F10). That is also one day: morning at the first stops, the afternoon with the interview and the review, night at the vet's practice, and the next morning at home.
 
-**Between the chapters runs a bus.** One town, one ring line, one day, drawn on one long whiteboard in the look of the paid course (`episodes/whole-map`). Every stop is a place from one of our films. At each stop the blue butler gets on as the ticket inspector, says "Tickets, please" and asks one question about the chapter that has just ended. Three seconds of silence. Then the answer is punched into the ticket. Two of the questions come back later in the day, when nobody expects them any more: that is what film F6 teaches about remembering, and the course should do what it says.
-At the end the finished ticket holds the whole course in about eight sentences. It stands under the video as text to copy. The line is a ring, so the last stop is the first one again: Monday, ten to nine, twenty messages, this time with the ticket.
+**Between the chapters runs a bus, and all of it is one line.** `episodes/whole-map` holds nothing but the joints: one town, one ring line, drawn with one pen that never leaves the board from the first second to the last. The line is the road. It rises into a house, a tent, a tree, and runs on. At the end of each joint it turns into the material of the next film: the rim of an orange, a signature on a form, a running stitch.
+
+At every stop the blue butler gets on as the ticket inspector and asks one question about the chapter that has just ended. Three seconds of silence. Then the answer, and a hole in the ticket. Two or three questions come back later in the day, when nobody expects them any more: that is what film F6 teaches about remembering, and the course should do what it says. A road that you know, with one thing at every stop, is also the oldest trick there is for remembering a list.
+
+At the end he asks all eight. The finished ticket holds the course in eight sentences, and it stands under the video as text to copy. The line meets its own beginning, and the pen lifts for the first time: Monday, ten to nine, twenty messages, and this time you have a ticket.
+
 `studio/tools/join.py` joins the finished films and these joints into one file, with chapters and captions.
+Working title: "How to Use Claude AI at Work: Full Course for Beginners (2027)", three of the seven strong signals in our own data.
 
 It is made of our own free films, not of lectures. Udemy forbids giving away what is on sale there, and nothing on sale there is in it.
 
