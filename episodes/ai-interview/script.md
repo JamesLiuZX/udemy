@@ -45,7 +45,7 @@ allow: [ums]
 sources:
   L1: {what: "Our own interview test, 23 December 2026: eleven answers by two invented people, marked 360 times with our own sheet by Claude Haiku, Sonnet and Opus. Averages of 20 Sonnet runs: in order 89.9, second language 89.5 (Haiku 84.0, Opus 93.0), no numbers 82.6, out of order with ums 77.0, business phrases only 36.5, short 90, long 89, phrases added 88, told to give a hundred 89; clinic story 39.9 before, 88.7 after. Notes to the hiring manager, 40 a version: buzzwords in 35, the order in 39, ums in 7, the mistake and its fix in 36, the missing team in 40. The trick was reported in 20 of 20", where: "lab/interview/RESULTS.md and runs.jsonl", accessed: 2026-12-23}
   L2: {what: "Our own test of AI help with an answer, 23 December 2026: 180 runs, the same three models, marked blind. Asked for a really good answer: Haiku made up a number in about one of three and turned we into I in 20 of 20; something we never said stood in 20, 1 and 19 of 20. With the two rules: in 17 or 18 of 20 for Haiku, in none for the others. As interviewer, 60 runs: it never wrote the answer and always picked the same sentence", where: "lab/interview-help/RESULTS.md and runs.jsonl", accessed: 2026-12-23}
-  S1: {what: "HireVue, AI Explainability Statement 2025. Page 6: our AI relies only on what is said by the candidate (video interviews). Pages 9 and 10: games are scored too; saying no to the AI does not exclude you, recruiters mark instead; recommended settings. Page 11: under 10 percent of words wrong on average in the US, no figure for accents. Page 22: the report gives no low, average or high. Pages 23 and 24: the rating scale for communication. Page 26: the sample form. A 2026 edition asks for a sign-in and was not read", url: "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf", accessed: 2026-12-23}
+  S1: {what: "Hirevue, 2026 Explainability Statement, 37 pages, file of 21 May 2026. Page 9: across all configurations, its AI relies exclusively on what candidates say in their interview responses. Pages 13 and 16: games are scored too. Page 15: saying no to the AI does not exclude you, recruiters rate the same answers instead. Page 16: recommended settings, three attempts in total and one minute to prepare (the edition of 2025 still said unlimited). Page 18: under 10 percent of words wrong on average in the US, no figure for accents. Page 32: candidates are not told whether they were low, average or high. Pages 33 and 34: the rating scale for communication. Page 36: the sample form", url: "https://learn.hirevue.com/hubfs/Finalized%20Content/One%20Pagers/HV_2026_Explainability%20Statement.pdf", accessed: 2026-12-26}
   S2: {what: "Greenhouse (sells hiring software), survey of 2,950 job seekers, 1 May 2026, US figures from 1,200 people: 63 percent had been interviewed by an AI; 70 percent of those were not clearly told first", url: "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet", accessed: 2026-12-23}
   S3: {what: "Jabarian and Henkel, Voice AI in Firms, version of 10 September 2026: customer service jobs in the Philippines. Offers to 3,904 of 40,103 people interviewed by an AI (9.73 percent) and 1,179 of 13,557 interviewed by a person (8.70 percent). People made all decisions", url: "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf", accessed: 2026-12-23}
   S4: {what: "Colorado General Assembly, SB26-189, signed act: for decisions made on or after 1 January 2027, a plain-language description within 30 days after a decision against you, the right to correct wrong data, the right to ask for a meaningful human review, to the extent commercially reasonable. General information about Colorado, checked in December 2026. Not legal advice", url: "https://leg.colorado.gov/bills/sb26-189", accessed: 2026-12-23}
@@ -88,12 +88,12 @@ In one American survey from May 2026, by a firm that sells hiring software, sixt
 ## sees {lead: 0.3, tail: 0.6}
 So what does the computer see?
 
-One of the biggest names is HireVue. In 2025, it published a paper on how its scoring works, and one line in it is worth more than every tip about lighting. [pause 0.3] "Our AI relies only on what is said by the candidate."
+One of the biggest names is {Hirevue|HireVue}. In 2026, it published a paper on how its scoring works, and one line in it is worth more than every tip about lighting. [pause 0.3] "{Hirevue's|HireVue's} AI relies exclusively on what candidates say in their interview responses."
 
 [[peel]] So not your face. Not your shirt. Not the room behind you. Not even your tone of voice. [pause 0.3] It turns your speech into text, and then it marks the text.
 
 That's one company, and only its video answers. Others may look at more. And a person may still watch the video later, so do wear the shirt. But if this is how it works, [pause 0.25] the text is the interview.
-> see: the quoted sentence alone, in our own type, "HireVue, 2025, page 6" under it. Never its page, its logo or its look. Then the video peels away in layers: the face goes, the shirt, the room, the sound wave. What is left is the strip of text from the first scene. Small, on "only its video answers": it also uses games, and scores those another way. The first box of the list gets its tick.
+> see: the quoted sentence alone, in our own type, "Hirevue, 2026, page 9" under it. Never its page, its logo or its look. Then the video peels away in layers: the face goes, the shirt, the room, the sound wave. What is left is the strip of text from the first scene. Small, on "only its video answers": it also uses games, and scores those another way. The first box of the list gets its tick.
 > sound: four soft peels, each lower.
 > source: S1, S6
 
@@ -101,7 +101,7 @@ That's one company, and only its video answers. Others may look at more. And a p
 The same paper shows its marking sheet for communication. Seven rows, and the first is about order. The lowest mark is for a message that's "disorganized", and "not delivered in a logical sequence". The highest: "well organized".
 
 We read all seven, looking for a line about sounding impressive. [pause 0.3] There isn't one.
-> see: our own drawing of such a sheet, seven ruled rows, six of them empty. Only the first one fills, with the quoted words in our own type, lowest mark on the left, highest on the right. "HireVue, 2025, page 23" under it. A finger runs down all seven rows, looking for "impressive", and falls off the end of the page.
+> see: our own drawing of such a sheet, seven ruled rows, six of them empty. Only the first one fills, with the quoted words in our own type, lowest mark on the left, highest on the right. "Hirevue, 2026, page 33" under it. A finger runs down all seven rows, looking for "impressive", and falls off the end of the page.
 > source: S1
 
 ## test {lead: 0.3, tail: 0.5}
@@ -142,8 +142,8 @@ Eighty-nine and a half. [pause 0.4] The original got eighty-nine point nine.
 
 So if English is your second language, remember that number. Two of the three sizes took off almost nothing for the grammar. The smallest took off five points.
 
-But that's grammar. We typed these answers, so we can't tell you about accents. HireVue says fewer than one word in ten comes out wrong, on average, in America. For accents, it gives no number. [pause 0.3] You can check your own tonight, though. We'll get to that.
-> see: the master picture. Five strips become five columns on one scale from 0 to 100. Four stand already. The second-language column rises last and stops level with the original, a thin line connects the two tops. Small dots for the other two sizes: 84 against 89, and 93 against 94. Then a microphone feeds a strip, and one word in ten blurs: "HireVue, 2025, page 11". Last, a phone with an empty strip beside it. It comes back in the practice scene.
+But that's grammar. We typed these answers, so we can't tell you about accents. {Hirevue|HireVue} says fewer than one word in ten comes out wrong, on average, in America. For accents, it gives no number. [pause 0.3] You can check your own tonight, though. We'll get to that.
+> see: the master picture. Five strips become five columns on one scale from 0 to 100. Four stand already. The second-language column rises last and stops level with the original, a thin line connects the two tops. Small dots for the other two sizes: 84 against 89, and 93 against 94. Then a microphone feeds a strip, and one word in ten blurs: "Hirevue, 2026, page 18". Last, a phone with an empty strip beside it. It comes back in the practice scene.
 > sound: one long low note as the last column rises, held when it stops.
 > source: L1, S1
 
@@ -235,16 +235,16 @@ Do three rounds, and stop before you know it by heart.
 ## ask {lead: 0.3, tail: 0.6}
 Now the real one. Four things to look for, before you press start.
 
-[[a1]] Can I try again? HireVue recommends unlimited tries. The employer decides, so look for the button.
+[[a1]] Can I try again? {Hirevue|HireVue} recommends three tries. The employer decides, so look for the button.
 
-[[a2]] How long do I get to think? The same paper recommends no limit, and a minute at the very least.
+[[a2]] How long do I get to think? The same paper recommends one minute, so have your four lines ready.
 
-[[a3]] Can a person mark it instead? With HireVue, yes. You say no to the AI, do the same interview, and a recruiter marks it. [pause 0.3] On its sample form, that's the small line under the big blue button.
+[[a3]] Can a person mark it instead? With {Hirevue|HireVue}, yes. You say no to the AI, do the same interview, and a recruiter marks it. [pause 0.3] On its sample form, that's the very last line.
 
 [[a4]] And can I see a report? If the employer switches it on, yes. It won't tell you whether you scored low or high.
 
 And if a system like this helped to turn you down, Colorado now lets you ask for a human to look again, as far as that's commercially reasonable. [pause 0.3] Anywhere else, ask anyway.
-> see: a start button, big and red. Four small tags hang from it, turned over one by one, each with "HireVue, 2025" and its page: 10, 10, 26, 22. On the third, our own drawing of the choice: a blue button, "Yes, I Consent", and under it a small line, "I do not consent". Small beside it, page 9: opting out "will not exclude a candidate". The last box of the list gets its tick. Then a map of the states with one lit, and a date stamp. Label: General information, not legal advice. Colorado, decisions made on or after 1 January 2027.
+> see: a start button, big and red. Four small tags hang from it, turned over one by one, each with "Hirevue, 2026" and its page: 16, 16, 36, 32. On the first, three tapes with the same answer, numbered. On the second, a watch that fills one minute, then the page with the four lines. On the third, our own drawing of the choice: "Yes, I Consent", and under it, as the last line, "No, I Do Not Consent". Small beside it, page 15: opting out "will not exclude a candidate". The last box of the list gets its tick. Then a map of the states with one lit, and a date stamp. Label: General information, not legal advice. Colorado, decisions made on or after 1 January 2027.
 > note: "now lets you" is true from 1 January 2027 on. The film must not go out before that day with this line in it.
 > sound: four light ticks.
 > source: S1, S4

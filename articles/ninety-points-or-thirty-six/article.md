@@ -16,11 +16,11 @@ quotes:
   - {kind: proof, picture: fig-ladder, text: "One interview story, told five ways. In order, with the numbers: 90. With a second-language speaker's grammar slips: 89.5. With the facts taken out and business phrases put in: 36. (Our own test, marked by AI.)"}
   - {kind: idea, text: "Fancy words cost two points. Missing facts cost fifty-three. That is what happened when we sprinkled business phrases over a good interview answer, and then when we put them in place of the facts."}
   - {kind: news, text: "From 1 January 2027 in Colorado, if an AI system helped to turn you down for a job, you can ask for a person to look again, as far as that is \"commercially reasonable\". Three questions to ask before any AI interview are in the article."}
-  - {kind: limit, text: "What our test can't tell you: how HireVue or any other product marks you. Ours was one question, three general AI models and our own marking sheet. A score isn't a job."}
-  - {kind: praise, text: "HireVue has published 29 pages on how its scoring works (2025 edition), including the line that its AI relies only on what the candidate says. Page 10 tells you what to ask for. Ask any other supplier for the same."}
-allow: [Robin, HireVue, Greenhouse, Haiku, Opus, Sonnet]
+  - {kind: limit, text: "What our test can't tell you: how Hirevue or any other product marks you. Ours was one question, three general AI models and our own marking sheet. A score isn't a job."}
+  - {kind: praise, text: "Hirevue has published 37 pages on how its scoring works (2026 edition), including the line that its AI relies exclusively on what candidates say in their interview responses. Page 16 tells you what to ask for. Ask any other supplier for the same."}
+allow: [Robin, Hirevue, Greenhouse, Haiku, Opus, Sonnet]
 sources:
-  S1: {what: "HireVue, AI Explainability Statement 2025, 29 pages (a 2026 edition is out): the scoring uses only what the candidate says; page 10 on opting out, unlimited retries and preparation time; pages 23 and 24, the rating scale for communication", url: "https://www.hirevue.com/wp-content/uploads/2025/10/HV_2025_AI-Explainability-Statement.pdf", accessed: 2026-12-23}
+  S1: {what: "Hirevue, 2026 Explainability Statement, 37 pages, file of 21 May 2026: page 9, the AI relies exclusively on what candidates say in their interview responses; page 15 on opting out; page 16, the recommended settings, three attempts and one minute to prepare (the edition of 2025 recommended unlimited attempts, on its page 10); pages 33 and 34, the rating scale for communication", url: "https://learn.hirevue.com/hubfs/Finalized%20Content/One%20Pagers/HV_2026_Explainability%20Statement.pdf", accessed: 2026-12-26}
   S2: {what: "Greenhouse (sells hiring software), survey of 2,950 job seekers, 1,200 of them in the US, 1 May 2026: US figures", url: "https://www.greenhouse.com/newsroom/63-of-job-seekers-have-faced-an-ai-interview-most-havent-had-a-good-one-yet", accessed: 2026-12-23}
   S3: {what: "Jabarian and Henkel, Voice AI in Firms, version of 10 September 2026: offers to 9.73 percent of people interviewed by an AI and 8.70 percent of those interviewed by a person; people made all decisions", url: "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf", accessed: 2026-12-23}
   S4: {what: "Colorado General Assembly, SB26-189, summary of the act as passed", url: "https://leg.colorado.gov/bills/sb26-189", accessed: 2026-12-23}
@@ -50,7 +50,7 @@ In one American survey this year, [63% of job seekers said that an AI had interv
 
 You sit in front of your own laptop. A question appears, a clock starts, and you talk to a small green light. It feels as if you are being watched.
 
-At one of the biggest suppliers, HireVue, the scoring does not watch at all. It has published a long paper on it, with this line: ["our AI relies only on what is said by the candidate"](S1). Not your face. Not your shirt. Not the bookshelf.
+At one of the biggest suppliers, Hirevue, the scoring does not watch at all. It has published a long paper on it, with this line: ["Hirevue's AI relies exclusively on what candidates say in their interview responses"](S1). Not your face. Not your shirt. Not the bookshelf.
 
 Your speech becomes text, and the text gets marked. Other products may do more, so ask the one that interviews you. A person may still watch the video later, so do wear the shirt.
 
@@ -166,8 +166,8 @@ Do three rounds and stop. If you know it by heart, the person in round two will 
 
 ## Three questions before you press start
 
-1. **Can I try again?** HireVue's 2025 paper (there is a newer one) [recommends unlimited tries, and at least a minute to think](S1). The employer decides, so look for the button.
-2. **Can a person mark it instead?** With HireVue, if you opt out of the AI, [a recruiter marks the same interview](S1). Elsewhere, ask.
+1. **Can I try again?** Hirevue's 2026 paper [recommends three tries, and one minute to think](S1). The year before, it still said unlimited. The employer decides, so look for the button.
+2. **Can a person mark it instead?** With Hirevue, if you opt out of the AI, [a recruiter marks the same interview](S1). Elsewhere, ask.
 3. **What can I find out afterwards?** In Colorado, from 1 January 2027, you can get [a plain description after a decision against you, correct wrong data, and ask for a person to look again](S4), [as far as that is "commercially reasonable"](S6). Elsewhere the rules differ, so ask.
 
 ## The machine is not always the enemy
