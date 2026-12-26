@@ -3,6 +3,7 @@ import { NIGHT, POST, SEVEN, admiral, ask, bets, blanket, cutword, heap, bolt, c
 
 const ALL = ['book', 'phone', 'ward', 'post', 'till', 'files'];
 export default paperhouse({ scenes: {
+  against(s) { const T = theatre(s, 'phone'); room(T, 'phone'); T.lamp('phone', 0); const a = sheet(T, 'letter', '<p>As agreed on the phone with Dr Crake last Thursday, please refund the £85.00 for Duchess’s blood test to my account, 2291&nbsp;5530.</p>', { size: 72, y: -14, rot: -.8 }); a.against('<p style="margin-top:5.5em">Duchess’s blood is normal, told him so. He thinks 85.00 is a lot of money for normal. <br>Dr Crake</p>', 1); },
   phone(s) { const T = theatre(s, 'phone', { hour: 'dawn' }); room(T, 'phone'); T.lamp('phone', 0); receiver(T, 1); crake(T, { x: 1560, y: 950, k: .82, depth: .6 }).turns('head', 3, 1); },
   bets(s) { const T = theatre(s, 'house'); ground(T, 'night'); bets(T).out(0, 0, '0 of 50').out(2, 0, '0 of 50').out(3, 0, '0 of 50').out(4, 0, '0 of 50').out(1, 0, '1 of 50').counts(5, '14 of 50', 0); },
   four(s) { const T = theatre(s, 'house'); harbour(T, { lighthouse: null, moon: [1690, 120], clouds: [] }); fronts(T, [{ name: 'NO RULES', jobs: 7.9, harm: 14, door: 'ajar', left: 6 }, { name: 'A PAGE', jobs: 8, label: '8.0', rules: 8, left: 6 }, { name: 'ONE LINE', jobs: 4.3, rules: 1, left: 9.7 }, { name: 'LOCKS', jobs: 4, label: '4.0', door: 'locked', left: 9.4 }]); },

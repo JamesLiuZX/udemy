@@ -1,5 +1,6 @@
 // One silent moving piece: the light comes round, a letter falls, he goes to it, six drawers of seven, the whole house.
 // node studio/engine/render.mjs episodes/office-keys --scenes bench-move.js --timing build/bench-timing.json --sheet --step 0.25 --out bench-move
+// build/bench-timing.json (build/ is not kept in git): {"fps": 30, "duration": 18.2, "scenes": [{"id": "night", "start": 0, "end": 3.0, "words": [], "cues": {}}, {"id": "post", "start": 3.0, "end": 7.5, "words": [], "cues": {}}, {"id": "files", "start": 7.5, "end": 18.2, "words": [], "cues": {}}]}
 import { paperhouse, theatre, house, room, harbour, beam, caretaker, admiral, patients, rack, falls, envelope, chest, says, sweep } from './world.js';
 
 export default paperhouse({ scenes: {

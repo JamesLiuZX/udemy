@@ -61,3 +61,8 @@
 [data-theme=paperhouse] .ph-log .rings{position:absolute;left:0;right:0;top:-40px;height:120px}
 /* what the little program types: plain and even */
 [data-theme=paperhouse] .ph-text .typed{font:600 .86em/1.3 'IBM Plex Mono';letter-spacing:-.02em;color:#26333a}
+/* the line on a slip where somebody has to sign */
+[data-theme=paperhouse] .a2-sign{position:absolute;left:84px;right:96px;bottom:104px;border-bottom:5px solid #55676b}
+[data-theme=paperhouse] .a2-sign span{position:absolute;left:0;top:14px;font:620 46px/1.2 'Piazzolla';color:#55676b}
+/* a lamp behind words in lines that stand close: it leaves the line above alone */
+[data-theme=paperhouse] .ph-text .stamp mark,[data-theme=paperhouse] .ph-log mark,[data-theme=paperhouse] .ph-text mark.a2{background:radial-gradient(62% 90% at 50% 50%,#fff3c4 0 60%,rgba(255,232,170,.9) 78%,rgba(255,226,150,0) 100%) 50% 62%/100% 68% no-repeat;padding:0 .2em;margin:0 -.2em}

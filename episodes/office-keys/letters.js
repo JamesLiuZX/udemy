@@ -36,7 +36,7 @@ export const TICK = 'M4,56 L26,42 L46,68 L96,2 L118,18 L48,108 Z', CROSS = 'M10,
 /** The size at which a word is as wide as you want. */
 export const fit = (text, w, max = 1e4, o) => Math.min(max, 100 * w / word(text, 100, o).w);
 /** What stands in a cut or painted picture has to be found by the eyes of the machine too: an invisible twin of the words. */
-export const twin = (s, text, x, y, size) => div(`position:absolute;left:${x}px;top:${y}px;font:900 ${size}px/1 Texturina;white-space:nowrap;clip-path:polygon(0 0,0 0,0 0)`, s.world, 'cut-twin', text);
+export const twin = (s, text, x, y, size) => { const e = div(`position:absolute;left:${x}px;top:${y}px;font:900 ${size}px/1 Texturina;white-space:nowrap;clip-path:polygon(0 0,0 0,0 0)`, s.world, 'cut-twin', text); e.dataset.lint = 'off'; return e; };
 
 /** Letters cut through a sheet that covers everything from edge to edge, with the light (or whatever stands) behind it. T.add() does the rest.
     wall(T, { rows: ['14'], cap: 620, x: 960, y: 760, depth: 0, paper: 'deep', light: 1, behind(g, q) {...} }) */

@@ -58,7 +58,8 @@
 //           floor(depth) is the y of its floor. A thing without `space` stands in the space with which the theatre began. space: 'frame' = in front of the camera, whatever the camera does.
 //   DEPTH   in centimetres: 0 the front of the house or of a room, 7 the back wall of a room, 26 to 60 the hills and the lighthouse, 150 the sky; negative = nearer to us. front: true = in front of sheets of paper too.
 //
-//   house(T)                        the house with its six rooms, its roof, its sign. room(T, 'post') adds one room at full size: call both, if the camera goes from one to the other.
+//   house(T)                        the house with its six rooms, its roof, its sign. room(T, 'post') adds one room at full size: call both, if the camera goes from one to the other,
+//                                   and for every open room into which a close view of the house looks (zoom 2 and more): alone, the photograph of the house gets soft there. The doorstep of post room and till is sharp up to 3.
 //   harbour(T, { life: 1.5 })       sky, moon, clouds, hills, lighthouse, sea, quay, and the light of every window on the water. life: how often a second the water moves (0 = it stands).
 //                                   boats: [{ what: 'trawler', x: -430, y: 1030, depth: 1, k: .8, light: 1 }], also 'dinghy' 'rowing' 'buoy'. through: true = only what is far away, for a window.
 //   ground(T, 'night')              plain paper behind a thing that needs quiet. quay(T): a bare stretch of quay, the ground of the last card.
@@ -85,7 +86,7 @@
 //   const a = sheet(T, 'letter' | 'note' | 'tag' | 'page', '<p>...</p>', { size: 66, x, y, rot, k })      a sheet by lamplight, in front of the picture. x, y: how far from the middle. 6 to 9 lines at 64 to 76 px.
 //     a.comes(at, 'below') .goes(at, 'left') .to({ x: -300, k: .8 }, at, .5) .unfolds(at) (a letter opens towards us) .writes(at, 3) (typed, letter by letter; keysOn(T, a) hangs his ring on the label)
 //     a.against('<p>...</p>', at)   held against the lamp: what lies behind it shines through. That is how one looks something up here.
-//     classes inside the text: stamp (the caretaker's navy ink), head, small, typed, mark = a lamp behind these words.
+//     classes inside the text: stamp (the caretaker's navy ink), head, small, typed. <mark>words</mark> = a lamp behind these words; <mark class="a2"> is the flatter one, for lines that stand close.
 //   source(T, '<p>...</p>', 'Name, title, date', { size: 71, at })        something that was published: a torn-out page with its strip
 //   notebook(T, '<p>Monday 18 January 2027, 11:20</p>...', { size: 62 })  the phone log. class "not": what the machine did not find in it
 //   jobcard(T, { alone, ask, never }, { size: 58 })     the card: .writes(0, 'Alone', 2) .stamps(0, at) (an open door), 1 a padlock, 2 a feather
@@ -96,7 +97,8 @@
 //   For your own things: cut(path, [x, y, w, h], { paper: 'pale', lift, seed }).draw(g, x, y, { light, rot }), crook(x, y, w, h) (a rectangle that isn't square), word(text, cap), TICK, CROSS, hole(g, path2d, x, y, k, l).
 //     papers: white pale tissue kraft teal deep dark grey stone night rose, and red yellow blue for the parrot.
 //     piece(g, 'things', 'cup', x, y, { k, rot, light }) is one photographed cut-out by its name, iron(g, 'coin', x, y, { k, light, rot }) one piece of metal ('key-till' 'hook' 'bell' 'ring' 'spike' 'hand' ...), lines(rows, cap) several cut lines.
-//     A value over time: const v = new Track(0); v.to(1, s.at('the words'), .4, 'out'); then v.at(q). twin(s, 'WORDS', x, y, size) puts the invisible copy of cut words under them, so that lint.mjs can find them.
+//     A value over time: const v = new Track(0); v.to(1, s.at('the words'), .4, 'out'); then v.at(q). twin(s, 'WORDS', x, y, size) puts an invisible copy of cut words into the page,
+//     where transcript.mjs finds them for the fact check. All functions here do that by themselves.
 //
 // ------------------------------------------------------------------ THE SIX ROOMS AND WHAT ONE DOES IN THEM                  (props.js, office.js)
 //   post    rack(T, { show: [1, 2, 3] }) or { show: { 5: 'the laundry' } }: fourteen envelopes (POST), a lamp behind them. .away(7, at). falls(T, 13, 'one letter') through the slot into the basket.
