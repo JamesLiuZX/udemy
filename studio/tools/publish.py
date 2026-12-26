@@ -4,7 +4,7 @@
     python3 studio/tools/publish.py episodes/<slug> [more]     writes build/upload.md: titles, description, chapters, pinned comment, what to tick on YouTube
     from publish import opening, closing, slots                article.py uses these for the lines at the start and the end of an article
 
-What a film promises "under this video" is in its front matter too: copy: {title, text} for words to paste, files: "what is in the zip" for a download (its address: files_page in channel.yaml).
+What a film promises "under this video" is in its front matter too: copy: {title, text} for words to paste, files: "what is in the zip" for a download (its address: the film's own page on our website, or files_page in channel.yaml while the website has no address).
 A film's chapters are in its script's front matter:   chapters: {coin: "A coin that made 44%", rule: "Fifty accounts"}   (scene id: title; the first must start at 0:00)
 """
 from __future__ import annotations
@@ -18,6 +18,9 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 CHANNEL = yaml.safe_load((ROOT / "studio/channel.yaml").read_text(encoding="utf-8"))
 SLOT = re.compile(r"\[INSTRUCTOR-INPUT[^\]]*\]")
+ADDRESS = str(yaml.safe_load((ROOT / "studio/site/site.yaml").read_text(encoding="utf-8")).get("address") or "").rstrip("/")      # our own website, once it stands somewhere: files and sources are there then
+for k, p in (("files_page", "files.html"), ("sources_page", "index.html")):
+    if ADDRESS and SLOT.search(str(CHANNEL.get(k, ""))): CHANNEL[k] = f"{ADDRESS}/{p}"
 LANES = {"money": "money", "investing": "money", "crypto": "crypto", "career": "career"}
 INDEPENDENT = "Independent: not made, sponsored or approved by any company named here."
 
@@ -87,8 +90,9 @@ def describe(d: Path):
     elif not short_one: problems.append("no chapters: add chapters: {scene: title} to the front matter")
     fill = lambda s: tidy(s.format(licences=CHANNEL["licences"], checked=checked(meta)))
     src = "\n".join(f"{i}. {v['what']}" + (f"\n   {v['url']}" if v.get("url") else "") for i, v in enumerate((meta.get("sources") or {}).values(), 1))
+    page = f"{ADDRESS}/films/{d.name}/index.html" if ADDRESS and d.parent.name == "episodes" and not short_one else ""
     copy = meta.get("copy") or {}      # words that the film shows and people want to paste: copy: {title: ..., text: ...}
-    desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", f"FILES\n{str(meta['files']).strip()}\n{CHANNEL['files_page']}" if meta.get("files") else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src if src else "",
+    desc = "\n\n".join(x for x in [meta.get("promise", ""), f"{copy['title'].upper()}\n{str(copy['text']).strip()}" if copy else "", f"FILES\n{str(meta['files']).strip()}\n{page or CHANNEL['files_page']}" if meta.get("files") else "", "HOW THIS WAS MADE\n" + made, "INTERESTS\n" + CHANNEL["interests"][k], "WHAT THIS IS\n" + "\n".join(fill(b) for _, b in what), "CHAPTERS\n" + "\n".join(f"{stamp(a)} {b}" for a, b in ch) if ch else "", "SOURCES\n" + src + (f"\nOur own tests, with every answer: {page}" if page and any("lab/" in str(v.get("where", "")) for v in (meta.get("sources") or {}).values()) else "") if src else "",
                                    f"CORRECTIONS\nNone so far. Found one? {CHANNEL['contact']}", INDEPENDENT + " Product names belong to their owners. We use them only to say which product we mean.", "I never message viewers first, I have no trading group, and I never sell a coin. Anybody who says so is not me." if k in ("money", "crypto") else ""] if x)
     pinned = ("Two things. I never message anybody first, and I don't sell signals, coins or places in a group: anybody who does is not me. And I don't answer questions about your own money here, because I don't know you. General questions are welcome."
               if k in ("money", "crypto") else str(meta.get("pinned") or "Every source is in the description. If you find a mistake, tell us: we correct in public and say what changed."))

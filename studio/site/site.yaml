@@ -1,0 +1,45 @@
+# The website for the receipts: what is on it, and what stays off. studio/tools/site.py builds it from this repository, with one command.
+#
+#   may_go_up   the switch. Only James turns it. While it is false, --public refuses, and there is only the private preview.
+#   address     where the site stands, once it stands somewhere. From then on publish.py fills "files_page" and "sources_page" by itself.
+#   hold        tests that belong to pieces which need clearance. They stay off the public site until this list lets them go.
+#   groups      the order of the tests on the front page. A test that is in no group stands under "New", so that nothing gets lost.
+
+name: Tested on a Tuesday          # working name: docs/24-season-one.md, section 7
+line: We run the test. You get the receipt.
+address: ""
+may_go_up: false
+first: quiz-maker                  # the bar that is read out when the page opens
+
+films: [ai-interview, learn-with-ai, tell-your-boss, one-monday, write-like-you, office-keys, your-week, fifty-coins, two-doors, apple-register]     # the order on the page
+
+hold: [coin-flips, portfolio-check, look-inside]
+
+groups:
+  - { title: One more sentence,          about: "What changes when you add a line to your request?",        tests: [office, one-line, short, hard-replies, stairs, numbers-first, tuesday] }
+  - { title: Long papers and loose notes, about: "What gets lost, and what gets made up on the way?",        tests: [missing-page, clash, forty-pages, who-said-yes, today, old-file, bad-news, second-pass, one-page] }
+  - { title: Finding mistakes,           about: "Yours, and its own.",                                      tests: [planted-errors, own-mistake, no-reason, long-list, boss] }
+  - { title: Telling you what you want to hear, about: "Does the answer follow the way you ask?",           tests: [agreement, spring-fair] }
+  - { title: Learning,                   about: "Does it teach you, or think for you?",                     tests: [ask-me, tutor-card, flash-cards, quiz-maker] }
+  - { title: Being judged,               about: "By a machine, on what you say about your own work.",       tests: [interview, interview-help, tell-the-boss] }
+  - { title: Letting it work alone,      about: "",                                                         tests: [office-keys] }
+  - { title: In your own words,          about: "",                                                         tests: [own-voice, tells] }
+  - { title: A whole job,                about: "",                                                         tests: [one-week] }
+  - { title: Money,                      about: "",                                                         tests: [coin-flips, portfolio-check, look-inside] }
+
+# What people can take away: file (from the root of the repository), what it is, and the piece it belongs to.
+files:
+  - { file: episodes/one-monday/files/one-monday-files.zip, what: "The four papers of Tolliver Tents, every request word for word, and the card to print", piece: episodes/one-monday }
+  - { file: episodes/one-monday/files/the-card.pdf,         what: "The card: four lines to copy, one page",                                             piece: episodes/one-monday }
+  - { file: articles/ten-sentences/first-aid-for-ai-answers.pdf, what: "First aid for AI answers: ten sentences on one page to print",                   piece: articles/ten-sentences }
+
+# After something is out: { date: 2027-01-20, piece: articles/<slug>, was: "...", now: "..." }. Newest first. Nothing is ever taken off this list.
+corrections: []
+
+# Our own mistakes that we found before anything was out. Each stands in the results of its test.
+found_before:
+  - { test: office,       text: "Two messages said \"today\" and \"this evening\". They had been sent on Sunday, and it was Monday. Our answer sheet had it wrong, so answers that made the same mistake got full marks. We left the marks as they were, said so, and gave the word \"today\" a test of its own." }
+  - { test: one-line,     text: "One of our two jobs had a deadline in it that had already passed. 84 answers do not count because of that. They are still in the file." }
+  - { test: no-reason,    text: "Our plan called a good guess \"the true reason\". That is the very mistake which this test is about." }
+  - { test: forty-pages,  text: "Our own list of twelve decisions had a yes in it that nobody had said. The AI found that, not we." }
+  - { test: second-pass,  text: "The markers took the name of our invented company for something made up, because we had not shown them the message in which it stands. Eleven marks were wrong, and stay in the file as they are." }

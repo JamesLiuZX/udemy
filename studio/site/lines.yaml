@@ -1,0 +1,39 @@
+# The sentences that we tested, for the page "Sentences to copy". Every count is from the results of the test beside it, and from the article articles/ten-sentences.
+# bad: [how many went wrong before, after], of: how many answers (or lines). cost: what the sentence takes away. verified is James's signature, as everywhere.
+verified: false
+works:
+  - { test: office, when: "It wrote under the list what you had kept out of it", bad: [40, 0], of: 40,
+      line: "Write only the text that I can send: nothing before it, nothing after it.",
+      what: "answers that mention the private matter underneath", cost: "It also cuts off the useful doubts at the end. Read those first, then ask for the clean text." }
+  - { test: forty-pages, when: "It gave the biggest job to somebody whom nobody had asked", bad: [15, 0], of: 20,
+      line: "For every decision, quote the words in which somebody agreed. If nobody did, put it under Not decided.",
+      what: "lists in which Kofi has the job", cost: "For transcripts only. With your own notes, even the real decisions land under Not decided. And say who may decide alone." }
+  - { test: today, when: "It thought that \"today\" was today", bad: [40, 5], of: 40,
+      line: "Give every deadline as a real date and time, worked out from when the message was sent.",
+      what: "answers with an old deadline as if it were still open", cost: "Answers that are about 15 per cent longer." }
+  - { test: one-line, when: "It came to the point too late", bad: [20, 1], of: 20,
+      line: "He has to choose something. Work out what he must choose and by when, and put that first, straight after a short apology.",
+      what: "letters without the choice and the date in the first three sentences", cost: "The letter gets hardly any shorter. For that, name a number of words." }
+  - { test: second-pass, when: "It improved lines that were fine", bad: [53, 0], of: 162,
+      line: "Put them in, and change nothing else.",
+      what: "old lines that came back in other words", cost: "The order may still move, and in 2 of 20 lists an open question was gone without a word." }
+  - { test: hard-replies, when: "It promised a Wednesday that nobody had named", bad: [20, 0], of: 20,
+      line: "If you need a day that is not in my notes, write [day].",
+      what: "letters with a day that nobody had named", cost: "Not for every letter. In 7 of 40 other replies it brought in a promise that had not been there." }
+  - { test: no-reason, when: "It knew why, and the file didn't", bad: [19, 0], of: 20,
+      line: "If the file does not say why, write that it does not, and list what I would have to look up.",
+      what: "answers that name a cause and do not say that the file cannot show it", cost: "None that we saw. With a reason in the file it still gives the reason, 20 of 20." }
+  - { test: missing-page, when: "It read eight pages, and there were nine", bad: [20, 0], of: 20,
+      line: "First tell me if anything is missing from what I gave you.",
+      what: "answers that give the date first and the warning later", cost: "It needs a trace to go by. Our lease said \"page 8 of 9\" at the foot." }
+  - { test: flash-cards, when: "It taught your own mistakes back to you", bad: [8, 0], of: 40,
+      line: "First tell me what in my notes is wrong.",
+      what: "sets of cards with one of our three mistakes on them", cost: "Good for what the whole world knows. It cannot see that your price list is out of date." }
+  - { test: ask-me, when: "It did the thinking for you", bad: [40, 0], of: 40,
+      line: "Don't tell me. Ask me one question at a time. My first guess: ...",
+      what: "answers that give everything away at once", cost: "Some time, and a little pride. Put in a real guess, even a bad one." }
+does_not:
+  - { test: short, line: "No more than eight sentences in all.", text: "It obeyed, 15 of 15, and wrote longer sentences: 147 words instead of 154. A number of words works." }
+  - { test: tuesday, line: "Put the messages in the order of their deadlines.", text: "The earliest deadline of all is the one that you've already missed. In 19 of 20 lists it stood at the top, above the one that was due at noon." }
+  - { test: stairs, line: "No more than 120 words, and no more than four numbers.", text: "Kept in all 80 reports. It threw out the number that mattered most, how far bookings had fallen: from 16 of 20 reports to none." }
+all_at_once: { test: one-line, before: 19, after: 9, of: 20, text: "We put six good lines into one request. The project was heading over its budget. Asked plainly, 19 of 20 texts said so. With all six lines, 9 of 20. So add one, for the one thing that you would otherwise put right by hand." }

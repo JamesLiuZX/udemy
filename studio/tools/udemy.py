@@ -22,7 +22,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-CHANNEL = yaml.safe_load((ROOT / "studio/channel.yaml").read_text(encoding="utf-8")) or {}
+sys.path.insert(0, str(ROOT / "studio/tools")); from publish import CHANNEL      # studio/channel.yaml, with the addresses of our own website once it has one
 AI = "This course contains the use of artificial intelligence."
 SLOT = re.compile(r"\[(?:INSTRUCTOR-INPUT|SCREENSHOT-NEEDED)[^\]]*\]")
 esc = html.escape
