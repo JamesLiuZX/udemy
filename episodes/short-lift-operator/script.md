@@ -33,7 +33,7 @@ But it all hung on moving the car. [pause 0.25] Nobody pays you to ride up and d
 
 ## secretary {lead: 0.1, tail: 0.35}
 Now the secretary, in the same book. Thirteen things, and you'll find twelve of them on the list today. [pause 0.2] The one that went was shorthand, and it even gave the job its other name. [pause 0.3] The job's still here.
-> see: thirteen cloths on another button. One is unpicked, "shorthand", and the name tape "secretarial stenographer" comes off with it. The other twelve hang on and don't move.
+> see: thirteen cloths on another button (small: Two jobs that we picked ourselves. A story, and no statistics). One is unpicked, "shorthand", and the name tape "secretarial stenographer" comes off with it. The other twelve hang on and don't move.
 > sound: one seam ripper. Then nothing.
 > source: S11, L5
 

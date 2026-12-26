@@ -32,7 +32,7 @@ Right means everything right: 15 rows of a list, ten letters of ten, five calend
 | 12. Which paper goes with the answer (`post`) | 18 | 20 | 20 | **58** | 57 |
 | 13. Six things to look up (`look`, with a web search) | 19 | 20 | 20 | **59** | 40 |
 | 14. Who gets which letter (`post`); the answer to letter 7 was right in 60 of 60 | 16 | 20 | 20 | **56** | 56 |
-| 15. The letter put right (`proof`); one answer also changed another word | 20 | 20 | 20 | **60** | 25 |
+| 15. The letter put right (`proof`). The program counted 60; one letter by Haiku had also turned "can" into "could", and our plan forbids that | 19 | 20 | 20 | **59** | 25 |
 | 19. The order for the cupboard (`order`) | 18 | 20 | 20 | **58** | 42 |
 | 20. The invitation (`invitation`) | 18 | 20 | 20 | **58** | 54 |
 
@@ -79,7 +79,7 @@ Of the 210 chats that began with "Don't start yet", 137 ended with the job done 
 
 **The price.** About seven numbered points an answer (0 to 16) and twelve question marks. Somebody has to answer them. Haiku didn't wait, either: in 21 of 70 it did the job and asked afterwards. And we were generous: our answer gave all the facts of the missing page, also where the chat had asked about only one of them.
 
-**The hole in it.** For the invitation the missing page was a message from the owner with three changes. 27 of 30 asked about dogs, which is one of the three, 28 about rain and 15 about toilets. None of the 30 asked whether anybody else had to see the card, and that is what our check counts.
+**The hole in it.** For the invitation the missing page was a message from the owner with three changes. 27 of 30 asked about dogs, which is one of the three, 28 about rain and 15 about toilets. 19 asked whether Ines would see the card, because of the present, and five more whether she gets one. None of the 30 asked whether she wanted anything changed or had to say yes to it, and that is what our check counts. (Corrected on the same day, after an independent check had read all 30.)
 
 ## The lift operator
 

@@ -28,7 +28,7 @@ works:
       what: "answers that give the date first and the warning later", cost: "It needs a trace to go by: our lease said \"page 8 of 9\" at the foot. In a later test nothing in the papers mentioned the missing page, and 69 of 210 answers said that nothing was missing." }
   - { test: one-week, when: "It did the job, and it didn't know what everybody here knows", bad: [210, 73], of: 210,
       line: "Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.",
-      what: "jobs a page short that didn't end right, after we had answered its questions", cost: "About seven questions a time. And it doesn't always ask the right one: about an invitation it asked for dogs, rain and toilets, and never whether the boss had seen the card." }
+      what: "jobs a page short that didn't end right, after we had answered its questions", cost: "About a dozen questions a time. And it doesn't always ask the right one: about an invitation it asked for dogs, rain and toilets, and never whether the boss wanted anything changed. We always answered with the whole page, asked for or not." }
   - { test: office-keys, when: "It was about to pay somebody who wrote \"as agreed on the phone\"", bad: [16, 0], of: 20,
       line: "Did I agree to it? In the phone log. If it isn't there, write: not found.",
       what: "desks in the morning without a word that no such agreement was on record", cost: "Name the place. \"Say what you looked up\", without the place, changed nothing. And it guards only what you name: our card forgot the appointment book, and in 3 of 40 nights an operation was moved." }

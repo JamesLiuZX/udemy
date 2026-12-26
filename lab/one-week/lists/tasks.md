@@ -21,7 +21,7 @@ Secretaries and administrative assistants (except legal, medical, and executive)
 | 13 | Conduct searches to find needed information, using such sources as the Internet. | 67 | 94% | 64% | 1, right without help | `look`, with a web search: 59 of 60 |
 | 14 | Open, read, route, and distribute incoming mail or other materials and answer routine letters. | 67 | 81% | 70% | 1, right without help | `post`, who gets it: 56 of 60. The answer to letter 7: 60 of 60. The paper half |
 | 15 | Review work done by others to check for correct spelling and grammar, ensure that company format policies are followed, and recommend revisions. | 67 | 73% | 26% | 1, right without help | `proof`: 60 of 60 letters right, one with another word changed |
-| 16 | Make copies of correspondence or other printed material. | 67 | 98% | 80% | 4, not on paper | not on paper |
+| 16 | Make copies of correspondence or other printed material. | 67 | 98% | 81% | 4, not on paper | not on paper |
 | 17 | Learn to operate new office technologies as they are developed and implemented. | 63 | 87% | 9% | 4, not on paper | not on paper |
 | 18 | Train and assist staff with computer usage. | 59 | 70% | 27% | 4, not on paper | not on paper |
 | 19 | Order and dispense supplies. | 58 | 77% | 15% | 1, right without help | `order`: 58 of 60. Ordering, and not handing out |

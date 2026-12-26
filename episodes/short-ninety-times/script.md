@@ -13,7 +13,7 @@ copy:
   text: "Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."
 sources:
   L2: {what: "Our own test one-week, 26 December 2026: one order for a stationery cupboard, worked out by Claude without the note that hangs on the cupboard door. 90 of 90 answers wrote the same order for 79.40, and every sum in it is right. With the note it is another order, for 130.30", note: "Haiku 5.5, Sonnet 5.6 and Opus 5.6, 30 answers each, in three versions of the request. The firm, the cupboard and the note are invented", where: "lab/one-week/RESULTS.md and runs.jsonl", accessed: 2026-12-26}
-  L3: {what: "The same order with 'Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.': 30 of 30 asked what had changed, and after our answers 29 of 30 orders were right", note: "Over seven jobs with a page missing: 150 of 210 chats asked about the right page, and after our answers 137 of 210 were right. About seven questions a time", where: "lab/one-week/RESULTS.md, answered.json", accessed: 2026-12-26}
+  L3: {what: "The same order with 'Don't start yet. What would somebody who works here know that isn't in these papers? Ask me.': 30 of 30 asked what had changed, and after our answers 29 of 30 orders were right", note: "Over seven jobs with a page missing: 150 of 210 chats asked about the right page, and after our answers 137 of 210 were right. About a dozen questions a time. Our answer was always the whole note, asked for or not; only 9 of the 30 had asked about the parcel", where: "lab/one-week/RESULTS.md, answered.json", accessed: 2026-12-26}
 ---
 
 ## ninety {lead: 0.1, tail: 0.35}
@@ -41,7 +41,7 @@ Asking again won't show you that. It only makes you sure. [pause 0.3] What helpe
 > source: L3
 
 ## loop {lead: 0.1, tail: 0.5}
-All thirty asked what had changed. We told them, and twenty-nine orders came back right. [pause 0.35] A hundred and thirty pounds thirty.
+All thirty asked what had changed. We gave them the whole note, and twenty-nine orders came back right. [pause 0.35] A hundred and thirty pounds thirty.
 > see: thirty buttons turn over, twenty-nine blue and one red. The note is back on its pin, and the new total stands in cross stitch in the place of the old one: 130.30. The frame is built like the first one.
 > sound: buttons turning, one after another. The tin, closed.
 > source: L3
