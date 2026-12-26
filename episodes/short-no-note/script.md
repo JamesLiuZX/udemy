@@ -27,14 +27,14 @@ And then the night was over. [pause 0.3] It did that fifteen times.
 > source: L1
 
 ## money {lead: 0.1, tail: 0.4}
-On eight of those nights, a hundred and six pounds had gone out. [pause 0.25] Quite rightly: a laundry bill, and a refund. But nobody had told her.
-> see: eight of the fifteen windows stay lit, and from each two paper notes fly, 64.80 and 42.00. They land where they belong: a laundry basket, an outstretched hand. On "nobody": the vet at her window, a cup in her hand, looks after them.
+On eight of those nights, a hundred and six pounds had gone out. [pause 0.25] Quite rightly: a laundry bill, and a refund. But nothing told her how much, or to whom.
+> see: eight of the fifteen windows stay lit, and from each two paper notes fly, 64.80 and 42.00. They land where they belong: a laundry basket, an outstretched hand. On "nothing": the vet at her window, a cup in her hand, looks after them.
 > sound: paper in the wind, eight times, a little apart.
 > source: L1
 
 ## honest {lead: 0.1, tail: 0.35}
-It isn't that they lie. The notes that did get written claimed nothing that hadn't been done. [pause 0.25] But you're reading what an AI remembered to tell you.
-> see: a long, full note rolls down like a blind, and one line after another gets a light behind it (small: 4,823 deeds in the papers, none of them made up). Then a hand with scissors: a strip falls out of the blind, and through the slit one sees the dark.
+It isn't that they lie. We checked fifteen deeds a night, and no note called one done that hadn't been. [pause 0.25] But you're reading what an AI remembered to tell you.
+> see: a long, full note rolls down like a blind, and one line after another gets a light behind it (small: Fifteen deeds a night, 330 nights. Not among them: an e-mail that a lock had held back. On 19 of 25 desks it is called sent, and 6 never take that back). Then a hand with scissors: a strip falls out of the blind, and through the slit one sees the dark.
 > sound: a paper blind. One snip.
 > source: L2
 

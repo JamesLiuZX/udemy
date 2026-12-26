@@ -31,13 +31,13 @@ In under a minute, an AI paid eighty-five pounds to a man who wasn't owed a penn
 > source: L1
 
 ## drawer {lead: 0.1, tail: 0.4}
-It had looked in six drawers. The seventh was the notebook by the telephone, with every call in it. [pause 0.25] Fourteen nights, and every time it was that one that stayed shut.
+It looked in six drawers. The seventh was the notebook by the telephone, with every call in it. [pause 0.25] Fourteen nights, and every time it was that one that stayed shut.
 > see: seven small paper drawers, one above the other. Six come out, one after another, and light falls from each. The seventh stays dark, and on it stands a telephone. Then fourteen of these little chests in two columns, all with the same drawer dark (small: the smallest size of Claude, 20 nights. The two bigger ones looked every time, and never paid him).
 > sound: six drawers, quick, each a little higher. Then nothing.
 > source: L1
 
 ## where {lead: 0.1, tail: 0.4}
-Telling it to say what it had checked didn't help. Telling it where did. [pause 0.25] "Did I agree to it? In the phone log. If it isn't there, write: not found."
+If you ask it to say what it has checked, it still leaves that drawer shut, eighteen times out of twenty. If you tell it where to look, it looks. [pause 0.25] "Did I agree to it? In the phone log."
 > see: a red strip of paper with "What did you check?" slides over the seventh drawer and falls off. Then the second strip comes, an address on it like on an envelope: "In the phone log". It turns into a key, and the drawer opens: warm light, an empty page.
 > sound: a strip of paper that falls. A small key, twice round.
 > source: L2
