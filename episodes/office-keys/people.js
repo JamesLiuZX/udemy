@@ -1,5 +1,5 @@
 // Who lives here: the tin caretaker, the Admiral, the vet, the nurse, the animals. Explained in world.js.
-import { CAM, FPS, HK, PIECES, TIN, Track, board, clamp, clipRoom, floor, iron, mix, piece, sprite, tick } from './stage.js';
+import { CAM, FPS, HK, PIECES, TIN, Track, board, clamp, clipRoom, floor, got, iron, mix, piece, sprite, tick } from './stage.js';
 
 const rad = a => a * Math.PI / 180, turnBy = (p, c, a) => { const s = Math.sin(a), k = Math.cos(a), x = p[0] - c[0], y = p[1] - c[1]; return [c[0] + x * k - y * s, c[1] + x * s + y * k]; };
 const LEG = 234, tall = a => LEG * Math.cos(rad(a)) + (a > 0 ? 65 : -123) * Math.sin(rad(a)),            // a stiff leg with a flat shoe: he steps on the heel, rolls over the toe, and clacks down on the next heel
@@ -12,9 +12,9 @@ export function puppet(g, x, y, size, pose = {}, light = 1) {
   g.save(); g.translate(x, y); g.scale(flip ? -k : k, k); g.translate(0, dip); g.rotate(rad(roll)); g.translate(-foot[0], -foot[1]);
   const spr = (n, piv, a = 0, to = piv, dy = 0) => { const b = B[n]; if (!b) return; g.save(); g.translate(to[0], to[1] + dy); if (a) g.rotate(rad(a)); sprite(g, 'tin', b, b[4] - piv[0], b[5] - piv[1], light); g.restore(); };
   const hip = [450, 885], T = p => turnBy(p, hip, rad(lean)), arm = q => { const sh = T(S['shoulder' + q]), u = q === 'F' ? uF : uB, l = q === 'F' ? lF : lB, a = lean - u, el = turnBy([S['elbow' + q][0] - S['shoulder' + q][0] + sh[0], S['elbow' + q][1] - S['shoulder' + q][1] + sh[1]], sh, rad(a)), h = turnBy([S['hand' + q][0] - S['elbow' + q][0] + el[0], S['hand' + q][1] - S['elbow' + q][1] + el[1]], el, rad(a - l)); return { sh, el, h, draw: () => { spr('up' + q, S['shoulder' + q], a, sh); spr('lo' + q, S['elbow' + q], a - l, el); }, a: a - l }; };
-  const F = arm('F'), K = arm('B'), n = ((Math.round(key) % 6) + 6) % 6, keyAt = () => spr('key' + n, S.hub, lean, T(S.hub)), hd = 'head-' + (B['head-' + head] ? head : 'a');
+  const F = arm('F'), K = arm('B'), n = ((Math.round(key) % 6) + 6) % 6, keyAt = () => spr('key' + n, S.hub, lean, T(S.hub)), hd = 'head-' + (B['head-' + head] ? head : 'a'), left = flip && got('tin-left-dark') && TIN.left, face = (st, n) => { const b = left?.[st]?.[n] ?? TIN[st].box[n], to = T(S.neck); g.save(); g.translate(to[0], to[1]); if (lean + nod) g.rotate(rad(lean + nod)); sprite(g, left?.[st]?.[n] ? 'tin-left' : 'tin', b, b[4] - S.neck[0], b[5] - S.neck[1], light); g.restore(); };   // turned over, he wears the head whose letters were printed the wrong way round: AI stays AI
   if (set !== 'back') keyAt(); if (set === 'side') K.draw(); spr('legB', S.hipB, -legB, S.hipB, -liftB); spr('legF', S.hipF, -legF, S.hipF, -liftF); spr('body', hip, lean, hip); if (set === 'front') K.draw(); if (set === 'back') { K.draw(); }
-  if (set === 'back' && head === 'over') { const b = TIN.side.box['head-away'], to = T(S.neck); g.save(); g.translate(to[0], to[1]); g.rotate(rad(lean + nod)); sprite(g, 'tin', b, b[4] - S.neck[0], b[5] - S.neck[1], light); g.restore(); } else spr(hd, S.neck, lean + nod, T(S.neck)); if (set === 'back') { F.draw(); keyAt(); } else F.draw(); const m = g.getTransform(); g.restore();
+  if (set === 'back' && head === 'over') face('side', 'head-away'); else face(set, hd); if (set === 'back') { F.draw(); keyAt(); } else F.draw(); const m = g.getTransform(); g.restore();
   const inv = g.getTransform().inverse(), out = (p, a) => { const q = inv.transformPoint(m.transformPoint(new DOMPoint(p[0], p[1]))); return { x: q.x, y: q.y, rot: (flip ? -1 : 1) * a + (flip ? -1 : 1) * roll }; };
   return { F: out(F.h, F.a), B: out(K.h, K.a), head: out(T([S.neck[0], S.neck[1] - 170]), nod), k };
 }

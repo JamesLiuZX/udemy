@@ -47,7 +47,7 @@ export class Theatre {
     this.morning = new Track(o.hour === 'dawn' ? 1 : 0); const [x, y, z] = this.view(view); this.cx = new Track(x); this.cy = new Track(y); this.cz = new Track(z); s.onFrame(t => this.frame(t));
   }
   canvas() { const c = board(W, H); c.style.cssText = 'position:absolute;left:0;top:0'; this.s.world.appendChild(c); return c; }
-  need(...names) { for (const n of names.flat()) this.s.load(pic(n).catch(e => this.s.fail(String(e)))); return this; }
+  need(...names) { names = names.flat(); if (names.includes('tin-dark')) names.push('tin-left-dark', 'tin-left-lit'); for (const n of names) this.s.load(pic(n).catch(e => this.s.fail(String(e)))); return this; }
 
   // -------------------------------------------------- the camera: along, straight in, straight out
   /** 'house' | 'harbour' | 'till' (a room, as large as the frame) | { room, x, y, zoom } | { x, y, zoom }  ->  [x, y, z] in the space of the house */

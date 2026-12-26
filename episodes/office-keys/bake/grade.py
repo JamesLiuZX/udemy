@@ -102,7 +102,17 @@ def do_tin(q=88, m=2.6, l=2.7):
         pos.append((x, y)); x += w + 2; row = max(row, h)
     HH = y + row; big = [np.zeros((HH, WW, 4), np.float32) for _ in (0, 1)]
     for (sn, k, X, Y, a, b), (x, y) in zip(items, pos): h, w = a.shape[:2]; S[sn]['box'][k] = [x, y, w, h, int(X), int(Y)]; big[0][y:y + h, x:x + w] = a; big[1][y:y + h, x:x + w] = b
-    A = big[0][..., 3].clip(0, 1); D = np.maximum(A, .02)[..., None]; out('tin-dark', curve(big[0][..., :3] / D * m), A, q - 4); out('tin-lit', curve((big[0][..., :3] * m * .55 + warm(big[1][..., :3], .9) * l) / D), A, q); f = os.path.join(ASSETS, 'tin.json'); S.update({k: v for k, v in (json.load(open(f)) if os.path.exists(f) else {}).items() if k == 'macro'}); json.dump(S, open(f, 'w'), separators=(',', ':'))
+    A = big[0][..., 3].clip(0, 1); D = np.maximum(A, .02)[..., None]; out('tin-dark', curve(big[0][..., :3] / D * m), A, q - 4); out('tin-lit', curve((big[0][..., :3] * m * .55 + warm(big[1][..., :3], .9) * l) / D), A, q); f = os.path.join(ASSETS, 'tin.json'); S.update({k: v for k, v in (json.load(open(f)) if os.path.exists(f) else {}).items() if k in ('macro', 'left')}); json.dump(S, open(f, 'w'), separators=(',', ':'))
+def do_left(q=88, m=2.6, l=2.7):
+    """His heads for looking to the left (tin.py left): one small sheet of their own, tin-left-*.webp, and the key `left` in tin.json."""
+    import json; T = f'{TMP}/tin'; f = os.path.join(ASSETS, 'tin.json'); S = json.load(open(f)); S['left'] = {}; items = []; x = 0
+    for sn in ('side', 'front'):
+        for k, (X, Y, w, h) in json.load(open(f'{T}/parts-left-{sn}.json'))[sn]['sprites'].items():
+            a, b = (np.load(f'{T}/left-{sn}-{k}-{g}.npy').astype(np.float32) for g in ('moon', 'lamp')); ys, xs = np.where(a[..., 3].clip(0, 1) > .01); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+            items.append((a[y0:y1, x0:x1], b[y0:y1, x0:x1], x)); S['left'].setdefault(sn, {})[k] = [x, 0, int(x1 - x0), int(y1 - y0), int(X + x0), int(Y + y0)]; x += int(x1 - x0) + 2
+    big = [np.zeros((max(i[0].shape[0] for i in items), x, 4), np.float32) for _ in (0, 1)]
+    for a, b, at in items: big[0][:a.shape[0], at:at + a.shape[1]] = a; big[1][:a.shape[0], at:at + a.shape[1]] = b
+    A = big[0][..., 3].clip(0, 1); D = np.maximum(A, .02)[..., None]; out('tin-left-dark', curve(big[0][..., :3] / D * m), A, q - 4); out('tin-left-lit', curve((big[0][..., :3] * m * .55 + warm(big[1][..., :3], .9) * l) / D), A, q); json.dump(S, open(f, 'w'), separators=(',', ':'))
 def do_macro(q=84, m=2.6, l=2.7):
     """The face and the padlock from very near."""
     import json; f = os.path.join(ASSETS, 'tin.json'); J = json.load(open(f)); J['macro'] = {}
@@ -116,4 +126,4 @@ def do_macro(q=84, m=2.6, l=2.7):
 
 if __name__ == '__main__' and sys.argv[1] == 'export':
     for w in sys.argv[2].split(','):
-        k, _, v = w.partition(':'); {'rooms': lambda: do_rooms(v.split('+') if v else ('post', 'book', 'till', 'files', 'phone', 'ward', 'leaf', 'front')), 'house': do_house, 'step': do_step, 'behind': do_behind, 'sheets': lambda: do_sheets(v.split('+')) if v else do_sheets(), 'plates': lambda: do_plates(v.split('+')), 'tin': do_tin, 'macro': do_macro}[k]()
+        k, _, v = w.partition(':'); {'rooms': lambda: do_rooms(v.split('+') if v else ('post', 'book', 'till', 'files', 'phone', 'ward', 'leaf', 'front')), 'house': do_house, 'step': do_step, 'behind': do_behind, 'sheets': lambda: do_sheets(v.split('+')) if v else do_sheets(), 'plates': lambda: do_plates(v.split('+')), 'tin': do_tin, 'left': do_left, 'macro': do_macro}[k]()

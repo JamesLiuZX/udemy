@@ -1,6 +1,7 @@
 """The caretaker: a clockwork toy of printed tin, built in Blender, taken apart and photographed piece by piece.
 
     python tin.py parts [samples 32]     every piece alone, in one coordinate system (1 unit = 100 px, the toy is ten units high)  ->  $BAKE_TMP/tin/<piece>-<moon|lamp>.npy
+    python tin.py left [samples 32]      the heads once more, the letters on the cap the wrong way round: the film turns him over when he looks to the left, and then they are right
     python tin.py whole <yaw> <file>     the whole toy, to look at
 What is printed on the tin is drawn here too (prints()): two colours and bone, and the plates don't quite meet.
 """
@@ -39,7 +40,8 @@ class Pen:
     def line(s, pts, w): s.shape(line(pts, w, 1, 1))
     def dot(s, x, y, r, ry=None): s.shape(disc(x, y, r, ry, 40))
 
-def prints():
+def prints(left=False):
+    """left: the letters on the cap are printed the wrong way round, for the heads that the film turns over when he looks to the left."""
     out = {}; MIS = (2.2, -1.6)                                                     # the second colour sits a little to the right and too high
     # the coat: 1200 px round, 460 high. The front is at 600.
     p = Plate(1200, 460, NAVY, 3)
@@ -65,7 +67,7 @@ def prints():
         for s in (-1, 1):
             q.line([(500 + s * 214, 128), (500 + s * 232, 142), (500 + s * 228, 170), (500 + s * 214, 182)], 5)
     p.ink(NAVY, face, MIS); p.ink((250, 246, 234), lambda q: [q.dot(500 + s * 54 + 9, 142, 3.8) for s in (-1, 1)]); p.wear(46, (298,), 5); out['head'] = p.image('head')
-    p = Plate(1000, 120, NAVY, 6); p.ink(BONE, lambda q: [q.shape(rect(0, 78, 1000, 9)), q.shape(rect(0, 100, 1000, 5))], MIS); p.ink(OCHRE, lambda q: q.shape(P('M424,18 L576,16 L582,72 L500,114 L418,74 Z')), MIS); p.ink(NAVY, lambda q: [q.line([(448, 82), (476, 30), (504, 82)], 10), q.line([(458, 64), (494, 64)], 8), q.line([(538, 30), (539, 83)], 13)]); p.wear(60, (2, 118), 6); out['cap'] = p.image('cap')
+    p = Plate(1000, 120, NAVY, 6); p.ink(BONE, lambda q: [q.shape(rect(0, 78, 1000, 9)), q.shape(rect(0, 100, 1000, 5))], MIS); p.ink(OCHRE, lambda q: q.shape(P('M424,18 L576,16 L582,72 L500,114 L418,74 Z')), MIS); cx = (lambda x: 1000 - x) if left else (lambda x: x); p.ink(NAVY, lambda q: [q.line([(cx(448), 82), (cx(476), 30), (cx(504), 82)], 10), q.line([(cx(458), 64), (cx(494), 64)], 8), q.line([(cx(538), 30), (cx(539), 83)], 13)]); p.wear(60, (2, 118), 6); out['cap'] = p.image('cap')
     p = Plate(400, 330, BONE, 7); p.ink(NAVY, lambda q: [q.shape(rect(90, 0, 16, 330)), q.shape(rect(290, 0, 16, 330)), q.line([(200, 0), (202, 330)], 2)], MIS); p.wear(50, (328,), 6); out['leg'] = p.image('leg')
     p = Plate(600, 300, (24, 36, 48), 8); p.ink(BONE, lambda q: [q.line([(330 + i * 34, 60), (350 + i * 34, 130)], 5) for i in range(4)] + [q.shape(rect(0, 268, 600, 7))], MIS); p.wear(60, (296,), 6); out['shoe'] = p.image('shoe')
     p = Plate(200, 420, NAVY, 9); p.ink(BONE, lambda q: q.line([(100, 0), (102, 400)], 3), MIS); p.wear(40, (4, 416), 6); out['sleeve'] = p.image('sleeve')
@@ -192,11 +194,13 @@ SETS = dict(side=(44, dict(a=0, front=36, away=-34)), front=(80, dict(a=0, left=
 def boxed(px, obs, pad=14, W_=900, H_=1200):
     p = np.array([px(o.matrix_world @ v.co) for o in obs for v in o.data.vertices]); x0, y0 = np.floor(p.min(0)) - pad; x1, y1 = np.ceil(p.max(0)) + pad; return [int(max(0, x0)), int(max(0, y0)), int(min(W_, x1)), int(min(H_, y1))]
 
-def parts(samples, sets=SETS):
+def parts(samples, sets=SETS, left=False):
+    """left: only the heads, with the letters the wrong way round  ->  $BAKE_TMP/tin/left-<set>-<head>-<light>.npy"""
     import json; J = {}
     for sn, (yaw, turns) in sets.items():
-        fresh(); T = toy(mats(), prints()); px = studio(yaw); S = setup(samples); bpy.context.view_layer.update(); every = [o for k, v in T.items() if k != '_hub' for o in v]
+        fresh(); T = toy(mats(), prints(left)); px = studio(yaw); S = setup(samples); bpy.context.view_layer.update(); every = [o for k, v in T.items() if k != '_hub' for o in v]
         jobs = [(k, T[k], ()) for k in ('body', 'legF', 'legB', 'upF', 'loF', 'upB', 'loB')] + [('head-' + n, T['head'], ('turn', a)) for n, a in turns.items()] + [(f'key{i}', T['key'], ('wind', i * 30)) for i in range(6)]
+        if left: jobs = [j for j in jobs if j[0].startswith('head-')]
         J[sn] = dict(yaw=yaw, feet=px((0, 0, 0)), neck=px((0, 0, NECK)), hub=px((BACK[0], 0, BACK[1])), hub2=px((BACK[0] - 1.02, 0, BACK[1])), sprites={})
         for s_, k in ((-1, 'F'), (1, 'B')): J[sn]['hip' + k] = px((0, s_ * .5, HIP)); J[sn]['shoulder' + k] = px((0, s_ * 1.06, SHOULDER)); J[sn]['elbow' + k] = px((0, s_ * (1.06 + .16), SHOULDER - ELBOW)); J[sn]['hand' + k] = px((0, s_ * 1.22, SHOULDER - ELBOW - 1.62)); J[sn]['foot' + k] = px((.3, s_ * .5, 0))
         base = {o.name: (o.matrix_world.copy()) for o in T['head']}
@@ -216,11 +220,12 @@ def parts(samples, sets=SETS):
                 sys.stdout.flush(); fd = os.dup(1); nul = os.open(os.devnull, os.O_WRONLY); os.dup2(nul, 1)
                 try: bpy.ops.render.render(write_still=True)
                 finally: os.dup2(fd, 1); os.close(nul); os.close(fd)
-                im = bpy.data.images.load(f); w, h = im.size; a = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(a); bpy.data.images.remove(im); os.remove(f); np.save(f'{OUT}/{sn}-{name}-{g}.npy', a.reshape(h, w, 4)[::-1].astype(np.float16))
+                im = bpy.data.images.load(f); w, h = im.size; a = np.empty(w * h * 4, np.float32); im.pixels.foreach_get(a); bpy.data.images.remove(im); os.remove(f); np.save(f'{OUT}/{"left-" if left else ""}{sn}-{name}-{g}.npy', a.reshape(h, w, 4)[::-1].astype(np.float16))
             J[sn]['sprites'][name] = [b[0], b[1], w, h]; print(sn, name, w, h, flush=True)
-        json.dump(J, open(f'{OUT}/parts-{sn}.json', 'w'))
+        json.dump(J, open(f'{OUT}/parts-{"left-" if left else ""}{sn}.json', 'w'))
 
 if __name__ == '__main__':
+    if sys.argv[1] == 'left': parts(int(sys.argv[2]) if len(sys.argv) > 2 else 24, {k: SETS[k] for k in ('side', 'front')}, True); sys.exit()
     if sys.argv[1] == 'parts': parts(int(sys.argv[2]) if len(sys.argv) > 2 else 24, {k: v for k, v in SETS.items() if len(sys.argv) < 4 or k in sys.argv[3].split(',')}); sys.exit()
     fresh(); M = mats(); T = toy(M, prints())
     if sys.argv[1] == 'whole':
