@@ -60,6 +60,11 @@
    "url": "https://arxiv.org/abs/2604.05593",
    "status": 200,
    "words": 667
+  },
+  "S13": {
+   "url": "https://www.techradar.com/ai-platforms-assistants/your-boss-might-be-using-ai-to-write-your-performance-review-and-some-companies-could-be-letting-it-help-decide-who-gets-promoted",
+   "status": 200,
+   "words": 3036
   }
  },
  "lines": [
@@ -176,6 +181,10 @@
    "stands": "S6"
   },
   {
+   "line": "Using AI to generate or edit news stories",
+   "stands": "S6"
+  },
+  {
    "line": "No fine print, just clear labels",
    "stands": "S6"
   },
@@ -200,11 +209,19 @@
    "stands": "S7"
   },
   {
+   "line": "somewhat attenuated, but not eliminated, by prior knowledge of AI usage",
+   "stands": "S7"
+  },
+  {
    "line": "remains an open question",
    "stands": "S7"
   },
   {
    "line": "44.19% of the time, managers still think analysts",
+   "stands": "S8"
+  },
+  {
+   "line": "Managers could not identify analyst’s use of GPT unless disclosed",
    "stands": "S8"
   },
   {
@@ -230,6 +247,10 @@
   {
    "line": "both humans and LLM judges assign higher trust to information labeled as human-authored than to the same content labeled as AI-generated",
    "stands": "S12"
+  },
+  {
+   "line": "found that 33% had used AI to write feedback or prepare a performance review",
+   "stands": "S13"
   }
  ]
 }
