@@ -110,6 +110,15 @@
 //   A mark is baked with three pixels a unit at most. Closer than zoom 3 make the writing larger instead.
 //   The label of a source is HTML: s.html('<div class="src">Atlassian, spring 2026</div>', s.hud).
 //
+// SOUND. The bed of this world is omnibus (studio/audio/worlds.py), the band of a small bus company, with ink pad, stamp, punch and bell cord in it. s.music('omnibus', t, { hit: ['wait', 'phrase'] }): on that word everybody stops, and the bus stands with its door open; that is Vera's pen over the empty line.
+//   The noises of the form: perforation (a tear), punch, chad (the paper dots), biro, pen-click, staple, carbon, photo-booth, bus-door, bus-bell, amb-bus, stamp, typewriter, pencil, paper-slide, paper-flip. Where one is missing: paper-tear, cutter, tick, pencil, click-soft, latch, slide.
+//   A blow sounds in the frame in which its mark is there: that is the at of strike(), stamp(), punch() and fix(). The small stamp is the lightest and highest of the three.
+//
+// SPEED. What does not move is not drawn again: the renderer takes the last frame. Processor time with render.mjs, one worker, 1920 by 1080, the browser's own photograph (0.2 s) and the encoder (0.1 to 0.3 s) included:
+//   0.06 s for a frame in which nothing moves, 0.55 s while something is written, 0.85 s while a sheet is torn off. The paper itself needs 0.05 to 0.3 s of that. Opening a scene, once: about 7 s; its paper then stays in memory, about 50 MB a scene.
+//   Only the piece of paper that has changed is put together again. A mark of your own should therefore say where it changes, area(a, b): a box [x0, y0, x1, y1] in units of the sheet, [] for nowhere, null for everywhere; and key(t), the same string for as long as it looks the same.
+//   Dearest are a sheet that is torn, peeled or unfolded, and a slow drift over a picture that could stand still, because then every frame is a new one. Paper can lie still.
+//
 // The paper, the photographs and the fonts are in assets/ (credits.json); bake/ makes them again: paper.py, props.py (Blender), finish.py. bake/timing.mjs writes the timing of the two moving benches.
 import { noise, lerp, clamp } from 'kit';
 import { strokes } from './hand.js';

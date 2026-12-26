@@ -55,6 +55,8 @@ class Shot {
   onFrame(f) { this.frames.push(f); return f; }
   glide(f) { this.glides.push(f); return f; }
   sfx(name, t, o) { const n = snd(name); if (n) this.s.sfx(n, this.start + this.at(t), o); return this; }
+  /** The typebars: n letters from t on, one strike for every third, never quite even. */
+  typing(t, n, { cps = 30, gain = -7 } = {}) { for (let i = 0; i < n; i += 3) this.sfx('typewriter', this.at(t) + i / cps * (0.94 + noise(i, 61) * 0.12), { gain: gain - noise(i, 62) * 2.5, rate: 0.97 + noise(i, 63) * 0.06 }); return this; }
   html(m, parent = this.world) { return this.s.html(m, parent); }
   css(x) { return this.s.css(x); }
   fail(m) { this.s.fail(`${this.name}: ${m}`); }

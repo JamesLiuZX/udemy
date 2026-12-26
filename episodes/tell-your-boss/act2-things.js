@@ -7,7 +7,8 @@
 import { gsap } from 'gsap';
 import { noise, lerp, clamp } from 'kit';
 import { Lens, INKS, PAPERS, KDB, kdb7, flow, canvas, pen2d, sheetOf, strokes } from './world.js';
-import { busHole, imprint } from './things.js';
+import { busHole, imprint, cutout } from './things.js';
+import { FACE } from './form.js';
 import { filled } from './bench.js';
 
 export const NOW = { at: -9, dur: 0.01 };
@@ -128,6 +129,11 @@ export function sentence(S, i, times) {
   return S.write({ ...LY, words }, { ...IN, ...(times ? { times, at: times[0] } : NOW) });
 }
 
+/** Where words of sentence i stand in the box: [x0, x1, y of the line], one row for each line they run over. */
+sentence.where = (i, words) => { const LY = strokes(THREE.join(' '), { hand: 'vera', size: BX.size, w: BX.w - 84, lead: BX.pitch / BX.size, x: IN.x, y: IN.y, seed: 0 }), n = THREE.map(t => t.split(' ').length), a = n.slice(0, i).reduce((p, q) => p + q, 0), W = LY.words.slice(a, a + n[i]), want = words.split(' '), k = W.findIndex((_, j) => want.every((v, m) => W[j + m]?.t.replace(/[.,]/g, '') === v)), rows = new Map(); for (const w of W.slice(k, k + want.length)) { const y = IN.y + BX.pitch * Math.round((w.y + w.h * 0.6 - IN.y) / BX.pitch + 0.2), r = rows.get(y) ?? [1e9, -1e9, y]; r[0] = Math.min(r[0], w.x); r[1] = Math.max(r[1], w.x + w.w); rows.set(y, r); } return [...rows.values()]; };
+/** Lines under words, for the red pencil: from sentence.where(). */
+export const shadeUnder = rows => rows.map(([a, b, y], i) => [[a - 10, y + 36, 0.8], [(a + b) / 2, y + 28 + i * 4, 1], [b + 14, y + 38, 0.8]]);
+
 /** A tool on a way of its own: keys [[t, x, y, height], …] in units of the world, resting where two keys are alike. While one of `marks` is being written, the tip is on it. */
 export function way(F, name, keys, { marks = [], rot = 0, k = 1, arc = 0 } = {}) {
   const p = F.prop(F.view.pitch > 28 ? ({ pen: 'penroom', redpen: 'redroom' })[name] ?? name : name, { show: 0, rot, k }); p.move = t => {
@@ -137,8 +143,9 @@ export function way(F, name, keys, { marks = [], rot = 0, k = 1, arc = 0 } = {})
 }
 
 /** THE FARE. The ticket of the first half ("to tell"), with the field in which nobody can write a price yet. The middle of the field is q.fare. */
-export function fareTicket(F, { x, y, w = 1500, h = 600, word = 'to tell', rot = 0, seed = 5, size = 210, shadow = 10 } = {}) {
-  const q = F.sheet({ x, y, w, h, rot, seed, shadow, edges: { left: 'perf', right: 'perf' }, print: P => { P.wall(30, 30, w - 60, h - 60, 0.17); P.bar(30, 30, w - 60, h * 0.19, 'Kelderby District Buses', { size: h * 0.10 }); P.text(word, 84, h * 0.66, { size, wide: true }); const bw = h * 0.50, bx = w - bw - 80, by = h * 0.36; P.room(bx, by, bw, bw); P.frame(bx, by, bw, bw, h * 0.014); P.text('Fare', bx + bw / 2, by + bw + h * 0.075, { size: h * 0.07, weight: 700, align: 'center' }); } });
+export function fareTicket(F, { x, y, w = 1500, h = 600, word = 'to tell', rot = 0, seed = 5, size = 210, shadow = 10, window = false } = {}) {
+  const holes = window ? [{ depth: 10, path: g => g.rect(w - h * 0.50 - 80 + 5, h * 0.36 + 5, h * 0.50 - 10, h * 0.50 - 10) }] : [];
+  const q = F.sheet({ x, y, w, h, rot, seed, shadow, holes, edges: { left: 'perf', right: 'perf' }, print: P => { P.wall(30, 30, w - 60, h - 60, 0.17); P.bar(30, 30, w - 60, h * 0.19, 'Kelderby District Buses', { size: h * 0.10 }); P.text(word, 84, h * 0.66, { size, wide: true }); const bw = h * 0.50, bx = w - bw - 80, by = h * 0.36; P.room(bx, by, bw, bw); P.frame(bx, by, bw, bw, h * 0.014); P.text('Fare', bx + bw / 2, by + bw + h * 0.075, { size: h * 0.07, weight: 700, align: 'center' }); } });
   q.fare = [w - h * 0.25 - 80, h * 0.61]; return q;
 }
 
@@ -191,3 +198,15 @@ class Bite {
   }
 }
 export const bite = (sheet, o) => sheet.add(new Bite(sheet, o));
+
+/** A folded note that has stopped half way (from: the angle in degrees) goes on opening at `at`. */
+export function reopen(sheet, at, { fold = 0.5, from = 70, to = 3, dur = 0.5 } = {}) { const R = Math.PI / 180; sheet.flap = { y: sheet.h * fold, at, end: at + dur, a: t => { const u = seg(t, at, at + dur), v = u < 0.7 ? io(u / 0.7) * 1.03 : 1 + 0.03 * (1 - (u - 0.7) / 0.3); return Math.max(0.02, lerp(from, to, v)) * R; } }; return sheet; }
+
+/** A STRING OF PAPER FLAGS between x0 and x1 on a sheet, its middle `sag` lower, a word on each, in the three papers of the form. Returns what lies there (three things, one a paper): tween their pos together. */
+export function garland(q, { x0, x1, y, sag = 90, n = 9, word = 'AI', w = 150, h = 190 } = {}) {
+  const at = u => [lerp(x0, x1, u), y + sag * (1 - (2 * u - 1) ** 2)], box = [x0 - 20, y - 20, x1 - x0 + 40, sag + h + 60];
+  return ['white', 'yellow', 'pink'].map((paper, k) => q.lay(cutout((g, t, p) => {
+    if (!k) { g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 60; i++) { const [a, b] = at(i / 60); i ? g.lineTo(a, b) : g.moveTo(a, b); } g.stroke(); }
+    for (let i = k; i < n; i += 3) { const u = (i + 0.5) / n, [a, b] = at(u), [c, d] = at(u + 0.01), r = Math.atan2(d - b, c - a), tri = z => { z.beginPath(); z.moveTo(-w / 2, 0); z.lineTo(w / 2, 0); z.lineTo(0, h); z.closePath(); }; for (const z of [p, g]) { z.save(); z.translate(a, b + 3); z.rotate(r); tri(z); } p.fill(); g.lineWidth = 6; g.lineJoin = 'round'; g.stroke(); g.font = `400 ${w * 0.40}px ${FACE.wide}`; g.textAlign = 'center'; g.fillText(word, 0, h * 0.36); p.restore(); g.restore(); }
+  }, { box, paper, x: 0, y: 0, shadow: 4 })));
+}

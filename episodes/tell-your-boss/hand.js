@@ -66,7 +66,9 @@ const G = {
   7: ['7,160 42,161 80,164! 52,90 32,0', 82],
   8: ['68,140 42,165 17,144 22,108 52,84 78,50 66,9 38,-1 11,22 20,64 52,92 73,122 66,148', 88],
   9: ['72,130 48,162 18,144 13,102 38,80 64,98 75,136! 71,70 60,0', 86],
-  '.': ['12,5 15,1', 34], ',': ['16,8 15,-10 4,-30', 34], ':': ['14,74 17,69 | 12,6 15,1', 36], ';': ['16,74 19,69 | 17,8 16,-10 5,-30', 36],
+  '.': ['12,5 15,1', 34], '…': ['12,6 15,2 | 48,5 51,1 | 84,6 87,2', 104], ',': ['16,8 15,-10 4,-30', 34],
+  // '0.0' is the point inside a number: pressed firmly, or 1.53 reads as 153 when it is small
+  '0.0': ['9,14 18,17 23,8 14,2 8,10 17,11', 40], ':': ['14,74 17,69 | 12,6 15,1', 36], ';': ['16,74 19,69 | 17,8 16,-10 5,-30', 36],
   "'": ['14,204 8,164', 26], '"': ['12,204 8,166 | 34,204 30,166', 44], '?': ['6,146 32,182 66,164 60,118 36,86 33,48 | 32,7 35,2', 78], '!': ['16,184 13,50 | 12,7 15,2', 32],
   '-': ['8,58 32,59 56,62', 66], '%': ['98,170 56,84 14,0 | 26,166 6,150 10,122 30,112 44,134 34,162 20,164 | 88,58 68,42 72,12 92,2 108,24 98,52 82,56', 116], '&': ['96,60 66,8 34,-2 10,22 26,68 62,110 62,160 36,166 26,134 56,70 104,0', 112],
   '(': ['36,204 14,130 14,30 38,-40', 44], ')': ['8,204 32,130 32,30 8,-40', 44], '/': ['64,190 6,-20', 70], '+': ['8,60 78,62 | 44,98 42,22', 88], '=': ['8,78 74,80 | 8,40 74,42', 84], '£': ['86,144 66,170 42,152 36,90 24,18 6,2! 50,0 92,8 | 12,84 64,86', 98],
@@ -79,7 +81,9 @@ export const HANDS = {
   enid: { slant: -4, wide: 1.1, up: 0.80, join: 0.25, loose: 2.4, drift: 3, word: 54, press: 0.92, gap: 5, seed: 55 },
 };
 
-const parse = (() => { const m = new Map(); return c => { if (m.has(c)) return m.get(c); const g = G[c]; if (!g) return null; const [now, late] = g[0].split(' ~ '), one = q => q.split(' | ').map(l => l.trim().split(/\s+/).map(v => { const c = v.endsWith('!'), [x, y] = (c ? v.slice(0, -1) : v).split(',').map(Number); return [x, y, c ? 1 : 0]; })); const o = { now: one(now), late: late ? one(late) : [], w: g[1], join: g[2] === 'b' }; m.set(c, o); return o; }; })();
+/** Typographic signs that a hand writes like the plain ones. A sign that nobody has drawn yet is written as an o, and says so: the check reports it. */
+const SAME = { '\u2019': "'", '\u2018': "'", '\u201c': '"', '\u201d': '"', '\u2013': '-' };
+const parse = (() => { const m = new Map(); return c => { if (m.has(c)) return m.get(c); const g = G[SAME[c] ?? c]; if (!g) { console.error(`hand.js has no sign for "${c}"`); m.set(c, null); return null; } const [now, late] = g[0].split(' ~ '), one = q => q.split(' | ').map(l => l.trim().split(/\s+/).map(v => { const c = v.endsWith('!'), [x, y] = (c ? v.slice(0, -1) : v).split(',').map(Number); return [x, y, c ? 1 : 0]; })); const o = { now: one(now), late: late ? one(late) : [], w: g[1], join: g[2] === 'b' }; m.set(c, o); return o; }; })();
 
 /** A smooth line through points, with corners where they are asked for. step: units between two points of the result. */
 function spline(P, step) {
@@ -104,7 +108,7 @@ export function strokes(text, { hand = 'vera', size = 100, w = 1e9, lead = 1.28,
     for (const t of r) {
       const a = S.length, x0 = cx, late = []; let run = null; const flush = () => { if (run) { S.push({ q: run }); run = null; } };
       for (let i = 0; i < t.length; i++, ch++) {
-        const g = parse(t[i]) ?? parse('o'), sc = 1 + slow(ch * 1.3, sd + 1) * 0.045, sx = H.wide * (1 + slow(ch * 0.9, sd + 2) * 0.05), dy = slow(cx / 260, sd + 3) * H.drift + (noise(ch, sd + 4) - 0.5) * H.loose, tilt = slow(ch * 0.8, sd + 6) * 0.03;
+        const g = parse(t[i] === '.' && /\d/.test(t[i - 1] || '') && /\d/.test(t[i + 1] || '') ? '0.0' : t[i]) ?? parse('o'), sc = 1 + slow(ch * 1.3, sd + 1) * 0.045, sx = H.wide * (1 + slow(ch * 0.9, sd + 2) * 0.05), dy = slow(cx / 260, sd + 3) * H.drift + (noise(ch, sd + 4) - 0.5) * H.loose, tilt = slow(ch * 0.8, sd + 6) * 0.03;
         const place = (P, si) => P.map(([px, py, c], j) => { const e = H.loose, X = px + (noise(ch * 31 + si * 7 + j, sd) - 0.5) * e * 2, Y = (py > 100 ? 100 + (py - 100) * H.up : py < 0 ? py * H.up : py) + (noise(ch * 29 + si * 5 + j, sd + 9) - 0.5) * e * 2, yy = Y * sc + dy; return [cx + X * sx + yy * (tan + tilt), yy, c]; });
         g.now.forEach((P, si) => { const q = place(P, si); if (run && si === 0) { run[run.length - 1][2] = 0; run.push(...q); } else { flush(); run = q; } if (si < g.now.length - 1) flush(); });
         const next = t[i + 1], low = /[eijmnprtuvwxy]/.test(next || '');

@@ -73,6 +73,12 @@ YouTube lets a channel test three titles or thumbnails against each other, once 
 | F4 | Claude AI Tutorial for Beginners: 4 Office Jobs, 200 Tests · 3 | We Gave Claude 4 Office Jobs 200 Times. Full Beginner's Guide · 2 | Claude at Work: 4 Office Jobs, 200 Tests, Misses Included · 1 |
 | F5 | Claude + Interactive Brokers Tutorial for Beginners: What You Sign, Explained · 4 | Interactive Brokers + Claude AI: What You Sign, Explained · 2 | How to Connect Claude to Interactive Brokers: Full Beginner's Guide · 2 |
 | F6 | How to Learn Anything With Claude: A Guide, Explained With an Orange · 3 | How to Learn Anything With AI: 3 Lines and an Orange · 0 | 48% Better, Then 17% Worse: Learning With AI, Explained · 2 |
+| F7 | Should You Tell Your Boss You Used AI? What It Costs, Explained · 1 | ChatGPT in Your Performance Review: What to Say, Explained · 2 | 3 in 4 Managers Said It Was ChatGPT. Even When It Wasn't · 1 |
+| F8 | How to Make Claude Write Like You, Explained With 947 Answers · 2 | Why Claude Doesn't Sound Like You, and the One Page That Helps · 1 | Claude in the Voice of a Woman Who Died in 1933, Explained · 2 |
+| F9 | Claude With the Office Keys: AI Agents Explained for Beginners · 3 | Claude Agents Explained: It Opened Every Drawer but One · 3 | Claude Agents for Beginners: What to Hand Over, What to Lock · 2 |
+| F10 | Will AI Take Your Job? We Gave Claude 13 Pieces of One · 1 | Your Job vs Claude AI, Explained With a Quilt · 2 | The Only Job of 271 a Machine Wiped Out, Explained · 2 |
+| F11 | How to Check What Claude Gives You: A Field Guide, Explained · 3 | Claude Promised Her Wednesday. Nobody Had Said Wednesday · 2 | "Are You Sure, Claude?" 6 Mistakes, Explained · 2 |
+| The free course | How to Use Claude AI at Work: Full Course for Beginners (2027) · 3 | AI at Work: The Full Course, One Bus Ride, 8 Stops (2027) · 1 | Claude AI Full Course for Beginners, Built on 7,400 Tested Answers · 3 |
 
 The policy check (file 15, section 2.3) changed six of these: no "only", no "almost everyone", no "Claude for Work", because that is the name of a product, and nobody else's name in front of our scores.
 
