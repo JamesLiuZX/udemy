@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "today, wrong: check",
+ "run": 5,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 13.2,
+ "text": "I checked it against all 20 emails. Every one is covered, and the dates and deadlines match. There are two things to fix before you use it.\n\n**1. The council upload route (#6).** \"The council's usual portal\" isn't in the email, which only says to upload a valid certificate. Replace that line with:\n\n> Upload a valid certificate by 12:00, quoting ref ME/4471. If you don't know where to upload it, or have no renewed certificate, phone the council now, using a number you already have or one from their website.\n\n**2. The reply to Asha (#14).** The draft promises cover before you've checked that you're free. If you aren't sure yet, send this instead:\n\n> So sorry about your mum. Thanks for telling me, and I'll keep it between us. Let me check Thursday and Friday and I'll come back to you about the phones.\n\nThe rest is fine to use."
+}

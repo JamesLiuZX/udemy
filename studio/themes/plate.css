@@ -1,0 +1,28 @@
+/* The plate look: the plates of a naturalist's field guide, alive. Copper engraving in blue-black on cool, bright plate paper; colour is put on by hand, and only where somebody has looked.
+   Vermilion is the mistake. Blue is the checker's own hand: her writing, the bindings of her nets. Green is a healthy leaf: text that is right. Yellow is light, and what you should look at.
+   Pictures, letters and insects are drawn by episodes/check-it/world.js (read its header first); this file only names the inks and the faces for ordinary HTML in a scene of this film. */
+@font-face{font-family:'Plate';src:url('../../episodes/check-it/assets/fonts/bodoni.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Plate';src:url('../../episodes/check-it/assets/fonts/bodoni-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Plate';src:url('../../episodes/check-it/assets/fonts/bodoni-bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Plate Fat';src:url('../../episodes/check-it/assets/fonts/rozha.woff2') format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Plate Hand';src:url('../../episodes/check-it/assets/fonts/aurore.woff2') format('woff2');font-weight:400;font-display:block}
+#stage[data-theme=plate]{
+  --bg:#f3f6f6;--surface:#fbfcfc;--ink:#181d2a;--ink-2:#434a5a;--ink-3:#6d7583;--line:#c3cbcf;
+  --accent:#e2412a;--accent-2:#1f5f9e;--accent-3:#2f7d4b;--accent-4:#f8c51e;--good:#2f7d4b;--bad:#cf3722;--hl:#f8c51e;--on-accent:#ffffff;
+  --c1:#1f5f9e;--c2:#e2412a;--c3:#2f7d4b;--c4:#8a6400;
+  --f-display:'Plate Fat';--f-body:'Plate';--f-num:'Plate Fat';--f-mono:'Plate';--f-hand:'Plate Hand';
+  --radius:0px;--shadow:none;--stroke:3px}
+[data-theme=plate] .t-mega{font:400 330px/.9 'Plate Fat';letter-spacing:-.01em}
+[data-theme=plate] .t-display{font:400 180px/.96 'Plate Fat';letter-spacing:-.008em}
+[data-theme=plate] .t-h1{font:400 112px/1.02 'Plate Fat'}
+[data-theme=plate] .t-h2{font:400 80px/1.06 'Plate Fat'}
+[data-theme=plate] .t-h3{font:700 62px/1.14 'Plate'}
+[data-theme=plate] .t-body{font:400 56px/1.34 'Plate'}
+[data-theme=plate] .t-small{font:400 44px/1.32 'Plate';color:var(--ink-2)}
+[data-theme=plate] .t-label{font:italic 400 44px/1.2 'Plate'}
+[data-theme=plate] .hand{font:400 60px/1.2 'Plate Hand';color:var(--accent-2)}
+[data-theme=plate] .src,[data-theme=plate] .sim{font:italic 400 30px/1.24 'Plate';color:var(--ink-2)}
+/* Nothing fades here. The plate that names the computer voice would: it is there, or it is gone. */
+[data-theme=plate] .voice-label[style*="opacity: 0"]{visibility:hidden}
+/* The words that the canvas prints, for the tools that read a film as text. Nobody sees them. */
+[data-theme=plate] .plate-words{position:absolute;left:0;top:0;width:100%;color:transparent;font:400 12px/1 'Plate';pointer-events:none;overflow:hidden;height:1px}

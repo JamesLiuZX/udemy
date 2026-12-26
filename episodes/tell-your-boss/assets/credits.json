@@ -1,0 +1,9 @@
+{
+  "note": "The paper, the photographs and the drawings are our own: baked by bake/paper.py, bake/props.py (Blender) and bake/finish.py, or drawn by the scripts of this folder. The handwriting is a stroke skeleton of our own (hand.js) and no font. Only the printed and typed letters are other people's work.",
+  "fonts": [
+    { "file": "fonts/special-gothic.woff2", "name": "Special Gothic", "as": "Form Gothic", "copyright": "2023 The Special Gothic Project Authors (Alistair McCready)", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource-variable/special-gothic 6.0.0", "use": "captions, fields, everything small on the form" },
+    { "file": "fonts/special-gothic-expanded.woff2", "name": "Special Gothic Expanded One", "as": "Form Wide", "copyright": "2023 The Special Gothic Project Authors (Alistair McCready)", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/special-gothic-expanded-one 6.0.0", "use": "headings and stamps" },
+    { "file": "fonts/cutive-mono.woff2", "name": "Cutive Mono", "as": "Form Type", "copyright": "2012 The Cutive Project Authors", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/cutive-mono 6.0.0", "use": "the typewriter of the machine" }
+  ],
+  "pictures": []
+}

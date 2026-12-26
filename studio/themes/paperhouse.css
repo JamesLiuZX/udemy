@@ -1,0 +1,63 @@
+/* The paper house: cut paper at night, lit from inside. What is only words is paper; what holds is iron.
+   The night is a blue-green that glows, lamp light is weak tea, moonlight is grey. Red belongs to the parrot and his rules, to nothing else. Something that went wrong is cold and white, and it always has a shape too: a door that hangs open, torn paper.
+   Big words are cut with a knife (letters.js, Texturina Black). What one reads is ink on paper (Piazzolla). */
+@font-face{font-family:'Piazzolla';src:url('../../episodes/office-keys/assets/piazzolla.woff2') format('woff2');font-weight:100 900;font-style:normal}
+@font-face{font-family:'Piazzolla';src:url('../../episodes/office-keys/assets/piazzolla-italic.woff2') format('woff2');font-weight:100 900;font-style:italic}
+@font-face{font-family:'Texturina';src:url('../../episodes/office-keys/assets/texturina.woff2') format('woff2');font-weight:100 900;font-style:normal}
+#stage[data-theme=paperhouse]{
+  --bg:#1c4d58;--surface:#efe6cd;--ink:#1d2f36;--ink-2:#45565a;--ink-3:#6f7f80;--line:#b9ae90;
+  --accent:#c9301f;--accent-2:#1f5a68;--accent-3:#b9843c;--accent-4:#f3d79c;--good:#1f5a68;--bad:#c9301f;--hl:#f6dea8;--on-accent:#fff7e6;
+  --c1:#f3d79c;--c2:#8fc0c6;--c3:#2a5fc9;--c4:#a39272;--pen:#1d2f36;--paper:#efe6cd;
+  --f-display:'Texturina';--f-body:'Piazzolla';--f-num:'Texturina';--f-mono:'IBM Plex Mono';--f-hand:'Piazzolla';
+  --radius:0px;--shadow:5px 8px 14px rgba(6,24,30,.5);--stroke:7px}
+
+[data-theme=paperhouse] .t-mega{font:900 330px/.9 'Texturina';letter-spacing:-.01em}
+[data-theme=paperhouse] .t-display{font:900 180px/.98 'Texturina';letter-spacing:-.005em}
+[data-theme=paperhouse] .t-h1{font:850 112px/1.04 'Texturina'}
+[data-theme=paperhouse] .t-h2{font:850 78px/1.08 'Texturina'}
+[data-theme=paperhouse] .t-h3{font:800 58px/1.14 'Texturina'}
+[data-theme=paperhouse] .t-body{font:560 56px/1.26 'Piazzolla';letter-spacing:-.006em}
+[data-theme=paperhouse] .t-small{font:600 42px/1.24 'Piazzolla'}
+[data-theme=paperhouse] .t-label{font:700 42px/1.14 'Piazzolla'}
+[data-theme=paperhouse] .t-num{letter-spacing:-.01em;font-feature-settings:'lnum'}
+[data-theme=paperhouse] .src{font:640 28px/1.2 'Piazzolla';letter-spacing:.002em;color:#1d2f36;background:#e6dcc0;padding:8px 20px 10px;box-shadow:3px 5px 9px rgba(6,24,30,.45)}
+[data-theme=paperhouse] .sim{font:640 28px/1.2 'Piazzolla';color:#d6e4de}
+
+/* sheets that one reads from */
+[data-theme=paperhouse] .ph-sheet{color:#1b2b33}
+[data-theme=paperhouse] .ph-text{font:540 var(--ph,57px)/1.27 'Piazzolla';letter-spacing:-.007em;font-feature-settings:'lnum','kern'}
+[data-theme=paperhouse] .ph-text p{margin:0 0 .42em}
+[data-theme=paperhouse] .ph-text .head{font:800 1.02em/1.16 'Texturina';letter-spacing:0}
+[data-theme=paperhouse] .ph-text .small{font:620 .72em/1.24 'Piazzolla';color:#3b4c52}
+[data-theme=paperhouse] .ph-text b{font-weight:820}
+[data-theme=paperhouse] .ph-text em{font-style:italic;font-weight:560}
+[data-theme=paperhouse] .ph-letter .ph-text{padding:62px 96px 0 104px}
+[data-theme=paperhouse] .ph-note .ph-text{padding:54px 76px 0 84px}
+[data-theme=paperhouse] .ph-tag .ph-text{padding:66px 84px 0 214px}
+[data-theme=paperhouse] .ph-page .ph-text{padding:62px 76px 0 92px}
+/* a lamp behind the words */
+[data-theme=paperhouse] .ph-text mark{color:inherit;background:radial-gradient(60% 78% at 50% 54%,#fff6d8 0 46%,rgba(255,232,170,.85) 66%,rgba(255,226,150,0) 100%);padding:.10em .22em .16em;margin:0 -.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* what the caretaker writes comes out of his stamp box: navy ink */
+[data-theme=paperhouse] .ph-text .stamp{font:640 .965em/1.25 'Texturina';color:#203a63;letter-spacing:.001em}
+[data-theme=paperhouse] .ph-text .stamp b{font-weight:900}
+/* what lies behind a sheet, when the lamp shines through it */
+[data-theme=paperhouse] .ph-ghost{color:#7d5423;filter:blur(1.1px)}
+[data-theme=paperhouse] .cut-twin{color:transparent}
+/* a strip of small print: where a number comes from, what is real */
+[data-theme=paperhouse] .ph-label{line-height:1.22;font-weight:660}
+/* the job card: three rows, three stamps, three hands */
+[data-theme=paperhouse] .ph-jobcard .ph-text{padding:46px 74px 0 60px;line-height:1.2}
+[data-theme=paperhouse] .ph-card{display:grid;grid-template-columns:148px 1fr;column-gap:34px;align-items:start}
+[data-theme=paperhouse] .ph-card .ph-stamp{width:132px;height:132px;margin:6px 0 0 6px;display:block}
+[data-theme=paperhouse] .ph-card .ph-stamp svg{width:100%;height:100%;overflow:visible}
+[data-theme=paperhouse] .ph-card .ph-part{margin:0 0 .62em}
+[data-theme=paperhouse] .ph-card .ph-p1{font-style:italic}
+[data-theme=paperhouse] .ph-card .ph-part b{font:850 1em/1.2 'Texturina';font-style:normal}
+[data-theme=paperhouse] .ph-card .ph-p2,[data-theme=paperhouse] .ph-card .ph-p2 b{color:#8f1f14}
+/* the notebook beside the telephone: ruled paper in an iron ring binder */
+[data-theme=paperhouse] .ph-log .ph-text{padding:124px 84px 0 96px;line-height:1.4;background:repeating-linear-gradient(#0000 0 calc(1.4em - 2.4px),rgba(64,120,136,.46) calc(1.4em - 2.4px) 1.4em) 46px calc(124px - .20em)/calc(100% - 58px) 11.2em no-repeat;font-weight:600;color:#22346b}
+[data-theme=paperhouse] .ph-log .ph-text p{margin:0}
+[data-theme=paperhouse] .ph-log .ph-text .not{font:900 1em/1.32 'Texturina';color:#1b2b33}
+[data-theme=paperhouse] .ph-log .rings{position:absolute;left:0;right:0;top:-40px;height:120px}
+/* what the little program types: plain and even */
+[data-theme=paperhouse] .ph-text .typed{font:600 .86em/1.3 'IBM Plex Mono';letter-spacing:-.02em;color:#26333a}

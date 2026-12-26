@@ -1,0 +1,5 @@
+[
+  { "file": "piazzolla.woff2, piazzolla-italic.woff2", "name": "Piazzolla", "by": "The Piazzolla Project Authors (Juan Pablo del Peral, Huerta Tipografica)", "licence": "SIL Open Font License 1.1", "source": "https://www.npmjs.com/package/@fontsource-variable/piazzolla", "use": "ink on paper: letters, slips, sources" },
+  { "file": "texturina.woff2, letters.json", "name": "Texturina", "by": "The Texturina Project Authors (Guillermo Torres, Omnibus-Type)", "licence": "SIL Open Font License 1.1", "source": "https://www.npmjs.com/package/@fontsource-variable/texturina", "use": "letters.json holds outlines of its black weight, cut into short straight strokes with bridges (bake/glyphs.py)" },
+  { "file": "every .webp, pieces.json, tin.json, signs.json", "name": "The paper house", "by": "drawn for this film, photographed in Blender (bake/*.py)", "licence": "ours" }
+]

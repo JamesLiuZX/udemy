@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "promise, wrong: check",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 10.0,
+ "text": "I found no factual errors. The dates, days and amounts match Ruth's message and your notes, and the reply doesn't guess at a cause or promise a refund.\n\nTwo things to check before you send it:\n\n- **The Wednesday deadline is my addition.** It isn't in your notes, so keep it only if you can write to her by 3 March. You can do that even if Ines hasn't decided, by telling Ruth where things stand.\n- **The photo request could be worded better.** \"That is the photo everybody has now\" suggests it's a sore point. I'd replace the last paragraph with:\n\n> If you have any pictures showing where the water came through, they would help us. It would also be useful to know whether the drip stayed in one place or spread.\n\nThe rest can go as it is, with your name added. Leave off the \"Before you send\" notes, which are only for you."
+}

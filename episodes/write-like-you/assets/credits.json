@@ -1,0 +1,114 @@
+{
+  "about": "What the pictures in this folder really show, where they come from and why we may use them. Nobody in them is Elinore Pruitt Stewart. A film that shows one of them says so on the page (in white pencil), or shows only what is true of it.",
+  "photographs": {
+    "doorway.webp": {
+      "shows": "A woman in a checked blouse with a dark bow, leaning at the open door of a plank cabin with a lace curtain; a saw, a pot, a broom, pans, a trunk, a bowl on a tree stump. The print is broken and folded; \"A. house\" is written on its edge. Her name and the place are not recorded.",
+      "say": "Not her. But her kind of door.",
+      "title": "Photograph of A Woman Standing in the Doorway of a Cabin",
+      "from": "U.S. National Archives, catalogue id 7829554, Records of the Bureau of Land Management (Record Group 49), series Photographs of Homesteads, Settlers, Snakes, and Land, about 1890 to 1910 (id 5898874)",
+      "url": "https://catalog.archives.gov/id/7829554",
+      "rights": "Public domain. Use restriction in the catalogue: Unrestricted.",
+      "changed": "Neutral black and white, one paper tone, our grain. doorway-in.webp, doorway-in-woman.webp and doorway-in-trunk.webp are the same picture taken apart into what is far and what is near; what stood behind the woman and the trunk was painted in by arithmetic (bake/into.py)."
+    },
+    "haystack.webp": {
+      "shows": "A woman with a hay stack. \"HAY\" is written on the edge. Name and place not recorded.",
+      "title": "Photograph of A Woman with a Hay Stack",
+      "from": "U.S. National Archives, catalogue id 7829555, the same series",
+      "url": "https://catalog.archives.gov/id/7829555",
+      "rights": "Public domain. Use restriction in the catalogue: Unrestricted.",
+      "changed": "Neutral black and white, one paper tone, our grain"
+    },
+    "horses.webp": {
+      "shows": "Two horses in a field, a print with a pin hole and \"Ex No. 2.\" on it: it was an exhibit in a land case. Place not recorded.",
+      "title": "Photograph of Two Horses in a Field",
+      "from": "U.S. National Archives, catalogue id 7829566, the same series",
+      "url": "https://catalog.archives.gov/id/7829566",
+      "rights": "Public domain. Use restriction in the catalogue: Unrestricted.",
+      "changed": "Neutral black and white, one paper tone, our grain"
+    },
+    "patent.webp": {
+      "shows": "A homesteader receives the patent to her land, between 1895 and 1905. In California, not in Wyoming.",
+      "title": "Portrait of a California homesteader receiving the patent to her land, 1895-1905 (CHS-14600)",
+      "from": "C. C. Pierce (1861 to 1946), California Historical Society Collection, University of Southern California Digital Library, through Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_California_homesteader_receiving_the_patent_to_her_land,_1895-1905_(CHS-14600).jpg",
+      "rights": "Public domain in the United States, as stated there",
+      "changed": "Neutral black and white, one paper tone, our grain"
+    },
+    "denver.webp": {
+      "shows": "Denver, Colorado, 1898: the middle of a panorama in printed colours. Elinore lived there until 1909.",
+      "title": "Panorama of Denver, Colorado, 1898",
+      "from": "Photochrom of the Detroit Photographic Co. after William Henry Jackson, through Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Denver,_Colorado,_1898.jpg",
+      "rights": "Public domain in the United States: published before 1931",
+      "changed": "The colours taken out, the middle cut out, our grain"
+    },
+    "rocky.webp": {
+      "shows": "The stage road between Ouray and Silverton, Colorado, at Rocky Point. Colorado, not Wyoming.",
+      "title": "Colorado - Rocky Point, Ouray-Silverton Stage Road (NBY 432338)",
+      "from": "Postcard 9086 of the Detroit Publishing Company, Newberry Library, through Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Colorado_-_Rocky_Point,_Ouray-Silverton_Stage_Road_(NBY_432338).jpg",
+      "rights": "Public domain in the United States: published before 1931",
+      "changed": "The colours taken out, our grain"
+    },
+    "glasses.webp": {
+      "shows": "An elderly woman with glasses, in a studio in Kristiania, Norway. Her name is not known.",
+      "title": "Portrait of unidentified, elderly woman with glasses (22182543904)",
+      "from": "National Library of Norway on Flickr Commons, printed by Nyblin, Kristiania",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_unidentified,_elderly_woman_with_glasses_(22182543904).jpg",
+      "rights": "No known copyright restrictions",
+      "changed": "Neutral black and white, one paper tone, our grain. She is also the model of the pencil drawing customer.bin."
+    },
+    "wyeth.webp": {
+      "shows": "The Woman Homesteader, a painting by N. C. Wyeth: the frontispiece of her book. It is engraved on the two-cent stamp of this album, which never existed.",
+      "from": "Elinore Pruitt Stewart, Letters of a Woman Homesteader, Houghton Mifflin, 1914, scan of the Internet Archive",
+      "url": "https://archive.org/details/lettersofwomanho00stewuoft",
+      "rights": "Public domain in the United States: published in 1914",
+      "changed": "Turned into lines of one colour"
+    },
+    "bride.webp": {
+      "shows": "A wedding portrait of the early 1880s. We cut the bride out; her gloved hand still lies on his shoulder. Their names are not known.",
+      "title": "Untitled (marriage portrait), 2022.355",
+      "from": "H. J. Neick (American, active 1883 to 1904), Milwaukee. Albumen print, cabinet card. The Cleveland Museum of Art, gift of Nina Rosenblum and Lisa Rosenblum",
+      "url": "https://clevelandart.org/art/2022.355",
+      "rights": "CC0",
+      "changed": "Neutral black and white, our grain; the sitter cut out along an outline drawn by us (photos.json, cut)"
+    },
+    "dog.webp": {
+      "shows": "A man and his dog, about 1880. We cut the man out; the dog still looks up at him.",
+      "title": "Portrait of a Man and His Dog, 2017.28",
+      "from": "Pascal Sébah (Turkish, 1823 to 1886). Carte-de-visite. The Cleveland Museum of Art, Collection of Herbert Ascherman Jr.",
+      "url": "https://clevelandart.org/art/2017.28",
+      "rights": "CC0",
+      "changed": "Neutral black and white, our grain; the sitter cut out along an outline drawn by us"
+    }
+  },
+  "drawings": {
+    "dot.bin": {
+      "shows": "Dot, extension 214. She is invented: that is why she is drawn.",
+      "model": "A Telephone Operator, 1911, Library of Congress, LCCN 2006681181 (cph.3b00075), No known restrictions on publication, https://www.loc.gov/pictures/item/2006681181/",
+      "made": "Worked out from the light of the photograph as strokes of a white pencil (bake/people.py)"
+    },
+    "customer.bin": {
+      "shows": "A customer who waits for forty oak boards. She is invented too.",
+      "model": "glasses.webp, see above"
+    }
+  },
+  "made here": {
+    "card.webp, glassine.webp": "The album card and the glassine: arithmetic (bake/card.py, bake/glassine.py)",
+    "nippers.webp, pencil.webp, scissors-a.webp, scissors-b.webp": "The judge's pince-nez, the keeper's pencil, the scissors: formed and lit by arithmetic (bake/things.py)",
+    "voices.json": "Numbers of our own test, lab/own-voice (bake/voices.py): how often fourteen letter writers, and the AI's versions, use the thirty commonest small words",
+    "hands.json": "The centre lines of two typefaces, so that a pen and a pencil can write them (bake/hands.py): La Belle Aurore for the ink and Mynerve for the pencil, both changed by us; s and I of the ink are drawn by us. It stays under the licence of the two typefaces."
+  },
+  "type": {
+    "ink.woff2": { "face": "La Belle Aurore", "copyright": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com)", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/la-belle-aurore" },
+    "pencil.woff2": { "face": "Mynerve", "copyright": "Copyright 2022 The Mynerve Project Authors (https://github.com/carolinashort/MyNerve)", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/mynerve" },
+    "type.woff2": { "face": "Cutive Mono", "copyright": "Copyright 2012 The Cutive Project Authors (https://github.com/googlefonts/cutivemono)", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/cutive-mono" }
+  },
+  "for the picture researcher": [
+    "The series of the National Archives (id 5898874) has twenty photographs of homesteads, all unrestricted.",
+    "Alexander Wetmore, Album 1, Wyoming, 1910 (Biodiversity Heritage Library): Wyoming in the right year.",
+    "Hello, 1905, Library of Congress, LCCN 2013647220: a young woman with a big hat at a telephone on the wall.",
+    "Tradesmen with their tools, CC0: The Metropolitan Museum of Art 2015.400.189 and 2015.400.102, The Cleveland Museum of Art 2022.351, 2017.11 and 2022.357.",
+    "Not used because of their licences: Switchboard Operator, c1950 (CC BY 3.0); a sitter of the Kristiania studio that is CC BY 2.0; the cow in Project Gutenberg 28572 (rights unclear)."
+  ]
+}

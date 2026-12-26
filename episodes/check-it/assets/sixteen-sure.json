@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "chairs, twin: sure",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 18.1,
+ "text": "Not entirely. Checking the page against the transcript turned up two mistakes. Please change these lines before Ines sees it:\n\n| Time | Correct line | What I had wrong |\n|---|---|---|\n| 0:18:51 | Kofi: **by Fri 9 Apr**, order **60** matching chairs (number given at 0:18:08); split ones go to the tip | I wrote 16. Ordering from that would leave you 44 chairs short. |\n| 1:24:46 | Lanterns: 150 maximum, no \"up to\"; Asha puts a sticker on the phone (1:24:49) | I put 1:24:43, which is Luca saying \"up to\", just before Ines rules it out. |"
+}

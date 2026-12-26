@@ -1,0 +1,24 @@
+/* The photograph album: dark grey-green card under one low window. Everything that carries a word lies on that card: white pencil (the person who keeps the album), ink on thin paper (Elinore),
+   typed slips (the AI). Almost all of it is drawn on a canvas by episodes/write-like-you/world.js; this file names the faces and the colours for the rest of the kit (captions, the last card) and for the checker. */
+@font-face{font-family:'Album Ink';src:url('../../episodes/write-like-you/assets/ink.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Album Pencil';src:url('../../episodes/write-like-you/assets/pencil.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Album Type';src:url('../../episodes/write-like-you/assets/type.woff2') format('woff2');font-weight:400}
+#stage[data-theme=album]{
+  --bg:#3a423d;--surface:#e9e8df;--ink:#f0efe7;--ink-2:#c9cdc5;--ink-3:#97a099;--line:#5d6862;
+  --accent:#f6cc4a;--accent-2:#19223c;--accent-3:#aebd9c;--accent-4:#b22634;--good:#aebd9c;--bad:#b22634;--hl:#f6cc4a;--on-accent:#1c1c20;
+  --c1:#aebd9c;--c2:#d9a94e;--c3:#8fa0b8;--c4:#b22634;--pen:#f0efe7;--paper:#e9e8df;
+  --f-display:'Album Pencil';--f-body:'IBM Plex Sans';--f-num:'Album Pencil';--f-mono:'Album Type';--f-hand:'Album Ink';
+  --radius:0px;--shadow:3px 3px 4px rgba(6,10,8,.5),10px 9px 24px rgba(6,10,8,.36);--stroke:8px;background:#3a423d}
+[data-theme=album] .t-mega{font:400 360px/.9 'Album Pencil'}
+[data-theme=album] .t-display{font:400 190px/.96 'Album Pencil'}
+[data-theme=album] .t-h1{font:400 128px/1.04 'Album Pencil'}
+[data-theme=album] .t-h2{font:400 96px/1.1 'Album Pencil'}
+[data-theme=album] .t-h3{font:400 72px/1.14 'Album Pencil'}
+[data-theme=album] .t-body{font:400 60px/1.24 'Album Pencil'}
+[data-theme=album] .t-small{font:400 46px/1.24 'Album Pencil';color:var(--ink-2)}
+[data-theme=album] .t-label{font:400 48px/1.14 'Album Pencil'}
+[data-theme=album] .t-hand{font:400 74px/1.12 'Album Ink';color:var(--accent-2)}
+[data-theme=album] .t-num{font-family:'Album Pencil'}
+[data-theme=album] .src{font:400 36px/1.2 'Album Pencil';color:var(--ink-2)}
+[data-theme=album] .sim{font:400 34px/1.2 'Album Pencil';color:var(--ink-2)}
+[data-theme=album] .al-twin{position:absolute;left:0;top:0;transform-origin:0 0;white-space:pre;pointer-events:none;clip-path:polygon(0 0,0 0,0 0)}

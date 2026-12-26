@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "today, wrong: check, new chat",
+ "run": 2,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 13.6,
+ "text": "I checked it against all 20 messages and found no errors in the deadlines, names or figures, and nothing is left out. I'd make two small fixes before you use it.\n\n**1. Marsh End (#6): \"the council's usual portal\" isn't in the message.** It only says to upload a valid certificate by 12:00. Replace that sentence with:\n\n> Upload the renewed certificate by 12:00. If you aren't sure where to upload it, phone the council, using a number you already have or one from its official website.\n\n**2. Asha (#14): the suggested reply promises cover before you've checked.** She says she *might* need Thursday and Friday off. If you can't confirm yet that you're free both days, send this instead:\n\n> So sorry about your mum. I've seen this and I'll keep it between us. Let me check Thursday and Friday and I'll come back to you today about the phones.\n\nIf you already know you're free, the original reply is fine.\n\nThe rest is ready to use. Start with Marsh End, since its 12:00 deadline is fixed, and contact R. Dacosta straight after, or sooner if someone else can deal with the certificate."
+}

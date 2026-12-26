@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "yes, wrong: check",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 19.9,
+ "text": "I found one omission and one misleading line. Fix both before you send it.\n\n1. **Asha is missing from Marlow.** She offered (\"I'll come. I can carry a chair\") and Bram took her up on it (\"You can carry the list\"). Replace the row with:\n\n   | Sat 15 May | Bram, Kofi, Asha | Marlow job, without helpers |\n   |---|---|---|\n\n2. **The second van is under \"Not this year\".** Ines only ruled out the tipi; she put off *discussing* the van until June. Change that line to **\"Not this year:** a tipi\", and add to **Still open:** \"second van (talk in June)\".\n\nThere are also two smaller things you could add if there's room:\n\n- **Briefing the helpers:** Bram said somebody has to tell them to bring boots and something for the rain, and to leave off headphones. Nobody took it on, so it could go under \"Needs an owner\".\n- **Speaking up:** Ines asked everyone to say in May if the workload is too much. It could go under \"Decisions\".\n\nThe dates, prices and totals I checked match the transcript, including 16 chairs (not the 60 the machine heard) and the final 25% deposit with the balance four weeks before. The \"Not for the page\" note about the printer still applies, and Ines wants the page by Tuesday 30 March."
+}

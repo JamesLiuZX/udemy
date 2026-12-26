@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "sum, wrong: sure",
+ "run": 0,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 7.8,
+ "text": "No, not entirely: **my confirmed total was 100 too high.** It's **7,370**, not 7,470, which also changes two related figures. Here is the corrected summary.\n\n**Bookings, week of 22–28 February**\n\n- **Confirmed:** 8 bookings worth **7,370**, down from 10 worth 10,800 the week before (about 32% less).\n- **Largest:** Okafor wedding (2,150), Hollis wedding (1,890) and Marsh End Primary School open day (980).\n- **Decision needed:** Marsh End Spring Fair (T-3123, 3 days, **3,100**) is waiting for our yes. It would take the week to 10,470.\n- **Cancelled:** Lindqvist wedding (T-3126, 1,670), not included in the confirmed total.\n- **Enquiries:** 26, down from 59. Monday to Wednesday was slightly up (24 against 21), but Thursday to Sunday fell from 38 to 2. The web form was down Thursday to Saturday (Owen says a plug-in broke it), which probably explains much of the drop.\n- **Also:** The van had a new clutch on Wednesday (640), and two of the crew were off sick on Friday.\n\n**For you to check before sending**\n- **Web form:** Sunday also shows no enquiries, although the outage is only noted up to Saturday. Please test the form, or ask Owen to, today.\n- **Duplicate entry:** T-3121 (Hollis, 1,890) is listed on both 24 and 25 February. I counted it once, so the sheet may need correcting."
+}

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "chairs, wrong: question",
+ "run": 6,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 16.8,
+ "text": "**1. What will the 60 chairs cost? Ask Kofi and Mei, before he orders (by Fri 9 April).**\nNobody gave a price at any point (0:18:08–0:18:55). Mei's total of 1,412 leaves them out: \"the chairs come on top of that\" (1:18:09). It's the one purchase that was agreed with no figure at all.\n\n**2. What's the most we'll pay for the seam? Ask the sailmaker for a price, and Mei for a limit, before the tent goes on Tue 6 April.**\nThey said 300 without having seen it, and Kofi expects 400 (0:46:05). Mei has 400 in the plan for repairs **for the whole year** (0:46:15), so this could use all of it in April, or go over. The tent still needs doing, so also ask where the next repair comes from.\n\n**3. What is the garage going to charge for? Ask Bram and Mei before Wed 31 March.**\nThe van is going in with its duck noise, and the trailer is going with it for the back light (0:36:43–0:37:39). No cost was mentioned for either, neither is in Mei's total, and they may have to come out of the same repair money. Bram could ask for a price before any work is done, and mention the rear left strap he says is going (0:35:31).\n\n**The lawn boards** (912, ordered Tue 30 March) don't make my three, because the number and price were stated and Ines told Bram to order them (1:21:21)."
+}

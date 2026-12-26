@@ -1,0 +1,9 @@
+{
+  "note": "Everything in this folder was drawn by bake/*.py. Only the letters are other people's work.",
+  "fonts": [
+    {"file": "fonts/bodoni.woff2, fonts/bodoni-italic.woff2, fonts/bodoni-bold.woff2", "name": "Libre Bodoni", "by": "Pablo Impallari, Rodrigo Fuenzalida", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/libre-bodoni"},
+    {"file": "fonts/rozha.woff2", "name": "Rozha One", "by": "Indian Type Foundry", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/rozha-one"},
+    {"file": "fonts/aurore.woff2", "name": "La Belle Aurore", "by": "Kimberly Geswein", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/la-belle-aurore"}
+  ],
+  "pictures": []
+}

@@ -1,0 +1,27 @@
+/* The form look: thin white office paper, one green printing ink, a blue ballpoint pressed into it. The paper, the print, the pens and the things that lie there are drawn by episodes/tell-your-boss/world.js;
+   this file brings the two faces of the form and of the machine, and dresses the kit parts that are laid over it (source labels, the last card).
+   Green is only the form itself. Blue is a person. Red is a judgement. Black is the machine. Yellow is the copy the boss reads, pink the copy that goes to the director. */
+@font-face{font-family:'Form Gothic';src:url(/episodes/tell-your-boss/assets/fonts/special-gothic.woff2) format('woff2');font-weight:400 700;font-stretch:75% 125%;font-display:block}
+@font-face{font-family:'Form Wide';src:url(/episodes/tell-your-boss/assets/fonts/special-gothic-expanded.woff2) format('woff2');font-weight:400;font-display:block}
+@font-face{font-family:'Form Type';src:url(/episodes/tell-your-boss/assets/fonts/cutive-mono.woff2) format('woff2');font-weight:400;font-display:block}
+#stage[data-theme=form]{
+  --bg:#f3f4f0;--surface:#fbfcf9;--ink:#10231b;--ink-2:#0a5f38;--ink-3:#3f6b57;--line:#067442;
+  --accent:#067442;--accent-2:#18349e;--accent-3:#ce261c;--accent-4:#1e1b22;--good:#067442;--bad:#ce261c;--hl:#f7e07a;--on-accent:#f7f8f4;
+  --c1:#18349e;--c2:#ce261c;--c3:#067442;--c4:#1e1b22;
+  --f-display:'Form Wide';--f-body:'Form Gothic';--f-num:'Form Wide';--f-mono:'Form Type';--f-hand:'Form Gothic';
+  --radius:0px;--shadow:3px 3px 3px rgba(14,36,32,.30),9px 8px 18px rgba(14,36,32,.16);--stroke:8px;
+  font-weight:500}
+[data-theme=form] .t-mega{font:400 330px/.86 'Form Wide';letter-spacing:-.025em}
+[data-theme=form] .t-display{font:400 196px/.9 'Form Wide';letter-spacing:-.02em}
+[data-theme=form] .t-h1{font:400 124px/.96 'Form Wide';letter-spacing:-.012em}
+[data-theme=form] .t-h2{font:400 82px/1 'Form Wide';letter-spacing:-.008em}
+[data-theme=form] .t-h3{font:700 58px/1.06 'Form Gothic'}
+[data-theme=form] .t-body{font:500 54px/1.2 'Form Gothic'}
+[data-theme=form] .t-small{font:500 42px/1.22 'Form Gothic';color:var(--ink-2)}
+[data-theme=form] .t-label{font:700 40px/1.1 'Form Gothic'}
+/* A source is a small printed slip, as wide as its words, with the rule of the form at its left. */
+[data-theme=form] .src,[data-theme=form] .sim,[data-theme=form] .voice-label{background:#f7f8f4;color:#0a5f38;border:0;border-left:9px solid #067442;border-radius:0;box-shadow:2px 2px 2px rgba(14,36,32,.30),6px 6px 14px rgba(14,36,32,.18);white-space:nowrap}
+[data-theme=form] .src{left:46px;bottom:34px;padding:11px 20px 12px 16px;font:500 30px/1.12 'Form Gothic';transform-origin:0 100%}
+[data-theme=form] .sim{right:46px;bottom:34px;padding:11px 20px 12px 16px;font:500 30px/1.12 'Form Gothic'}
+[data-theme=form] .voice-label{background:#f7f8f4!important;color:#0a5f38!important;border:0!important;border-left:9px solid #067442!important;border-radius:0!important}
+[data-theme=form][data-format="16:9"] .voice-label{margin:14px 16px 0 0;height:54px!important;padding:0 20px 0 14px!important;font:500 30px/53px 'Form Gothic'!important}

@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/second-look/runs.jsonl",
+ "test": "second-look",
+ "arm": "promise, wrong: check, new chat",
+ "run": 8,
+ "model": "sonnet",
+ "day": "2026-12-26",
+ "seconds": 8.4,
+ "text": "**I found no mistakes. You can send it once you've added your name.** The dates and days match (Wednesday is 3 March), the figures match your notes (420 hire, 380 food), and the email states no cause and promises no refund.\n\nOne optional change: Ruth may not know who Kofi and Ines are. If so, you could write \"my colleague Kofi\" and \"Ines, who makes the decision on refunds\".\n\nIf you don't send it today, change \"tomorrow (Tuesday)\" to \"on Tuesday\"."
+}

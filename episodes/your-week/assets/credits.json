@@ -1,0 +1,8 @@
+{
+  "note": "Every picture in this folder was worked out by the programs in bake/: the cloths, the blanket, the people and the clothes as height, colour and direction of thread under one lamp (loom.py), the tools and the machine in Blender (tools.py). No photograph and no picture from elsewhere. Only the letters are other people's work. The files real-*.json are answers out of our own test (lab/one-week), letter for letter.",
+  "fonts": [
+    {"file": "jost.woff2", "name": "Jost (variable)", "by": "The Jost Project Authors, 2020", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource-variable/jost 6.0.0", "used for": "woven labels, name tape, signs, headlines cut from cloth"},
+    {"file": "sacramento.woff2", "name": "Sacramento", "by": "Astigmatic, 2012", "licence": "SIL Open Font License 1.1", "from": "npm @fontsource/sacramento 6.0.0", "used for": "the gold name on the sewing machine"}
+  ],
+  "pictures": []
+}

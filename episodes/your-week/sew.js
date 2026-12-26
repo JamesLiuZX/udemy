@@ -1,0 +1,39 @@
+// Sewing anywhere on the table, not only round the patches of the blanket: a seam along any path, made by the machine or by a hand; words on tape that a needle pulls out of the cloth; a reel that rolls away; counting with buttons that carry a flag.
+import { h2, vn } from './light.js';
+import { PILES, NAVY } from './letters.js';
+import { drawPiece, drawStitch, strand, curve, slack, ease, cl, mix } from './stage.js';
+import { drawNeedle } from './props.js';
+import { tool, drawTool } from './tools.js';
+import { reel } from './felt.js';
+
+/** A seam along pts [[x, y], ...] on the table.
+ *    seam(st, [[300, 480], [1600, 480]], { pile: 'alone', at: 1, dur: 1.2 })                              the machine: quick, straight, all stitches alike
+ *    seam(st, [[300, 640], [900, 660], [1600, 610]], { pile: 'hand', at: 1, dur: 6, by: 'hand', crooked: 1 })   somebody who hasn't done this before
+ *  pile: thread and stitch of one of the four piles; or kind: 'run' | 'cross' | 'chain' | 'blanket', color. at: -1: it is there already. by: 'machine', 'hand' or null (nobody is seen). k: how large (1: as on the blanket of the week). closed: back to the beginning. me.end(t): where it has got to, me.n: how many stitches. */
+export function seam(st, pts, { pile = 'alone', kind = null, color = null, at = -1, dur = 1.4, by = pile === 'hand' ? 'hand' : 'machine', crooked = 0, k = 1.6, closed = false, r = 2.15, z = 1, seed = 1, off = 1e9 } = {}) {
+  const pl = PILES[pile], K = kind || pl.stitch, col = color || pl.color, P = closed ? [...pts, pts[0]] : pts, Q = P.length > 2 && !closed ? curve(P, 14) : P, S = [0]; for (let i = 1; i < Q.length; i++) S.push(S[i - 1] + Math.hypot(Q[i][0] - Q[i - 1][0], Q[i][1] - Q[i - 1][1])); const len = S[S.length - 1], spot = d => { let i = 1; while (i < S.length - 1 && S[i] < d) i++; const u = cl((d - S[i - 1]) / Math.max(1e-6, S[i] - S[i - 1]), 0, 1.2); return [mix(Q[i - 1][0], Q[i][0], u), mix(Q[i - 1][1], Q[i][1], u), Math.atan2(Q[i][1] - Q[i - 1][1], Q[i][0] - Q[i - 1][0])]; };
+  const step = 22, L = []; let d = 0, n = 0; while (d < len - step * k * .5) { const [x, y, a] = spot(d), j = m => (h2(n, m, seed) - .5) * crooked; L.push([x + Math.cos(a + 1.57) * j(1) * 26 * k, y + Math.sin(a + 1.57) * j(1) * 26 * k, a + j(2) * .9, 1 + j(3) * .7]); d += step * k * (1 + j(4) * 1.1); n++; }
+  const t0 = at < 0 ? -9 : st.s.at(at), f = t => at < 0 ? 1 : cl((t - t0) / dur); if (by === 'machine' && at >= 0) tool(st.s, 'foot'); const draw1 = (c, [x, y, a, g], i) => { const q = Math.round(a / 1.5708), rest = a - q * 1.5708; c.save(); c.translate(x, y); c.rotate(rest); c.scale(k * g, k); drawStitch(c, K, col, 0, 0, ((q % 4) + 4) % 4, i % 4, { step, r }); c.restore(); };
+  const me = st.draw((c, t) => {
+    const p = f(t), m = p * L.length; for (let i = 0; i < Math.floor(m + 1e-6); i++) draw1(c, L[i], i); if (at < 0 || t < t0 - .25 || t > t0 + dur + .3) return;
+    const come = ease.out(cl((t - t0 + .25) / .25)), leave = ease.in(cl((t - t0 - dur) / .3)), away = (1 - come + leave) * 260 * k, i = Math.min(L.length - 1, Math.floor(m)), u = p >= 1 ? 1 : m - i, A = L[i], B = L[Math.min(L.length - 1, i + 1)], ang = A[2];
+    if (by === 'machine') drawTool(c, 'foot', mix(A[0], B[0], u) + away * .5, mix(A[1], B[1], u) - away, spot(i * step * k)[2], { k: .84 * k, lift: 6 + away * .2 });
+    if (by === 'hand') { const nn = ang + Math.PI / 2, v = cl(u / .55), dip = Math.sin(Math.PI * v), X = mix(A[0], A[0] + Math.cos(ang) * step * k * .62, v) + Math.cos(ang) * 26 * k * ease.out(cl((u - .5) / .5)), Y = mix(A[1], A[1] + Math.sin(ang) * step * k * .62, v) + Math.sin(ang) * 26 * k * ease.out(cl((u - .5) / .5)), e = drawNeedle(c, X - Math.cos(nn) * away * .3, Y - away * .7, ang + .35 * dip, 96 * k, { lift: 10 + away * .2, thick: 3.6 * k }), b = L[Math.max(0, i - 1)], T = [], wave = 22 * Math.sin(t * 5); if (p < 1) { for (let j = 0; j <= 22; j++) { const w = j / 22, s = Math.sin(Math.PI * w); T.push([mix(e[0], b[0] + Math.cos(b[2]) * step * k * .6, w) + (Math.cos(nn) * (30 + wave) - Math.cos(ang) * 46) * s * k, mix(e[1], b[1] + Math.sin(b[2]) * step * k * .6, w) + (Math.sin(nn) * (30 + wave) - Math.sin(ang) * 46) * s * k]); } strand(c, T, 2 * k, col, { lift: w => 9 * k * Math.sin(Math.PI * w) }); } }
+  }, { z, off, key: t => (f(t) * L.length).toFixed(3) + (at >= 0 && t > t0 - .25 && t < t0 + dur + .3 ? t.toFixed(3) : '') }); me.n = L.length; me.end = t => L[Math.min(L.length - 1, Math.floor(f(t) * L.length))]; me.len = len; return me;
+}
+
+/** A needle pulls a length of tape out of a slit in the cloth, its first word first: for the sentence that everything turns on.
+ *    pull(st, tape('Ask me what is missing.', { size: 92 }), { x: 960, y: 470, at: 1, dur: 2.4 })
+ *  x, y: the middle of the tape when it lies there. slit: false: no hole is seen (it comes from behind the edge of something). */
+export function pull(st, p, { x = 960, y = 480, k = 1, at = 0, dur = 2.2, rot = 0, slit = true, color = NAVY, z = 2, w = 0, off = 1e9 } = {}) {
+  const t0 = st.s.at(at), W = p.w - 2 * (p.pad || 0) + 10, X1 = W / 2, H = p.h - 2 * (p.pad || 0), go = t => { const u = cl((t - t0) / dur), n = 3; return (Math.floor(u * n) + ease.io(cl((u * n) % 1 * 1.18))) / n * (u < 1 ? 1 : 0) + (u >= 1 ? 1 : 0); }, me = st.draw((c, t) => {      // in three draws of the thread, as an arm does it
+    const e = go(t), L = W * e, far = cl((t - t0 - dur) / .7), a = X1 - L; if (slit && e > 0) { c.save(); c.translate(X1 + 1, 0); for (const [g, al] of [[1.2, .3], [1.05, .45], [.9, 1]]) { c.globalAlpha = al; c.fillStyle = '#0d0a10'; c.beginPath(); c.ellipse(0, 0, 9 * g, H * .60 * g, 0, 0, 7); c.fill(); } c.globalAlpha = 1; for (let i = 0; i < 26; i++) { const an = i / 26 * 6.283, c1 = Math.cos(an), s1 = Math.sin(an); strand(c, [[c1 * 9, s1 * H * .6], [c1 * 21, s1 * H * .69]], 1.7, '#d9d4c6', { shadow: .2, ply: false }); } c.restore(); }
+    if (e > 0) { c.save(); c.beginPath(); c.rect(-W * 2, -H * 2, W * 2 + X1 + 1, H * 4); c.clip(); c.translate(a - (p.pad || 0) + 5, -p.h / 2 + 5 * Math.sin((1 - e) * 9) * (1 - e)); drawPiece(c, p, { lift: 3 + 10 * (1 - e) }); c.restore(); }
+    if (far < 1) { const lead = 150 + 60 * (1 - cl((t - t0) / .4)), nx = a - lead - 900 * ease.in(far) - 90, ny = -20 * (1 - e) - 120 * ease.in(far); const tail = drawNeedle(c, nx - 150, ny, Math.PI + .06, 210, { lift: 24, thick: 7 }); if (e < 1 || far < .35) strand(c, slack(tail, [a + 14, 0], 16 + 20 * Math.abs(Math.sin(t * 3)), 0), 3, color, { lift: 9 }); else strand(c, slack(tail, [tail[0] + 260, tail[1] + 30], 50, 0), 3, color, { lift: 9 }); }
+  }, { x, y, k, rot, z, on: t0 - .4, off, key: t => cl((t - t0) / dur).toFixed(4) + cl((t - t0 - dur) / .7).toFixed(3) }); void w; return me;
+}
+
+/** A reel rolls across the table and leaves its thread behind. from, to: [x, y]; back: when it is put back (it is lifted and carried). */
+export function roll(st, color, { from, to, at = 0, dur = 1.3, k = .9, back = 1e9, z = 2 } = {}) {
+  const p = reel(color), t0 = st.s.at(at), a = Math.atan2(to[1] - from[1], to[0] - from[0]); return st.draw((c, t) => { const u = ease.out(cl((t - t0) / dur)), h = ease.io(cl((t - back) / .9)), x = mix(mix(from[0], to[0], u), from[0], h), y = mix(mix(from[1], to[1], u), from[1], h) - 90 * Math.sin(Math.PI * h); if (u > .01 && h < 1) { const P = [], n = 24; for (let i = 0; i <= n; i++) { const v = i / n; P.push([mix(from[0], x, v) + Math.cos(a + 1.57) * 26 * Math.sin(v * 9) * (1 - v) * u, mix(from[1], y, v) + Math.sin(a + 1.57) * 26 * Math.sin(v * 9) * (1 - v) * u]); } strand(c, P, 2.6, color, { lift: 1 }); } c.translate(x, y); c.rotate(a + 1.57 + .12 * Math.sin(u * 7) * (1 - u)); c.scale(k, k); c.translate(-p.w / 2, -p.h / 2); drawPiece(c, p, { lift: 24 + 90 * Math.sin(Math.PI * h) }); }, { z, on: t0, key: t => cl((t - t0) / dur).toFixed(4) + cl((t - back) / .9).toFixed(4) });
+}
