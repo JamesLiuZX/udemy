@@ -232,6 +232,23 @@ If the kit lacks something, build it inside the episode first. Move it to the ki
 like stop motion: the clock of the things ticks twelve times a second, only the camera glides. That costs almost nothing to render, because most frames equal the one before, and it looks like a real table.
 To run Blender's Python: `pip install bpy` in a virtual environment of its own (about 1 GB on disk), then `python -W ignore studio/blender/table.py --draft --sheet`.
 
+### Six worlds, each made for one film
+
+The films of season one don't use a look from the table. Each has a world of its own, built by an art director before the script was drawn (`studio-worlds`). The manual is the head of
+`world.js`, the proof is its bench: `node studio/tools/stills.mjs episodes/<slug> --scenes bench.js --sheet`. What was baked by a program lies in `assets/`, the program in `bake/`.
+
+| World | Where | What it is | The rule that carries the meaning |
+| --- | --- | --- | --- |
+| **the form** | `episodes/tell-your-boss/`, theme `form` | one endless office form, green print on thin white paper with a yellow and a pink copy under it; the camera is a lens on the paper | what somebody writes goes through to the copies, and somebody else gets those |
+| **the album** | `episodes/write-like-you/`, theme `album` | an old photograph album with corners, tissue, pressed plants, a wagon and a straw hat | ink is hers, type is the machine's |
+| **the paper house** | `episodes/office-keys/`, theme `paperhouse` | a vet's practice on a quay at night, a toy theatre of cut paper, photographed in Blender once by the moon and once by its lamps | a lit room is a place where somebody has looked |
+| **the quilt** | `episodes/your-week/`, theme `quilt` | a blanket sewn from working clothes, every thing a relief under one low lamp, from a single stitch to 271 patches | the colour of the thread says who does the task |
+| **the field guide** | `episodes/check-it/`, theme `plate` | copper engravings on cool white plate paper, coloured by hand; insects are mistakes, nets are checks | print is black, and only looking puts colour on it |
+| **one piece of wire** | `episodes/whole-map/wire.js` | the bus ride of the free course, bent from a single wire before a white wall | the line never breaks, and its shadow tells the time |
+
+They are not for a second film. What can be borrowed is the way they were made: decide on one material, let one lamp light everything, give every colour one meaning, and build the picture
+that carries the film first.
+
 One film, one look. Read the header of the look's file and its example before you write a line. The older `base` theme is for benches only.
 
 **What looks machine-made changes every few months.** In December 2026 the newest sign is a whole screen flooded with flat yellow, pink or sky blue under a heavy headline. (Before that: cream with a
