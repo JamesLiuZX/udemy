@@ -1,0 +1,49 @@
+# Own voice: what does it take to make an AI write like one particular person?
+
+Written on 26 December 2026, after a small pilot and before the first run that counts, for the film about writing in your own voice.
+
+**The question.** People ask an AI for "my voice" in many ways: with adjectives, with one good letter, with five, with a style sheet, or by mending a finished draft. Which of these brings it nearer to the person, and what does it cost?
+
+**The person.** Elinore Pruitt Stewart (1876 to 1933). She washed and cleaned in Denver, went to Wyoming in 1909, and wrote letters about it to a woman she had worked for. "Letters of a Woman Homesteader" (1914) and "Letters on an Elk Hunt" (1915) are out of copyright, about 75,000 words. Nobody can mistake her, and she never wrote an e-mail. The passages come from Project Gutenberg (16623 and 28572). Every cut is in `books.py`.
+
+**Part one: sixteen of her own letters, written again.** For sixteen pieces of real letters (86 to 180 words, `passages.json`) we wrote notes in our own flat words (`notes.json`). The AI writes the piece from the notes. So the real one and ours say the same thing, and only the manner can differ. One answer from each of three sizes of Claude, 48 for each version.
+
+**Part two: four messages from an office in January 2027.** Away until Thursday, a delivery two days late, no to a meeting on a Friday at four, an unpaid bill. Two answers from each size, 24 for each version. People and firms are invented (searched on the web on 26 December 2026: no firm called Ruddle and Moss turned up).
+
+**The versions, word for word** (`notes.json`). All begin with the same request and end with the notes.
+
+- `plain`: "Write this part of a letter to a friend for me, from my notes below. About {n} words. Leave out the greeting and the signature. Write only the finished text." For the office: "Write this message for me. The facts are below. I sign with E. Write only the finished text, ready to send."
+- `adjectives`: "Write it in my voice: warm, funny, plain-spoken, lively and modest."
+- `best`: "Write it so that it sounds like me. Here are five passages that I have written." and five passages picked by hand because they are the most fun to read.
+- `five`: the same words, and five passages drawn by dice (seed 1909) from 84 that hold none of her family's names. Three such sets, used equally often.
+- `sheet`: "Write it in my voice. This sheet says how I write." and a voice sheet of one page. The same model made it before from the same five passages. The passages themselves are not shown.
+- `never`: `five`, and then "And this is what I never do." with a list of at most ten lines. The same model made the list: it wrote the five passages again "the way you would write it for anybody", laid both side by side and listed what it had done and she never does.
+- `after`: first the plain draft, then in the same chat "Now make it sound like me. Here are five passages that I have written."
+- `name` (letters only, a control): "Write it in the voice of Elinore Pruitt Stewart, who wrote "Letters of a Woman Homesteader"."
+
+In all 9 sheets, 9 lists, 28 times the question who wrote this, 384 letters, 168 messages.
+
+**The book is famous enough to be known.** So we ask every size of Claude who wrote the passages, and Opus who wrote the sixteen real letters. We count lines that a version shares with the real letter and that were not in the notes. `name` shows what a model does from memory alone. The small size did not know her in the pilot, so it is the cleaner case.
+
+**How we count, by program** (`count.py`).
+
+1. The sum. Burrows's Delta over the hundred most common words of fourteen letter writers of about the same years (hers, and thirteen others, 7,000 to 110,000 words each). How often does each small word come, compared with her books? The gap is measured in "usual differences between writers" and averaged. Before any run we tried it on real letters: 233 of 241 pieces of 1,800 words went to the right writer, 25 of 25 of hers, and nobody else's was called hers. With only her first book as the yardstick, 14 of 14 pieces of the second one were called hers. Her own pieces lie at 1.02 to 1.46 from her books, other people's at 1.17 or more (median 1.60). The sixteen real letters of this test together: 1.43.
+   One pool holds all sixteen letters, one answer for each, and is drawn 1,000 times. Whether a gap between two versions can be luck: swap their answers at random, 2,000 times.
+2. Country words. Nine words are hers: plumb, powerful, powerfully, mighty, mightily, reckon, heap, heaps, dandy. In her books they make 1.1 of 1,000 words. More than that is a costume.
+3. Length of sentences, contractions, commas, semicolons, dashes, brackets, exclamation marks. (Brackets: 3 in 69,000 words of hers.)
+4. Lines of five words or more copied from the passages.
+
+**How we judge, blind** (`judge.py`). A fresh Opus sees two real passages that no version has seen, and then all versions of one letter, shuffled, with the real one among them: rank them by how likely they are to be by the same writer. Everything twice, with other passages and in another order. The same for the office messages, without a real one, because there is none. Another fresh Opus compares every text with the notes, twice: a fact missing, something made up, a feeling that nobody mentioned, a promise. The real letters are marked as well, to see how strict the marker is.
+
+**The pilot.** 36 + 10 + 6 + 2 + 3 runs (`pilot.jsonl`), and the ranking on 18 of these texts (`pilot-rank.json`). It showed three faults in the material, and we mended them: the first notes were half sentences that the plain version simply copied, so they are in telegram style now; the request for the comparison as a second message made Haiku write the passages again, so it is one message now; the marker needed the same quotation marks and dashes everywhere. Sonnet and Opus knew every passage as hers. Haiku knew the five best, and none of the three sets drawn by dice.
+
+**What we expect.**
+
+- The sum: `five` goes about a third of the way from `plain` to the real letters. `never` a little further. `best` not further than `five`. `sheet` and `after` half as far as `five`. `adjectives` nowhere. The real letters are called hers, `five` in under half of the draws.
+- Country words: `best`, `sheet` and `name` at least three times as many as she used.
+- The judge puts the real letter first in at least 80 of 96. Then `never`, `five` and `best`, then `after`, `sheet`, `name`, then `adjectives`, and `plain` last.
+- Something made up (an event, a feeling or a promise, both markers): `plain` under 1 in 10, every version with a voice at least 3 in 10.
+
+**What would prove us wrong.** We believe that a voice lives in the small words and in the things one never does, and that an AI takes these from samples and not from a description. If `five` is not nearer to her than `plain` (more than 5 in 100 swaps give the same gap), the samples do not teach the small words. If `sheet` does as well as `five`, a description is enough. If `never` does no better than `five`, the list of nevers is ballast. If `best` does as well as `five`, it does not matter which passages one takes.
+
+**Afterwards.** The page that a viewer is told to make gets tested as a whole before anybody copies it. Its wording and what we expect of it will be added below, with the time, before its runs.

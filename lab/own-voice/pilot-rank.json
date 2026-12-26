@@ -1,0 +1,164 @@
+{
+ "letters|heat|mixed|0": [
+  {
+   "turn": 0,
+   "known": [
+    2,
+    7
+   ],
+   "order": [
+    "original",
+    "five pilot",
+    "plain pilot",
+    "plain pilot 2"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    2
+   ],
+   "order": [
+    "original",
+    "five pilot",
+    "plain pilot",
+    "plain pilot 2"
+   ]
+  }
+ ],
+ "mails|unpaid|mixed|0": [
+  {
+   "turn": 1,
+   "known": [
+    8,
+    1
+   ],
+   "order": [
+    "five pilot 2",
+    "plain pilot 2"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    3
+   ],
+   "order": [
+    "five pilot 2",
+    "plain pilot 2"
+   ]
+  }
+ ],
+ "mails|late|mixed|0": [
+  {
+   "turn": 1,
+   "known": [
+    5,
+    8
+   ],
+   "order": [
+    "five pilot",
+    "five pilot 2"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    6
+   ],
+   "order": [
+    "five pilot",
+    "five pilot 2"
+   ]
+  }
+ ],
+ "mails|away|mixed|0": [
+  {
+   "turn": 1,
+   "known": [
+    2,
+    8
+   ],
+   "order": [
+    "best pilot",
+    "best pilot 2",
+    "adjectives pilot",
+    "plain pilot",
+    "plain pilot 2"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    0,
+    4
+   ],
+   "order": [
+    "best pilot 2",
+    "best pilot",
+    "adjectives pilot",
+    "plain pilot",
+    "plain pilot 2"
+   ]
+  }
+ ],
+ "letters|cabin|mixed|0": [
+  {
+   "turn": 1,
+   "known": [
+    1,
+    5
+   ],
+   "order": [
+    "original",
+    "five pilot 2",
+    "plain pilot 2"
+   ]
+  },
+  {
+   "turn": 0,
+   "known": [
+    8,
+    9
+   ],
+   "order": [
+    "original",
+    "five pilot 2",
+    "plain pilot 2"
+   ]
+  }
+ ],
+ "letters|confession|mixed|0": [
+  {
+   "turn": 0,
+   "known": [
+    1,
+    6
+   ],
+   "order": [
+    "original",
+    "five pilot",
+    "five pilot 2",
+    "plain pilot",
+    "plain pilot 2"
+   ]
+  },
+  {
+   "turn": 1,
+   "known": [
+    1,
+    9
+   ],
+   "order": [
+    "original",
+    "five pilot",
+    "five pilot 2",
+    "plain pilot 2",
+    "plain pilot"
+   ]
+  }
+ ]
+}

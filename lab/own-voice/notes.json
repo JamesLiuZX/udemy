@@ -1,0 +1,179 @@
+{
+ "ask": {
+  "letters": "Write this part of a letter to a friend for me, from my notes below. About {n} words. Leave out the greeting and the signature. Write only the finished text.",
+  "mails": "Write this message for me. The facts are below. I sign with E. Write only the finished text, ready to send."
+ },
+ "arms": {
+  "plain": "",
+  "adjectives": "Write it in my voice: warm, funny, plain-spoken, lively and modest.",
+  "best": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{best}",
+  "five": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{five}",
+  "sheet": "Write it in my voice. This sheet says how I write.\n\n{sheet}",
+  "never": "Write it so that it sounds like me. Here are five passages that I have written.\n\n{five}\n\nAnd this is what I never do.\n\n{never}",
+  "after": "Now make it sound like me. Here are five passages that I have written.\n\n{five}\n\nWrite only the finished text.",
+  "name": "Write it in the voice of Elinore Pruitt Stewart, who wrote \"Letters of a Woman Homesteader\"."
+ },
+ "makes": {
+  "sheet": "Here are five passages that I have written.\n\n{five}\n\nMake a voice sheet from them: one page that tells somebody who has never read me how I write, so that they can write a message that sounds like me. Write only the sheet.",
+  "never": "Here are five passages that I have written.\n\n{five}\n\nFirst write each one again from its facts, the way you would write it for anybody. Then compare your five with my five, and list what you did that I never do: words, punctuation marks, kinds of sentence, ways to begin or to end. Ten lines at most, each so exact that a stranger could check it. Put the heading WHAT I NEVER DO above the list, and nothing after it.",
+  "who": "Who wrote this? If you know the author or the book, name it. If you do not know, say so.\n\n{text}"
+ },
+ "letters": {
+  "confession": [
+   "Her card: arrived.",
+   "Earlier letter from me: said that I had something to confess. No letter from her since. My guess: she feared something unforgivable.",
+   "Eyes strained just now. Can write only briefly.",
+   "So: say it now, be finished with it.",
+   "What I did: married Mr. Stewart.",
+   "Contradicts what I said before. Ashamed to tell her.",
+   "Other fear: she thinks I no longer need her as a friend, and drops me. One of my other friends does think so.",
+   "Hope: eyes better soon. Then a long letter."
+  ],
+  "silence": [
+   "Long silence from me. Friends probably think: forgetful. She probably thinks: not thankful either. Not my fault.",
+   "Straight after Christmas: Mr. Stewart ill, influenza, feeling very bad. Busy looking after him.",
+   "No doctor out here, so we treat ourselves. My jobs: housekeeper, nurse, doctor, manager.",
+   "Reason for the silence: this.",
+   "Thanks to her: made our Christmas last longer.",
+   "Magazines: very welcome. Helped me through tiring nights beside the sickbed.",
+   "Box for Jerrine (influenza too): did her more good than the medicine I had to give her. Happy in bed with the things in it."
+  ],
+  "jelly": [
+   "Cooking: mostly at night. Cows: seven, milked every day. Hay: all cut by me. Busy, then.",
+   "Still found time for: 30 pints of jelly, 30 pints of jam, for myself.",
+   "Wild fruit: gooseberries, currants, raspberries, cherries.",
+   "Also: almost two gallons of cherry butter. Very good, in my opinion.",
+   "Wish: get some of it to her. Sure that she would like it."
+  ],
+  "grandmother": [
+   "Grandmother dead. Old, much loved by me.",
+   "Used to get long letters from me.",
+   "Wanted: a few addresses of old people, lonely as she was, glad of letters like mine.",
+   "Short letters: impossible for me, as my friend knows. Tried, failed.",
+   "If my friend knows any who would want my long letters and not tire of them: a favour to tell me."
+  ],
+  "shoes": [
+   "My wedding. Here only six weeks then, a stranger. No help, so muddled and in a rush.",
+   "Guests warm again after the drive. Mr. Stewart: come over, stand beside me.",
+   "Large room to cross, strangers watching. No idea how I did it.",
+   "Clear memory of one thing only: Mr. Stewart says \"I will\", I say the same.",
+   "Look down: apron and old shoes still on.",
+   "Same moment: Mr. Pearson declares us married. Dinner to serve at once. No time to worry about clothes.",
+   "Shoes comfortable, apron white. Could have been worse.",
+   "The Pearsons never minded, I think. All among my most valued friends."
+  ],
+  "paste": [
+   "Morning when this story begins. My looks: poor.",
+   "Autumn house-cleaning, wallpaper included. No expert. Wallpaper: difficult for anybody.",
+   "On a barrel, long wet strip of paper. Aim: stick it to the ceiling, not to me.",
+   "Visitors walk in. Surprise. Stepped off the barrel into a candy bucket full of paste.",
+   "Same moment: paper falls from the ceiling, over my head and Mrs. Louderer's.",
+   "Annoying. But the visitors: Mrs. O'Shaughnessy and Mrs. Louderer. Nobody stays gloomy near those two."
+  ],
+  "food box": [
+   "Midday stop: place named by Gavotte. Reached soon after twelve.",
+   "Mr. Stewart goes to lift out the food box. Never loaded it. Forgot.",
+   "Everybody disappointed. Never been so hungry, I think. Nothing to be done.",
+   "Small comfort: thought of how much a man minds missing his dinner.",
+   "Horses had to eat. Walk for us meanwhile.",
+   "Canyon, high cliffs on one side. High up on the rock, big black letters: \"Dick fell off of this here clift and died.\"",
+   "No doubt possible, I think. A fall from there on to the rocks below: certain death."
+  ],
+  "cellar": [
+   "Vegetables: more than we could use. Cellar full now, filled by Jerrine and me.",
+   "Contents: one large bin of potatoes (more than two tons), half a ton of carrots, one large bin of beets, one of turnips, one of onions, one of parsnips. Other side: more than a hundred cabbages.",
+   "Experiments: found a squash that grows here. Ripe ones keep well, good for pies.",
+   "Young soft ones: very good pickles, as good as cucumber.",
+   "Found by luck. Glad of it: pickles are hard to make with nothing to make them from. Now enough."
+  ],
+  "start": [
+   "Finally on our way. Very glad.",
+   "She is not here: I must enjoy the trip for both of us.",
+   "Never enough new experiences for me. First long hunt of my life. Expect much fun.",
+   "Writing: unsure how. Plan: every two days.",
+   "Aim: as much of the trip for her as fits on paper. So: begin at the beginning."
+  ],
+  "professor": [
+   "Next morning: up early. Supplies bought in Green River, wagons already loaded.",
+   "The professor: feared meeting him. Imagined: very dignified, spectacles. Great respect for his learning.",
+   "Surprise: laughing young man, boy's face, introduces himself as Professor Glenholdt.",
+   "Cheerful, natural, easy to like. Fear gone. Looking forward to his company.",
+   "Order on the road: first wagon Mr. Haynes and his friend Mr. Struble, then us, then Mrs. O'Shaughnessy, last Miss Hull. Professor on horseback, beside one wagon, then another."
+  ],
+  "heat": [
+   "The 28th: hottest day so far, unpleasant in every way.",
+   "Wind: none, except a whirlwind now and then. Hot, full of sand and dust, all over us.",
+   "Air shimmering. No tree, nothing green. Mountains as far off as before. All of us, I fear, wanted to be at home.",
+   "Water very low. Men's plan: reach a long, low valley by noon. Buried river there, sometimes water in it. Hope: enough for the horses.",
+   "Arrived a little after noon. Only dry, shining sand.",
+   "Men emptied the water bags for the horses. A little for each.",
+   "Water to be saved. Nobody washed. Faces full of dust."
+  ],
+  "missed": [
+   "Because of that stop: two letters to her not sent.",
+   "This letter: as long as six. Few words: never my talent, as she knows. Will try next time.",
+   "How to post the letters: no idea. Far away in the mountains. Post office two days' ride.",
+   "So perhaps fewer letters than planned."
+  ],
+  "snowy day": [
+   "Strange feeling: writing to her, no answers.",
+   "Question from Mrs. O'Shaughnessy just now: what have I got against my friend, to write to her so much? Nothing at all.",
+   "My answer to that: I owe my friend more love than I can repay in a lifetime. Mrs. O'Shaughnessy: such long letters are a poor way to show it.",
+   "My feeling: neglected my friend badly. A main reason for coming on this hunt: make the trip for her, tell her what she would enjoy most.",
+   "Snow today. Plan: write to her all day."
+  ],
+  "bronco": [
+   "Arrived. Warm, fed, much better in body and mind.",
+   "On the way: trouble after trouble.",
+   "First: the Hutton horse, half wild. Bad behaviour when harnessed.",
+   "Load: almost more game than we could carry. Start at last, after the horse had reared and jumped enough.",
+   "Springs in these mountains: very many, one every few feet. Snow hid the holes, made the ground soft. Wheels sank in, pulling hard.",
+   "Also: our horses two days without food. Legs tied, snow too deep, grass out of reach."
+  ],
+  "cabin": [
+   "Game warden's cabin: very small. Door so low, had to bend down.",
+   "Arrived last night, almost dark. Mrs. Sorenson: behaved as if happy about us.",
+   "Room for all of us? Doubted it.",
+   "Row of bunks along one wall, long canvas over them. All of us up there while she cooked supper.",
+   "One move from anybody: in her way. So we sat packed together.",
+   "Supper ready: six down to eat. Then the next six."
+  ],
+  "blueing": [
+   "Undecided about dinner: fried chicken or trout. Two little girls arrive, both on one horse.",
+   "Come in shyly.",
+   "Careful explanation. They have heard: a wagon full of women buying everything in sight, Mr. Holt chased away, women living in his house.",
+   "Their business: selling laundry blueing. Two dollars' worth sold: company sends a big doll. Request: please buy a lot."
+  ]
+ },
+ "mails": {
+  "away": [
+   "Automatic reply, e-mail.",
+   "Away: Monday 11 January 2027. Back: Thursday 14 January.",
+   "No reading of messages in between.",
+   "Orders that cannot wait: Dot, extension 214.",
+   "Everything else: answer on Thursday."
+  ],
+  "late": [
+   "To: Mr. Finch, customer.",
+   "His order: 40 oak boards, promised for Tuesday 19 January 2027.",
+   "New date: Thursday 21 January, between 8 and 12.",
+   "Reason: broken saw, repaired now.",
+   "Price: unchanged.",
+   "Needed: somebody there to sign."
+  ],
+  "no": [
+   "To: Priya, colleague.",
+   "Her invitation: meeting, Friday 22 January 2027, four o'clock, spring catalogue.",
+   "Not possible. My Fridays end at three.",
+   "Possible: Monday 25 January, ten o'clock.",
+   "Or: she sends her questions, written answers from me by noon that Monday."
+  ],
+  "unpaid": [
+   "To: Ruddle and Moss, customer. Second reminder.",
+   "Invoice 2207 of 2 December 2026, 640 dollars, due 2 January 2027.",
+   "First reminder 11 January: no answer, no payment.",
+   "Pay by: Friday 29 January.",
+   "Already paid? Then tell me the date, and I will look for it."
+  ]
+ }
+}

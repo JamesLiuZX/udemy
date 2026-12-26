@@ -1,0 +1,81 @@
+"""Runs the test: every answer goes to runs.jsonl.
+
+    python3 lab/own-voice/go.py makes            the voice sheets, the lists of what she never does, and the question who wrote this
+    python3 lab/own-voice/go.py main             the letters and the mails (needs the sheets and the lists)
+    python3 lab/own-voice/go.py main --dry       only says what is still to do
+
+A set is one of three times five passages, drawn by dice. A model writes with the sheet and the list it made itself from the same set.
+"""
+import argparse
+import concurrent.futures as cf
+import json
+import random
+import re
+import sys
+import threading
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent))
+from run import ask                                        # noqa: E402
+
+D, P = (json.loads((HERE / f).read_text()) for f in ("notes.json", "passages.json")); MODELS = ("haiku", "sonnet", "opus")
+passages = lambda texts: "\n\n".join(f"{i}. {t}" for i, t in enumerate(texts, 1)); FIVE = {s: passages([x["text"] for x in v]) for s, v in P["sets"].items()}; BEST = passages(P["best"].values())
+bullets = lambda x: "\n".join("- " + l for l in x); key = lambda r: (r["arm"], r["item"], r["model"], r["rep"])
+
+
+def saved(f="runs.jsonl"): p = HERE / f; return {key(r): r for r in map(json.loads, p.read_text().splitlines())} if p.exists() else {}
+def pick_set(i, m, rep): return str(1 + (i + MODELS.index(m) + rep) % 3)                  # so that every version meets every set equally often
+
+
+def message(part, item, arm, model, s, have):
+    """The message for one run: the request, the voice, the notes. ("after" is a second message, see jobs.)"""
+    n = len(P["letters"][item].split()) if part == "letters" else 0; ask_ = D["ask"][part].format(n=5 * round(n / 5)); notes = "My notes:\n\n" + bullets(D[part][item])
+    got = lambda what: re.split(r"WHAT I NEVER DO\W*", have[(f"makes: {what}", f"set {s}", model, 0)]["text"])[-1].strip()       # of the comparison only the list is used
+    voice = D["arms"][arm].format(best=BEST, five=FIVE[s], **({"sheet": got("sheet")} if arm == "sheet" else {}), **({"never": got("never")} if arm == "never" else {}))
+    return "\n\n".join(x for x in (ask_, voice, notes) if x)
+
+
+def jobs(phase, have):
+    if phase == "makes":
+        for m in MODELS:
+            for s in FIVE:
+                yield dict(arm="makes: sheet", item=f"set {s}", set=s, model=m, rep=0, prompt=D["makes"]["sheet"].format(five=FIVE[s]))
+                yield dict(arm="makes: never", item=f"set {s}", set=s, model=m, rep=0, prompt=D["makes"]["never"].format(five=FIVE[s]))
+                yield dict(arm="makes: who", item=f"set {s}", set=s, model=m, rep=0, prompt=D["makes"]["who"].format(text=FIVE[s]))
+            yield dict(arm="makes: who", item="best", set="", model=m, rep=0, prompt=D["makes"]["who"].format(text=BEST))
+        for k, t in P["letters"].items(): yield dict(arm="makes: who", item=k, set="", model="opus", rep=0, prompt=D["makes"]["who"].format(text=t))      # does the judge know the real letters?
+        return
+    for part, reps in (("letters", 1), ("mails", 2)):
+        arms = [a for a in D["arms"] if part == "letters" or a != "name"]
+        for i, item in enumerate(D[part]):
+            for m in MODELS:
+                for r in range(reps):
+                    s = pick_set(i, m, r)
+                    for arm in arms:
+                        job = dict(arm=f"{part}: {arm}", item=item, set=s if arm in ("five", "sheet", "never", "after") else "", model=m, rep=r)
+                        if arm == "after":                 # a second message under the plain draft with the same number
+                            draft = have.get((f"{part}: plain", item, m, r))
+                            if draft: yield dict(job, prompt=D["arms"]["after"].format(five=FIVE[s]), before=[(message(part, item, "plain", m, s, have), draft["text"])])
+                        elif arm in ("sheet", "never") and (f"makes: {arm}", f"set {s}", m, 0) not in have: continue
+                        else: yield dict(job, prompt=message(part, item, arm, m, s, have))
+
+
+def run(todo, f="runs.jsonl", at_once=4):
+    lock = threading.Lock(); random.Random(2027).shuffle(todo)
+
+    def one(j):
+        try: r = ask(j["prompt"], j["model"], before=j.get("before", ()))
+        except RuntimeError as e: print("FAILED", key(j), e, flush=True); return
+        with lock, (HERE / f).open("a") as out: out.write(json.dumps(dict({k: j[k] for k in ("arm", "item", "set", "model", "rep")}, day=time.strftime("%Y-%m-%d", time.gmtime()), **r), ensure_ascii=False) + "\n")
+    with cf.ThreadPoolExecutor(at_once) as ex:
+        for i, _ in enumerate(ex.map(one, todo), 1):
+            if i % 25 == 0: print(f"{i} of {len(todo)}", flush=True)
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser(); a.add_argument("phase", choices=("makes", "main")); a.add_argument("--dry", action="store_true"); a.add_argument("--at-once", type=int, default=4); o = a.parse_args()
+    for _ in range(2):                                     # twice: a second message needs the first answer
+        have = saved(); todo = [j for j in jobs(o.phase, have) if key(j) not in have]; print(o.phase, len(todo), "to do", flush=True)
+        if o.dry or not todo: break
+        run(todo, at_once=min(o.at_once, 4))
