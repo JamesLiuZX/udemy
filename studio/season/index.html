@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Season one</title>
+<meta name="claude:search" content="A private page for signing off a season of videos and articles, week by week. A photographer's contact sheet shows one frame per week; under it, each week has its film, its article and its short clips, a tick for “I read it, and I stand behind it” and a field for changes. At the end a button copies everything as text. White paper, black film, red pencil.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17171a);--ink:light-dark(#141416,#f2f1ee);--soft:light-dark(#595960,#a9a8a6);--rule:light-dark(#d9d8d5,#3a3a3f);--red:light-dark(#d3231a,#ff6257);--film:#0b0b0c;--field:light-dark(#fff,#1f1f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:92px}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(30px,4vw,40px)}h3{font-size:clamp(21px,2.3vw,25px);line-height:1.12}
+p{margin:0;max-width:62ch;text-wrap:pretty}a{color:inherit;text-underline-offset:3px}
+.soft{color:var(--soft)}.small{font-size:15px}
+.in{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+button,.btn{font:600 16px/1.2 Barlow,system-ui,sans-serif;min-height:44px;padding:9px 16px;border:2px solid var(--ink);border-radius:4px;background:none;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+input[type=text],textarea{width:100%;min-height:46px;padding:10px 12px;border:2px solid var(--soft);border-radius:4px;background:var(--field);color:inherit;font:400 16px/1.45 Barlow,system-ui,sans-serif;display:block}
+textarea{resize:vertical}
+
+header{padding-block:clamp(26px,5vw,52px) clamp(20px,3vw,30px)}header .in{display:grid;gap:12px}
+/* the contact sheet */
+.sheet{background:var(--film);color:#f2f1ee;padding-block:clamp(14px,2vw,24px)}
+.strip{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0}
+.strip li{--hole:clamp(5px,.75vw,9px);padding:calc(var(--hole)*2.6) clamp(2px,.4vw,6px);background:
+ repeating-linear-gradient(90deg,transparent 0 calc(var(--hole)*.7),#fff calc(var(--hole)*.7) calc(var(--hole)*1.7),transparent calc(var(--hole)*1.7) calc(var(--hole)*2.4)) 0 calc(var(--hole)*.6)/100% var(--hole) no-repeat,
+ repeating-linear-gradient(90deg,transparent 0 calc(var(--hole)*.7),#fff calc(var(--hole)*.7) calc(var(--hole)*1.7),transparent calc(var(--hole)*1.7) calc(var(--hole)*2.4)) 0 calc(100% - var(--hole)*.6)/100% var(--hole) no-repeat}
+.strip a{display:block;position:relative;text-decoration:none;color:inherit}
+.strip .shot{display:block;aspect-ratio:16/10;background:#26262a;overflow:hidden}.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.strip .cap{display:flex;justify-content:space-between;gap:6px;font-weight:600;font-size:clamp(13px,1.15vw,15px);line-height:1.2;padding:7px 2px 3px}
+.strip .none{display:grid;place-items:center;height:100%;font-size:14px;color:#a9a8a6;text-align:center;padding:4px;line-height:1.2}
+.ring{position:absolute;inset:-9% -5% 6% -5%;width:110%;height:103%;overflow:visible;pointer-events:none}
+.ring path{fill:none;stroke:#ff3b2f;stroke-width:3.2;stroke-linecap:round;vector-effect:none;stroke-dasharray:1;stroke-dashoffset:1;opacity:.94}
+.ring.on path{stroke-dashoffset:0;transition:stroke-dashoffset .7s ease-out}
+
+section{padding-block:clamp(38px,6vw,72px);border-bottom:1px solid var(--rule)}
+.head{display:grid;gap:10px;margin-bottom:24px}
+.lines{display:grid;gap:26px clamp(20px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.line{display:grid;gap:8px;align-content:start;justify-items:start}.line label{font-weight:600}
+.tick{display:inline-flex;gap:12px;align-items:center;min-height:48px;cursor:pointer;font-weight:600;font-size:17px;line-height:1.25}
+.tick input{appearance:none;flex:none;width:30px;height:30px;margin:0;border:2.5px solid var(--ink);border-radius:3px;background:var(--field);cursor:pointer;position:relative}
+.tick input:checked::after{content:"";position:absolute;left:4px;top:-9px;width:14px;height:27px;border:solid var(--red);border-width:0 5px 5px 0;border-radius:2px;transform:rotate(38deg) skewY(-6deg)}
+.week .film{display:grid;gap:18px clamp(20px,3vw,40px);align-items:start}
+@media(min-width:900px){.week .film{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
+video{width:100%;display:block;background:var(--film);border-radius:3px}.wide video,.wide .empty{aspect-ratio:16/9}.tall video,.tall .empty{aspect-ratio:9/16;width:100%}
+.empty{background:var(--film);color:#c9c8c5;border-radius:3px;display:grid;place-items:center;text-align:center;padding:16px}
+.txt{display:grid;gap:12px;justify-items:start;align-content:start}
+.rest{display:grid;gap:30px clamp(20px,3vw,40px);margin-top:34px;align-items:start}
+@media(min-width:900px){.rest{grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr)}}
+.art button.cover{all:unset;cursor:pointer;display:grid;gap:12px;width:100%}.cover:focus-visible{outline:3px solid var(--red);outline-offset:4px}.cover img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:3px;display:block}
+.clips{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px}.clips>div{scroll-snap-align:start;display:grid;gap:10px;align-content:start;justify-items:start;max-width:300px}
+.clips h3{font-size:19px}
+.look{border-left:0;padding:0;margin:0;display:grid;gap:8px;justify-items:start}.look p{font-weight:500}
+details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:3px;list-style:none}details>summary::-webkit-details-marker{display:none}
+.note{width:100%}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px 24px;margin:0;max-width:900px}dt{font-weight:600}dd{margin:0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.bar{position:fixed;inset:auto 0 0;background:var(--film);color:#f2f1ee;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px clamp(16px,4vw,40px);z-index:5;font-weight:500}
+.bar button{background:#f2f1ee;color:#141416;border-color:#f2f1ee;flex:none}.bar button:hover{background:#ff3b2f;border-color:#ff3b2f;color:#fff}
+dialog{width:min(100vw,860px);max-width:none;height:min(100dvh,1000px);max-height:none;padding:0;border:0;border-radius:6px;background:#fff;color:#141416;overflow:hidden}dialog::backdrop{background:#000b}
+dialog>div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 14px;border-bottom:1px solid #d9d8d5;font-weight:600}dialog iframe{width:100%;height:calc(100% - 66px);border:0;background:#fff}dialog button{border-color:#141416}dialog button:hover{background:#141416;color:#fff}
+#plain{height:auto}#plain textarea{border:0;border-radius:0;height:min(60dvh,420px);font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;color:#141416;resize:none}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}.clips{grid-auto-columns:64vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ring.on path{transition:none}}
+</style></head><body>
+<header><div class="in"><h1>Season one</h1><p id="lead">Eight weeks. Each frame is one week: a film, an article and a few clips. Watch, read and tick. Nothing goes out before your tick.</p></div></header>
+<div class="sheet"><div class="in"><ol class="strip" id="strip"></ol></div></div>
+<main id="page"><p class="in" style="padding-block:40px">Loading the season…</p></main>
+<div class="bar"><span id="count" aria-live="polite">Nothing signed yet</span><button id="copy" type="button">Copy for Claude</button></div>
+<dialog id="plain"><div><span>Copy this text by hand</span><button id="shut" type="button">Close</button></div><textarea readonly aria-label="The text for Claude"></textarea></dialog>
+<dialog id="reader"><div><span id="rname"></span><button id="close" type="button">Close</button></div><iframe id="rframe" title="The text"></iframe></dialog>
+<script>
+{
+const $ = id => document.getElementById(id);
+/** An element: name, attributes, children. Text is always set as text. */
+const E = (tag, a = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [n, v] of Object.entries(a)) { if (v === undefined || v === null || v === false) continue; if (n in e && typeof v !== 'string') e[n] = v; else e.setAttribute(n, v); }
+  e.append(...kids.filter(Boolean)); return e;
+};
+const clock = s => Math.floor(s / 60) + ':' + String(Math.round(s % 60)).padStart(2, '0');
+let D = null, marks = {}, db = null, ready = false, saving = false, again = false;
+try { marks = JSON.parse(localStorage.getItem('season') || '{}'); } catch {}
+
+// ---- what is on the page: every piece that he can sign, in order
+const pieces = new Map();                              // key -> { kind, title, folder, week }
+const key = (kind, id) => `signed.${kind}.${id}`, noteKey = (kind, id) => `note.${kind}.${id}`;
+
+// ---- saving: one write at a time, and never before the first read has answered
+async function save() {
+  try { localStorage.setItem('season', JSON.stringify(marks)); } catch {}
+  if (!db) return; if (saving) { again = true; return; }
+  saving = true;
+  do { again = false; try { await db.doc('review/season').set({ marks: { ...marks }, at: new Date().toISOString() }); ready = true; } catch { ready = false; } } while (again);
+  saving = false; show();
+}
+const put = (k, v) => { if (v) marks[k] = v; else delete marks[k]; show(); save(); };
+
+const signedIn = w => { const K = [...pieces].filter(([, p]) => p.week === w); return K.length > 0 && !D.weeks.find(x => x.id === w).open && K.every(([k]) => marks[k]); };
+function show() {
+  for (const i of document.querySelectorAll('[data-mark]')) i.checked = !!marks[i.dataset.mark];
+  for (const i of document.querySelectorAll('[data-text]')) { if (i !== document.activeElement) i.value = marks[i.dataset.text] || ''; if (marks[i.dataset.text]) i.closest('details')?.setAttribute('open', ''); }
+  if (!D) return;
+  for (const w of D.weeks) $('ring-' + w.id)?.classList.toggle('on', signedIn(w.id));
+  const n = [...pieces.keys()].filter(k => marks[k]).length, more = Object.keys(marks).some(k => !k.startsWith('signed.'));
+  $('count').textContent = (n ? `${n} of ${pieces.size} signed` : 'Nothing signed yet') + (ready && (n || more) ? '. Saved here for Claude' : '');
+}
+
+// ---- parts
+/** The tick under a piece, and a field for what he wants changed. */
+const sign = (kind, x, week) => {
+  const k = key(kind, x.id || x.slug), nk = noteKey(kind, x.id || x.slug), id = nk.replace(/\W/g, '-');
+  pieces.set(k, { kind, title: x.title || x.id, folder: x.folder, week });
+  return E('div', { class: 'note' },
+    E('label', { class: 'tick' }, E('input', { type: 'checkbox', id: k.replace(/\W/g, '-'), 'data-mark': k, onchange: e => put(k, e.target.checked ? 'yes' : '') }), kind === 'article' ? 'I read it, and I stand behind it' : 'I watched it, and I stand behind it'),
+    E('details', {}, E('summary', {}, 'Something to change?'), field('textarea', id, nk, { 'aria-label': 'What to change in ' + (x.title || x.id), rows: '3' })));
+};
+/** A field that saves itself a moment after the last letter. */
+const field = (tag, id, k, more = {}) => { let t; const f = E(tag, { id, ...(tag === 'input' ? { type: 'text' } : {}), autocomplete: 'off', 'data-text': k, oninput: () => { clearTimeout(t); t = setTimeout(() => put(k, f.value.trim()), 600); }, ...more }); return f; };
+const line = l => { const id = 'line-' + l.key, k = 'line.' + l.key, f = field(l.offer && l.offer.length > 40 || l.film ? 'textarea' : 'input', id, k, l.offer && l.offer.length > 40 || l.film ? { rows: '4' } : {});
+  return E('div', { class: 'line' }, E('label', { for: id }, l.label), E('p', { class: 'small soft' }, l.hint), f, l.offer && E('button', { type: 'button', onclick: () => { f.value = l.offer; put(k, l.offer); } }, l.offer.length > 40 ? 'That is true, use it' : `Use “${l.offer}”`)); };
+const player = (x, name) => x.video ? E('video', { controls: true, playsinline: '', preload: 'none', poster: x.poster || x.thumb, src: x.video, 'aria-label': name }) : E('div', { class: 'empty' }, 'Being made');
+const open = (title, page) => { $('rname').textContent = title; $('rframe').src = page; $('reader').showModal(); };
+const words = x => x.words && E('button', { type: 'button', onclick: () => open(x.title || x.id, x.words) }, 'Read every word');
+const band = (id, title, text, ...kids) => E('section', { id }, E('div', { class: 'in' }, E('div', { class: 'head' }, E('h2', {}, title), text && E('p', { class: 'soft' }, text)), ...kids));
+
+/** One week: the film large, then the article and the clips. */
+function week(w, n) {
+  const f = w.film, a = w.article;
+  w.open = f.making || w.clips.some(c => c.making);       // a week with something still being made cannot be signed as a whole
+  const own = D.lines.filter(l => l.film === f.id);
+  return E('section', { id: 'week-' + (n + 1), class: 'week' }, E('div', { class: 'in' },
+    E('div', { class: 'head' }, E('p', { class: 'soft' }, `Week ${n + 1}, ${w.from} to ${w.to}` + (f.making ? '' : `. About ${w.minutes} minutes of your time`)), E('h2', {}, f.title || 'A new film, being made'), w.why && E('p', {}, w.why)),
+    E('div', { class: 'film' }, E('div', { class: 'wide' }, player(f, f.title || '')), E('div', { class: 'txt' },
+      f.promise && E('p', {}, f.promise), f.seconds && E('p', { class: 'soft' }, `The film, ${clock(f.seconds)}`), words(f),
+      f.making ? E('p', { class: 'soft' }, 'It turns up here when it is finished.') : sign('film', f, w.id),
+      w.look.length && E('div', { class: 'look' }, E('p', {}, 'Only you can check this:'), ...w.look.map(t => E('p', { class: 'small' }, t))), ...own.map(line))),
+    (a || w.clips.length) && E('div', { class: 'rest' },
+      a && E('div', { class: 'art txt' }, E('button', { type: 'button', class: 'cover', onclick: () => open(a.title, a.page) }, a.cover && E('img', { src: a.cover, alt: '', loading: 'lazy' }), E('h3', {}, a.title), E('span', { class: 'small soft' }, `The article, ${a.minutes} minutes to read. `, E('u', {}, 'Open it'))), sign('article', a, w.id)),
+      w.clips.length && E('div', { class: 'clips tall', tabindex: '0', 'aria-label': 'Clips of the week' }, ...w.clips.map(c => E('div', {}, player(c, c.title || ''), E('h3', {}, c.title || c.id), E('p', { class: 'small soft' }, c.seconds ? `Clip, ${clock(c.seconds)}` : 'Clip'), c.making ? null : sign('clip', c, w.id)))))));
+}
+
+/** A ring from a red pencil: once around and a little further, never the same twice. */
+const ring = i => { const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path'), w = k => Math.sin(i * 2.3 + k * 1.7); let d = '';
+  for (let k = 0; k <= 26; k++) { const t = -2.4 + k * 0.275, r = 1 + 0.035 * w(k) - k * 0.0022; d += `${k ? 'L' : 'M'}${(50 + 47 * r * Math.cos(t)).toFixed(1)},${(35 + 32 * r * Math.sin(t) + w(k + 3)).toFixed(1)} `; }
+  s.setAttribute('viewBox', '0 0 100 70'); s.setAttribute('preserveAspectRatio', 'none'); s.setAttribute('class', 'ring'); s.setAttribute('aria-hidden', 'true'); p.setAttribute('d', d); p.setAttribute('pathLength', '1'); s.append(p); return s; };
+
+function build(d) {
+  D = d; const P = $('page'); P.textContent = '';
+  $('strip').append(...d.weeks.map((w, i) => { const f = w.film, r = ring(i), pic = f.thumb || f.poster; r.id = 'ring-' + w.id;
+    return E('li', {}, E('a', { href: '#week-' + (i + 1), 'aria-label': `Week ${i + 1}, ${w.from}: ${f.title || 'being made'}` }, E('span', { class: 'shot' }, pic ? E('img', { src: pic, alt: '' }) : E('span', { class: 'none' }, 'being made')), E('span', { class: 'cap' }, E('span', {}, String(i + 1)), E('span', {}, w.short)), r)); }));
+  P.append(band('lines', 'First, three lines of yours', 'They stand under every piece. Write them the way a stranger may read them.', E('div', { class: 'lines' }, ...d.lines.filter(l => !l.film).map(line))));
+  d.weeks.forEach((w, i) => P.append(week(w, i)));
+  const o = d.opening; if (o && !o.making) P.append(E('section', { id: 'opening', class: 'week' }, E('div', { class: 'in' }, E('div', { class: 'head' }, E('h2', {}, o.title), E('p', { class: 'soft' }, o.why)), E('div', { class: 'film' }, E('div', { class: 'wide' }, player(o, o.title)), E('div', { class: 'txt' }, o.promise && E('p', {}, o.promise), sign('trailer', o, 'opening'))))));
+  P.append(band('yes', 'Two more things need your word', '', E('div', { class: 'lines' }, ...d.asks.map(y => E('div', { class: 'line' }, E('label', { class: 'tick' }, E('input', { type: 'checkbox', id: 'yes-' + y.key, 'data-mark': 'yes.' + y.key, onchange: e => put('yes.' + y.key, e.target.checked ? 'yes' : '') }), y.what), E('p', { class: 'soft' }, y.why), y.key === 'site' && d.site && E('a', { class: 'btn', href: d.site, target: '_blank', rel: 'noopener' }, 'Look at it first'))))));
+  P.append(band('settled', 'Settled for you', 'One sentence in the chat takes any of these back. Other titles, pictures, looks and voices are on the older page.', E('dl', {}, ...d.settled.flatMap(([a, b]) => [E('dt', {}, a), E('dd', {}, b)])), E('div', { class: 'row', style: 'margin-top:26px' }, E('a', { class: 'btn', href: d.screening_room, target: '_blank', rel: 'noopener' }, 'The older page with everything'), E('a', { class: 'btn', href: d.classroom, target: '_blank', rel: 'noopener' }, 'The course'))));
+  P.append(band('then', 'What happens then', '', E('p', {}, 'Press “Copy for Claude” and paste the text into a Claude Code chat that has the udemy repository. That text is your signature. You get back one folder per piece, ready to upload: the video in full quality, the picture, the text and the captions.')));
+  show(); if (location.hash) document.querySelector(location.hash.replace(/[^#\w-]/g, ''))?.scrollIntoView();
+}
+
+/** The text that he pastes into a chat. */
+const report = () => {
+  const out = ['From the page “Season one”, ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })], part = (head, rows) => rows.length && out.push('', head, ...rows.map(r => '- ' + r));
+  const K = Object.keys(marks), name = k => { const p = pieces.get(k); return p ? `${p.kind}: ${p.title} (${p.folder})` : k.replace(/^\w+\./, ''); };
+  part('I went through these, and I stand behind them:', [...pieces.keys()].filter(k => marks[k]).map(name));
+  part('Please change this first:', K.filter(k => k.startsWith('note.')).map(k => `${name('signed.' + k.slice(5))}: ${marks[k]}`));
+  part('My lines for studio/channel.yaml. They may be printed under the pieces:', K.filter(k => k.startsWith('line.')).map(k => `${k.slice(5)}: ${marks[k]}`));
+  part('You have my yes for:', D.asks.filter(y => marks['yes.' + y.key]).map(y => `${y.what} (${y.key})`));
+  return out.length > 1 ? out.join('\n') : 'I have not signed anything yet.';
+};
+
+document.addEventListener('play', e => { for (const v of document.querySelectorAll('video')) if (v !== e.target) v.pause(); }, true);
+$('copy').onclick = async () => { if (!D) return; const text = report(); try { await navigator.clipboard.writeText(text); $('copy').textContent = 'Copied'; } catch { const a = $('plain').querySelector('textarea'); a.value = text; $('plain').showModal(); a.select(); } setTimeout(() => { $('copy').textContent = 'Copy for Claude'; }, 1800); };
+$('shut').onclick = () => $('plain').close(); $('close').onclick = () => $('reader').close(); $('reader').addEventListener('close', () => { $('rframe').src = 'about:blank'; });
+fetch('data.json').then(r => r.json()).then(build).catch(() => { $('page').firstElementChild.textContent = 'The season did not load. Reload the page.'; });
+(async () => { db = await window.claude?.use?.('db') ?? null; if (!db) return; try { const s = await db.doc('review/season').get(); if (s.exists && !s.metadata.fromCache) { marks = { ...(s.data()?.marks || {}), ...marks }; ready = true; } else if (!s.exists) ready = !s.metadata.fromCache; show(); } catch { db = null; } })();
+}
+</script></body></html>

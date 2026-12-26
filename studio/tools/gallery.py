@@ -312,6 +312,27 @@ def moving(kind, x):
     return out
 
 
+def pack(limit=256 * 1048576):
+    """Every file of the page, divided into calls that the server accepts (OUT/calls.json). Only what changed since --sent is in them."""
+    every = [f.relative_to(OUT).as_posix() for f in sorted(OUT.rglob("*")) if f.is_file() and f.name not in ("calls.json", "sent.json") and f.suffix not in (".stamp",) and ".part" not in f.name]
+    sent = json.loads((OUT / "sent.json").read_text()) if (OUT / "sent.json").exists() else {}
+    digest = {f: hashlib.sha256((OUT / f).read_bytes()).hexdigest() for f in every}
+    calls, now, size = [], [], 0
+    for f in sorted((f for f in every if sent.get(f) != digest[f]), key=lambda f: (f not in ("index.html", "data.json"), (OUT / f).stat().st_size)):
+        n = (OUT / f).stat().st_size
+        if now and (size + n > 60e6 or len(now) >= 240):
+            calls.append(now)
+            now, size = [], 0
+        now.append(f)
+        size += n
+    calls += [now] if now else []
+    (OUT / "calls.json").write_text(json.dumps({"calls": calls, "digest": digest, "gone": [f for f in sent if f not in digest]}, indent=1))
+    total = sum((OUT / f).stat().st_size for f in every)
+    print(f"{OUT.relative_to(ROOT)}: {len(every)} files, {total / 1e6:.0f} MB. To send: {sum(map(len, calls))} files in {len(calls)} calls.")
+    if total > limit:
+        print(f"  too much: one page holds {limit / 1e6:.0f} MB in all")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--only"), p.add_argument("--check", action="store_true"), p.add_argument("--sent", action="store_true", help="after publishing: remember what the page now holds"), p.add_argument("--sharp", action="store_true", help="only make the full HD copies of the films (slow); the next run puts them on the page")
@@ -354,21 +375,7 @@ def main():
     data["articles"] = [y for a in G.get("articles", []) if (y := article(a))] if do("articles") else old.get("articles", [])
     (OUT / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.copyfile(SRC / "index.html", OUT / "index.html")
-    # every file of the page, divided into calls that the server accepts
-    every = [f.relative_to(OUT).as_posix() for f in sorted(OUT.rglob("*")) if f.is_file() and f.name not in ("calls.json", "sent.json") and f.suffix not in (".stamp",) and ".part" not in f.name]
-    sent = json.loads((OUT / "sent.json").read_text()) if (OUT / "sent.json").exists() else {}
-    digest = {f: hashlib.sha256((OUT / f).read_bytes()).hexdigest() for f in every}
-    calls, now, size = [], [], 0
-    for f in sorted((f for f in every if sent.get(f) != digest[f]), key=lambda f: (f not in ("index.html", "data.json"), (OUT / f).stat().st_size)):
-        n = (OUT / f).stat().st_size
-        if now and (size + n > 60e6 or len(now) >= 240):
-            calls.append(now)
-            now, size = [], 0
-        now.append(f)
-        size += n
-    calls += [now] if now else []
-    (OUT / "calls.json").write_text(json.dumps({"calls": calls, "digest": digest, "gone": [f for f in sent if f not in digest]}, indent=1))
-    print(f"{OUT.relative_to(ROOT)}: {len(every)} files, {sum((OUT / f).stat().st_size for f in every) / 1e6:.0f} MB. To send: {sum(map(len, calls))} files in {len(calls)} calls.")
+    pack()
     for m in missing:
         print("  not there yet:", m)
 

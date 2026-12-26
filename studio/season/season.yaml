@@ -1,0 +1,52 @@
+# The season as James signs it, week by week. studio/tools/season.py makes a private page from this file.
+# A piece whose video or page does not exist yet is shown as "being made", so the page can be built at any time.
+# film: a folder in episodes/. thumb: the picture that goes out with it. article: a folder in articles/. clips: folders in episodes/ without "short-".
+# look: what only a person can check in that week, three points at most. Whatever a machine can check stays out of it.
+
+title: "Season one"
+screening_room: https://claude.ai/artifact/JjtQw7jSk9V4YGRoemrgdA      # everything else: money films, looks, voices, other titles and pictures
+classroom: https://claude.ai/artifact/VWmeqobomsdHvNCTvm7Js4
+site: ""                                                               # the private preview of the website with all our tests
+
+opening:
+  film: trailer-work
+  poster: 3
+  why: "On the day the channel opens. 48 seconds, from the pieces about work."
+
+weeks:
+  - {from: 2027-01-04, film: ai-interview, thumb: thumb-strip.jpg, article: the-one-page-pay-rise, clips: [hundred, your-boss],
+     why: "Hiring season, and Colorado's new rule started on 1 January."}
+  - {from: 2027-01-11, film: learn-with-ai, thumb: thumb-tell.jpg, article: take-the-longest-answer, clips: [longest-answer, is-that-right, warmer],
+     why: "New-year plans."}
+  - {from: 2027-01-18, film: tell-your-boss, article: "", clips: [],
+     why: "Review season."}
+  - {from: 2027-01-25, film: one-monday, thumb: thumb-send.jpg, article: ten-sentences, clips: [for-you-only, page-nine],
+     why: "The course “Claude at Work” opens in the same week.",
+     look: ["On the day, open Claude in a free account. Does the menu still offer Haiku and Sonnet? Does the model's name still stand beside the Send button? Is the switch “Help improve our AI models” still under Settings, Privacy?"]}
+  - {from: 2027-02-01, film: write-like-you, article: "", clips: [], why: ""}
+  - {from: 2027-02-08, film: office-keys, article: "", clips: [], why: ""}
+  - {from: 2027-02-15, film: your-week, article: eight-hidden-mistakes, clips: [eight-mistakes, sunday], why: ""}
+  - {from: 2027-02-22, film: whole-map, article: ninety-points-or-thirty-six, clips: [],
+     why: "The films of the season as one free course, joined by a bus line."}
+
+# lines that only he can write; offer: our proposal, one tap takes it
+lines:
+  - {key: name, label: "The name you publish under", hint: "Our proposal is the channel's name. Your own works just as well.", offer: "Tested on a Tuesday"}
+  - {key: contact, label: "An address for corrections", hint: "Everybody will see it, so a new one, only for this, is best."}
+  - {key: interests, label: "What you own or earn that touches these pieces", hint: "It stands under every piece about work and AI. If our proposal is true, one tap takes it.", offer: "We use Claude to help make these pieces, and we pay for it like anybody else. Nobody paid for this."}
+  - {key: orange, label: "A line of your own for week 2, if you like", hint: "One thing you asked an AI to explain this year and couldn't explain a week later. Leave it empty, and the film goes out without it.", film: learn-with-ai}
+
+# things that need one word from him, besides the pieces
+asks:
+  - {key: site, what: "The website with all our tests may go up", why: "It shows every question, every answer and every mistake of ours. The films and articles point to it. Until you say yes, only you can see it."}
+  - {key: voices, what: "You may try newer computer voices", why: "Free models may sound better than the one we use. It needs a download, and that waits for your word."}
+
+# settled for him; one sentence takes any of it back
+settled:
+  - ["The channel's name", "Tested on a Tuesday"]
+  - ["Its banner and round picture", "The barcode of our tests, and the blue sign"]
+  - ["Titles and thumbnails", "The first of each. The others stay for YouTube's comparison test"]
+  - ["The voice", "Heart, the computer voice of every draft. Films on money wait for yours"]
+  - ["The look", "Each film has a world of its own"]
+  - ["The course on Udemy", "The first edition: 33 lectures, just under two hours"]
+  - ["Money and tokens", "Not in this season. Those films wait until they are cleared"]
