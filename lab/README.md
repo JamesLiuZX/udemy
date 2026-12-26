@@ -5,7 +5,7 @@ published, with the losers left in.
 
 **House rules**
 
-1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The first twelve tests of 24 December were not: their results pages say so. The last four were.)
+1. The plan is written before the first run. It says what we count and what would prove us wrong. (Better still, it is committed first, so that anybody can check the order. The first tests, up to 24 December, were not: their results pages say so. The last ten were, and git keeps the order.)
 2. Every run is kept in `runs.jsonl`, the bad ones too. Nothing is dropped unless the plan said so.
 3. Sample data only. Invented people, invented companies, invented messages. Real numbers carry a source and a date.
 4. We say how many times we ran it, on what, and on which day. A small test is called small.

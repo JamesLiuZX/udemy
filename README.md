@@ -9,13 +9,13 @@ film times itself anew. Nothing here is published yet. The voice is a computer's
 
 | | | Where |
 | --- | --- | --- |
-| **Six films** | 8:33 to 11:43 minutes, each with a look of its own: index funds with fifty coins, the register of Apple's owners, AI interviews, four office jobs on one Monday, Claude and a broker account, how to learn anything | `episodes/` |
+| **Six films, and five more being drawn** | 8:33 to 13:14 minutes, each with a world of its own: fifty coins, the register of Apple's owners, a printed face with a tape in its mouth, one Monday, two doors, an orange on a skewer; now an office form with carbon copies, a photograph album of 1909, a paper house at night, a quilt and a naturalist's field guide | `episodes/` |
 | **Nine vertical clips, two trailers** | 30 to 55 seconds | `episodes/short-*`, `episodes/trailer*` |
 | **A new course, "Claude at Work"** | The first edition: 33 lectures, 109 minutes, with quizzes, exercises and downloads | `courses/claude-at-work/` |
 | **Two more courses, planned** | Investing research, and digital money. The first lecture of each is finished | `courses/investing-research/`, `courses/digital-money/` |
-| **Twelve long articles** | With drawn figures, three covers each and a LinkedIn version | `articles/` |
+| **Thirteen long articles, and four more being drawn** | With drawn figures, three covers each and a LinkedIn version | `articles/` |
 | **Three PowerPoint sessions** | Charts and words that you can edit, and notes with a clock | `decks/` |
-| **32 tests of our own** | 31 of them put questions to an AI: 6,033 answers, all marked, all kept | `lab/` |
+| **38 tests of our own** | 37 of them put questions to an AI: 10,637 answers, all marked, all kept | `lab/` |
 | **Three older courses** | 259 lectures as slides with narration | `courses/ai-*`, [how they are made](pipeline/README.md) |
 | **Seven books** | English and Chinese | `books/` |
 
@@ -42,7 +42,7 @@ With Claude Code it takes one line: `/make-film`, `/make-lecture`, `/make-clip`,
 
 | | |
 | --- | --- |
-| [How to make a video here](docs/20-studio-v2.md) | The engine, the eight looks, simulated screens, 3D, sound, your own voice and face |
+| [How to make a video here](docs/20-studio-v2.md) | The engine, the looks, simulated screens, 3D, sound, your own voice and face |
 | [How the scripts are written](docs/22-script-craft.md) | With the numbers behind the rules |
 | [`CLAUDE.md`](CLAUDE.md) | The rules for every session, the map of the repository, the state of things |
 
