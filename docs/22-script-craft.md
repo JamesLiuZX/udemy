@@ -137,6 +137,17 @@ Our gate checks form. It cannot tell whether a sentence is true. James's other p
 - rows added up until they suit the story (92 of 100 against 25 of 100, with the four rows in between left out). Compare the plain row with one other row
 - the price left out: what else changed when the count got better? Read three answers of the better row from top to bottom
 
+**Season one, 26 December 2026.** Five finished film scripts that had passed the gate went to five readers who hadn't seen them being written. They checked 805 points and found 93 problems, 26 of them wrong at a place that mattered. None of the five was clean. The kinds, so that the next writer looks for them first:
+
+- **our own count took in more than the sentence says.** A key that also counted "make sure you can keep it" as finding an invented promise; a program that counted the note under the letter as part of the letter. Take ten of the counted answers and hold each against the spoken sentence
+- **the best of several results told as the result.** 29 of 30 for a sentence that got 137 of 210 over all seven piles
+- **the number of one version, one size or one arm said about another.** The people in a study and the machines in the same study; the smallest model's slip as "the AI"
+- **"all", "never", "every", "the largest".** Look for the one that says otherwise, and for the one that we didn't ask
+- **a number that nobody measured,** because it had stood in the title from the first day ("in ten minutes")
+- **a cut in a quotation that isn't marked,** or that takes out just the words that speak against us. "Letter for letter, all of it" has to be literally true
+- **what we had expected, remembered wrongly.** Open the plan before the film says "we thought"
+- **two differences laid side by side that the study never compared,** and a gap that its own margin of error swallows
+
 Then read it once more as somebody who runs a shop: which word would they have to look up, and what do they do on Monday?
 
 ## Before anyone sees it
