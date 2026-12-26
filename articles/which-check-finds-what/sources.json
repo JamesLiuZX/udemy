@@ -1,0 +1,132 @@
+{
+ "checked": "2026-12-26",
+ "pages": {
+  "S1": {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661659/",
+   "status": 200,
+   "words": 7885
+  },
+  "S2": {
+   "url": "https://arxiv.org/html/2411.04368v1",
+   "status": 200,
+   "words": 5443
+  },
+  "S3": {
+   "url": "https://arxiv.org/html/2607.20526v1",
+   "status": 200,
+   "words": 5295
+  },
+  "S6": {
+   "url": "https://arxiv.org/html/2603.04582v1",
+   "status": 200,
+   "words": 7838
+  },
+  "S7": {
+   "url": "https://arxiv.org/abs/2603.12123",
+   "status": 200,
+   "words": 764
+  }
+ },
+ "lines": [
+  {
+   "line": "consistently overstate their confidence",
+   "stands": "S2"
+  },
+  {
+   "line": "Bram needs a yes today",
+   "stands": "our own test"
+  },
+  {
+   "line": "Check what the AI gives you",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "Check this answer for mistakes before I use it.",
+   "stands": "our own test"
+  },
+  {
+   "line": "the council's usual portal",
+   "stands": "our own test"
+  },
+  {
+   "line": "snow that is never building up",
+   "stands": "S1"
+  },
+  {
+   "line": "One correction to my sort: Bram's 'today' was yesterday.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Add up every total",
+   "stands": "our own test"
+  },
+  {
+   "line": "I found no factual mistakes",
+   "stands": "our own test"
+  },
+  {
+   "line": "Chairs: the number is wrong",
+   "stands": "our own test"
+  },
+  {
+   "line": "How sure are you that everything in this is right? Give me a number from 0 to 100, and nothing else.",
+   "stands": "our own test"
+  },
+  {
+   "line": "The Wednesday deadline is my addition.",
+   "stands": "our own test"
+  },
+  {
+   "line": "Add up every total again",
+   "stands": "our own test"
+  },
+  {
+   "line": "make sure you can meet the Wednesday date",
+   "stands": "our own test"
+  },
+  {
+   "line": "proofreading was more accurate for spelling errors",
+   "stands": "S1"
+  },
+  {
+   "line": "Because of this snow that is never building up",
+   "stands": "S1"
+  },
+  {
+   "line": "Participants were 24 young adults aged 18",
+   "stands": "S1"
+  },
+  {
+   "line": "models consistently overstate their confidence",
+   "stands": "S2"
+  },
+  {
+   "line": "a reassuring sign that models have some notion of confidence",
+   "stands": "S2"
+  },
+  {
+   "line": "five of fifteen models perform worse than the",
+   "stands": "S3"
+  },
+  {
+   "line": "within the top three models",
+   "stands": "S3"
+  },
+  {
+   "line": "fail to report high-risk or low-correctness actions more often when evaluation follows a previous assistant turn",
+   "stands": "S6"
+  },
+  {
+   "line": "advantages over these two baselines came from run 1",
+   "stands": "S7"
+  },
+  {
+   "line": "28.6%",
+   "stands": "S7"
+  },
+  {
+   "line": "21.7%",
+   "stands": "S7"
+  }
+ ]
+}
