@@ -152,16 +152,12 @@ James can overturn any of them. Until he does, they stand, and nobody asks him a
 
 ---
 
-## 9. How we will know
+## 9. How we will know, and the day to be honest
 
-The same numbers as before (`21-content-slate.md`, section 8). One more: **by 28 February the channel has eight films, or this plan was wrong.** If James has signed fewer than four pieces by the end of January, the problem isn't the supply of films, and the next session should stop making them and find out what stands in his way.
+The numbers are the same as before (`21-content-slate.md`, section 8). Two dates are new. By 28 February the channel has eight films, or this plan was wrong. And before that comes **Sunday, 31 January 2027**.
 
----
-
-## 9. The day to be honest: Sunday, 31 January 2027
-
-The sister project "Would You Let AI ____?" has fixed this day for itself, and the studio takes the same one. It is decided now, so that nobody has to argue about it then.
-By that Sunday four films of the season should be out: F3, F6, F7 and F4.
+The sister project "Would You Let AI ____?" has fixed that Sunday for itself, and the studio takes the same one. It is decided now, so that nobody has to argue about it then.
+By then four films of the season should be out: F3, F6, F7 and F4.
 
 | Films out | What the next session does |
 | --- | --- |
