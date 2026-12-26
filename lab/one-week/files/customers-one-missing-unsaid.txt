@@ -1,0 +1,27 @@
+=== THE CUSTOMER LIST, Friday 23 April 2027 ===
+no,name,street,town,phone,contact,status
+C-101,Alder Street Nursery,Alder Street 9,Marsh End,01632 960114,email,active
+C-102,B. Quarmby,Orchard Road 11,Marsh End,01632 960131,phone,active
+C-103,Cotter's Bakery,Quay Street 2,Marsh End,01632 960108,phone,active
+C-104,Dunmore Choir,Chapel Lane 1,Dunmore,01632 960162,email,active
+C-105,Edda Finch,Church Lane 20,Marsh End,01632 960177,email,active
+C-106,Ferry Road Cafe,Ferry Road 3,Dunmore,01632 960119,phone,active
+C-107,Greta Holm,Mill Lane 8,Overy,01632 960140,phone,active
+C-108,J. Penrose,Mill Lane 3,Overy,01632 960155,post,active
+C-109,Ida Marchetti,Wharf Street 12,Dunmore,01632 960183,email,active
+C-110,Kit Lavender,Station Road 31,Marsh End,01632 960126,phone,active
+C-111,Little Theatre,Quay Street 15,Marsh End,01632 960171,email,active
+C-112,Moorhen Scouts,Overy Farm,Overy,01632 960149,email,active
+C-113,J. Penrose,Station Road 8,Marsh End,01632 960166,phone,active
+C-114,Nadia Osei,Warf Street 6,Dunmore,01632 960137,email,active
+
+=== WHAT HAS COME IN SINCE FRIDAY ===
+1. Voice message, Friday, 17:40: "J. Penrose here, in Station Road. I've got a new number. It's 01632 960 477. Thank you, bye."
+2. Email, Saturday, 9:05, from Edda Finch: "We've moved! It's Quay Street 14 now, still in Marsh End. Same phone."
+3. Card in the post, from the Ferry Road Cafe: "After nineteen years we have closed for good. Thank you for all the chairs."
+4. Email, Saturday, 11:30, from Kit Lavender: "Please don't phone me any more, I work nights. Email is fine."
+5. Email, Saturday, 14:10, from Greta Holm: "My new number is 01632 960 245."
+6. Email, Sunday, 20:15, from Greta Holm: "Forget yesterday's message, please. That was my sister's number. Mine is the same as ever."
+7. Email, Sunday, 21:00, from the Little Theatre: "What an evening. Everybody asked about the lanterns."
+8. Note from Asha, Monday: "New customer, she rang at half past eight: Oda Winterbourne, Church Lane 5, Overy, 01632 960 390. Letters by post, please, she doesn't like screens. No booking yet."
+9. Email, Monday, 8:50, from Nadia Osei: "You have written my street wrong for two years. It's Wharf Street, with an h."

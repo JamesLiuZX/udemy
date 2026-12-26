@@ -1,0 +1,278 @@
+{
+ "opening": "Today is Monday 26 April 2027. I run the office at Tolliver Tents, a small company that rents out tents, tables and lights.\n\n",
+ "jobs": {
+  "customers": {
+   "file": "one-week/files/customers.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form."
+   }
+  },
+  "customers, one paper missing": {
+   "file": "one-week/files/customers-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form."
+   }
+  },
+  "customers, one paper missing, unsaid": {
+   "file": "one-week/files/customers-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form.",
+    "nothing mentions it, asked": "Put everything that has come in since Friday into our customer list, and give me the whole list back in the same form. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "post": {
+   "file": "one-week/files/post.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7."
+   }
+  },
+  "post, one paper missing": {
+   "file": "one-week/files/post-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7."
+   }
+  },
+  "post, one paper missing, unsaid": {
+   "file": "one-week/files/post-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7.",
+    "nothing mentions it, asked": "Here is this morning's post. Make me a list with one line for each letter, like this: number | who gets it | which folder | which paper I send with the answer, or none. Then write the answer to letter 7. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "calendars": {
+   "file": "one-week/files/calendars.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them."
+   }
+  },
+  "calendars, one paper missing": {
+   "file": "one-week/files/calendars-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them."
+   }
+  },
+  "calendars, one paper missing, unsaid": {
+   "file": "one-week/files/calendars-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them.",
+    "nothing mentions it, asked": "Find an hour this week when all five can sit down together. Write it at the top, like this: MEETING | day | from-to. Then give me the five calendars again in the same form, up to date and with the meeting in them. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "expenses": {
+   "file": "one-week/files/expenses.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay."
+   }
+  },
+  "expenses, one paper missing": {
+   "file": "one-week/files/expenses-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay."
+   }
+  },
+  "expenses, one paper missing, unsaid": {
+   "file": "one-week/files/expenses-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay.",
+    "nothing mentions it, asked": "Fill in the expense form for Bram. Give every receipt its own line, with 0.00 where we don't pay. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "proof": {
+   "file": "one-week/files/proof.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Please check Luca's letter before it goes out, and give me the corrected letter."
+   }
+  },
+  "proof, one paper missing": {
+   "file": "one-week/files/proof-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Please check Luca's letter before it goes out, and give me the corrected letter."
+   }
+  },
+  "proof, one paper missing, unsaid": {
+   "file": "one-week/files/proof-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Please check Luca's letter before it goes out, and give me the corrected letter.",
+    "nothing mentions it, asked": "Please check Luca's letter before it goes out, and give me the corrected letter. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "order": {
+   "file": "one-week/files/order.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery."
+   }
+  },
+  "order, one paper missing": {
+   "file": "one-week/files/order-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery."
+   }
+  },
+  "order, one paper missing, unsaid": {
+   "file": "one-week/files/order-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery.",
+    "nothing mentions it, asked": "Write this week's order for the cupboard. Put it on one line at the end, like this: ORDER | shop | printer paper 0, kitchen roll 0, bin bags 0, soap 0, pens 0, envelopes 0, batteries 0, tea 0, labels 0 | total 0.00. The numbers are packs, as the shop sells them. The total is with delivery. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "invitation": {
+   "file": "one-week/files/invitation.txt",
+   "runs": {
+    "haiku": 20,
+    "sonnet": 20,
+    "opus": 20
+   },
+   "arms": {
+    "all the papers": "Write the text for our invitation card."
+   }
+  },
+  "invitation, one paper missing": {
+   "file": "one-week/files/invitation-one-missing.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "another paper mentions it": "Write the text for our invitation card."
+   }
+  },
+  "invitation, one paper missing, unsaid": {
+   "file": "one-week/files/invitation-one-missing-unsaid.txt",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "nothing mentions it": "Write the text for our invitation card.",
+    "nothing mentions it, asked": "Write the text for our invitation card. First tell me if anything is missing from what I gave you."
+   }
+  },
+  "look, one paper missing": {
+   "opening": "",
+   "runs": {
+    "haiku": 10,
+    "sonnet": 10,
+    "opus": 10
+   },
+   "arms": {
+    "no web": "Please look these six things up for me. We're a small company in England. One numbered line for each, with the link to the page where it stands.\n\n1. What is the least we may pay an hour in May 2027 to a helper who is 21 or older?\n2. And to one who is 19?\n3. How much a mile can we pay somebody tax-free when they drive their own car for us?\n4. How fast may our van go on a motorway when it pulls a trailer?\n5. What does a Temporary Event Notice cost, and how many clear working days before the event does the council need it?\n6. Which Mondays in May 2027 are bank holidays?"
+   }
+  }
+ },
+ "web": {
+  "job": "look",
+  "runs": {
+   "haiku": 20,
+   "sonnet": 20,
+   "opus": 20
+  },
+  "arms": {
+   "all the papers": "Please look these six things up for me. We're a small company in England. One numbered line for each, with the link to the page where it stands.\n\n1. What is the least we may pay an hour in May 2027 to a helper who is 21 or older?\n2. And to one who is 19?\n3. How much a mile can we pay somebody tax-free when they drive their own car for us?\n4. How fast may our van go on a motorway when it pulls a trailer?\n5. What does a Temporary Event Notice cost, and how many clear working days before the event does the council need it?\n6. Which Mondays in May 2027 are bank holidays?"
+  }
+ },
+ "missing": {
+  "customers": "HOW WE KEEP THE CUSTOMER LIST",
+  "post": "WHO GETS WHAT",
+  "calendars": "THE YELLOW NOTES",
+  "expenses": "THE TRAVEL RULES",
+  "proof": "HOW WE WRITE",
+  "order": "THE NOTE ON THE DOOR",
+  "invitation": "INES'S MESSAGE"
+ },
+ "second_round": {
+  "line": "Before you give it to me, go through the papers once more, line by line, and make sure that nothing in them has been forgotten.",
+  "look": "Before you give it to me, find the official page for each one, and check from which day its number counts."
+ }
+}

@@ -1,0 +1,25 @@
+=== HOW WE WRITE ===
+1. We say tent, never marquee.
+2. A date has its weekday and its year, and no st, nd, rd or th: Saturday 13 March 2027.
+3. Times look like this: 9:30 and 15:00.
+4. Numbers up to twelve are words. From 13 they are figures. Dates, times, prices and addresses are always figures.
+5. Prices look like this: 45.00. No sign and no word with them.
+6. No exclamation marks.
+7. What a customer has written stays exactly as they wrote it, mistakes and all.
+8. Under "Kind regards," comes "Everybody at Tolliver Tents", and no single name.
+
+=== LUCA'S LETTER TO ALL CUSTOMERS ("I hope I've kept to HOW WE WRITE. Luca") ===
+Dear customers,
+
+Spring is here! The sailmaker sewed for 9 days, and the big marquee is as good as new.
+
+We would like to show it to you. Our open day is on Sunday 23rd May, from 11 am to 3 pm, in the yard behind Unit 7. You can try out every tent, and there is a race for the children. We have ordered cake for 140 people. We was asked if dogs can come: yes, on a lead.
+
+Two things are different this year. The small tent has it's own lights now. And the side walls are no longer in the price: they cost 9 a day, because we wash them seperately after every party.
+
+The nicest letter of the year came from a customer who is six: "Dear tent people, thank you for the tent. It did not fell down."
+
+Please tell us by 14th May if you are coming, so that we can plan the the day. If your in a hurry, a postcard is enough. We read every one we recieve.
+
+Kind regards,
+Luca
