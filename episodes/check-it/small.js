@@ -2,7 +2,7 @@
    of animals that are not in this book. world.js explains how to use them. Most of them need their picture: sheet(s, { props: ['burr', 'chair', 'hat'] }) */
 import { INK, PAPER, RED, BLUE, GREEN, YEL, SAP, OCHRE, STRAW, STEEL, clamp, lerp, smooth, TAU, RAD, rnd, Track, EASE, R3, curve, cut, cuts, trace, swell, wash, hatch, clouds, done, ragged, SOFT } from './grave.js';
 import { layer, lay, tint } from './bugs.js';
-import { Page, Thing, Pic, FACE, widthOf, bare, script } from './page.js';
+import { Page, Thing, Pic, Print, FACE, widthOf, bare, script } from './page.js';
 import { Numeral, putStamp } from './master.js';
 import { slip } from './props.js';
 import { BITS, bit, chairAt, burrAt } from './bits.js';
@@ -33,7 +33,7 @@ class Drop extends Thing {
 class Day extends Thing {
   constructor(p, { day = 'Wednesday', n = 3, month = 'March 2027', x = 960, y = 470, h = 620, rot = 2, t, from = [.9, -.5], z = 30, chair = false, tone = 0 } = {}) {
     super(p, z); Object.assign(this, { day, n, month, h, chair, w: h * .76 }); this.pos = new Track([x, y]); this.rot = new Track(rot); if (t !== undefined) { const T_ = p.s.at(t); this.pos = new Track([x + from[0] * p.W, y + from[1] * p.H]).to(T_, [x, y], .5, 'land'); this.rot = new Track(rot + 24).to(T_, rot, .5, 'land'); this.end = T_ + .5; }
-    this.num = new Numeral(still(p), String(n), { x: 0, y: h * (chair ? .115 : .235), size: h * (chair ? .54 : .74), colour: BLUE, tone, align: 'centre' }); const R = rnd(n * 7 + 1), W = this.w; this.O = [...Array.from({ length: 34 }, (_, i) => [lerp(-W / 2, W / 2, i / 34), -h / 2 + (i % 2 ? 5 : -1) + R() * 5]), [W / 2, -h / 2 + 4], [W / 2 + 2, h / 2], [-W / 2 + 1, h / 2 - 3]]; if (chair) need(p, 'chair');
+    const S0 = h * (chair ? .54 : .74), S = Math.min(S0, S0 * this.w * .78 / widthOf(String(n), 'fat', S0)); this.num = new Numeral(still(p), String(n), { x: 0, y: h * (chair ? .115 : .235) - (S0 - S) * .33, size: S, colour: BLUE, tone, align: 'centre' }); const R = rnd(n * 7 + 1), W = this.w; this.O = [...Array.from({ length: 34 }, (_, i) => [lerp(-W / 2, W / 2, i / 34), -h / 2 + (i % 2 ? 5 : -1) + R() * 5]), [W / 2, -h / 2 + 4], [W / 2 + 2, h / 2], [-W / 2 + 1, h / 2 - 3]]; if (chair) need(p, 'chair');
   }
   to(t, xy, dur = .5, ease = 'inout') { this.pos.to(this.p.s.at(t), xy, dur, ease); return this; } turn(t, deg, dur = .4) { this.rot.to(this.p.s.at(t), deg, dur, 'inout'); return this; } paint(t, dur = .7) { this.num.tone.to(this.p.s.at(t), 1, dur, 'out'); return this; }
   sig(t) { return R3([this.pos.at(t), this.rot.at(t), this.num.tone.at(t)]); } words() { return `${this.day} ${this.n} ${this.month}`; }
@@ -170,7 +170,31 @@ class Asked {
   /** The glass is taken away, and the insect is let go: it walks or flies off the sheet. to: where to. .end */
   free(t, i, { to, dur = 1.0 } = {}) { t = this.p.s.at(t); const g = this.glass[i], b = this.bug[i], [x, y] = b.home; g.raise(t, 3.4, .42).off(t + .43); b.put(t + .1, x, y); if (b.kind === 'today' || b.kind === 'promise') b.fly(t + .55, [[x + 110, y - 90], to || [x + 380, -240]], { dur, look: b.kind === 'today' ? 0 : undefined }); else b.walk(t + .62, to || [[x + 50, y - 90], [x - 40, -230]], { speed: 6.4, rest: .10 }); this.end = b.end; return this; }
 }
-Object.assign(Page.prototype, { asked(list, o) { return new Asked(this, list, o); },
+/** A printer's proof: a whole answer on one strip of paper, as long as what was written. numbers: the places that are counted; each has its number in her writing, on the margin.
+ *  It comes up from below, beginning first, and a number is written when its line passes the height `read`. With `slit` it is pulled down out of a slit at that height (behind a rail, say), its end first,
+ *  hangs there, and from the height `bend` it lies on the floor and comes towards us. */
+class Galley extends Thing {
+  constructor(p, text, { x = 960, y, w = 820, size = 34, lead = 1.42, k = 1, slit, bend = 1e6, deep = .5, slant = -.3, read = 560, numbers = [], px = 84, t, dur = 1.6, z = 28 } = {}) {
+    super(p, z); const down = slit !== undefined; y ??= down ? slit + 26 : 110; Object.assign(this, { x, y, w, k, slit: slit ?? -1e6, bend, deep, slant, read, px: px / k, rim: numbers.length ? 40 + px / k * 1.12 : 60 }); this.print = new Print(still(p), text, { x: this.rim - w / 2, y: 70, w: w - 60 - this.rim, size, lead }); this.h = this.print.h + 150; this.marks = numbers.map(q => this.print.find(...[].concat(q))); this.hits = this.marks.map(() => down || t === undefined ? -1 : Infinity);
+    const R = rnd(31), a = -w / 2, b = w / 2, tooth = (y, d) => Array.from({ length: 27 }, (_, i) => [lerp(a, b, i / 26) * d, y + (R() - .5) * 15]); this.O = [[a, 0], ...tooth(0, 1).slice(1, -1), [b, 3], [b + 1, this.h], ...tooth(this.h, -1).slice(1, -1), [a - 1, this.h - 4]]; this.pos = new Track(t === undefined ? y : down ? slit - this.h * k - 30 : p.H + 60); if (t !== undefined) this.run(t, y, dur, down ? 'camera' : 'out');
+  }
+  /** Runs on until the phrase stands at the height `read`, or until its upper end is at a number of px. hits: when each number is written. */
+  run(t, to, dur = 2.4, ease = 'inout') { t = this.p.s.at(t); const v = typeof to === 'string' ? this.read - this.print.find(to).cy * this.k : to, at = (i, u) => this.pos.at(u) + this.marks[i].cy * this.k - this.read, was = this.marks.map((_, i) => at(i, t)); this.pos.to(t, v, dur, ease); this.end = t + dur; (this.runs ||= []).push([t, t + dur]); this.marks.forEach((_, i) => { if (this.hits[i] === Infinity && was[i] >= 0 && at(i, t + dur) <= 0) this.hits[i] = this.when(i + 1, this.read); }); return this; }
+  /** The moment at which number i passes the height y; for a strip that hangs: when it comes out from behind the rail (then the animal that rides on it is there: b.on(g.when(13))). */
+  when(i, y = this.slit + 24) { const v = this.marks[i - 1].cy * this.k, over = u => this.pos.at(u) + v > y; for (const [t0, t1] of this.runs || []) { let a = t0, b = t1; const s = over(a); if (over(b) === s) continue; for (let n = 0; n < 24; n++) { const m = (a + b) / 2; if (over(m) === s) a = m; else b = m; } return b; } return 0; }
+  /** The numbers one after the other, not when they pass. */
+  count(t, each = .12) { t = this.p.s.at(t); this.hits = this.marks.map((_, i) => t + i * each); this.end = t + this.marks.length * each; return this; }
+  xy(u, v, t = 1e9) { const Y = this.pos.at(this.p.s.at(t)) + v * this.k, d = Math.max(0, Y - this.bend); return [this.x + u * this.k + d * this.slant, d ? this.bend + d * this.deep : Y]; }
+  /** The place of number i (the first is 1), or of a phrase, on the strip: for an animal that sits there and goes along. */
+  spot(i, t = 1e9) { const m = typeof i === 'string' ? this.print.find(i) : this.marks[i - 1] || this.p.s.fail(`the strip has no number ${i}`); return this.xy(m.cx, m.cy, t); }
+  sig(t) { return R3([this.pos.at(t), this.hits.filter(h => t >= h).length]); } words(t) { return this.print.words(t); }
+  draw(g, t) {
+    const { x, k, w, h, px, slit, bend, deep, slant, p } = this, q = this.pos.at(t), part = (y0, y1) => { g.beginPath(); g.rect(-p.W, y0, p.W * 3, y1 - y0); g.clip(); g.translate(x, q); g.scale(k, k); slip(g, this.O, { drop: [11 / k, 14 / k], line: 2 / k, pitch: 5.6 / k }); this.print.draw(g, t); this.marks.forEach((m, i) => { const s = String(i + 1); if (t >= this.hits[i]) script(g, s, this.rim - w / 2 - px * .24 - widthOf(s, 'hand', px), m.cy + px * .30, px, BLUE); }); };
+    g.save(); part(slit, bend); g.restore(); if (q + h * k > bend) { const a = x - w / 2 * k, b = x + w / 2 * k; g.save(); g.transform(1, 0, slant, deep, -slant * bend, bend * (1 - deep)); part(bend, bend + (p.H - bend) / deep + 90); g.restore(); if (q < bend) cuts(g, [-24, -14, -6, 0, 5].map((d, i) => [[[a, bend + d], [b, bend + d]], [.8 + i * .35, 1.2 + i * .4, .8 + i * .35]]), INK); }
+    if (slit > 0 && q < slit + 40) cuts(g, [[[[x - w / 2 * k - 3, slit + 3], [x, slit + 5], [x + w / 2 * k + 3, slit + 3]], [3, 5, 3]], [[[x - w / 2 * k, slit + 10], [x + w / 2 * k, slit + 10]], 2.2], [[[x - w / 2 * k, slit + 16], [x + w / 2 * k, slit + 16]], 1.2]], INK);
+  }
+}
+Object.assign(Page.prototype, { asked(list, o) { return new Asked(this, list, o); }, galley(text, o) { return new Galley(this, text, o); },
   drop(t, at, o) { return new Drop(this, t, at, o); }, day(o) { return new Day(this, o); }, burr(o) { return new Burr(this, o); }, stack(n, o) { return new Stack(this, n, o); }, seeds(t, list, o) { return new Seeds(this, t, list, o); }, tick(t, at, o) { return new Tick(this, t, at, o); }, plates(list, o) { return new Plates(this, list, o); },
   line(t, pts, o) { return new Line(this, t, pts, o); }, under(t, b, o) { const S = b.size, r = rowsOf(b).at(-1); return new Line(this, t, [[r.x - S * .06, r.base + S * .20], [r.x + r.w * .4, r.base + S * .16], [r.x + r.w + S * .10, r.base + S * .19]], { w: Math.max(4.5, S * .065), ...o }); },
   strike(t, b, o) { const S = b.size, L = rowsOf(b).flatMap((r, i, A) => { const row = [[r.x - S * .12, r.base - S * .22], [r.x + r.w * .5, r.base - S * .30], [r.x + r.w + S * .14, r.base - S * .27]]; return A.length > 1 && i ? [[r.x - S * .2, r.base - S * .5], ...row] : row; }); return new Line(this, t, L, { w: Math.max(6, S * .09), ...o }); },

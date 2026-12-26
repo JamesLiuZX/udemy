@@ -110,7 +110,7 @@ export class Count extends Thing {
   colour(t, { from = 0, dur = 1 } = {}) { this.tint = new Track(from).to(this.p.s.at(t), this.on, dur, 'none'); return this; }
   spot(i) { const r = Math.floor(i / this.per); return [this.x + (i % this.per) * this.dx + Math.sin(i * 5.1) * this.px * .05, this.y + (this.rows ? this.rows - 1 - r : r) * this.dy + Math.cos(i * 3.3) * this.px * .05]; }
   sig(t) { return R3([Math.floor(this.part.at(t) * 4), Math.floor(this.tint.at(t) * 4)]); }
-  draw(g, t) { const q = this.part.at(t), c = this.tint.at(t); for (let i = 0; i < Math.ceil(q); i++) { const [x, y] = this.spot(i), u = clamp(q - i), hot = i < this.on && c > i, K = hot ? (typeof this.as === 'function' ? this.as(i) : this.as) : this.kind, look = K === 'chair' ? 0 : (K === 'promise' || K === 'hat' ? 0 : this.look) + (i * 47 % 19) - 9; putStamp(g, K, x, y, this.px, { tone: hot ? 1 : this.rest, look, k: u < 1 ? .7 + .3 * u : 1, tint: hot ? this.dye : undefined }); } }
+  draw(g, t) { const q = this.part.at(t), c = this.tint.at(t); for (let i = 0; i < Math.ceil(q); i++) { const [x, y] = this.spot(i), u = clamp(q - i), hot = i < this.on && c > i, K = hot ? (typeof this.as === 'function' ? this.as(i) : this.as) : this.kind, look = K === 'chair' ? 0 : K === 'letter' ? ((i * 47 % 19) - 9) * .3 : (K === 'promise' || K === 'hat' ? 0 : this.look) + (i * 47 % 19) - 9; putStamp(g, K, x, y, this.px, { tone: hot ? 1 : this.rest, look, k: u < 1 ? .7 + .3 * u : 1, tint: hot ? this.dye : undefined }); } }
 }
 /** The endpaper of the book: all six and a leaf, over and over, printed in one colour. The ground of the last card. */
 class Endpaper extends Thing {

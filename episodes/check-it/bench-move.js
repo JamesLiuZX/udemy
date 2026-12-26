@@ -1,5 +1,6 @@
 /* One silent moving piece, 18.8 seconds: how this world arrives, changes and leaves.
    node studio/engine/render.mjs episodes/check-it --scenes bench-move.js --timing build/bench-timing.json --sheet --step 0.25 --out bench-move --workers 1 --audio none
+   (build/ is not in git. The timing file is made by hand, in the form of any film's build/timing.json: fps 30, duration 18.8, voice silent, no words; wake 0 to 6.3, plate to 10.9, pond to 14.6, glass to 18.8.)
    1  a letter of a printed answer is an insect. The prettiest net claps over it, and it walks out through a hole and rides away on the rim        2  the page is turned; the net takes its row in the master plate and shows what it did catch
    3  the lens stops over half a caddis, and grows until the pond is the whole picture: somebody is at home there                                 4  a butterfly carries that sheet away, settles on a word, and a glass comes down over it */
 import { sheet, PLATE, turnsReady } from './world.js';

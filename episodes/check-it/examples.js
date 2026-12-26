@@ -1,9 +1,10 @@
 /* The swatch book of this world: every tool of world.js at work, one scene each, for the director. Nothing here is part of the film; copy what you need.
      nice -n 5 node studio/tools/stills.mjs episodes/check-it --scenes examples.js --only asked,leaves        (or --sheet for all of them: build/examples/sheet-examples.jpg)
    A still is photographed at 5.96 s, so the times below are chosen for that moment. The words are real ones, from texts.js or from the saved answers in assets/. */
-import { sheet, SAID, RED, BLUE, YEL, NAMES, HUNDRED, PLATE, cut } from './world.js';
+import { sheet, saved, SAID, RED, BLUE, YEL, NAMES, HUNDRED, PLATE, cut } from './world.js';
 const KINDS = PLATE.cols, ROWS = PLATE.rows, LETTER = "You asked what we're going to do about it. I'll be speaking to Ines about money back.\n\nKind regards,\n[Your name]\nTolliver Tents";
 const FIVE = [['total', 'Add up every total again, one number after the other.'], ['today', 'Give me every deadline in this as a real date and time, [...]'], ['promise', 'Which days, prices and promises in this letter did nobody give you?'], ['yes', 'For every job, quote the words in which that person said yes.'], ['page', 'Is anything missing from what I gave you?']];
+const RAISED = ['Bram wrote "today"', 'my wording', '20 extra', 'no breakdown to add', "don't pay the new account", 'phishing', 'Literally by', 'passed; slots', 'not a reply deadline', "a day that hadn't arrived yet", 'my suggestions', 'Those are yours', '"the 13th" is in March'];
 export default { theme: 'plate', scenes: {
 
   // ---- print and writing
@@ -52,6 +53,11 @@ export default { theme: 'plate', scenes: {
   // ---- the nets, the glass, the card
   // what is in the bag: a butterfly in each loop but one, and the finest mesh, so full that it drags
   async caught(s) { const p = await sheet(s, { bugs: ['promise', 'today'] }); p.net('check', { x: 470, y: 260, r: 270, dir: -35, len: 2.4 }).catch(1, { promise: 9, note: 1 }); p.net('smaller', { x: 1330, y: 330, r: 290, dir: -35, len: 2 }).catch(1, { today: 2, petal: 6, seed: 6, leaf: 7 }); },
+  // the prettiest net lifts the right number off the page again
+  async lifted(s) {
+    const p = await sheet(s, {}), a = p.print('* **By Fri 9 Apr:** order 60 matching chairs', { x: 160, y: 430, w: 1700, size: 88 }), w = a.find('60'), k = p.strike(.5, w), h = p.hand('16', { x: w.x + 4, y: w.y - 22, size: 130, t: 1 }), n = p.net('sure', { x: 1700, y: -200, r: 190, dir: 20, len: 4 });
+    n.clap(2, [w.cx + 6, w.y - 60], { dur: .34 }).lift(3.2, [w.cx + 240, 210], .7); h.carried(3.2, t => n.bag(t)); k.off(3.2);
+  },
   // her hand on the handle; the net that she knots herself while the film goes on
   async held(s) { const p = await sheet(s, { props: ['grip'] }); p.net('own', { x: 330, y: 240, r: 170, dir: -30, len: 2, made: .5 }); p.net('fresh', { x: 1060, y: 360, r: 210, dir: 60, len: 3.2, hold: 1.7 }); p.net('sure', { x: 1500, y: 700, r: 170, dir: 20, len: 3, face: .9, down: 1, hold: 1.4 }); },
   // how sure are you: a hundred seeds roll to where they were said
@@ -64,7 +70,19 @@ export default { theme: 'plate', scenes: {
   // the plate at the end empties itself; the lines and the hats stay
   async empties(s) { const p = await sheet(s, { bugs: KINDS }), m = p.master(PLATE); m.all(0); m.leave(4.6); },
 
+  // a whole answer on one strip of proof, as long as what was written: it runs up, and each thing that it raises gets its number; the silverfish sits at the seventh
+  async proof(s) {
+    const p = await sheet(s, { bugs: ['page'] }), g = p.galley((await saved('monday-card')).print, { x: 960, w: 1300, size: 42, t: .4, dur: .8, numbers: RAISED });
+    g.run(1.8, 'not a reply deadline', 3.6); p.bug('page', { size: 250, colour: 1 }).carried(0, t => { const [x, y] = g.spot(7, t); return [x + 420, y - 14, -8]; });
+  },
+  // the same strip is pulled out from behind the rail of the porch, down the wall and over the floor towards us; somebody rides on it
+  async hangs(s) { const p = await sheet(s, { ground: 'porch', bugs: ['page'] }), g = p.galley((await saved('monday-card')).print, { x: 340, w: 900, size: 42, k: .56, slit: 152, bend: 826, px: 56, t: 1, dur: 4.4, numbers: RAISED }); p.bug('page', { size: 190, colour: 1 }).on(g.when(3)).carried(0, t => { const [x, y] = g.spot(3, t); return [x + 60, y - 6, -14]; }); },
+  // a letter comes folded, and is folded open
+  async folded(s) { const p = await sheet(s, {}), o = { white: true, folded: true, w: 820, size: 52 }; p.paper(LETTER, { ...o, x: 480, y: 440, t: .5 }).unfold(5.72, .6); p.paper(LETTER, { ...o, x: 1420, y: 440, rot: 1.4, t: 1 }).unfold(3); },
+
   // ---- amounts and counts
+  // ten new letters, and in eight of them the same butterfly is back
+  async letters(s) { const p = await sheet(s, { bugs: ['promise'] }), o = { x: 230, y: 246, w: 1460, per: 5, dy: 440 }; p.count('letter', 10, { ...o, px: 390, t: 1, each: .12 }); p.count('promise', 8, { ...o, px: 170, t: 3, each: .18, z: 30 }); },
   // forty-five of a hundred have a bite out of them, counted from the lowest row beside her ruler
   async hundred(s) { const p = await sheet(s, { props: [] }); p.count('leaf', 100, { on: 45, as: 'bitten', rest: 1, up: 1, tint: RED, x: 330, y: 90, w: 1460, per: 10, px: 84, dy: 78 }); p.ruler({ x: 130, y: 830, len: 780, max: 100, step: 10, wide: 100 }); },
   // a hundred tries, a hundred empty nets
@@ -80,6 +98,13 @@ export default { theme: 'plate', scenes: {
   async worm(s) { const p = await sheet(s, {}); p.ruler({ x: 120, y: 560, len: 1660, max: 19, step: 1, wide: 110, dir: 'right' }); p.worm({ x: 120, y: 440, step: 87 }).go(1, 19, { each: .25 }); p.hand('19 seconds', { x: 1200, y: 800, size: 150, t: 1 }); },
   // small things that lie on the sheet
   async bits(s) { const p = await sheet(s, { props: ['burr', 'chair'] }); p.bit('pen', { x: 420, y: 250, size: 700, rot: -18, t: 1 }); p.bit('envelope', { x: 1000, y: 330, size: 560, rot: 4, t: 1.2 }); p.bit('coin', { x: 1560, y: 330, size: 300, t: 1.4 }); ['crumb', 'petal', 'seed', 'bitten', 'note', 'burr', 'chair'].forEach((k, i) => p.bit(k, { x: 170 + i * 260, y: 740, size: 190 })); },
+
+  // four pairs that only somebody finds who lays them side by side: a column and its sum, a page and an empty place, a word and a day, a name and an open mouth
+  async pairs(s) {
+    const p = await sheet(s, {}), at = [250, 720, 1190, 1660]; ['450', '980', '2,150', '520', '1,890', '610', '430', '340'].forEach((n, i) => p.print(n, { x: at[0] - 160, y: 52 + i * 47, w: 280, size: 50, align: 'right' })); p.hand('7,370', { x: at[0] - 130, y: 800, size: 128, t: 1 }); p.bit('letter', { x: at[1], y: 226, size: 320 });
+    p.add2(g => { const [x, y, w, h] = [at[1] - 122, 600, 246, 320], side = (a, b, n) => Array.from({ length: n }, (_, i) => cut(g, [0, .56].map(q => [0, 1].map(k => a[k] + (b[k] - a[k]) * (i + q) / (n - .44))), [2, 4, 2])); side([x, y], [x + w, y], 6); side([x + w, y], [x + w, y + h], 8); side([x + w, y + h], [x, y + h], 6); side([x, y + h], [x, y], 8); }, { z: 20 });
+    p.print('today', { x: at[2] - 200, y: 160, w: 400, size: 130, align: 'centre' }); p.day({ day: 'Sunday', n: 28, month: 'February', x: at[2], y: 758, h: 320 }); p.print('Kofi', { x: at[3] - 200, y: 160, w: 400, size: 130, align: 'centre' }); p.bit('mouth', { x: at[3], y: 760, size: 330 });
+  },
 
   // ---- places
   // a place begins as a bare print and gets its colour while we talk

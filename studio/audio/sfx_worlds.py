@@ -43,7 +43,6 @@ WORLDS = {
     215476: ("JoeNovice", "CardboardBoxes_05.wav"),
     220959: ("Islabonita", "Cup_spoon_hotwater.wav"),
     223801: ("secretmojo", "Big Zipper"),
-    244357: ("squashy555", "skylark.wav"),
     244976: ("ani_music", "Wing Flap (Flag Flapping) 4a"),
     244977: ("ani_music", "Wing Flap (Flag Flapping) 3a"),
     244979: ("ani_music", "Wing Flap (Flag Flapping) 1a"),
@@ -64,6 +63,8 @@ WORLDS = {
     335754: ("j1987", "door_close.wav"),
     336499: ("Threlkeld", "paper-towel.WAV"),
     344433: ("Eipeiknip", "Wrapping Paper Rustle"),
+    345053: ("azumarill", "epson receipt printer6"),
+    345054: ("azumarill", "epson receipt printer5"),
     350755: ("aerror", "floatingpier.wav"),
     360510: ("chrillz3r", "Metal sound 3 (mutters and screws)"),
     364105: ("Rudmer_Rotteveel", "Wooden_Drawer_open_close_2 (of 2)"),
@@ -192,10 +193,11 @@ def _(r):
         x = speed(cut(k, a, b, lo=300, hi=8000), f); n = len(x) / SR; x = hold(tame(x, 7), n - 0.3, lead=0.12); yield place(x, wet=-16), begin(x)
 
 
-@sound("bus-bell", "form", -27, 0.16, "one pull of the cord, and the bell of an old bus rings once; t is the stroke", foley=True)
+@sound("bus-bell", "form", -27, 0.16, "one pull of the cord, and the bell of an old bus rings once, on G; t is the stroke", foley=True)
 def _(r):
-    for f, a in ((0.86, 4.80), (0.84, 4.93)):
-        ding = speed(cut(394625, 0.404, 2.7, lo=300), f); ding = hold(ding, 0.35); clack = cut(125343, a - 0.01, a + 0.05, lo=300, hi=3500)
+    ring_ = lambda *spans: speed(join(*(cut(394625, a, b, lo=300) for a, b in spans), blend=0.05), 0.7273)     # its three partials come to G, C and B: it sits on the music of the bus film
+    for spans, a in ((((0.404, 2.5),), 4.80), (((0.140, 0.395), (0.655, 2.5)), 4.93)):
+        ding = ring_(*spans)[: size(2.5)]; ding = hold(ding, 0.4); clack = cut(125343, a - 0.01, a + 0.05, lo=300, hi=3500)
         yield place(low(mix((unit(clack), 0, -17), (unit(ding), 0.07, 0)), 7000), "room", -16), 0.07 + peak(ding[: size(0.05)])
 
 
@@ -257,7 +259,7 @@ def _(r):
         x = low(speed(cut(k, a, b, lo=200, hi=7000), 0.93), 6000); yield place(hold(x, len(x) / SR - 0.06), wet=-14), peak(x)
 
 
-@sound("amb-prairie", "loop", -41, 0, "wind in long grass on an open plain, and a lark very far away", foley=True)
+@sound("amb-prairie", "loop", -41, 0, "wind in long grass on an open plain", foley=True)
 def _(r):
     q, P = 10.5, 21.0
     one, two = (ring(tame(even(cut(k, a, a + q + 1.0, lo=170, hi=7000), 500, 0.6), 4), q) for k, a in ((380941, 7.3), (424740, 0.9)))
@@ -265,19 +267,14 @@ def _(r):
     base = np.stack([one + 0.7 * np.roll(two, size(4.0)), 0.7 * one + np.roll(two, size(1.5))], 1); base = np.concatenate([base, base]); n = len(base); t = sec(n)
     gust = amp(2.5 * np.sin(2 * np.pi * t / P) + 1.5 * np.sin(2 * np.pi * 3 * t / P + 1))[:, None]; grass = ring(tame(cut(411846, 2.3, 2.3 + 7.0 + 0.8, lo=900, hi=8000), 4), 7.0, 0.8); grass = np.tile(grass, 4)[:n]
     x = mix((base / base.std() * gust, 0, 0), (np.stack([grass, np.roll(grass, size(3.0))], 1) / grass.std() * gust, 0, -13))
-    for a, b, at, pan, lev in ((5.6, 8.9, 2.6, 0.5, -9), (14.7, 16.9, 9.9, 0.35, -11), (18.9, 21.4, 16.4, 0.6, -9)):
-        s = cut(244357, a, b, lo=2200, hi=6000); s = place(s / s.std() * fade(len(s), (0, -30), (0.3, 0), ((b - a) - 0.4, 0), (b - a, -40)), "hall", -6, -2)
-        x = mix((x, 0, 0), (s, at, lev, pan))
-    yield wrap(x, P), P
+    yield wrap(x, P), P                              # no bird: the free recording was of a European skylark, and this plain is in Wyoming
 
 
-@sound("train-far", "album", -33, 0.12, "a steam whistle a long way off across a plain, about four seconds; t is when it starts to be heard", foley=True)
+@sound("train-far", "album", -33, 0.12, "a steam whistle a long way off across a plain: it swells, and its echo dies away five seconds later; t is when it starts to be heard", foley=True)
 def _(r):
-    call = lambda a, b: high(cut(9923, a, b, lo=200, hi=7000), 220)
-    x = call(18.9, 23.7); n = len(x) / SR; x = x * fade(len(x), (0, -32), (0.35, -10), (0.9, -1), (1.4, 0), (n - 0.7, -1), (n, -40)); yield place(x, "hall", -15), start(x)
-    a, b = call(18.0, 19.5), call(20.6, 23.7); m, n = len(a) / SR, len(b) / SR
-    a = a * fade(len(a), (0, -32), (0.3, -4), (0.5, 0), (0.95, -2), (m, -40)); b = b * fade(len(b), (0, -32), (0.25, -5), (0.6, 0), (n - 0.7, -1), (n, -40))
-    x = mix((a, 0, 0), (b, 1.35, 0)); yield place(x, "hall", -15), start(a)
+    call = lambda a, b: cut(9923, a, b, lo=90, hi=9000); long = call(20.0, 24.2); long = long * fade(len(long), (0, -34), (0.35, -7), (0.8, 0))
+    for x in (call(17.9, 24.2), join(call(18.05, 18.95), call(22.55, 23.6), long, blend=0.08)):                # one call as it was, and a short one before a long one
+        n = len(x) / SR; x = x * fade(len(x), (0, -40), (0.4, 0), (n - 0.6, 0), (n, -45)); yield place(x, wet=-24), start(x)
 
 
 @sound("phone-buzz", "album", -28, 0.06, "a mobile telephone of today buzzes twice on a wooden table; t is when it starts", foley=True)
@@ -561,3 +558,10 @@ def _(r):
     clock = place(mix(*parts), "hall", -5, -3); step = cut(118985, 3.90, 4.3, lo=120, hi=1500, quiet=(0.44, 0.69)); step = place(hold(step, 0.15), "hall", 0, -12)
     x = wrap(mix((clock / np.abs(clock).max(), 0, 0), (step / np.abs(step).max(), 6.7, -9, 0.5), (step / np.abs(step).max(), 7.45, -11, 0.6)), P)
     room = air(P, 900)[: len(x)]; yield x + room / room.std() * x.std() * amp(-9), P
+
+
+# ================================================================== the end of all five
+@sound("printer", "all", -30, 0.07, "a small receipt printer types out a strip, line by line; t is when it starts, it takes a second and a half. The tear after it is paper-tear or perforation", foley=True)
+def _(r):
+    for k, a, b, q in ((345053, 2.70, 4.51, (4.58, 4.84)), (345054, 4.67, 6.24, (8.24, 8.44))):
+        x = cut(k, a, b, lo=320, hi=7000, quiet=q); n = len(x) / SR; x = hold(tame(even(x, 80, 0.3), 5), n - 0.09, lead=0.015); yield place(low(x, 6000), wet=-16), start(x)

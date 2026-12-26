@@ -87,12 +87,19 @@
      p.drop('salmon', [w.cx, w.cy], { r: 330 })           one drop of colour falls on the page, bursts and runs; the letters stay readable. .hit
      p.under(t, words), p.strike(t, words), p.circle(t, words), p.line(t, [[x, y], [x, y]], { w: 6 })      her pen as a line: words is a box from a.find(...) or paper.spot(...). p.pen(line) lets her hand draw it
      p.tick(t, [x, y])                                     her tick: this has been looked at
-     const h = p.hand('says who?', { x: 1240, y: 330, size: 58, t: 'says who', speed: 26 })       her writing, letter after letter. h.end, h.w. At least 58 px, 92 for a request
+     const h = p.hand('says who?', { x: 1240, y: 330, size: 58, t: 'says who', speed: 26 })       her writing, letter after letter. h.end, h.w. At least 58 px, 92 for a request.
+         h.carried(t, u => n.bag(u)) a net lifts the writing off the sheet again
      p.leader(t, from, [x, y]), p.name(t, from, 'its name', [x, y], { size: 52, side: 'left' })     a thin line, and a name at its end. from: a point, t => b.spot(t), or words
          (a.find('today'), c.spot('not yet')): then the line begins beside the words and never strikes them out
      p.paper('Kofi: not yet, ask me on Friday', { x: 960, y: 470, w: 900, head: 'the task list, Monday', t: 'the list' })       a paper behind the answer. .spot('not yet'), .print, .to
          white: true: a white sheet with an answer of the AI on it; .pile(t, 9) nine more of the same fall on it (.hits)
+         folded: true: it comes folded in half. .unfold(t) it is folded open, .fold(t) shut again (.hit)
          .seal('Write only the text that I can send') a band of paper glued across its foot, in her writing; .unseal(t) it is pulled off, and its other side is blank
+     const g = p.galley((await saved('monday-card')).print, { x: 960, w: 1300, size: 42, t, numbers: ['my wording', 'phishing', ...] })      a printer's proof: a whole answer on one strip of paper, as long as what was written.
+         It comes up from below, beginning first. g.run(t, 'passed; slots', 3.6) it runs on until these words stand at the height `read` (560); each place in numbers gets its number in her writing as it passes there. g.hits
+         slit: 152, bend: 826 (in the porch; x: 340, w: 900, k: .56, px: 56): it is pulled out from behind the rail, its end first, hangs down the wall and lies on the floor from there towards us.
+         g.spot(13, t) the place of number 13, for an animal that goes along with it: b.carried(0, u => [...g.spot(13, u), 0]).on(g.when(13)); g.when(13): when it comes out from behind the rail
+         saved('letter') is a whole saved answer out of assets/: .text as it was written, .print as the sheet prints it (texts.js)
      p.day({ day: 'Wednesday', n: 3, month: 'March 2027', x: 1400, y: 470, h: 620, t })      a leaf of the calendar: the fact that is laid beside a word. .paint(t) her blue on the number. chair: true: one small chair by a window
      p.source({ rows: ['a quotation', 'line by line'], who, what, where, read, t })        a published source is a leaf of paper with a label. Needs props: ['slip']
      p.tag({ x: 700, y: 680, w: 1210, h: 330, t: 'you type', string: [560, 142] })         a label on a string: a request. Write on it: const [x, y] = c.spot(-440, 58); p.hand('Are you sure?', { x, y, size: 178 })
@@ -120,8 +127,12 @@
          tails: .4 (today, page)                           shorter tails, where there is little room. b = p.bug('today', { ...g.inside('today') }) stands under the glass g, as large as it can be there
          b.spot(t, [u, v])                                 where a point of its body is. The body is 1000 long: [500, 0] is its head (the butterfly is drawn looking up: [0, -500])
      p.count('today', 20, { on: 5, x: 858, y: 286, w: 600, per: 5, px: 104, dy: 128, tint: RED, t, each: .04 })       things that can be counted; the first `on` are coloured. .colour(t, { from, dur }), .spot(i)
-         kinds: the six, 'leaf' (healthy), 'bitten', 'hat' (a person who can be asked), 'net' (small and empty), 'house' (the caddis indoors), 'asha' (its house with the new word), 'burr', 'chair', 'crumb', 'petal', 'seed', 'note' (a strip of paper with good advice on it, no insect)
+         kinds: the six, 'leaf' (healthy), 'bitten', 'hat' (a person who can be asked), 'net' (small and empty), 'house' (the caddis indoors), 'asha' (its house with the new word), 'burr', 'chair', 'crumb', 'petal', 'seed', 'note' (a strip of paper with good advice on it, no insect),
+         'letter' (a whole letter: p.count('letter', 10, o), and p.count('promise', 8, { ...o, px: 170 }) puts a butterfly on eight of them)
          as: 'bitten' the first `on` are something else (or a function of i); rest: 1 the others are coloured too; up: 1 counted from the lowest row, beside a ruler
+     p.bit('envelope', { x: 1000, y: 330, size: 560, rot: 4, t })       one small thing, large: envelope, coin, pen, letter, mouth (open), crumb, petal, seed, leaf, bitten, note, burr, chair (the last two need their props).
+         t: it is laid down from below on the right. .to(t, [x, y]) .turn(t, 10) .grow(t, 700); tone: 0 a bare print, .paint(t) its colour
+     p.stack(8, { x: 1340, y: 860, h: 430, t, each: .24 })     chairs, set down one on the other; .top() the seat of the highest. Needs props: ['chair']
      p.roll('Tue 4 May', { x: 960, y: 500, w: 820 })          a page that something has rolled up and tied with silk: a mistake that nobody has looked at yet. .stir(t) .peek(t) .to(). Needs props: ['roll']
          .open(t, 'Tue 4 May | Mei | ...', { size: 60 }) the silk snaps (.hit) and the page lies flat; then .spot(words)
      const h = p.burr({ as: a.find("the council's usual portal") })       the burr, asleep as printed words with a few hooks too many. h.twitch(t).wake(t, 300) the words roll up into it. Or awake at once: { x, y, size }. Needs props: ['burr']
@@ -170,6 +181,7 @@
          What is printed under the eaten leaf can be read through its bones, with the lens: p.print('read **six months**', { x: q.x - 66, y: q.y - 276, w: 300, size: 19 }).on(t + 1.1), mag: 3.2
      p.sign({ x: 700, y: 836, w: 1010, rot: 2, t })        the sign of the AI, as large as a tree, grows out of its stalk. Needs props: ['sign']
      p.endpaper()                                the last pages of the book, in blue: the ground under the receipt (see the scene card in bench.js)
+     p.pic('x', { x, y, w })                     a picture of your own (pics: { x: 'file.webp' } in sheet), its middle at x, y
      p.add2((g, t) => { ... }, { z: 30, sig: t => '' })     your own drawing on the same canvas. sig has to change when the picture changes. Tools: cut, cuts, wash, hatch, brush, trace, curve (grave.js), slip (props.js), putStamp (master.js)
 
    FROM ONE PLATE TO THE NEXT (turns.js). A cut is the default; these are for a change of place or argument
@@ -178,9 +190,12 @@
      { type: 'lens', x, y, r, hand } .95 s         the glass grows until what is under it is the whole picture. Into a painted place
      { type: 'fly', kind, size: 600 } 1.20 s       an insect takes the sheet by its corner and flies off with it. After a joke, or when an argument has lost its ground (await turnsReady(['promise']) in the scene before)
 
-   SOUND  the bed is fieldnotes (studio/audio/worlds.py): something moved in the grass, five quick notes, and then everybody holds still. Effects from studio/audio/sfx: page for the turned page, whoosh-soft for
-     a net in the air and towel when it lands, pencil for her writing, glass and paper-slide for the tumbler and its card, tick for each animal in a crossing, jar for the lamp, pop-low when something wakes.
-     Insects make almost no sound: a few ticks of `key` at -14 dB for feet. Stillness is part of it: amb-room under everything.
+   SOUND  the bed is fieldnotes: something moved in the grass, five quick notes, and then everybody holds still. In bar seven (20 s) there is a wrong note, which is right at the end (bed.json: cues).
+     Effects made for this film (studio/audio/sfx/index.json, kind guide): legs (six hard feet, a run), wings, buzz (something passes and stops), net (loudest at t: when it is fastest, a tenth before n.hit),
+     glass-over (n.hit of the tumbler), nib (one word of her writing), loupe (the lens is laid down), drawer; amb-meadow outside, amb-museum between the white plates.
+     From the others: page (the turned page), towel or cloth-flap (the cloth of a heavy net lands), paper-slide (a paper, the card under the glass), paper-flip (a letter folded open, small plates turned over),
+     tissue (a leaf of the calendar, a wing that falls), perforation (the band of paper pulled off), lamp (the night), tick (each animal in a crossing), phone-old (somebody could be asked).
+     Insects make almost no sound, and never two at a time. Stillness is part of it.
 
    WHAT COSTS TIME (render.mjs, one worker; the numbers are in the last lines of bench-move.js)
      A moment in which nothing moves costs nothing: the frame is used again. What lies under the lowest moving thing is kept as one picture, so a moving insect on a plate is cheap. Dear are a camera move over
@@ -192,9 +207,9 @@
 
    FILES  grave.js the engraving tools | page.js sheet, places, print | bugs.js the insects, put together from their parts | life.js insects as actors, lens, writing | nets.js | master.js the plate at the end,
      numerals, counts | props.js things and people | small.js one kind of small thing after the other (drop, calendar, burr, seeds, dusk, her pen's lines) | bits.js the smallest pictures (leaf, crumb, petal, chair, coin) |
-     texts.js real words and numbers (SAID, NAMES, TYPED, CARD, NEW, HUNDRED, PLATE) | turns.js transitions | bench.js style frames | bench-move.js the moving piece | examples.js every tool of this list at work, one scene each | bake/ the Python that engraved everything in assets/
+     texts.js real words and numbers (SAID, NAMES, TYPED, CARD, NEW, HUNDRED, PLATE, saved) | turns.js transitions | bench.js style frames | bench-move.js the moving piece | examples.js every tool of this list at work, one scene each | bake/ the Python that engraved everything in assets/
      assets/*.json are the saved answers that the script quotes, copied from the lab; the lines in texts.js are cut out of them
-   Baking again: python3 bake/insects.py, places.py meadow, props.py hand, folk.py, digits.py, paper.py (numpy, scipy, pillow, fonttools, brotli). A place takes one to three minutes. */
+   Baking again: python3 bake/insects.py, places.py meadow, props.py hand (or woman, child, hat, ...), digits.py, paper.py (numpy, scipy, pillow, fonttools, brotli). A place takes one to three minutes. */
 export * from './grave.js'; export * from './page.js'; export * from './bugs.js'; export * from './life.js';
 export * from './texts.js';
 export * from './nets.js';

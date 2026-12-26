@@ -1066,12 +1066,12 @@
    "bus-bell-1",
    "bus-bell-2"
   ],
-  "gain": -20.7,
-  "peak": 0.0927,
+  "gain": -19.6,
+  "peak": 0.0947,
   "send": 0.16,
   "kind": "form",
-  "use": "one pull of the cord, and the bell of an old bus rings once; t is the stroke",
-  "source": "freesound 125343 by adeluc4 (CC0) + freesound 394625 by Diego25 (CC0)"
+  "use": "one pull of the cord, and the bell of an old bus rings once, on G; t is the stroke",
+  "source": "freesound 394625 by Diego25 (CC0) + freesound 125343 by adeluc4 (CC0)"
  },
  "bus-door": {
   "files": [
@@ -1178,12 +1178,12 @@
   "files": [
    "amb-prairie-1"
   ],
-  "gain": -24.3,
+  "gain": -23.9,
   "peak": 0.0,
   "send": 0,
   "kind": "loop",
-  "use": "wind in long grass on an open plain, and a lark very far away",
-  "source": "freesound 380941 by mricken1 (CC0) + freesound 424740 by Joaofmms (CC0) + freesound 411846 by SamuelGremaud (CC0) + freesound 244357 by squashy555 (CC0)",
+  "use": "wind in long grass on an open plain",
+  "source": "freesound 380941 by mricken1 (CC0) + freesound 424740 by Joaofmms (CC0) + freesound 411846 by SamuelGremaud (CC0)",
   "loop": 21.0
  },
  "train-far": {
@@ -1191,11 +1191,11 @@
    "train-far-1",
    "train-far-2"
   ],
-  "gain": -22.2,
-  "peak": 0.5608,
+  "gain": -24.4,
+  "peak": 0.3358,
   "send": 0.12,
   "kind": "album",
-  "use": "a steam whistle a long way off across a plain, about four seconds; t is when it starts to be heard",
+  "use": "a steam whistle a long way off across a plain: it swells, and its echo dies away five seconds later; t is when it starts to be heard",
   "source": "freesound 9923 by Heigh-hoo (CC0)"
  },
  "phone-buzz": {
@@ -1601,5 +1601,17 @@
   "use": "a quiet hall of a museum: a tall clock, and once a round a step far away",
   "source": "freesound 371244 by kintana24 (CC0) + freesound 323626 by Duasun (CC0) + freesound 118985 by ragamuffin (CC0)",
   "loop": 16.0
+ },
+ "printer": {
+  "files": [
+   "printer-1",
+   "printer-2"
+  ],
+  "gain": -19.0,
+  "peak": 0.0627,
+  "send": 0.07,
+  "kind": "all",
+  "use": "a small receipt printer types out a strip, line by line; t is when it starts, it takes a second and a half. The tear after it is paper-tear or perforation",
+  "source": "freesound 345053 by azumarill (CC0) + freesound 345054 by azumarill (CC0)"
  }
 }
