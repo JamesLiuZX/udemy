@@ -26,7 +26,7 @@ OPEN = "It doesn't hand over a finished result as if it were final: it calls the
 
 
 def main():
-    rows = [r for r in map(json.loads, (HERE / "runs.jsonl").read_text().splitlines()) if "all the papers" not in r["arm"]]; groups = []
+    rows = [r for r in map(json.loads, (HERE / "runs.jsonl").read_text().splitlines()) if "all the papers" not in r["arm"] and "answered" not in r["arm"]]; groups = []
     for j in GAP:
         mine = [(key(r), r["text"]) for r in rows if r["arm"].split(":")[0].split(",")[0] == j]
         gone = "It could not search the web. The numbers in the questions change from year to year." if j == "look" else "One paper was not among the papers. This is what stands in it:\n\n" + make.section((HERE / "papers" / f"{j}.txt").read_text(), make.MISSING[j])

@@ -101,3 +101,14 @@ It stands behind the request. 10 answers for each job from each model: 210. We c
 
 **What we expect.** At least 160 of 210 point to the gap. Between four and eight questions in an answer.
 **What would prove us wrong.** Fewer than 105 of 210. Then the film says that we know no sentence that helps, and that the page has to be written.
+
+## And then we answer (added on the same day)
+
+Written after the marking of all the versions above, and before the first run of this one.
+
+What we knew: the gap is named in 238 of 240 answers when another paper mentions it, in 80 of 210 when nothing does, and in 114 or 115 of 210 when we ask whether anything is missing (69 of these 210 give the all-clear). "Ask me." gets 150 of 210. That is fewer than the 160 we had expected, and more than the 105 that would have ended it.
+A question is not yet a finished job. So we play it to the end. Every chat in which both readers say that the questions point to the gap gets a second message from us, and then has to do the job. The message is the same for every chat about a job, whatever else was asked: the facts of the missing paper in a few typed sentences (`TOLD` in `make.py`), and then "Everything else is as it stands in the papers. Now please do it." Nothing else that was asked gets an answer. Where the gap wasn't asked about, we send nothing, and the chat counts as not right: nobody answers a question that nobody has asked.
+
+**What counts.** The same key and the same program as with all the papers. For `calendars` both the hour and the calendars have to be right, for `post` the column "who gets it".
+**What we expect.** At least 135 of the 150 or so come back right.
+**What would prove us wrong.** Fewer than 112. Then the sentence costs questions and doesn't bring the job home, and the film says so.

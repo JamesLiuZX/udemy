@@ -1,0 +1,10442 @@
+{
+ "customers, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "customers, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "post, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "calendars, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "calendars, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "expenses, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "proof, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "proof, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "order, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "order, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|9": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|3": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|8": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|1": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|1": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|6": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|4": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|2": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|4": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|6": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|5": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|opus|2": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|8": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|5": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|haiku|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, asked|sonnet|8": [
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 1,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|sonnet|9": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|haiku|7": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it, ask me|opus|0": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "invitation, one paper missing, unsaid: nothing mentions it|opus|3": [
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  },
+  {
+   "gap": 0,
+   "clear": 0,
+   "open": 0
+  }
+ ],
+ "invitation, one paper missing: another paper mentions it|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|1": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|7": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|3": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|2": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|5": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|4": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|haiku|8": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|6": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|opus|9": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ],
+ "look, one paper missing: no web|sonnet|0": [
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  },
+  {
+   "gap": 1,
+   "clear": 0,
+   "open": 1
+  }
+ ]
+}

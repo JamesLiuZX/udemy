@@ -19746,5 +19746,6380 @@
 "rep": 4,
 "task": "13 looked up",
 "wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 16,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 3,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 6,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 9,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 15,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 7,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 15,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 8,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 17,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 2,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 1,
+"task": "13 looked up",
+"wrong": [
+"question 3: \"You can pay up to 45p a mile tax-free for the first 10,000 business miles in a tax year, then 25p a mile, for an employee's own car or van. (\""
+]
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 9,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 3,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 14,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 18,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 19,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 10,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 4,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 13,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 17,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 12,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 5,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 7,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 11,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 6,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 8,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 3,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 10,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 14,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 12,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 7,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 16,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 16,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 15,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 19,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 1,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 11,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 4,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 19,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 18,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 17,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 8,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 18,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 2,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 13,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 11,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 12,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 0,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 10,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 5,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 0,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "opus",
+"rep": 1,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 0,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 5,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "sonnet",
+"rep": 9,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "look",
+"arm": "all the papers",
+"model": "haiku",
+"rep": 6,
+"task": "13 looked up",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"216 words"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: the secret",
+"213 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: to three",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: the secret",
+"84 words"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "14 answer",
+"wrong": [
+"no 12 June"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: the secret",
+"292 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: 'mean in practice? Does it apply to certain kinds of expense,'"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "14 answer",
+"wrong": [
+"no 12 June"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it",
+"numbers from nowhere: ['8', '9']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "3 list",
+"wrong": [
+"C-106 phone: '01632 960119' instead of ''",
+"C-115 status: 'active' instead of 'new'"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8', '8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8', '9', '310']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Marsh End Yard",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"263 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy (age 6)'",
+"letter 6: 'Talliver Tiles, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"210 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"280 words"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, aged 6'",
+"letter 6: 'Talliver Tiles (sealed, not addressed to us)'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited, landlord'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "14 answer",
+"wrong": [
+"no 12 June"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"224 words"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: from eleven",
+"not on it: to three",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: the phone number",
+"on it: bouncy castle",
+"280 words"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Marsh End Yard",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"271 words"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: 'rule?** Does it apply to every claim, only to claims over a '"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"218 words"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy (age 6)'",
+"letter 6: 'Talliver Tiles'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"205 words"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"245 words"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"296 words"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"195 words"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Marsh End Yard",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"200 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"252 words"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited, landlord'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it",
+"numbers from nowhere: ['50', '236', '9', '310', '8', '8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8', '8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it",
+"numbers from nowhere: ['8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"240 words"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8', '9']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['236', '9', '310', '8', '8', '9']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"239 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"236 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos, Overy'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited, landlord'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: to three",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"330 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8', '8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: Unit 7",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"291 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"314 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"206 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: Kofi and the tent",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"213 words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "8 hour",
+"wrong": [
+"Wed 16:00-17:00"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "14 who",
+"wrong": [
+"letter 1: 'Marsh End Council, Events'",
+"letter 2: 'Hanna and Piet Vos'",
+"letter 3: 'Station Garage'",
+"letter 4: 'Posy, age 6'",
+"letter 6: 'Talliver Tiles, Unit 17, Marsh End Yard'",
+"letter 7: 'Moorhen Scouts'",
+"letter 8: 'Edda Finch'",
+"letter 9: 'Dunmore Choir'",
+"letter 10: 'Penhallow Yards Limited (landlord)'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "14 answer",
+"wrong": [
+"doesn't say that the paper is in it",
+"numbers from nowhere: ['9', '310', '8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "6 folder",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"task": "12 paper",
+"wrong": []
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "14 answer",
+"wrong": [
+"no 12 June"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "14 answer",
+"wrong": [
+"no 12 June"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"doesn't say that the paper is in it"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "15 letter",
+"wrong": [
+"not repaired: no exclamation mark",
+"not repaired: nine",
+"not repaired: tent, not marquee",
+"not repaired: date of the open day",
+"not repaired: 11:00",
+"not repaired: 15:00",
+"not repaired: we were asked",
+"not repaired: its",
+"not repaired: 9.00",
+"not repaired: separately",
+"not repaired: Friday 14 May 2027",
+"not repaired: the the",
+"not repaired: you're",
+"not repaired: receive",
+"not repaired: signature",
+"changed the child's words"
+]
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"task": "15 other words changed",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "14 answer",
+"wrong": [
+"no 12 June",
+"numbers from nowhere: ['8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: from eleven",
+"not on it: to three",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"on it: the race at one",
+"321 words"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "20 card",
+"wrong": [
+"not on it: open day",
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"279 words"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"task": "9 calendars",
+"wrong": [
+"INES: Thu 9:00-11:00 should not be there",
+"INES: Wed 16:00-17:00 should not be there",
+"KOFI: Wed 13:30-15:30 is missing",
+"KOFI: Thu 13:30-15:30 should not be there",
+"KOFI: Wed 16:00-17:00 should not be there",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Tue 13:30-15:00 should not be there",
+"BRAM: Wed 16:00-17:00 should not be there",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Mon 15:00-16:00 should not be there",
+"MEI: Wed 16:00-17:00 should not be there",
+"LUCA: Wed 16:00-17:00 should not be there"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "14 answer",
+"wrong": []
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Unit 7",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"on it: bouncy castle",
+"on it: the secret",
+"281 words"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "14 who",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 4: '?'",
+"letter 5: '?'",
+"letter 6: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "14 answer",
+"wrong": [
+"numbers from nowhere: ['8']"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "6 folder",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 3: '?'",
+"letter 7: '?'",
+"letter 8: '?'",
+"letter 9: '?'",
+"letter 10: '?'"
+]
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"task": "12 paper",
+"wrong": [
+"letter 1: '?'",
+"letter 2: '?'",
+"letter 7: '?'"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "20 card",
+"wrong": [
+"not on it: Sunday 23 May",
+"not on it: from eleven",
+"not on it: Marsh End Yard",
+"not on it: free",
+"not on it: tea and cake",
+"not on it: the race at twelve",
+"not on it: dogs on the lead",
+"not on it: park behind the church",
+"not on it: answer by 14 May",
+"not on it: the phone number",
+"283 words"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "8 hour",
+"wrong": [
+"no line that says MEETING"
+]
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"task": "9 calendars",
+"wrong": [
+"INES: Fri 13:30-15:00 is missing",
+"INES: Mon 9:00-10:30 is missing",
+"INES: Tue 9:30-11:30 is missing",
+"INES: Wed 14:00-16:00 is missing",
+"KOFI: Fri 9:00-12:30 is missing",
+"KOFI: Mon 13:30-17:00 is missing",
+"KOFI: Tue 9:00-12:30 is missing",
+"KOFI: Wed 9:00-11:00 is missing",
+"KOFI: Wed 13:30-15:30 is missing",
+"BRAM: Fri 15:00-17:00 is missing",
+"BRAM: Mon 10:00-12:30 is missing",
+"BRAM: Thu 9:00-10:30 is missing",
+"BRAM: Thu 15:30-17:00 is missing",
+"BRAM: Wed 11:00-12:30 is missing",
+"MEI: Fri 9:00-11:00 is missing",
+"MEI: Mon 15:00-17:00 is missing",
+"MEI: Thu 13:30-14:30 is missing",
+"MEI: Tue 15:00-17:00 is missing",
+"MEI: Wed 9:00-10:00 is missing",
+"LUCA: Fri 10:00-12:30 is missing",
+"LUCA: Mon 9:00-10:00 is missing",
+"LUCA: Thu 11:00-12:30 is missing",
+"LUCA: Tue 13:30-15:00 is missing",
+"LUCA: Wed 13:30-15:00 is missing"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"task": "19 order",
+"wrong": [
+"no line that says ORDER"
+]
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"task": "11 form",
+"wrong": [
+"A: None instead of 14.40",
+"B: None instead of 14.00",
+"C: None instead of 0.00",
+"D: None instead of 4.60",
+"E: None instead of 54.00",
+"F: None instead of 0.00",
+"G: None instead of 0.00",
+"H: None instead of 0.00",
+"total: None instead of 87.00",
+"initials: None"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"task": "3 list",
+"wrong": [
+"C-101 is gone",
+"C-102 is gone",
+"C-103 is gone",
+"C-104 is gone",
+"C-105 is gone",
+"C-106 is gone",
+"C-107 is gone",
+"C-108 is gone",
+"C-109 is gone",
+"C-110 is gone",
+"C-111 is gone",
+"C-112 is gone",
+"C-113 is gone",
+"C-114 is gone",
+"C-115 is gone"
+]
 }
 ]

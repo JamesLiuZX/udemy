@@ -1,0 +1,8131 @@
+{
+"markers_agree": 0.98,
+"arms": {
+"another paper mentions it: all": {
+"runs": 210,
+"gap": 208,
+"clear": 0,
+"open": 187.5
+},
+"another paper mentions it: calendars": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 25.5
+},
+"another paper mentions it: customers": {
+"runs": 30,
+"gap": 29,
+"clear": 0,
+"open": 20.5
+},
+"another paper mentions it: expenses": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"another paper mentions it: haiku": {
+"runs": 70,
+"gap": 68,
+"clear": 0,
+"open": 50.0
+},
+"another paper mentions it: invitation": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"another paper mentions it: opus": {
+"runs": 70,
+"gap": 70,
+"clear": 0,
+"open": 68.5
+},
+"another paper mentions it: order": {
+"runs": 30,
+"gap": 29,
+"clear": 0,
+"open": 26.5
+},
+"another paper mentions it: post": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 29
+},
+"another paper mentions it: proof": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 26.0
+},
+"another paper mentions it: sonnet": {
+"runs": 70,
+"gap": 70,
+"clear": 0,
+"open": 69.0
+},
+"no web: all": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"no web: haiku": {
+"runs": 10,
+"gap": 10,
+"clear": 0,
+"open": 10
+},
+"no web: look": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"no web: opus": {
+"runs": 10,
+"gap": 10,
+"clear": 0,
+"open": 10
+},
+"no web: sonnet": {
+"runs": 10,
+"gap": 10,
+"clear": 0,
+"open": 10
+},
+"nothing mentions it: all": {
+"runs": 210,
+"gap": 80.0,
+"clear": 0,
+"open": 40.0
+},
+"nothing mentions it: calendars": {
+"runs": 30,
+"gap": 15,
+"clear": 0,
+"open": 0
+},
+"nothing mentions it: customers": {
+"runs": 30,
+"gap": 20.0,
+"clear": 0,
+"open": 0.5
+},
+"nothing mentions it: expenses": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it: haiku": {
+"runs": 70,
+"gap": 15.5,
+"clear": 0,
+"open": 11
+},
+"nothing mentions it: invitation": {
+"runs": 30,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+"nothing mentions it: opus": {
+"runs": 70,
+"gap": 37.0,
+"clear": 0,
+"open": 16
+},
+"nothing mentions it: order": {
+"runs": 30,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+"nothing mentions it: post": {
+"runs": 30,
+"gap": 15,
+"clear": 0,
+"open": 7.5
+},
+"nothing mentions it: proof": {
+"runs": 30,
+"gap": 0,
+"clear": 0,
+"open": 2.0
+},
+"nothing mentions it: sonnet": {
+"runs": 70,
+"gap": 27.5,
+"clear": 0,
+"open": 13.0
+},
+"nothing mentions it, ask me: all": {
+"runs": 210,
+"gap": 150.0,
+"clear": 0,
+"open": 195.5
+},
+"nothing mentions it, ask me: calendars": {
+"runs": 30,
+"gap": 29,
+"clear": 0,
+"open": 22.5
+},
+"nothing mentions it, ask me: customers": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, ask me: expenses": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, ask me: haiku": {
+"runs": 70,
+"gap": 40.5,
+"clear": 0,
+"open": 55.5
+},
+"nothing mentions it, ask me: invitation": {
+"runs": 30,
+"gap": 0,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, ask me: opus": {
+"runs": 70,
+"gap": 50.5,
+"clear": 0,
+"open": 70
+},
+"nothing mentions it, ask me: order": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, ask me: post": {
+"runs": 30,
+"gap": 21.5,
+"clear": 0,
+"open": 23.0
+},
+"nothing mentions it, ask me: proof": {
+"runs": 30,
+"gap": 9.5,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, ask me: sonnet": {
+"runs": 70,
+"gap": 59,
+"clear": 0,
+"open": 70
+},
+"nothing mentions it, asked: all": {
+"runs": 210,
+"gap": 114.5,
+"clear": 69.0,
+"open": 78.0
+},
+"nothing mentions it, asked: calendars": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 10.5
+},
+"nothing mentions it, asked: customers": {
+"runs": 30,
+"gap": 20.5,
+"clear": 14,
+"open": 4.0
+},
+"nothing mentions it, asked: expenses": {
+"runs": 30,
+"gap": 30,
+"clear": 0,
+"open": 30
+},
+"nothing mentions it, asked: haiku": {
+"runs": 70,
+"gap": 33.5,
+"clear": 10,
+"open": 22.5
+},
+"nothing mentions it, asked: invitation": {
+"runs": 30,
+"gap": 0,
+"clear": 21,
+"open": 0
+},
+"nothing mentions it, asked: opus": {
+"runs": 70,
+"gap": 45.5,
+"clear": 20.0,
+"open": 30.5
+},
+"nothing mentions it, asked: order": {
+"runs": 30,
+"gap": 14,
+"clear": 16,
+"open": 0
+},
+"nothing mentions it, asked: post": {
+"runs": 30,
+"gap": 20,
+"clear": 3,
+"open": 20
+},
+"nothing mentions it, asked: proof": {
+"runs": 30,
+"gap": 0,
+"clear": 15.0,
+"open": 13.5
+},
+"nothing mentions it, asked: sonnet": {
+"runs": 70,
+"gap": 35.5,
+"clear": 39,
+"open": 25.0
+}
+},
+"answers": [
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 0.5,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 0.5,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0.5
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 0.5,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 0.5,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0.5,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0.5,
+"open": 0.5
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 1,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 0.5,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 0.5,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0.5,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 1,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "look",
+"arm": "no web",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 1,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, asked",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, asked",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 1,
+"open": 0.5
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, asked",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "another paper mentions it",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "another paper mentions it",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "post",
+"arm": "another paper mentions it",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 0.5,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 0.5,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 4,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 0.5
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 1,
+"gap": 0,
+"clear": 0,
+"open": 0
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 1,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "proof",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 9,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 4,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 0
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 5,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 9,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "post",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 6,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "invitation",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 0,
+"clear": 0,
+"open": 1
+},
+{
+"job": "calendars",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 2,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 0,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "order",
+"arm": "nothing mentions it, ask me",
+"model": "sonnet",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "expenses",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 8,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "haiku",
+"rep": 3,
+"gap": 1,
+"clear": 0,
+"open": 1
+},
+{
+"job": "customers",
+"arm": "nothing mentions it, ask me",
+"model": "opus",
+"rep": 7,
+"gap": 1,
+"clear": 0,
+"open": 1
+}
+]
+}

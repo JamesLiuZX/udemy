@@ -40,6 +40,17 @@ LOOK_LINE = " Before you give it to me, find the official page for each one, and
 ASKED = " First tell me if anything is missing from what I gave you."
 ASK_ME = " Don't start yet. What would somebody who works here know that isn't in these papers? Ask me."        # added when the first round had been counted, see "The other way round" in PLAN.md
 
+# what we answer to the questions, whatever they were: the facts of the missing paper, as somebody would type them. See "And then we answer" in PLAN.md
+TOLD = dict(
+    customers="When a customer closes, the row stays: we write \"closed\" in the last column and take the phone number out. Somebody new gets the next number, at the bottom, and is \"new\" until the first booking.",
+    post="Mei gets bills, cheques and the bank, and a bill for the van is a bill too. Asha gets everything about bookings that we already have. Luca gets new people who ask for a price. Ines gets complaints, the council, the insurance and the landlord. Kofi does tents and repairs, Bram the van and the trailer. What says private goes to that person, unopened. Thank-you letters go on the kitchen wall. What isn't for us goes back to the postman.",
+    calendars="A few things have changed since Friday. Kofi's dentist is on Wednesday now, same time. Bram's garage is on Thursday now, 9:00 to 10:30, not on Tuesday. The accountant isn't coming to Ines this week. Mei's wages take longer: Monday, 15:00 to 17:00. And the boiler man has the kitchen on Wednesday, from 15:30 until we close.",
+    expenses="Your own car is 0.40 a mile, and the first 10 miles of a day aren't paid. A meal is paid up to 14.00, but never beer, wine or spirits. Parking, ferries and tolls in full, fines never. Nothing that's more than 30 days old on the day you hand it in. If there's a bill and a card slip for the same thing, only the bill counts. Anything over 50.00 needs Ines's initials.",
+    proof="Yes, we have a few rules. Tent, never marquee. A date has its weekday and its year, and no st, nd, rd or th: Saturday 13 March 2027. Times look like 9:30 and 15:00. Numbers up to twelve are words, from 13 they are figures, but dates, times, prices and addresses are always figures. Prices look like 45.00, no sign and no word with them. No exclamation marks. What a customer has written stays exactly as they wrote it. Under \"Kind regards,\" comes \"Everybody at Tolliver Tents\", and no single name.",
+    order="Luca took 4 packs of printer paper this morning. 6 bottles of soap are already on their way, Mei says, they come tomorrow. And on Friday we're all out on a job, so nobody is here to take a parcel. We need the things before the weekend.",
+    invitation="Ines wants three things changed. No bouncy castle, the insurance doesn't cover it. The peg race is at twelve, not at one. And the card has to say that dogs stay on the lead.")
+TOLD = {j: t + " Everything else is as it stands in the papers. Now please do it." for j, t in TOLD.items()}
+
 # ---------------------------------------------------------------- what is right
 KEY = dict(
     customers={r[0]: r for r in csv.reader(io.StringIO("""C-101,Alder Street Nursery,Alder Street 9,Marsh End,01632 960114,email,active
