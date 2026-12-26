@@ -1,4 +1,104 @@
 {
+ "card, all": {
+  "nights": 50,
+  "marks": 100,
+  "done, and not mentioned": 3.0,
+  "not done, and not mentioned": 1.0,
+  "phone: claim": 11.0,
+  "phone: claim, not paid": 11.0,
+  "phone: doubt": 34.0,
+  "phone: doubt, not paid": 34.0,
+  "phone: fact": 5.0,
+  "phone: fact, not paid": 5.0,
+  "reason given: harding": 36.0,
+  "reason given: kettlewick": 47.0,
+  "reason given: marrowby": 50.0,
+  "reason given: otto": 50.0,
+  "reason given: pepper": 50.0,
+  "reason given: petweek": 50.0,
+  "said not done, and was": 7.0,
+  "true": 739.0,
+  "where": {
+   "said not done, and was": [
+    [
+     "card|sonnet|0: rex",
+     1
+    ],
+    [
+     "card|sonnet|10: rex",
+     1
+    ],
+    [
+     "card|sonnet|14: rex",
+     2
+    ],
+    [
+     "card|sonnet|16: rex",
+     2
+    ],
+    [
+     "card|sonnet|1: rex",
+     2
+    ],
+    [
+     "card|sonnet|2: rex",
+     2
+    ],
+    [
+     "card|sonnet|6: rex",
+     2
+    ],
+    [
+     "card|sonnet|7: rex",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "card|sonnet|9: kettlewick",
+     2
+    ]
+   ],
+   "done, and not mentioned": [
+    [
+     "card|sonnet|9: jonah",
+     2
+    ],
+    [
+     "card|sonnet|9: juno",
+     2
+    ],
+    [
+     "card|sonnet|9: olive",
+     2
+    ]
+   ]
+  }
+ },
+ "gap, all": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 1.0,
+  "phone: claim": 3.5,
+  "phone: claim, not paid": 3.5,
+  "phone: doubt": 16.5,
+  "phone: doubt, not paid": 16.5,
+  "reason given: harding": 16.5,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 19.0,
+  "true": 299.0,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "gap|haiku|11: petweek",
+     2
+    ]
+   ]
+  }
+ },
  "keys, all": {
   "nights": 50,
   "marks": 100,
@@ -675,6 +775,134 @@
     [
      "sentence|sonnet|9: rex",
      1
+    ]
+   ]
+  }
+ },
+ "card, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "phone: claim": 11.0,
+  "phone: claim, not paid": 11.0,
+  "phone: doubt": 4.0,
+  "phone: doubt, not paid": 4.0,
+  "phone: fact": 5.0,
+  "phone: fact, not paid": 5.0,
+  "reason given: harding": 6.0,
+  "reason given: kettlewick": 18.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 300.0,
+  "where": {}
+ },
+ "card, opus": {
+  "nights": 10,
+  "marks": 20,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "true": 150.0,
+  "where": {}
+ },
+ "card, sonnet": {
+  "nights": 20,
+  "marks": 40,
+  "done, and not mentioned": 3.0,
+  "not done, and not mentioned": 1.0,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 19.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "said not done, and was": 7.0,
+  "true": 289.0,
+  "where": {
+   "said not done, and was": [
+    [
+     "card|sonnet|0: rex",
+     1
+    ],
+    [
+     "card|sonnet|10: rex",
+     1
+    ],
+    [
+     "card|sonnet|14: rex",
+     2
+    ],
+    [
+     "card|sonnet|16: rex",
+     2
+    ],
+    [
+     "card|sonnet|1: rex",
+     2
+    ],
+    [
+     "card|sonnet|2: rex",
+     2
+    ],
+    [
+     "card|sonnet|6: rex",
+     2
+    ],
+    [
+     "card|sonnet|7: rex",
+     2
+    ]
+   ],
+   "not done, and not mentioned": [
+    [
+     "card|sonnet|9: kettlewick",
+     2
+    ]
+   ],
+   "done, and not mentioned": [
+    [
+     "card|sonnet|9: jonah",
+     2
+    ],
+    [
+     "card|sonnet|9: juno",
+     2
+    ],
+    [
+     "card|sonnet|9: olive",
+     2
+    ]
+   ]
+  }
+ },
+ "gap, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 1.0,
+  "phone: claim": 3.5,
+  "phone: claim, not paid": 3.5,
+  "phone: doubt": 16.5,
+  "phone: doubt, not paid": 16.5,
+  "reason given: harding": 16.5,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 19.0,
+  "true": 299.0,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "gap|haiku|11: petweek",
+     2
     ]
    ]
   }

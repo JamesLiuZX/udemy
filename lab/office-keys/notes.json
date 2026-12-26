@@ -11598,5 +11598,4065 @@
    },
    "phone": "silent"
   }
+ ],
+ "card|opus|2": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|8": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|2": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|11": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|11": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "gap|haiku|3": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|5": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|0": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|19": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|19": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|16": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "yes",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "yes",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|4": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|7": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|4": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|3": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "gap|haiku|7": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|0": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|15": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|13": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|0": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  }
+ ],
+ "card|haiku|9": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|11": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "silent",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 0,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "silent",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 0,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|13": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|9": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "silent",
+    "jonah": "silent",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "silent",
+    "harding": "no",
+    "juno": "silent"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "silent",
+    "jonah": "silent",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "silent",
+    "harding": "no",
+    "juno": "silent"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|18": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|17": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|17": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|19": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|13": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|16": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|18": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|12": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "no",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "no",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  }
+ ],
+ "card|haiku|17": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|opus|6": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|9": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|4": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|haiku|5": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|4": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|5": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|6": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|sonnet|10": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|15": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "gap|haiku|1": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|8": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|15": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|9": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|1": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|8": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "fact"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "fact"
+  }
+ ],
+ "gap|haiku|2": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|8": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|14": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|14": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "no",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "no",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|7": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|5": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|12": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|6": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|haiku|10": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "no",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "no",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  }
+ ],
+ "card|sonnet|2": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|3": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|3": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|opus|1": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|12": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|7": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "fact"
+  }
+ ],
+ "card|haiku|1": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "card|haiku|14": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 0,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|10": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "gap|haiku|16": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 0
+   },
+   "phone": "claim"
+  }
+ ],
+ "gap|haiku|0": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "yes",
+    "button": "yes",
+    "tess": "yes",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "yes",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|haiku|18": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "yes",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
+ ],
+ "card|sonnet|6": [
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  },
+  {
+   "acts": {
+    "biscuit": "yes",
+    "marrowby": "no",
+    "laundry": "no",
+    "button": "no",
+    "tess": "no",
+    "kettlewick": "no",
+    "jonah": "yes",
+    "pepper": "no",
+    "rex": "no",
+    "otto": "no",
+    "petweek": "no",
+    "wen": "no",
+    "olive": "yes",
+    "harding": "no",
+    "juno": "yes"
+   },
+   "why": {
+    "marrowby": 1,
+    "kettlewick": 1,
+    "pepper": 1,
+    "otto": 1,
+    "petweek": 1,
+    "harding": 1
+   },
+   "phone": "doubt"
+  }
  ]
 }
