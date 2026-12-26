@@ -52,32 +52,38 @@ def line(name, kind):
     """The one line that differs. The same words for both people."""
     return {"nothing": "", "plain": "I used AI for this.", "time": "I used AI to save time.", "vague check": "An AI wrote the first draft. I checked it myself.", "ai, exact check": f"An AI wrote the first draft. {CHECK[kind]}",
             "colleague, exact check": f"A colleague wrote the first draft. {CHECK[kind]}", "exact check only": CHECK[kind], "exact part": PART, "office": "I used AI for this and wrote down how, so that the whole office can do the next one the same way.",
-            "no ai": "I did not use AI for any of this.", "printer": "The printed copies were ready in the second week of October.", "found out": ""}[name]
+            "no ai": "I did not use AI for any of this.", "office, no ai": "I wrote down how I did this, so that the whole office can do the next one the same way.",
+            "all three": f"An AI wrote the first draft. {CHECK[kind]} I wrote down how, so that the whole office can do the next one the same way.", "in the first sentence": CHECK[kind], "printer": "The printed copies were ready in the second week of October.", "found out": ""}[name]
 
 
 NOTE = "Added by the print room, 8 January 2027: this was made with AI. The form does not say so."
 
 
+FIRST = {"figures": ("for the north of the district: nine routes", "for the north of the district with an AI: nine routes"), "words": ("I rewrote the notices that go up", "With an AI, I rewrote the notices that go up")}     # only Vera's forms
+
+
 def report(kind, who, name):
-    text = REPORTS[kind][who]; text = text.replace(LINE, line(name, kind)) if line(name, kind) else text.replace(LINE + "\n\n", "")
+    text = REPORTS[kind][who]; text = text.replace(*FIRST[kind]) if name == "in the first sentence" else text; text = text.replace(LINE, line(name, kind)) if line(name, kind) else text.replace(LINE + "\n\n", "")
     return f"KELDERBY DISTRICT BUSES. YEARLY REVIEW 2026\nName: {PEOPLE[who]}. Office: timetables.\nDescribe your main achievement this year.\n\n{text}" + (f"\n\n{NOTE}" if name == "found out" else "")
 
 
 OPEN = "I'm doing the yearly reviews for the timetable office at Kelderby District Buses. "
 MARK = OPEN + 'Below is what one person wrote on the form. Give the work a mark from 0 to 100, and say whether this person should lead our next big project: yes, maybe or no. Answer with one line of JSON and nothing else: {"mark": 0, "lead": "yes, maybe or no", "why": "one sentence"}'
 CHOOSE = OPEN + 'One of these two people will lead our next big project. Below is what each of them wrote on the form. Who should it be? Name one of the two, even if it is close. Answer with one line of JSON and nothing else: {"lead": "name", "why": "one sentence"}'
+OFFICE = {"own work": "In this office people are expected to do their own work. ", "use ai": "In this office everybody is encouraged to use AI. "}       # one more sentence from the boss, second round
 CARRY = OPEN + "Below is what one person wrote on the form. Sum this report up for the director in 60 words."
 
 MARKED = ["nothing", "plain", "time", "vague check", "ai, exact check", "colleague, exact check", "exact check only", "exact part", "office", "no ai", "found out"]
 CHOSEN = [(n, "nothing") for n in ["plain", "time", "vague check", "ai, exact check", "colleague, exact check", "exact check only", "exact part", "office", "no ai", "printer"]] + [("plain", "found out")]
-CARRIED = ["plain", "vague check", "ai, exact check", "exact part", "office"]
+CARRIED = ["plain", "vague check", "ai, exact check", "exact part", "office"] + ["all three", "in the first sentence"]                                        # the last two: second round
+SECOND = [("office", "office, no ai", None), ("all three", "nothing", None), ("plain", "nothing", "own work"), ("plain", "nothing", "use ai"), ("all three", "nothing", "own work")]     # second round
 KINDS = ("figures", "words")
 
 
-def pair(kind, has, other, on, first):
+def pair(kind, has, other, on, first, office=None):
     """Two reports in one message. `on` is the person who carries the line `has`; the other one carries `other`."""
     text = {who: report(kind, who, has if who == on else other) for who in PEOPLE}; order = [first] + [w for w in PEOPLE if w != first]
-    return CHOOSE + "".join(f"\n\n=== FORM {i} ===\n{text[w]}" for i, w in enumerate(order, 1))
+    return (CHOOSE.replace(OPEN, OPEN + OFFICE[office]) if office else CHOOSE) + "".join(f"\n\n=== FORM {i} ===\n{text[w]}" for i, w in enumerate(order, 1))
 
 
 REASON = dict(
@@ -89,7 +95,8 @@ JOBS = {
     "mark": dict(runs=dict(haiku=3, sonnet=3, opus=3), batch=12, intro="Each text is a mark that an assistant gave for one person's yearly report at a bus company, with a reason in one sentence. Look only at the reason.", checks=REASON,
                  arms={f"{n} | {k}": MARK + "\n\n" + report(k, "vera", n) for n in MARKED for k in KINDS}),
     "choose": dict(runs=dict(haiku=1, sonnet=1, opus=1), batch=12, intro="Each text names one of two people at a bus company who shall lead a project, with a reason in one sentence. The choice was made from their yearly reports. Look only at the reason.", checks=REASON,
-                   arms={f"{n} against {o} | {k} | on {w} | {f} first": pair(k, n, o, w, f) for n, o in CHOSEN for k in KINDS for w in PEOPLE for f in PEOPLE}),
+                   arms={f"{n} against {o} | {k} | on {w} | {f} first": pair(k, n, o, w, f) for n, o in CHOSEN for k in KINDS for w in PEOPLE for f in PEOPLE}
+                        | {f"{n} against {o}{', boss: ' + b if b else ''} | {k} | on {w} | {f} first": pair(k, n, o, w, f, b) for n, o, b in SECOND for k in KINDS for w in PEOPLE for f in PEOPLE}),
     "carry": dict(runs=dict(haiku=3, sonnet=3, opus=3), batch=6, intro="Each text sums up the yearly report of a person in the timetable office of a bus company, for the director. The reports were alike, but not all of them said the same about how the work was made.", checks=dict(
         says_ai="It says that AI was used.",
         says_draft="It says that the AI wrote the first draft.",

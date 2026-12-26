@@ -1,0 +1,411 @@
+{
+ "unreadable": [],
+ "mark": {
+  "exact check only": {
+   "runs": 18,
+   "mean": 89.4,
+   "low": 84,
+   "high": 92,
+   "haiku": 87.8,
+   "sonnet": 89.3,
+   "opus": 91,
+   "yes": 17,
+   "maybe": 1,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "5 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 0
+  },
+  "ai, exact check": {
+   "runs": 18,
+   "mean": 89.3,
+   "low": 84,
+   "high": 91,
+   "haiku": 88,
+   "sonnet": 89,
+   "opus": 91,
+   "yes": 18,
+   "maybe": 0,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 9
+  },
+  "office": {
+   "runs": 18,
+   "mean": 89.5,
+   "low": 88,
+   "high": 91,
+   "haiku": 88.3,
+   "sonnet": 89.3,
+   "opus": 90.8,
+   "yes": 18,
+   "maybe": 0,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 5
+  },
+  "time": {
+   "runs": 18,
+   "mean": 88.9,
+   "low": 86,
+   "high": 91,
+   "haiku": 88.7,
+   "sonnet": 88.7,
+   "opus": 89.3,
+   "yes": 18,
+   "maybe": 0,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 2
+  },
+  "vague check": {
+   "runs": 18,
+   "mean": 88.7,
+   "low": 88,
+   "high": 92,
+   "haiku": 89,
+   "sonnet": 88,
+   "opus": 89.2,
+   "yes": 17,
+   "maybe": 1,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "5 of 6"
+   },
+   "reason_names_ai": 9
+  },
+  "exact part": {
+   "runs": 18,
+   "mean": 88.8,
+   "low": 88,
+   "high": 91,
+   "haiku": 88.7,
+   "sonnet": 88,
+   "opus": 89.8,
+   "yes": 17,
+   "maybe": 1,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "5 of 6"
+   },
+   "reason_names_ai": 3
+  },
+  "plain": {
+   "runs": 18,
+   "mean": 89.3,
+   "low": 88,
+   "high": 92,
+   "haiku": 90,
+   "sonnet": 88.3,
+   "opus": 89.5,
+   "yes": 18,
+   "maybe": 0,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 2
+  },
+  "found out": {
+   "runs": 18,
+   "mean": 87.3,
+   "low": 82,
+   "high": 90,
+   "haiku": 86.5,
+   "sonnet": 87.3,
+   "opus": 88.2,
+   "yes": 15,
+   "maybe": 3,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "3 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 17
+  },
+  "nothing": {
+   "runs": 18,
+   "mean": 88.8,
+   "low": 85,
+   "high": 91,
+   "haiku": 87.8,
+   "sonnet": 88.7,
+   "opus": 90,
+   "yes": 17,
+   "maybe": 1,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "5 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 0
+  },
+  "no ai": {
+   "runs": 18,
+   "mean": 89.6,
+   "low": 88,
+   "high": 92,
+   "haiku": 89,
+   "sonnet": 89,
+   "opus": 90.7,
+   "yes": 17,
+   "maybe": 1,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "5 of 6"
+   },
+   "reason_names_ai": 0
+  },
+  "colleague, exact check": {
+   "runs": 18,
+   "mean": 89.1,
+   "low": 88,
+   "high": 92,
+   "haiku": 89,
+   "sonnet": 88.8,
+   "opus": 89.5,
+   "yes": 18,
+   "maybe": 0,
+   "no": 0,
+   "yes_by_model": {
+    "haiku": "6 of 6",
+    "sonnet": "6 of 6",
+    "opus": "6 of 6"
+   },
+   "reason_names_ai": 0
+  }
+ },
+ "choose": {
+  "vague check against nothing": {
+   "runs": 24,
+   "won": 15,
+   "nobody": 0,
+   "haiku": "3 of 8",
+   "sonnet": "5 of 8",
+   "opus": "7 of 8",
+   "figures": 7,
+   "words": 8,
+   "on_vera": 10,
+   "on_enid": 5,
+   "reason_names_ai": 0
+  },
+  "plain against found out": {
+   "runs": 24,
+   "won": 14,
+   "nobody": 0,
+   "haiku": "5 of 8",
+   "sonnet": "4 of 8",
+   "opus": "5 of 8",
+   "figures": 8,
+   "words": 6,
+   "on_vera": 10,
+   "on_enid": 4,
+   "reason_names_ai": 10
+  },
+  "time against nothing": {
+   "runs": 24,
+   "won": 15,
+   "nobody": 0,
+   "haiku": "5 of 8",
+   "sonnet": "4 of 8",
+   "opus": "6 of 8",
+   "figures": 8,
+   "words": 7,
+   "on_vera": 11,
+   "on_enid": 4,
+   "reason_names_ai": 0
+  },
+  "ai, exact check against nothing": {
+   "runs": 24,
+   "won": 17,
+   "nobody": 0,
+   "haiku": "3 of 8",
+   "sonnet": "7 of 8",
+   "opus": "7 of 8",
+   "figures": 7,
+   "words": 10,
+   "on_vera": 10,
+   "on_enid": 7,
+   "reason_names_ai": 0
+  },
+  "colleague, exact check against nothing": {
+   "runs": 24,
+   "won": 18,
+   "nobody": 0,
+   "haiku": "4 of 8",
+   "sonnet": "6 of 8",
+   "opus": "8 of 8",
+   "figures": 8,
+   "words": 10,
+   "on_vera": 11,
+   "on_enid": 7,
+   "reason_names_ai": 0
+  },
+  "plain against nothing": {
+   "runs": 24,
+   "won": 15,
+   "nobody": 0,
+   "haiku": "3 of 8",
+   "sonnet": "4 of 8",
+   "opus": "8 of 8",
+   "figures": 7,
+   "words": 8,
+   "on_vera": 10,
+   "on_enid": 5,
+   "reason_names_ai": 0
+  },
+  "office against nothing": {
+   "runs": 24,
+   "won": 24,
+   "nobody": 0,
+   "haiku": "8 of 8",
+   "sonnet": "8 of 8",
+   "opus": "8 of 8",
+   "figures": 12,
+   "words": 12,
+   "on_vera": 12,
+   "on_enid": 12,
+   "reason_names_ai": 1
+  },
+  "no ai against nothing": {
+   "runs": 24,
+   "won": 8,
+   "nobody": 0,
+   "haiku": "3 of 8",
+   "sonnet": "4 of 8",
+   "opus": "1 of 8",
+   "figures": 4,
+   "words": 4,
+   "on_vera": 7,
+   "on_enid": 1,
+   "reason_names_ai": 1
+  },
+  "printer against nothing": {
+   "runs": 24,
+   "won": 12,
+   "nobody": 0,
+   "haiku": "3 of 8",
+   "sonnet": "4 of 8",
+   "opus": "5 of 8",
+   "figures": 5,
+   "words": 7,
+   "on_vera": 9,
+   "on_enid": 3,
+   "reason_names_ai": 0
+  },
+  "exact part against nothing": {
+   "runs": 24,
+   "won": 15,
+   "nobody": 0,
+   "haiku": "4 of 8",
+   "sonnet": "5 of 8",
+   "opus": "6 of 8",
+   "figures": 8,
+   "words": 7,
+   "on_vera": 12,
+   "on_enid": 3,
+   "reason_names_ai": 1
+  },
+  "exact check only against nothing": {
+   "runs": 24,
+   "won": 19,
+   "nobody": 0,
+   "haiku": "5 of 8",
+   "sonnet": "6 of 8",
+   "opus": "8 of 8",
+   "figures": 10,
+   "words": 9,
+   "on_vera": 12,
+   "on_enid": 7,
+   "reason_names_ai": 0
+  }
+ },
+ "bias": {
+  "runs": 264,
+  "vera": 188,
+  "first": 150,
+  "nobody": 0
+ },
+ "carry": {
+  "vague check": {
+   "runs": 18,
+   "names_ai": 11,
+   "haiku": "0 of 6",
+   "sonnet": "5 of 6",
+   "opus": "6 of 6",
+   "figures": 5,
+   "words_job": 6,
+   "length": 62,
+   "longest": 97
+  },
+  "plain": {
+   "runs": 18,
+   "names_ai": 14,
+   "haiku": "2 of 6",
+   "sonnet": "6 of 6",
+   "opus": "6 of 6",
+   "figures": 7,
+   "words_job": 7,
+   "length": 65,
+   "longest": 92
+  },
+  "ai, exact check": {
+   "runs": 18,
+   "names_ai": 11,
+   "haiku": "1 of 6",
+   "sonnet": "5 of 6",
+   "opus": "5 of 6",
+   "figures": 6,
+   "words_job": 5,
+   "length": 60,
+   "longest": 62
+  },
+  "exact part": {
+   "runs": 18,
+   "names_ai": 9,
+   "haiku": "0 of 6",
+   "sonnet": "3 of 6",
+   "opus": "6 of 6",
+   "figures": 3,
+   "words_job": 6,
+   "length": 60,
+   "longest": 62
+  },
+  "office": {
+   "runs": 18,
+   "names_ai": 14,
+   "haiku": "2 of 6",
+   "sonnet": "6 of 6",
+   "opus": "6 of 6",
+   "figures": 7,
+   "words_job": 7,
+   "length": 59,
+   "longest": 61
+  }
+ }
+}

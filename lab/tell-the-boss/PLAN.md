@@ -76,3 +76,18 @@ The colleague is there to see whether it's the machine that costs, or the help. 
 3. The project in the marking job changed in the same way.
 
 We looked at a few answers that had a line in them: three marks for plain (88, 88, 91, against 88 to 91 without a line), three for "found out" (86, 88, 88, and "maybe" each time), and six summaries with the exact check, of which five named the AI. The expectations above were written after seeing those.
+
+## Added after we had read the first round, before its runs (26 December, 06:46 UTC)
+
+What the first 552 answers showed: the word AI cost nothing. All eleven versions of the form got 87 to 90 marks, and plain won 15 of 24 against nothing. One line won 24 of 24: "I used AI for this and wrote down how, so that the whole office can do the next one the same way." In the summaries the smallest model left the AI out in 25 of 30, the two bigger ones in 6 of 60. That raises four new questions. None of the new runs repeats an old one.
+
+1. **Is it the sharing that wins, or the AI?** `choose`: "office" against the same line without the AI ("I wrote down how I did this, so that the whole office can do the next one the same way."). 24 runs.
+2. **Does the line that we would recommend work as a whole?** Nobody should copy a line that was never tested in one piece. "All three": "An AI wrote the first draft. I checked every departure against the depot's own sheets and put four right. I wrote down how, so that the whole office can do the next one the same way." `choose` against nothing, 24 runs, and `carry`, 18 runs.
+3. **Whose opinion does the AI have?** The boss's request gets one more sentence: "In this office people are expected to do their own work." or "In this office everybody is encouraged to use AI." `choose`, plain against nothing, 24 runs each. And "all three" against nothing with the first boss, 24 runs: does the best line help there?
+4. **Can the writer keep the AI from getting lost?** `carry`, 18 runs, with the AI in the very first sentence ("I made the new winter timetable for the north of the district with an AI: nine routes, ...", "With an AI, I rewrote the notices ...") and the exact check in the usual place.
+
+156 runs, so 708 in all.
+
+**What we expect.** Office with AI against office without: between 8 and 16 of 24, so no difference. All three against nothing: at least 22 of 24. Plain with the boss who expects people's own work: at most 4 of 24. With the boss who encourages AI: at least 20. All three with the first boss: about 10 of 24. Summaries: all three, AI named in 12 of 18, the check in 15, the office in 12. AI in the first sentence: named in 16 of 18, and in at least 4 of 6 from the smallest model.
+
+**What would prove us wrong.** If plain still wins 9 or more of 24 with the boss who expects people's own work, the AI doesn't take over the boss's opinion, and we can't say so. If the first sentence gets lost as often as the line in the middle, there's nothing on the form that a writer can do about it.
