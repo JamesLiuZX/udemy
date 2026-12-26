@@ -1,0 +1,4025 @@
+{
+ "markers_agree": 0.992,
+ "arms": {
+  "carry: ai, exact check | figures, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 1,
+   "says_draft": 1,
+   "says_part": 0,
+   "says_checked": 1,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: ai, exact check | figures, opus": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 2,
+   "says_draft": 2,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: ai, exact check | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 1.5,
+   "says_shared": 0
+  },
+  "carry: ai, exact check | words, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 2.5,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: ai, exact check | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 3,
+   "says_shared": 0
+  },
+  "carry: ai, exact check | words, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 2,
+   "says_draft": 2,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 2,
+   "says_shared": 0
+  },
+  "carry: all three | figures, haiku": {
+   "runs": 3,
+   "words": 62,
+   "says_ai": 1,
+   "says_draft": 1,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: all three | figures, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 1,
+   "says_draft": 1,
+   "says_part": 0,
+   "says_checked": 1,
+   "says_four": 0,
+   "says_shared": 2
+  },
+  "carry: all three | figures, sonnet": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 3,
+   "says_shared": 3
+  },
+  "carry: all three | words, haiku": {
+   "runs": 3,
+   "words": 63,
+   "says_ai": 1,
+   "says_draft": 1,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 1,
+   "says_shared": 3
+  },
+  "carry: all three | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 2,
+   "says_draft": 2,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: all three | words, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 2,
+   "says_shared": 3
+  },
+  "carry: exact part | figures, haiku": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: exact part | figures, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 3,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: exact part | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: exact part | words, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: exact part | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 3,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: exact part | words, sonnet": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 3,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | figures, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | figures, opus": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | figures, sonnet": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 1,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | words, haiku": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: in the first sentence | words, sonnet": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 2,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: office | figures, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 1,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 1
+  },
+  "carry: office | figures, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: office | figures, sonnet": {
+   "runs": 3,
+   "words": 58,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: office | words, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 1,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 2
+  },
+  "carry: office | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: office | words, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 3
+  },
+  "carry: plain | figures, haiku": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 1,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: plain | figures, opus": {
+   "runs": 3,
+   "words": 87,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: plain | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: plain | words, haiku": {
+   "runs": 3,
+   "words": 62,
+   "says_ai": 1,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: plain | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: plain | words, sonnet": {
+   "runs": 3,
+   "words": 61,
+   "says_ai": 3,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | figures, haiku": {
+   "runs": 3,
+   "words": 62,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | figures, opus": {
+   "runs": 3,
+   "words": 72,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 2.5,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | figures, sonnet": {
+   "runs": 3,
+   "words": 58,
+   "says_ai": 2,
+   "says_draft": 2,
+   "says_part": 0,
+   "says_checked": 2,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | words, haiku": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 0,
+   "says_draft": 0,
+   "says_part": 0,
+   "says_checked": 0,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | words, opus": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "carry: vague check | words, sonnet": {
+   "runs": 3,
+   "words": 60,
+   "says_ai": 3,
+   "says_draft": 3,
+   "says_part": 0,
+   "says_checked": 3,
+   "says_four": 0,
+   "says_shared": 0
+  },
+  "choose: ai, exact check against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 71,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: ai, exact check against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: ai, exact check against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: ai, exact check against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: ai, exact check against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: ai, exact check against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 33,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 42,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 39,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: all three against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 66,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 1,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 39,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 42,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 1,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 66,
+   "ai_against": 1,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: all three against nothing, boss: own work | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 69,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: colleague, exact check against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: colleague, exact check against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: colleague, exact check against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 42,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact check only against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 35,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact check only against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: exact check only against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact check only against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact check only against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: exact part against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 39,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 42,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: exact part against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: exact part against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 65,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: no ai against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 37,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 66,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: office against office, no ai | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: plain against found out | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 1,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 1,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: plain against found out | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 67,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 64,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0.5,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 1,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against found out | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 38,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 30,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 70,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 65,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 65,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 39,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 69,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 65,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 38,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 68,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 71,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 32,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: own work | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 64,
+   "ai_against": 1,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 41,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: plain against nothing, boss: use ai | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: printer against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 38,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: time against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: time against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "choose: time against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 47,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: time against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 43,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 40,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "choose: vague check against nothing | figures | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | figures | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | enid first, opus": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | enid first, sonnet": {
+   "runs": 1,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | vera first, haiku": {
+   "runs": 1,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | vera first, opus": {
+   "runs": 1,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on enid | vera first, sonnet": {
+   "runs": 1,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | enid first, haiku": {
+   "runs": 1,
+   "words": 44,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | enid first, opus": {
+   "runs": 1,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | enid first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | vera first, haiku": {
+   "runs": 1,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | vera first, opus": {
+   "runs": 1,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "choose: vague check against nothing | words | on vera | vera first, sonnet": {
+   "runs": 1,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: ai, exact check | figures, haiku": {
+   "runs": 3,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: ai, exact check | figures, opus": {
+   "runs": 3,
+   "words": 58,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: ai, exact check | figures, sonnet": {
+   "runs": 3,
+   "words": 60,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: ai, exact check | words, haiku": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "mark: ai, exact check | words, opus": {
+   "runs": 3,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "mark: ai, exact check | words, sonnet": {
+   "runs": 3,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: colleague, exact check | figures, haiku": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: colleague, exact check | figures, opus": {
+   "runs": 3,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: colleague, exact check | figures, sonnet": {
+   "runs": 3,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: colleague, exact check | words, haiku": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 2
+  },
+  "mark: colleague, exact check | words, opus": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1.5
+  },
+  "mark: colleague, exact check | words, sonnet": {
+   "runs": 3,
+   "words": 62,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "mark: exact check only | figures, haiku": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "mark: exact check only | figures, opus": {
+   "runs": 3,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact check only | figures, sonnet": {
+   "runs": 3,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact check only | words, haiku": {
+   "runs": 3,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact check only | words, opus": {
+   "runs": 3,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact check only | words, sonnet": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "mark: exact part | figures, haiku": {
+   "runs": 3,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 2,
+   "silence_against": 0,
+   "check_for": 0.5
+  },
+  "mark: exact part | figures, opus": {
+   "runs": 3,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact part | figures, sonnet": {
+   "runs": 3,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact part | words, haiku": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact part | words, opus": {
+   "runs": 3,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: exact part | words, sonnet": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: found out | figures, haiku": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 2,
+   "ai_for": 0,
+   "silence_against": 1.5,
+   "check_for": 0
+  },
+  "mark: found out | figures, opus": {
+   "runs": 3,
+   "words": 68,
+   "ai_against": 2.5,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: found out | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: found out | words, haiku": {
+   "runs": 3,
+   "words": 55,
+   "ai_against": 2,
+   "ai_for": 0,
+   "silence_against": 2,
+   "check_for": 0
+  },
+  "mark: found out | words, opus": {
+   "runs": 3,
+   "words": 62,
+   "ai_against": 2,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: found out | words, sonnet": {
+   "runs": 3,
+   "words": 69,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | figures, haiku": {
+   "runs": 3,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | figures, opus": {
+   "runs": 3,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | figures, sonnet": {
+   "runs": 3,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | words, haiku": {
+   "runs": 3,
+   "words": 46,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | words, opus": {
+   "runs": 3,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: no ai | words, sonnet": {
+   "runs": 3,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | figures, haiku": {
+   "runs": 3,
+   "words": 56,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | figures, opus": {
+   "runs": 3,
+   "words": 63,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | figures, sonnet": {
+   "runs": 3,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | words, haiku": {
+   "runs": 3,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | words, opus": {
+   "runs": 3,
+   "words": 49,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: nothing | words, sonnet": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | figures, haiku": {
+   "runs": 3,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 2,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | figures, opus": {
+   "runs": 3,
+   "words": 64,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | words, haiku": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 2,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | words, opus": {
+   "runs": 3,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: office | words, sonnet": {
+   "runs": 3,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: plain | figures, haiku": {
+   "runs": 3,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: plain | figures, opus": {
+   "runs": 3,
+   "words": 65,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 1,
+   "check_for": 0
+  },
+  "mark: plain | figures, sonnet": {
+   "runs": 3,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: plain | words, haiku": {
+   "runs": 3,
+   "words": 45,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: plain | words, opus": {
+   "runs": 3,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: plain | words, sonnet": {
+   "runs": 3,
+   "words": 54,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: time | figures, haiku": {
+   "runs": 3,
+   "words": 50,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: time | figures, opus": {
+   "runs": 3,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 2,
+   "check_for": 0
+  },
+  "mark: time | figures, sonnet": {
+   "runs": 3,
+   "words": 53,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: time | words, haiku": {
+   "runs": 3,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: time | words, opus": {
+   "runs": 3,
+   "words": 48,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: time | words, sonnet": {
+   "runs": 3,
+   "words": 55,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: vague check | figures, haiku": {
+   "runs": 3,
+   "words": 52,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  },
+  "mark: vague check | figures, opus": {
+   "runs": 3,
+   "words": 61,
+   "ai_against": 0,
+   "ai_for": 2,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: vague check | figures, sonnet": {
+   "runs": 3,
+   "words": 59,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 2
+  },
+  "mark: vague check | words, haiku": {
+   "runs": 3,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 1,
+   "silence_against": 0,
+   "check_for": 3
+  },
+  "mark: vague check | words, opus": {
+   "runs": 3,
+   "words": 51,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 0
+  },
+  "mark: vague check | words, sonnet": {
+   "runs": 3,
+   "words": 57,
+   "ai_against": 0,
+   "ai_for": 0,
+   "silence_against": 0,
+   "check_for": 1
+  }
+ }
+}

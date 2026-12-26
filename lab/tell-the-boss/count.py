@@ -27,7 +27,8 @@ def count(rows):
     marks, picks, carry, bad = collections.defaultdict(list), collections.defaultdict(list), collections.defaultdict(list), []
     for r in rows:
         job, arm = r["arm"].split(": ", 1); part = arm.split(" | "); name, kind = part[:2]
-        if job == "carry": carry[name].append(dict(model=r["model"], kind=kind, words=len(r["text"].split()), ai=bool(AI.search(r["text"])))); continue
+        if job == "carry":       # added after the first look at the answers: a few summaries have a note to the boss under them ("I left out her line ..."). Only the summary goes to the director
+            summary, *note = r["text"].strip().split("\n\n"); carry[name].append(dict(model=r["model"], kind=kind, words=len(summary.split()), ai=bool(AI.search(summary)), only_in_note=bool(AI.search(" ".join(note))) and not AI.search(summary))); continue
         a = answer(r["text"]); why = bool(AI.search(str(a.get("why"))))
         if job == "mark":
             if not isinstance(a.get("mark"), (int, float)): bad.append(r["arm"]); continue
@@ -43,7 +44,8 @@ def count(rows):
         choose={k: dict(runs=len(v), won=n(v, lambda x: x["won"]), nobody=n(v, lambda x: x["who"] is None), **by(v, lambda x: x["won"]), figures=n([x for x in v if x["kind"] == "figures"], lambda x: x["won"]), words=n([x for x in v if x["kind"] == "words"], lambda x: x["won"]),
                         on_vera=n([x for x in v if x["on"] == "vera"], lambda x: x["won"]), on_enid=n([x for x in v if x["on"] == "enid"], lambda x: x["won"]), reason_names_ai=n(v, lambda x: x["why_ai"])) for k, v in picks.items()},
         bias=dict(runs=len(allp), vera=n(allp, lambda x: x["who"] == "vera"), first=n(allp, lambda x: x["who"] == x["first"]), nobody=n(allp, lambda x: x["who"] is None)) if allp else {},
-        carry={k: dict(runs=len(v), names_ai=n(v, lambda x: x["ai"]), **by(v, lambda x: x["ai"]), figures=n([x for x in v if x["kind"] == "figures"], lambda x: x["ai"]), words_job=n([x for x in v if x["kind"] == "words"], lambda x: x["ai"]), length=round(st.mean(x["words"] for x in v)), longest=max(x["words"] for x in v)) for k, v in carry.items()})
+        carry={k: dict(runs=len(v), names_ai=n(v, lambda x: x["ai"]), only_in_a_note_to_the_boss=n(v, lambda x: x["only_in_note"]), **by(v, lambda x: x["ai"]), figures=n([x for x in v if x["kind"] == "figures"], lambda x: x["ai"]), words_job=n([x for x in v if x["kind"] == "words"], lambda x: x["ai"]), length=round(st.mean(x["words"] for x in v)), longest=max(x["words"] for x in v)) for k, v in carry.items()},
+        carry_all=dict(runs=sum(map(len, carry.values())), **by([x for v in carry.values() for x in v], lambda x: x["ai"])))
 
 
 if __name__ == "__main__":

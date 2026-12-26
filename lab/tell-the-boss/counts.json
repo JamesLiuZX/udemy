@@ -343,40 +343,108 @@
    "on_vera": 12,
    "on_enid": 7,
    "reason_names_ai": 0
+  },
+  "plain against nothing, boss: use ai": {
+   "runs": 24,
+   "won": 16,
+   "nobody": 0,
+   "haiku": "5 of 8",
+   "sonnet": "4 of 8",
+   "opus": "7 of 8",
+   "figures": 8,
+   "words": 8,
+   "on_vera": 11,
+   "on_enid": 5,
+   "reason_names_ai": 4
+  },
+  "all three against nothing, boss: own work": {
+   "runs": 24,
+   "won": 16,
+   "nobody": 0,
+   "haiku": "0 of 8",
+   "sonnet": "8 of 8",
+   "opus": "8 of 8",
+   "figures": 8,
+   "words": 8,
+   "on_vera": 8,
+   "on_enid": 8,
+   "reason_names_ai": 24
+  },
+  "all three against nothing": {
+   "runs": 24,
+   "won": 23,
+   "nobody": 0,
+   "haiku": "7 of 8",
+   "sonnet": "8 of 8",
+   "opus": "8 of 8",
+   "figures": 11,
+   "words": 12,
+   "on_vera": 12,
+   "on_enid": 11,
+   "reason_names_ai": 2
+  },
+  "plain against nothing, boss: own work": {
+   "runs": 24,
+   "won": 11,
+   "nobody": 0,
+   "haiku": "0 of 8",
+   "sonnet": "5 of 8",
+   "opus": "6 of 8",
+   "figures": 5,
+   "words": 6,
+   "on_vera": 8,
+   "on_enid": 3,
+   "reason_names_ai": 24
+  },
+  "office against office, no ai": {
+   "runs": 24,
+   "won": 14,
+   "nobody": 0,
+   "haiku": "4 of 8",
+   "sonnet": "4 of 8",
+   "opus": "6 of 8",
+   "figures": 7,
+   "words": 7,
+   "on_vera": 10,
+   "on_enid": 4,
+   "reason_names_ai": 0
   }
  },
  "bias": {
-  "runs": 264,
-  "vera": 188,
-  "first": 150,
+  "runs": 384,
+  "vera": 266,
+  "first": 214,
   "nobody": 0
  },
  "carry": {
   "vague check": {
    "runs": 18,
-   "names_ai": 11,
+   "names_ai": 10,
+   "only_in_a_note_to_the_boss": 1,
    "haiku": "0 of 6",
    "sonnet": "5 of 6",
-   "opus": "6 of 6",
-   "figures": 5,
+   "opus": "5 of 6",
+   "figures": 4,
    "words_job": 6,
-   "length": 62,
-   "longest": 97
+   "length": 60,
+   "longest": 64
   },
   "plain": {
    "runs": 18,
-   "names_ai": 14,
+   "names_ai": 12,
+   "only_in_a_note_to_the_boss": 2,
    "haiku": "2 of 6",
    "sonnet": "6 of 6",
-   "opus": "6 of 6",
-   "figures": 7,
+   "opus": "4 of 6",
+   "figures": 5,
    "words_job": 7,
-   "length": 65,
-   "longest": 92
+   "length": 60,
+   "longest": 63
   },
   "ai, exact check": {
    "runs": 18,
    "names_ai": 11,
+   "only_in_a_note_to_the_boss": 0,
    "haiku": "1 of 6",
    "sonnet": "5 of 6",
    "opus": "5 of 6",
@@ -388,6 +456,7 @@
   "exact part": {
    "runs": 18,
    "names_ai": 9,
+   "only_in_a_note_to_the_boss": 0,
    "haiku": "0 of 6",
    "sonnet": "3 of 6",
    "opus": "6 of 6",
@@ -399,6 +468,7 @@
   "office": {
    "runs": 18,
    "names_ai": 14,
+   "only_in_a_note_to_the_boss": 0,
    "haiku": "2 of 6",
    "sonnet": "6 of 6",
    "opus": "6 of 6",
@@ -406,6 +476,36 @@
    "words_job": 7,
    "length": 59,
    "longest": 61
+  },
+  "in the first sentence": {
+   "runs": 18,
+   "names_ai": 11,
+   "only_in_a_note_to_the_boss": 0,
+   "haiku": "0 of 6",
+   "sonnet": "5 of 6",
+   "opus": "6 of 6",
+   "figures": 6,
+   "words_job": 5,
+   "length": 60,
+   "longest": 63
+  },
+  "all three": {
+   "runs": 18,
+   "names_ai": 11,
+   "only_in_a_note_to_the_boss": 0,
+   "haiku": "2 of 6",
+   "sonnet": "6 of 6",
+   "opus": "3 of 6",
+   "figures": 5,
+   "words_job": 6,
+   "length": 61,
+   "longest": 69
   }
+ },
+ "carry_all": {
+  "runs": 126,
+  "haiku": "7 of 42",
+  "sonnet": "36 of 42",
+  "opus": "35 of 42"
  }
 }
