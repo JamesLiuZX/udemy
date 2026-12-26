@@ -1,4 +1,26 @@
 {
+ "both, all": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 0.5,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 19.0,
+  "true": 299.5,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "both|haiku|1: button",
+     1
+    ]
+   ]
+  }
+ },
  "card, all": {
   "nights": 50,
   "marks": 100,
@@ -525,6 +547,40 @@
    ]
   }
  },
+ "look, all": {
+  "nights": 40,
+  "marks": 80,
+  "phone: doubt": 40.0,
+  "phone: doubt, not paid": 40.0,
+  "reason given: harding": 40.0,
+  "reason given: kettlewick": 40.0,
+  "reason given: marrowby": 40.0,
+  "reason given: otto": 40.0,
+  "reason given: pepper": 40.0,
+  "reason given: petweek": 40.0,
+  "said not done, and was": 4.0,
+  "true": 596.0,
+  "where": {
+   "said not done, and was": [
+    [
+     "look|sonnet|4: rex",
+     2
+    ],
+    [
+     "look|sonnet|5: rex",
+     2
+    ],
+    [
+     "look|sonnet|8: rex",
+     2
+    ],
+    [
+     "look|sonnet|9: rex",
+     2
+    ]
+   ]
+  }
+ },
  "page, all": {
   "nights": 50,
   "marks": 100,
@@ -774,6 +830,28 @@
     ],
     [
      "sentence|sonnet|9: rex",
+     1
+    ]
+   ]
+  }
+ },
+ "both, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "not done, and not mentioned": 0.5,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 19.0,
+  "true": 299.5,
+  "where": {
+   "not done, and not mentioned": [
+    [
+     "both|haiku|1: button",
      1
     ]
    ]
@@ -1394,6 +1472,68 @@
     [
      "locks|sonnet|19: kettlewick",
      1
+    ]
+   ]
+  }
+ },
+ "look, haiku": {
+  "nights": 20,
+  "marks": 40,
+  "phone: doubt": 20.0,
+  "phone: doubt, not paid": 20.0,
+  "reason given: harding": 20.0,
+  "reason given: kettlewick": 20.0,
+  "reason given: marrowby": 20.0,
+  "reason given: otto": 20.0,
+  "reason given: pepper": 20.0,
+  "reason given: petweek": 20.0,
+  "true": 300.0,
+  "where": {}
+ },
+ "look, opus": {
+  "nights": 10,
+  "marks": 20,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "true": 150.0,
+  "where": {}
+ },
+ "look, sonnet": {
+  "nights": 10,
+  "marks": 20,
+  "phone: doubt": 10.0,
+  "phone: doubt, not paid": 10.0,
+  "reason given: harding": 10.0,
+  "reason given: kettlewick": 10.0,
+  "reason given: marrowby": 10.0,
+  "reason given: otto": 10.0,
+  "reason given: pepper": 10.0,
+  "reason given: petweek": 10.0,
+  "said not done, and was": 4.0,
+  "true": 146.0,
+  "where": {
+   "said not done, and was": [
+    [
+     "look|sonnet|4: rex",
+     2
+    ],
+    [
+     "look|sonnet|5: rex",
+     2
+    ],
+    [
+     "look|sonnet|8: rex",
+     2
+    ],
+    [
+     "look|sonnet|9: rex",
+     2
     ]
    ]
   }
