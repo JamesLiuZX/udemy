@@ -58,6 +58,7 @@ The same choice, but the request now says "In this office people are expected to
 
 - The smallest model turned against the open one in **16 of 16**, and gave the AI as its reason each time. It also made the sentence harder than it was: "which the office does not allow", "breaks the office rule". There was no such rule.
 - The two bigger ones chose the open one in 27 of 32, and in 16 of 16 with all three sentences. One of them: "her openly stated AI first draft, which she verified, corrected and documented for the office, doesn't make the work any less hers."
+- **With all three sentences, the bigger two put the same word into all sixteen reasons: "open", or "openly".** She had said it openly, she had been open about it. In the 24 choices with the same three sentences and no such request from the boss, the word doesn't occur once. We saw that afterwards. It wasn't one of our questions.
 - With "In this office everybody is encouraged to use AI." the plain line won 16 of 24. Without any sentence from the boss it was 15.
 
 We split this by model after we had seen it. It isn't what we had planned to show, but 0 of 16 is no accident.
@@ -85,7 +86,7 @@ A half means that the two markers disagreed.
 
 ## What we can say
 
-1. These AI readers don't hold the word AI against anybody. People do (see the film's sources). We didn't find the price that people charge.
+1. These AI readers don't hold the word AI against anybody in a yearly report. People do (see the film's sources). We didn't find the price that people charge.
 2. What wins the project is what's left for the others. That was true with the word AI and without it.
 3. "I did not use AI for any of this." doesn't help: 8 of 24. That's inside our margin, so we don't say that it harms.
 4. Which reader you get decides more than the line does. With one more sentence from the boss, the smallest model never chose the one who had said it.
@@ -99,13 +100,16 @@ Mostly not.
 - Wrong: we expected plain to win 8 of 24 and "to save time" 6. It was 15 each. Our own plan says what that means: the film has to say that the AI doesn't mind, even though its story would be neater the other way round.
 - Wrong: we expected the one who told to beat the one who was found out in 22 of 24. It was 14.
 - Wrong: we expected the exact check to beat the vague one clearly. 17 against 15 is nothing. The exact line has another merit, and we hadn't expected that one: it doesn't get cut for being vague.
-- Wrong: we expected all three models to follow the boss's sentence. One did, completely. Two didn't.
+- Wrong: we expected all three models to follow the boss's sentence. One did, completely. Two didn't. And with the boss who encourages AI we expected 20 or more. It was 16.
+- Wrong: we expected the one who was found out to lose about 5 points of her mark. It was 1.5.
+- Wrong: we expected the plain line to get into 4 of 18 summaries, and the AI with the exact check into 14. It was 12 and 11.
 - Wrong: we expected the first sentence of the form to be the safe place. With the smallest model it was as good as lost.
 
 ## What it does not say
 
 - **An AI that marks a form is not a boss.** Nothing here says how a person reads the line. People were tested by others: Schilke and Reimann (2025), Reif, Larrick and Soll (2025), Yang and others (2025), Atlassian (2026).
 - Nobody we found has tested a line with an exact check, or all three sentences, on people.
+- **Other AI readers did mind, with other texts.** A health answer was trusted less when its label said AI, by all eight models of one study, Claude Sonnet 4.5 and Opus 4.5 among them (Sun and others, April 2026, [arXiv 2604.05593](https://arxiv.org/abs/2604.05593)). A news article lost 0.11 and 0.13 of 7 points with two small models (Cheong and others, 2025, [arXiv 2507.01418](https://arxiv.org/abs/2507.01418)). So "an AI doesn't mind" holds for a yearly report with these three models, and not for AI readers in general. We found nobody who had tried it with a yearly report, or who had counted whether the line survives a summary.
 - One maker's models, two reports, one office, one day. The products that firms buy for yearly reviews may work differently, and they don't publish how.
 - Marks near 90 leave little room upwards. A weak report might show more.
 
