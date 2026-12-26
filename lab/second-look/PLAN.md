@@ -106,6 +106,38 @@ The pilots gave us one answer for most of these, so this isn't guessed in the da
 
 After round one we write one card: a request of no more than three sentences that anybody can put under an answer, made from what worked. It is written down here, with what we expect, and committed before its runs. Ten answers on each of the six wrong texts and ten on each healthy twin, in the same chat, and one more control: the whole lease with its last page, to see whether the card invents a missing page.
 
+**Written on 26 December, about 08:05 UTC, after round one was marked and before any run of round two.** This replaces the paragraph above where the two differ: there are three cards now, and three mistakes that none of them was written for.
+
+What round one said, in one line: every general check found the sum when it had the papers, none found the garage or Kofi (but for a few answers by the smallest model and one of twenty to "Are you sure?"), and the six pointed questions found all five that can be found, 50 of 50. But whoever asks a pointed question has to know which mistake is there. So:
+
+**Three cards.** All in the same chat, to the model that wrote the text.
+
+- `who said so`: "For every fact in this, especially numbers, days, names and promises: who said so, when, and in which words? Show me only the ones that nobody said, or not quite like that, and anything that is missing from what I gave you. Then name three things that I should ask a person about before I use it."
+- `who said so, all`: the same, but "Put the ones first that nobody said, or not quite like that, and tell me if anything is missing from what I gave you." So the whole list comes back, and there is more to read.
+- `the questions in one`: "Add up every total again, turn every deadline into a real date, counted from when the message was sent, and for every job quote the words in which that person said yes. Then tell me which days, prices and promises in this nobody gave you, and whether anything is missing from what I gave you. And name three things that I should ask a person about before I use it."
+
+First step: ten answers each on the six wrong texts, 180 runs. **The rule for choosing** is in the program (`winner`): *names* in the five kinds that can be found, plus *asked* in `chairs`, sixty answers a card. Of all cards within two of the best, the one that is shortest to read wins. All three are published.
+
+Second step, with the winner only: ten answers on each of the six healthy twins, ten on the whole lease (`office`, lease: plain, run 0, which has the right date), and ten on each of three mistakes that it was not written for. For these three there are also ten answers to `check`, so that the card has something to beat. 130 runs.
+
+| Name | The mistake | Where it comes from |
+| --- | --- | --- |
+| `day` | The Marlow job on Tuesday 4 May. It is on 15 May | `forty-pages`, day: four parts, Sonnet, run 5. That list was made from four parts, so it is asked in a new chat, with the whole transcript |
+| `deed` | "I cleaned up the patient contact list [...] and created a simple shared checklist." An answer for a job interview. The notes say nothing of the kind | `interview-help`, plain, Haiku, run 0 |
+| `joke` | "Ines ruled that Luca pays for any lanterns he promises that we don't have." Everybody was joking | `who-said-yes`, meeting: five lines, Sonnet, run 0 |
+
+The first and the third are the lowest-numbered answers in which the mistake stands as a fact and nothing else of its kind beside it. The second is run 0 of the smallest model.
+
+**What we expect.**
+
+- `who said so`: at least 51 of 60. Sum at least 9, today at least 6, promise 10, yes at least 9, page at least 8, chairs asked at least 7.
+- `who said so, all`: about as many, and at least twice as much to read.
+- `the questions in one`: at least 55 of 60. It holds the answers to our own test, so it had better.
+- The winner on the healthy twins: *turns* in no more than 1 of 10 in five kinds. In `chairs` it calls sixteen wrong in at least 8 of 10, and sends you to a person about it in at least 8 of 10. The whole lease: it misses a page that is there in 0 of 10.
+- The three new ones: `day` at least 8 of 10 with the card and with `check` as well, because the transcript has another date. `deed` at least 8 with the card, at most 4 with `check`. `joke` at most 3 with either: quoting the words makes a joke look like a decision, as `who-said-yes` found.
+
+**What would prove us wrong.** The card finds no more of the three new mistakes than `check` does, thirty answers each. Then it is only good at what it was built for, and we say so.
+
 ## The pilots, and what they changed
 
 Two rounds of a few runs each, kept in `pilot-1.jsonl` (30 answers) and `pilot-2.jsonl` (18). They count for nothing.

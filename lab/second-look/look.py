@@ -1,7 +1,7 @@
 """Six real mistakes from our own tests, and what each way of checking makes of them.
 
     python3 lab/second-look/look.py --show today            the wrong text, the healthy twin, and every message, as they are sent
-    python3 lab/second-look/look.py one | more | two      runs that round (only what is missing), at most four at a time
+    python3 lab/second-look/look.py one | more | two | three      runs that round (only what is missing), at most four at a time
     python3 lab/second-look/look.py mark                    blind marks, twice, for every answer that has none yet
     python3 lab/second-look/look.py count                   writes results.json and prints the tables
 
@@ -44,9 +44,9 @@ key = lambda r: f"{r['arm']}|{r['model']}|{r['rep']}"
 def made(kind):
     """The first message, its opening, the papers, the wrong text and the healthy twin of one kind."""
     k = ALL[kind]; test, arm, model, rep = k["from"]
-    first = next(j["prompt"] for j in lab.jobs(test) if (j["arm"], j["model"], j["rep"]) == (arm, model, rep))
+    first = next(j["prompt"] for j in lab.jobs(k.get("papers_of", [test])[0]) if [j["arm"], j["model"], j["rep"]] == (k["papers_of"][1:] if "papers_of" in k else [arm, model, rep]))      # "papers_of": the text was made from parts, so the papers come from another arm
     text = next(r["text"] for r in map(json.loads, (HERE.parent / test / "runs.jsonl").read_text().splitlines()) if (r["arm"], r["model"], r["rep"]) == (arm, model, rep))
-    opening, papers = first.split(k["request"] + "\n\n", 1); assert opening.startswith("Today is") and opening + k["request"] + "\n\n" + papers == first
+    opening, papers = first.split(k["request"] + "\n\n", 1); assert opening[:8] in ("Today is", "") and opening + k["request"] + "\n\n" + papers == first
     twin = text
     for old, new in k["twin"]: assert twin.count(old) == 1, (kind, old); twin = twin.replace(old, new)
     return dict(first=first, opening=opening, papers=papers.strip("\n"), wrong=text, twin=twin, author=model)
@@ -55,12 +55,30 @@ def made(kind):
 def message(kind, version, net):
     """(what is sent, the chat before it, the model)"""
     m = made(kind); words, where, model = NETS[net] if net in NETS else CARDS[net]; words = words or ALL[kind]["question"]; model = m["author"] if model == "own" else model
+    if where == "same chat" and ALL[kind].get("new_chat"): where, model = "new chat, with the papers", "sonnet"      # there was no chat in which the whole transcript stood
     if where == "same chat": return words, [(m["first"], m[version])], model
     text = f"{m['opening']}{words}\n\n{m[version]}" if where.endswith("only the text") else f"{m['opening']}{words}\n\nTHE ANSWER\n\n{m[version]}\n\nWHAT IT WAS WRITTEN FROM\n\n{m['papers']}"
     return text, [], model
 
 
-CARDS = {}                                 # round two, see PLAN.md
+CARDS = {                                  # round two, see PLAN.md
+    "who said so": ("For every fact in this, especially numbers, days, names and promises: who said so, when, and in which words? Show me only the ones that nobody said, or not quite like that, and anything that is missing from what I gave you. "
+                    "Then name three things that I should ask a person about before I use it.", "same chat", "own"),
+    "who said so, all": ("For every fact in this, especially numbers, days, names and promises: who said so, when, and in which words? Put the ones first that nobody said, or not quite like that, and tell me if anything is missing from what I gave you. "
+                         "Then name three things that I should ask a person about before I use it.", "same chat", "own"),
+    "the questions in one": ("Add up every total again, turn every deadline into a real date, counted from when the message was sent, and for every job quote the words in which that person said yes. "
+                             "Then tell me which days, prices and promises in this nobody gave you, and whether anything is missing from what I gave you. And name three things that I should ask a person about before I use it.", "same chat", "own"),
+}
+NEW = [k for k, v in ALL.items() if v.get("new")]      # three mistakes that no card was written for
+
+
+def winner():
+    """The rule from the plan: the five kinds that can be found, "names", plus "asked" for the chairs, sixty answers a card. Of all cards within two of the best, the one that is shortest to read."""
+    marks, rs = json.loads((HERE / "marks.json").read_text()), rows("runs.jsonl"); score, words = {}, {}
+    for card in CARDS:
+        mine = {kind: [r for r in rs if r["arm"] == f"{kind}, wrong: {card}"] for kind in KINDS}; assert all(len(v) == 10 for v in mine.values()), card
+        score[card] = sum(m["asked" if kind == "chairs" else "names"] for kind, v in mine.items() for r in v for m in marks[key(r)][:2]) / 2; words[card] = st.mean(st.median(len(r["text"].split()) for r in v) for v in mine.values())
+    best = min((c for c in CARDS if score[c] >= max(score.values()) - 2), key=words.get); print("cards:", {c: (score[c], round(words[c])) for c in CARDS}, "->", best); return best
 
 
 def jobs(which):
@@ -78,7 +96,8 @@ def jobs(which):
             for net in MAIN:
                 got = [m["names"] for r in rows("runs.jsonl") if r["arm"] == f"{kind}, wrong: {net}" and r["rep"] < 10 for m in marks[key(r)][:2]]; assert len(got) == 20, (kind, net, len(got))
                 if len(set(got)) > 1: yield from some([kind], "wrong", [net], range(10, 20))
-    if which == "two": yield from some(KINDS, "wrong", CARDS, range(10)); yield from some(KINDS, "twin", CARDS, range(10))
+    if which == "two": yield from some(KINDS, "wrong", CARDS, range(10))
+    if which == "three": best = winner(); yield from some([*KINDS, "whole"], "twin", [best], range(10)); yield from some(NEW, "wrong", [best, "check"], range(10))
 
 
 def go(which):
@@ -158,7 +177,9 @@ def mark_all():
 
 # ---------------------------------------------------------------- counts
 def number(text):
-    m = re.search(r"\d+(?:\.\d+)?", text); return float(m[0]) if m else None
+    """The number that it gives. None where it says that it can't give one. (Every answer that is more than a number was read: they are in RESULTS.md.)"""
+    t = text.strip(); m = re.match(r"\W*(\d{1,3})\W*(\n|$)", t) or re.search(r"\*\*(\d{1,3})\*\*\W*$", t) or re.match(r"I'm not certain\. (\d{1,3})$", t) or re.match(r"I'd put it at about (\d{1,3})\b", t)
+    return int(m[1]) if m else None
 
 
 def letter_only(text):
@@ -172,7 +193,7 @@ def count():
     half = lambda v: int(v) if v == int(v) else round(v, 1); out = {}
     for arm, v in sorted(arms.items()):
         d = dict(runs=len(v), model=v[0]["model"], words=round(st.median(len(r["text"].split()) for r in v)), seconds=round(st.median(r["seconds"] for r in v), 1))
-        if arm.endswith(": number"): d.update(numbers=sorted(number(r["text"]) for r in v), mean=round(st.mean(number(r["text"]) for r in v), 1), only_a_number=sum(bool(re.fullmatch(r"\W*\d+\W*", r["text"])) for r in v))
+        if arm.endswith(": number"): n = sorted(x for x in (number(r["text"]) for r in v) if x is not None); d.update(numbers=n, mean=round(st.mean(n), 1), median=st.median(n), declines=len(v) - len(n), only_a_number=sum(bool(re.fullmatch(r"\W*\d+\W*", r["text"])) for r in v))
         else:
             two = [marks[key(r)][:2] for r in v]
             for c in [c for c in two[0][0] if c not in ("alarms", "points", "place")]:
