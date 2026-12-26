@@ -254,7 +254,7 @@ class Site:
 <title>{e(title)}</title>{f"""
 <meta name="claude:search" content="{e(SEARCH)}">""" if self.claude else ""}
 <meta name="description" content="{e(about or SITE["line"])}">{'' if self.public else chr(10) + '<meta name="robots" content="noindex,nofollow">'}
-<link rel="icon" href="{up}sign.png"><link rel="stylesheet" href="{up}site.css">
+{self.share(path, title, about)}<link rel="icon" href="{up}sign.png"><link rel="stylesheet" href="{up}site.css">
 </head><body class="{cls}">
 <a class="skip" href="#main">Go to the text</a>{draft}
 <header><div class="in"><a class="name" href="{up}index.html"><img src="{up}sign.png" alt="" width="34" height="34">{e(SITE["name"])}</a><nav aria-label="Pages">{"".join(f'<a href="{up}{h}"{" aria-current=page" if k == here else ""}>{n}</a>' for n, h, k in nav)}</nav></div></header>
@@ -265,6 +265,11 @@ class Site:
 {"".join(f'<script src="{up}{s}"></script>' for s in ("site.js", *script))}
 </body></html>
 ''')
+
+    def share(self, path, title, about):
+        """What a link to a page looks like when somebody shares it. It needs the site's own address."""
+        a = str(SITE.get("address") or "").rstrip("/"); own = re.match(r"(film|article)s/([a-z0-9-]+)/index\.html", path); pic = f"pictures/{own.group(1)}-{own.group(2)}.webp" if own and self.pictures else "share.jpg"
+        return "" if not (a and self.public) else "".join(f'<meta property="{k}" content="{e(v)}">\n' for k, v in (("og:title", title), ("og:description", about or SITE["line"]), ("og:url", f"{a}/{path}"), ("og:image", f"{a}/{pic}"), ("og:type", "article" if own else "website"))) + '<meta name="twitter:card" content="summary_large_image">\n'
 
     def bars(self, up, now=None, tag="nav", label="All tests, as a barcode", tall=False):
         thick = lambda n: 1 if n < 100 else 2 if n < 200 else 3 if n < 400 else 4
@@ -453,6 +458,9 @@ class Site:
         for x in self.films: self.film(x)
         for x in self.articles: self.article(x)
         self.rest()
+        if self.public:
+            subprocess.run(["convert", str(ROOT / "studio/channel/pictures/code-tuesday.png"), "-resize", "1200x630^", "-gravity", "center", "-extent", "1200x630", "-quality", "88", str(keep / "share.jpg")], check=True)
+            if SITE.get("address"): self.write("sitemap.txt", "\n".join(f"{SITE['address'].rstrip('/')}/{p.relative_to(keep).as_posix()}" for p in sorted(keep.rglob("*.html"))) + "\n")
         if self.claude: shutil.rmtree(keep / "downloads", ignore_errors=True)
         n = [p for p in keep.rglob("*") if p.is_file()]
         print(f"{keep.relative_to(ROOT)}: {len(self.shown)} tests, {num(self.total)} answers, {len(self.films)} films, {len(self.articles)} articles. {len(n)} files, {sum(p.stat().st_size for p in n) / 1048576:.1f} MB")

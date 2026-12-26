@@ -381,6 +381,25 @@ session. A tick on that page is not the signature: `verified: true` goes into a 
 The videos on it are small copies (720p, two passes, the rate worked out from the length of the whole edition). What goes to Udemy is the full file from `make.py`.
 A paper or a sheet becomes pictures there, and a folder opens as a list.
 
+## The website for the receipts (`studio/site`, `studio/tools/site.py`)
+
+`python3 studio/tools/site.py` builds the whole site into `build/site/` in about a minute: a page for each test with its plan and its results, a reader for every single answer,
+the sentences to copy, films, articles, files, corrections, and how we work. Open `build/site/index.html` from the folder: it needs no server.
+
+- A new test needs nothing by hand: its row in `lab/README.md`, its `RESULTS.md`, and build again. To put it into a group, add its name to `studio/site/site.yaml`.
+- A mistake in something that is out: one entry under `corrections` in `site.yaml` (date, piece, what it said, what is right). It then stands on the page of the piece and on the list.
+- A film is out when `studio/release.yaml` says so: `episodes/<slug>: { out: 2027-01-05, url: "https://youtu.be/..." }`.
+- `--public` builds what everybody may see. It leaves out what has no signature, what needs clearance and films that aren't out, and it refuses while James hasn't turned the switch.
+- `--claude` is the same preview for a private page on claude.ai.
+
+**The day James says yes:** he sets `may_go_up: true` and fills in his name, the address for corrections and the line about interests in `studio/channel.yaml`. Then `site.py --public`, look at it once,
+and put the folder `build/site-public/` on any host that serves plain files. Write its address into `site.yaml`: from then on every film's description points to its own page there, by itself.
+
+## One long video from finished pieces (`studio/tools/join.py`)
+
+The free course is made of finished films with short joints between them. The joints are one episode of their own (`episodes/whole-map`), and the order stands in its front matter under `join:`.
+`python3 studio/tools/join.py episodes/whole-map --plan` says what comes when and what isn't rendered yet. Without `--plan` it writes the video, the captions and the upload text with all chapters.
+
 ## Sound by meaning
 
 `s.sfx(name, t)`: what `t` means depends on the sound. A **strike** lands at t (click, key, thump, hit, stamp, coin, knock, cash). A **run** starts at t

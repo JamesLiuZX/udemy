@@ -70,7 +70,8 @@ def slots(text): return sorted(set(SLOT.findall(text)))
 def stamp(s): return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{int(s % 60):02d}" if s >= 3600 else f"{int(s // 60)}:{int(s % 60):02d}"
 
 
-def describe(d: Path):
+def describe(d: Path, given=None, name="upload.md"):
+    """given: the chapters of a longer video that this piece is a part of (join.py), as [(second, title)]."""
     raw = (d / "script.md").read_text(encoding="utf-8"); meta = yaml.safe_load(re.match(r"^---\s*\n(.*?)\n---", raw, re.S).group(1)); n = CHANNEL["name"]; t = d / "build/timing.json"
     spoken = (json.loads(t.read_text()).get("voice") if t.exists() else None) or meta.get("voice") or {}; own = spoken.get("engine") == "recorded" and not spoken.get("mixed"); k = kind(meta); mine = meta.get("what_this_is") if k in ("ai", "career") else None      # a film without invented people writes its own paragraph; the ones about money stay as they are
     what = [("", mine) if mine else WHAT_IT_IS[k], *([WHAT_IT_IS["law"]] if meta.get("law") else [])]; problems = []
@@ -78,7 +79,8 @@ def describe(d: Path):
             f"The voice in this film is computer generated. {n} read every line of it and answers for the film. Claude, an AI model, did most of the research, the script and the drawings. The music was written as computer code by an AI model.")
     if not own and k in ("money", "crypto"): problems.append("a computer voice on a money or crypto film: this is a draft until James records it (studio/audio/recorded.py)")
     ch, tm = [], json.loads(t.read_text()) if t.exists() else {}; short_one = 0 < tm.get("duration", 0) < 180      # a clip or a trailer: no chapters, no thumbnails to test
-    if tm and meta.get("chapters"):
+    if given: ch = list(given)
+    elif tm and meta.get("chapters"):
         at = {s["id"]: s["start"] for s in tm["scenes"]}
         for i, (sid, title) in enumerate(meta["chapters"].items()):
             if sid not in at: problems.append(f"chapter for a scene that isn't there: {sid}"); continue
@@ -104,7 +106,7 @@ def describe(d: Path):
            "- [ ] Altered or synthetic content: **yes**. (The studio's rule: always tick it. It costs no reach.)", "- [ ] Paid promotion: no", "- [ ] Not made for children", "- [ ] Captions: upload build/captions.srt, language English", *(["- [ ] Thumbnails: put all three from build/thumbs into Test and compare"] if not short_one else ["- [ ] Related video: the film that this belongs to"] if meta.get("format") == "9:16" else []), "- [ ] Do not register the music with Content ID", *(["- [ ] End screen for the last 8 seconds: one video (Best for viewer) on the drawn frame, the subscribe button on the round sign"] if any(s["id"] == "receipt" for s in tm.get("scenes", [])) and not short_one else []), "- [ ] The highest quality that was rendered (4K if there is one)"]
     if open_: out += ["\n## Still open: only James can fill these in (studio/channel.yaml)\n", *(f"- {x}" for x in open_)]
     if problems: out += ["\n## To fix\n", *(f"- {x}" for x in problems)]
-    (d / "build").mkdir(exist_ok=True); (d / "build/upload.md").write_text("\n".join(out) + "\n", encoding="utf-8"); print(f"{d.name}: {len(desc)} characters, {len(ch)} chapters, {len(open_)} open slots" + "".join(f"\n  fix: {p}" for p in problems))
+    (d / "build").mkdir(exist_ok=True); (d / "build" / name).write_text("\n".join(out) + "\n", encoding="utf-8"); print(f"{d.name}: {len(desc)} characters, {len(ch)} chapters, {len(open_)} open slots" + "".join(f"\n  fix: {p}" for p in problems))
 
 
 if __name__ == "__main__":
