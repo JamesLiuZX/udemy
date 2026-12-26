@@ -1,0 +1,235 @@
+{
+ "checked": "2026-12-26",
+ "pages": {
+  "S1": {
+   "url": "https://www.atlassian.com/blog/ai-at-work/new-research-shows-honesty-about-ai-use-at-work-is-backfiring",
+   "status": 200,
+   "words": 1821
+  },
+  "S2": {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12088386/fullTextXML",
+   "status": 500,
+   "words": 0
+  },
+  "S3": {
+   "url": "https://www.charterworks.com/assets/images/cws/Charter-AI-Pulse.pdf",
+   "status": 200,
+   "words": 12577
+  },
+  "S4": {
+   "url": "https://www.bandt.com.au/a-false-dawn-newspaper-prints-ai-prompt-in-embarrassing-gaffe/",
+   "status": 200,
+   "words": 1103
+  },
+  "S5": {
+   "url": "https://www.dawn.com/news/1954790",
+   "status": 200,
+   "words": 869
+  },
+  "S6": {
+   "url": "https://www.dawn.com/ai-policy/",
+   "status": 200,
+   "words": 1066
+  },
+  "S7": {
+   "url": "https://par.nsf.gov/servlets/purl/10597787",
+   "status": 200,
+   "words": 25173
+  },
+  "S8": {
+   "url": "https://arxiv.org/pdf/2504.01566",
+   "status": 200,
+   "words": 12121
+  },
+  "S9": {
+   "url": "https://techcrunch.com/2026/10/21/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now-says-new-survey/",
+   "status": 200,
+   "words": 1226
+  },
+  "S10": {
+   "url": "https://www.hcamag.com/ca/specialization/employee-engagement/should-managers-be-using-ai-for-employee-feedback-and-performance-reviews/592833",
+   "status": 200,
+   "words": 717
+  },
+  "S11": {
+   "url": "https://www.theregister.com/software/2025/10/06/deloitte-refunds-australian-government-over-ai-in-report/722000",
+   "status": 200,
+   "words": 1580
+  },
+  "S12": {
+   "url": "https://arxiv.org/abs/2604.05593",
+   "status": 200,
+   "words": 667
+  }
+ },
+ "lines": [
+  {
+   "line": "Describe your main achievement this year.",
+   "stands": "our own test"
+  },
+  {
+   "line": "we'll always tell you",
+   "stands": "S4"
+  },
+  {
+   "line": "and reviewed and revised by the human sender",
+   "stands": "S7"
+  },
+  {
+   "line": "in the interest of transparency",
+   "stands": "S7"
+  },
+  {
+   "line": "supporting the team and client",
+   "stands": "S1"
+  },
+  {
+   "line": "I used AI for this.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I used AI for this",
+   "stands": "our own test"
+  },
+  {
+   "line": "I did not use AI for any of this",
+   "stands": "our own test"
+  },
+  {
+   "line": "I used AI for this and wrote down how, so that the whole office can do the next one the same way.",
+   "stands": "our own test"
+  },
+  {
+   "line": "I checked it myself",
+   "stands": "our own test"
+  },
+  {
+   "line": "In this office people are expected to do their own work.",
+   "stands": "our own test"
+  },
+  {
+   "line": "the laziness stigma nearly disappears",
+   "stands": "S1"
+  },
+  {
+   "line": "Do you use AI yourself?  And when I do, shall I tell you?",
+   "stands": "nobody says where"
+  },
+  {
+   "line": "silence is safer",
+   "stands": "S1"
+  },
+  {
+   "line": "24 percentage points less likely to recommend them for a high-visibility project",
+   "stands": "S1"
+  },
+  {
+   "line": "saved me time",
+   "stands": "S1"
+  },
+  {
+   "line": "43% → 51%",
+   "stands": "S1"
+  },
+  {
+   "line": "sometimes asks generative AI to summarize information for",
+   "stands": "S2 would not open"
+  },
+  {
+   "line": "sometimes asks a paralegal to summarize information for",
+   "stands": "S2 would not open"
+  },
+  {
+   "line": "favored the candidate that does not use AI at all",
+   "stands": "S2 would not open"
+  },
+  {
+   "line": "43.7%",
+   "stands": "S3"
+  },
+  {
+   "line": "27.1%",
+   "stands": "S3"
+  },
+  {
+   "line": "If you want, I can also create an even snappier",
+   "stands": "S4"
+  },
+  {
+   "line": "with punchy one-line stats and a bold, infographic-ready layout perfect for maximum reader impact",
+   "stands": "S4"
+  },
+  {
+   "line": "Do you want me to do that next?",
+   "stands": "S4"
+  },
+  {
+   "line": "it was originally edited using AI, in violation of Dawn’s current AI policy",
+   "stands": "S5"
+  },
+  {
+   "line": "the lapse is regretted",
+   "stands": "S5"
+  },
+  {
+   "line": "we’ll always tell you if AI tools helped create or enhance our content",
+   "stands": "S6"
+  },
+  {
+   "line": "No fine print, just clear labels",
+   "stands": "S6"
+  },
+  {
+   "line": "according to an anonymous leak",
+   "stands": "S7"
+  },
+  {
+   "line": "reviewed and revised by the human sender",
+   "stands": "S7"
+  },
+  {
+   "line": "In the interest of transparency",
+   "stands": "S7"
+  },
+  {
+   "line": "This statement was proofread by",
+   "stands": "S7"
+  },
+  {
+   "line": "annual performance review stated that it had been prepared by",
+   "stands": "S7"
+  },
+  {
+   "line": "remains an open question",
+   "stands": "S7"
+  },
+  {
+   "line": "44.19% of the time, managers still think analysts",
+   "stands": "S8"
+  },
+  {
+   "line": "39% of leaders are using AI to draft performance reviews",
+   "stands": "S9"
+  },
+  {
+   "line": "only 16% of individual contributors said they were told AI played a role in their most recent review",
+   "stands": "S10"
+  },
+  {
+   "line": "Another 40% either suspect AI was used without confirmation or are unsure",
+   "stands": "S10"
+  },
+  {
+   "line": "repay the final installment of its AU$440,000",
+   "stands": "S11"
+  },
+  {
+   "line": "Now the new version [PDF] contains a disclosure",
+   "stands": "S11"
+  },
+  {
+   "line": "both humans and LLM judges assign higher trust to information labeled as human-authored than to the same content labeled as AI-generated",
+   "stands": "S12"
+  }
+ ]
+}
