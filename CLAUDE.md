@@ -88,7 +88,7 @@ Since December 2026 this repo holds two production systems.
 | On a fresh machine | `bash studio/setup.sh` (about two minutes; `check` only looks) | nothing to do |
 | Use it for | **everything new** | small corrections to the three older courses |
 
-What to make, in which order and with which title: `docs/21-content-slate.md`.
+What to make now, week by week and with days: `docs/24-season-one.md`. The whole list, with titles and states: `docs/21-content-slate.md`.
 What waits for James is in the private HQ repository: `docs/23-decisions-for-james.md` says where. The research behind both:
 `docs/research-2026-12/` (start with its README). The rules for money, crypto and
 legal pieces: file 15 there. Read it before you touch one.
@@ -354,6 +354,7 @@ docs/20-studio-v2.md              How to make a video in the studio: read before
 docs/21-content-slate.md          What we make, for whom, in which order, with titles and dates
 docs/22-script-craft.md           How the scripts are written, with the numbers behind the rules
 docs/23-decisions-for-james.md    Where the private list of James's decisions lives, and the privacy rules
+docs/24-season-one.md             The plan for January to March 2027: nine weeks that need only a signature, and the day that decides whether the studio goes on
 docs/research-2026-12/            Demand, creators, tools, facts and policy, with sources
 studio/                           The film engine, kit, looks, sound, voice, decks and tools
 studio/setup.sh                   Everything the studio needs on a fresh machine, and a short film as a proof
@@ -367,6 +368,11 @@ courses/<slug>/pictures/<id>.yaml Extra pictures for such a lecture, written as 
 .claude/workflows/studio-*.js     The same with many helpers: script check, film, lectures, articles
 studio/gallery/                   The page on which James compares versions and picks
 studio/tools/kit.py               One numbered folder and zip per piece for the day of release; dates and clearances in studio/release.yaml
+studio/season/season.yaml         The season as James signs it: which film, article and clips in which week, what only a person can check, days and hours
+studio/tools/season.py            Builds the private page on which he signs a week at a time. kit.py --season makes the release folder and the list for one sitting
+studio/tools/site_up.py           Puts the website for the receipts online (a dry run without --go; refuses until James has said yes)
+studio/tools/commit-plan.sh       A test's plan goes on the trunk before its first run
+studio/tools/join.py              Joins finished films and the rides between them into one long course (episodes/whole-map)
 studio/tools/watch.py             Finished videos, checked by machine: clock, sound, loudness, empty moments
 studio/audio/clear.py             Can every spoken word be understood over the music and the sounds? Names the words that something covers
 studio/tools/stale.py             Which scenes of a finished video look different with today's kit, and how to redo only those
@@ -407,15 +413,15 @@ Chromium on purpose, so there is no dependency tree to rot.
 
 ## 10. Current state and what to do next
 
-**The studio, as of 2026-12-24.** The state of every film, lecture and article is in
-`docs/21-content-slate.md`; keep that file current and this paragraph short. There are
-six films in draft voices, two short trailers cut from them, nine vertical clips, twelve
-articles with pictures, three PowerPoint talks,
-and one old lecture remade (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of
+**The studio, as of 2026-12-26.** The plan is `docs/24-season-one.md`; the state of every film, lecture and article is in
+`docs/21-content-slate.md`; keep that file current and this paragraph short. Six films from the first
+round (three of them about money, which need clearance), five new ones with a test and a world of their
+own, a free course that joins eight of them by a bus ride, two trailers, clips, articles with pictures,
+three PowerPoint talks, and one old lecture remade (`episodes/agent-maths`). Of `claude-at-work`, all 33 lectures of
 a two-hour first edition are finished in a draft voice, with quizzes, assignments and the
 upload sheet. Two more courses are planned
 (`courses/investing-research`, `courses/digital-money`), each with its first lecture finished.
-Behind all of it stand 32 tests of our own (`lab/README.md`). Nothing is published.
+Behind all of it stand 38 tests of our own with 10,637 answers (`lab/README.md`). Nothing is published.
 
 Finished videos are not in git: render them with `python3 studio/tools/make.py <folder>`.
 Next: James's answers in `docs/23-decisions-for-james.md`.
