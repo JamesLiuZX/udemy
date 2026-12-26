@@ -61,7 +61,7 @@ if sys.argv[1] == "check": os.environ["HF_HUB_OFFLINE"] = "1"
 from huggingface_hub import hf_hub_download as get
 from faster_whisper import download_model
 bad = 0
-for what, fetch in [("the voice, Kokoro (330 MB, Apache-2.0)", lambda: [get("hexgrad/Kokoro-82M", f) for f in ("config.json", "kokoro-v1_0.pth", *(f"voices/{v}.pt" for v in ("af_heart", "am_michael", "bf_emma", "bm_george")))]),
+for what, fetch in [("the voice, Kokoro (330 MB, Apache-2.0)", lambda: [get("hexgrad/Kokoro-82M", f) for f in ("config.json", "kokoro-v1_0.pth", *(f"voices/{v}.pt" for v in ("af_heart", "af_bella", "am_michael", "bf_emma", "bm_george")))]),
                     ("the ears of voice.py --check, whisper small.en (480 MB, MIT)", lambda: download_model("small.en", local_files_only=sys.argv[1] == "check"))]:
     try: fetch(); print("  ok      ", what)
     except Exception as e: bad += 1; print("  MISSING ", what, "" if sys.argv[1] == "check" else f"[{type(e).__name__}: {str(e).splitlines()[0][:140]}]")
