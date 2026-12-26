@@ -113,7 +113,7 @@ It is made of our own free films, not of lectures. Udemy forbids giving away wha
 ## 5. A home for the receipts
 
 Film F4 says three times that its files are "under this video", and the course promises our test notes. Neither had an address. A small website, built from this repository by one command: every test with its question, its result and what we got wrong, the articles, the downloads, corrections, and how AI is used.
-It stays on this machine and on a private page until James says that it may go up.
+It stays on this machine and on a private page until James says that it may go up. Then one command puts it up on the hosting account that he already has: `python3 studio/tools/site_up.py --go`. Without his yes it refuses.
 
 ---
 
