@@ -16,7 +16,7 @@ p{margin:0;max-width:66ch;text-wrap:pretty}.soft{color:var(--soft)}.small{font-s
 video,img{display:block;max-width:100%}video{width:100%;aspect-ratio:16/9;background:#111;border-radius:6px}
 button,.btn{font:600 16px/1.2 "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:9px 16px;border:2px solid currentColor;background:none;color:inherit;border-radius:6px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
 button:focus-visible,a:focus-visible,label:focus-within,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-a{color:var(--blue)}
+a{color:var(--blue)}#newer{display:grid;gap:12px;justify-items:start;padding-bottom:22px;border-bottom:1px solid currentColor}#newer[hidden]{display:none}
 /* first screen */
 .top{background:var(--band);color:var(--on)}.top .in{display:grid;gap:clamp(14px,2vw,24px)}.top p{max-width:70ch}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.top .tabs{margin-bottom:clamp(14px,2vw,22px)}.top .tabs button[aria-pressed=true]{background:var(--on);color:#fff;border-color:var(--on)}
@@ -54,6 +54,7 @@ details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;f
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
 <header class="top band"><div class="in">
+<p id="newer" hidden></p>
 <h1 id="first">The channel in one minute</h1>
 <p id="lead">Pieces of the finished films, cut together. It stands first on the channel’s page, for people who have never seen it.</p>
 <div id="top"></div>
@@ -97,10 +98,11 @@ const pair=list=>E('div',{class:'pair'},...list.map(l=>E('div',{},player(l,l.nam
 const open=(a)=>{$('rname').textContent=a.title;$('rframe').src=a.page;$('reader').showModal()};
 $('close').onclick=()=>$('reader').close();$('reader').addEventListener('close',()=>{$('rframe').src='about:blank'});
 const build=d=>{D=d;const P=$('page');P.textContent='';
+ if(d.newer){$('newer').replaceChildren(E('a',{class:'btn',href:d.newer.url,target:'_blank',rel:'noopener'},d.newer.name),' '+d.newer.text);$('newer').hidden=false}
  const looks=()=>several(d.looks,x=>[E('h3',{},x.name),E('p',{},x.good),E('p',{},x.cost),E('button',{type:'button',onclick:()=>pick('look',x.id)},picks.look===x.id?`${x.name} is your pick`:`Pick ${x.name}`)],true),many=['no','one','two','three','four','five'][d.looks.length]||d.looks.length;
  if(d.trailer?.length)$('top').append(several(d.trailer,x=>[E('h2',{},x.title||x.name),E('p',{},x.promise||''),E('p',{class:'small'},E('b',{},'Goes out: '),x.when),read(x),sign('trailer',x)]));else{$('first').textContent=`One film, ${many} art directions`;$('lead').textContent='The same 48 seconds, told in each look. Switch while it plays: the film goes on at the same second.';$('top').append(looks())}
  const done=d.films.filter(f=>f.video).length,ch=d.channel,one=d.articles.find(a=>a.slug===d.first)||d.articles[0];
- if(one)P.append(sec('start','Fifteen minutes to the first piece','No recording, no letter. The same three steps work for every other piece on this page.',E('div',{class:'steps'},
+ if(d.newer)document.querySelector('nav a[href="#start"]').remove();else if(one)P.append(sec('start','Fifteen minutes to the first piece','No recording, no letter. The same three steps work for every other piece on this page.',E('div',{class:'steps'},
   E('div',{},E('h3',{},'1. Read one article'),E('button',{type:'button',class:'cover',onclick:()=>open(one)},E('img',{src:one.covers[0]?.img,alt:''}),E('span',{},one.title)),E('p',{class:'soft'},`${one.minutes} minutes. If something in it is wrong or not your view, say so instead of ticking.`),sign('article',one)),
   E('div',{},E('h3',{},'2. Write your lines'),E('p',{class:'soft'},'They will stand under every piece, so write them the way a stranger may read them. Until you copy them they stay on this page, and only you can open it.'),
    line('name','The name you publish under','Your own, or the name of the channel.'),line('contact','An address for corrections','Everybody will see it. A new one, only for this, is best.'),

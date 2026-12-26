@@ -1,5 +1,6 @@
 # What stands in the gallery (built by studio/tools/gallery.py). Paths are from the root of the repo.
-date: "24 December 2026"
+date: "26 December 2026"
+newer: {name: "Go to Season one", url: "https://claude.ai/artifact/8MWXrnqRh3fLzrweVwJZYx", text: "You sign on that page, a week at a time. This older one keeps what isn’t in the season: the films about money, the looks, the voices, and the other titles and pictures. The film about AI interviews has changed here too: two of its tips were wrong."}
 first: eight-hidden-mistakes      # the article with which the page asks James to begin
 
 looks:
@@ -137,7 +138,6 @@ decks:
 articles: [ten-sentences, take-the-longest-answer, fifty-coins, ninety-points-or-thirty-six, claude-and-your-broker, who-owns-your-tokenised-stock, eight-hidden-mistakes, your-ai-agrees-with-you, can-your-boss-see-your-ai-chats, fired-for-using-ai, the-one-page-pay-rise, the-same-top-ten]
 
 todo:
-  - {what: "Get the first article out", why: "The three steps at the top of this page: read “Eight hidden mistakes”, write your lines, paste them into a chat with Claude Code. Text and pictures come back ready to post. It needs no recording and no letter.", when: "Any day", time: "15 minutes"}
   - {what: "Make the udemy repository private", why: "Anybody can read it today, and the course you want to sell is in it. On GitHub: Settings, General, Danger Zone.", when: "This week", time: "1 minute"}
   - {what: "Send the one letter", why: "It asks about AI at work and about investing in two parts, so the first part can be answered at once. The letter and the list of titles are ready.", when: "Before 18 January", time: "10 minutes"}
   - {what: "Decide whether you record yourself", why: "The computer voice stays for AI at work. Views on money under your name should come in your own voice. It is also the biggest gain in quality that is left.", when: "Before the film on index funds, 18 January", time: "30 minutes a film"}
