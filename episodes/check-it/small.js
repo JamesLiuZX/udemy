@@ -2,7 +2,7 @@
    of animals that are not in this book. world.js explains how to use them. Most of them need their picture: sheet(s, { props: ['burr', 'chair', 'hat'] }) */
 import { INK, PAPER, RED, BLUE, GREEN, YEL, SAP, OCHRE, STRAW, STEEL, clamp, lerp, smooth, TAU, RAD, rnd, Track, EASE, R3, curve, cut, cuts, trace, swell, wash, hatch, clouds, done, ragged, SOFT } from './grave.js';
 import { layer, lay, tint } from './bugs.js';
-import { Page, Thing, Pic, FACE, widthOf, bare } from './page.js';
+import { Page, Thing, Pic, FACE, widthOf, bare, script } from './page.js';
 import { Numeral, putStamp } from './master.js';
 import { slip } from './props.js';
 import { BITS, bit, chairAt, burrAt } from './bits.js';
@@ -155,7 +155,22 @@ class Stranger extends Thing {
   sig(t) { return R3([this.pos.at(t), this.look.at(t)]); }
   draw(g, t) { const [x, y] = this.pos.at(t), a = this.look.at(t) * RAD, k = this.size, c = Math.cos(a), s = Math.sin(a), A = new Path2D(); for (const P of this.S) { trace(A, P.map(([u, v]) => [x + (u * c - v * s) * k, y + (u * s + v * c) * k * this.flat])); A.closePath(); } g.save(); g.fillStyle = hatch(g, { pitch: 7, weight: this.weight, angle: 6 }); g.fill(A, 'nonzero'); g.globalAlpha = .55; g.fillStyle = hatch(g, { pitch: 9, weight: .34, angle: 52 }); g.fill(A, 'nonzero'); g.restore(); }
 }
-Object.assign(Page.prototype, {
+/** Questions that were asked, side by side: each on a postcard of its own, with a glass on it and the insect that it caught. list: [['total', 'Add up every total again, one number after the other.'], ...], the words exactly as they were
+    typed ([...] where something is left out). t: when the first one is put down, each: then one after the other. .glass[i], .bug[i], .hit[i]; .free(t, i) lifts one glass off the sheet, and its insect goes where it likes; .end. Needs bugs: [...] */
+class Asked {
+  constructor(p, list, { x = 26, y = 48, w = 1868, size = 58, r = 126, t, each = .32, z = 24 } = {}) {
+    const n = list.length, W = w / n, cw = W - 14, room = cw - 44; Object.assign(this, { p, glass: [], bug: [], hit: [], r }); const a = t === undefined ? -1e6 : p.s.at(t); this.end = a + (n - 1) * each + .5;
+    list.forEach(([kind, text], i) => {
+      const rows = ['']; for (const q of text.split(' ')) { const c = rows.at(-1), d = c ? c + ' ' + q : q; if (c && widthOf(d, 'hand', size) > room) rows.push(q); else rows[rows.length - 1] = d; }
+      const h = r * 2.56 + size * (1.08 * rows.length + 1.05), cx = x + W * (i + .5), top = y + [6, 58, 0, 40, 74, 18][i % 6], cy = top + h / 2, rot = [-1.7, 1.2, -.8, 1.6, -1.4, .9][i % 6], T0 = a + i * each, far = [p.W * .25, p.H * 1.2], mv = new Track(far).to(T0, [0, 0], .5, 'land'), gx = cx + 4, gy = top + r * 2.12;
+      const card = new Thing(p, z + i * .1); card.t0 = T0; card.sig = u => R3(mv.at(u)); card.words = u => mv.at(u)[1] < 1 ? text : ''; card.draw = (g, u) => { const [dx, dy] = mv.at(u), H = h / 2, B = cw / 2, O = [[-B, -H], [B, -H + 2], [B + 2, H], [-B + 1, H - 3]]; g.save(); g.translate(cx + dx, cy + dy); g.rotate(rot * RAD); slip(g, O, { drop: [10, 13], line: 2.2, fill: '#fcfdfd' }); g.lineWidth = 1.3; g.beginPath(); trace(g, O.map(([u, v]) => [u - Math.sign(u) * 13, v - Math.sign(v) * 13])); g.closePath(); g.stroke(); rows.forEach((q, k) => script(g, q, -B + 28, -H + r * 2.56 + size * (.84 + k * 1.08), size, BLUE)); g.restore(); };
+      const g = p.tumbler({ x: gx, y: gy, r, h: r * 1.22, f: .42, z: 72 + i * .1 }); g.pos = new Track([gx + far[0], gy + far[1]]).to(T0, [gx, gy], .5, 'land'); g.t0 = T0; const b = p.bug(kind, { ...g.inside(kind, [gx, gy]), colour: 1 }), e = b.way.last.end, o = [e[0] - gx, e[1] - gy, e[2] / RAD + (kind === 'promise' ? 90 : 0)]; if (t !== undefined) { b.carried(T0 - .01, u => { const q = g.pos.at(u); return [q[0] + o[0], q[1] + o[1], o[2]]; }); b.t0 = T0; } b.home = [e[0], e[1]]; g.sees = [p.ground, card, b].filter(Boolean); this.glass.push(g); this.bug.push(b); this.hit.push(T0 + .4);
+    });
+  }
+  /** The glass is taken away, and the insect is let go: it walks or flies off the sheet. to: where to. .end */
+  free(t, i, { to, dur = 1.0 } = {}) { t = this.p.s.at(t); const g = this.glass[i], b = this.bug[i], [x, y] = b.home; g.raise(t, 3.4, .42).off(t + .43); b.put(t + .1, x, y); if (b.kind === 'today' || b.kind === 'promise') b.fly(t + .55, [[x + 110, y - 90], to || [x + 380, -240]], { dur, look: b.kind === 'today' ? 0 : undefined }); else b.walk(t + .62, to || [[x + 50, y - 90], [x - 40, -230]], { speed: 6.4, rest: .10 }); this.end = b.end; return this; }
+}
+Object.assign(Page.prototype, { asked(list, o) { return new Asked(this, list, o); },
   drop(t, at, o) { return new Drop(this, t, at, o); }, day(o) { return new Day(this, o); }, burr(o) { return new Burr(this, o); }, stack(n, o) { return new Stack(this, n, o); }, seeds(t, list, o) { return new Seeds(this, t, list, o); }, tick(t, at, o) { return new Tick(this, t, at, o); }, plates(list, o) { return new Plates(this, list, o); },
   line(t, pts, o) { return new Line(this, t, pts, o); }, under(t, b, o) { const S = b.size, r = rowsOf(b).at(-1); return new Line(this, t, [[r.x - S * .06, r.base + S * .20], [r.x + r.w * .4, r.base + S * .16], [r.x + r.w + S * .10, r.base + S * .19]], { w: Math.max(4.5, S * .065), ...o }); },
   strike(t, b, o) { const S = b.size, L = rowsOf(b).flatMap((r, i, A) => { const row = [[r.x - S * .12, r.base - S * .22], [r.x + r.w * .5, r.base - S * .30], [r.x + r.w + S * .14, r.base - S * .27]]; return A.length > 1 && i ? [[r.x - S * .2, r.base - S * .5], ...row] : row; }); return new Line(this, t, L, { w: Math.max(6, S * .09), ...o }); },

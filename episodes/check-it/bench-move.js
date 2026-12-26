@@ -1,7 +1,7 @@
 /* One silent moving piece, 18.8 seconds: how this world arrives, changes and leaves.
-   node studio/engine/render.mjs episodes/check-it --scenes bench-move.js --timing build/bench-timing.json --sheet --step 0.25 --out bench-move.jpg
+   node studio/engine/render.mjs episodes/check-it --scenes bench-move.js --timing build/bench-timing.json --sheet --step 0.25 --out bench-move --workers 1 --audio none
    1  a letter of a printed answer is an insect. The prettiest net claps over it, and it walks out through a hole and rides away on the rim        2  the page is turned; the net takes its row in the master plate and shows what it did catch
-   3  the lens grows until the pond is the whole picture; somebody is at home there                                                               4  a butterfly carries that sheet away, settles on a word, and a glass comes down over it */
+   3  the lens stops over half a caddis, and grows until the pond is the whole picture: somebody is at home there                                 4  a butterfly carries that sheet away, settles on a word, and a glass comes down over it */
 import { sheet, PLATE, turnsReady } from './world.js';
 const LENS = { x: 1262, y: 314, r: 190 };                                                     // over the crossing where "Are you sure?" found Kofi's job once in twenty: half a caddis. Under the glass is where it lives
 export default {
@@ -25,3 +25,7 @@ export default {
     },
   },
 };
+/* MEASURED on 26 December 2026, 1920 x 1080, one worker, on a machine that was shared with thirty to forty-five other jobs on four cores.
+   Nothing moves: 3 ms, the frame before is used again (13 of the first 15 frames).
+   Something moves, processor time for one frame, the drawing, the browser's own part and the photograph together: an insect or a net on a plate, or a row that fills, 130 to 160 ms; the lens or a transition 180 to 230 ms;
+   an insect in a painted place 210 to 240 ms, two thirds of it for the photograph. That is the time by the clock when the machine is free. On the busy one 48 frames of the first scene took 167 seconds, the start of the browser included. */

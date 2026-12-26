@@ -7,6 +7,7 @@ wadding   backing and white wadding, tacked with long stitches: the empty week, 
 back      the other side of the blanket: dark lining, held down by the same stitches
 stitch    one single stitch, forty times as large as life: the first picture of the film
 near      the edge of the denim patch round its sixth stitch, five times as large as in the patch itself: what the camera sees on its way from the stitch to the blanket
+edge      the upper left part of the same patch, off the same loom, twice as fine: what lies between near and the patch on that way
 """
 import sys, time, json
 from loom import *
@@ -98,12 +99,14 @@ def near():
     for a, b, d, e in L:
         i = 1 / (1 + np.exp(-(np.minimum(u - a, d - u) - .4) * 2.4)); q = v - b; M += -40 * np.exp(-(q / 1.5) ** 2) * i + 17 * np.exp(-((np.abs(q) - 3.6) / 2.1) ** 2) * i
         for hx in (a + .3, d - .3): r = np.hypot((u - hx) / 1.15, q); M -= 46 * np.exp(-(r / 1.0) ** 2); f = np.exp(-(r / 2.4) ** 2) * K * .40; px += f * (u - hx); py += f * q
-    H = np.zeros((h, w), np.float32); C = np.zeros((h, w, 3), np.float32); A = np.zeros((h, w), np.float32); G = np.zeros((h, w), np.float32); X = xx - px + 14 * soft(h, w, 5 * K, 5) + 4000; Y = yy - py + 14 * soft(h, w, 5 * K, 6) + 4000; _yarns(H, C, A, M.astype(np.float32), X.astype(np.float32), Y.astype(np.float32), 38., 2, 1, lin('#425a80'), lin('#c9d0d8'), 5, 1.); hairs(H, C, 1500, (30, 200), '#b4c4de', .26, 1.8, 7, 1.57); hairs(H, C, 900, (30, 180), '#e6ebf2', .24, 1.8, 9, 0.); B = ndi.gaussian_filter(M, 12).astype(np.float32) + 17
+    H = np.zeros((h, w), np.float32); C = np.zeros((h, w, 3), np.float32); A = np.zeros((h, w), np.float32); G = np.zeros((h, w), np.float32); X = xx - px + 14 * soft(h, w, 5 * K, 5) + 4000; Y = yy - py + 14 * soft(h, w, 5 * K, 6) + 4000; _yarns(H, C, A, M.astype(np.float32), X.astype(np.float32), Y.astype(np.float32), 43., 2, 1, lin('#425a80'), lin('#c9d0d8'), 5, 1.); hairs(H, C, 1500, (30, 200), '#b4c4de', .26, 1.8, 7, 1.57); hairs(H, C, 900, (30, 180), '#e6ebf2', .24, 1.8, 9, 0.); B = ndi.gaussian_filter(M, 12).astype(np.float32) + 17
     for n, (a, b, d, e) in enumerate(L): yc = ((b - 3.6) * K + 4 * np.sin((np.arange(w) + 300 * n) / 150)).astype(np.float32); x0, x1 = (a - 87.5) * K - 4, (d - 87.5) * K + 4; _rope(H, C, A, G, B, x0, x1, yc, 30., (x1 - x0) / 30 * .235, lin('#d9d6cb').astype(np.float64), 4 + n, 46., 46., 1.)
     hairs(H, C, 260, (20, 110), '#eceff0', .3, 2., 9, -.6); return lamp(H, C, A, G, fall=.06, far=160, p=16)
+def edge():
+    import patches as P; P.NOW[0] = P.W0['denim']; b, im = P.sew_up('denim', 9.6); return im[:int(116 * 9.6), :int(264 * 9.6)]
 def vnoise(x, y, s):
     i, j = np.floor(x).astype(int), np.floor(y).astype(int); f, g = x - i, y - j; u, v = f * f * (3 - 2 * f), g * g * (3 - 2 * g); R = np.random.default_rng(s).random((1024, 1024)).astype(np.float32); q = lambda a, b: R[b % 1024, a % 1024]; return (q(i, j) * (1 - u) + q(i + 1, j) * u) * (1 - v) + (q(i, j + 1) * (1 - u) + q(i + 1, j + 1) * u) * v
-Q = dict(linen=40, drape=40, cotton=40, wadding=34, back=32, stitch=36, near=36)
+Q = dict(linen=40, drape=40, cotton=40, wadding=34, back=32, stitch=36, near=36, edge=30)
 if __name__ == '__main__':
     a = sys.argv[1:]; D = a[a.index('--draft') + 1] if '--draft' in a else None
     for n in [k for k in a if k in Q] or list(Q): t = time.time(); im = globals()[n](); save(im[..., :3], os.path.join(D, n + '.jpg'), 90) if D else save(im, os.path.join(HERE, '../assets/ground', n + '.avif'), Q[n], speed=4); print('  ', n, f'{time.time() - t:.1f} s', flush=True)

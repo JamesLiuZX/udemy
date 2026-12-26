@@ -9,9 +9,8 @@ export const ease = { io: p => p < .5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2, 
 const SX = -Math.cos(AZ), SY = -Math.sin(AZ);                                         // where shadows fall
 
 // ---------------------------------------------------------------- pictures
-const PICS = new Map();
 /** A baked picture out of assets/, once per size. px: the width in which it is needed. */
-export function pic(name, px = 0) { const key = name + ':' + px; if (!PICS.has(key)) PICS.set(key, fetch(HERE + 'assets/' + name).then(r => { if (!r.ok) throw new Error('missing picture ' + name); return r.arrayBuffer(); }).then(b => createImageBitmap(new Blob([b], { type: 'image/' + name.split('.').pop() }))).then(b => { if (!px || b.width <= px * 1.3) return b; const o = mip(b, px); if (o !== b) b.close?.(); return o; })); return PICS.get(key); }
+export function pic(name, px = 0) { return once('pic:' + name + ':' + px, () => { const e = {}; e.wait = fetch(HERE + 'assets/' + name).then(r => { if (!r.ok) throw new Error('missing picture ' + name); return r.arrayBuffer(); }).then(b => createImageBitmap(new Blob([b], { type: 'image/' + name.split('.').pop() }))).then(b => { if (!px || b.width <= px * 1.3) return b; const o = mip(b, px); if (o !== b) b.close?.(); return o; }).then(b => e.b = b); return e; }).wait; }
 
 /** A copy of a piece that is only its shape: for its shadow. soft: in pixels of the film. */
 function shade(p, soft) { return (p.sh ||= {})[soft] ||= (() => { const q = Math.min(1, 6 / soft) * .5, m = soft * 2.4, w = Math.ceil((p.w + 2 * m) * q), h = Math.ceil((p.h + 2 * m) * q), a = new OffscreenCanvas(w, h), c = a.getContext('2d'); c.filter = `blur(${soft * q}px)`; c.drawImage(small(p, q), m * q, m * q, p.w * q, p.h * q); c.filter = 'none'; c.globalCompositeOperation = 'source-in'; c.fillStyle = '#0b1020'; c.fillRect(0, 0, w, h); return { bmp: a, m }; })(); }

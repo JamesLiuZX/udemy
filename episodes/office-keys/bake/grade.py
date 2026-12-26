@@ -38,7 +38,7 @@ def out(name, rgb, alpha=None, q=82):
 def warm(x, k): l = lum(x)[..., None]; return l + (x - l) * k                     # less or more colour, in linear light
 
 EXPO = dict(m=5.2, l=13.0)
-LAMP = {'files-back': .5, 'post-mid': .8, 'post-back': .92, 'ward-mid': .88}                       # walls that stand right in front of their lamps burn out: these get less of it
+LAMP = {'files-back': .5, 'post-mid': .8, 'post-back': .92, 'ward-mid': .88, 'desk-back': .44, 'desk-mid': .8}                       # walls that stand right in front of their lamps burn out: these get less of it
 def tea(y): h = np.clip((lum(y) - .72) / .28, 0, 1)[..., None]; return y * (1 - h * np.array([.0, .035, .135], np.float32))      # the brightest paper is the colour of weak tea with milk, never white
 def layer(name, a, b, q=80, clear=True, size=(W, H), m=1.0, l=1.0, sat=.92):
     """One layer in its two lights: <name>-dark and <name>-lit."""

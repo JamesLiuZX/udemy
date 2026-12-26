@@ -9,6 +9,7 @@ export const C = {                       // the few colours, and whose they are
   white: [245, 245, 240],                // white pencil: the person who keeps the album, and explains
   yellow: [246, 204, 74],                // yellow pencil: look here. Never a second voice
   ochre: [222, 160, 14],                 // the same yellow pencil, on white paper
+  lead: [46, 48, 54],                    // a soft black pencil, on white paper only: it crosses out names, and it is what the archive wrote on the back of a photograph
   ink: [25, 34, 60],                     // blue-black ink: Elinore, and nobody else
   type: [28, 28, 32],                    // the ribbon of a typewriter: what the AI wrote
   carmine: [178, 38, 52],                // stamps, two cents: things that are counted

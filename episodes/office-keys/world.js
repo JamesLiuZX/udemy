@@ -9,7 +9,7 @@
 //     } }, audio(s) { ... } });
 //
 // Look at build/bench/sheet-bench.jpg (the 18 style frames, bench.js), build/bench-more/sheet-bench-more.jpg (every other thing once, bench-more.js) and
-// build/bench-move.jpg (how it moves, bench-move.js) before you stage anything. Every function named below stands in one of these three files in use.
+// build/bench-move.jpg (how it moves, bench-move.js) before you stage anything. Nearly every function named below stands in one of these three files, in use.
 //
 // ------------------------------------------------------------------ WHAT IT IS
 // Real paper, photographed: walls, doors, tiles, animals, people were cut, stood behind each other in a box and lit in Blender (bake/), once by the moon and once by
@@ -72,7 +72,7 @@
 //     he.runsDown('his spring', 1.2)  slower, slower, stop, in the middle of whatever he does, the pen up. he.wound(at) starts him again. he.shows('back') lets one see the key turn.
 //     he.pulls(c, 'CLIENTS', at).pulls(c, 'PAYMENTS').passes(c, 'PHONE LOG').pulls(c, 'CARDS')        on the ladder beside the chest; space 'files', x: 350, after he.climbs(360, 0)
 //     Three sizes of the model: three caretakers, size 115, 150, 190. The word AI stands on his cap; when he is turned to the left it is mirrored, so let him look to the right when one reads it.
-//   face(T, { x: 1510, y: 520, k: .8 })                 his face, as large as the frame. ring(g, x, y, k, { only: ['key-till', 'key-files'] }): the keys alone, in any hand or pocket.
+//   face(T, { x: 1510, y: 520, k: .8 })                 his face, as large as the frame. ring(g, x, y, k, { only: ['till', 'files', 'post'] }): the keys alone, in any hand or pocket.
 //   crake(T, { x: 560, y: 852, k: .36, arm: true })     Dr Wilma Crake: big, calm, boots, the coat over her arm. joan(T): Joan Tibbet, the nurse. Both: .to({ x }, at, dur) .turns('arm' | 'head', degrees, at)
 //                                   .holds((g, l) => ring(g, 0, 0, .62, { light: l }), at, until) .has('coat', 0, at). On the quay k .36, in a room .9. They never stand in a room of the house view: it is his size.
 //   const pets = patients(T)        dog (his collar is the lampshade once more), cat, tortoise, goose, asleep in the ward, and the Admiral on his perch: pets.admiral, pets.dog.turns('dog', -2, at). animal(T, 'gull') alone.
@@ -95,6 +95,8 @@
 //     with the hour or a title (['AN AI WITH', 'THE OFFICE', 'KEYS']) cut through it, and is pulled away; hangs(T, ['ONE PILE', 'OF LETTERS'], { x, y, at }) slips on long threads.
 //   For your own things: cut(path, [x, y, w, h], { paper: 'pale', lift, seed }).draw(g, x, y, { light, rot }), crook(x, y, w, h) (a rectangle that isn't square), word(text, cap), TICK, CROSS, hole(g, path2d, x, y, k, l).
 //     papers: white pale tissue kraft teal deep dark grey stone night rose, and red yellow blue for the parrot.
+//     piece(g, 'things', 'cup', x, y, { k, rot, light }) is one photographed cut-out by its name, iron(g, 'coin', x, y, { k, light, rot }) one piece of metal ('key-till' 'hook' 'bell' 'ring' 'spike' 'hand' ...), lines(rows, cap) several cut lines.
+//     A value over time: const v = new Track(0); v.to(1, s.at('the words'), .4, 'out'); then v.at(q). twin(s, 'WORDS', x, y, size) puts the invisible copy of cut words under them, so that lint.mjs can find them.
 //
 // ------------------------------------------------------------------ THE SIX ROOMS AND WHAT ONE DOES IN THEM                  (props.js, office.js)
 //   post    rack(T, { show: [1, 2, 3] }) or { show: { 5: 'the laundry' } }: fourteen envelopes (POST), a lamp behind them. .away(7, at). falls(T, 13, 'one letter') through the slot into the basket.
@@ -130,13 +132,15 @@
 //   hour(s, '23:00', at)             the hour falls down in front of everything like a safety curtain. Straight out to the whole house (T.go('house', at, 1.1)) is the fifth, and the best one: one sees what else is lit.
 //
 // ------------------------------------------------------------------ SOUND
-//   The world makes these by itself: paper that comes, goes, unfolds, tears (paper-slide, paper-flip, page), drawers (slide, thump), stamp, spike, latch of a padlock, coin on arrival, click of lamps in windows() and bets(). Don't double them.
-//   You add: footsteps (tick, very soft), key-ring, T.lamp (switch or click-soft), doors (latch, thump-deep), amb-room at night, amb-city for the harbour, projector (rate .6, -24 dB) for the roll.
-//   Music: the bed "lanterns" was written for this film (six keys on a music box; a clock that is right while the music is a little fast): A for the rounds through the house, B when it gets serious, C stands still, out is the morning.
+//   The world makes these by itself: paper that comes, goes, unfolds, is cut and stuck (paper-slide, paper-flip, scissors, peel), drawers (slide), stamp, spike, the bar and the padlock of bolt(), the bell of the counter, lamps in windows() and bets(). Don't double them.
+//   You add, from the set that was recorded for this house: key-turn, lamp (with T.lamp), paper-door and bolt (with T.door), letterbox (with falls), till, phone-old, hoist (somebody winds him up), gull, amb-harbour outside, amb-room inside,
+//   projector (rate .6, -24 dB) under the roll. His steps, tin on card, heavier on the front foot: for (const p of he.steps) s.sfx('tick', p.t, { gain: p.foot === 'F' ? -18 : -23 });
+//   Music: the bed "lanterns" was written for this film, six keys on a music box and a clock that is right while the music is a little fast. s.music('lanterns', 0, { section: 'A*' }) for the rounds through the house, 'B*' when it gets serious, 'C*' stands still, 'out' is the morning.
 //
 // ------------------------------------------------------------------ WHAT IT COSTS
-//   MEASURED
-//   So: life: 0 whenever people read; no T.creep under a still sheet that is read for longer than a few seconds; put what is far away into one call of harbour().
+//   A moment in which nothing moves is not drawn again. A new frame needs about 0.3 s of processor time for the renderer itself (photograph, PNG, x264), whatever the film; the theatre adds 0.1 s for water and a beam, 0.15 to 0.2 s for somebody who
+//   walks, a letter that falls or drawers that open (as long as the camera stands, everything behind the first moving sheet is kept as one picture), 0.35 s while the camera travels between a room and the whole house. (One worker, 26 December 2026, a busy machine.)
+//   So: life: 0 whenever people read (the frame then stands still); no T.creep under a still sheet that is read for longer than a few seconds; put what is far away into one call of harbour().
 //   assets/ are photographs; bake/ makes them again: outline.py (every shape), draw.py, rooms.py, house.py, cast.py, harbour.py, plates.py, tin.py, iron.py, brass.py, sheets.py, macro.py photograph, grade.py develops.
 export * from './stage.js';
 export * from './letters.js';

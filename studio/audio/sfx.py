@@ -3,7 +3,9 @@
 
     python studio/audio/sfx.py                  build every sound
     python studio/audio/sfx.py whoosh boom      build only these
-    python studio/audio/sfx.py --check          measure the files on disk against the rules at the end of this file
+    python studio/audio/sfx.py --check          measure the files on disk against the rules at the end of this file; names after it: only these
+    python studio/audio/sfx.py --add DIR        a new sound: download its recordings into DIR, cut and build what index.json does not have yet,
+                                                and touch nothing that is there (names after it: only these)
     python studio/audio/sfx.py --fetch DIR      download the original recordings into DIR and cut sfx/src again
 
 Run it with the Python that has numpy, scipy, soundfile and pyloudnorm. The same code always gives the same audio.
@@ -20,7 +22,8 @@ Loops carry `loop`: play one again every `loop` seconds and the copies cross-fad
 
 Foley (keys, paper, coins, doors) starts from real recordings and everything designed (whooshes, booms, pops, tones)
 is synthesised here. All recordings are CC0 1.0, one row each in CLIPS. sfx/src holds only the seconds that are used, so
-a normal build needs no network. --fetch is for adding a recording.
+a normal build needs no network. --add is for a new sound, --fetch for changing an old recording: it cuts all of them again.
+The noises that belong to the world of one film (a ticket punch, a needle, a hoist) stand in sfx_worlds.py, in the same style.
 Pitched sounds use the notes C D E G A alone: they belong to D dorian and to D minor, so they sit on any bed.
 
 Nobody mixes this by ear, so levels are set by meter. `level` is how loud the loudest 200 ms of a sound is in the
@@ -28,7 +31,7 @@ finished mix, in LUFS, beside a voice at -17.
 """
 from __future__ import annotations
 
-import argparse, json, re, sys, urllib.error, urllib.request, zlib
+import argparse, json, os, re, sys, urllib.error, urllib.request, zlib
 from functools import lru_cache
 from math import gcd
 from pathlib import Path
@@ -150,7 +153,9 @@ def hz(note):
 
 
 # ================================================================== recordings
+QUALITY = dict.fromkeys(KITCHEN, 0.2)                # of a clip in sfx/src, 0 to 1; what is not listed gets 0.5
 FULL = None                                          # folder of original clips while fetching, else None
+KEPT = set()                                         # clips that --add reads from sfx/src although FULL is set: they stay as they are
 USED = {}                                            # clip -> [(start, end)] read by the recipes
 
 
@@ -159,7 +164,7 @@ def original(k): return Path(FULL) / f"{k}.wav" if isinstance(k, int) else SONIC
 
 @lru_cache(None)
 def clip(k):
-    x, sr = sf.read(original(k) if FULL else SRC / f"{k}.ogg", always_2d=True)
+    x, sr = sf.read(original(k) if FULL and k not in KEPT else SRC / f"{k}.ogg", always_2d=True)
     g = gcd(SR, sr); return resample_poly(x.mean(1), SR // g, sr // g)
 
 
@@ -1092,6 +1097,7 @@ def fetch(folder):
     """Download the originals that are not in the folder yet. FSD50K mirrors Freesound clips under their own licence."""
     folder = Path(folder); folder.mkdir(parents=True, exist_ok=True)
     for k in CLIPS:
+        if k in KEPT: continue
         p = folder / f"{k}.wav"
         for part in ("dev", "eval"):
             if isinstance(k, str) or p.exists(): break
@@ -1102,13 +1108,19 @@ def fetch(folder):
 
 def keep():
     """Write sfx/src: every recording at its own level, with the seconds no recipe reads blanked. Times stay
-    those of the original clip, and silence costs nothing. Long beds and DULL clips get by with half the rate and a lower quality."""
+    those of the original clip, and silence costs nothing. Long beds and DULL clips get by with half the rate and a lower quality.
+    With --add only the new recordings are written; an old one is a cut already, so a new sound may use the seconds it holds and no others."""
     SRC.mkdir(exist_ok=True)
-    for p in SRC.glob("*"): p.unlink()
+    for p in SRC.glob("*"):
+        if not KEPT: p.unlink()
     for k, spans in USED.items():
+        if k in KEPT:
+            for a, b in spans:
+                if (np.abs(clip(k)[size(a): size(b)]) < 1e-6).mean() > 0.2: sys.exit(f"sfx/src/{k}.ogg does not hold the seconds {a} to {b}: --fetch cuts it again")
+            continue
         x, sr = sf.read(original(k), always_2d=True); x = x.mean(1); y = np.zeros(len(x)); end = 0
         for a, b in spans: i, j = max(0, int((a - 0.03) * sr)), int((b + 0.03) * sr); y[i: j] = x[i: j]; end = max(end, j)
-        if (y != 0).sum() < 8 * sr and k not in DULL: vorbis(SRC / f"{k}.ogg", y[:end], sr, 0.2 if k in KITCHEN else 0.5)
+        if (y != 0).sum() < 8 * sr and k not in DULL: vorbis(SRC / f"{k}.ogg", y[:end], sr, QUALITY.get(k, 0.5))
         else: vorbis(SRC / f"{k}.ogg", resample_poly(y[:end], 1, 2), sr // 2, 0.2)
 
 
@@ -1139,11 +1151,13 @@ def seam(x, period):
     return max(near.max() - rest.max(), rest.min() - near.min()), step[n - 96: n + 96].max() / np.quantile(step, 0.9999)
 
 
-def check():
+def check(names=()):
     """One line per sound, then a list of faults. Levels are those in the finished mix, beside a voice at -17 LUFS."""
     idx, bad = json.loads((OUT / "index.json").read_text()), []
+    bad += [f"{k}: not in index.json" for k in names or LIB if k not in idx]
     print(f"{'sound':18s} takes  secs   level   peak  attack  to -20 dB  centre  hit at")
     for name, m in idx.items():
+        if names and name not in names: continue
         rows, seen, loop = [], [], m.get("loop")
         for f in m["files"]:
             x, sr = read(f); top = np.abs(x).max(); e = level(x, 5); at = int(e.argmax()); hit = size(m["peak"]); up = e[: at + 1] / e[at]
@@ -1158,7 +1172,7 @@ def check():
                 "starts or ends with a step": max(np.abs(x[:48]).max(), np.abs(x[-48:]).max()) > 0.01 * top,
                 "tail cut off": not loop and e[-960:].max() > 0.02 * e[at],
                 "harsh, too much above 10 kHz": power[freq > 10000].sum() > 0.05 * power.sum(),
-                f"nothing happens at the hit, {m['peak']} s": not loop and not (onset / SR - 0.03 < m["peak"] < at / SR + 0.035 or e[hit - 480: hit + 1440].max() > 2 * e[hit - 2400: hit - 720].min()),
+                f"nothing happens at the hit, {m['peak']} s": not loop and not (onset / SR - 0.03 < m["peak"] < at / SR + 0.035 or e[hit - 480: hit + 1440].max() > 2 * e[max(0, hit - 2400): max(1, hit - 720)].min()),
                 "peaks too close to the voice": peaks > -7,
                 "nearly the same as another take": any(alike(x, y) > 0.97 for y in seen),
                 "audible join": bool(loop) and (lambda gap, step: gap > 0.5 or step > 2)(*seam(x, loop))}
@@ -1167,24 +1181,28 @@ def check():
         print(f"{name:18s} {len(r):3d} {a[0]:7.2f} {a[1]:7.1f} {r[:, 2].max():6.1f} {a[3]:5.0f} ms {a[4]:7.0f} ms {a[5]:6.0f}  {m['peak']:7.3f}")
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file()) / 1e6
     print(f"{len(idx)} sounds, {sum(len(m['files']) for m in idx.values())} files, {total:.2f} MB with sources")
-    if total > 5: bad.append("the library is over 5 MB")
+    if total > 12: bad.append("the library is over 12 MB")    # 5 until December 2026, when five films brought 50 sounds of their own
     print("\n".join(["FAULTS"] + bad) if bad else "no faults"); return not bad
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); ap.add_argument("names", nargs="*")
-    ap.add_argument("--check", action="store_true"); ap.add_argument("--fetch", metavar="DIR"); a = ap.parse_args()
-    if a.check: sys.exit(not check())
-    OUT.mkdir(exist_ok=True); names = a.names or list(LIB)
-    if a.fetch:                                      # one dry run to learn which seconds are used, then build from the cuts
-        global FULL; FULL = a.fetch; fetch(FULL)
-        for name in LIB: list(LIB[name]["make"](rng(name)))
+    ap.add_argument("--check", action="store_true"); ap.add_argument("--fetch", metavar="DIR"); ap.add_argument("--add", metavar="DIR"); a = ap.parse_args()
+    if a.check: sys.exit(not check(a.names))
+    OUT.mkdir(exist_ok=True); names = a.names or list(LIB); idx = json.loads((OUT / "index.json").read_text()) if (OUT / "index.json").exists() else {}
+    if a.add: names = [k for k in names if k not in idx]; KEPT.update(int(p.stem) if p.stem.isdigit() else p.stem for p in SRC.glob("*.ogg"))
+    if a.fetch or a.add:                             # one dry run to learn which seconds are used, then build from the cuts
+        global FULL; FULL = a.fetch or a.add; fetch(FULL)
+        for name in LIB if a.fetch else names: list(LIB[name]["make"](rng(name)))
         keep(); FULL = None; clip.cache_clear()
-    idx = json.loads((OUT / "index.json").read_text()) if (OUT / "index.json").exists() else {}
     for name in names:
         m = idx[name] = build(name); print(f"{name:18s} {len(m['files']):2d} takes  gain {m['gain']:6.1f} dB  hit at {m['peak']:.3f} s", flush=True)
-    (OUT / "index.json").write_text(json.dumps({k: idx[k] for k in LIB if k in idx}, indent=1) + "\n")
+    new = OUT / "index.json.new"; new.write_text(json.dumps({k: idx[k] for k in LIB if k in idx}, indent=1) + "\n")
+    os.replace(new, OUT / "index.json")              # in one move, because a film may be reading it
 
+
+sys.modules.setdefault("sfx", sys.modules[__name__])   # sfx_worlds registers its sounds in this very module, also when it runs as a script
+import sfx_worlds                                      # noqa: E402,F401  it needs everything above
 
 if __name__ == "__main__":
     main()

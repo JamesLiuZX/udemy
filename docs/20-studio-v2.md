@@ -426,7 +426,10 @@ The free course is made of finished films with short joints between them. The jo
 
 `s.sfx(name, t)`: what `t` means depends on the sound. A **strike** lands at t (click, key, thump, hit, stamp, coin, knock, cash). A **run** starts at t
 (slide, count, scroll, pencil, marker, page, paper-slide, coins). A **pass** is loudest at t (whoosh, swipe, send). A **climb** ends at t (riser, reverse, swell).
-Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 77. Music beds: `curious` (the default),
+Levels are set for the voice: start at gain 0, use -3 to -6 for repeats. `studio/audio/sfx/index.json` lists all 127, each with a line (`use`) that says what it is and what t means.
+Fifty of them are the noises of five worlds (a ticket punch, a needle, a small crane: `studio/audio/sfx_worlds.py`). They belong to their own film, so take them for another only with a reason.
+A room (`amb-...`) plays once: lay it again every `loop` seconds, and the copies melt into each other. A new sound gets its recipe in that file, then `sfx.py --add DIR` builds it and touches nothing that exists.
+Music beds: `curious` (the default),
 `pulse` (tools), `warm` (money in real life), `lift` (the turn), `tension`, `minimal` (one quiet sentence), `lofi` (long tutorials), `archive` (history).
 Each bed is six stems, so `s.musicStems(at, { drums: 0 })` can take a layer away. The mixer lays quiet room tone under everything.
 

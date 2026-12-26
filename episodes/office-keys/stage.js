@@ -78,7 +78,8 @@ export class Theatre {
   // -------------------------------------------------- the lamps and the doors
   /** The lamp in a room goes on (or off). Rooms, 'name' (the sign on the front) and 'attic' (the round window). At 0 it has been on all along. */
   lamp(r, at = 0, on = 1) { for (const k of [].concat(r === 'all' ? [...ROOMS, 'name', 'attic'] : r)) { const t = this.s.at(at); t <= 0 ? this.lamps[k].v0 = +on : this.lamps[k].to(+on, t); } return this; }
-  light(r, q) { return this.lamps[r] ? lampAt(this.lamps[r], q) : 0; }
+  /** How bright a lamp is at q, 0 to 1. By day it adds little: a lamp that somebody forgot. */
+  light(r, q) { return this.lamps[r] ? lampAt(this.lamps[r], q) * (1 - .6 * this.morning.at(q)) : 0; }
   /** A door: 'open' | 'shut' | 'locked' (a bar and a padlock) | 'ajar' (it swings in the wind). At 0 it has been like that all along. */
   door(r, state, at = 0, dur) {
     for (const k of [].concat(r === 'all' ? ROOMS : r)) {
@@ -100,13 +101,16 @@ export class Theatre {
 
   frame(t) {
     const q = tick(t), r5 = v => Math.round(v * 1e5) / 1e5; this.c = { x: r5(this.cx.at(t)), y: r5(this.cy.at(t)), z: r5(this.cz.at(t)) }; this.q = q;
-    const dawn = Math.round(this.morning.at(q) * 24) / 24; let sig = `${this.c.x}|${this.c.y}|${this.c.z}|${dawn}`; for (const i of this.items) sig += '|' + (i.sig ? i.sig(q, t, this) : q);
+    const dawn = Math.round(this.morning.at(q) * 24) / 24, cam = `${this.c.x}|${this.c.y}|${this.c.z}`, all = this.items.map(i => ({ i, d: deep(i), key: i.n + ':' + (i.sig ? i.sig(q, t, this) : q) })).sort((a, b) => b.d - a.d || a.i.n - b.i.n), sig = cam + '|' + dawn + '|' + all.map(e => e.key).join('|');
     for (const p of this.pins) { const [a, x, y] = this.xf(p.space, p.depth); put(p.e, 'transform', `translate(${(x + p.x * a).toFixed(2)}px,${(y + p.y * a).toFixed(2)}px) scale(${a.toFixed(5)})`); }
     if (sig === this.last) return; this.last = sig; const used = new Set();
-    for (const i of this.items.slice().sort((a, b) => deep(b) - deep(a) || a.n - b.n)) {
-      const c = i.front ? (this.over ??= this.canvas()) : this.under, g = c.g; if (!used.has(c)) { used.add(c); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); }
-      const [a, x, y] = this.xf(i.space ?? null, i.depth); g.save(); g.setTransform(a, 0, 0, a, x, y); i.draw(g, q, t, this, a); g.restore();
-    }
+    // While the camera stands still, the sheets behind the first one that changes are kept as one picture (the same bytes: they were drawn once and copied), so that a walk through a room doesn't cost the room again.
+    const under = all.filter(e => !e.i.front), over = all.filter(e => e.i.front), K = under.map(e => e.key), was = this.was, B = this.base ??= { n: 0, K: [], cam: '' }, G = this.under.g; this.was = { cam, K };
+    const draw = (g, e) => { const [a, x, y] = this.xf(e.i.space ?? null, e.i.depth); g.save(); g.setTransform(a, 0, 0, a, x, y); e.i.draw(g, q, t, this, a); g.restore(); };
+    let same = 0, from = 0; if (was?.cam === cam) while (same < K.length && K[same] === was.K[same]) same++;
+    G.setTransform(1, 0, 0, 1, 0, 0); G.clearRect(0, 0, W, H); if (under.length) used.add(this.under); if (B.n && B.cam === cam && B.n <= same && B.K.every((k, n) => k === K[n])) { G.drawImage(B.c, 0, 0); from = B.n; }
+    under.forEach((e, n) => { if (n >= from) draw(G, e); if (n === same - 1 && same > from) { const b = (B.c ??= board(W, H)).g; b.clearRect(0, 0, W, H); b.drawImage(this.under, 0, 0); Object.assign(B, { n: same, K: K.slice(0, same), cam }); } });
+    for (const e of over) { const c = this.over ??= this.canvas(), g = c.g; if (!used.has(c)) { used.add(c); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); } draw(g, e); }
     if (dawn) for (const c of used) { const g = c.g; g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = dawn; g.globalCompositeOperation = c === this.over ? 'source-atop' : 'color-dodge'; if (c !== this.over) { g.fillStyle = '#7d6257'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'soft-light'; g.globalAlpha = dawn * .5; g.fillStyle = '#e6cdbf'; g.fillRect(0, 0, W, H); } g.restore(); }
   }
 }
@@ -137,14 +141,22 @@ const crop = (img, x, y, w, h, feather = 0) => { const c = board(w, h), g = c.g;
 let PARTS;                                                                          // cut once out of the photographs, never changed afterwards
 const parts = () => PARTS ??= Object.fromEntries([...ROOMS.map(r => { const [x, y, w, h] = cell(r), low = y > 500, box = [x - 26, y - 22, w + 52, low ? 330 : h + 46]; return [r, { box, inner: [x - 3, y - 3, w + 6, h + 6], shut: crop(got('house-shut-dark'), x - 3, y - 3, w + 6, h + 6), lit: crop(got('house-open-lit'), ...box, 22), shutlit: crop(got('house-shut-lit'), ...box, 22) }]; }), ['name', { box: [548, 512, 1164, 80], lit: crop(got('house-open-lit'), 548, 512, 1164, 80, 10) }], ['attic', { box: [856, 90, 164, 146], lit: crop(got('house-open-lit'), 856, 90, 164, 146, 16) }]]);
 
+/** The doorstep once more, photographed from half as far away: the quay in front of the post room and of the till. house() lays it over the large photograph when the camera is close. */
+const STEP = [110, 470, 1140, 492]; let NEARS; const nears = () => NEARS ??= Object.fromEntries(['post', 'till', 'name'].map(r => { const [x, y, w, h] = parts()[r].box, X = Math.max(x, STEP[0]), Y = Math.max(y, STEP[1]), w1 = Math.min(x + w, STEP[0] + STEP[2]) - X, h1 = Math.min(y + h, STEP[1] + STEP[3]) - Y; return [r, { box: [X, Y, w1, h1], lit: crop(got('house-step-lit'), (X - STEP[0]) * 2, (Y - STEP[1]) * 2, w1 * 2, h1 * 2, 36) }]; }));
 /** The house, cut open, with all its lamps and doors. */
 export function house(T) {
-  if (T.flags.house) return T; T.flags.house = true; T.need('house-open-dark', 'house-open-lit', 'house-shut-dark', 'house-shut-lit'); const c = board(W, H); let last;
+  if (T.flags.house) return T; T.flags.house = true; T.need('house-open-dark', 'house-open-lit', 'house-shut-dark', 'house-shut-lit', 'house-step-dark', 'house-step-lit'); const far = { c: board(W, H) }, close = {};
   const st = q => [...ROOMS.map(r => [T.light(r, q), T.swing(r, q) > .995]), [T.light('name', q), false], [T.light('attic', q), false]], key = q => st(q).map(v => +v[0].toFixed(2) + (v[1] ? 's' : '')).join();
+  const paint = (G, base, box, q, near) => { G.drawImage(base, ...box); st(q).forEach(([l, shut], i) => {
+    const r = ROOMS[i] ?? (i === 6 ? 'name' : 'attic'), p = parts()[r], n = (near && !shut && nears()[r]) || p; if (shut) G.drawImage(p.shut, p.inner[0], p.inner[1]); if (i === 6) l = mix(.42, 1, l);                      // the name on the front: without a lamp the paper behind the letters is still pale
+    if (l > .004) { G.globalAlpha = l; G.drawImage(shut ? p.shutlit : n.lit, ...n.box); G.globalAlpha = 1; }
+  }); };
   T.add({ depth: 0, sort: 2.4, sig: key, draw(g, q) {
-    const k = key(q), P = parts(); if (T.xf(null, 0)[0] > 5) return;
-    if (k !== last) { last = k; const G = c.g; G.clearRect(0, 0, W, H); G.drawImage(got('house-open-dark'), 0, 0); st(q).forEach(([l, shut], i) => { const p = P[ROOMS[i] ?? (i === 6 ? 'name' : 'attic')]; if (shut) G.drawImage(p.shut, p.inner[0], p.inner[1]); if (l > .004) { G.globalAlpha = l; G.drawImage(shut ? p.shutlit : p.lit, p.box[0], p.box[1]); G.globalAlpha = 1; } }); }
-    g.drawImage(c, 0, 0);
+    const k = key(q), z = T.xf(null, 0)[0], v = smooth(1.2, 1.6, z); if (z > 5) return;
+    if (k !== far.k) { far.k = k; far.c.g.clearRect(0, 0, W, H); paint(far.c.g, got('house-open-dark'), [0, 0, W, H], q); } g.drawImage(far.c, 0, 0);
+    if (v < .01) return; if (k !== close.k) { close.k = k; const [x, y, w, h] = STEP, G = (close.c ??= board(w * 2, h * 2)).g; G.setTransform(1, 0, 0, 1, 0, 0); G.clearRect(0, 0, w * 2, h * 2); G.setTransform(2, 0, 0, 2, -2 * x, -2 * y); paint(G, got('house-step-dark'), STEP, q, true);
+      G.globalCompositeOperation = 'destination-out'; for (const [x0, y0, x1, y1] of [[x, 0, x + 24, 0], [x + w, 0, x + w - 60, 0], [0, y, 0, y + 26]]) { const f = G.createLinearGradient(x0, y0, x1, y1); f.addColorStop(0, '#000'); f.addColorStop(1, 'rgba(0,0,0,0)'); G.fillStyle = f; G.fillRect(x, y, w, h); } G.globalCompositeOperation = 'source-over'; }
+    g.globalAlpha = v; g.drawImage(close.c, ...STEP);
   } });
   pages(T); for (const r of ROOMS) doorway(T, r); return T;
 }
@@ -164,7 +176,9 @@ export function room(T, r) {
   if (T.flags['room-' + r]) return T; T.flags['room-' + r] = true; const fore = r === 'post' || r === 'phone', L = ['back', 'mid', ...(fore ? ['fore'] : [])]; T.need('front-dark', 'front-lit', ...L.flatMap(l => [`room-${r}-${l}-dark`, `room-${r}-${l}-lit`]));
   const mem = {}, show = () => T.flags.house ? smooth(.40, .62, T.xf(r, 0)[0]) : 1, light = q => +T.light(r, q).toFixed(2), hidden = q => T.swing(r, q) > .995 || show() < .01 || !seen(T, r);
   const mixed = (n, l) => { const m = mem[n] ??= { c: board(W, H) }; if (m.l !== l) { m.l = l; const G = m.c.g, D = got(n + '-dark'); G.globalAlpha = 1; G.clearRect(0, 0, W, H); if (l < .995) G.drawImage(D, 0, 0, W, H); if (l > .004) { G.globalAlpha = l; G.drawImage(got(n + '-lit'), 0, 0, W, H); } } return m.c; };
-  T.add({ space: r, depth: 7, lift: .02, sig: light, draw(g, q) { if (hidden(q)) return; g.globalAlpha = show(); clipRoom(g, T, r); shell(g, T, r, mixed(`room-${r}-back`, light(q))); } });
+  const day = q => r === 'phone' ? Math.round(T.morning.at(q) * 24) / 24 : 0;                                      // the telephone room has the only window to the harbour: in the morning it is light behind it
+  T.add({ space: r, depth: 7, lift: .02, sig: q => light(q) + ',' + day(q), draw(g, q) { if (hidden(q)) return; g.globalAlpha = show(); clipRoom(g, T, r); shell(g, T, r, mixed(`room-${r}-back`, light(q)));
+    if (day(q)) { const [a, x, y] = T.xf(r, 7); g.setTransform(a, 0, 0, a, x, y); g.globalAlpha *= day(q); for (const X of [1487, 1590.5]) for (const [Y, h] of [[169, 111], [293, 110]]) { g.fillStyle = '#707c80'; g.fillRect(X, Y, 90, h); if (Y > 200) { g.fillStyle = '#2f6b75'; g.fillRect(X, Y + 26, 90, h - 26); g.fillStyle = '#275c67'; g.fillRect(X, Y + 62, 90, h - 62); g.fillStyle = 'rgba(222,236,228,.7)'; g.fillRect(X, Y + 61, 90, 1.6); } g.fillStyle = 'rgba(20,40,46,.32)'; g.fillRect(X, Y, 90, 5); g.fillRect(X, Y, 4, h); } } } });
   T.add({ space: r, depth: MID[r], sig: light, draw(g, q) { if (hidden(q)) return; g.globalAlpha = show(); clipRoom(g, T, r); g.drawImage(mixed(`room-${r}-mid`, light(q)), 0, 0); } });
   if (fore) T.add({ space: r, depth: r === 'post' ? 1.6 : 3.4, sig: q => light(q) + ',' + (T.handset?.(q) ?? 0), draw(g, q) { if (hidden(q)) return; g.globalAlpha = show(); clipRoom(g, T, r); if (r === 'phone') { const u = T.handset?.(q) ?? 0; g.shadowColor = 'rgba(10,30,36,.5)'; g.shadowBlur = 16 + 20 * u; g.shadowOffsetX = 6 + 12 * u; g.shadowOffsetY = 9 + 22 * u; g.translate(1300 * 0 + 950, 400); g.rotate(-.16 * u); g.translate(-950, -400 - 74 * u); } g.drawImage(mixed(`room-${r}-fore`, light(q)), 0, 0); } });
   T.add({ space: r, depth: .1, sig: light, draw(g, q) { const v = show(); if (v < .01 || !seen(T, r)) return; g.globalAlpha = v; const l = light(q) * (1 - .8 * T.swing(r, q)); g.drawImage(mixed('front', +l.toFixed(1)), 0, 0); } });
@@ -189,7 +203,7 @@ function doorway(T, r) {
     const sw = T.swing(r, q), near = a > .4 || !T.flags.house, l = T.light(r, q), locked = T.doors[r].lock.at(q); if (!seen(T, r) && a > .5) return; if (sw > .995) { if (near) { const f = face(l, 1); g.drawImage(f, 50, 26); } if (locked) hardware(g, 960, 664, { k: near ? 1 : 1.25, light: l * .4, near: a > 1.25 }); return; }
     const f = face(l, near), z = near ? 1 : .3, open = sw * Math.PI / 2, S = [], n = clamp(Math.round(900 * a * Math.cos(open * .98) / (near ? 5 : 12)), 6, near ? 160 : 36); g.setTransform(1, 0, 0, 1, 0, 0);                 // open: 0 = pointing at us, 90 degrees = shut
     const at = (s, u) => { const w = 900 * u, d = -.5 - w * Math.cos(open) / 96, k = CAM / (CAM + d), hx = s < 0 ? 60 : 1860, m = T.xf(r, d), x = 960 + (hx - 960 - s * w * Math.sin(open)) * k, y0 = 540 - 514 * k, y1 = 540 + 430 * k; return [x * m[0] + m[1], y0 * m[0] + m[2], y1 * m[0] + m[2]]; };
-    for (const s of [-1, 1]) { const inside = s < 0 ? at(s, 1)[0] < at(s, 0)[0] : at(s, 1)[0] > at(s, 0)[0], A = at(s, 0), B = at(s, 1); g.save(); g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.lineTo(B[0], B[2]); g.lineTo(A[0], A[2]); g.closePath(); g.clip(); for (let i = n - 1; i >= 0; i--) { const u0 = i / n, u1 = (i + 1) / n, A = at(s, u0), B = at(s, u1), x0 = Math.min(A[0], B[0]), x1 = Math.max(A[0], B[0]); if (x1 < 0 || x0 > W || x1 - x0 < .05) continue; const sx = s < 0 ? 10 + 900 * u0 : 1810 - 900 * u1, top = Math.min(A[1], B[1]), low = Math.max(A[2], B[2]); g.drawImage(f, sx * z, 0, 900 / n * z, 944 * z, x0 - .3, top, x1 - x0 + .6, low - top); }
+    for (const s of [-1, 1]) { const inside = s < 0 ? at(s, 1)[0] < at(s, 0)[0] : at(s, 1)[0] > at(s, 0)[0], A = at(s, 0), B = at(s, 1); g.save(); g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.lineTo(B[0], B[2]); g.lineTo(A[0], A[2]); g.closePath(); g.clip(); g.imageSmoothingQuality = 'medium'; for (let i = n - 1; i >= 0; i--) { const u0 = i / n, u1 = (i + 1) / n, A = at(s, u0), B = at(s, u1), x0 = Math.min(A[0], B[0]), x1 = Math.max(A[0], B[0]); if (x1 < 0 || x0 > W || x1 - x0 < .05) continue; const sx = s < 0 ? 10 + 900 * u0 : 1810 - 900 * u1, top = Math.min(A[1], B[1]), low = Math.max(A[2], B[2]); g.drawImage(f, sx * z, 0, 900 / n * z, 944 * z, x0 - .3, top, x1 - x0 + .6, low - top); }
       g.restore(); g.globalAlpha = (inside ? .30 : .42) * Math.cos(open); g.fillStyle = '#0c2a32'; g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(B[0], B[1]); g.lineTo(B[0], B[2]); g.lineTo(A[0], A[2]); g.fill(); g.globalAlpha = .85; g.strokeStyle = '#d6e6df'; g.lineWidth = Math.max(.8, 2 * a); g.beginPath(); g.moveTo(B[0], B[1]); g.lineTo(B[0], B[2]); g.stroke(); g.globalAlpha = 1; }
   } });
 }

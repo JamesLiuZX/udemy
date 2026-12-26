@@ -1,0 +1,34 @@
+{
+ "bpm": 64,
+ "beats": 4,
+ "key": "A minor, C major at daybreak",
+ "stems": [
+  "drums",
+  "bass",
+  "pad",
+  "keys",
+  "lead",
+  "texture"
+ ],
+ "sections": {
+  "intro": 0.0,
+  "A": 7.5,
+  "B": 37.5,
+  "C": 67.5,
+  "out": 97.5
+ },
+ "loop": [
+  7.5,
+  97.5
+ ],
+ "mood": "awake, curious, a little too quiet; night work in an empty house",
+ "provenance": "Original composition, synthesised by studio/audio/worlds.py. MuseScore General soundfont (MIT), presets 0:10, 0:32, 0:46, 0:71, 0:8, 50:45.",
+ "holds": [
+  "A",
+  "B",
+  "C"
+ ],
+ "cues": {
+  "last": 105.0
+ }
+}

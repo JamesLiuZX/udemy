@@ -24,6 +24,7 @@ export class Thing {
   sig() { return ''; } draw() {} words() { return ''; }
 }
 
+const onStage = new Set();
 export class Page {
   /** Everything is loaded before the scene goes on: const p = await sheet(s, {...}) */
   static async open(s, { ground = 'paper', bugs = [], levels = ['s', 'm'], pics = {}, props = [], tone } = {}) {
@@ -32,9 +33,12 @@ export class Page {
     if (p.pics.line) p.ground = new Place(p, p.pics.line, p.pics.wash, tone ?? 1); else if (ground === 'paper') p.ground = new Ground(p, p.pics.sheet); else if (ground && ground !== 'none') s.fail(`no ground "${ground}": paper, none, ${[...PLACES].join(', ')}`); return p;
   }
   constructor(s) {
+    for (const q of onStage) if (!q.s.mounted || q.s.root !== q.root) { q.empty(); onStage.delete(q); } onStage.add(this); this.root = s.root;
     this.s = s; this.W = s.W; this.H = s.H; this.items = []; const c = this.cv = document.createElement('canvas'); c.page = this; c.width = s.W; c.height = s.H; c.style.cssText = `position:absolute;left:0;top:0;width:${s.W}px;height:${s.H}px`; s.back.appendChild(c); this.g = c.getContext('2d', SOFT); this.mirror = s.html('<div class="plate-words" data-lint="off"></div>', s.hud);
     s.onFrame(t => { this.frame(t); gsap.ticker.sleep(); });                       // the timeline wakes GSAP's own clock at every seek, and that clock then asks for new pictures as fast as it can while the photograph is taken: 200 ms of a processor for nothing
   }
+  /** The scene has been taken down: its canvases are given back at once, and not when the browser gets round to it (a sheet has 17 MB of them, a painted place 33). */
+  empty() { for (const c of [this.cv, this.keep, ...this.items.flatMap(i => [i.full, i.bare, i.all, ...(Array.isArray(i.sheets) ? i.sheets : [])])]) if (c instanceof HTMLCanvasElement) c.width = c.height = 0; this.items = []; }
   add(x) { this.items.push(x); this.sorted = false; return x; }
   /** The camera of the scene (s.camTo works as in every film), as a matrix. */
   matrix(t, W = this.W, H = this.H) { const c = this.s.cam, d = this.s.driftV, z = c.zoom * d.z, a = c.rot * RAD, C = Math.cos(a) * z, S = Math.sin(a) * z, X = c.x + d.x, Y = c.y + d.y; return [C, S, -S, C, W / 2 - C * X + S * Y, H / 2 - S * X - C * Y]; }

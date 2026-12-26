@@ -27,9 +27,9 @@ function road(p0, a0, pts, soft = .3) {
 }
 
 export class Bug extends Thing {
-  constructor(p, kind, { x = 960, y = 500, size = 420, look = 0, z = 40, num = null, colour = 0, as = null, shadow = 1, wing, open = 0, seed = 1, flip, clear } = {}) {
+  constructor(p, kind, { x = 960, y = 500, size = 420, look = 0, z = 40, num = null, colour = 0, as = null, shadow = 1, wing, open = 0, seed = 1, flip, clear, tails = 1 } = {}) {
     super(p, z); this.kind = kind; this.seed = seed; const s = kind === 'promise' ? -90 : 0; this.k = new Track(size / 1000); this.tone = new Track(colour); this.touch = [0, 0]; this.shade = shadow; this.clear = clear ?? (p.pics.line ? 0 : 9); this.num = num && (typeof num === 'string' ? { text: num } : num); this.fixed = flip;
-    for (const [n, v] of Object.entries({ opened: open, wing: wing ?? 1, legs: 1, body: 1, solid: 0, out: 1, under: 0, feel: 0, twitching: 0, alt: 0, tail: 1, lean: 0, spread: 0, bend: 0 })) this[n] = new Track(v); this.acts = [];
+    for (const [n, v] of Object.entries({ opened: open, wing: wing ?? 1, legs: 1, body: 1, solid: 0, out: 1, under: 0, feel: 0, twitching: 0, alt: 0, tail: tails, lean: 0, spread: 0, bend: 0 })) this[n] = new Track(v); this.acts = [];
     if (as) this.hideAs(as); else this.way = new Way(x, y, (look + s) * RAD);
   }
   at(t) { return this.p.s.at(t); }
@@ -102,7 +102,7 @@ export class Bug extends Thing {
   onHouse(g, t, q, a, flip) { g.save(); g.translate(q.x, q.y - q.alt * 26); g.rotate(a); g.scale(q.k, q.k * flip); g.translate(420, 0); for (const w of this.words_) { const u = w.q.at(t); if (u <= 0) continue; const [x, y, say, r = 0] = w.at, W = 620, dy = 26 * ((x + 480) / 520) ** 2 - 12; if (w.word === 'Kofi' && w.old) brush(g, [[x - W * .52, y + dy + 14], [x, y + dy - 8], [x + W * .52, y + dy + 6]], 250, YEL, { part: clamp(u), alpha: .8 }); else if (w.old) scrap(g, say, x, y + dy, r, { size: 98, fill: '#fbdd7a', k: .55 + .45 * u }); else scrap(g, w.word, x + (1 - u) * 260, y - (1 - u) * 620, 5 + (1 - u) * 40, { k: 1 + (1 - u) * .5 }); } g.restore(); }
   // ---- now
   state(t) {
-    const w = this.way.now(t), carry = w.r.carry; let x, y, a; if (carry) { const c = carry(t); [x, y] = c; a = (c[2] ?? 0) * RAD; } else [x, y, a] = w.r.at(w.u); const k = this.k.at(t), fly = w.r.fly && w.on, ph = fly ? (t - w.r.t0) * w.r.beat : 0; let wing = this.wing.at(t); if (fly && this.kind === 'promise') wing = .10 + .90 * Math.abs(Math.cos(ph * Math.PI)) ** .8;
+    const w = this.way.now(t), carry = w.r.carry; let x, y, a; if (carry) { const c = carry(t); [x, y] = c; a = ((c[2] ?? 0) + (UP.has(this.kind) ? -90 : 0)) * RAD; } else [x, y, a] = w.r.at(w.u); const k = this.k.at(t), fly = w.r.fly && w.on, ph = fly ? (t - w.r.t0) * w.r.beat : 0; let wing = this.wing.at(t); if (fly && this.kind === 'promise') wing = .10 + .90 * Math.abs(Math.cos(ph * Math.PI)) ** .8;
     return { x, y, a, k, D: w.D, wing, fly: fly ? ph + .001 : 0, on: w.on, opened: this.opened.at(t), legs: this.legs.at(t), body: this.body.at(t), solid: this.solid.at(t), out: this.out.at(t), under: this.under.at(t), feel: this.feel.at(t), twitch: this.twitching.at(t), alt: this.alt.at(t), tail: this.tail.at(t), lean: this.lean.at(t), bend: this.bend.at(t), tone: this.tone.at(t), spread: fly && this.kind === 'promise' ? Math.sin(ph * TAU) * .5 : 0 };
   }
   /** Where a point of its body is on the sheet: [0, 0] is its middle. */

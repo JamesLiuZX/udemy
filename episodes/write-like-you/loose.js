@@ -2,7 +2,7 @@
 import { T, C, css, clamp, lerp, step, rnd, noise, hash, sheetOf, once, asset, fillPaper, shadowOf, card } from './paper.js';
 import { lay, pencil, ink, written, typed } from './letters.js';
 import { Thing, PAGE, W, H, EASE } from './thing.js';
-import { Flat, Letter, body, cutout, rumple, gleam, thick, poly, castTurned, castAt, stampPlate } from './props.js';
+import { Flat, Letter, body, cutout, rumple, gleam, thick, poly, castTurned, castAt, stampPlate, seal, spotOf } from './props.js';
 
 /** A line of hers, cut out of a letter with scissors. The sheet is as wide as the words (or w), and what the scissors went through above and below can still be seen: around: [line above, line below]. */
 export class Strip extends Letter {
@@ -25,6 +25,7 @@ export class Flap extends Thing {
     this.I = pencil(this.L.lines.flatMap(l => l.strokes), { res: near, press: .86, weight: clamp(1.86 - (size - 60) / 460, .86, 1.8), at: [this.base.x, this.base.y], seed: this.seed }); this.B = sheet(false, false); this.F = sheet(false, true); this.R = sheet(true, false); for (const s of [this.F, this.R]) s.res = near;
     const t = this.tape = cutout(w * .32, 74, this.seed + 1, 4, 1.4); this.tp = body(w * .32, 74, near, c => { c.save(); c.clip(t.path); c.beginPath(); c.rect(-10, -10, w, 100); fillPaper(c, 'thin', 3, 1); c.restore(); c.globalCompositeOperation = 'source-atop'; c.fillStyle = 'rgba(60,70,66,.22)'; c.fillRect(-10, 35, w, 4); c.fillStyle = 'rgba(255,255,255,.4)'; c.fillRect(-10, 39, w, 3); thick(c, t, 1.6, .5, .3); }, { curl: .5 });
   }
+  rowsOf() { const { pad, size } = this.o; return this.L.lines.map(l => ({ text: l.text, x: j => l.xs[j] + pad[0] - this.w / 2, y: l.y + pad[1] - this.h / 2, size })); }
   /** Its words are written while they are read. */
   write(when, dur = 2.4) { this.base.w = 0; return this.go(when, { w: 1 }, dur, 'line'); }
   lift(when, dur = .7) { return this.go(when, { up: 1 }, dur, p => { const q = EASE.go(p); return q; }); }
@@ -45,15 +46,17 @@ export class Tag extends Flat {
   after(c) { const s = this.o.string; if (!s) return; const [x, y] = this.eye, R = rnd(this.seed + 2), P = [], Q = (a, b, d, e, n) => { for (let i = 0; i <= n; i++) { const t = i / n, v = 1 - t; P.push([v * v * a[0] + 2 * v * t * b[0] + t * t * d[0], v * v * a[1] + 2 * v * t * b[1] + t * t * d[1] + e * Math.sin(t * 9)]); } }; Q([x, y], [x + s[0] * .4, y + s[1] * 1.3 + 40], [x + s[0], y + s[1]], 3, 40); const line = (o, col, wd) => { c.strokeStyle = col; c.lineWidth = wd; c.beginPath(); P.forEach(([u, v], i) => i ? c.lineTo(u + o, v + o) : c.moveTo(u + o, v + o)); c.stroke(); }; c.lineCap = 'round'; line(6, 'rgba(5,8,6,.45)', 9); line(0, '#8d8672', 8.5); line(-1.2, '#cfc8b2', 5); c.strokeStyle = 'rgba(70,64,48,.55)'; c.lineWidth = 1.6; for (let i = 1; i < P.length; i++) { const [a, b] = P[i - 1], [d, e] = P[i]; for (const g of [.2, .7]) { const u = lerp(a, d, g), v = lerp(b, e, g); c.beginPath(); c.moveTo(u - 3.4, v - 2.6); c.lineTo(u + 3.4, v + 2.6); c.stroke(); } } }
 }
 
-/** An envelope. kind 'now': of today, white, its words printed; 'then': a hundred years old, with a stamp and a postmark, its words in ink (only hers) or none. */
+/** An envelope. kind 'now': of today, white, its words printed, and a postmark if you give it one: post: 'BOARD ROOM', date: 'FRI\n4 PM'; 'then': a hundred years old, with a stamp and a postmark (post: the ring, date: the middle), its words in ink (only what she wrote) or none. */
 export class Envelope extends Flat {
-  constructor(A, text = '', { x = PAGE.w / 2, y = PAGE.h / 2, w = 1240, h, r, kind = 'now', size = 96, near = 1, z = 2.8, post = 'BURNT FORK, WYO.' } = {}) { super(A, { x, y, r: r ?? ((hash(text) % 9) - 4) * .5, z, seed: hash(text) % 71 }); this.w = w; this.h = h ?? w * .56; this.o = { kind, size, near, post }; this.rows = String(text).split('\n'); if (text && kind === 'now') this.say(this.rows.join('\n'), -w * .30, -this.h * .06 - size * .65, size, size * 1.3, 'IBM Plex Sans', [30, 34, 40], [226, 228, 228], true); }
+  constructor(A, text = '', { x = PAGE.w / 2, y = PAGE.h / 2, w = 1240, h, r, kind = 'now', size = 96, near = 1, z = 2.8, post = kind === 'then' ? 'BURNT FORK, WYO.' : '', date = 'APR\n18' } = {}) { super(A, { x, y, r: r ?? ((hash(text) % 9) - 4) * .5, z, seed: hash(text) % 71 }); this.w = w; this.h = h ?? w * .56; this.o = { kind, size, near, post, date }; this.rows = String(text).split('\n'); this.at = [-w * .30, -this.h * .06]; if (text) this.say(this.rows.join('\n'), this.at[0], this.at[1] - size * .65, size, size * 1.3, kind === 'now' ? 'IBM Plex Sans' : 'Album Ink', kind === 'now' ? [30, 34, 40] : C.ink, [226, 228, 228], true); }
   async load() { if (this.o.kind === 'then') this.plate = await stampPlate(); }
   build() {
-    const { w, h } = this, { kind, size, near } = this.o, q = cutout(w, h, this.seed, 2.5, .5, kind === 'now' ? 6 : 3), old = kind === 'then'; this.B = body(w, h, near, c => { c.save(); c.clip(q.path); c.beginPath(); c.rect(-10, -10, w + 20, h + 20); fillPaper(c, old ? 'thin' : 'print', this.seed, 1); c.restore(); c.globalCompositeOperation = 'source-atop'; if (old) { c.fillStyle = 'rgba(214,206,182,.35)'; c.fillRect(-10, -10, w + 20, h + 20); } rumple(c, w, h, old ? .42 : .06, this.seed); gleam(c, w, h, .14, .14);
+    const { w, h } = this, { kind, size, near, post, date } = this.o, q = cutout(w, h, this.seed, 2.5, .5, kind === 'now' ? 6 : 3), old = kind === 'then'; this.B = body(w, h, near, c => { c.save(); c.clip(q.path); c.beginPath(); c.rect(-10, -10, w + 20, h + 20); fillPaper(c, old ? 'thin' : 'print', this.seed, 1); c.restore(); c.globalCompositeOperation = 'source-atop'; if (old) { c.fillStyle = 'rgba(214,206,182,.35)'; c.fillRect(-10, -10, w + 20, h + 20); } rumple(c, w, h, old ? .42 : .06, this.seed); gleam(c, w, h, .14, .14);
       const seam = (a, b, k) => { c.strokeStyle = `rgba(70,78,76,${k})`; c.lineWidth = 5; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); c.strokeStyle = `rgba(255,255,255,${k * 2})`; c.lineWidth = 2.4; c.beginPath(); c.moveTo(a[0] + 3, a[1] + 3); c.lineTo(b[0] + 3, b[1] + 3); c.stroke(); }; seam([0, 6], [w * .5, h * .56], .055); seam([w * .5, h * .56], [w, 6], .055); seam([0, h], [w * .42, h * .50], .035); seam([w, h], [w * .58, h * .50], .035);                              // the folds of the back come through
       if (!old) { c.fillStyle = '#1e2228'; c.font = `500 ${size}px "IBM Plex Sans"`; this.rows.forEach((l, i) => c.fillText(l, w * .20, h * .44 + size * .36 + i * size * 1.3)); }
       if (this.plate) { const sw = w * .17; c.save(); c.translate(w - sw * 1.3, h * .09); c.rotate(.02); c.drawImage(this.plate, 0, 0, sw, sw * 630 / 540); c.restore(); }
+      if (old && this.rows[0]) { const I = ink(lay('ink', this.rows.join('\n'), { size, jitter: .8, line: 1.3 }).lines.flatMap(l => l.strokes), { res: near, seed: this.seed }); c.drawImage(I.cv, w * .20 + I.x, h * .30 + I.y, I.w, I.h); }
+      if (post) { const R = w * (old ? .205 : .235), z = seal(post, date, this.seed); c.save(); c.translate(w * (old ? .575 : .585), h * (old ? .035 : .06)); c.rotate(-.05); c.globalAlpha = .9; c.drawImage(z, 0, 0, R * 1.75, R); c.restore(); }
       thick(c, q, 1.8, .7, .4); }, { curl: 1.5 });
   }
 }
@@ -85,6 +88,29 @@ export class Rubber extends Thing {
   paint(c, s, t) { const m = this.matrix(s), a = this.at; c.save(); c.transform(m.a, m.b, m.c, m.d, m.e, m.f); if (a === undefined || t >= a) { c.save(); c.globalCompositeOperation = 'multiply'; c.drawImage(this.cv, -this.w / 2, -this.h / 2, this.w, this.h); c.restore(); } if (a !== undefined && t < a + this.dur) { const u = t < a ? 1 - (t - a + .14) / .14 : EASE.in(clamp((t - a) / this.dur)) , k = Math.hypot(m.a, m.b) * c.getTransform().a / (m.a || 1), d = u * 420, q = 9000; c.save(); c.shadowColor = `rgba(5,8,6,${.62 * (1 - u) ** .7})`; c.shadowBlur = 8 + 90 * u * Math.abs(c.getTransform().a); c.shadowOffsetX = q; c.fillStyle = '#000'; const z = Math.abs(c.getTransform().a) || 1; c.fillRect(-this.w / 2 - q / z + d, -this.h / 2 + d * .8, this.w, this.h); c.restore(); } c.restore(); }
 }
 
+/** A postmark by itself: hit(when) as with a rubber stamp. In 1909 a postmark said the hour as well: 'FRI\\n4 PM'. w: its width with the bars. */
+export class Postmark extends Rubber {
+  constructor(A, ring_ = 'GREEN RIVER, WYO.', date = 'MAY\n24', { x = PAGE.w / 2, y = PAGE.h / 2, w = 900, r = -7, z = 5 } = {}) { super(A, date, { x, y, r, z }); this.date = date; this.ring = ring_; this.w = w; this.h = w / 1.75; }
+  build() { this.cv = seal(this.ring, this.date, this.seed); }
+}
+/** A piece of string on the page, from one point to the next: [[x, y], ...]. slack: 1 as it fell, 0 straight. write(when): it is laid down, from its beginning. tight(when): somebody pulls; it springs straight, and hums. knot: with a bow at its end (round a bundle of letters). */
+export class Cord extends Thing {
+  constructor(A, pts, { slack = 1, w = 9, z = 3.6, knot = false, round = true, color = [207, 200, 178] } = {}) { super(A, { z, slack }); this.pts = pts; this.o = { w, knot, color, cap: round ? 'round' : 'butt' }; }
+  write(when, dur = .8) { this.base.w = 0; return this.go(when, { w: 1 }, dur, 'go'); }
+  tight(when, dur = .26) { const t = this.A.t(when); this.snap = t + dur; return this.go(t, { slack: 0 }, dur, 'in'); }
+  extra(t) { const a = this.snap; return a !== undefined && t >= a && t < a + .7 ? t.toFixed(3) : ''; }
+  paint(c, s, t) {
+    const { w, knot, color, cap } = this.o, sd = this.seed, q = this.extra(t) ? t - this.snap : -1, P = []; for (let i = 0; i + 1 < this.pts.length; i++) { const [x0, y0] = this.pts[i], [x1, y1] = this.pts[i + 1], L = Math.hypot(x1 - x0, y1 - y0) || 1, nx = -(y1 - y0) / L, ny = (x1 - x0) / L, n = clamp(L / 20 | 0, 6, 160), hum = q < 0 ? 0 : Math.sin(q * 122) * 10 * Math.exp(-q * 6.5) * clamp(L / 1000); for (let j = i ? 1 : 0; j <= n; j++) { const u = j / n, b = Math.sin(u * Math.PI), d = Math.sqrt(b) * s.slack * (noise(sd + i * 5, u * L / 380) * .15 + noise(sd + i * 5 + 2, u * L / 140) * .03) * Math.min(L, 900) + b * hum, e = Math.sqrt(b) * s.slack * noise(sd + i * 5 + 3, u * L / 260) * 40; P.push([x0 + (x1 - x0) * u + nx * d + (x1 - x0) / L * e, y0 + (y1 - y0) * u + ny * d + (y1 - y0) / L * e]); } }
+    const m = Math.ceil((P.length - 1) * clamp(s.w)); if (m < 1) return; const line = Q => { const go = (o, col, wd) => { c.strokeStyle = col; c.lineWidth = wd; c.beginPath(); Q.forEach(([x, y], i) => i ? c.lineTo(x + o, y + o) : c.moveTo(x + o, y + o)); c.stroke(); }; c.lineJoin = 'round'; c.lineCap = cap; go(w * .62, 'rgba(5,8,6,.46)', w * 1.05); go(0, css(color.map(v => v * .62)), w); go(-w * .13, css(color), w * .60); c.strokeStyle = css(color.map(v => v * .42), .7); c.lineWidth = w * .17; c.beginPath(); let left = 0; for (let i = 1; i < Q.length; i++) { const [a, b] = Q[i - 1], [d, e] = Q[i], l = Math.hypot(d - a, e - b), ux = (d - a) / (l || 1), uy = (e - b) / (l || 1); for (; left < l; left += w * .95) { const x = a + ux * left, y = b + uy * left; c.moveTo(x - ux * w * .3 + uy * w * .36, y - uy * w * .3 - ux * w * .36); c.lineTo(x + ux * w * .3 - uy * w * .36, y + uy * w * .3 + ux * w * .36); } left -= l; } c.stroke(); };
+    line(P.slice(0, m + 1)); if (!knot || s.w < .99) return; const [kx, ky] = P.at(-1), bend = (a, b, d, e) => { const Q = []; for (let i = 0; i <= 26; i++) { const u = i / 26, v = 1 - u; Q.push([v ** 3 * a[0] + 3 * v * v * u * b[0] + 3 * v * u * u * d[0] + u ** 3 * e[0], v ** 3 * a[1] + 3 * v * v * u * b[1] + 3 * v * u * u * d[1] + u ** 3 * e[1]].map((g, i) => g + (i ? ky : kx))); } line(Q); }, g = w / 9; bend([0, 0], [-60 * g, 110 * g], [-190 * g, 150 * g], [-168 * g, 236 * g]); bend([0, 0], [70 * g, 90 * g], [120 * g, 170 * g], [196 * g, 178 * g]); bend([0, 0], [-250 * g, -150 * g], [-250 * g, 120 * g], [4 * g, 6 * g]); bend([0, 0], [230 * g, -190 * g], [270 * g, 80 * g], [-4 * g, 6 * g]); bend([-13 * g, -11 * g], [-2 * g, -20 * g], [14 * g, -8 * g], [13 * g, 13 * g]);
+  }
+}
+
+/** Letters that somebody has kept: n envelopes, one on the other, and string round them. x, y, w: the uppermost. tie(when): the string is laid round, pulled tight, and tied. It moves as one: b.top.take(when, 'right') takes all of it. */
+export const bundle = (A, { n = 5, x = PAGE.w / 2, y = PAGE.h / 2, w = 1900, r = -.6, tied = true, near = 1, z = 3, date, post } = {}) => {
+  const g = rnd(77), h = w * .56, low = Array.from({ length: n - 1 }, (_, i) => A.envelope('', { kind: 'then', x: x + (g() - .6) * w * .034, y: y + (g() - .2) * w * .034 + (n - 1 - i) * 3, w, r: r + (g() - .5) * 6, near, z: z - 1 })), top = A.envelope('', { kind: 'then', x, y, w, r, near, z, ...(date ? { date } : {}), ...(post ? { post } : {}) }), W_ = w * .0084; low.forEach((e, i) => e.with(top, -.1 + i * .01)); const m = top.matrix(top.base), P = (u, v) => { const p = m.transformPoint({ x: u * w, y: v * h }); return [p.x, p.y]; }, kx = -.022, ky = .038, C1 = A.cord([P(-.512, ky + .01), P(.508, ky - .012)], { slack: tied ? .10 : .4, w: W_, round: false }), C2 = A.cord([P(kx + .012, -.512), P(kx - .010, .525)], { slack: tied ? .10 : .4, w: W_, round: false }), B = A.cord([P(kx - .03, ky), P(kx + .001, ky - .001)], { slack: 0, w: W_, knot: true }); [C1, C2, B].forEach((c, i) => c.with(top, .05 + i * .01));
+  const b = { top, low, cords: [C1, C2, B], tie(when) { const t = A.t(when); C1.write(t, .45); C1.tight(t + .75, .18); C2.write(t + .3, .45); C2.tight(t + .8, .18); B.show(t + 1.15); return b; } }; return b; };
+
 // ---- tools: bake/things.py has photographed them
 const tool = async n => { const im = await asset(n + '.webp'), f = T.tools[n]; return { im, f }; };
 /** The scissors. x, y: their screw; r: the way they point (0 = to the right); open: degrees between the blades. cut(when, dx, dy) walks along a line and snips. */
@@ -109,7 +135,7 @@ export class Stub extends Thing {
   shake(when, dur = .5) { (this.hums ||= []).push([this.A.t(when), dur]); return this; }
   extra(t) { const q = this.trail, h = this.hums?.find(([a, d]) => t >= a && t < a + d); return q && t >= q.t - .4 && t < q.t + q.dur ? t.toFixed(3) : h ? 'h' + Math.floor((t - h[0]) * 30) : ''; }
   /** Where the point of the pencil is on that mark, f = 0 to 1. */
-  spot(f) { const I = this.trail.mark.I, all = I.len.reduce((a, l) => a + l + 26, 0) - 26; let left = all * clamp(f); for (let i = 0; i < I.strokes.length; i++) { const P = I.strokes[i], L = I.len[i]; if (left > L + 26 && i < I.strokes.length - 1) { left -= L + 26; continue; } let l = Math.min(left, L); for (let j = 3; j < P.length; j += 3) { const d = Math.hypot(P[j] - P[j - 3], P[j + 1] - P[j - 2]); if (l <= d) { const k = l / (d || 1); return [lerp(P[j - 3], P[j], k), lerp(P[j - 2], P[j + 1], k)]; } l -= d; } return [P.at(-3), P.at(-2)]; } }
+  spot(f) { return spotOf(this.trail.mark, f); }
   state(t) {
     const s = super.state(t), q = this.trail, h = this.hums?.find(([a, d]) => t >= a && t < a + d);
     if (q?.mark.I && t > q.t - .4) { const end = q.t + q.dur;
@@ -136,7 +162,7 @@ export class Judge extends Thing {
 }
 
 /** Many small pieces of paper with one word each (or none: ''), cut out and tipped on to the page. They lie in a heap: x, y its middle, w, h how far it reaches, heap: 0.5 spread evenly, 1 piled up in the middle. kind: 'ink' hers, 'type' the AI's, 'print' out of a book.
- *  fall(when, dur) they rain down; part(when, x, y, r) a hand clears a round place among them; to(when, i => [x, y], dur) each goes to its own place; sweep(when, dx, dy) a sleeve takes them off the page. n is exact: 780 is 780. */
+ *  fall(when, dur) they rain down; part(when, x, y, r) a hand clears a round place among them; send(when, i => [x, y], dur) each goes to its own place; sweep(when, dx, dy) a sleeve takes them off the page. n is exact: 780 is 780. */
 export class Scraps extends Thing {
   constructor(A, words, { n = 100, x = PAGE.w / 2, y = PAGE.h / 2, w = 2600, h = 1500, kind = 'ink', size = 96, near = 1, z = 2.4, seed = 5, turn = 65, heap = .6, wide } = {}) { super(A, { z, seed }); this.list = [].concat(words); this.o = { n, kind, size, near, turn, wide }; const r = rnd(seed); this.m = Math.max(this.list.length * 6, 30); this.at = Array.from({ length: n }, () => { const a = r() * 6.283, q = r() ** heap; return { x: x + Math.cos(a) * q * w / 2, y: y + Math.sin(a) * q * h / 2, v: r() * this.m | 0, d: r(), a: (r() - .5) * 2 }; }); this.acts = []; }
   build() {
@@ -147,7 +173,7 @@ export class Scraps extends Thing {
   act(when, dur, kind, o = {}) { const t = this.A.t(when); this.acts.push({ t, d: dur, kind, ...o }); this.acts.sort((a, b) => a.t - b.t); return this; }
   fall(when, dur = 2.4) { return this.act(when, dur, 'fall'); }
   part(when, x, y, r = 400, dur = .55) { return this.act(when, dur, 'part', { x, y, r }); }
-  to(when, where, dur = 2) { return this.act(when, dur, 'to', { p: this.at.map((_, i) => where(i, this.o.n)) }); }
+  send(when, where, dur = 2) { return this.act(when, dur, 'to', { p: this.at.map((_, i) => where(i, this.o.n)) }); }
   sweep(when, dx = 3600, dy = -200, dur = .8) { return this.act(when, dur, 'sweep', { x: dx, y: dy, far: Math.hypot(dx, dy) }); }
   extra(t) { let k = ''; for (const a of this.acts) k += t < a.t ? '0' : t < a.t + a.d + .02 ? t.toFixed(3) : '1'; return k; }
   paint(c, s, t) {

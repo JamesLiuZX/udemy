@@ -966,5 +966,640 @@
   "kind": "kitchen",
   "use": "a cork comes out, or a pin goes into one: a small soft pop",
   "source": "freesound 381399 by BeeProductive (CC0)"
+ },
+ "punch": {
+  "files": [
+   "punch-1",
+   "punch-2",
+   "punch-3",
+   "punch-4"
+  ],
+  "gain": -4.0,
+  "peak": 0.058,
+  "send": 0.06,
+  "kind": "form",
+  "use": "a conductor's ticket punch bites through card; the bite lands at t, the jaws spring open a tenth of a second later",
+  "source": "freesound 81265 by ra_gun (CC0) + freesound 426820 by StarTowerStudio (CC0) + freesound 426824 by StarTowerStudio (CC0) + freesound 426823 by StarTowerStudio (CC0) + freesound 426827 by StarTowerStudio (CC0)"
+ },
+ "chad": {
+  "files": [
+   "chad-1",
+   "chad-2",
+   "chad-3"
+  ],
+  "gain": -20.1,
+  "peak": 0.012,
+  "send": 0.04,
+  "kind": "form",
+  "use": "the dots of card out of the punch fall on paper, a few tiny specks; t is the first one",
+  "source": "freesound 378286 by 13GPanska_Langerova_Lucie (CC0)"
+ },
+ "pen-click": {
+  "files": [
+   "pen-click-1",
+   "pen-click-2",
+   "pen-click-3",
+   "pen-click-4"
+  ],
+  "gain": -7.6,
+  "peak": 0.1493,
+  "send": 0.05,
+  "kind": "form",
+  "use": "a ballpoint is clicked; the louder half lands at t, the softer one a tenth of a second before it",
+  "source": "freesound 392153 by vsipereck (CC0)"
+ },
+ "biro": {
+  "files": [
+   "biro-1",
+   "biro-2",
+   "biro-3",
+   "biro-4"
+  ],
+  "gain": -19.2,
+  "peak": 0.1495,
+  "send": 0.05,
+  "kind": "form",
+  "use": "a ballpoint writes a word or two on a pad; t is the first stroke",
+  "source": "freesound 392153 by vsipereck (CC0)"
+ },
+ "staple": {
+  "files": [
+   "staple-1",
+   "staple-2",
+   "staple-3"
+  ],
+  "gain": -4.9,
+  "peak": 0.081,
+  "send": 0.07,
+  "kind": "form",
+  "use": "a desk stapler: the arm goes down, and the staple is through the paper at t",
+  "source": "freesound 320456 by Kukensius (CC0) + freesound 335754 by j1987 (CC0) + freesound 125343 by adeluc4 (CC0)"
+ },
+ "perforation": {
+  "files": [
+   "perforation-1",
+   "perforation-2",
+   "perforation-3"
+  ],
+  "gain": -15.3,
+  "peak": 0.0326,
+  "send": 0.06,
+  "kind": "form",
+  "use": "a strip is torn off along its holes, tooth by tooth; t is when it starts, it takes a good half second",
+  "source": "freesound 336499 by Threlkeld (CC0)"
+ },
+ "carbon": {
+  "files": [
+   "carbon-1",
+   "carbon-2",
+   "carbon-3"
+  ],
+  "gain": -13.9,
+  "peak": 0.1255,
+  "send": 0.06,
+  "kind": "form",
+  "use": "a sheet of carbon paper is lifted off, thin and waxy; t is when it starts to lift",
+  "source": "freesound 344433 by Eipeiknip (CC0) + freesound 59878 by vibe_crc (CC0)"
+ },
+ "bus-bell": {
+  "files": [
+   "bus-bell-1",
+   "bus-bell-2"
+  ],
+  "gain": -20.7,
+  "peak": 0.0927,
+  "send": 0.16,
+  "kind": "form",
+  "use": "one pull of the cord, and the bell of an old bus rings once; t is the stroke",
+  "source": "freesound 125343 by adeluc4 (CC0) + freesound 394625 by Diego25 (CC0)"
+ },
+ "bus-door": {
+  "files": [
+   "bus-door-1",
+   "bus-door-2"
+  ],
+  "gain": -14.6,
+  "peak": 0.038,
+  "send": 0.1,
+  "kind": "form",
+  "use": "a folding bus door and its compressed air, opening or closing; t is when the air starts, the leaves come to rest a second later",
+  "source": "freesound 379368 by 13FPanska_Sychra_Petr (CC0) + freesound 379372 by 13FPanska_Sychra_Petr (CC0) + freesound 379374 by 13FPanska_Sychra_Petr (CC0)"
+ },
+ "amb-bus": {
+  "files": [
+   "amb-bus-1"
+  ],
+  "gain": -22.1,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "an old bus stands with its engine running, seen from the pavement",
+  "source": "freesound 379383 by 13FPanska_Sychra_Petr (CC0) + freesound 379379 by 13FPanska_Sychra_Petr (CC0)",
+  "loop": 13.941941941941943
+ },
+ "photo-booth": {
+  "files": [
+   "photo-booth-1",
+   "photo-booth-2"
+  ],
+  "gain": -11.0,
+  "peak": 2.3547,
+  "send": 0.08,
+  "kind": "form",
+  "use": "the machine of a photograph booth whirrs for two seconds, and the strip drops into the slot at t",
+  "source": "freesound 151800 by JamesMontour (CC0) + freesound 319154 by cmorris035 (CC0) + freesound 220959 by Islabonita (CC0)"
+ },
+ "photo-corner": {
+  "files": [
+   "photo-corner-1",
+   "photo-corner-2",
+   "photo-corner-3"
+  ],
+  "gain": -10.6,
+  "peak": 0.1227,
+  "send": 0.05,
+  "kind": "album",
+  "use": "a corner of a photograph slips under its paper corner and is pressed down; the press is at t",
+  "source": "freesound 112579 by Dredile (CC0) + freesound 204605 by pikachu09 (CC0)"
+ },
+ "album-page": {
+  "files": [
+   "album-page-1",
+   "album-page-2",
+   "album-page-3"
+  ],
+  "gain": -7.8,
+  "peak": 0.155,
+  "send": 0.09,
+  "kind": "album",
+  "use": "a heavy old page is turned over and comes to lie; t is when it lifts, it takes three quarters of a second",
+  "source": "freesound 112579 by Dredile (CC0) + freesound 215473 by JoeNovice (CC0)"
+ },
+ "tissue": {
+  "files": [
+   "tissue-1",
+   "tissue-2",
+   "tissue-3"
+  ],
+  "gain": -23.2,
+  "peak": 0.121,
+  "send": 0.06,
+  "kind": "album",
+  "use": "the thin leaf between two pages is laid over or lifted; t is when it starts",
+  "source": "freesound 378286 by 13GPanska_Langerova_Lucie (CC0) + freesound 59878 by vibe_crc (CC0)"
+ },
+ "chalk-pencil": {
+  "files": [
+   "chalk-pencil-1",
+   "chalk-pencil-2",
+   "chalk-pencil-3"
+  ],
+  "gain": -18.6,
+  "peak": 0.083,
+  "send": 0.05,
+  "kind": "album",
+  "use": "a white pencil writes one word on black paper; t is the first stroke",
+  "source": "freesound 335498 by newagesoup (CC0) + freesound 335519 by newagesoup (CC0) + freesound 335504 by newagesoup (CC0)"
+ },
+ "shutter-old": {
+  "files": [
+   "shutter-old-1",
+   "shutter-old-2",
+   "shutter-old-3"
+  ],
+  "gain": -8.4,
+  "peak": 0.0771,
+  "send": 0.09,
+  "kind": "album",
+  "use": "an old camera with a leaf shutter: a light clack and its little clockwork; t is the clack",
+  "source": "freesound 151792 by JamesMontour (CC0) + freesound 409093 by hmilleo (CC0) + freesound 409094 by hmilleo (CC0)"
+ },
+ "amb-prairie": {
+  "files": [
+   "amb-prairie-1"
+  ],
+  "gain": -24.3,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "wind in long grass on an open plain, and a lark very far away",
+  "source": "freesound 380941 by mricken1 (CC0) + freesound 424740 by Joaofmms (CC0) + freesound 411846 by SamuelGremaud (CC0) + freesound 244357 by squashy555 (CC0)",
+  "loop": 21.0
+ },
+ "train-far": {
+  "files": [
+   "train-far-1",
+   "train-far-2"
+  ],
+  "gain": -22.2,
+  "peak": 0.5608,
+  "send": 0.12,
+  "kind": "album",
+  "use": "a steam whistle a long way off across a plain, about four seconds; t is when it starts to be heard",
+  "source": "freesound 9923 by Heigh-hoo (CC0)"
+ },
+ "phone-buzz": {
+  "files": [
+   "phone-buzz-1",
+   "phone-buzz-2"
+  ],
+  "gain": -16.4,
+  "peak": 0.038,
+  "send": 0.06,
+  "kind": "album",
+  "use": "a mobile telephone of today buzzes twice on a wooden table; t is when it starts",
+  "source": "freesound 83704 by GallerShades (CC0) + freesound 118080 by ipears1 (CC0)"
+ },
+ "paper-door": {
+  "files": [
+   "paper-door-1",
+   "paper-door-2",
+   "paper-door-3"
+  ],
+  "gain": -17.1,
+  "peak": 0.057,
+  "send": 0.08,
+  "kind": "house",
+  "use": "a small door of card opens on its fold; t is when it starts, it takes half a second",
+  "source": "freesound 364734 by newagesoup (CC0) + freesound 215476 by JoeNovice (CC0) + freesound 334214 by Sethroph (CC0)"
+ },
+ "key-turn": {
+  "files": [
+   "key-turn-1",
+   "key-turn-2",
+   "key-turn-3"
+  ],
+  "gain": -7.9,
+  "peak": 0.2658,
+  "send": 0.1,
+  "kind": "house",
+  "use": "a small key turns in a small lock: two pins, then the click of the turn at t",
+  "source": "freesound 142332 by fryzu82 (CC0) + freesound 261465 by kd_jack (CC0) + freesound 181160 by l4red0 (CC0) + freesound 119077 by domrodrig (CC0)"
+ },
+ "lamp": {
+  "files": [
+   "lamp-1",
+   "lamp-2",
+   "lamp-3",
+   "lamp-4"
+  ],
+  "gain": -8.4,
+  "peak": 0.1135,
+  "send": 0.1,
+  "kind": "house",
+  "use": "a lamp with a pull chain goes on or off: the click is at t, the chain swings on for a moment",
+  "source": "freesound 249931 by hintringer (CC0) + freesound 431156 by _Stregone_ (CC0)"
+ },
+ "letterbox": {
+  "files": [
+   "letterbox-1",
+   "letterbox-2"
+  ],
+  "gain": -9.1,
+  "peak": 0.0264,
+  "send": 0.1,
+  "kind": "house",
+  "use": "a letter comes through the flap (the clap is at t) and falls on the mat half a second later",
+  "source": "freesound 319154 by cmorris035 (CC0) + freesound 136544 by jmdh (CC0) + freesound 344149 by Brokenphono (CC0)"
+ },
+ "till": {
+  "files": [
+   "till-1",
+   "till-2"
+  ],
+  "gain": -11.7,
+  "peak": 0.0282,
+  "send": 0.12,
+  "kind": "house",
+  "use": "an old cash drawer springs open: the catch at t, the drawer runs out and stops with its coins",
+  "source": "freesound 191436 by muse384 (CC0) + freesound 378272 by 13GPanska_Jirova_Tereza (CC0)"
+ },
+ "phone-old": {
+  "files": [
+   "phone-old-1",
+   "phone-old-2"
+  ],
+  "gain": -18.8,
+  "peak": 0.023,
+  "send": 0.12,
+  "kind": "house",
+  "use": "an old telephone with a bell rings once, the British double ring, brr-brr; t is when it starts, it takes a second",
+  "source": "freesound 332073 by meisterleise (CC0)"
+ },
+ "steps-paper": {
+  "files": [
+   "steps-paper-1",
+   "steps-paper-2",
+   "steps-paper-3"
+  ],
+  "gain": -16.7,
+  "peak": 0.068,
+  "send": 0.07,
+  "kind": "house",
+  "use": "four small steps of a figure of card on card, light and hollow; t is the first step, one every 0.2 s",
+  "source": "freesound 344433 by Eipeiknip (CC0) + freesound 319154 by cmorris035 (CC0) + freesound 215476 by JoeNovice (CC0)"
+ },
+ "bolt": {
+  "files": [
+   "bolt-1",
+   "bolt-2"
+  ],
+  "gain": -10.5,
+  "peak": 0.4163,
+  "send": 0.14,
+  "kind": "house",
+  "use": "a heavy bolt slides across and is pushed home at t",
+  "source": "freesound 386195 by ldezem (CC0) + freesound 386196 by ldezem (CC0) + freesound 334683 by Yoyodaman234 (CC0)"
+ },
+ "hoist": {
+  "files": [
+   "hoist-1",
+   "hoist-2"
+  ],
+  "gain": -11.4,
+  "peak": 0.028,
+  "send": 0.08,
+  "kind": "house",
+  "use": "a small hand crane lifts something, click by click; t is the first click, it takes 1.3 seconds",
+  "source": "freesound 399012 by Anthousai (CC0)"
+ },
+ "gull": {
+  "files": [
+   "gull-1",
+   "gull-2"
+  ],
+  "gain": -27.4,
+  "peak": 0.0473,
+  "send": 0.12,
+  "kind": "house",
+  "use": "one gull, far off over the water; t is its first call",
+  "source": "freesound 318092 by Vurca (CC0)"
+ },
+ "amb-harbour": {
+  "files": [
+   "amb-harbour-1"
+  ],
+  "gain": -19.1,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a small harbour at night: water at the wall, a rope that works, and once a round a foghorn far out",
+  "source": "freesound 275617 by Chernoby (CC0) + freesound 350755 by aerror (CC0) + freesound 100400 by vnss (CC0) + freesound 99630 by tec studios (CC0)",
+  "loop": 36.0
+ },
+ "stitch": {
+  "files": [
+   "stitch-1",
+   "stitch-2",
+   "stitch-3",
+   "stitch-4"
+  ],
+  "gain": -13.8,
+  "peak": 0.028,
+  "send": 0.05,
+  "kind": "quilt",
+  "use": "a needle goes through stretched cloth at t, and the thread follows it",
+  "source": "freesound 389805 by krnash (CC0) + freesound 381399 by BeeProductive (CC0) + freesound 223801 by secretmojo (CC0)"
+ },
+ "thread": {
+  "files": [
+   "thread-1",
+   "thread-2"
+  ],
+  "gain": -26.5,
+  "peak": 0.2095,
+  "send": 0.05,
+  "kind": "quilt",
+  "use": "a long thread is pulled through the cloth until it is tight; t is when it starts to run",
+  "source": "freesound 223801 by secretmojo (CC0)"
+ },
+ "sewing-run": {
+  "files": [
+   "sewing-run-1",
+   "sewing-run-2"
+  ],
+  "gain": -13.9,
+  "peak": 0.0302,
+  "send": 0.07,
+  "kind": "quilt",
+  "use": "an old sewing machine starts, runs for a second and a half and stops; t is the first stitch",
+  "source": "freesound 72674 by j1987 (CC0)"
+ },
+ "sewing-one": {
+  "files": [
+   "sewing-one-1",
+   "sewing-one-2",
+   "sewing-one-3"
+  ],
+  "gain": -11.9,
+  "peak": 0.047,
+  "send": 0.07,
+  "kind": "quilt",
+  "use": "one single slow stitch of the old machine, the wheel turned by hand: needle down at t, up a quarter of a second later",
+  "source": "freesound 72674 by j1987 (CC0) + freesound 412820 by blukotek (CC0) + freesound 133048 by temawas (CC0)"
+ },
+ "cloth-cut": {
+  "files": [
+   "cloth-cut-1",
+   "cloth-cut-2",
+   "cloth-cut-3"
+  ],
+  "gain": -16.3,
+  "peak": 0.3144,
+  "send": 0.07,
+  "kind": "quilt",
+  "use": "heavy scissors go through cloth, one long bite; the blades meet at t",
+  "source": "freesound 426820 by StarTowerStudio (CC0) + freesound 426827 by StarTowerStudio (CC0) + freesound 424381 by Maxyspb (CC0)"
+ },
+ "cloth-flap": {
+  "files": [
+   "cloth-flap-1",
+   "cloth-flap-2",
+   "cloth-flap-3"
+  ],
+  "gain": -13.0,
+  "peak": 0.2641,
+  "send": 0.1,
+  "kind": "quilt",
+  "use": "a quilt is shaken out once, heavy and soft; loudest at t",
+  "source": "freesound 244976 by ani_music (CC0) + freesound 280205 by memuse (CC0) + freesound 244977 by ani_music (CC0) + freesound 244979 by ani_music (CC0)"
+ },
+ "button": {
+  "files": [
+   "button-1",
+   "button-2",
+   "button-3"
+  ],
+  "gain": -9.6,
+  "peak": 0.0217,
+  "send": 0.06,
+  "kind": "quilt",
+  "use": "a button is put down on wood and settles; t is when it touches",
+  "source": "freesound 406658 by tlcolbe (CC0) + freesound 406661 by tlcolbe (CC0) + freesound 406662 by tlcolbe (CC0)"
+ },
+ "pins": {
+  "files": [
+   "pins-1",
+   "pins-2",
+   "pins-3"
+  ],
+  "gain": -15.3,
+  "peak": 0.018,
+  "send": 0.06,
+  "kind": "quilt",
+  "use": "a few pins drop into a small tin; t is the first",
+  "source": "freesound 360510 by chrillz3r (CC0) + freesound 184738 by NickMorris (CC0)"
+ },
+ "iron": {
+  "files": [
+   "iron-1",
+   "iron-2"
+  ],
+  "gain": -9.8,
+  "peak": 0.028,
+  "send": 0.09,
+  "kind": "quilt",
+  "use": "a heavy iron is put down on the board at t, and breathes out a little steam",
+  "source": "freesound 344149 by Brokenphono (CC0) + freesound 386196 by ldezem (CC0) + freesound 425046 by BEDEEN (CC0)"
+ },
+ "amb-sewing": {
+  "files": [
+   "amb-sewing-1"
+  ],
+  "gain": -22.9,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a sewing machine at work in the next room: it runs, it waits, it runs",
+  "source": "freesound 72674 by j1987 (CC0) + freesound 371244 by kintana24 (CC0)",
+  "loop": 16.0
+ },
+ "wings": {
+  "files": [
+   "wings-1",
+   "wings-2",
+   "wings-3"
+  ],
+  "gain": -13.9,
+  "peak": 0.0996,
+  "send": 0.05,
+  "kind": "guide",
+  "use": "the wings of a moth or a butterfly, close, for half a second; t is the first beat",
+  "source": "freesound 381954 by bbrocer (CC0)"
+ },
+ "buzz": {
+  "files": [
+   "buzz-1",
+   "buzz-2",
+   "buzz-3"
+  ],
+  "gain": -15.8,
+  "peak": 0.688,
+  "send": 0.07,
+  "kind": "guide",
+  "use": "a fly passes and stops; loudest at t, silent a quarter of a second later",
+  "source": "freesound 328398 by bajko (CC0) + freesound 278985 by cognito perceptu (CC0)"
+ },
+ "legs": {
+  "files": [
+   "legs-1",
+   "legs-2",
+   "legs-3"
+  ],
+  "gain": -17.4,
+  "peak": 0.013,
+  "send": 0.04,
+  "kind": "guide",
+  "use": "a beetle walks over paper on six hard feet; t is when it starts, it takes two thirds of a second",
+  "source": "freesound 378286 by 13GPanska_Langerova_Lucie (CC0) + freesound 204605 by pikachu09 (CC0) + freesound 431535 by AnnaFalzzzz (CC0)"
+ },
+ "net": {
+  "files": [
+   "net-1",
+   "net-2",
+   "net-3"
+  ],
+  "gain": -12.6,
+  "peak": 0.2,
+  "send": 0.08,
+  "kind": "guide",
+  "use": "an insect net goes through the air once; loudest at t",
+  "source": "freesound 75540 by ra_gun (CC0) + freesound 75542 by ra_gun (CC0) + freesound 75544 by ra_gun (CC0)"
+ },
+ "glass-over": {
+  "files": [
+   "glass-over-1",
+   "glass-over-2",
+   "glass-over-3"
+  ],
+  "gain": -8.3,
+  "peak": 0.0319,
+  "send": 0.08,
+  "kind": "guide",
+  "use": "a drinking glass is put upside down over something on paper; the rim touches at t",
+  "source": "freesound 378286 by 13GPanska_Langerova_Lucie (CC0) + freesound 198402 by ani_music (CC0) + freesound 32912 by ToddBradley (CC0) + freesound 377046 by 13GPanska_Kovanda_Milan (CC0)"
+ },
+ "drawer": {
+  "files": [
+   "drawer-1",
+   "drawer-2",
+   "drawer-3"
+  ],
+  "gain": -16.3,
+  "peak": 0.0434,
+  "send": 0.09,
+  "kind": "guide",
+  "use": "a flat wooden drawer for specimens is drawn out; t is when it starts to run, it takes a second",
+  "source": "freesound 364106 by Rudmer_Rotteveel (CC0) + freesound 151906 by carroll27 (CC0) + freesound 364105 by Rudmer_Rotteveel (CC0)"
+ },
+ "nib": {
+  "files": [
+   "nib-1",
+   "nib-2",
+   "nib-3"
+  ],
+  "gain": -18.9,
+  "peak": 0.1094,
+  "send": 0.05,
+  "kind": "guide",
+  "use": "a steel nib scratches one word on paper; t is the first stroke",
+  "source": "freesound 173081 by deameon1427 (CC0)"
+ },
+ "loupe": {
+  "files": [
+   "loupe-1",
+   "loupe-2",
+   "loupe-3"
+  ],
+  "gain": -9.6,
+  "peak": 0.0218,
+  "send": 0.08,
+  "kind": "guide",
+  "use": "a brass magnifier is laid on a wooden table: the rim at t, then the handle",
+  "source": "freesound 204605 by pikachu09 (CC0) + freesound 432422 by WilliamJMeyer (CC0)"
+ },
+ "amb-meadow": {
+  "files": [
+   "amb-meadow-1"
+  ],
+  "gain": -29.8,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a summer meadow at noon with crickets near and far, no wind",
+  "source": "freesound 395222 by AGC66 (CC0) + freesound 157311 by burkay (CC0)",
+  "loop": 11.49035
+ },
+ "amb-museum": {
+  "files": [
+   "amb-museum-1"
+  ],
+  "gain": -20.0,
+  "peak": 0.0,
+  "send": 0,
+  "kind": "loop",
+  "use": "a quiet hall of a museum: a tall clock, and once a round a step far away",
+  "source": "freesound 371244 by kintana24 (CC0) + freesound 323626 by Duasun (CC0) + freesound 118985 by ragamuffin (CC0)",
+  "loop": 16.0
  }
 }

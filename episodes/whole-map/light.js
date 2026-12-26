@@ -26,6 +26,8 @@ export const LIGHT = {
   dawn:   sun(2.6, 0.30, 0.16, [255, 243, 226], [150, 166, 205]),
   inside: sun(1.25, 0.86, 0.12, [250, 250, 247], [150, 162, 188]),
 };
+/** The night, with its one lamp somewhere else: [x, y of the wall, how far in front of it], or a function of the seconds, for a lamp that swings. The nearer it hangs to the wall, the larger the shadows. */
+export const lampAt = (lamp, reach = 1100, o = {}) => ({ ...LIGHT.keys, lamp, reach, ...o });
 /** Between two hours. */
 export const between = (A, B, p) => { if (p <= 0) return A; if (p >= 1) return B; const m = (a, b) => a.map((v, i) => lerp(v, b[i], p)), o = { ...B }; for (const k of ['cast', 'lit', 'dim', 'sun']) o[k] = m(A[k], B[k]); for (const k of ['soft', 'deep']) o[k] = lerp(A[k], B[k], p); if (A.lamp && !B.lamp) { o.lamp = A.lamp; o.reach = A.reach; } o.from = A; o.p = p; return o; };
 /** Where the shadow of x, y, z falls on something that stands `on` pixels in front of the wall. Third value: how much larger it is. */

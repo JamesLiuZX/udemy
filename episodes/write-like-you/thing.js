@@ -29,10 +29,17 @@ export class Thing {
   nudge(when, dx, dy, r = 0, dur = .22) { const s = this.state(this.A.t(when)); return this.go(when, { x: s.x + dx, y: s.y + dy, r: s.r + r }, dur, 'out'); }
   /** From this moment it lies higher (or lower) than before: z 0 photographs, 1 pencil, 2 letters, 3 slips, 6 the telephone. */
   raise(when, z) { (this.ups ||= []).push([this.A.t(when), z]); return this; }
-  zAt(t) { let z = this.z; if (this.ups) for (const [a, b] of this.ups) if (t >= a) z = b; return z; }
-  on(t) { return t >= this.from - 1e-9 && t < this.to; }
+  zAt(t) { if (this.host) return this.host.zAt(t) + this.above + this.z * .001; let z = this.z; if (this.ups) for (const [a, b] of this.ups) if (t >= a) z = b; return z; }
+  on(t) { return t >= this.from - 1e-9 && t < this.to && (!this.host || this.host.on(t)); }
   matrix(s) { return M().translate(s.x, s.y).rotate(s.r).scale(s.k * (1 + s.lift * .05)); }
-  key(t) { const s = this.state(t); let k = ''; for (const p in s) k += (+s[p]).toFixed(3) + ','; return k + (this.extra?.(t) ?? ''); }
+  key(t) { const s = this.state(t); let k = ''; for (const p in s) k += (+s[p]).toFixed(3) + ','; return k + (this.extra?.(t) ?? '') + (this.host ? '>' + this.host.key(t) : ''); }
+  /** It lies on something else and goes wherever that goes: a ring round a word on a slip, a line of pencil under a photograph. Call it when the other thing has its place, and all the moves that come before. above: how much higher it lies (less than 0: under it). */
+  with(o, above = .04) { this.host = o; this.above = above; this.hold = o.matrix(o.state(1e9)).inverse(); return this; }
+  carry(t) { const o = this.host, m = o.matrix(o.state(t)).multiply(this.hold), q = o.host && o.carry(t); return q ? q.multiply(m) : m; }
+  /** Where some of its words stand, [x, y, w, h] on the page: A.mark('ring', ...slip.find('so')). n: the second, the third time that they occur. They have to stand on one line. It reckons with the place where the thing lies after the moves it has been given so far. */
+  find(words, n = 1) {
+    const q = String(words).replace(/'/g, '\u2019'), W_ = /[\p{L}\p{N}\u2019]/u; let k = 0; for (const l of this.rowsOf?.() || []) { const s = l.text.replace(/'/g, '\u2019'); for (let j = s.indexOf(q); j >= 0; j = s.indexOf(q, j + 1)) { if (W_.test(q[0]) && W_.test(s[j - 1] || ' ') || W_.test(q.at(-1)) && W_.test(s[j + q.length] || ' ') || ++k < n) continue; const a = l.x(j), b = l.x(j + q.length), m = this.matrix(this.state(1e9)), p = m.transformPoint({ x: (a + b) / 2, y: l.y - l.size * .25 }), g = Math.hypot(m.a, m.b), w = (b - a) * g, h = l.size * .96 * g; return [p.x - w / 2, p.y - h / 2, w, h]; } }
+    throw new Error(`"${words}"${n > 1 ? ` (time ${n})` : ''} does not stand on one line of "${(this.rowsOf?.() || []).map(l => l.text).join(' / ').slice(0, 160)}"`); }
   load() {} build() {}
   paint() {}
   /** Words for the checker: str on the baseline-free box x, y (upper left), size = em, line = distance of lines. */

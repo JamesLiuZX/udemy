@@ -74,12 +74,13 @@ export function ticket(P, { x = 0, y = 0, w = 300, h = 176, word = 'one choice',
 /** The print function of a photocopy. body(P): what stands on it, in black and in a book face (face: OUTSIDE). */
 export const OUTSIDE = "'Newsreader'";
 export const photocopy = (body, { w, h, seed = 3 } = {}) => P => { body(P); P.art(g => {
-  const r = (i, k) => noise(i * 1.73 + k * 31.7, seed), rim = (n, f) => { let v = 0; for (let i = 0; v < n; i++) { f(v, i); v += 2.5 + r(i, 3) * 8; } };
-  // the lid stood open a little: a dark band on the right and a thin one at the top, both with a frayed rim
-  g.beginPath(); g.moveTo(w + 60, -20); rim(h + 20, (v, i) => g.lineTo(w - 11 - r(i >> 4, 1) * 9 - r(i, 2) ** 5 * 30 - (r(i >> 3, 5) > 0.8 ? r(i, 6) * 9 : 0), v)); g.lineTo(w + 60, h + 20); g.closePath(); g.fill(); g.beginPath(); g.moveTo(-20, -20); rim(w + 20, (v, i) => g.lineTo(v, 13 - v / w * 8 + r(i, 7) ** 4 * 7)); g.lineTo(w + 20, -20); g.closePath(); g.fill();
-  // dust on the glass, thick near the rim; a hair or two
-  for (let i = 0; i < 240; i++) { const q = i < 110, z = 0.7 + r(i, 11) ** 7 * (q ? 4.6 : 5.4); g.globalAlpha = 0.28 + r(i, 12) * 0.72; g.beginPath(); g.ellipse(q ? w - 18 - r(i, 8) ** 2.4 * 95 : r(i, 8) * w, r(i, 9) * h, z, z * (0.45 + 0.55 * r(i, 10)), r(i, 13) * 3, 0, 7); g.fill(); } g.globalAlpha = 0.62; g.lineWidth = 1.7; g.lineCap = 'round';
-  for (let i = 0; i < 3; i++) { const x = (0.12 + 0.76 * r(i, 14)) * w, y = (0.1 + 0.8 * r(i, 15)) * h, c = r(i, 16) * 6.3; g.beginPath(); for (let k = 0; k <= 12; k++) g.lineTo(x + Math.cos(c + k * 0.13) * k * 3.4, y + Math.sin(c + k * 0.21 * (i - 1)) * k * 3.4); g.stroke(); } g.globalAlpha = 1; }); };
+  const r = (i, k) => noise(i * 1.73 + k * 31.7, seed), slow = (v, k) => { const i = Math.floor(v), f = v - i, u = f * f * (3 - 2 * f); return r(i, k) * (1 - u) + r(i + 1, k) * u; }, wob = v => 9 + slow(v / 170, 1) * 13 + slow(v / 31, 2) * 5 + slow(v / 7, 5) * 2.4 + slow(v / 2.6, 6) * 1.4;
+  // the lid stood open a little: a dark band on the right and a thin one at the top, their rims a little frayed, with toner dragged out of them sideways
+  g.beginPath(); g.moveTo(w + 60, -20); for (let v = -4; v <= h + 24; v += 2) g.lineTo(w - wob(v), v); g.lineTo(w + 60, h + 24); g.closePath(); g.fill(); g.beginPath(); g.moveTo(-20, -20); for (let v = -4; v <= w + 24; v += 3) g.lineTo(v, 11 - v / w * 7 + slow(v / 90, 7) * 3 + slow(v / 5, 8) * 1.8); g.lineTo(w + 24, -20); g.closePath(); g.fill();
+  for (let i = 0; i * 3.1 < h; i++) if (r(i, 17) > 0.45) { const v = i * 3.1 + r(i, 18) * 3, z = 3 + r(i, 19) ** 4 * 30; g.globalAlpha = 0.45 + r(i, 20) * 0.5; g.beginPath(); g.ellipse(w - wob(v) - z * 0.42, v, z, 0.7 + r(i, 21) * 0.9, 0, 0, 7); g.fill(); }
+  // dust on the glass, thick near the rim; a hair or two. Where the words stand it is only dust: nothing there may look like a full stop or a bracket
+  for (let i = 0; i < 300; i++) { const x = i < 170 ? w - 18 - r(i, 8) ** 2.4 * 95 : r(i, 8) * w, z = 0.7 + r(i, 11) ** 7 * (x > w * 0.08 && x < w * 0.88 ? 0.9 : 4.8); g.globalAlpha = 0.28 + r(i, 12) * 0.72; g.beginPath(); g.ellipse(x, r(i, 9) * h, z, z * (0.45 + 0.55 * r(i, 10)), r(i, 13) * 3, 0, 7); g.fill(); } g.globalAlpha = 0.62; g.lineWidth = 1.7; g.lineCap = 'round';
+  for (let i = 0; i < 3; i++) { const x = (i ? 0.90 + 0.04 * r(i, 14) : 0.03 + 0.03 * r(i, 14)) * w, y = (0.16 + 0.74 * r(i, 15)) * h, c = r(i, 16) * 6.3; g.beginPath(); for (let k = 0; k <= 12; k++) g.lineTo(x + Math.cos(c + k * 0.13) * k * 3.4, y + Math.sin(c + k * 0.21 * (i - 1)) * k * 3.4); g.stroke(); } g.globalAlpha = 1; }); };
 export const TONER = { paper: 'toner', ink: [30, 31, 34], wear: 1.7, off: [0, 0] };
 
 // ------------------------------------------------------------------ Kelderby: a town built from the parts of a form

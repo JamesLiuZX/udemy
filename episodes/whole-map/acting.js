@@ -12,3 +12,7 @@ export const idle = (t, a = 1) => a * (floor(t * 12) % 2 ? 0.6 : -0.6);
 export const sway = (t, t0 = 0, a = 9, seed = 0) => { const e = t - t0; return e < 0 ? 0 : a * Math.exp(-0.7 * e) * sin(e * 4.6 + seed); };
 /** While one of these words is spoken the mouth moves: 0 or 1, changing with the words. who: only that voice. */
 export const mouth = (s, t, who) => { const i = s.words.findIndex(w => t >= w.s - 0.04 && t < w.e + 0.02 && (!who || w.who === who || w.speaker === who || w.voice === who)); return i < 0 ? 0 : (floor(t * 12) + i) % 2; };
+/** A soft start and a soft end, for 0 to 1. */
+export const ss = p => { p = max(0, min(1, p)); return p * p * (3 - 2 * p); };
+/** 0 before a, 1 after a + d, soft in between. */
+export const ramp = (t, a, d = 0.4) => ss((t - a) / d);

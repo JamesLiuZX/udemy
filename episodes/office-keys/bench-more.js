@@ -1,8 +1,9 @@
 // More things of the paper house, one still a thing: what the script asks for besides the style frames. node studio/tools/stills.mjs episodes/office-keys --scenes bench-more.js --sheet
-import { NIGHT, POST, SEVEN, admiral, ask, bets, blanket, cutword, heap, bolt, calendar, caretaker, chest, coin, counter, crake, desk, diary, envelope, folds, fronts, glass, glowing, ground, hands, hangs, harbour, hour, house, iron, jobcard, label, notebook, nights, paperhouse, passes, patients, piece, rack, roll, room, ropewalk, rule, says, scale, sheet, spike, switches, tally, theatre, thing, tray, wall, washing, windows } from './world.js';
+import { NIGHT, POST, SEVEN, admiral, ask, bets, blanket, cutword, heap, bolt, calendar, caretaker, chest, coin, counter, crake, desk, diary, envelope, folds, fronts, glass, glowing, ground, hands, hangs, harbour, hour, house, iron, jobcard, label, notebook, nights, paperhouse, passes, patients, piece, rack, receiver, roll, room, ropewalk, rule, says, scale, sheet, spike, switches, tally, theatre, thing, tray, wall, washing, windows } from './world.js';
 
 const ALL = ['book', 'phone', 'ward', 'post', 'till', 'files'];
 export default paperhouse({ scenes: {
+  phone(s) { const T = theatre(s, 'phone', { hour: 'dawn' }); room(T, 'phone'); T.lamp('phone', 0); receiver(T, 1); crake(T, { x: 1560, y: 950, k: .82, depth: .6 }).turns('head', 3, 1); },
   bets(s) { const T = theatre(s, 'house'); ground(T, 'night'); bets(T).out(0, 0, '0 of 50').out(2, 0, '0 of 50').out(3, 0, '0 of 50').out(4, 0, '0 of 50').out(1, 0, '1 of 50').counts(5, '14 of 50', 0); },
   four(s) { const T = theatre(s, 'house'); harbour(T, { lighthouse: null, moon: [1690, 120], clouds: [] }); fronts(T, [{ name: 'NO RULES', jobs: 7.9, harm: 14, door: 'ajar', left: 6 }, { name: 'A PAGE', jobs: 8, label: '8.0', rules: 8, left: 6 }, { name: 'ONE LINE', jobs: 4.3, rules: 1, left: 9.7 }, { name: 'LOCKS', jobs: 4, label: '4.0', door: 'locked', left: 9.4 }]); },
   heap(s) { const T = theatre(s, 'post'); room(T, 'post'); T.lamp('post', 0); rule(T, 'post', 'ASK ME BEFORE YOU PAY', 0); heap(T, { n: 120, at: 1, dur: 4.7, top: 700, depth: -.3 }); },

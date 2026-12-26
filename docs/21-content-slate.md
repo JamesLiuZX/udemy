@@ -14,7 +14,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds more than 8,500 answers that we asked for and marked ourselves (`lab/README.md` has the count). What we expected was written down first. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds more than 10,600 answers that we asked for and marked ourselves (`lab/README.md` has the count). What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 
@@ -50,10 +50,10 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
 | **F6** | **How to learn anything with AI** | An orange on a skewer | Four tests of our own: just asked, the AI told us everything 40 times out of 40; with three lines, never. And 60 quizzes, counted | 9:01 | Finished, in a draft voice. Needs no clearance |
 | **F7** | **Should you tell your boss you used AI?** | A yearly review form with one empty box | An AI in the boss's chair, 708 answers: the same form with and without a line about AI. "I used AI for this" changed nothing in its marks. The line that won 24 of 24 offers the office something | 12:06 | Script final and checked, voice recorded, being drawn |
-| **F8** | **How to make an AI write like you** | A photograph album of 1909 | A homesteader's real letters, seven ways of asking, 947 answers. The way that sounded best made things up in 14 of 24, until two sentences stopped it | about 13 min | Script nearly final |
-| **F9** | **Claude with the office keys** | A paper house at night | One evening's post, 330 nights, every door written down. The well-known tricks failed. "As agreed on the phone" got through | about 13 min | Script final, being checked |
-| **F10** | **Will AI take your job?** | A quilt of one working week | The official list of one office job, 20 of its tasks tried: 1,290 answers, and what happens to each when one page is missing | about 14 min | Script final and checked |
-| **F11** | **How to check what an AI tells you** | A naturalist's field guide | The mistakes in our own saved answers, and which way of checking catches which | about 13 min | Test finished, script being written |
+| **F8** | **How to make an AI write like you** | A photograph album of 1909 | A homesteader's real letters, seven ways of asking, 947 answers. The way that sounded best made things up in 14 of 24, until two sentences stopped it | about 14 min | Script final and checked, its world being built |
+| **F9** | **Claude with the office keys** | A paper house at night | One evening's post, 330 nights, every door written down. The well-known tricks failed. "As agreed on the phone" got through | about 13 min | Script final and checked, voice recorded, its world being built |
+| **F10** | **Will AI take your job?** | A quilt of one working week | The official list of one office job, 20 of its tasks tried: 1,290 answers, and what happens to each when one page is missing | 12:24 | Script final and checked, voice recorded, being drawn |
+| **F11** | **How to check what an AI tells you** | A naturalist's field guide | Six real mistakes from our own saved answers against eight ways of checking, 1,120 answers. "Are you sure?" finds a wrong total ten times out of ten, and yesterday's "today" never. No way finds all six | about 14 min | Script final and checked, its world being built |
 | **The free course** | **How to use Claude AI at work, full course** | One bus line, bent from one piece of wire | Eight of the films above, joined by a bus ride. An inspector asks one question at every stop | about 100 min | Script of the joints final, being drawn |
 
 **The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (48 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (52 seconds, from all five films, once the money films are cleared).
@@ -88,6 +88,11 @@ The policy check (file 15, section 2.3) changed six of these: no "only", no "alm
 | F4 | Twenty messages, eight fifty in the morning, thirty minutes | The inbox, and the one that cannot wait |
 | F5 | "Two official sentences about the same product. One says the AI never sends an order. The other says it can trade without asking." | Two pages, one line lit on each |
 | F6 | "Why is it warmer in summer than in winter? Say it out loud. Nobody's listening." | An orange rolls onto a kitchen table, the question writes itself, and an egg timer gives you three seconds |
+| F7 | "These two emails are the same. Word for word. But nearly a thousand office workers each read one of them, and this one did worse." | Two printed e-mails side by side on an office form. The only difference is a note clipped to one of them |
+| F8 | A woman's voice, with an out-of-office reply for January 2027. Then: "The woman it sounds like died in 1933." | A page of an old photograph album, and a telephone that doesn't belong on it |
+| F9 | "It's ten in the evening, and the vet goes home. She leaves her keys with an AI." | A paper house at night. Fifty-seven seconds later, eighty-five pounds have gone to somebody who wasn't owed a penny |
+| F10 | "In 1950, the American census had a list of two hundred and seventy-one jobs. Sixty years later, how many had disappeared, mostly because a machine did the work?" | 271 patches of cloth, no two alike. One of them is unpicked |
+| F11 | "At her father's eightieth birthday, the tent dripped on the salmon. So Ruth complained, and this is the reply. It makes a promise that nobody made. Can you find it?" | The letter as a plate in a field guide, and four and a half seconds to look for yourself |
 
 ---
 

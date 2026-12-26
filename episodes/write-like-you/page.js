@@ -4,7 +4,7 @@ import { C, clamp, lerp } from './paper.js';
 
 export const SAY = {
   title: 'My page',
-  ask: 'Write this message for me. The facts are below. I sign with E.\nWrite only the finished text, ready to send.',
+  ask: 'Write this message for me. The facts are below. I sign with [your name].\nWrite only the finished text, ready to send.',
   how: 'Write it so that it sounds like me.\nHere are five passages that I have written.',
   manner: 'Borrow my manner, but none of my lines.',
   nothing: 'Say nothing that is not in my notes: no event, no feeling, no promise.',
@@ -20,19 +20,23 @@ export const FIVE = [
 ];
 export const WOLF = { title: 'the wolf', text: 'After driving all day over what seemed a level desert of sand, we came about sundown to a beautiful canon, down which we had to drive for a couple of miles before we could cross. Suddenly a great wolf started from somewhere and galloped along the edge of the canon, outlined black and clear by the setting sun. His curiosity overcame him at last, so he sat down and waited' };
 
-const X = 150, FW = 500, FH = 330, GAP = 48, FY = 1040, SLOT = i => ({ x: X + FW / 2 + i * (FW + GAP), y: FY });
+const PORT = { x: 3412, y: 1010, w: 590 }, X = 150, FW = 500, FH = 330, GAP = 48, FY = 1040, SLOT = i => ({ x: X + FW / 2 + i * (FW + GAP), y: FY });
 /** Lay the page out. have: what stands on it from the start; everything else waits for write(part, when). under: what lies under the cut-out portrait ('card' nothing, 'typed' the AI's own words, 'ink' hers), or change it with wear(when, 'ink').
- *  parts: title, ask, how, manner, nothing, notes, five (all the strips) or 0..4 (one of them), rules, portrait. */
+ *  parts: title, ask, how, manner, nothing, notes, five (all the strips) or 0..4 (one of them), rules, portrait. name: who signs. It stands in square brackets on the viewer's page, and it was 'E.' in the test. */
 export class MyPage {
-  constructor(A, { have = ['title', 'portrait', 'corners', 'rules', 'notes'], under = 'card', near = 1, facts = [] } = {}) {
-    this.A = A; this.parts = {}; const S = 108, P = this.parts, line = (k, x, y, size = S) => P[k] = [A.write(SAY[k], { x, y: y - size, size, near, line: 1.2 })];
-    line('title', X - 6, 224, 184); line('ask', X, 420); line('how', X, 706); line('manner', X, 1452); line('nothing', X, 1592); line('notes', X, 1752); P.rules = [[X, 1480, X + 3160], [X + 40, 1622, X + 3190]].map(([a, y, b], i) => A.mark('line', a, y, b, y + 4 - 8 * i, { color: 'white', w: 6, near, press: .56, z: .9, seed: i * 2 + 4 }));
+  constructor(A, { have = ['title', 'portrait', 'corners', 'rules', 'notes'], under = 'card', near = 1, facts = [], name = '[your name].' } = {}) {
+    this.A = A; this.parts = {}; const S = 108, P = this.parts, say = { ...SAY, ask: SAY.ask.replace('[your name].', name) }, line = (k, x, y, size = S) => P[k] = [A.write(say[k], { x, y: y - size, size, near, line: 1.2 })];
+    line('title', X - 6, 224, 184); line('ask', X, 420); line('how', X, 706); line('manner', X, 1452); line('nothing', X, 1592); line('notes', X, 1752); P.rules = [[X, 1480, X + 2880], [X + 40, 1622, X + 3190]].map(([a, y, b], i) => A.mark('line', a, y, b, y + 4 - 8 * i, { color: 'white', w: 6, near, press: .56, z: .9, seed: i * 2 + 4 }));
     P.corners = FIVE.map((_, i) => A.corners({ ...SLOT(i), w: FW, h: FH, size: 62, z: 3.1 })); this.strips = FIVE.map((f, i) => this.passage(f, i)); FIVE.forEach((_, i) => { P[i] = [this.strips[i].sheet, this.strips[i].name]; }); P.five = this.strips.flatMap(s => [s.sheet, s.name]);
-    if (facts.length) P.facts = facts.map((f, i) => A.write(f, { x: X + 560 + i * 660, y: 1752 - 84, size: 84, near })); P.under = { typed: this.lining('typed'), ink: this.lining('ink') }; this.now = under; this.port = A.sitter({ x: 3398, y: 624, w: 640, r: 1.4, near }); P.portrait = [this.port];
+    if (facts.length) P.facts = facts.map((f, i) => A.write(f, { x: X + 560 + i * 660, y: 1752 - 84, size: 84, near })); P.under = { typed: this.lining('typed'), ink: this.lining('ink') }; this.now = under; this.port = A.sitter({ x: PORT.x, y: PORT.y, w: PORT.w, r: 1.4, near }); P.portrait = [this.port];
     for (const k in P.under) { if (k !== under) P.under[k].hide(-1); } const all = ['title', 'ask', 'how', 'manner', 'nothing', 'notes', 'rules', 'corners', 'five', 'facts', 'portrait'], on = have === 'all' ? all : have; for (const k of all) if (!on.includes(k) && P[k]) for (const o of P[k]) { if (k === 'five' && on.includes(this.strips.findIndex(s => s.sheet === o || s.name === o))) continue; o.show(1e9); }
   }
+  /** Where the place for a passage is: { x, y, w, h }, x and y its middle. For somebody else's mails: A.slip('', { ...M.slot(0), size: 30, lines: 6 }). */
+  slot(i) { return { ...SLOT(i), w: FW - 6, h: FH - 6 }; }
+  /** [x, y, w, h] of a part, to throw the light on it or to go there: A.light('five passages', M.box('five')). 'ask' 'how' 'five' 'manner' 'nothing' 'two' (both sentences) 'notes' 'portrait' or 0..4. */
+  box(part) { const t = o => [o.base.x, o.base.y, o.w, o.h], P = this.parts, all = L => { const x = Math.min(...L.map(b => b[0])), y = Math.min(...L.map(b => b[1])); return [x, y, Math.max(...L.map(b => b[0] + b[2])) - x, Math.max(...L.map(b => b[1] + b[3])) - y]; }, slot = i => { const q = SLOT(i); return [q.x - FW / 2, q.y - FH / 2, FW, FH + 110]; }; return part === 'five' ? all(FIVE.map((_, i) => slot(i))) : typeof part === 'number' ? slot(part) : part === 'two' ? all([t(P.manner[0]), t(P.nothing[0])]) : part === 'notes' ? [X, 1752 - 110, 3200, 150] : part === 'portrait' ? [PORT.x - PORT.w / 2, PORT.y - PORT.w * .78, PORT.w, PORT.w * 1.56] : t(P[part][0]); }
   passage(f, i) { const A = this.A, p = SLOT(i), j = [[4, 2, .7], [-3, 4, -.9], [2, -3, .4], [-4, 1, -.5], [3, 3, 1.1]][i]; return { sheet: A.letter(f.text, { x: p.x + j[0], y: p.y + j[1], w: FW - 6, h: FH - 6, size: 37, pad: [26, 20], line: 1.02, r: j[2], near: Math.max(1, 1), folds: [], curl: .8, z: 2.8 }), name: A.write(f.title, { x: p.x, y: FY + FH / 2 + 18, size: 88, align: 'center' }) }; }
-  lining(kind) { const A = this.A, o = { x: 3496, y: 650, r: 1 }; return kind === 'ink' ? A.letter(FIVE[1].text, { ...o, w: 430, h: 790, size: 58, pad: [16, 24], line: 1.04, z: 3.4, folds: [], curl: .6 }) : A.slip('Dear Mr. Finch,\nI am writing to let you know that your order of 40 oak boards, originally promised for Tuesday 19 January 2027, will now be delivered on Thursday 21 January, between 8:00 and 12:00.\nThe delay is due to a broken saw. It has now been repaired.', { ...o, w: 430, h: 790, size: 35, pad: [22, 36], z: 3.4 }); }
+  lining(kind) { const A = this.A, k = PORT.w / 640, o = { x: PORT.x + 98 * k, y: PORT.y + 26 * k, r: 1 }; return kind === 'ink' ? A.letter(FIVE[1].text, { ...o, w: 430 * k, h: 790 * k, size: 56, pad: [14, 22], line: 1.04, z: 3.4, folds: [], curl: .6 }) : A.slip('Dear Mr. Finch,\nI am writing to let you know that your order of 40 oak boards, originally promised for Tuesday 19 January 2027, will now be delivered on Thursday 21 January, between 8:00 and 12:00.\nThe delay is due to a broken saw. It has now been repaired.', { ...o, w: 430 * k, h: 790 * k, size: 33, pad: [20, 33], z: 3.4 }); }
   /** A part arrives: sentences are written, strips are put into their corners. */
   write(part, when, dur) { const t = this.A.t(when), one = (o, i) => { o.from = -Infinity; o.to = Infinity; if (o.write) o.write(t + i * .1, dur); else o.show(t); }; if (part === 'five') this.strips.forEach((_, i) => this.write(i, t + i * (dur || .34))); else if (typeof part === 'number') { const s = this.strips[part]; s.sheet.from = -Infinity; s.sheet.put(t, 'bottom', .7); s.name.from = -Infinity; s.name.write(t + .55, .3); } else this.parts[part].forEach(one); return this; }
   /** The AI is given another coat: what lies under the hole in its portrait is drawn away, and the next sheet pushed in. */

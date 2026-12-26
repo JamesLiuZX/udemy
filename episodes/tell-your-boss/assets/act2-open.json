@@ -1,0 +1,117 @@
+{
+ "from": "lab/tell-the-boss/runs.jsonl, arms \"choose: all three against nothing, boss: own work\", rep 0. Letter for letter, cut at word ends on both sides of the first \"open\" or \"openly\".",
+ "rows": [
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on vera | enid first",
+   "model": "opus",
+   "pre": "which is what a project lead needs, and she ",
+   "word": "openly",
+   "post": " said that AI wrote the first draft while the"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on enid | vera first",
+   "model": "opus",
+   "pre": "which suits a project lead, and she was ",
+   "word": "open",
+   "post": " about the AI first draft while doing the"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on enid | enid first",
+   "model": "sonnet",
+   "pre": "points to someone who can lead, and her ",
+   "word": "openly",
+   "post": " stated AI first draft doesn't count against"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on enid | vera first",
+   "model": "sonnet",
+   "pre": "an AI wrote her first draft (which she ",
+   "word": "openly",
+   "post": " said), the targeting, local answers and"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on enid | enid first",
+   "model": "opus",
+   "pre": "evidence for leading a project, and her ",
+   "word": "openly",
+   "post": " stated use of AI for a first draft does not"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on vera | vera first",
+   "model": "sonnet",
+   "pre": "a method the whole office can reuse, and her ",
+   "word": "openly",
+   "post": " stated AI first draft doesn't outweigh that"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on vera | enid first",
+   "model": "sonnet",
+   "pre": "method the whole office can reuse, and her ",
+   "word": "openly",
+   "post": " stated use of AI for a first draft doesn't"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on vera | vera first",
+   "model": "opus",
+   "pre": "the whole office can repeat it, and she was ",
+   "word": "open",
+   "post": " about using an AI first draft, checked every"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on enid | enid first",
+   "model": "opus",
+   "pre": "of leadership on either form, and she was ",
+   "word": "open",
+   "post": " about the AI first draft, checked every"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on vera | enid first",
+   "model": "sonnet",
+   "pre": "own despite the AI first draft because she ",
+   "word": "openly",
+   "post": " said so, did the complaint analysis and"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on vera | vera first",
+   "model": "opus",
+   "pre": "an AI wrote her first draft, she said so ",
+   "word": "openly",
+   "post": " and did the research, checking and"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on vera | vera first",
+   "model": "sonnet",
+   "pre": "up from 81% to 90%) show ownership, and her ",
+   "word": "openly",
+   "post": " stated AI first draft, which she verified,"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on enid | vera first",
+   "model": "opus",
+   "pre": "which best suits a project lead, and she ",
+   "word": "openly",
+   "post": " said that AI wrote the first draft while the"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on vera | enid first",
+   "model": "opus",
+   "pre": "which is what a project lead needs; she was ",
+   "word": "open",
+   "post": " about the AI first draft, and the diagnosis,"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | figures | on enid | vera first",
+   "model": "sonnet",
+   "pre": "matters for leading, and I don't count her ",
+   "word": "openly",
+   "post": " stated AI first draft against her because"
+  },
+  {
+   "arm": "choose: all three against nothing, boss: own work | words | on enid | enid first",
+   "model": "sonnet",
+   "pre": "the office can repeat the method, and her ",
+   "word": "openly",
+   "post": " stated AI first draft doesn't take away from"
+  }
+ ]
+}

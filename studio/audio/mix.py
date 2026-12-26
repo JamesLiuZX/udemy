@@ -105,25 +105,30 @@ def voice_chain(v, cfg):
 
 # ------------------------------------------------------------------ music
 class Bed:
-    """A folder of stems with the same length, plus bed.json: bpm, loop [start, end], sections {name: seconds}."""
+    """A folder of stems with the same length, plus bed.json: bpm, loop [start, end], sections {name: seconds}. Some beds also have
+    cues {name: seconds}, single moments to land on, and ends [seconds], if they can come to a close in more than one place."""
     def __init__(self, name):
         d = HERE / "music" / name
         if not d.exists(): raise SystemExit(f"no music bed '{name}' in {d.parent}. Build beds with: python studio/audio/music.py")
         self.meta = json.loads((d / "bed.json").read_text()); self.stems = {s: read(find(d, s)) for s in self.meta["stems"]}
         self.len = min(len(x) for x in self.stems.values())
 
-    def lay(self, stem, start, n, loops=None):
+    def over(self, t):
+        """The sample where the music is over for somebody who passes second t: the next closing mark, or the end of the file."""
+        return next((e for e in (int(x * SR) for x in self.meta.get("ends", [])) if int(t * SR) < e < self.len), self.len)
+
+    def lay(self, stem, start, n, loops=None, last=None):
         """n samples of one stem from bed time `start`, looping on the bar line with a short crossfade.
-        loops: how many times to go round before playing on through the ending; None goes round for ever."""
+        loops: how many times to go round before playing on through the ending; None goes round for ever. last: where the ending is over."""
         x = self.stems[stem][: self.len]; a, b = (int(t * SR) for t in self.meta.get("loop", [0, self.len / SR])); b = min(b, self.len)
         out = np.zeros((n, 2), np.float32); pos, src, xf = 0, int(start * SR), int(0.03 * SR)
-        first = True
+        first, last = True, last or self.len
         while pos < n:
-            take = min((self.len if loops == 0 else b) - src, n - pos)
+            take = min((last if loops == 0 else b) - src, n - pos)
             if take <= 0:
                 if loops == 0: break                 # the ending has played: silence from here
                 src = a; continue
-            seg = x[src: src + take + xf].copy()
+            seg = x[src: min(src + take + xf, last) if loops == 0 else src + take + xf].copy()
             if not first: k = min(xf, len(seg)); seg[:k] *= np.linspace(0, 1, k)[:, None] ** 0.5
             if len(seg) > take: k = len(seg) - take; seg[take:] *= np.linspace(1, 0, k)[:, None] ** 0.5
             m = min(len(seg), n - pos); out[pos: pos + m] += seg[:m]; pos += take; src = a; first = False
@@ -150,10 +155,13 @@ def music_bus(events, n, voice):
         fade_out = (stop or (plays[k + 1] if k + 1 < len(plays) else {})).get("fade", 1.2)
         t1 = min(n / SR, end + fade_out); L = int((t1 - t0) * SR)
         if L <= 0: continue
-        start = m.get("sections", {}).get(e.get("section") or "", 0.0); lo, hi = m.get("loop", [0, bed.len / SR]); loops = 0 if start >= hi else None
+        name = e.get("section") or ""; start = m.get("sections", {}).get(name.rstrip("*"), 0.0); lo, hi = m.get("loop", [0, bed.len / SR])
+        if name.endswith("*"):                       # 'C*': this section alone goes round, until the next call for music
+            lo, hi = start, min(t for t in [*m["sections"].values(), bed.len / SR] if t > start); bed.meta = m | {"loop": [lo, hi]}
+        loops, last = 0 if start >= hi else None, bed.over(start)
         if e.get("hit"):                             # choose the in-point so that a section lands exactly on a cue
-            target, bar = m["sections"][e["hit"][0]], 240.0 / m["bpm"] * m.get("beats", 4) / 4
-            start = target - (e["hit"][1] - t0); loops = 0 if target >= hi else None      # a hit on "out" goes round until then and lands on the ending
+            target = (m["sections"] | m.get("cues", {}))[e["hit"][0]]
+            start = target - (e["hit"][1] - t0); loops, last = 0 if target >= hi else None, bed.over(target)      # a hit on "out" goes round until then and lands on the ending
             while start < 0: start += hi - lo; loops = None if loops is None else loops + 1
         overall = np.full(L, float(e.get("gain", 0)), np.float32); cur = float(e.get("gain", 0))
         levels = {s: np.full(L, float((e.get("stems") or {}).get(s, 1.0)), np.float32) for s in bed.stems}
@@ -164,7 +172,7 @@ def music_bus(events, n, voice):
             if x["op"] == "stems":
                 for s, v in x["levels"].items():
                     if s in levels: ramp(L, r0, r1, levels[s][min(L - 1, int(r0 * SR))], v, levels[s])
-        mix = sum(bed.lay(s, start, L, loops) * levels[s][:, None] for s in bed.stems)
+        mix = sum(bed.lay(s, start, L, loops, last) * levels[s][:, None] for s in bed.stems)
         g = db(overall)[:, None]; fi, fo = int(e.get("fade", 0.8) * SR), int(fade_out * SR)
         env = np.ones(L, np.float32)
         if fi: env[:fi] *= np.sin(np.linspace(0, np.pi / 2, min(fi, L)))[: L]
@@ -184,6 +192,7 @@ def music_bus(events, n, voice):
 
 # ------------------------------------------------------------------ effects
 SMALL = {"marker", "swipe", "tick", "pencil", "key", "key-space", "key-enter", "data", "click", "click-soft", "scroll", "pop", "pop-low", "switch", "latch", "toggle", "count", "typewriter", "typewriter-return", "sugar", "timer", "cork"}
+SMALL |= {"chad", "pen-click", "biro", "photo-corner", "chalk-pencil", "steps-paper", "stitch", "sewing-one", "button", "legs", "nib", "wings"}      # of sfx_worlds.py
 
 
 def often(folder, given=None):

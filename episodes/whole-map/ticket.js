@@ -1,13 +1,13 @@
 // The ticket with the ring on it, the punch, and the machine at his belt that prints. Explained in the head of wire.js.
 import { clamp, lerp } from 'kit';
 import { tick, chain, put, smooth, moved, bent } from './wire.js';
-import { paper, trace, HOLE, STOPS, CARD, PRINT } from './things.js';
+import { paper, trace, bead, HOLE, STOPS, CARD, COL, PRINT } from './things.js';
 const { sin, cos, PI, max, min, abs, floor } = Math, TAU = 2 * PI;
 export const TW = 1400, TH = 640, ICON = 122, C = { x: 700, y: 318, rx: 556, ry: 212 };
 /** The middle of a stop's picture on the ticket, in the ticket's own pixels. */
 export const seat = k => { const a = PI / 2 - (STOPS.indexOf(k) + 1) / 9 * TAU; return [C.x + C.rx * cos(a), C.y + C.ry * sin(a)]; };
 const INK = 'rgba(29,35,51,.92)', TYPE = "font-family:'Archivo';font-stretch:70%;font-weight:800;text-align:center;line-height:.86;letter-spacing:-.005em";
-/** The ticket on a stage. where(t) as in paper(). holes: { ask: seconds, ... }, the moment at which each hole is there (0: from the start). words: the print in its middle. */
+/** The ticket on a stage. where(t) as in paper(). holes: { ask: seconds, ... }, the moment at which each hole is there (0: from the start). words: the print in its middle ('title': only its first line). */
 export function ticket(st, where, { holes = {}, words = true, z } = {}) {
   const T = Object.fromEntries(Object.entries(holes).map(([k, v]) => [k, v === 0 ? -1 : st.s.at(v)])), p = paper(st, TW, TH, where, {
     col: CARD, teeth: 'left right', holes: STOPS.map(k => { const [x, y] = seat(k); return { polys: HOLE[k], x: x - ICON / 2, y: y - ICON / 2, k: ICON / 100, at: T[k] ?? 1e9 }; }),
@@ -15,7 +15,7 @@ export function ticket(st, where, { holes = {}, words = true, z } = {}) {
       g.strokeStyle = INK; g.fillStyle = INK; g.lineJoin = 'round'; g.lineCap = 'round'; g.lineWidth = 6; const cl = []; g.beginPath(); for (let i = 0; i <= 200; i++) { const w = 0.028 + 0.944 * i / 200, a = PI / 2 - w * TAU, x = C.x + C.rx * cos(a), y = C.y + C.ry * sin(a), off = STOPS.some(k => { const [u, v] = seat(k); return Math.hypot(x - u, y - v) < ICON * 0.66; }); off ? cl.push(0) : cl.at(-1) ? g.lineTo(x, y) : g.moveTo(x, y); if (!off) cl.push(1); } g.stroke();
       g.lineWidth = 2.5; g.strokeRect(34, 26, TW - 68, TH - 52); g.lineWidth = 5; for (const k of STOPS) if (t < (T[k] ?? 1e9)) { const [x, y] = seat(k); g.beginPath(); trace(g, HOLE[k], x - ICON / 2, y - ICON / 2, ICON / 100); g.fillStyle = 'rgba(29,35,51,.10)'; g.fill('evenodd'); g.stroke(); }
     }, sig: t => STOPS.filter(k => t < (T[k] ?? 1e9)).length });
-  if (words) { p.text('ONCE ROUND', `left:${C.x - 400}px;top:${C.y - 82}px;width:800px;font-size:134px;${TYPE}`); p.text('EIGHT STOPS', `left:${C.x - 300}px;top:${C.y + 48}px;width:600px;font-size:56px;${TYPE};font-weight:700;letter-spacing:.06em`); } return p;
+  if (words) { p.text('ONCE ROUND', `left:${C.x - 400}px;top:${C.y - (words === 'title' ? 60 : 82)}px;width:800px;font-size:134px;${TYPE}`); if (words !== 'title') p.text('EIGHT STOPS', `left:${C.x - 300}px;top:${C.y + 48}px;width:600px;font-size:56px;${TYPE};font-weight:700;letter-spacing:.06em`); } return p;
 }
 /** What falls out when a hole is punched: at: the moment, from: [x, y] on the wall, k: its size (1 = 100 px). */
 export function chad(st, kind, at, from, k = ICON / 100, { dx = 60, dur = 1.1 } = {}) { const t0 = st.s.at(at); return paper(st, 100, 100, t => { const e = tick(t) - t0; if (e < 0 || e > dur) return { show: false }; return { x: from[0] - 50 * k + dx * e, y: from[1] - 50 * k + 260 * e * e + 40 * e, rot: 210 * e, k, z: 60 + 80 * e }; }, { col: CARD, shape: HOLE[kind] }); }
@@ -24,10 +24,34 @@ export const punch = (x, y, { rot = 38, open = 1, k = 1, z = 60 } = {}) => { con
 /** The machine at his belt: a box with a crank. x, y: the middle of its slot, on its left side. a: the crank's turn (radians). */
 export const machine = (x, y, { k = 1, a = 0, out = 700 } = {}) => put(chain('0,-96!8', '0,-150!26 220,-150!26 220,110!26 6,110!26 0,96!8', '16,60!8 200,60!8 200,-10!8', `118,-10 ${118 + 62 * cos(a)},${-10 + 62 * sin(a)}^40 ${118 + 62 * cos(a) + 12},${-10 + 62 * sin(a) + 14}@13^60 ${124},${-4}^30`, '204,8!8 226,30', `${out * 0.5},60 ${out},40`), x, y, k, { z: 30 });
 /** A strip of card that comes out of the machine to the left, one word after the other as they are spoken. x: the slot; y: its upper edge; h: how wide the card is.
- *  html: the words. cue: from which spoken phrase on (it takes one spoken word for each word of the strip), or a list of moments. until: when it is gone. size: of the letters. */
-export function strip(st, html, { x = 1560, y = 400, h = 190, size = 118, cue, times, until, rot = 0, z = 34, pad = 46, lead = 0.12, col = CARD, weight = 800, stretch = 72, wide } = {}) {
+ *  html: the words. cue: from which spoken phrase on (it takes one spoken word for each word of the strip), or a list of moments. until: when it is gone. size: of the letters. tail: how much card there is behind the last word (when it comes in from beyond the frame). */
+export function strip(st, html, { x = 1560, y = 400, h = 190, size = 118, cue, times, until, rot = 0, z = 34, pad = 46, lead = 0.12, col = CARD, weight = 800, stretch = 72, wide, tail = 0 } = {}) {
   const s = st.s, words = html.split(' '), t0 = times ? null : s.on(cue), all = s.words, i0 = times ? 0 : all.findIndex(w => w.s >= t0 - 0.02), T = times ? times.map(v => s.on(v)) : words.map((_, i) => all[min(all.length - 1, i0 + i)]?.s ?? t0 + i * 0.3), end = until == null ? 1e9 : s.at(until); let W = wide ?? 1600, edge = words.map((_, i) => W * (i + 1) / words.length);
   const p = paper(st, W, h, t => { let L = 0; for (let i = 0; i < words.length; i++) { const e = clamp((t - (T[i] - lead - 0.16)) / 0.17); if (e > 0) L = lerp(i ? edge[i - 1] : 0, i === words.length - 1 ? P.full : edge[i], e); if (spans[i]) { const v = t >= T[i] - lead - 0.02 ? 'inherit' : 'hidden'; if (spans[i]._v !== v) { spans[i]._v = v; spans[i].style.visibility = v; } } } const on = L > 1 && t < end; return { show: on, x: x - L * cos(rot * PI / 180), y: y - L * sin(rot * PI / 180), rot, z, out: [0, 0, L, h] }; }, { col, teeth: 'left' });
   const box = p.text(words.map(w => `<span>${w}</span>`).join(' '), `left:${pad}px;top:0;height:${h}px;line-height:${h * 1.02}px;white-space:nowrap;font:${weight} ${size}px/${h * 1.02}px 'Archivo';font-stretch:${stretch}%;letter-spacing:-.005em`), spans = [...box.querySelectorAll('span')], P = p; P.full = W; P.T = T;
-  s.after(() => { edge = spans.map(e => pad + e.offsetLeft + e.offsetWidth + size * 0.12); P.full = wide ?? edge.at(-1) + pad; }); return p;
+  s.after(() => { edge = spans.map(e => pad + e.offsetLeft + e.offsetWidth + size * 0.12); P.full = wide ?? edge.at(-1) + pad + tail; }); return p;
+}
+/** A card with a sentence in one to three lines ('|' starts a new one). The words are printed as they are spoken: cue, the phrase with which the sentence begins (one spoken word for each printed one), or times, a cue for every word. It comes in from a side, just before.
+ *  x, y: its upper left corner; w, h: its size; from: 'down', 'up', 'left', 'right' or 'flat' (it is there from the start of the shot). */
+export function slip(st, html, { x = 200, y = 300, w = 720, h = 240, size = 104, line = 0.98, cue, times, until, rot = 0, z = 26, from = 'down', at, pad = 40, col = CARD, weight = 800, stretch = 72, lead = 0.1, teeth, align = 'left', holes } = {}) {
+  const s = st.s, all = s.words, words = html.replaceAll('|', ' | ').split(/\s+/), n = words.filter(v => v !== '|').length, t0 = times ? s.on(times[0]) : s.on(cue), i0 = times ? 0 : all.findIndex(v => v.s >= t0 - 0.02), T = Array.from({ length: n }, (_, i) => times ? s.on(times[min(i, times.length - 1)]) : all[min(all.length - 1, i0 + i)]?.s ?? t0 + i * 0.3), a = at == null ? T[0] - 0.42 : s.at(at), end = until == null ? 1e9 : s.at(until), far = { down: [0, 900], up: [0, -900], left: [-1500, 0], right: [1500, 0], flat: [0, 0] }[from];
+  const p = paper(st, w, h, t => { for (let i = 0; i < n; i++) { const v = t >= T[i] - lead ? 'inherit' : 'hidden', e = spans[i]; if (e && e._v !== v) { e._v = v; e.style.visibility = v; } } const e = from === 'flat' ? 1 : clamp((t - a) / 0.3), q = 1 - (1 - e) ** 3; return { show: e > 0 && t < end, x: x + far[0] * (1 - q), y: y + far[1] * (1 - q), rot: rot + 5 * (1 - q), z: z + 50 * (1 - q) }; }, { col, teeth, holes });
+  let k = 0; const box = p.text(words.map(v => v === '|' ? '<br>' : `<span>${v}</span>`).join(' '), `left:${pad}px;right:${pad}px;top:0;height:${h}px;display:flex;align-items:center;font:${weight} ${size}px/${line} 'Archivo';font-stretch:${stretch}%;letter-spacing:-.005em;text-align:${align};white-space:nowrap`); box.innerHTML = `<div style="width:100%">${box.innerHTML}</div>`; const spans = [...box.querySelectorAll('span')]; p.T = T; return p;
+}
+/** A paper by its middle: { x, y (the middle), w, h, k, rot, sx } -> what paper() wants. */
+export const middle = ({ x, y, w, h, k = 1, rot = 0, sx = 1, ...o }) => { const c = cos(rot * PI / 180) * k / 2, n = sin(rot * PI / 180) * k / 2; return { ...o, x: x - w * sx * c + h * n, y: y - w * sx * n - h * c, k, rot, sx }; };
+/** A ticket from an earlier stop, turned over at `at`: on its back stands the sign of that stop, in its colour. x, y: its middle. enter: when it slides in from below. */
+export function oldTicket(st, kind, { at, enter, x = 960, y = 470, k = 1, w = 1080, h = 500, rot = -4, z = 34, until } = {}) {
+  const t0 = st.s.at(at), a = enter == null ? -1 : st.s.at(enter), end = until == null ? 1e9 : st.s.at(until), ang = t => { const e = clamp((t - t0) / 0.5); return PI * e * e * (3 - 2 * e); };
+  return paper(st, w, h, t => { const u = enter == null ? 1 : clamp((t - a) / 0.34), q = 1 - (1 - u) ** 3, c = cos(ang(t)); return u <= 0 || t >= end ? { show: false } : middle({ x, y: y + 1000 * (1 - q), w, h, k: k * (1 + 0.06 * sin(ang(t))), rot: rot + 3 * sin(ang(t)), sx: max(0.03, abs(c)), z: z + 60 * sin(ang(t)) }); }, { col: CARD, teeth: 'left right', sig: t => +(ang(t) > PI / 2), print(g, t) {
+    g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; if (ang(t) <= PI / 2) { g.lineWidth = 3; g.strokeRect(30, 26, w - 60, h - 52); STOPS.forEach((n, i) => { const q = 1.1, X = w / 2 + (i % 4 - 1.5) * 220 - 50 * q, Y = h / 2 + (i > 3 ? 95 : -95) - 50 * q; g.beginPath(); trace(g, HOLE[n], X, Y, q); g.lineWidth = 5; g.stroke(); }); return; }
+    const q = 3.3; g.beginPath(); trace(g, HOLE[kind], w / 2 - 50 * q, h / 2 - 50 * q, q); g.fillStyle = `rgb(${COL[kind].join()})`; g.fill('evenodd'); g.lineWidth = 9; g.stroke(); } });
+}
+const NAMES = ['Ask', 'Check', 'Write', 'Learn', 'The interview', 'Tell your boss', 'Hand over', 'Your week'];
+/** The time table: yellow card to the edges, the way as one wire with its eight beads, and the names of the stops. at: when the wire comes in (null: it is there). done: how many beads have their colour. -> the wire. */
+export function timetable(a, { at = null, done = 0 } = {}) {
+  const s = a.s, t0 = at == null ? -9 : s.at(at), Y = i => 162 + (i % 4) * 208, X = i => 170 + (i / 4 | 0) * 860, card = paper(a, 2000, 1160, { x: -40, y: -40, z: 20 }, { col: CARD, print(g) { g.fillStyle = 'rgba(29,35,51,.92)'; for (let c = 0; c < 2; c++) for (let i = 1; i < 4; i++) g.fillRect(290 + c * 860, 92 + i * 208, 640, 4); } });
+  const E = NAMES.map((n, i) => card.text(n, `left:${X(i) + 120}px;top:${Y(i) - 12}px;font:800 104px/1 'Archivo';font-stretch:70%;white-space:nowrap`)); a.paint('under', (g, t) => E.forEach((e, i) => { const v = t >= t0 + 0.1 + i * 0.0834 ? 'inherit' : 'hidden'; if (e._v !== v) { e._v = v; e.style.visibility = v; } }));
+  const end = chain('172,-60^20 170,60 172,300 168,560 172,820 230,930!70^30 600,944!60 970,930!60^30 1030,820 1028,560 1032,300 1040,150!50^40 1130,70!50 1800,60!50 1850,300!60 1846,760 1846,930 1800,866!8 1846,936!8 1894,866!8 1850,930 1850,1150^40'), wr = a.wire({ front: true, z: 26 }); at == null ? wr.is(0, end) : wr.push(t0, end, 1.1, { from: 0, tip: 130 });
+  STOPS.forEach((k, i) => bead(a, k, t => t < t0 + 0.12 + i * 0.0834 ? { show: false } : { x: X(i), y: Y(i), R: 40, p: clamp(done - i), z: 40 }, { front: true })); return wr;
 }

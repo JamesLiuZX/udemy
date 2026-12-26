@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from graver import *  # noqa
 import folk
-OUT = Path(__file__).parent.parent / "assets" / "props"; TMP = Path("/tmp/claude-0/s/792398946554/scratchpad/plate/tmp")
+OUT = Path(__file__).parent.parent / "assets" / "props"; TMP = Path(__file__).parent.parent / "build/bake"      # TMP: make this folder if you want to see a preview of what was baked
 SK = (("flesh", 1.0), ("blush", .35))
 
 

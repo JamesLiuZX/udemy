@@ -1,7 +1,7 @@
 // ONE PIECE OF WIRE (header follows)
 import { clamp, lerp } from 'kit';
-import { FPS, GAUGE, PAR, HERE, LIGHT, between, fall, wall, Rod, Shade, grid, smooth, css, board } from './light.js';
-export { FPS, GAUGE, LIGHT, between, fall, smooth, css, board, grid };
+import { FPS, GAUGE, PAR, HERE, LIGHT, lampAt, between, fall, wall, Rod, Shade, grid, smooth, css, board } from './light.js';
+export { FPS, GAUGE, LIGHT, lampAt, between, fall, smooth, css, board, grid };
 const { sin, cos, atan2, hypot, PI, max, min, abs, floor, round, ceil, sqrt, tan } = Math, TAU = 2 * PI;
 export const mix = (a, b, p) => a.map((v, i) => v + (b[i] - v) * p);
 
@@ -29,7 +29,7 @@ const made = new Map();
 /** Bends the knots. rough: how uneven (1 is a hand, 0 a machine). Remembered by content, so the same drawing costs nothing the second time. */
 export function bent(kn, { rough = 1, z0 = 0 } = {}) {
   if (kn instanceof Line) return kn; const key = typeof kn === 'string' ? kn + '|' + rough + '|' + z0 : null; if (key && made.has(key)) return made.get(key);
-  const P = K(kn), n = P.length, X = [], Y = [], A = [], at = []; if (n < 2) throw new Error('a wire needs two points');
+  const P = K(kn), n = P.length, X = [], Y = [], A = [], at = []; if (n < 2) throw new Error('a wire needs two points'); for (const p of P) if (!(Math.abs(p.x + p.y) < 1e7)) throw new Error('a knot of the wire is not a number: ' + JSON.stringify(p));
   const seg = (a, b, c, d, straight) => {                                   // one stretch between two knots, 2 px apart
     const D = hypot(c.x - b.x, c.y - b.y), m = max(1, ceil(D / 2));
     if (straight) { for (let i = 1; i <= m; i++) { X.push(lerp(b.x, c.x, i / m)); Y.push(lerp(b.y, c.y, i / m)); } return; }
@@ -107,13 +107,15 @@ export function pushed(o, l, tip = 120, zone = 54) {
   let th = atan2(o.y[a] - o.y[a - 1], o.x[a] - o.x[a - 1]); for (let i = 1; i <= m; i++) { const j = min(o.n - 2, a + i - 1), t = clamp(i * st / max(1, zone)), v = atan2(o.y[j + 1] - o.y[j], o.x[j + 1] - o.x[j]), u = atan2(o.y[j] - o.y[max(0, j - 1)], o.x[j] - o.x[max(0, j - 1)]); let d = v - u; d -= TAU * round(d / TAU); th += a + i - 1 < o.n - 1 && a * st + i * st <= l ? d * (1 - t * t) : 0; const k = a + i; q.x[k] = q.x[k - 1] + cos(th) * st; q.y[k] = q.y[k - 1] + sin(th) * st; q.z[k] = o.z[min(a + i, o.n - 1)] * (1 - 0.6 * t) + 46 * smooth(0, 1, i / m) * min(1, tip / 60); }
   q.flow = o.L - l; return q;
 }
+/** A shape for Strand.is(): the wire is pushed on along it step by step. steps: [[seconds, [x, y]], ...], the place on it that the end has reached; each step takes dur. tip: how much still sticks out straight while it moves. */
+export const pushing = (shape, steps, { dur = 0.34, tip = 70, start = 0 } = {}) => { const o = bent(shape), S = steps.map(([t, q]) => [t, typeof q === 'number' ? q * o.L : near(o, q[0], q[1])]); return t => { let l = start * o.L, go = 0; for (const [a, b] of S) { const e = clamp((t - a) / dur); if (e > 0) { l = lerp(l, b, EASE.move(e)); go = e < 1 ? sin(e * PI) : 0; } } return l < 2 ? null : l > o.L - 2 && !go ? o : pushed(o, l, 8 + tip * go); }; };
 /** A wire that has been let go: it shakes and comes to rest. e: seconds since then. size: pixels. */
 export function shaken(o, e, { size = 16, waves = 3, speed = 5, calm = 3.5, from = 0, to = o.L } = {}) { if (e <= 0 || size * Math.exp(-calm * e) < 0.5) return o; const q = new Line(o.n), a = size * Math.exp(-calm * e) * cos(e * speed * TAU); q.step = o.step; q.k = o.k; q.x.set(o.x); q.y.set(o.y); q.z.set(o.z); for (let i = 0; i < o.n; i++) { const u = clamp((i * o.step - from) / max(1, to - from)); if (u > 0 && u < 1) { const v = a * sin(PI * u * waves), g = max(1, i), h = min(o.n - 1, i + 1), t = atan2(o.y[h] - o.y[g - 1], o.x[h] - o.x[g - 1]); q.x[i] -= sin(t) * v; q.y[i] += cos(t) * v; } } return q; }
 /** A wire wound round another one. */
 export function coil(o, at, turns = 3, { w = GAUGE, gap = 1.12, z = 0 } = {}) { const n = round(turns * 22), pts = []; for (let i = 0; i <= n; i++) { const a = i / 22 * TAU, l = at + i / 22 * w * gap, s = spot(o, l), r = w * 0.92; pts.push([s.x - sin(s.a) * r * cos(a), s.y + cos(s.a) * r * cos(a), s.z + z + r * sin(a)]); } const q = new Line(pts.length); pts.forEach((p, i) => { q.x[i] = p[0]; q.y[i] = p[1]; q.z[i] = p[2]; }); q.step = 2.7; return q; }
 
 // ------------------------------------------------------------------ the picture: wall, shadows, wire, paper
-export const INK = { steel: [44, 45, 51], blue: [22, 88, 196], pale: [196, 200, 208] };
+export const INK = { steel: [44, 45, 51], blue: [22, 88, 196], pale: [196, 200, 208], far: [118, 124, 140] };
 export const tick = t => max(0, floor(t * FPS + 1e-3) / FPS);
 /** An ease for things that a hand moves: off quickly, a little too far, back. */
 export const EASE = { move: p => p < 0.5 ? 2 * p * p : 1 - 2 * (1 - p) * (1 - p), out: p => 1 - (1 - p) ** 3, in: p => p * p * p, snap: p => { const q = p - 1; return 1 + 2.4 * q * q * q + 1.4 * q * q; }, line: p => p };
@@ -159,14 +161,18 @@ export function stage(s, light = 'open', { at0 = {}, clean = false } = {}) {
   st.wire = function (o) { const w = new Strand(this, o); st.strands.push(w); return w; };
   /** Another hour: at once, or over dur seconds. */
   st.light = (at, l, dur = 0) => { const t = at === -1 ? -1 : s.at(at); st.lights.push([t, t + dur, typeof l === 'string' ? LIGHT[l] : l]); return st; };
-  st.lightAt = t => { let L = st.lights[0][2]; for (const [a, b, l] of st.lights) if (t >= a - 1e-3) L = b > a && t < b ? between(L, l, smooth(0, 1, (t - a) / (b - a))) : l; return L; };
+  st.lightAt = t => { let L = st.lights[0][2]; for (const [a, b, l] of st.lights) if (t >= a - 1e-3) L = b > a && t < b ? between(L, l, smooth(0, 1, (t - a) / (b - a))) : l; if (typeof L.lamp === 'function') L = { ...L, lamp: L.lamp(tick(t)) }; return L; };
   /** The next of the twelve pictures a second: where a cut may stand. */
   st.snap = t => ceil(s.at(t) * FPS - 1e-3) / FPS;
   /** One shot, from a to b (cues or seconds; b may be left out): a hard cut to the camera `cam`, and a stage of its own. Everything made on it (wire, bead, paper, ring, shade ...) is there only while the shot lasts. light: another hour. */
-  st.shot = (a, b, { cam, light, keepCam = false } = {}) => { const A = a === 0 ? 0 : st.snap(a), E = b == null ? 1e9 : st.snap(b), o = Object.create(st); o.a = A; o.b = E; o.gate = t => t > A - 1e-3 && t < E - 1e-3; const c = { x: W / 2, y: H / 2, zoom: 1, rot: 0, ...cam }; if (!keepCam) A === 0 ? s.camSet(c) : s.camTo(c, A - 5e-4, 0); if (light) st.light(A === 0 ? -1 : A, light); return o; };
+  st.shot = (a, b, { cam, light, keepCam = false } = {}) => { const A = a === 0 ? 0 : st.snap(a), E = b == null ? 1e9 : st.snap(b), o = Object.create(st); o.a = A; o.b = E; o.gate = t => t > A - 1e-3 && t < E - 1e-3; const c = { x: W / 2, y: H / 2, zoom: 1, rot: 0, ...cam }; if (!keepCam) A === 0 ? s.camSet(c) : s.camTo(c, A - 5e-4, 0); if (light) st.light(A === 0 ? -1 : A, light);
+    /** A glide of the camera that never runs on into the next shot. */
+    o.glide = (to, at, dur = 1, ease = 'inout') => { const t = max(A + 1e-3, s.at(at)); s.camTo(to, t, max(0.05, min(dur, E - 2e-3 - t)), ease); return o; }; return o; };
   const times = (o, a, b) => ({ a: a == null ? (o.a ? o.a : -1) : a === 0 ? -1 : s.at(a), b: b == null ? o.b ?? 1e9 : s.at(b) });
   /** Shade over the whole wall except for some patches of light: patches, or patches(t) -> [[x, y], ...][] in pixels of the wall. soft: pixels. */
   st.shade = function (patches, { from, until, soft = 5, deep = 0.9 } = {}) { st.shades.push({ ...times(this, from, until), patches, soft, deep }); return this; };
+  /** The sun through a window: patches of light on the wall, the rest in a light shade. x, y: the upper left corner; its upper and lower edges run the way the shadows fall. cols, rows, bar: the panes and the wood between them. */
+  st.sunlight = function ({ x = 120, y = -120, w = 1500, h = 900, cols = 2, rows = 2, bar = 26, deep = 0.52, soft = 7, from, until, slope } = {}) { const L = st.lightAt(max(0, from == null ? this.a ?? 0 : s.at(from))), k = slope ?? clamp(L.cast[1] / (Math.abs(L.cast[0]) < 0.12 ? 0.12 * Math.sign(L.cast[0] || 1) : L.cast[0]), -0.62, 0.62), P = []; for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) { const pw = (w - bar * (cols - 1)) / cols, ph = (h - bar * (rows - 1)) / rows, a = x + i * (pw + bar), b = y + j * (ph + bar), f = X => b + (X - x) * k; P.push([[a, f(a)], [a + pw, f(a + pw)], [a + pw, f(a + pw) + ph], [a, f(a) + ph]]); } return this.shade(P, { from, until, soft, deep }); };
   /** Draw something of your own on the wall ('under', before the shadows) or over everything ('over'): fn(g, t, view, L) with the camera already in g. still: it does not move. */
   st.paint = function (where, fn, { from, until, still = false } = {}) { st[where].push({ ...times(this, from, until), fn, sig: still ? 'still' : '' }); return this; };
   st.view = () => { const c = s.cam, d = s.driftV, z = c.zoom * d.z, r = c.rot * PI / 180; return { x: c.x + d.x, y: c.y + d.y, z, c: cos(r) * z, s: sin(r) * z }; };
@@ -177,10 +183,10 @@ export function stage(s, light = 'open', { at0 = {}, clean = false } = {}) {
   const kept = {}, keep = (n, key, fn) => { const c = kept[n] ??= { c: board(W, H), key: null }; if (c.key !== key) { c.key = key; c.c.g.setTransform(1, 0, 0, 1, 0, 0); c.c.g.globalAlpha = 1; c.c.g.clearRect(0, 0, W, H); fn(c.c.g); } return c.c; };
   st.frame = t0 => {
     const t = tick(t0), v = st.view(), on = o => t >= o.a - 1e-3 && t < o.b - 1e-3, L = st.lightAt(t), lit = st.lights.some(([a, b]) => t >= a && t < b) ? t : '', live = o => o.filter(on), sh = live(st.shades), un = live(st.under), ov = live(st.over), pp = st.papers.filter(p => p.step(t)), bs = st.beads.map(b => b.pose(t)).filter(Boolean);
-    const base = [v.x.toFixed(2), v.y.toFixed(2), v.z.toFixed(5), v.s.toFixed(5), lit, st.lights.findLastIndex(l => t >= l[0] - 1e-3)].join(), sg = st.strands.map(w => w.sig(t)), S0 = 'w' + base + un.map(x => 'u' + x.a + (x.sig === 'still' ? '' : t)), S1 = base + sh.map(x => 's' + x.a + (typeof x.patches === 'function' ? t : '')), still = sg.map((k, i) => k.includes('@') ? '' : i + ':' + k + (typeof st.strands[i].clip === 'function' ? '@' : '')).filter(k => k && !k.endsWith('@')).join('/');
+    const base = [v.x.toFixed(2), v.y.toFixed(2), v.z.toFixed(5), v.s.toFixed(5), lit, st.lights.findLastIndex(l => t >= l[0] - 1e-3), L.lamp ? L.lamp.map(q => q.toFixed(1)) : ''].join(), sg = st.strands.map(w => w.sig(t)), S0 = 'w' + base + un.map(x => 'u' + x.a + (x.sig === 'still' ? '' : t)), S1 = base + sh.map(x => 's' + x.a + (typeof x.patches === 'function' ? t : '')), still = sg.map((k, i) => k.includes('@') ? '' : i + ':' + k + (typeof st.strands[i].clip === 'function' ? '@' : '')).filter(k => k && !k.endsWith('@')).join('/');
     const sig = [S0, S1, ...sg, ...ov.map(x => 'o' + x.a + (x.sig === 'still' ? '' : t)), ...pp.map(p => p.sig), ...bs.map(b => b.sig)].join('|'); if (sig === st.last) return; st.last = sig;
     const g = B.g, items = st.strands.map((w, i) => ({ o: w.pose(t), col: w.col, z: w.z, front: w.front, gloss: w.gloss, clip: typeof w.clip === 'function' ? w.clip(t) : w.clip, live: sg[i].includes('@') || typeof w.clip === 'function' })).filter(i => i.o), inner = items.filter(i => !i.clip), outer = [...new Set(items.filter(i => i.clip).map(i => i.clip))], SS = Shade.of(W, H), R = Rod.of(W, H), home = g => g.setTransform(1, 0, 0, 1, 0, 0), inside = (g, polys, fn) => { g.save(); cam(g, v); g.beginPath(); for (const q of polys) poly(g, q); g.clip(); home(g); fn(); g.restore(); };
-    let clip = null; for (const x of sh) clip = typeof x.patches === 'function' ? x.patches(t) : x.patches; const shadows = (g, l) => { if (!l.length) return; const M = SS.draw(l, v, L); if (clip) { g.globalAlpha = 0.4; home(g); g.drawImage(M, 0, 0, W, H); g.globalAlpha = 1; inside(g, clip, () => g.drawImage(M, 0, 0, W, H)); } else { home(g); g.drawImage(M, 0, 0, W, H); } };
+    let clip = null; for (const x of sh) clip = typeof x.patches === 'function' ? x.patches(t) : x.patches; const shadows = (g, l) => { if (!l.length) return; const M = SS.draw(l, v, L); if (clip) { g.globalAlpha = 0.26; home(g); g.drawImage(M, 0, 0, W, H); g.globalAlpha = 1; inside(g, clip, () => g.drawImage(M, 0, 0, W, H)); } else { home(g); g.drawImage(M, 0, 0, W, H); } };
     // the wall and what is painted on it
     home(g); g.globalAlpha = 1; g.drawImage(keep('wall', S0, g => {
       if (L.from) { wallpaper(g, L.from, v); wallpaper(g, { ...L, ...st.lights.findLast(l => t >= l[0] - 1e-3)[2] }, v, L.p); } else wallpaper(g, L, v);

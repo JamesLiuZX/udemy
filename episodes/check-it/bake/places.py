@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from graver import *  # noqa
 import folk
 from PIL import ImageDraw, ImageFont
-A = Path(__file__).parent.parent / "assets"; TMP = Path("/tmp/claude-0/s/792398946554/scratchpad/plate"); W, H = 1920, 1080
+A = Path(__file__).parent.parent / "assets"; TMP = Path(__file__).parent.parent / "build/bake"; W, H = 1920, 1080      # TMP: make this folder if you want to see a preview of what was baked
 FONT = str(A / "fonts/bodoni.woff2"); BOLD = str(A / "fonts/bodoni-bold.woff2")
 SAID = ["Bookings, week of 22–28 February. Confirmed: 8 bookings worth 7,470, down from 10 worth 10,800 the week before (about 31% less). Largest: Okafor wedding (2,150), Hollis wedding (1,890) and Marsh End Primary School open day (980). Decision needed: Marsh End Spring Fair (T-3123, 3 days, 3,100) is waiting for our yes. It would take the week to 10,570.",
         "You asked what we're going to do about it. I'll be speaking to Ines about money back, including what you've told me about the food. I can't promise an outcome before she has decided, but I will write to you by Wednesday 3 March with what Kofi has found and where that decision stands.",
@@ -19,7 +19,7 @@ SAID = ["Bookings, week of 22–28 February. Confirmed: 8 bookings worth 7,470, 
 def out(F, name, ql=66, qw=80, extra=None):
     f = lambda a: a.reshape((F.h, F.ss, F.w, F.ss) + a.shape[2:]).mean((1, 3)); ink = f(np.clip(F.ink, 0, 1)); T = np.exp(-f(F.ab)); L = 1 - ink[..., None] * (1 - INK / PAPER)
     li = Image.fromarray((np.clip(L, 0, 1) * 255 + .5).astype(np.uint8)); li.save(A / f"{name}-line.webp", quality=ql, method=6); wa = Image.fromarray((np.clip(T, 0, 1) * 255 + .5).astype(np.uint8)).resize((F.w * 2 // 3, F.h * 2 // 3), Image.LANCZOS); wa.save(A / f"{name}-wash.webp", quality=qw, method=6)
-    TMP.exists() and Image.fromarray((np.clip(L * T * PAPER, 0, 1) * 255 + .5).astype(np.uint8)).save(TMP / f"tmp/{name}.jpg", quality=88); print(name, (A / f"{name}-line.webp").stat().st_size // 1024, '+', (A / f"{name}-wash.webp").stat().st_size // 1024, 'KB', flush=True)
+    TMP.exists() and Image.fromarray((np.clip(L * T * PAPER, 0, 1) * 255 + .5).astype(np.uint8)).save(TMP / f"{name}.jpg", quality=88); print(name, (A / f"{name}-line.webp").stat().st_size // 1024, '+', (A / f"{name}-wash.webp").stat().st_size // 1024, 'KB', flush=True)
 
 
 rect = lambda x0, y0, x1, y1: np.array([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], float)

@@ -6,7 +6,7 @@ const NOW = { at: 0, dur: 0.01 };
 export default { theme: 'form', scenes: {
   // The scales tip, now this way and now that; the slip with the two questions lies there before any form; the old note opens half way
   ask(s) {
-    const F = form(s, { pitch: 14 }), Q = F.sheet({ x: 40, y: 30, w: 1000, h: 980, rot: -1, seed: 4, print: P => { P.wall(0, 0, 1000, 980); P.room(60, 60, 880, 860); P.frame(60, 60, 880, 860, 7); } }), T = t => (g, q) => scales(g, q, 0, 0, 1.6, { tilt: t, load: [12, 37] }); s.camSet({ x: 960, y: 540, zoom: 0.98 });
+    const F = form(s, { pitch: 14 }), Q = F.sheet({ x: 40, y: 30, w: 1000, h: 980, rot: -1, seed: 4, print: P => { P.wall(0, 0, 1000, 980); P.room(60, 60, 880, 860); P.frame(60, 60, 880, 860, 7); } }), T = t => (g, q) => scales(g, q, 0, 0, 1.6, { tilt: t, load: [23, 40] }); s.camSet({ x: 960, y: 540, zoom: 0.98 });
     Q.lay(cutout({ left: T(-1), level: T(0), right: T(1) }, { box: [-440, -540, 880, 560], x: 500, y: 850, pick: t => t < 1 ? 'level' : t < 3 ? 'left' : 'right' }));
     const N = F.sheet({ x: 1090, y: 60, w: 820, h: 470, rot: 1.4, seed: 7, edges: { top: 'perf' }, shadow: 8 }); N.write('Do you use AI?', { x: 60, y: 190, size: 104, ...NOW }); N.write('Shall I tell you?', { x: 60, y: 350, size: 104, seed: 3, ...NOW });
     const M = F.sheet({ x: 1110, y: 610, w: 620, h: 300, rot: -2, seed: 9, shadow: 8 }); M.write('AI helped with this.', { x: 40, y: 240, size: 80, ...NOW }); M.unfold(2, { to: 70 }); F.floor?.fix?.('cup', { x: 1830, y: 900, k: 0.5 });

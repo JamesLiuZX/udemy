@@ -28,7 +28,7 @@ What comes next, in which order and why: [the slate](docs/21-content-slate.md). 
 2. **The script.** Spoken words, split into scenes. [How we write](docs/22-script-craft.md).
 3. **The voice.** The program notes when each word begins and ends.
 4. **The picture.** One function for each scene, hung on the words: `at('fifty coins')`. Drawings, charts from data, 3D, recreated apps, real screens, filmed pieces.
-5. **The sound.** 77 sounds and eight pieces of music. A check names every word that something covers.
+5. **The sound.** 127 sounds and eight pieces of music. A check names every word that something covers.
 6. **The gate.** Spelling, sources opened again, open slots, reading speed, empty frames. And one thing that no program may do: a person reads it and signs.
 
 ```bash

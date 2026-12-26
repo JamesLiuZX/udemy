@@ -24,6 +24,8 @@ pinned: |
 
   Add up every total again, turn every deadline into a real date, counted from when the message was sent, and for every job quote the words in which that person said yes. Then tell me which days, prices and promises in this nobody gave you, and whether anything is missing from what I gave you. And name three things that I should ask a person about before I use it.
 
+  It writes your letter or list again as well. Read that one, too: in our test, the new letter kept the invented day in 8 of 10.
+
   And this one on its own, before any money goes out:
 
   Which three things in this should I ask somebody about before we spend any money?

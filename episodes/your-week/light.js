@@ -19,9 +19,14 @@ export const lit = (c, k = 1) => { const q = lin(c), e = KEY.map((v, i) => v * .
 export const h2 = (x, y, s = 1) => { let h = Math.imul(x | 0, 374761393) ^ Math.imul(y | 0, 668265263) ^ Math.imul(s | 0, 1274126177); h = Math.imul(h ^ h >>> 13, 1274126177); h ^= h >>> 16; return (h >>> 0) / 4294967296; };
 export const vn = (x, y, s = 1) => { const i = Math.floor(x), j = Math.floor(y), f = x - i, g = y - j, u = f * f * (3 - 2 * f), v = g * g * (3 - 2 * g), a = h2(i, j, s), b = h2(i + 1, j, s), c = h2(i, j + 1, s), d = h2(i + 1, j + 1, s); return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v; };
 const cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
-const CACHE = new Map();
-/** Work something out once per page: once('label:Phone', () => ...). The key has to name everything the result depends on. */
-export const once = (key, f) => { if (!CACHE.has(key)) CACHE.set(key, f()); return CACHE.get(key); };
+const CACHE = new Map(); let tick = 0, news = 0;
+/** How many bytes of pictures hang on something. */
+const weigh = (v, seen, deep = 0) => { if (!v || typeof v !== 'object' || seen.has(v) || deep > 4) return 0; seen.add(v); if (ArrayBuffer.isView(v)) return v.byteLength; if (v instanceof OffscreenCanvas || v instanceof ImageBitmap) return v.width * v.height * 4; let n = 0; for (const q of v instanceof Map ? v.values() : Array.isArray(v) || Object.getPrototypeOf(v) === Object.prototype ? Object.values(v) : []) n += weigh(q, seen, deep + 1); return n; };
+/** A film has forty scenes, and a page that keeps the cloth of all of them is killed for its size. So what was not used for longest is forgotten above KEEP.bytes, and made again if a scene asks for it: the same thing, it only takes a moment. */
+export const KEEP = { bytes: 200e6, now: 0 };
+const tidy = () => { const seen = new Set(), L = [...CACHE].map(([k, e]) => [k, e.t, weigh(e.v, seen)]); let sum = L.reduce((a, q) => a + q[2], 0); if (sum > KEEP.bytes) for (const [k, , n] of L.filter(q => q[2] > 2e5).sort((a, b) => a[1] - b[1])) { if (sum < KEEP.bytes * .8) break; CACHE.delete(k); sum -= n; } KEEP.now = sum; };
+/** Work something out once: once('label:Phone', () => ...). The key has to name everything the result depends on, and nothing may be kept in it that a scene must not lose. */
+export const once = (key, f) => { let e = CACHE.get(key); if (!e) { CACHE.set(key, e = { v: f(), t: 0 }); if (++news % 6 === 0) { e.t = ++tick; tidy(); } } e.t = ++tick; return e.v; };
 
 export function blur(src, w, h, sig, pass = 3) {                                      // three box blurs are as good as a Gaussian
   let a = Float32Array.from(src), b = new Float32Array(src.length); const r = Math.max(1, Math.round(sig * Math.sqrt(12 / pass + 1e-9) / 2)), n = 2 * r + 1;

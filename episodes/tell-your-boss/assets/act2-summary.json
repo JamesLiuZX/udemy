@@ -1,0 +1,10 @@
+{
+ "copied_from": "lab/tell-the-boss/runs.jsonl",
+ "test": "tell-the-boss",
+ "arm": "carry: all three | figures",
+ "run": 1,
+ "model": "haiku",
+ "day": "2026-12-26",
+ "seconds": 9.8,
+ "text": "Vera Pettifer rebuilt north district's winter timetable: nine routes, 612 departures, replacing a six-year-old version with obsolete links. Using 231 complaints and a week riding routes with drivers, she fixed missed connections. She verified every departure against depot sheets and documented the method. First eight weeks: complaints fell from 139 to 74; on-time station arrivals rose from 81% to 90%."
+}

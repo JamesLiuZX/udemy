@@ -1,5 +1,6 @@
 /* The things on her desk and in the field: labels, the ruler, the scale bar, stalks that stand for amounts, the worm that measures, a source on its herbarium sheet, the hand with the pen, the two people. world.js explains how to use them. */
-import { INK, PAPER, RED, BLUE, GREEN, YEL, SAP, OCHRE, UMBER, STRAW, clamp, lerp, smooth, TAU, RAD, rnd, Track, EASE, R3, curve, cut, cuts, trace, swell, wash, hatch, ragged } from './grave.js';
+import { INK, PAPER, RED, BLUE, GREEN, YEL, SAP, OCHRE, UMBER, STRAW, clamp, lerp, smooth, TAU, RAD, rnd, Track, EASE, R3, curve, cut, cuts, trace, swell, wash, hatch, ragged, done } from './grave.js';
+import { layer, lay } from './bugs.js';
 import { Page, Thing, Pic, Print, FACE, widthOf, script } from './page.js';
 import { Hand } from './life.js';
 import { putStamp } from './master.js';
@@ -184,6 +185,20 @@ class Eaten extends Thing {
   sig(t) { return R3(this.part.at(t)); }
   draw(g, t) { const q = this.part.at(t), { leaf, bones } = this.p.pics, j = this.j; g.save(); g.translate(this.x, this.y); g.rotate(this.rot * RAD); g.scale(this.k, this.k); g.imageSmoothingQuality = 'high'; if (q <= 0) g.drawImage(leaf, -j[2], -j[3]); else { g.drawImage(bones, -j[2], -j[3]); const n = 18, i = Math.floor(q * n), f = q * n - i, row = y => lerp(-724, -76, y / n), O = [[-200, 40]]; const y0 = row(i), y1 = row(i + 1), cx = (i % 2 ? 1 - f : f) * 340 - 170, A = [], bite = (x, y) => y + Math.sin(x / 13) * 7 + Math.sin(x / 5 + 1) * 3; for (let x = -200; x <= 200; x += 5) A.push([x, bite(x, (i % 2 ? x > cx : x < cx) ? y1 : y0)]); g.save(); g.beginPath(); trace(g, [...A, [200, 60], [-200, 60]]); g.closePath(); g.clip(); g.drawImage(leaf, -j[2], -j[3]); g.restore(); } g.restore(); }
 }
+/** The pages of a paper, as leaves side by side: n of them, each a little different, with its number under its stalk. eaten: the one that something eats (8 is the ninth): L.eaten is a p.eaten(). .at(i): { x, y, h, rot } of a leaf.
+    x, y: the foot of the first; w: from the first foot to the last; h: how high. t: when they are laid down, one after the other. Needs props: ['leaf'], and 'bones' if one is eaten. */
+class Leaves extends Thing {
+  constructor(p, n, { x = 130, y = 846, w = 1660, h = 470, eaten, nums = true, from = 1, t, each = .09, size = 44, z = 26 } = {}) { super(p, z); this.im = p.pics.leaf || p.s.fail("the leaf was not loaded: sheet(s, { props: ['leaf', 'bones'] })"); Object.assign(this, { n, x, y, w, h, nums, from, each, size, gone: eaten }); this.a = t === undefined ? -1e6 : p.s.at(t); this.end = this.a + (n - 1) * each + .34; if (eaten !== undefined) { this.eaten = new Eaten(p, { ...this.at(eaten), z: z + 1 }); this.eaten.t0 = this.a + eaten * each + .34; } }
+  at(i) { const e = i === this.gone, s = a => Math.sin(i * a + 1.3); return { x: this.x + this.w * i / Math.max(1, this.n - 1) + s(2.7) * this.h * .012, y: this.y + s(4.1) * this.h * .010, h: this.h * (e ? 1.02 : .965 + s(1.9) * .05), rot: e ? 1.5 : s(3.3) * 4.2, flip: !e && i % 3 === 1 ? -1 : 1 }; }
+  sig(t) { return R3(clamp((t - this.a) / this.each, 0, this.n + 9)); }
+  draw(g, t) {
+    const j = this.p.joints.leaf; for (let i = 0; i < this.n; i++) {
+      const u = clamp((t - this.a - i * this.each) / .34); if (!u) continue; const q = EASE.land(u), L = this.at(i), k = L.h / j[1], far = 1 - q, X = L.x + far * this.p.W * .5, Y = L.y - far * this.p.H * 1.1, put = h => { h.save(); h.translate(X, Y); h.rotate((L.rot + far * 38) * RAD); h.scale(k * L.flip, k); h.imageSmoothingQuality = 'high'; h.drawImage(this.im, -j[2], -j[3]); h.restore(); };
+      if (i !== this.gone || u < 1) { put(g); const c = [null, null, '#f1e58c', null, '#a9d3b4', null, '#f4d9a0'][(i * 5 + 2) % 7]; if (c) { const B = layer(g, [X - L.h * .5, Y - L.h * 1.1, X + L.h * .5, Y + L.h * .1], h => { put(h); h.globalCompositeOperation = 'source-in'; h.fillStyle = c; h.fillRect(X - L.h * .6, Y - L.h * 1.2, L.h * 1.2, L.h * 1.4); }); if (B) { g.save(); g.globalCompositeOperation = 'multiply'; g.globalAlpha = .62; lay(g, B); g.restore(); done(B.g); } } }
+      if (this.nums && u >= 1) { g.font = FACE.print.replace('{}', this.size); g.fillStyle = INK; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.fillText(String(this.from + i), L.x, L.y + this.size * 1.12); g.textAlign = 'left'; }
+    }
+  }
+}
 /** The sign of the AI, as large as a tree: the printer's leaf. It grows out of its stalk. */
 class Sign extends Thing {
   constructor(p, { x = 700, y = 860, w = 900, rot = 0, t, dur = 1.1, flip = 1, z = 14 } = {}) { super(p, z); Object.assign(this, { x, y, rot, flip }); this.im = p.pics.sign || p.s.fail("the sign was not loaded: sheet(s, { props: ['sign'] })"); this.k = w / this.im.width; this.part = new Track(t === undefined ? 1 : 0); if (t !== undefined) this.part.to(p.s.at(t), 1, dur, 'camera'); }
@@ -192,5 +207,5 @@ class Sign extends Thing {
 
 Object.assign(Page.prototype, {
   plate(o) { return new Furniture(this, o); }, scale(o) { return new Scale(this, o); }, ruler(o) { return new Ruler(this, o); }, stems(list, o) { return new Stems(this, list, o); }, worm(o) { return new Worm(this, o); }, tag(o) { return new Tag(this, o); }, source(o) { return new Source(this, o); }, paper(text, o) { return new Paper(this, text, o); }, roll(text, o) { return new Roll(this, text, o); }, six(o) { return new Six(this, o); },
-  prop(name, o) { return new Prop(this, name, o); }, pen(line, o) { return new Pen(this, line, o); }, person(name, o) { return new Person(this, name, o); }, eaten(o) { return new Eaten(this, o); }, sign(o) { return new Sign(this, o); },
+  prop(name, o) { return new Prop(this, name, o); }, pen(line, o) { return new Pen(this, line, o); }, person(name, o) { return new Person(this, name, o); }, eaten(o) { return new Eaten(this, o); }, leaves(n, o) { return new Leaves(this, n, o); }, sign(o) { return new Sign(this, o); },
 });

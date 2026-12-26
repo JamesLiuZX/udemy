@@ -12,7 +12,8 @@ import { Lens } from './life.js';
 let sheet = null, grip = null, joint = null; const ready = Promise.all([picture('paper.webp').then(b => { sheet = b; }), picture('props/grip.webp').then(b => { grip = b; }), fetch(new URL('assets/props/props.json', import.meta.url)).then(r => r.json()).then(j => { joint = j.grip; })]);
 /** Transitions need the sheet and their insects before the first of them runs. sheet() waits for this. */
 export const turnsReady = (kinds = []) => Promise.all([ready, loadBugs(kinds, ['m'])]);
-const top = (fx, W, H) => { const c = document.createElement('canvas'); c.width = W; c.height = H; c.style.cssText = `position:absolute;left:0;top:0;width:${W}px;height:${H}px`; fx.append(c); const g = c.getContext('2d', SOFT); g.imageSmoothingQuality = 'high'; return g; };
+let pane = null;                                                               // one pane of glass for all transitions: a new canvas for every frame would be 8 MB for the browser to clear away each time
+const top = (fx, W, H) => { if (pane?.width !== W || pane.height !== H) { pane = document.createElement('canvas'); pane.width = W; pane.height = H; pane.style.cssText = `position:absolute;left:0;top:0;width:${W}px;height:${H}px`; } fx.append(pane); const g = pane.getContext('2d', SOFT); g.reset(); g.imageSmoothingQuality = 'high'; return g; };
 const poly = P => `polygon(${P.map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(',')})`;
 
 /** The back of the sheet: paper, and engraved lines that follow the bend. A, B: the fold; away: unit vector from the fold to the free edge; wide: how far the lines go. */

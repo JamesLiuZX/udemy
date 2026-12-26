@@ -48,27 +48,33 @@ def pitch(s):
 def chord(s): return [pitch(x) for x in s.split()]
 
 
+def begins(beats, bar): return beats[bar] if isinstance(beats, list) else bar * beats
+
+
 def line(text, bar=0, vel=0.7, up=0, beats=4):
     """'A4:.5 C5 D5 E5:1.5! - | ...' -> [(beat, length, midi, velocity)], starting at a bar number.
     A length in beats holds until the next one is given, '-' rests, (F3 A3 C4) is a chord, ! is louder, ? is softer.
-    '|' checks that the bar adds up, so a slip of the pen stops the build."""
-    out, t, length = [], 0.0, 1.0
+    '|' checks that the bar adds up, so a slip of the pen stops the build. beats: how long a bar is, or the list of beats
+    on which the bars begin (song.bar), when they differ."""
+    out, t, length, start, i = [], 0.0, 1.0, begins(beats, bar), bar
     for tok in re.findall(r"\([^)]*\)[^\s|]*|\||[^\s|]+", text):
+        if tok == "|" and isinstance(beats, list):
+            i += 1; assert abs(start + t - beats[i]) < 1e-6, f"bar {i - 1 - bar} does not add up at beat {t:g} in: {text}"; continue
         if tok == "|":
             assert abs(t / beats - round(t / beats)) < 1e-6, f"bar does not add up at beat {t:g} in: {text}"; continue
         m = re.match(r"(\([^)]*\)|[A-G][#b]*-?\d|-)(?::([\d./]+))?([!?]*)$", tok)
         assert m, f"cannot read {tok!r}"
         if m[2]: a, _, b = m[2].partition("/"); length = float(a) / float(b or 1)
         v = vel * (1.25 if "!" in m[3] else 1) * (0.72 if "?" in m[3] else 1)
-        if m[1] != "-": out += [(bar * beats + t, length, p + up, min(1.0, v)) for p in chord(m[1].strip("()"))]
+        if m[1] != "-": out += [(start + t, length, p + up, min(1.0, v)) for p in chord(m[1].strip("()"))]
         t += length
     return out
 
 
-def steps(pattern, bar=0, vel=0.8, div=4, note=60, length=0.25):
+def steps(pattern, bar=0, vel=0.8, div=4, note=60, length=0.25, beats=4):
     """'X..o x..o' -> hits, one character per 1/div beat: X accent, x normal, o soft, g ghost, anything else rests."""
     level = dict(X=1.0, x=0.78, o=0.52, g=0.28)
-    return [(bar * 4 + i / div, length, note, vel * level[c]) for i, c in enumerate(pattern.replace(" ", "").replace("|", "")) if c in level]
+    return [(begins(beats, bar) + i / div, length, note, vel * level[c]) for i, c in enumerate(pattern.replace(" ", "").replace("|", "")) if c in level]
 
 
 def shift(notes, bars=0, up=0, gain=1.0): return [(b + bars * 4, d, p + up, v * gain) for b, d, p, v in notes]
@@ -234,13 +240,14 @@ def width(x, w=1.0, mono_under=160):
 
 
 _irs = {}
+ROOMS = dict(room=(0.42, 0.006, 1.2, 0.55, 0.9, 0.004, (140, 9000)), plate=(1.5, 0.022, 0.9, 0.62, 0.0, 0.003, (260, 9500)),        # seconds to -60 dB, delay, how much longer the lows and the highs last, early reflections, seconds to build up, band
+    hall=(2.7, 0.034, 1.15, 0.36, 0.35, 0.03, (190, 7000)), cloud=(5.2, 0.05, 1.1, 0.42, 0.0, 0.12, (220, 6500)))
 
 
 def space(kind):
     """Reverb impulse responses made from noise: every frequency dies at its own rate, plus a few early reflections."""
     if kind in _irs: return _irs[kind]
-    rt, pre, lo, hi, early, build, band = dict(room=(0.42, 0.006, 1.2, 0.55, 0.9, 0.004, (140, 9000)), plate=(1.5, 0.022, 0.9, 0.62, 0.0, 0.003, (260, 9500)),
-        hall=(2.7, 0.034, 1.15, 0.36, 0.35, 0.03, (190, 7000)), cloud=(5.2, 0.05, 1.1, 0.42, 0.0, 0.12, (220, 6500)))[kind]
+    rt, pre, lo, hi, early, build, band = ROOMS[kind]
     rng = np.random.default_rng(len(kind) * 7 + 1); n = int((rt * 1.25 + 0.1) * SR)
     f, t, Z = stft(rng.standard_normal((2, n)), SR, nperseg=1024)
     decay = rt * np.interp(np.log2(np.maximum(f, 30)), np.log2([60, 125, 1000, 8000, 20000]), [lo, lo, 1, hi, hi * 0.6])
@@ -415,10 +422,12 @@ def shot(name, tune=0.0, length=None, dark=None):
     play.__name__ = f"sample {name}"; return play
 
 
-def soundfont(notes, bank, program, n, sustain=()):
-    """Play [(seconds, seconds, midi, velocity 0..1)] through fluidsynth, dry. sustain: [(seconds, 0 or 127)] pedal moves."""
+def soundfont(notes, bank, program, n, sustain=(), moves=()):
+    """Play [(seconds, seconds, midi, velocity 0..1)] through fluidsynth, dry. sustain: [(seconds, 0 or 127)] pedal moves.
+    moves: [(seconds, controller, 0 to 127)] for a player who swells, or [(seconds, "tune", cents)] for one who corrects the instrument."""
     ch = 9 if bank == 128 else 0; ev = [(0, bytes([0xB0 | ch, 0, bank]))] if bank not in (0, 128) else []
     ev += [(0, bytes([0xC0 | ch, program]))] + [(t, bytes([0xB0 | ch, 64, v])) for t, v in sustain]
+    ev += [(t + 0.02, bytes([0xE0 | ch, (w := int(8192 + v * 40.96)) & 127, w >> 7]) if c == "tune" else bytes([0xB0 | ch, c, v])) for t, c, v in moves]
     for t, d, p, v in notes: k = max(1, min(127, int(round(v * 127)))); ev += [(t + 0.02, bytes([0x90 | ch, int(p), k])), (t + 0.02 + d, bytes([0x80 | ch, int(p), 0]))]
     def vlq(v):
         b = [v & 127]
@@ -437,21 +446,34 @@ def soundfont(notes, bank, program, n, sustain=()):
 
 # ================================================================== the session: clock, arrangement, faders
 class Song:
-    """One bed. `form` is 'intro:4 A:16 ...' in bars; the loop runs from A to out unless told otherwise."""
+    """One bed. `form` is 'intro:4 A:16 ...' in bars; the loop runs from A to out unless told otherwise.
+    metre: beats in a bar, or a list with the length of every bar. slower: (from beat, to beat, how much longer the last beats are).
+    ends: sections after which the bed is over, if there is more than one. holds: sections that may go round by themselves.
+    cues: {name: (section, bar in it, beat)}, single moments that a film can put on a spoken word, as it can with a section."""
 
-    def __init__(self, name, bpm, form, key, mood, seed, swing=0.5, grid=0.5, slope=-1.5, reach=3.0, mono=("bass",)):
+    def __init__(self, name, bpm, form, key, mood, seed, swing=0.5, grid=0.5, slope=-1.5, reach=3.0, mono=("bass",), metre=4, slower=None, ends=(), holds=(), cues={}):
         self.slope, self.reach = slope, reach            # master tone: target tilt per octave, most it may correct in dB
         self.mono = mono                                 # stems written as one channel
         self.name, self.bpm, self.key, self.mood, self.beat = name, bpm, key, mood, 60 / bpm
         self.at, b = {}, 0
         for part in form.split(): k, bars = part.split(":"); self.at[k] = b; b += int(bars)
-        self.bars, self.n = b, int(round(b * 4 * self.beat * SR))
+        assert isinstance(metre, int) or len(metre) == b, f"{len(metre)} bar lengths for {b} bars"
+        self.metre, self.slower, self.ends, self.holds, self.cues, self.home = metre, slower, ends, holds, cues, "studio/audio/music.py"
+        self.bar = [sum(metre[:i]) if isinstance(metre, list) else i * metre for i in range(b + 1)]        # the beat on which every bar begins
+        self.bars, self.n = b, int(round(self.late(self.bar[-1] * self.beat) * SR))
         self.seed, self.rng, self.swing, self.grid, self.stems, self.score, self.used = seed, np.random.default_rng(seed), swing, grid, {}, [], set()
 
     def sec(self, beat):
         """Beat number to seconds. Swing moves the off-beats late: 0.5 is straight, 0.667 is a full triplet."""
         pair = 2 * self.grid; k, r = divmod(beat, pair); r /= pair
-        return (k + (r * 2 * self.swing if r < 0.5 else self.swing + (r - 0.5) * 2 * (1 - self.swing))) * pair * self.beat
+        return self.late((k + (r * 2 * self.swing if r < 0.5 else self.swing + (r - 0.5) * 2 * (1 - self.swing))) * pair * self.beat)
+
+    def late(self, t):
+        """Seconds of an even clock to seconds of players who take their time at the end."""
+        if not self.slower: return t
+        a, b, k = self.slower; a, b = a * self.beat, b * self.beat; return t if t <= a else t + (k - 1) * ((t - a) ** 2 / (2 * (b - a)) if t < b else (b - a) / 2 + t - b)
+
+    def line(self, text, bar=0, vel=0.7, up=0): return line(text, bar, vel, up, self.bar if isinstance(self.metre, list) else self.metre)
 
     def human(self, notes, jitter, late, strum):
         """Notes in seconds with a player's timing: errors drift from one note to the next, chord notes land together.
@@ -481,6 +503,7 @@ class Song:
     def curve(self, moves, log=False):
         """'0:-6 4:-2 20:0' (bar:value) joined by straight lines, one value per sample. log for frequencies."""
         b, g = zip(*(map(float, m.split(":")) for m in moves.split())); x = np.arange(self.n) / SR / (4 * self.beat)
+        if self.metre != 4 or self.slower: x = np.interp(np.arange(self.n) / SR, [self.late(k * self.beat) for k in self.bar], np.arange(self.bars + 1))
         return np.exp(np.interp(x, b, np.log(g))) if log else np.interp(x, b, g)
 
     def ride(self, x, moves): return (x * amp(self.curve(moves))[:, None]).astype(np.float32)
@@ -497,7 +520,7 @@ class Song:
         out = np.zeros((self.n, 2), np.float32); inst = inst or shot("drum_splash_soft"); self.used.add(inst.__name__)
         for b in bars:
             m = int(beats * self.beat * SR); w = stereo(inst(float(hz(p)), 0.6, 0.9, self.rng)); w = np.pad(w, ((0, int(3 * SR)), (0, 0))); w = (w + wet(w, "hall") * 1.2)[:m][::-1] * (np.linspace(0, 1, m)[:, None] ** 1.6)
-            i = int(self.sec(b * 4) * SR) - m; s = max(0, -i); out[i + s: i + m] += w[s:]
+            i = int(self.sec(self.bar[b]) * SR) - m; s = max(0, -i); out[i + s: i + m] += w[s:]
         return out
 
     def add(self, stem, x, lu):
@@ -506,7 +529,7 @@ class Song:
 
     def provenance(self):
         cc0 = sorted(u[7:] for u in self.used if u.startswith("sample ")); gm = sorted(u[7:] for u in self.used if u.startswith("preset "))
-        return "Original composition, synthesised by studio/audio/music.py." + (f" MuseScore General soundfont (MIT), presets {', '.join(gm)}." if gm else "") + \
+        return f"Original composition, synthesised by {self.home}." + (f" MuseScore General soundfont (MIT), presets {', '.join(gm)}." if gm else "") + \
             (f" CC0 one-shots from sonic-pi-samples: {', '.join(cc0)}." if cc0 else "")
 
     def finish(self, folder, wav=False, quality=(("drums", 0.15), ("pad", 0.1), ("texture", 0.1))):
@@ -530,9 +553,14 @@ class Song:
             with sf.SoundFile(out / f"{s}.ogg", "w", SR, x.shape[1], format="OGG", subtype="VORBIS", compression_level=1 - dict(quality).get(s, 0.25)) as f:
                 for i in range(0, len(x), SR): f.write(x[i: i + SR])
             steady(out / f"{s}.ogg")
-        t = lambda b: round(b * 4 * self.beat, 6); order = [s for s in ("drums", "bass", "pad", "keys", "lead", "texture") if s in S]
-        (out / "bed.json").write_text(json.dumps({"bpm": self.bpm, "beats": 4, "key": self.key, "stems": order, "sections": {k: t(b) for k, b in self.at.items()},
-            "loop": [t(self.at["A"]), t(self.at["out"])], "mood": self.mood, "provenance": self.provenance()}, indent=1) + "\n")
+        t = lambda b: round(self.late(self.bar[b] * self.beat), 6); order = [s for s in ("drums", "bass", "pad", "keys", "lead", "texture") if s in S]
+        marks = [*self.at.values(), self.bars]; more = {}        # what only some beds have: bars of different length, sections that may go round alone, a second ending
+        if isinstance(self.metre, list) or self.slower: more["bars"] = [t(b) for b in range(self.bars + 1)]
+        if self.holds: more["holds"] = list(self.holds)
+        if self.cues: more["cues"] = {k: round(self.sec(self.bar[self.at[a] + b] + beat), 3) for k, (a, b, beat) in self.cues.items()}
+        if self.ends: more["ends"] = [t(marks[list(self.at).index(k) + 1]) for k in self.ends]
+        (out / "bed.json").write_text(json.dumps({"bpm": self.bpm, "beats": self.metre if isinstance(self.metre, int) else max(set(self.metre), key=self.metre.count), "key": self.key, "stems": order, "sections": {k: t(b) for k, b in self.at.items()},
+            "loop": [t(self.at["A"]), t(self.at["out"])], "mood": self.mood, "provenance": self.provenance()} | more, indent=1) + "\n")
         if wav: sf.write(out / "mix.wav", mix * g[:, None], SR, subtype="PCM_16")
         size = sum(f.stat().st_size for f in out.glob("*.ogg")) / 1e6
         print(f"{self.name:8s} {self.n / SR:6.1f}s  {self.bpm} bpm  {len(S)} stems  {size:.2f} MB  glue {20 * math.log10(glue.min()):.1f} dB", flush=True)
@@ -1070,17 +1098,20 @@ def check(folder):
         if len({len(x) for x in S.values()}) > 1: bad("stems differ in length"); continue
         mix = sum(S.values()); n = len(mix); size = sum(f.stat().st_size for f in d.iterdir()) / 1e6; total += size; marks = [*m["sections"].values(), n / SR]
         for t in marks + m["loop"]:
-            if abs(t / bar - round(t / bar)) > 1e-3: bad(f"{t} s is not on a bar line")
+            if min(abs(t - x) for x in m["bars"]) > 1e-3 if "bars" in m else abs(t / bar - round(t / bar)) > 1e-3: bad(f"{t} s is not on a bar line")
 
         lufs, tp, lev = loudness(mix), true_peak(mix), rms(mix); corr = lambda x: float(np.corrcoef(x.T)[0, 1]); wide, deep = corr(mix), corr(cut(mix, high=120, order=4)); dc = float(np.abs(mix.mean(0)).max())
         fc, l3 = thirds(mix); off = l3 - (-1.5 * np.log2(fc / 1000)); body = (fc > 80) & (fc < 8000); off = off - np.median(off[body]); voice = rms(cut(mix, 1000, 4000, 4)) - lev
         parts = "  ".join(f"{k} {loudness(mix[int(a * SR): int(b * SR)]):.1f}" for k, a, b in zip(m["sections"], marks, marks[1:]))
 
         # the loop: the half bar before A and the half bar before the loop end must sound the same. Then join the two ends as
-        # mix.py does, with a 30 ms crossfade, and compare the steepest step there with the usual bar line
+        # mix.py does, with a 30 ms crossfade, and compare the steepest step there with the usual bar line, or with the same
+        # beat when the music simply plays on: a tune that starts with a stroke isn't a fault
         a, b = (int(round(t * SR)) for t in m["loop"]); w = int(bar / 2 * SR); near = lambda i: thirds(mix[i - w: i])[1][3:24]; seam = float(np.abs(near(a) - near(b)).mean())
         k, up = 1440, np.linspace(0, 1, 1440)[:, None] ** 0.5; joined = np.concatenate([mix[b - 3 * k: b], mix[b: b + k] * up[::-1] + mix[a: a + k] * up, mix[a + k: a + 3 * k]])
-        edge = lambda x: float(np.abs(np.diff(x, axis=0)).max()); usual = float(np.median([edge(mix[i - 3 * k: i + 3 * k]) for i in range(a + int(bar * SR), b, int(bar * SR))])); step = 20 * math.log10(edge(joined) / usual)
+        lines = [int(t * SR) for t in m["bars"] if m["loop"][0] < t < m["loop"][1]] if "bars" in m else range(a + int(bar * SR), b, int(bar * SR))
+        edge = lambda x: float(np.abs(np.diff(x, axis=0)).max()); usual = max(float(np.median([edge(mix[i - 3 * k: i + 3 * k]) for i in lines])), edge(mix[a - 3 * k: a + 3 * k])); step = 20 * math.log10(edge(joined) / usual)
+        turns = [(h, float(np.abs(near(int(m["sections"][h] * SR)) - near(int(next(t for t in marks if t > m["sections"][h] + 0.01) * SR))).mean())) for h in m.get("holds", [])]        # sections that may go round alone
         # clicks: a corner in the waveform far sharper than anything around it. Drums and dust are clicks by nature, so not there
         clicks = 0
         for k, x in S.items():
@@ -1090,13 +1121,16 @@ def check(folder):
         for q in frames < -60: run = run + 1 if q else 0; quiet = max(quiet, run)
 
         print(f"{name:8s} {n / SR:5.1f} s  {size:.2f} MB  {lufs:.1f} LUFS  true peak {tp:.1f}  crest {20 * math.log10(np.abs(mix).max()) - lev:.1f}  stereo {wide:.2f}, under 120 Hz {deep:.2f}  1 to 4 kHz {voice:.1f} dB  "
-              f"off the tilt {np.abs(off[body]).mean():.1f} dB\n{'':8s} {parts}  loop seam {seam:.1f} dB, step {step:.0f} dB  clicks {clicks}  longest silence {quiet / 10:.1f} s", flush=True)
+              f"off the tilt {np.abs(off[body]).mean():.1f} dB\n{'':8s} {parts}  loop seam {seam:.1f} dB, step {step:.0f} dB  clicks {clicks}  longest silence {quiet / 10:.1f} s"
+              + (f"  seams of the sections alone {', '.join(f'{h} {v:.1f}' for h, v in turns)}" if turns else ""), flush=True)
+        for h, v in turns:
+            if v >= 4: bad(f"section {h} doesn't join its own beginning, {v:.1f} dB")
         for ok, text in ((abs(lufs - TARGET) < 0.5, f"loudness {lufs:.1f}"), (tp < -3, f"true peak {tp:.1f}"), (dc < 1e-3, f"DC {dc:.4f}"),
                          (deep > 0.9, f"bass is not mono enough, {deep:.2f}"), (wide > 0.3, f"too wide for mono, {wide:.2f}"),
                          (voice < -9, f"crowds the voice, {voice:.1f} dB between 1 and 4 kHz"), (clicks == 0, f"{clicks} clicks"),
                          (seam < 3, f"loop seam changes the sound by {seam:.1f} dB"), (step < 6, f"a step at the loop, {step:.0f} dB over the usual bar line"), (quiet < 10, "a hole in the loop")):
             if not ok: bad(text)
-    if total > 24: faults.append(f"all beds together are {total:.1f} MB, over 24")
+    if total > 3 * len(BEDS): faults.append(f"all beds together are {total:.1f} MB, over {3 * len(BEDS)}")
     print(f"{total:.1f} MB in all, {len(faults)} faults"); [print("  " + f) for f in faults]; return len(faults)
 
 
@@ -1104,6 +1138,7 @@ BEDS = dict(curious=curious, pulse=pulse, warm=warm, tension=tension, lift=lift,
 
 
 def main():
+    sys.modules["music"] = sys.modules[__name__]; sys.path.insert(0, str(HERE)); import worlds; BEDS.update(worlds.BEDS)        # five films have a bed of their own, written in worlds.py
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("beds", nargs="*", help=f"any of: {', '.join(BEDS)}"); ap.add_argument("--out", default=str(HERE / "music")); ap.add_argument("--wav", action="store_true", help="also write mix.wav, all stems together")
     ap.add_argument("--check", action="store_true", help="measure what is on disk instead of building"); a = ap.parse_args()

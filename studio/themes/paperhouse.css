@@ -26,7 +26,7 @@
 /* sheets that one reads from */
 [data-theme=paperhouse] .ph-sheet{color:#1b2b33}
 [data-theme=paperhouse] .ph-text{font:540 var(--ph,57px)/1.27 'Piazzolla';letter-spacing:-.007em;font-feature-settings:'lnum','kern'}
-[data-theme=paperhouse] .ph-text p{margin:0 0 .42em}
+[data-theme=paperhouse] .ph-text p{margin:0 0 .42em;text-wrap:pretty}
 [data-theme=paperhouse] .ph-text .head{font:800 1.02em/1.16 'Texturina';letter-spacing:0}
 [data-theme=paperhouse] .ph-text .small{font:620 .72em/1.24 'Piazzolla';color:#3b4c52}
 [data-theme=paperhouse] .ph-text b{font-weight:820}

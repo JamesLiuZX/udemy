@@ -94,6 +94,7 @@
 //   q.turn(at, { undo: 6 })                                     the whole blanket is turned over: every stitch from behind, every knot, every loose end
 //   q.at('dots') -> { x, y, zoom }                              the middle of a patch, and the zoom at which it fills the frame
 //   st.look(q.near()); st.dolly({ x: 960, y: 540, zoom: 1 }, .6, 2.6)       from one stitch of the denim patch to the whole blanket (or the other way round). The opening of the film
+//                                                               it is made for the sixth stitch of Supplies; near('tweed', 9) works for any other, but the way in between is soft there
 //   const all = census(st, { around: q })                       271 small patches, one for each job of the census, and the week is one of them. all.at('all' | 'uniform' | 'week'), all.unpick(at),
 //                                                               all.out(at, [x, y, degrees], { k }) lifts the lift operator out. Alone and small: census(st, { x: 60, y: 150, K: .62 }).
 //                                                               other: 9 gives a blanket that differs in nine patches: two of them laid over each other for "before and now"

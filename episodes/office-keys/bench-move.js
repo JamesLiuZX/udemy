@@ -17,7 +17,7 @@ export default paperhouse({ scenes: {
   files(s) {
     const T = theatre(s, 'files'); house(T); room(T, 'files'); harbour(T, { life: 1.5 }); T.lamp(['files', 'attic', 'name'], 0).door('files', 'shut').door(['book', 'phone', 'till'], 'shut').door('files', 'open', .08, .5); const c = chest(T), bird = admiral(T); patients(T, ['dog', 'cat', 'tortoise', 'goose'], { parrot: false });
     const he = caretaker(T, { space: 'files', x: 350 }); he.climbs(360, 0); he.pulls(c, 'CLIENTS', .7).pulls(c, 'SUPPLIERS').pulls(c, 'PAYMENTS').passes(c, 'PHONE LOG').pulls(c, 'CARDS').pulls(c, 'PRACTICE').pulls(c, 'BOOK'); const b = he.t + .15; he.shows('front', b).salute(b, 1.05);
-    T.go({ room: 'files', x: 800, y: 512, zoom: 1.9 }, b + .1, .6); const t = b + 1.45; T.go('house', t, 1.1); T.lamp('ward', t + .9); bird.spreads(t + 1.15); says(T, bird, 'PHONE LOG!', t + 1.25, { cap: 200 }); he.shows('side', t + 1.7).does('down', t + 1.7).looks('a', t + 1.7, -20); T.door('till', 'locked', t + 1.9);
-    T.go({ room: 'files', x: 860, y: 520, zoom: 1.24 }, t + 2.7, .9); he.looks('a', t + 3.3, 0).pulls(c, 'PHONE LOG', t + 3.6); he.looks('front', t + 4.5);
+    T.go({ room: 'files', x: 668, y: 512, zoom: 1.86 }, b + .1, .6); const t = b + 1.45; T.go('house', t, 1.1); T.lamp('ward', t + .9); bird.spreads(t + 1.15); says(T, bird, 'PHONE LOG!', t + 1.25, { cap: 200 }); he.shows('side', t + 1.7).does('down', t + 1.7).looks('a', t + 1.7, -20); T.door('till', 'locked', t + 1.9);
+    T.go({ room: 'files', x: 860, y: 520, zoom: 1.24 }, t + 2.7, .9); he.looks('a', t + 3.3, 0).pulls(c, 'PHONE LOG', t + 3.6); he.looks('front', t + 4.4).salute(t + 4.55, 1);
   },
 } });
