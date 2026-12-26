@@ -69,18 +69,25 @@ def people():
     (HERE / "people.json").write_text(json.dumps(dict(T.out(), sorted_out=dict(why), years=dict(sorted(years.items()))), indent=1) + "\n"); print(T.n, "mails,", T.words, "words", dict(why))
 
 
+def letter(t):
+    """The letter alone: without its subject line and without what Claude writes to the sender underneath ("Before you send: ..."). The people's mails were counted like that, too. Added after the first count, see RESULTS.md."""
+    parts = re.split(r"(?m)^\s*---+\s*$", t.strip()); p = next((x for x in parts if re.search(r"(?m)^\W*(Dear|Hi|Hello)\b", x)), parts[0])
+    return "\n".join(l for l in p.split("\n") if not re.match(r"\W*subject\b", l, re.I))
+
+
 TESTS = collections.Counter()                              # which tests the pile came from on the day of the count: it grows with every test
 
 
 def ours():
     """Letters by Claude from a plain request: nobody said a word about style."""
-    got = collections.defaultdict(list); rows = lambda n: map(json.loads, (LAB / n / "runs.jsonl").read_text().splitlines())
+    got = collections.defaultdict(list); rows = lambda n: map(json.loads, (LAB / n / "runs.jsonl").read_text().splitlines()); whole = "Claude, office letters with their notes"
     for r in rows("hard-replies"):
-        if r["arm"].endswith(": plain"): got["Claude, office letters"].append(r["text"])
+        if r["arm"].endswith(": plain"): got[whole].append(r["text"])
     for r in rows("one-line"):
-        if r["arm"] in ("update: plain", "reply2: plain"): got["Claude, office letters"].append(r["text"])
+        if r["arm"] in ("update: plain", "reply2: plain"): got[whole].append(r["text"])
     for r in rows("own-voice"):
-        if r["arm"] == "mails: plain": got["Claude, office letters"].append(r["text"])
+        if r["arm"] == "mails: plain": got[whole].append(r["text"])
+    got["Claude, office letters"] = [letter(t) for t in got[whole]]
     for p in sorted(LAB.glob("*/runs.jsonl")):
         if p.parent.name in ("own-voice", "tells"): continue
         for r in map(json.loads, p.read_text().splitlines()):
@@ -90,11 +97,12 @@ def ours():
 
 if __name__ == "__main__":
     if "people" in sys.argv: people(); sys.exit()
-    res = {}
+    res, old = {}, json.loads((HERE / "results.json").read_text())
     for k, v in ours().items():
+        if k == "Claude, every saved answer" and "again" not in sys.argv: res[k] = old[k]; continue        # the big pile grows with every test: it stays as it was on the day of the count
         T = Total(); [T.add(t) for t in v]; res[k] = T.out()
     res["people, office mail"] = {k: v for k, v in json.loads((HERE / "people.json").read_text()).items()}
-    res["Claude, every saved answer"]["tests"] = dict(TESTS)
+    if TESTS and "again" in sys.argv: res["Claude, every saved answer"]["tests"] = dict(TESTS)
     (HERE / "results.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n"); names = list(res); print("".ljust(34) + "".join(n[:27].rjust(29) for n in names))
     for k in ("texts", "words", "per_text", "sentence", "sentence_spread"): print(k.ljust(34) + "".join(str(res[n][k]).rjust(29) for n in names))
     for k in TELLS: print(k.ljust(34) + "".join(f"{res[n]['per_1000'][k]} per 1,000, in {res[n]['in_how_many'][k]}%".rjust(29) for n in names))

@@ -1,5 +1,5 @@
 {
- "Claude, office letters": {
+ "Claude, office letters with their notes": {
   "texts": 144,
   "words": 26707,
   "per_text": 185,
@@ -55,6 +55,64 @@
    "let me know": 45,
    "I understand": 1,
    "please": 89
+  }
+ },
+ "Claude, office letters": {
+  "texts": 144,
+  "words": 20285,
+  "per_text": 141,
+  "sentence": 11.7,
+  "sentence_spread": 7.6,
+  "per_1000": {
+   "long dash": 0.0,
+   "I hope this / hope you are well": 0.0,
+   "three in a row": 2.12,
+   "not X but Y": 0.0,
+   "exclamation mark": 0.99,
+   "bracket": 4.39,
+   "colon": 3.11,
+   "semicolon": 0.05,
+   "bold type": 11.63,
+   "contraction": 36.04,
+   "thank you / thanks": 2.27,
+   "sorry / apologise": 5.27,
+   "let me know": 2.22,
+   "I understand": 0.05,
+   "please": 3.99
+  },
+  "in_how_many": {
+   "long dash": 0.0,
+   "I hope this / hope you are well": 0.0,
+   "three in a row": 25.7,
+   "not X but Y": 0.0,
+   "exclamation mark": 13.9,
+   "bracket": 37.5,
+   "colon": 31.2,
+   "semicolon": 0.7,
+   "bold type": 27.8,
+   "contraction": 90.3,
+   "thank you / thanks": 31.9,
+   "sorry / apologise": 59.7,
+   "let me know": 25.7,
+   "I understand": 0.7,
+   "please": 49.3
+  },
+  "hits": {
+   "long dash": 0,
+   "I hope this / hope you are well": 0,
+   "three in a row": 43,
+   "not X but Y": 0,
+   "exclamation mark": 20,
+   "bracket": 89,
+   "colon": 63,
+   "semicolon": 1,
+   "bold type": 236,
+   "contraction": 731,
+   "thank you / thanks": 46,
+   "sorry / apologise": 107,
+   "let me know": 45,
+   "I understand": 1,
+   "please": 81
   }
  },
  "Claude, every saved answer": {
