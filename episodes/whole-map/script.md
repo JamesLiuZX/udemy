@@ -3,7 +3,7 @@ id: whole-map
 title: "How to Use Claude AI at Work: Full Course for Beginners (2027)"
 titles:
   - "How to Use Claude AI at Work: Full Course for Beginners (2027)"
-  - "Claude AI Full Course for Beginners: Office Work, Tested NNNN Times"
+  - "Claude AI Full Course for Beginners, Built on 7,400 Tested Answers"
   - "AI at Work: The Full Course, One Bus Ride, 8 Stops (2027)"
 promise: "After this you can ask an AI for ordinary office work, check what comes back, and say what you would never hand over."
 verified: false
