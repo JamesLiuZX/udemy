@@ -34,12 +34,12 @@ weeks:
   - {from: 2027-02-08, film: office-keys, article: the-drawer-it-left-shut, clips: [phone-log, no-note],
      why: "AI that works by itself is coming into offices. This is the film for somebody who has never seen it do that.",
      look: ["On the day, open the settings of one connector in your own Claude. Are the four choices still called Always allow, Needs approval, Always ask and Blocked? And does your plan have Always ask by now?"]}
-  - {from: 2027-02-15, film: your-week, article: eight-hidden-mistakes, clips: [ninety-times, lift-operator, eight-mistakes],
+  - {from: 2027-02-15, film: your-week, article: write-down-what-only-you-know, clips: [ninety-times, lift-operator, eight-mistakes],
      why: "The question that everybody has, with one week of an office job behind it.",
      look: ["Do the film's exercise once yourself: ten things you did last week, three questions each. Does it tell you something? If not, say so, and the last third gets rewritten."]}
   - {from: 2027-02-22, film: whole-map, article: ninety-points-or-thirty-six, clips: [sunday],
      why: "The films of the season as one free course, joined by a bus line."}
-  - {from: 2027-03-01, film: check-it, article: your-ai-agrees-with-you, clips: [sixteen, wednesday],
+  - {from: 2027-03-01, film: check-it, article: which-check-finds-what, clips: [sixteen, wednesday],
      why: "How to check what an AI gives you: the question under every other film."}
 
 # lines that only he can write; offer: our proposal, one tap takes it

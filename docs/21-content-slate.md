@@ -173,6 +173,8 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A13** | What it costs to say "I used AI" | AI and work | Thirteen studies and surveys side by side, and 708 answers of our own from AI bosses. Being found out costs more than telling, and telling costs more than silence | F7 |
 | **A14** | What gives AI writing away (it isn't the dash) | AI and writing | 144 letters by Claude against 42,290 old office mails: not one long dash. And two real pages beside it, which do work | F8 |
 | **A15** | An AI had our office keys for 330 nights | AI at work | Eight ways to tell a machine to be careful, word for word, with what each one did | F9 |
+| **A16** | How to check an AI's answer: which question finds what | AI at work | Six real mistakes against eight ways of checking, 1,120 answers: the table, the card, and how to test your own card | F11 |
+| **A17** | Should you write down what only you know? | AI and work | One page taken out of seven office jobs: none came back right, and most answers didn't say so. The case for keeping it to yourself, and the case against | F10 |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 

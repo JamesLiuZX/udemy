@@ -31,9 +31,9 @@ One film and one article a week. Everything in this table needs James's reading 
 | 25 January | F4, four office jobs | A12, ten sentences that fix AI answers | "Claude at Work" opens in its first edition |
 | 1 February | **F8, make AI write like you** | **A14, what gives AI away** | |
 | 8 February | **F9, an AI with the office keys** | **A15, rules and locks** | |
-| 15 February | **F10, your week, sewn** | A8, eight hidden mistakes | |
+| 15 February | **F10, your week, sewn** | **A17, should you write down what only you know?** | |
 | 22 February | **The free course: AI at work, the whole map**, about 100 minutes | A7, 90 points or 36 | It joins the films of the season. One chapter in it is new: F11 |
-| 1 March | **F11, a field guide to AI's mistakes**, now on its own | A4, your AI agrees with you | The same chapter as a film of its own, for people who search for how to check an AI |
+| 1 March | **F11, a field guide to AI's mistakes**, now on its own | **A16, which question finds what** | The same chapter as a film of its own, for people who search for how to check an AI |
 
 **Days and hours:** the film on Tuesday, the article on Wednesday, the clips on Thursday, Saturday and Sunday, each at 21:00 in Singapore. That is
 morning in New York and early afternoon in London. They stand in `studio/season/season.yaml`.
@@ -44,7 +44,7 @@ makes one folder per piece and one list with the day and the hour of each. Only 
 
 **The money films (F1, F5, F2) are extra.** When one of them is cleared and James has read it aloud, it takes a Wednesday of its own. No date depends on them any more.
 
-Articles left over for a week that falls out: A5 (can your boss see your chats), A6 (fired for using AI, once James has read it with care: it is about law).
+Articles left over for a week that falls out: A8 (eight hidden mistakes), A4 (your AI agrees with you), A5 (can your boss see your chats), A6 (fired for using AI, once James has read it with care: it is about law).
 
 ---
 
