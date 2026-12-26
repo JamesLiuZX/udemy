@@ -113,6 +113,10 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-no-note` | An AI worked all night, and its whole report was "I'm writing your note now" | F9 | Script |
 | `short-ninety-times` | We asked for the same small order ninety times, and got the same wrong one ninety times. Every sum in it was right | F10 | Script |
 | `short-lift-operator` | The lift operator had seven things to do. The machine learned two of them, and the job went. The secretary lost one of thirteen, and the job is still here | F10 | Script |
+| `short-moping` | One word in a sentence of 1909 gives away who wrote it, and it isn't the one you take | F8, article A14 | Script |
+| `short-one-is-hers` | A confession of 1910, and a machine's copy of it. The copy has the better last line, and it isn't true | F8 | Script |
+| `short-sixteen` | We had the right number on the page and asked "are you sure?". Ten times out of ten, the AI took it away | F11 | Script |
+| `short-wednesday` | An AI's kind letter makes a promise that nobody made. A new chat finds nothing wrong, twenty times. The chat that wrote it owns up at once | F11 | Script |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |

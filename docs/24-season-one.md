@@ -44,7 +44,7 @@ makes one folder per piece and one list with the day and the hour of each. Only 
 
 **The money films (F1, F5, F2) are extra.** When one of them is cleared and James has read it aloud, it takes a Wednesday of its own. No date depends on them any more.
 
-Articles left over for a week that falls out: A4 (your AI agrees with you), A5 (can your boss see your chats), A6 (fired for using AI, once James has read it with care: it is about law).
+Articles left over for a week that falls out: A5 (can your boss see your chats), A6 (fired for using AI, once James has read it with care: it is about law).
 
 ---
 
