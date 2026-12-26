@@ -8,7 +8,7 @@ allow: [elinore]
 verified: false
 points_to: "The film How to Make Claude Write Like You, week of 1 February"
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
-voices: { elinore: af_bella }
+voices: { elinore: { name: "af_bella:0.4,bf_emma:0.6", speed: 0.94 } }
 sources:
   S1: {what: "Elinore Pruitt Stewart, Letters of a Woman Homesteader, Boston, 1914: the snow, 28 September 1909", note: "Out of copyright. She filed on land in Wyoming in 1909 and wrote to her former employer about it", url: "https://www.gutenberg.org/cache/epub/16623/pg16623.txt", lines: ["But I could never see the good of moping, so I got up and got breakfast while Baby put her shoes on"], accessed: 2026-12-26}
   L1: {what: "Our own count, 26 December 2026: in her two books of 1914 and 1915 the word so stands 780 times and moping once. By the hundred commonest words, a program put 233 of 241 pieces by fourteen letter writers on the right pile", note: "Pieces of 1,800 words, and the rest of the same book was known. So stands 10 times in 1,000 words of hers, 8 times at most in anybody else's of the fourteen. One sentence proves nothing: it takes a few pages", where: "lab/own-voice/RESULTS.md, counts.json", accessed: 2026-12-26}

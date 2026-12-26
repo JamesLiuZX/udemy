@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE))
-from count import B, C, MODELS, N, RATE, bare, delta, vector            # noqa: E402
+from count import C, MODELS, N, P, RATE, bare, delta, runs_of, vector            # noqa: E402
 from books import toks                                     # noqa: E402
 
 S = json.loads((HERE / "stranger.json").read_text()); HIS = "Russell Kelly"; GREETING = r"(?:(?:Dear|To|Hi|Hello)\b[^.?!\n]{0,40}|Finch|Priya|Ruddle and Moss)[,:]?$"
@@ -38,10 +38,21 @@ def his_sum(R):
     return res
 
 
+def borrowed(R):
+    """Lines of five words or more that stand in the five passages the AI was given, and not in the notes."""
+    N_ = json.loads((HERE / "notes.json").read_text()); second = [toks(S["wolf"] if k == "lost" else x) for k, x in P["best"].items()]; out = {}
+    for r in R:
+        if r["arm"] == "mails: page, other passage": given, notes = second, N_["mails"][r["item"]]
+        elif r["arm"] in ("stranger: five", "stranger: page"): given, notes = [toks(x) for x in S["sets"][r["set"]]], N_["stranger"][r["item"]]
+        else: continue
+        hit = (runs_of(toks(bare(r["text"])), 5) & set().union(*(runs_of(x, 5) for x in given))) - set().union(*(runs_of(toks(x), 5) for x in notes)); o = out.setdefault(r["arm"], dict(texts=0, borrowed=0, lines=[])); o["texts"] += 1; o["borrowed"] += bool(hit); o["lines"] += [" ".join(h) for h in hit]
+    return out
+
+
 if __name__ == "__main__":
     R = [json.loads(l) for l in (HERE / "runs.jsonl").read_text().splitlines()]; q = collections.defaultdict(list)
     for r in R:
         if r["arm"].startswith("mails: "): q[r["arm"]].append(opening(r["text"]))
     res = dict(begins_with_a_question={a: [sum(x.endswith("?") for x in v), len(v)] for a, v in q.items()}, questions=[(a, x) for a, v in q.items() for x in v if x.endswith("?")])
-    if any(r["arm"] == "stranger: page" for r in R): res["his_sum"] = his_sum(R)
+    if any(r["arm"] == "stranger: page" for r in R): res["his_sum"] = his_sum(R); res["borrowed"] = borrowed(R); print(res["borrowed"])
     (HERE / "third.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n"); print(res["begins_with_a_question"]); [print(x) for x in res["questions"]]; print(json.dumps(res.get("his_sum"), indent=1))

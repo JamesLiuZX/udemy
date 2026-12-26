@@ -176,5 +176,22 @@
     ]
    ]
   }
+ },
+ "borrowed": {
+  "mails: page, other passage": {
+   "texts": 24,
+   "borrowed": 0,
+   "lines": []
+  },
+  "stranger: page": {
+   "texts": 36,
+   "borrowed": 0,
+   "lines": []
+  },
+  "stranger: five": {
+   "texts": 36,
+   "borrowed": 0,
+   "lines": []
+  }
  }
 }

@@ -8,7 +8,7 @@ allow: [elinore]
 verified: false
 points_to: "The film How to Make Claude Write Like You, week of 1 February"
 voice: { engine: kokoro, name: af_heart, speed: 1.0 }
-voices: { elinore: af_bella }
+voices: { elinore: { name: "af_bella:0.4,bf_emma:0.6", speed: 0.94 } }
 sources:
   S1: {what: "Elinore Pruitt Stewart, Letters of a Woman Homesteader, Boston, 1914: the confession, 16 June 1910", note: "Out of copyright. Mr Stewart is the rancher whose house she kept, and she had been married to him for thirteen months", url: "https://www.gutenberg.org/cache/epub/16623/pg16623.txt", lines: ["The thing I have done is to marry Mr. Stewart", "I was afraid you would think I didn't need your friendship and might desert me"], accessed: 2026-12-26}
   L1: {what: "Our own test own-voice, 26 December 2026: sixteen pieces of her letters were boiled down to dry notes, and Claude wrote them again from the notes with five other passages of hers beside it. The line 'I need you as much as ever I did' stands in its version of the confession and not in hers", note: "She never wrote 'There!' in either of her books in that way. The copy is one of our test's answers, word for word, shortened at the marks", where: "lab/own-voice/RESULTS.md, runs.jsonl", accessed: 2026-12-26}

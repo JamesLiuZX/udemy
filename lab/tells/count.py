@@ -69,6 +69,9 @@ def people():
     (HERE / "people.json").write_text(json.dumps(dict(T.out(), sorted_out=dict(why), years=dict(sorted(years.items()))), indent=1) + "\n"); print(T.n, "mails,", T.words, "words", dict(why))
 
 
+TESTS = collections.Counter()                              # which tests the pile came from on the day of the count: it grows with every test
+
+
 def ours():
     """Letters by Claude from a plain request: nobody said a word about style."""
     got = collections.defaultdict(list); rows = lambda n: map(json.loads, (LAB / n / "runs.jsonl").read_text().splitlines())
@@ -81,7 +84,7 @@ def ours():
     for p in sorted(LAB.glob("*/runs.jsonl")):
         if p.parent.name in ("own-voice", "tells"): continue
         for r in map(json.loads, p.read_text().splitlines()):
-            if len(words(r["text"])) >= 20: got["Claude, every saved answer"].append(r["text"])
+            if len(words(r["text"])) >= 20: got["Claude, every saved answer"].append(r["text"]); TESTS[p.parent.name] += 1
     return got
 
 
@@ -91,6 +94,7 @@ if __name__ == "__main__":
     for k, v in ours().items():
         T = Total(); [T.add(t) for t in v]; res[k] = T.out()
     res["people, office mail"] = {k: v for k, v in json.loads((HERE / "people.json").read_text()).items()}
+    res["Claude, every saved answer"]["tests"] = dict(TESTS)
     (HERE / "results.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n"); names = list(res); print("".ljust(34) + "".join(n[:27].rjust(29) for n in names))
     for k in ("texts", "words", "per_text", "sentence", "sentence_spread"): print(k.ljust(34) + "".join(str(res[n][k]).rjust(29) for n in names))
     for k in TELLS: print(k.ljust(34) + "".join(f"{res[n]['per_1000'][k]} per 1,000, in {res[n]['in_how_many'][k]}%".rjust(29) for n in names))

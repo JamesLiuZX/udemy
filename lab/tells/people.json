@@ -1,0 +1,70 @@
+{
+ "texts": 42290,
+ "words": 2639612,
+ "per_text": 62,
+ "sentence": 11.4,
+ "sentence_spread": 8.4,
+ "per_1000": {
+  "long dash": 2.96,
+  "I hope this / hope you are well": 0.14,
+  "three in a row": 1.33,
+  "not X but Y": 0.02,
+  "exclamation mark": 3.18,
+  "bracket": 7.45,
+  "colon": 4.81,
+  "semicolon": 0.53,
+  "bold type": 0.0,
+  "contraction": 12.13,
+  "thank you / thanks": 5.23,
+  "sorry / apologise": 0.7,
+  "let me know": 2.06,
+  "I understand": 0.14,
+  "please": 4.24
+ },
+ "in_how_many": {
+  "long dash": 11.8,
+  "I hope this / hope you are well": 0.9,
+  "three in a row": 7.1,
+  "not X but Y": 0.1,
+  "exclamation mark": 10.6,
+  "bracket": 25.7,
+  "colon": 17.8,
+  "semicolon": 2.3,
+  "bold type": 0.0,
+  "contraction": 38.4,
+  "thank you / thanks": 30.5,
+  "sorry / apologise": 4.2,
+  "let me know": 12.4,
+  "I understand": 0.9,
+  "please": 22.2
+ },
+ "hits": {
+  "long dash": 7817,
+  "I hope this / hope you are well": 363,
+  "three in a row": 3517,
+  "not X but Y": 46,
+  "exclamation mark": 8402,
+  "bracket": 19673,
+  "colon": 12692,
+  "semicolon": 1411,
+  "bold type": 3,
+  "contraction": 32031,
+  "thank you / thanks": 13800,
+  "sorry / apologise": 1850,
+  "let me know": 5448,
+  "I understand": 379,
+  "please": 11194
+ },
+ "sorted_out": {
+  "in sent folders": 126058,
+  "under 20 or over 400 words of their own": 69768,
+  "the same text again": 14000
+ },
+ "years": {
+  "1998": 40,
+  "1999": 1561,
+  "2000": 15474,
+  "2001": 22540,
+  "2002": 2675
+ }
+}

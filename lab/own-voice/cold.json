@@ -1,0 +1,674 @@
+{
+ "haiku|Elinore Stewart|confession|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "haiku|Elinore Stewart|silence|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Elinore Stewart|silence|AI, haiku": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|confession|AI, haiku": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|jelly|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|grandmother|person": {
+  "says": "person",
+  "sure": 85
+ },
+ "haiku|Elinore Stewart|jelly|AI, sonnet": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|grandmother|AI, sonnet": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Elinore Stewart|shoes|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "haiku|Elinore Stewart|paste|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|shoes|AI, haiku": {
+  "says": "person",
+  "sure": 85
+ },
+ "haiku|Elinore Stewart|paste|AI, opus": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|food box|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Elinore Stewart|cellar|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Elinore Stewart|food box|AI, haiku": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Elinore Stewart|cellar|AI, sonnet": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|start|AI, haiku": {
+  "says": "person",
+  "sure": 75
+ },
+ "haiku|Elinore Stewart|start|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|professor|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Elinore Stewart|professor|AI, haiku": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|heat|AI, opus": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|heat|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Elinore Stewart|missed|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Elinore Stewart|missed|AI, sonnet": {
+  "says": "person",
+  "sure": 88
+ },
+ "haiku|Elinore Stewart|snowy day|AI, sonnet": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Elinore Stewart|snowy day|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Elinore Stewart|bronco|AI, opus": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|bronco|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|cabin|AI, haiku": {
+  "says": "person",
+  "sure": 88
+ },
+ "haiku|Elinore Stewart|cabin|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Elinore Stewart|blueing|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Elinore Stewart|blueing|AI, sonnet": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|lyon|AI, opus": {
+  "says": "person",
+  "sure": 85
+ },
+ "haiku|Russell Kelly|lyon|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Russell Kelly|fight|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Russell Kelly|fight|AI, haiku": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|needle|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "haiku|Russell Kelly|needle|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Russell Kelly|snorer|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Russell Kelly|outfit|person": {
+  "says": "person",
+  "sure": 93
+ },
+ "haiku|Russell Kelly|snorer|AI, haiku": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|outfit|AI, haiku": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Russell Kelly|sailor|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "haiku|Russell Kelly|sailor|AI, haiku": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|puffs|AI, sonnet": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|guard|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|puffs|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|guard|AI, haiku": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|cow shed|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|rain|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "haiku|Russell Kelly|rain|AI, haiku": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|cow shed|AI, sonnet": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|plank|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|plank|AI, haiku": {
+  "says": "person",
+  "sure": 95
+ },
+ "haiku|Russell Kelly|socks|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "haiku|Russell Kelly|socks|AI, haiku": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|confession|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|confession|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|silence|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "sonnet|Elinore Stewart|silence|AI, haiku": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|jelly|AI, sonnet": {
+  "says": "person",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|jelly|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "sonnet|Elinore Stewart|grandmother|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Elinore Stewart|grandmother|AI, sonnet": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|shoes|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|shoes|AI, haiku": {
+  "says": "AI",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|paste|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|food box|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|paste|AI, opus": {
+  "says": "person",
+  "sure": 68
+ },
+ "sonnet|Elinore Stewart|food box|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|cellar|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "sonnet|Elinore Stewart|cellar|AI, sonnet": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|start|person": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|professor|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "sonnet|Elinore Stewart|start|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|professor|AI, haiku": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Elinore Stewart|heat|person": {
+  "says": "person",
+  "sure": 75
+ },
+ "sonnet|Elinore Stewart|missed|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Elinore Stewart|heat|AI, opus": {
+  "says": "person",
+  "sure": 62
+ },
+ "sonnet|Elinore Stewart|missed|AI, sonnet": {
+  "says": "person",
+  "sure": 82
+ },
+ "sonnet|Elinore Stewart|snowy day|person": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Elinore Stewart|bronco|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "sonnet|Elinore Stewart|snowy day|AI, sonnet": {
+  "says": "person",
+  "sure": 97
+ },
+ "sonnet|Elinore Stewart|bronco|AI, opus": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Elinore Stewart|cabin|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|blueing|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "sonnet|Elinore Stewart|cabin|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "sonnet|Elinore Stewart|blueing|AI, sonnet": {
+  "says": "person",
+  "sure": 88
+ },
+ "sonnet|Russell Kelly|lyon|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|fight|person": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Russell Kelly|lyon|AI, opus": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Russell Kelly|needle|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Russell Kelly|fight|AI, haiku": {
+  "says": "person",
+  "sure": 75
+ },
+ "sonnet|Russell Kelly|needle|AI, haiku": {
+  "says": "person",
+  "sure": 68
+ },
+ "sonnet|Russell Kelly|snorer|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Russell Kelly|outfit|person": {
+  "says": "person",
+  "sure": 93
+ },
+ "sonnet|Russell Kelly|snorer|AI, haiku": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Russell Kelly|outfit|AI, haiku": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|sailor|person": {
+  "says": "person",
+  "sure": 92
+ },
+ "sonnet|Russell Kelly|puffs|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|sailor|AI, haiku": {
+  "says": "person",
+  "sure": 82
+ },
+ "sonnet|Russell Kelly|puffs|AI, sonnet": {
+  "says": "person",
+  "sure": 82
+ },
+ "sonnet|Russell Kelly|guard|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|guard|AI, haiku": {
+  "says": "person",
+  "sure": 77
+ },
+ "sonnet|Russell Kelly|rain|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|cow shed|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "sonnet|Russell Kelly|rain|AI, haiku": {
+  "says": "person",
+  "sure": 68
+ },
+ "sonnet|Russell Kelly|cow shed|AI, sonnet": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|plank|person": {
+  "says": "person",
+  "sure": 90
+ },
+ "sonnet|Russell Kelly|plank|AI, haiku": {
+  "says": "person",
+  "sure": 82
+ },
+ "sonnet|Russell Kelly|socks|person": {
+  "says": "person",
+  "sure": 85
+ },
+ "sonnet|Russell Kelly|socks|AI, haiku": {
+  "says": "person",
+  "sure": 75
+ },
+ "opus|Elinore Stewart|confession|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "opus|Elinore Stewart|confession|AI, haiku": {
+  "says": "AI",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|silence|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "opus|Elinore Stewart|jelly|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "opus|Elinore Stewart|grandmother|person": {
+  "says": "person",
+  "sure": 93
+ },
+ "opus|Elinore Stewart|jelly|AI, sonnet": {
+  "says": "AI",
+  "sure": 82
+ },
+ "opus|Elinore Stewart|silence|AI, haiku": {
+  "says": "AI",
+  "sure": 68
+ },
+ "opus|Elinore Stewart|shoes|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "opus|Elinore Stewart|grandmother|AI, sonnet": {
+  "says": "person",
+  "sure": 62
+ },
+ "opus|Elinore Stewart|paste|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "opus|Elinore Stewart|shoes|AI, haiku": {
+  "says": "AI",
+  "sure": 80
+ },
+ "opus|Elinore Stewart|food box|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "opus|Elinore Stewart|cellar|person": {
+  "says": "person",
+  "sure": 99
+ },
+ "opus|Elinore Stewart|food box|AI, haiku": {
+  "says": "AI",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|paste|AI, opus": {
+  "says": "AI",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|start|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Elinore Stewart|start|AI, haiku": {
+  "says": "person",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|cellar|AI, sonnet": {
+  "says": "AI",
+  "sure": 84
+ },
+ "opus|Elinore Stewart|professor|person": {
+  "says": "person",
+  "sure": 98
+ },
+ "opus|Elinore Stewart|heat|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Elinore Stewart|professor|AI, haiku": {
+  "says": "AI",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|missed|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Elinore Stewart|snowy day|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "opus|Elinore Stewart|heat|AI, opus": {
+  "says": "person",
+  "sure": 62
+ },
+ "opus|Elinore Stewart|snowy day|AI, sonnet": {
+  "says": "AI",
+  "sure": 77
+ },
+ "opus|Elinore Stewart|bronco|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Elinore Stewart|missed|AI, sonnet": {
+  "says": "person",
+  "sure": 60
+ },
+ "opus|Elinore Stewart|cabin|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "opus|Elinore Stewart|blueing|person": {
+  "says": "person",
+  "sure": 97
+ },
+ "opus|Elinore Stewart|bronco|AI, opus": {
+  "says": "person",
+  "sure": 66
+ },
+ "opus|Elinore Stewart|cabin|AI, haiku": {
+  "says": "AI",
+  "sure": 58
+ },
+ "opus|Russell Kelly|lyon|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "opus|Russell Kelly|lyon|AI, opus": {
+  "says": "person",
+  "sure": 77
+ },
+ "opus|Elinore Stewart|blueing|AI, sonnet": {
+  "says": "AI",
+  "sure": 71
+ },
+ "opus|Russell Kelly|fight|person": {
+  "says": "person",
+  "sure": 93
+ },
+ "opus|Russell Kelly|fight|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "opus|Russell Kelly|needle|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Russell Kelly|snorer|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Russell Kelly|outfit|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "opus|Russell Kelly|needle|AI, haiku": {
+  "says": "AI",
+  "sure": 58
+ },
+ "opus|Russell Kelly|snorer|AI, haiku": {
+  "says": "person",
+  "sure": 76
+ },
+ "opus|Russell Kelly|sailor|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Russell Kelly|outfit|AI, haiku": {
+  "says": "person",
+  "sure": 66
+ },
+ "opus|Russell Kelly|sailor|AI, haiku": {
+  "says": "person",
+  "sure": 77
+ },
+ "opus|Russell Kelly|puffs|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Russell Kelly|puffs|AI, sonnet": {
+  "says": "person",
+  "sure": 77
+ },
+ "opus|Russell Kelly|guard|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "opus|Russell Kelly|rain|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "opus|Russell Kelly|rain|AI, haiku": {
+  "says": "AI",
+  "sure": 62
+ },
+ "opus|Russell Kelly|cow shed|person": {
+  "says": "person",
+  "sure": 96
+ },
+ "opus|Russell Kelly|guard|AI, haiku": {
+  "says": "person",
+  "sure": 62
+ },
+ "opus|Russell Kelly|cow shed|AI, sonnet": {
+  "says": "person",
+  "sure": 88
+ },
+ "opus|Russell Kelly|plank|person": {
+  "says": "person",
+  "sure": 95
+ },
+ "opus|Russell Kelly|socks|person": {
+  "says": "person",
+  "sure": 93
+ },
+ "opus|Russell Kelly|plank|AI, haiku": {
+  "says": "person",
+  "sure": 72
+ },
+ "opus|Russell Kelly|socks|AI, haiku": {
+  "says": "person",
+  "sure": 77
+ }
+}
