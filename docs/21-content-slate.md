@@ -166,7 +166,7 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
 | **A11** | Always take the longest answer | AI and learning | 60 quizzes that an AI wrote, counted: the longest of four answers was right in 51.5% of 600 questions | F6 |
 | **A12** | Ten sentences that fix AI answers, and five that don't | AI at work | Ten mistakes, each counted before and after one added sentence, and five popular lines that did nothing. The sheet to print: `first-aid-for-ai-answers.pdf` | F4, the deck `one-line-workshop` |
-| **A13** | What it costs to say "I used AI" | AI and work | Twelve studies, surveys and cases side by side, and 708 answers of our own from AI bosses. Being found out costs more than telling, and telling costs more than silence | F7 |
+| **A13** | What it costs to say "I used AI" | AI and work | Thirteen studies and surveys side by side, and 708 answers of our own from AI bosses. Being found out costs more than telling, and telling costs more than silence | F7 |
 | **A14** | What gives AI writing away (it isn't the dash) | AI and writing | 144 letters by Claude against 42,290 old office mails: not one long dash. And two real pages beside it, which do work | F8 |
 | **A15** | An AI had our office keys for 330 nights | AI at work | Eight ways to tell a machine to be careful, word for word, with what each one did | F9 |
 
