@@ -1,6 +1,6 @@
 ---
 title: "One word gives away who wrote this. Which one?"
-titles: ["One word gives away who wrote this. Which one?", "You have a word like this too, and you don't know it", "A program knew 233 of 241 letter writers by their small words"]
+titles: ["One word gives away who wrote this. Which one?", "You have a word like this too, and you don't know it", "A program knew 14 writers by their small words, 233 times out of 241"]
 promise: "Why you can't describe your own way of writing to an AI, and what to show it instead."
 lane: career
 format: "9:16"
@@ -11,7 +11,7 @@ voice: { engine: kokoro, name: af_heart, speed: 1.0 }
 voices: { elinore: { name: "af_bella:0.4,bf_emma:0.6", speed: 0.94 } }
 sources:
   S1: {what: "Elinore Pruitt Stewart, Letters of a Woman Homesteader, Boston, 1914: the snow, 28 September 1909", note: "Out of copyright. She filed on land in Wyoming in 1909 and wrote to her former employer about it", url: "https://www.gutenberg.org/cache/epub/16623/pg16623.txt", lines: ["But I could never see the good of moping, so I got up and got breakfast while Baby put her shoes on"], accessed: 2026-12-26}
-  L1: {what: "Our own count, 26 December 2026: in her two books of 1914 and 1915 the word so stands 780 times and moping once. By the hundred commonest words, a program put 233 of 241 pieces by fourteen letter writers on the right pile", note: "Pieces of 1,800 words, and the rest of the same book was known. So stands 10 times in 1,000 words of hers, 8 times at most in anybody else's of the fourteen. One sentence proves nothing: it takes a few pages", where: "lab/own-voice/RESULTS.md, counts.json", accessed: 2026-12-26}
+  L1: {what: "Our own count, 26 December 2026: in her two books of 1914 and 1915 the word so stands 780 times and moping once. By the hundred commonest words, a program put 233 of 241 pieces by fourteen writers on the right pile", note: "Pieces of 1,800 words, and the rest of the same book was known. So stands 10 times in 1,000 words of hers, 8 times at most in anybody else's of the fourteen. One sentence tells you nothing: it takes a few pages. Thirteen of the fourteen wrote letters, one a memoir", where: "lab/own-voice/RESULTS.md, counts.json", accessed: 2026-12-26}
 ---
 
 ## which {lead: 0.1, tail: 0.2}
@@ -29,7 +29,7 @@ Moping, you'd say. [pause 0.2] In two whole books, she wrote that once. [pause 0
 > source: S1, L1
 
 ## count {lead: 0.1, tail: 0.4}
-Seven hundred and eighty times. [pause 0.25] We hid the names of fourteen letter writers, and a program counted nothing but such small words. It put 233 pieces out of 241 on the right pile.
+Seven hundred and eighty times. [pause 0.25] We hid the names of fourteen writers, and a program counted nothing but such small words. It put 233 pieces out of 241 on the right pile.
 > see: cut-out "so"s snow down on the page, more and more, until they lie like the snow round the tent. Then fourteen paper pockets on the card, and small strips fly into them, 233 white and eight that lie beside.
 > sound: paper snow. Then cards, dealt fast.
 > source: L1

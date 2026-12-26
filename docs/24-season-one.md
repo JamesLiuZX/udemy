@@ -61,7 +61,7 @@ Each has a test of its own, an object, and a world that no earlier film has used
 
 ### F8. How to make AI write like you (`episodes/write-like-you`)
 
-- **Promise.** In ten minutes you will have one page that makes an AI sound like you, and you will know what gives AI away.
+- **Promise.** After this you have one page that brings an AI closer to your manner, and two sentences that keep most inventions out of it.
 - **Only we have.** The letters of Elinore Pruitt Stewart, who filed on a homestead in Wyoming in 1909 and wrote to her former employer about it. Real, funny, out of copyright. We ask an AI to write today's office mail in her voice, in seven ways, and measure who gets closest with the sum that once unmasked a famous novelist behind a false name: how often somebody uses the small words.
 - **World: the album.** Old photographs with paper corners, white pencil, stamps, a telephone that doesn't belong there.
 - **Master picture.** The page of the voice sheet, filled line by line.
