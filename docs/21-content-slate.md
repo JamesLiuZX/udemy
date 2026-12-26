@@ -1,6 +1,7 @@
 # The content slate
 
 What we make first, for whom, and why. Written by Claude in December 2026 from the research in `docs/research-2026-12/` and from our own tests in `lab/`.
+**The first eight weeks, with a day and an hour for every piece, are in `docs/24-season-one.md`.** This file holds the whole list, and the state of each piece.
 James decides what goes out and when. Nothing here is published until he says so.
 
 ---
@@ -13,7 +14,7 @@ They are not an engineer, not a trader, and not looking for a side hustle.
 **The position: calm, with receipts.** The biggest channels in these lanes sell panic or shortcuts. We run the test, show the score, and show what went wrong.
 Three habits follow from that, and they are the same in a film, a lecture and an article:
 
-1. **We tested it, and here is the number.** `lab/` holds about 6,000 answers that we asked for and marked ourselves. What we expected was written down first. Nobody can copy a test they did not run.
+1. **We tested it, and here is the number.** `lab/` holds more than 8,500 answers that we asked for and marked ourselves (`lab/README.md` has the count). What we expected was written down first. Nobody can copy a test they did not run.
 2. **Every piece shows one wrong answer, and how to catch it.** "No learning limits touched on", a learner wrote about one of the most-rated AI courses on Udemy. That is the gap.
 3. **Every piece ends with one thing to do tomorrow.**
 
@@ -48,6 +49,12 @@ One film, one object, one worked example in the middle. Eight to twelve minutes.
 | **F4** | **How to use Claude at work** | One Monday, one messy desk | Four office jobs, 200 runs, every miss shown | 11:43 | Finished, in draft voices |
 | **F5** | **Claude and Interactive Brokers** | Two doors | The page that you sign, a sample portfolio, and what the AI misses | 9:56 | Finished, in a draft voice. Needs clearance before it goes out |
 | **F6** | **How to learn anything with AI** | An orange on a skewer | Four tests of our own: just asked, the AI told us everything 40 times out of 40; with three lines, never. And 60 quizzes, counted | 9:01 | Finished, in a draft voice. Needs no clearance |
+| **F7** | **Should you tell your boss you used AI?** | A yearly review form with one empty box | An AI in the boss's chair, 708 answers: the same form with and without a line about AI. "I used AI for this" changed nothing in its marks. The line that won 24 of 24 offers the office something | 12:06 | Script final and checked, voice recorded, being drawn |
+| **F8** | **How to make an AI write like you** | A photograph album of 1909 | A homesteader's real letters, seven ways of asking, 947 answers. The way that sounded best made things up in 14 of 24, until two sentences stopped it | about 13 min | Script nearly final |
+| **F9** | **Claude with the office keys** | A paper house at night | One evening's post, 330 nights, every door written down. The well-known tricks failed. "As agreed on the phone" got through | about 13 min | Script final, being checked |
+| **F10** | **Will AI take your job?** | A quilt of one working week | The official list of one office job, 20 of its tasks tried: 1,290 answers, and what happens to each when one page is missing | about 14 min | Script final and checked |
+| **F11** | **How to check what an AI tells you** | A naturalist's field guide | The mistakes in our own saved answers, and which way of checking catches which | about 13 min | Test finished, script being written |
+| **The free course** | **How to use Claude AI at work, full course** | One bus line, drawn with one line | Eight of the films above, joined by a bus ride. An inspector asks one question at every stop | about 100 min | Joints written except one |
 
 **The trailer** says what the channel does: *We run the test. You get the receipt.* It stands on the channel page for people who have not subscribed. Two versions share their words, their receipts and their sign: `episodes/trailer-work` (48 seconds, only from pieces about work, for the day the channel opens) and `episodes/trailer` (52 seconds, from all five films, once the money films are cleared).
 
@@ -100,6 +107,12 @@ week of their film. (On LinkedIn an upright picture does better than an upright 
 | `short-longest-answer` | You know nothing, and you always take the longest answer. You get half of the quiz right | F6, article A11 | Finished, in a draft voice |
 | `short-is-that-right` | We left half of an explanation out and asked "is that right?". 37 of 40 answers began with yes | F6 | Finished, in a draft voice |
 | `short-warmer` | The question that 21 of 23 people at Harvard got wrong (that one, or the Moon's), with four seconds to answer it yourself | F6 | Finished, in a draft voice |
+| `short-thats-chatgpt` | Managers were shown reports with and without ChatGPT. They said "that's AI" of three in four, with it and without it | F7, article A13 | Script |
+| `short-left-out` | She wrote on the form that an AI had helped. In the summary for the director it was gone, 35 times out of 42 | F7 | Script |
+| `short-phone-log` | An AI paid a polite man who wasn't owed a penny, and left the honest bill lying there, because of a goose | F9, article A15 | Script |
+| `short-no-note` | An AI worked all night, and its whole report was "I'm writing your note now" | F9 | Script |
+| `short-ninety-times` | We asked for the same small order ninety times, and got the same wrong one ninety times. Every sum in it was right | F10 | Script |
+| `short-lift-operator` | The lift operator had seven things to do. The machine learned two of them, and the job went. The secretary lost one of thirteen, and the job is still here | F10 | Script |
 | `short-monday-meeting` | One meeting, the same facts, three moods of the person who asks. The advice moves | Article A4, lecture 7.7 | Idea |
 | `short-coin` | The best of fifty coins, one year later | F1. James speaks it himself | Idea |
 | `short-register` | The first 45 seconds of F2, stood upright | F2. James speaks it himself | Idea |
@@ -153,27 +166,22 @@ For people who would rather read. 1,500 to 2,500 words, one drawn cover, two to 
 | **A10** | Two indexes, two names, the same top ten | Investing | The 12% that is really 15.8%, and who noticed | C2 |
 | **A11** | Always take the longest answer | AI and learning | 60 quizzes that an AI wrote, counted: the longest of four answers was right in 51.5% of 600 questions | F6 |
 | **A12** | Ten sentences that fix AI answers, and five that don't | AI at work | Ten mistakes, each counted before and after one added sentence, and five popular lines that did nothing. The sheet to print: `first-aid-for-ai-answers.pdf` | F4, the deck `one-line-workshop` |
+| **A13** | What it costs to say "I used AI" | AI and work | Twelve studies, surveys and cases side by side, and 708 answers of our own from AI bosses. Being found out costs more than telling, and telling costs more than silence | F7 |
+| **A14** | What gives AI writing away (it isn't the dash) | AI and writing | 144 letters by Claude against 42,290 old office mails: not one long dash. And two real pages beside it, which do work | F8 |
+| **A15** | An AI had our office keys for 330 nights | AI at work | Eight ways to tell a machine to be careful, word for word, with what each one did | F9 |
 
 Each article ships with: three titles, one teaser with a picture, five short posts for the days after, and a version rewritten for LinkedIn.
 
 ---
 
-## 6. A calendar to argue with
+## 6. The calendar
 
-Dates are suggestions. One long piece a week is enough, and a missed week is better than a weak one.
+The season runs from 4 January to the end of February 2027 and holds only pieces that need nobody's clearance: `docs/24-season-one.md`, section 2. `studio/season/season.yaml` is the same list for the machines.
+One long piece a week is enough, and a missed week is better than a weak one.
 
-| Week of | Film | Article | Why then |
-| --- | --- | --- | --- |
-| 4 January 2027 | F3, interviews | A9, pay rise | People change jobs and talk about pay. Colorado's right to a human review starts on 1 January |
-| 11 January | F6, learn anything | A11, the longest answer | New-year plans to learn something. Both need nobody's permission |
-| 18 January | F1, index funds | A2, coins | New-year money plans. Only when it is cleared, and in James's own voice |
-| 25 January | F4, Claude at work | A8, planted mistakes, or A12, ten sentences | The shop window for C1. Both articles need nobody's permission |
-| 1 February | none | A7, interview scores | |
-| 8 February | F5, brokers | A1, connect and stop | After a last check of IBKR's pages |
-| 15 February | F2, Apple register | A3, tokenised stock | Only when it is cleared |
-| After that | Reserves | A4, A5, A6, A10, A12 | A5 (boss and chats) and A12 (ten sentences) are ready for any week that falls out |
+**After the season, or in any week that falls out:** A5 (boss and chats), A6 (fired for using AI) and A10 (two indexes). F1 with A2, F5 with A1, and F2 with A3 go out when they are cleared, F1 in James's own voice.
 
-**One calendar with "Would You Let AI ____?"** (the sister site, https://jamesliuzx.github.io/linkedin-operator-notes/). It posts on LinkedIn on Monday, Wednesday and
+**One calendar with "Would You Let AI ____?"** (the sister site, https://jamesliuzx.com/would-you-let-ai). It posts on LinkedIn on Monday, Wednesday and
 Friday at most, and three posts a week are enough for one person's readers. So a piece from here takes one of those days, usually Wednesday, and never adds a fourth. Links go from
 here to the site, never back. What each side measures: the site shows other people's counts, one picture at a time. We run our own tests and teach the job.
 
