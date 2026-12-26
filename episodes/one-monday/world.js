@@ -22,7 +22,7 @@ export const C = {
 // letter a hundredth of a pixel to the left or to the right, depending on what it drew before. Near zero it does not.
 const ROWS = [10000, 15000, 20000, 25000, -9000, -14000, -19000, -24000], ON = [
   'face morning road lawn ask1 notes q16 q21 q27 case q44 first q58 card q70 sign',
-  'spare2 cert cutline forty order q3 q6 q14 bars q22 chorus q34 q40 scanner q52 q59 q66 q53',
+  'spare2 cert cutline forty order q3 q6 q14 bars q22 chorus q34 q40 scanner q52 q55b q59 q66 q53',
   'spare3 q15 ours pair silly names q8 stairs form q25 q30 year q42 q47 q56 q62 q69 q71',
   'letter2 gate invoice tonight worse list q5 q10 q17 address jump q33 q38 turn q49 switch loop map q73',
   'title fair uv late q1 under scissors q12 q31 q23 q29 pages table q46 q54 q60 q67 q51',

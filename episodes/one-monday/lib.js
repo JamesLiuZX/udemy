@@ -4,7 +4,7 @@ import { noise, clamp, lerp } from 'kit';
 import { reseed } from 'kit/looks/marker.js';
 
 const get = f => fetch(new URL('./assets/' + f, import.meta.url)).then(r => { if (!r.ok) throw new Error(f + ' is missing'); return f.endsWith('.json') ? r.json() : r.text(); });
-const FILES = ['inbox-answer.json', 'inbox-brief.json', 'today-plain.json', 'today-evening.json', 'today-dates.json', 'notes-answer.json', 'notes-ready.json', 'week-answer.json', 'week-brief.json', 'week-brief-b.json', 'lease-answer.json', 'lease-brief.json', 'missing-plain.json', 'missing-haiku.json', 'missing-asked.json', 'letter-before.json', 'letter-after.json', 'update-all.json', 'update-kept.json', 'last-answer.json', 'week-b.json', 'week-c.json', 'counts.json', 'week.json', 'inbox.json', 'lease.json', 'notes.txt'];
+const FILES = ['inbox-answer.json', 'inbox-brief.json', 'today-plain.json', 'today-evening.json', 'today-dates.json', 'notes-answer.json', 'notes-ready.json', 'week-answer.json', 'week-brief.json', 'week-brief-b.json', 'lease-answer.json', 'lease-brief.json', 'missing-plain.json', 'missing-haiku.json', 'missing-asked.json', 'nothing-missing.json', 'letter-before.json', 'letter-after.json', 'update-all.json', 'update-kept.json', 'last-answer.json', 'week-b.json', 'week-c.json', 'counts.json', 'week.json', 'inbox.json', 'lease.json', 'notes.txt'];
 /** D['inbox-answer'].text is a real answer; D.counts is counted from the lab by data.py. */
 export const D = Object.fromEntries(await Promise.all(FILES.map(async f => [f.replace(/\..*/, ''), await get(f)])));
 export const N = D.counts, NOTES = D.notes.trimEnd(), MAIL = n => D.inbox.find(m => m.n === n);
