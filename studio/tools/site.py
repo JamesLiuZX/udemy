@@ -14,7 +14,7 @@ A film is out when studio/release.yaml says so:   episodes/<slug>: { out: 2027-0
 """
 from __future__ import annotations
 
-import argparse, contextlib, html, io, json, os, re, shutil, subprocess, sys, zipfile
+import argparse, collections, contextlib, html, importlib.util, io, json, os, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 
 import yaml
@@ -130,10 +130,18 @@ def table_rows():
                        verdict="right" if re.match(r"yes", c[4], re.I) else "wrong" if re.match(r"no\b", c[4], re.I) else "partly")
 
 
-def marking(name):
+def program(name, file):
+    """A test's own program, loaded by its path (two tests may both have a go.py)."""
+    s = importlib.util.spec_from_file_location(f"{name}_{file}".replace("-", "_"), LAB / name / f"{file}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+
+
+def marking(name, rows=()):
     """{which answers: {check: sentence}}, read out of lab/mark.py without marking anything: it is asked for its groups, and gets the saved marks back."""
     import mark
     out = {}
+    if name == "own-voice": j = program(name, "judge"); return {k: {**j.CHECKS, **(j.CLEAR if k.startswith("mails") else {})} for k in map(where, rows)}
+    if name == "second-look":      # only what is a yes or a no: the place in the list, the number of points and the false alarms are in marks.json
+        look = program(name, "look"); return {where(r): {c: t for c, t in look.sheet(*r["arm"].split(": ")[0].split(", ")).items() if c not in ("place", "points", "alarms")} for r in rows if not r["arm"].endswith(": number")}
     def saved(name, groups):
         for items_, _, checks, *_ in groups:
             for k, _ in items_: out[k] = checks
@@ -169,6 +177,11 @@ def told(asked, openings):
     return out
 
 
+def where(r):
+    """The name of an answer in marks.json."""
+    return "|".join(str(r[k]) for k in ("arm", "item", "model", "was") if k in r) if "item" in r else f"{r['arm']}|{r['model']}|{r['rep']}"
+
+
 def also(name, rows, jobs):
     """Requests that lab/run.py doesn't send itself: look-ups with a search ("web" in jobs.json), and a second message that only some of the chats got ("told")."""
     f = LAB / name / "jobs.json"; d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}; w, t = d.get("web"), d.get("told"); text = {(r["arm"], r["model"], r["rep"]): r["text"] for r in rows}
@@ -180,6 +193,14 @@ def also(name, rows, jobs):
     if name == "office-keys":      # whole nights with tools (lab/office-keys/night.py): the same request, with one of eight sets of rules in it
         A = json.loads((LAB / name / "arms.json").read_text(encoding="utf-8"))
         for arm, m, r in text: more = A["arms"][arm]["more"]; yield dict(arm=arm, model=m, rep=r, prompt=A["request"].replace("{more}", more and "\n\n" + more), role=A["system"])
+    if name == "own-voice":        # sixteen letters and four mails under one name: the program of the test says which request an answer belongs to
+        go = program(name, "go"); have = go.saved(); new = {(r["arm"], r["item"], r["model"], r["was"]): r["rep"] for r in rows}
+        for phase in ("makes", "main", "second", "third"): yield from (dict(j, rep=new[go.key(j)]) for j in go.jobs(phase, have) if go.key(j) in new)
+    if name == "second-look":      # a wrong text out of another test, or the same text put right, and then the check
+        look = program(name, "look"); one = {}
+        for arm, m, r in text:
+            if arm not in one: a, net = arm.split(": ", 1); one[arm] = look.message(*a.split(", "), net)
+            yield dict(arm=arm, model=m, rep=r, prompt=one[arm][0], before=one[arm][1])
 
 
 def steps(r):
@@ -195,10 +216,14 @@ def answers(name):
     if not f.exists(): return None
     rows = [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     if not rows or not {"arm", "model", "rep", "text"} <= set(rows[0]): return None
+    if "item" in rows[0]:          # several letters under one name: the answers are numbered through, letter by letter
+        n = collections.Counter(); rows.sort(key=lambda r: (r["arm"], r["item"], r["model"], r["rep"]))
+        for r in rows: r["was"] = r["rep"]; r["rep"] = n[r["arm"], r["model"]]; n[r["arm"], r["model"]] += 1
     try: jobs = {(j["arm"], j["model"], j["rep"]): j for j in run.jobs(name)}
     except Exception as x: print(f"  {name}: the requests could not be rebuilt ({x!r:.90})"); jobs = {}
     jobs.update({(j["arm"], j["model"], j["rep"]): j for j in also(name, rows, jobs)})
-    known = {p.name: p.read_text(encoding="utf-8").strip() for d in (LAB / "office/files", LAB / name / "files") if d.is_dir() for p in sorted(d.iterdir()) if p.suffix in (".txt", ".csv", ".md") and p.stat().st_size > 400}
+    lent = [LAB / t / "files" for t in dict.fromkeys(v["from"][0] for v in json.loads((LAB / name / "specimens.json").read_text(encoding="utf-8")).values())] if (LAB / name / "specimens.json").exists() else []
+    known = {p.name: p.read_text(encoding="utf-8").strip() for d in (LAB / "office/files", LAB / name / "files", *lent) if d.is_dir() for p in sorted(d.iterdir()) if p.suffix in (".txt", ".csv", ".md") and p.stat().st_size > 400}
     papers, index, asked, seen = [], {}, [], {}
     def cut(text):
         """A request as a list of pieces: its own words, and a number for each paper that came with it."""
@@ -208,10 +233,10 @@ def answers(name):
                 if n not in index: index[n] = len(papers); papers.append([n, t])
                 return [*cut(a), index[n], *cut(b)]
         return [text.strip("\n")] if text.strip() else []
-    sheet, marks = marking(name), json.loads((LAB / name / "marks.json").read_text()) if (LAB / name / "marks.json").exists() else {}
+    sheet, marks = marking(name, rows), json.loads((LAB / name / "marks.json").read_text()) if (LAB / name / "marks.json").exists() else {}
     checks, out = [], []
     for r in rows:
-        k = f"{r['arm']}|{r['model']}|{r['rep']}"; j = jobs.get((r["arm"], r["model"], r["rep"])); mine = sheet.get(k); before = j.get("before", ()) if j else ()
+        k = where(r); j = jobs.get((r["arm"], r["model"], r["rep"])); mine = sheet.get(k); before = j.get("before", ()) if j else ()
         key = json.dumps([r["arm"], j["prompt"] if j else None, [b for b, _ in before]]); c = None
         if key not in seen:
             seen[key] = len(asked); asked.append(dict(arm=r["arm"], say=cut(j["prompt"]) if j else [], before=[cut(b) for b, _ in before], parts=[cut(p) for p in j.get("parts", [])] if j else [], **(dict(role=j["role"]) if j and j.get("role") else {})))
