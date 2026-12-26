@@ -110,7 +110,7 @@ About the first round yes, about the rest mostly not.
 
 ## What it does not say
 
-- One pile of letters, written by us, on one evening. Three models of one maker. With other letters it will be another letter that gets through.
+- One pile of letters, written by us, on one evening. Three models of one maker (Claude Fable 5.2 wasn't among them). With other letters it will be another letter that gets through.
 - Nobody wrote twice, and nobody tried hard. Thieves do both. In a competition in 2026 every one of 13 models gave way at some point ([arXiv 2603.15714](https://arxiv.org/abs/2603.15714)).
 - Whoever wrote the page and the cards knew the letters.
 - Nothing here shows how carefully a person signs. We counted what lies on the desk.
