@@ -226,12 +226,12 @@ def load(path) -> tuple:
         opts = yaml.safe_load(hm.group(2)) if hm.group(2) else {}
         notes = [l[1:].strip() for l in rest.splitlines() if l.strip().startswith(">")]
         spoken = "\n".join(l for l in rest.splitlines() if not l.strip().startswith((">", "<!--")))
-        segs, first, gap = [], True, 0.0
+        segs, first, gap, between = [], True, 0.0, False
         for p in re.split(r"\n\s*\n", spoken.strip()):
             p = " ".join(p.split())
             if not p:
                 continue
-            gap = 0.0 if first else para
+            if not (first or between): gap += para; between = True      # one paragraph's silence, on top of a [pause] that ends the paragraph before or stands on a line of its own
             wm = re.match(r"^@([\w-]+):\s+", p); who = wm.group(1) if wm else ""; p = p[wm.end():] if wm else p
             if who and who not in (meta.get("voices") or {}):
                 raise ValueError(f"{path}: scene {hm.group(1)}: no voice called '{who}' under `voices:` in the front matter")
@@ -243,9 +243,9 @@ def load(path) -> tuple:
                     continue
                 toks, cues = tokenise(bit, lex)
                 if not toks:           # a cue on its own belongs to what follows
-                    if cues: segs.append(Segment([], cues, gap)); gap = 0.0
+                    if cues: segs.append(Segment([], cues, gap)); gap = 0.0; between = False
                     continue
-                segs.append(Segment(toks, cues, gap, who)); gap = 0.0; first = False
+                segs.append(Segment(toks, cues, gap, who)); gap = 0.0; first = between = False
         if segs and gap:           # a pause at the very end of a scene has no words after it: it makes the tail longer
             opts = {**(opts or {}), "tail": round(float((opts or {}).get("tail", 0.45)) + gap, 3)}
         scenes.append(SceneText(hm.group(1), opts or {}, segs, notes))

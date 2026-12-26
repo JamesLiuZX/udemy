@@ -143,7 +143,7 @@ Here's what came back. It's a real one, so try it yourself.
 > source: L1, L2, S10
 
 ## orange {lead: 0.4, tail: 0.6}
-So what is it? [pause 0.3] Get an orange. [pause 0.2] A skewer, two pins, and a lamp. And half a potato, to stand the skewer in. [pause 0.6]
+So what is it? [pause 0.3] Get an orange. [pause 0.2] A skewer, two pins, and a lamp. And half a potato, to stand the skewer in.
 
 The orange is the Earth, and the skewer is the line that it spins around. The blue pin's London, the white one's Sydney. And look at the skewer. It leans.
 
